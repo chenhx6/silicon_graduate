@@ -6,6 +6,12 @@
       "contract": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
       "receipt": "outputs/plans/20261201-report-qa-capabilities/pilot/qa.json",
       "active": true
+    },
+    {
+      "id": "pado-single-point",
+      "contract": "outputs/plans/20261202-pado-single-point/contract.json",
+      "receipt": "outputs/plans/20261202-pado-single-point/qa.local.json",
+      "active": false
     }
   ]
 }

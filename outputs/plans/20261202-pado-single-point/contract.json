@@ -1,0 +1,250 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-single-point",
+  "version": "7",
+  "title": "P–ADO 单点混合比研究报告生产契约",
+  "view_artifact": "sop",
+  "suite_coverage": {
+    "absolute_delta": [0.1, 0.5, 1, 5, 10], "signs": [-1, 1], "ratio_angles_deg": [[125, 90], [26, 90]],
+    "measurement_errors_P_R": [[0.10, 0.05], [0.20, 0.05]], "experimental_nuclides": ["80Se", "135Pr", "187Au"]
+  },
+  "artifacts": [
+    {"id": "brief", "kind": "source", "path": "raw/writing/pado/20261201-research/01-research-question.md"},
+    {"id": "frozen", "kind": "data", "path": "raw/writing/pado/20261029_review_v1/PDM/figures/data/two_geometry_20261125/results.json"},
+    {"id": "reference-code", "kind": "code", "path": "raw/code/PDM/GUI/tests/reference/angular_correlation.py"},
+    {"id": "paper", "kind": "source", "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr.pdf"},
+    {"id": "supplement", "kind": "source", "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr supplementary.pdf"},
+    {"id": "exact-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/exact_roots.py"},
+    {"id": "inference-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/inference.py"},
+    {"id": "geometry-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/geometry.py"},
+    {"id": "point-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/point_estimate.py"},
+    {"id": "pdm-suite-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/pdm_suite.py"},
+    {"id": "projection-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/certified_projection.py"},
+    {"id": "boundary-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/boundary_validation.py"},
+    {"id": "archive-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/archive.py"},
+    {"id": "injection-suite-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/injection_suite.py"},
+    {"id": "experimental-suite-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/experimental_suite.py"},
+    {"id": "table-code", "kind": "code", "path": "raw/writing/pado/20261201-research/analysis/suite_tables.py"},
+    {"id": "injection-table", "kind": "source-text", "path": "raw/writing/pado/20261201-research/analysis/suite-injections.tex"},
+    {"id": "experimental-table", "kind": "source-text", "path": "raw/writing/pado/20261201-research/analysis/suite-experiments.tex"},
+    {"id": "exact-data", "kind": "data", "path": "raw/writing/pado/20261201-research/data/exact_roots.json"},
+    {"id": "inference-data", "kind": "data", "path": "raw/writing/pado/20261201-research/data/inference.json"},
+    {"id": "geometry-data", "kind": "data", "path": "raw/writing/pado/20261201-research/data/geometry.json"},
+    {"id": "experiment-data", "kind": "data", "path": "raw/writing/pado/20261201-research/data/experimental_sources.json"},
+    {"id": "injection-suite", "kind": "data", "path": "raw/writing/pado/20261201-research/data/injection_suite.json"},
+    {"id": "experimental-inputs", "kind": "data", "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json"},
+    {"id": "experimental-suite", "kind": "data", "path": "raw/writing/pado/20261201-research/data/experimental_suite.json"},
+    {"id": "pdm-data", "kind": "data", "path": "raw/writing/pado/20261201-research/data/pdm_suite.json"},
+    {"id": "boundary-data", "kind": "record", "path": "raw/writing/pado/20261201-research/data/boundary_validation.json"},
+    {"id": "prior-art", "kind": "data", "path": "raw/writing/pado/20261201-research/data/prior_art.json"},
+    {"id": "prior-manifest", "kind": "evidence", "path": "raw/papers/gpt/query/20261202-pado-identifiability/manifest.json"},
+    {"id": "study-manifest", "kind": "record", "path": "raw/writing/pado/20261201-research/data/manifest.json"},
+    {"id": "fig-inference", "kind": "figure", "path": "raw/writing/pado/20261201-research/figures/inference.pdf"},
+    {"id": "fig-uncertainty", "kind": "figure", "path": "raw/writing/pado/20261201-research/figures/uncertainty.pdf"},
+    {"id": "fig-geometry", "kind": "figure", "path": "raw/writing/pado/20261201-research/figures/geometry.pdf"},
+    {"id": "fig-experimental-suite", "kind": "figure", "path": "raw/writing/pado/20261201-research/figures/experimental_suite.pdf"},
+    {"id": "tex", "kind": "document", "path": "raw/writing/pado/20261201-research/report.tex"},
+    {"id": "pdf", "kind": "pdf", "path": "raw/writing/pado/20261201-research/report.pdf"},
+    {"id": "log", "kind": "build-log", "path": "raw/writing/pado/20261201-research/report.log"},
+    {"id": "sop", "kind": "generated", "path": "outputs/plans/20261202-pado-single-point/sop.md"},
+    {"id": "extractor", "kind": "code", "path": "outputs/plans/20261202-pado-single-point/prepare.py"},
+    {"id": "locators", "kind": "evidence", "path": "outputs/plans/20261202-pado-single-point/locators.local.json"},
+    {"id": "content", "kind": "document", "path": "outputs/plans/20261202-pado-single-point/content.local.md"},
+    {"id": "expected", "kind": "record", "path": "outputs/plans/20261202-pado-single-point/expected.local.json"},
+    {"id": "coverage-ledger", "kind": "document", "path": "outputs/plans/20261202-pado-single-point/coverage.local.md"},
+    {"id": "pdm-counts", "kind": "record", "path": "outputs/plans/20261202-pado-single-point/pdm-counts.local.json"},
+    {"id": "build", "kind": "record", "path": "outputs/plans/20261202-pado-single-point/build.local.json"},
+    {"id": "visual", "kind": "audit", "path": "outputs/plans/20261202-pado-single-point/visual.local.json"},
+    {"id": "science", "kind": "audit", "path": "outputs/plans/20261202-pado-single-point/science.local.json"}
+  ],
+  "sections": [
+    {"id": "question", "parent": null, "title": "从一个实验点读出混合比", "artifact": "content", "heading": "从一个实验点读出混合比", "node_ids": ["write", "locate", "review"]},
+    {"id": "model", "parent": null, "title": "前向响应与符号", "artifact": "content", "heading": "前向响应与符号", "node_ids": ["write", "locate", "review"]},
+    {"id": "inference", "parent": null, "title": "估计值与置信集合", "artifact": "content", "heading": "估计值与置信集合", "node_ids": ["infer", "write", "locate", "review"]},
+    {"id": "roots", "parent": null, "title": "两种几何的真值注入", "artifact": "content", "heading": "两种几何的真值注入", "node_ids": ["roots", "write", "locate", "review"]},
+    {"id": "experiment", "parent": null, "title": "实测案例", "artifact": "content", "heading": "实测案例", "node_ids": ["sources", "write", "locate", "review"]},
+    {"id": "geometry", "parent": null, "title": "可消去取向的角组", "artifact": "content", "heading": "可消去取向的角组", "node_ids": ["geometry", "write", "locate", "review"]},
+    {"id": "coverage", "parent": null, "title": "全套案例验收", "artifact": "content", "heading": "全套案例验收", "node_ids": ["inject-suite", "measure-suite", "write", "locate", "review"]},
+    {"id": "reuse", "parent": null, "title": "实验使用与复算", "artifact": "content", "heading": "实验使用与复算", "node_ids": ["write", "locate", "review"]},
+    {"id": "bibliography", "parent": null, "title": "参考文献", "artifact": "content", "heading": "参考文献", "node_ids": ["sources", "write", "locate", "review"]}
+  ],
+  "metrics": [
+    {
+      "id": "root-delta", "definition": "实测案例 L04 在声明响应下的有符号混合比中心解",
+      "numerator": "该分支的混合比", "denominator": "1", "grain": "一个几何、中心和分支",
+      "time_window": "本次实测中心反解", "missing_rule": "缺分支或定位即停止该项核验",
+      "unit": "1", "decimals": 5, "source": {"artifact": "exact-data", "pointer": "/cases/L04/roots/0/delta"}
+    },
+    {
+      "id": "interval-edge", "definition": "实测案例 L04 在完整取向域上投影的 95% 混合比集合下端",
+      "numerator": "该端点的混合比", "denominator": "1", "grain": "一个误差设定、方法、分支与侧别",
+      "time_window": "本次单点推断", "missing_rule": "保留开区间、多分支和不可估边界，核对实际报告的有限端点",
+      "unit": "1", "decimals": 3, "source": {"artifact": "inference-data", "pointer": "/cases/L04/domains/full/confidence_delta/95/delta_intervals/0/0"}
+    },
+    {
+      "id": "pdm-suite-count", "definition": "同一观测和误差设置下，分别做直接估计与 PDM 对照的独立案例键总数",
+      "numerator": "可拟合的注入误差场景和实测混合线的案例数", "denominator": "1", "grain": "一个案例及误差设定",
+      "time_window": "本次同输入对照", "missing_rule": "缺键、重键、中心或误差漂移须定位",
+      "unit": "1", "decimals": 0, "source": {"artifact": "pdm-counts", "pointer": "/case_count"}
+    },
+    {
+      "id": "pdm-covered-95", "definition": "95% PDM 角最高密度集合包含该次注入真值的场景数",
+      "numerator": "有注入真值且角最高密度集合包含真值的场景", "denominator": "1（计数），参考总体为注入误差场景",
+      "grain": "一个确定性注入场景", "time_window": "本次同输入对照", "missing_rule": "实测真值未知，排除于这个计数",
+      "unit": "1", "decimals": 0, "source": {"artifact": "pdm-data", "pointer": "/summary/injections/by_level/95/hdi_contains_truth"}
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sources", "reader_question": "哪些实验观测能给单点误差和几何提供依据？", "metric_ids": [],
+      "evidence_ids": ["brief"], "presentation": "实测量、角组、标定、上下误差及原文定位",
+      "acceptance": ["artifact.experiment-data", "artifact.experimental-inputs"], "depends_on": [], "owner": "实验来源负责人",
+      "inputs": ["brief", "paper", "supplement", "frozen"], "outputs": ["experiment-data", "experimental-inputs"]
+    },
+    {
+      "id": "roots", "reader_question": "哪些参数对代回前向响应可以重现同一中心？", "metric_ids": [],
+      "evidence_ids": ["brief", "exact-code"], "presentation": "搜索域、边界、各根、同支参数对及双观测残差",
+      "acceptance": ["artifact.exact-code", "artifact.exact-data"], "depends_on": [], "owner": "精确根计算负责人",
+      "inputs": ["brief", "exact-code", "reference-code", "frozen"], "outputs": ["exact-data"]
+    },
+    {
+      "id": "infer", "reader_question": "在同一响应及观测误差下，各估计方法允许哪些混合比？", "metric_ids": [],
+      "evidence_ids": ["inference-code", "frozen"], "presentation": "估计量、分支区间、取向宽度及不确定度图",
+      "acceptance": ["artifact.inference-data", "artifact.fig-inference", "artifact.fig-uncertainty"],
+      "depends_on": [], "owner": "反演计算负责人",
+      "inputs": ["inference-code", "brief", "frozen", "paper", "supplement"], "outputs": ["inference-data", "fig-inference", "fig-uncertainty"]
+    },
+    {
+      "id": "geometry", "reader_question": "改变角组后，几何与测量精度怎样影响分支的可分辨性？", "metric_ids": [],
+      "evidence_ids": ["geometry-code", "brief"], "presentation": "同条件几何对照与局部响应图",
+      "acceptance": ["artifact.geometry-data", "artifact.fig-geometry"], "depends_on": [], "owner": "几何计算负责人",
+      "inputs": ["brief", "geometry-code", "reference-code"], "outputs": ["geometry-data", "fig-geometry"]
+    },
+    {
+      "id": "inject-suite", "reader_question": "两个角组在各符号、幅值和误差组合下是否逐点执行？", "metric_ids": [],
+      "evidence_ids": ["frozen", "injection-suite-code", "exact-data", "inference-data"], "presentation": "每个几何和有符号混合比的中心与两次误差设定",
+      "acceptance": ["artifact.injection-suite-code", "artifact.injection-suite"], "depends_on": ["roots", "infer"], "owner": "注入计算负责人",
+      "inputs": ["brief", "frozen", "reference-code", "exact-code", "inference-code", "exact-data", "inference-data", "injection-suite-code"], "outputs": ["injection-suite"]
+    },
+    {
+      "id": "measure-suite", "reader_question": "三核实测清单中每条跃迁能否对应到其实际处理结果？", "metric_ids": [],
+      "evidence_ids": ["experimental-inputs", "experimental-suite-code", "point-code"], "presentation": "输入跃迁逐条对账，标明拟合、分支或缺失边界",
+      "acceptance": ["artifact.experimental-suite-code", "artifact.point-code", "artifact.experimental-suite", "artifact.fig-experimental-suite"], "depends_on": ["sources", "infer"], "owner": "实测计算负责人",
+      "inputs": ["experimental-inputs", "inference-data", "frozen", "inference-code", "point-code", "experimental-suite-code"], "outputs": ["experimental-suite", "fig-experimental-suite"]
+    },
+    {
+      "id": "tables", "reader_question": "最终源中插入的两张表是否来自指定的案例数据？", "metric_ids": [],
+      "evidence_ids": ["table-code", "injection-suite", "experimental-inputs", "experimental-suite"], "presentation": "两张由主协调者生成的 TeX 表",
+      "acceptance": ["artifact.table-code", "artifact.injection-table", "artifact.experimental-table"], "depends_on": ["inject-suite", "measure-suite"], "owner": "用户／主协调者",
+      "inputs": ["table-code", "injection-suite", "experimental-inputs", "experimental-suite"], "outputs": ["injection-table", "experimental-table"]
+    },
+    {
+      "id": "precedents", "reader_question": "消去取向的既有方法与当前查新范围如何定位？", "metric_ids": [],
+      "evidence_ids": ["prior-manifest"], "presentation": "按真实取得物区分原文、摘要、元数据及不可获取记录",
+      "acceptance": ["artifact.prior-art", "artifact.prior-manifest"], "depends_on": [], "owner": "文献查新负责人",
+      "inputs": ["prior-manifest"], "outputs": ["prior-art"]
+    },
+    {
+      "id": "matched-pdm", "reader_question": "同样的观测中心和误差下，PDM 角 HDI 与直接估计的对照覆盖哪些案例？", "metric_ids": [],
+      "evidence_ids": ["pdm-suite-code", "injection-suite", "experimental-suite", "inference-data"],
+      "presentation": "以场景键、两项观测和两项误差逐一配对", "acceptance": ["artifact.pdm-suite-code", "artifact.pdm-data"],
+      "depends_on": ["inject-suite", "measure-suite"], "owner": "同输入 PDM 对照负责人",
+      "inputs": ["pdm-suite-code", "inference-code", "frozen", "inference-data", "injection-suite", "experimental-suite"], "outputs": ["pdm-data"]
+    },
+    {
+      "id": "write", "reader_question": "读者能否从同一个点一路追到估计及其限制？", "metric_ids": [],
+      "evidence_ids": ["brief", "exact-data", "inference-data", "geometry-data", "experiment-data"],
+      "presentation": "中文 LaTeX、公式、图注和实验原表引文", "acceptance": ["artifact.tex", "figures"],
+      "depends_on": ["sources", "roots", "infer", "geometry", "tables", "precedents", "matched-pdm"], "owner": "报告撰写者",
+      "inputs": ["brief", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "prior-art", "injection-table", "experimental-table", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite"], "outputs": ["tex"]
+    },
+    {
+      "id": "locate", "reader_question": "章节、主张和数值能否分别定位到正文和原始输出？", "metric_ids": ["root-delta", "interval-edge", "pdm-suite-count", "pdm-covered-95"],
+      "evidence_ids": ["tex", "exact-data", "inference-data", "locators"], "presentation": "定位到实稿的本地章节索引及独立读取的 JSON 数值",
+      "acceptance": ["content-headings", "root-value", "interval-value", "pdm-case-value", "pdm-hdi-value", "injection-centers", "injection-errors", "experimental-rows", "artifact.sop"], "depends_on": ["write"], "owner": "本报告 QA",
+      "inputs": ["tex", "extractor", "locators", "exact-data", "inference-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "injection-table", "experimental-table", "prior-art", "prior-manifest"], "outputs": ["content", "expected", "coverage-ledger", "pdm-counts", "sop"]
+    },
+    {
+      "id": "build", "reader_question": "最终 PDF 来自哪次编译？", "metric_ids": [], "evidence_ids": ["tex", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite"],
+      "presentation": "最终日志、PDF 与构建记录", "acceptance": ["compiled", "pdf-pages"], "depends_on": ["write"], "owner": "用户／主协调者",
+      "inputs": ["tex", "table-code", "injection-table", "experimental-table", "pdm-suite-code", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "prior-art", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite"], "outputs": ["pdf", "log", "build"]
+    },
+    {
+      "id": "cli-boundaries", "reader_question": "通用单点入口怎样处理临界数值及投影外包络？", "metric_ids": [],
+      "evidence_ids": ["point-code", "projection-code", "boundary-code", "inference-data"], "presentation": "默认 CLI 的 enclosure.levels、边界证据、内外域及未判区域",
+      "acceptance": ["artifact.projection-code", "artifact.boundary-code", "artifact.boundary-data"], "depends_on": ["infer"], "owner": "通用单点数值验证负责人",
+      "inputs": ["point-code", "projection-code", "boundary-code", "inference-code", "inference-data"], "outputs": ["boundary-data"]
+    },
+    {
+      "id": "archive", "reader_question": "研究归档清单中的文件是否仍对应最终成品？", "metric_ids": [],
+      "evidence_ids": ["pdf", "tex", "prior-manifest"], "presentation": "定稿后生成的研究归档清单及逐文件检查",
+      "acceptance": ["artifact.archive-code", "artifact.study-manifest"], "depends_on": ["build", "cli-boundaries"], "owner": "用户／主协调者",
+      "inputs": ["archive-code", "pdf", "tex", "prior-manifest", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "boundary-data", "prior-art", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite"], "outputs": ["study-manifest"]
+    },
+    {
+      "id": "inspect-pages", "reader_question": "每一页的公式、表格、图注及分页是否可读？", "metric_ids": [],
+      "evidence_ids": ["pdf"], "presentation": "完整页图和逐页实查记录", "acceptance": ["visual-audit"],
+      "depends_on": ["build"], "owner": "用户／主协调者", "inputs": ["pdf"], "outputs": ["visual"]
+    },
+    {
+      "id": "review", "reader_question": "独立审核者能否从实际产物重查主张和案例覆盖？", "metric_ids": [],
+      "evidence_ids": ["tex", "exact-data", "inference-data", "geometry-data", "experiment-data"], "presentation": "逐项结论、原件定位、误差和竞争解释",
+      "acceptance": ["root-branches", "single-point-inference", "uncertainty-meaning", "geometry-response", "experimental-provenance", "full-suite-coverage", "science-audit"],
+      "depends_on": ["build", "cli-boundaries"], "owner": "主协调者派发的独立审核者",
+      "inputs": ["pdf", "tex", "brief", "exact-code", "inference-code", "geometry-code", "point-code", "injection-suite-code", "experimental-suite-code", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite", "paper", "supplement"], "outputs": ["science"]
+    },
+    {
+      "id": "accept", "reader_question": "同一版本是否同时满足科学、构建与逐页核验？", "metric_ids": [], "evidence_ids": ["science", "visual", "build"],
+      "presentation": "本地完整 check、verify 和独立运行历史", "acceptance": ["science-audit", "visual-audit", "compiled", "pdf-pages", "root-value", "interval-value", "figures"],
+      "depends_on": ["locate", "archive", "inspect-pages", "review"], "owner": "本报告 QA",
+      "inputs": ["sop", "science", "visual", "build", "pdf", "content", "expected", "coverage-ledger", "study-manifest"], "outputs": []
+    }
+  ],
+  "checks": [
+    {"id": "content-headings", "type": "headings", "artifact": "content", "headings": ["从一个实验点读出混合比", "前向响应与符号", "估计值与置信集合", "两种几何的真值注入", "实测案例", "可消去取向的角组", "全套案例验收", "实验使用与复算", "参考文献"]},
+    {"id": "root-value", "type": "metric", "artifact": "content", "metric_id": "root-delta", "selector": {"prefix": "正文读数 root-delta = ", "suffix": " [1]"}},
+    {"id": "interval-value", "type": "metric", "artifact": "content", "metric_id": "interval-edge", "selector": {"prefix": "正文读数 interval-edge = ", "suffix": " [1]"}},
+    {"id": "pdm-case-value", "type": "metric", "artifact": "content", "metric_id": "pdm-suite-count", "selector": {"prefix": "正文读数 pdm-suite-count = ", "suffix": " [1]"}},
+    {"id": "pdm-hdi-value", "type": "metric", "artifact": "content", "metric_id": "pdm-covered-95", "selector": {"prefix": "正文读数 pdm-covered-95 = ", "suffix": " [1]"}},
+    {"id": "injection-centers", "type": "count", "artifact": "coverage-ledger", "heading": "注入中心", "declared": {"prefix": "正文登记中心共 ", "suffix": " 个"}},
+    {"id": "injection-errors", "type": "count", "artifact": "coverage-ledger", "heading": "误差案例", "declared": {"prefix": "正文登记误差案例共 ", "suffix": " 组"}},
+    {"id": "experimental-rows", "type": "count", "artifact": "coverage-ledger", "heading": "实测跃迁", "declared": {"prefix": "冻结输入登记跃迁共 ", "suffix": " 条"}},
+    {"id": "figures", "type": "references", "artifact": "tex", "figures": [
+      {"artifact": "fig-inference", "label": "不同几何下"}, {"artifact": "fig-uncertainty", "label": "对称误差下"}, {"artifact": "fig-geometry", "label": "左图标出"}, {"artifact": "fig-experimental-suite", "label": "对 25 条登记谱线区分"}
+    ]},
+    {
+      "id": "root-branches", "type": "claim", "artifact": "tex", "needle": "给出了非全局单射的具体反例", "kind": "model-result", "audit_id": "science-audit",
+      "sources": [{"artifact": "tex", "locator": "本机 locators.claims.root-branches 定位的章节与原句", "lineage": "report"}, {"artifact": "exact-data", "locator": "所述中心、根、配对取向与代回残差", "lineage": "exact-run"}, {"artifact": "exact-code", "locator": "中心构造、根的求取、边界与筛选", "lineage": "exact-run"}],
+      "limitations": "声明自旋、相位、响应和搜索域，区分边界、重根和数值容差", "alternative": "网格最近点或局部最小也可能给出很小的残差"
+    },
+    {
+      "id": "single-point-inference", "type": "claim", "artifact": "tex", "needle": "达到全局最小的全部", "kind": "task-inference", "audit_id": "science-audit",
+      "sources": [{"artifact": "tex", "locator": "本机 locators.claims.single-point-inference 的原句", "lineage": "report"}, {"artifact": "inference-data", "locator": "同一中心的拟合、PDM、参数化和分支", "lineage": "inference-run"}, {"artifact": "inference-code", "locator": "观测量顺序、误差、估计量与权重实现", "lineage": "inference-run"}, {"artifact": "boundary-data", "locator": "CLI 附件 cases 的 result.levels 与 synthetic 的相切、分母及预算检验", "lineage": "cli-boundary-regression"}],
+      "limitations": "逐一说明隐参处理、权重及返回量所用坐标", "alternative": "积分、坐标变换与局部面积权重均可能改变边缘峰"
+    },
+    {
+      "id": "uncertainty-meaning", "type": "claim", "artifact": "tex", "needle": "二维联合域对真参数对的覆盖率", "kind": "task-inference", "audit_id": "science-audit",
+      "sources": [{"artifact": "tex", "locator": "本机 locators.claims.uncertainty-meaning 的原句", "lineage": "report"}, {"artifact": "inference-data", "locator": "所引区间类型、阈值、分支和注入类型", "lineage": "inference-run"}, {"artifact": "fig-uncertainty", "locator": "相应图面、轴与图例", "lineage": "inference-run"}, {"artifact": "pdm-data", "locator": "cases 中同输入对照及 summary/injections/by_level/95/hdi_contains_truth", "lineage": "matched-pdm-run"}],
+      "limitations": "分别核对边缘区间、同支二维区域、观测误差和布居宽度", "alternative": "确定性真值包含与重复随机测量的覆盖率需要各自的证据"
+    },
+    {
+      "id": "geometry-response", "type": "claim", "artifact": "tex", "needle": "共同的二阶取向因子", "kind": "model-result", "audit_id": "science-audit",
+      "sources": [{"artifact": "tex", "locator": "本机 locators.claims.geometry-response 的原句", "lineage": "report"}, {"artifact": "geometry-code", "locator": "角组、中心、比值方向与扫描定义", "lineage": "geometry-run"}, {"artifact": "geometry-data", "locator": "原句所比较的两个几何条件", "lineage": "geometry-run"}, {"artifact": "fig-geometry", "locator": "角组和对照图例", "lineage": "geometry-run"}, {"artifact": "prior-art", "locator": "finding、algebra 和 Fieller 的先例及适用条件", "lineage": "prior-art-review"}, {"artifact": "prior-manifest", "locator": "每个实际获取文件的原始 URL、类型、大小及哈希；区分已取得材料与检索边界", "lineage": "prior-art-review"}],
+      "limitations": "结论限于对应响应、误差模型和扫描域", "alternative": "角域、误差或条件同时改变也能产生差别"
+    },
+    {
+      "id": "experimental-provenance", "type": "claim", "artifact": "tex", "needle": "计作独立信息", "kind": "direct-report", "audit_id": "science-audit",
+      "sources": [{"artifact": "tex", "locator": "本机 locators.claims.experimental-provenance 的原句与引文", "lineage": "report"}, {"artifact": "experiment-data", "locator": "按所引跃迁、能量、观测定义回查对应原文页、表、行及版本", "lineage": "experimental-source-inventory"}, {"artifact": "paper", "locator": "Table 1 对应跃迁行；比对论文 Fig. 2 的解释", "lineage": "lv-experiment"}, {"artifact": "supplement", "locator": "该实验补充材料 p. 1 Eqs. (1)–(2) 的观测量定义", "lineage": "lv-experiment"}],
+      "limitations": "保留原记号、不对称误差、角组、标定及实际取得的原件范围", "alternative": "同次采集的多篇引文、比值方向或标定差异会影响解释"
+    },
+    {"id": "full-suite-coverage", "type": "claim", "artifact": "tex", "needle": "两种几何下的 20 个精确注入中心与 40 个误差场景均已逐一检查。", "kind": "task-inference", "audit_id": "science-audit",
+      "sources": [{"artifact": "injection-suite", "locator": "全部几何、符号、幅值和误差组合", "lineage": "full-injection-run"}, {"artifact": "experimental-inputs", "locator": "三核原始输入清单与逐跃迁定位", "lineage": "measured-suite-input"}, {"artifact": "experimental-suite", "locator": "以相同跃迁键逐条匹配输出及可估条件", "lineage": "measured-suite-run"}, {"artifact": "fig-experimental-suite", "locator": "图 4 逐线类别与结果", "lineage": "measured-suite-run"}, {"artifact": "point-code", "locator": "所用单点推断工具的入口", "lineage": "suite-method"}],
+      "limitations": "按输入身份和物理条件交代覆盖范围及无法求解项", "alternative": "重复同一中心或混入不同跃迁可以保持总数却破坏覆盖"},
+    {"id": "science-audit", "type": "audit", "artifact": "science", "scope": "scientific", "independent": true,
+      "targets": ["tex", "pdf", "brief", "exact-code", "inference-code", "geometry-code", "point-code", "projection-code", "boundary-code", "injection-suite-code", "experimental-suite-code", "pdm-suite-code", "table-code", "injection-table", "experimental-table", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "boundary-data", "prior-art", "prior-manifest", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite", "paper", "supplement"],
+      "claim_ids": ["root-branches", "single-point-inference", "uncertainty-meaning", "geometry-response", "experimental-provenance", "full-suite-coverage"]},
+    {"id": "compiled", "type": "build-log", "artifact": "log", "required_text": "Output written on", "binding_artifact": "build", "targets": ["tex", "table-code", "injection-table", "experimental-table", "pdm-suite-code", "exact-data", "inference-data", "geometry-data", "experiment-data", "injection-suite", "experimental-inputs", "experimental-suite", "pdm-data", "prior-art", "fig-inference", "fig-uncertainty", "fig-geometry", "fig-experimental-suite", "log", "pdf"]},
+    {"id": "pdf-pages", "type": "pdf", "artifact": "pdf", "pages": 12},
+    {"id": "visual-audit", "type": "audit", "scope": "visual", "artifact": "visual", "targets": ["pdf"], "pages": 12}
+  ]
+}

@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## 2026-12-02 — P–ADO 单点有符号混合比
+
+从一个 $P,R_{\mathrm{ADO}}$ 点剖面处理未知高斯宽度。已对账两种几何的 20 个中心、40 个对称误差场景及三个核素的 25 条实验登记。特殊角组的推导、两套辐射核、独立极端边界测试与同输入 PDM 比较集中于 [[pado-single-point-20261202-source]]，临界点的程序外包络另列。真实接受度和联合协方差的证据不足见报告。局部资料、复算和 12 页报告在 `raw/writing/pado/20261201-research/`，定稿绑定见 [报告验收项目](../outputs/plans/20261202-pado-single-point/README.md)。Git 稳定指针为 `main` 的 `research: finish single-point P-ADO mixing-ratio inference`。
 
 ## 2026-12-01 — 报告契约与可验证交付
 

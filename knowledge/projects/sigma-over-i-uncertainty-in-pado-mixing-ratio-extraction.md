@@ -38,6 +38,22 @@ Why is it unsafe or model-dependent to preset a single `sigma/I` value when extr
 
 准备阶段用独立编写的 $9j$ 单光子参考实现按冻结输入复算。对于 $5\to4$、$\delta=-5$、$\sigma/I=0.30$，`O02` 与 `N02` 在 90° 预测的偏振均为 0.248152。分子角从 125° 改为 26°，分母角保持 90°，模型强度比从 0.708454 变为 0.651464。两种实现对四个观测分量的绝对差均低于 $2\times10^{-15}$。这些理想几何中心可复用于多个估计方法的同输入对照。见 [[pdm-two-geometry-recovery-20261125-source]] 的 `O02`、`N02` 及参考实现 `raw/code/PDM/GUI/tests/reference/angular_correlation.py`。
 
+## 从一个点估计有符号的混合比
+
+对给定初末态和探测响应，采用 $y=(P,R_{\mathrm{ADO}})$ 与已知对称观测协方差。令 $F(\delta,s)$ 为已经校准的单线模型，$s=\sigma/I_i$。对每个 $\delta$ 在全宽度域最小化
+
+$$
+q(\delta)=\min_s[y-F(\delta,s)]^{\mathsf T}\Sigma^{-1}[y-F(\delta,s)].
+$$
+
+返回每个全局最优解及它自己的 $s$。在正确响应和已知二维高斯误差下，联合域由绝对 $Q\le\chi^2_2(1-\alpha)$ 定义。投影到 $\delta$ 后覆盖率至少为标称值。局部取向自由度可抵消混合角导数沿取向导数的分量，因此 $\xi=\arctan\delta$ 的有效局部信息是缩放后混合角导数的正交分量平方。实际区间须保留两端的纯 $E2$ 接合及不相连分支。
+
+[[pado-single-point-20261202-source]] 对账两种几何各十个确定性注入中心和各两种偏振误差。125°/90° 的 $\delta=-5,\ s=0.30$ 中心另有 $-11.81448,\ 0.25162$ 的精确预测；26°/90° 的该中心只得到 $-5$。PDM 中参数域的绝对雅可比积分按观测原像的个数累计，同一有限质量可在不同分支中累计。40 个同输入注入场景中，PDM 的 95% 角最高密度集合包含 36 个真值，绝对 $Q$ 投影包含全部真值。它们是两种集合在确定性注入中的表现。相对均匀紧化宽度 $\mathrm dt$ 的无雅可比对照，加入面积因子在 32/40 场景增大 $|\delta|<1$ 的映射质量。
+
+对 $^{135}$Pr 747.3 keV 的公开中心和冻结的有效角组，得到 $\hat\delta=-0.5304$，对称误差下的 95% 投影为 $[-2.733,-0.231]$，足以确定负号，但容许区间跨过 $-1$。三核登记表共 25 行，含 14 个混合点、10 个固定多极对照和 1 条无偏振线。$^{80}$Se 的多条纯多极对照提示不能把全探测器门视为均匀球面积分。所有实测估计均绑定有效角组、误差和门条件。见 [[biswas-2026-o6-like-80se-polarization-mixing]]、[[lv-2022-evidence-against-wobbling-135pr]]、[[guo-2022-low-spin-wobbling-187au]]。
+
+若单线轴对称且偏振分母与强度比分母同组，取 $\cos^2\theta_a=5/7$、$\cos^2\theta_b=1/7$，强度差和偏振项均消去四阶。得到 $P F_2(\delta)-3(R-1)G_2(\delta)=0$。在规定相位和非零二阶信号下，$5\to4$ 由于纯 $E2$ 二阶系数为零，有限混合比可代数解出。高幅值或弱偏振可能仍给无界对比集合。真实角接受度要用普通和缔合勒让德函数的加权矩重算。[[aoki-1979-linear-polarization-coefficients]] 和 [[aoki-1982-ta177-ge-polarimetry]] 给出相关的多角反演先例。本次未在所核原文中确认相同两角组合，优先权保留。
+
 ## Synthesis Readiness
 
 - Status: ready for bounded writing-support synthesis.

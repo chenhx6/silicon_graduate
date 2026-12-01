@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-single-point-20261202-source]] — P–ADO 单点混合比、双几何注入、三核实测复算与特殊角组。
+- [[aoki-1979-linear-polarization-coefficients]] — 线偏振混合系数制表与多角取向消元先例。
 - [[pdm-signed-jacobian-maps-20261126-source]] — 两组注入与135Pr 747.3 keV的带符号二维Jacobian、零线及边界差分核验。
 - [[pdm-literature-tan-comparison-20261126-source]] — 新10.3：30个文献模型的角统计tan转换对比，保留10.2真实delta评估。
 - [[pdm-report-figure-review-20261126-source]] — 全103图核查、ETI误差棒、真实delta密度及30个文献声明模型对比。
