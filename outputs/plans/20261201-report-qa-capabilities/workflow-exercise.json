@@ -1,0 +1,71 @@
+{
+  "schema": "wiki-report-workflow-exercise-v1",
+  "negative_control": true,
+  "before": "passed",
+  "intentional_bad_count": "failed",
+  "affected_nodes": [
+    "release",
+    "review",
+    "write"
+  ],
+  "rerun_plan": [
+    {
+      "node_id": "write",
+      "owner": "writer",
+      "checks": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references"
+      ]
+    },
+    {
+      "node_id": "review",
+      "owner": "agent-reviewer",
+      "checks": [
+        "regression-claim",
+        "evidence-audit"
+      ]
+    },
+    {
+      "node_id": "release",
+      "owner": "delivery-agent",
+      "checks": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references",
+        "regression-claim",
+        "evidence-audit"
+      ]
+    }
+  ],
+  "restored": "passed",
+  "disk_resume": "passed",
+  "resume_affected_nodes": [],
+  "summary": {
+    "schema": "wiki-report-summary-v1",
+    "runs": 4,
+    "statuses": {
+      "passed": 3,
+      "failed": 1
+    },
+    "series": 1,
+    "first_passes": 1,
+    "first_pass_rate": 1.0,
+    "pass_rate": 0.75,
+    "rerun_runs": 3,
+    "defect_occurrences": {
+      "count": 1,
+      "evidence-audit": 1
+    },
+    "repeat_defects": {},
+    "elapsed_seconds": 11.718114,
+    "token_cost": null,
+    "human_review_time": null,
+    "boundary": "Observed QA runs only; unknown costs are null, never zero; no scientific quality score."
+  },
+  "boundary": "Intentional engineering negative control; no scientific experiment or production quality gain claimed."
+}

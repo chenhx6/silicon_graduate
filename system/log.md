@@ -7576,3 +7576,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 快进本地 `main`，核对馆藏结项与文档 QA 发布基线。
 - 收录已核对原件的三份 PDM 来源页及两份白名单脚本，确认原件、缓存和回执按现有规则本地保存。
+
+
+## 2026-12-01 — 报告质量能力补齐
+
+- 完成六项能力并接入documents_QA、既有hook和报告发布门：交付覆盖、报告契约、内容/证据核验、恢复返工、PDF/页图回执、缺陷复盘。JSON/YAML同源视图采用规范排序，GFM与Pandoc锚点语义分别声明。
+- 84项相关回归通过，独立代码复核11项发现修复并复查关闭；实际PDF完成编译、文本/字体/页面检查、全页渲染与Agent查看，保留自审身份和实际证据边界。
+- 科学判断与视觉理解由Agent实际核验，程序通过不认证科学真理；记录机器实际检查范围，未知成本不填零。长期方法为 [[report-production-and-verifiable-qa]]，实际验收与Git回执位于 `outputs/plans/20261201-report-qa-capabilities/`。

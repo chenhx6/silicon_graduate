@@ -1,0 +1,288 @@
+{
+  "schema": "wiki-report-qa-adoption-v1",
+  "date": "2026-12-01",
+  "tests": {
+    "count": 84,
+    "skipped": 0,
+    "log_sha256": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78",
+    "command": "python3 -m unittest system.tests.test_documents_qa system.tests.test_report_qa system.tests.test_agent_ops system.tests.test_research_cycle -v"
+  },
+  "lint": {
+    "before": {
+      "error": 129,
+      "warning": 1070,
+      "info": 6123
+    },
+    "after": {
+      "error": 129,
+      "warning": 1070,
+      "info": 6123
+    },
+    "new_errors": []
+  },
+  "path_boundary": true,
+  "archive_failures": 0,
+  "report_gate": {
+    "ok": true,
+    "reports": [
+      {
+        "id": "report-qa-capabilities",
+        "issues": []
+      }
+    ]
+  },
+  "pdf_pilot": {
+    "status": "passed",
+    "checks": [
+      {
+        "id": "artifact.data",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "artifact.report",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "syntax.report",
+        "status": "passed",
+        "required": true,
+        "reason": "syntax checked",
+        "details": {
+          "diagnostics": []
+        }
+      },
+      {
+        "id": "artifact.view",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "syntax.view",
+        "status": "passed",
+        "required": true,
+        "reason": "syntax checked",
+        "details": {
+          "diagnostics": []
+        }
+      },
+      {
+        "id": "artifact.source",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "syntax.source",
+        "status": "passed",
+        "required": true,
+        "reason": "syntax checked",
+        "details": {
+          "diagnostics": []
+        }
+      },
+      {
+        "id": "artifact.pdf",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "artifact.log",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "artifact.build",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "artifact.visual",
+        "status": "passed",
+        "required": true,
+        "reason": "declared artifact exists and was hashed",
+        "details": {}
+      },
+      {
+        "id": "section.results",
+        "status": "passed",
+        "required": true,
+        "reason": "section present",
+        "details": {}
+      },
+      {
+        "id": "view",
+        "status": "passed",
+        "required": true,
+        "reason": "generated view must exactly match current contract",
+        "details": {}
+      },
+      {
+        "id": "headings",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "items",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "share-summary",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "share-table",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "refs",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "pdf",
+        "status": "passed",
+        "required": true,
+        "reason": "",
+        "details": {
+          "status": "passed",
+          "issues": [],
+          "pages": 1,
+          "words": 61,
+          "unembedded_fonts": 0,
+          "outside_page_words": 0,
+          "minimum_extracted_font_pt": 11.0,
+          "boundary": "Text/font geometry only; images, occlusion and scientific meaning need Agent visual audit."
+        }
+      },
+      {
+        "id": "build",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      },
+      {
+        "id": "visual",
+        "status": "passed",
+        "required": true,
+        "reason": "Agent audit identity and declared scope verified; truth remains Agent responsibility",
+        "details": {
+          "basis": "self-audit",
+          "reviewer": "codex-main"
+        }
+      },
+      {
+        "id": "mathml",
+        "status": "passed",
+        "required": true,
+        "reason": "declared assertion satisfied",
+        "details": {}
+      }
+    ],
+    "artifact_identities": {
+      "data": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/data.json",
+        "kind": "data",
+        "sha256": "c89a124499b274f7af7a8999074395b777381ada75e2f7f6cc85627dbb5ba8db"
+      },
+      "report": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/report.md",
+        "kind": "document",
+        "sha256": "023f1c726788eddeba2257f4ee3c1f4cda77e92fea08cb68525b934b4a433117"
+      },
+      "view": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/sop.md",
+        "kind": "generated",
+        "sha256": "417ccb2119bb8d26fbedd8bd88bf2235b11d8474bb3b0665d541f8e4a5952633"
+      },
+      "source": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/page.tex",
+        "kind": "source-text",
+        "sha256": "50a87cc2f3ef3c1bce77883de670a0a943fa8ce13c4f3039261289bafbf191ba"
+      },
+      "pdf": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/page.pdf",
+        "kind": "pdf",
+        "sha256": "e33569a600e0c3d14c5e92a423a7e8f39fe6a785490a30b8a3d0e0ed2b957e08"
+      },
+      "log": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/page.log",
+        "kind": "build-log",
+        "sha256": "48a1837398bdabcbe185fd98883fa39c47a1a01b253dce10d2715c68504c9d25"
+      },
+      "build": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/build.json",
+        "kind": "record",
+        "sha256": "67029b0404895df9d399665657deafb21e66f0243318da08972b972bddd1102e"
+      },
+      "visual": {
+        "path": "tmp/report-qa-pdf-pilot/b325acfb80dd440a94aa0cead9245357/visual.json",
+        "kind": "audit",
+        "sha256": "027c508821c954b891268012813130e09351156a533647a0e86d1e6add3009dd"
+      }
+    },
+    "tools": {
+      "pandoc": "pandoc 3.1.3",
+      "pdffonts": "pdffonts version 24.02.0",
+      "pdfinfo": "pdfinfo version 24.02.0",
+      "pdftohtml": "pdftohtml version 24.02.0",
+      "pdftoppm": "pdftoppm version 24.02.0",
+      "pdftotext": "pdftotext version 24.02.0"
+    },
+    "visual_basis": "Actual full page and detail crop inspected by main Agent; self-audit"
+  },
+  "file_sha256": {
+    "system/scripts/report_qa.py": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
+    "system/scripts/report_pdf_qa.py": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
+    "system/scripts/documents_qa.py": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
+    "system/scripts/documents_qa_hook.py": "6db2dde4f44ee50845cf78c02703f6bb50c50975e54d9221ae1920e3a53a0521",
+    "system/scripts/wiki_automation_preflight.py": "d1e71cd7392a043fddecb768ada2ed84244e6ef112eee2f1ec9bced98b663605",
+    "system/tests/test_report_qa.py": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
+    "system/tests/test_documents_qa.py": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+  },
+  "official_hook_docs": "Official pages returned HTTP 403; existing event names and response protocol retained; no hook configuration or global trust settings changed.",
+  "historical_document_diagnostics": {
+    "system/handoff.md": {
+      "baseline_diagnostics": 135,
+      "current_diagnostics": 135,
+      "new_diagnostics": 0
+    },
+    "system/log.md": {
+      "baseline_diagnostics": 8,
+      "current_diagnostics": 8,
+      "new_diagnostics": 0
+    }
+  },
+  "new_document_gate": {
+    "files": 11,
+    "issues": 0
+  }
+}

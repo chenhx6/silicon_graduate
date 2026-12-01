@@ -1,7 +1,16 @@
 ---
 graph-excluded: true
-updated: 2026-11-27
+updated: 2026-12-01
 ---
+
+## 2026-12-01 — 报告契约与可验证交付
+
+按用户“所有能力都补上”的授权，已补齐 documents_QA 的显式交付覆盖、JSON/YAML同源报告契约、章节/指标/计数/引用检查、版本绑定核验记录、依赖失效/定向返工、PDF/全页视觉回执和缺陷复盘。现有hook与报告注册表接通，所有active报告在提交后仍由发布门核对；修复终止不变成通过，审核历史不参与准入。
+
+84项相关回归通过，独立代码复核11项发现均修复并复查关闭。文本/PDF实际演练及最终门结果见 [验收](../outputs/plans/20261201-report-qa-capabilities/acceptance.md) 与 validation.json；portable契约示例位于该目录pilot，真实渲染工件和完整PDF回执本地保存。canonical方法为 [[report-production-and-verifiable-qa]]，协议见 `system/workflows/report-production.md`。未改用户原始材料或全局信任配置，未做科研能力增益实验。
+
+稳定指针：main + feat: enforce report contracts and verifiable document delivery。实际Git交付与最终hash只见本任务 delivery.local.json；此前馆藏交接继续有效。
+
 
 ## 2026-11-28 — 馆藏、文档 QA 与 Git 基线收口
 

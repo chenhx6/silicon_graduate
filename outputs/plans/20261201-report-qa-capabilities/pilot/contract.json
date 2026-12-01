@@ -1,0 +1,343 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "report-qa-capabilities",
+  "version": "1",
+  "title": "Report QA capability acceptance SOP",
+  "artifacts": [
+    {
+      "id": "data",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/run-data.json",
+      "kind": "data"
+    },
+    {
+      "id": "log",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/test-run.txt",
+      "kind": "evidence"
+    },
+    {
+      "id": "report",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/report.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "flow",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/flow.svg",
+      "kind": "figure"
+    },
+    {
+      "id": "audit",
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/evidence-audit.json",
+      "kind": "audit"
+    },
+    {
+      "id": "validator",
+      "path": "system/scripts/report_qa.py",
+      "kind": "code"
+    },
+    {
+      "id": "pdf-validator",
+      "path": "system/scripts/report_pdf_qa.py",
+      "kind": "code"
+    },
+    {
+      "id": "syntax-validator",
+      "path": "system/scripts/documents_qa.py",
+      "kind": "code"
+    },
+    {
+      "id": "report-tests",
+      "path": "system/tests/test_report_qa.py",
+      "kind": "code"
+    },
+    {
+      "id": "document-tests",
+      "path": "system/tests/test_documents_qa.py",
+      "kind": "code"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "pass-rate",
+      "definition": "passed regressions divided by executed regressions in this fixed run",
+      "numerator": "passed",
+      "denominator": "executed",
+      "grain": "one test case",
+      "time_window": "recorded run only",
+      "missing_rule": "explicit unknown label",
+      "unit": "%",
+      "decimals": 2,
+      "source": {
+        "artifact": "data",
+        "operation": "ratio",
+        "numerator_pointer": "/passed",
+        "denominator_pointer": "/executed",
+        "scale": 100
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "inputs",
+      "reader_question": "What was actually executed?",
+      "presentation": "run identity",
+      "acceptance": [
+        "artifact.data",
+        "artifact.log"
+      ],
+      "depends_on": [],
+      "owner": "evidence-preparer",
+      "inputs": [
+        "data",
+        "log",
+        "validator",
+        "pdf-validator",
+        "syntax-validator",
+        "report-tests",
+        "document-tests"
+      ],
+      "outputs": [],
+      "metric_ids": [],
+      "evidence_ids": [
+        "data",
+        "log"
+      ]
+    },
+    {
+      "id": "write",
+      "reader_question": "What is covered and limited?",
+      "presentation": "report and figure",
+      "acceptance": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references"
+      ],
+      "depends_on": [
+        "inputs"
+      ],
+      "owner": "writer",
+      "inputs": [
+        "data",
+        "log",
+        "validator",
+        "pdf-validator",
+        "syntax-validator",
+        "report-tests",
+        "document-tests"
+      ],
+      "outputs": [
+        "report",
+        "flow",
+        "view"
+      ],
+      "metric_ids": [
+        "pass-rate"
+      ],
+      "evidence_ids": [
+        "data",
+        "log"
+      ]
+    },
+    {
+      "id": "review",
+      "reader_question": "Does the wording match the recorded run?",
+      "presentation": "bound source audit",
+      "acceptance": [
+        "regression-claim",
+        "evidence-audit"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "owner": "agent-reviewer",
+      "inputs": [
+        "report",
+        "data",
+        "log",
+        "validator",
+        "pdf-validator",
+        "syntax-validator",
+        "report-tests",
+        "document-tests"
+      ],
+      "outputs": [
+        "audit"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "data",
+        "log"
+      ]
+    },
+    {
+      "id": "release",
+      "reader_question": "Are required checks complete for these bytes?",
+      "presentation": "QA receipt",
+      "acceptance": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references",
+        "regression-claim",
+        "evidence-audit"
+      ],
+      "depends_on": [
+        "review"
+      ],
+      "owner": "delivery-agent",
+      "inputs": [
+        "report",
+        "view",
+        "flow",
+        "audit",
+        "data",
+        "log",
+        "validator",
+        "pdf-validator",
+        "syntax-validator",
+        "report-tests",
+        "document-tests"
+      ],
+      "outputs": [],
+      "metric_ids": [],
+      "evidence_ids": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "validation",
+      "parent": null,
+      "title": "Validation",
+      "artifact": "report",
+      "heading": "Validation",
+      "node_ids": [
+        "write",
+        "review"
+      ]
+    },
+    {
+      "id": "coverage",
+      "parent": null,
+      "title": "Coverage",
+      "artifact": "report",
+      "heading": "Coverage",
+      "node_ids": [
+        "write",
+        "review"
+      ]
+    },
+    {
+      "id": "limits",
+      "parent": null,
+      "title": "Limits",
+      "artifact": "report",
+      "heading": "Limits",
+      "node_ids": [
+        "write",
+        "review"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "headings",
+      "type": "headings",
+      "artifact": "report",
+      "headings": [
+        "Validation",
+        "Coverage",
+        "Limits"
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count",
+      "artifact": "report",
+      "heading": "Coverage",
+      "declared": {
+        "prefix": "覆盖清单共",
+        "suffix": "项"
+      }
+    },
+    {
+      "id": "rate-summary",
+      "type": "metric",
+      "artifact": "report",
+      "metric_id": "pass-rate",
+      "selector": {
+        "prefix": "项，通过率",
+        "suffix": "%。"
+      }
+    },
+    {
+      "id": "rate-table",
+      "type": "metric",
+      "artifact": "report",
+      "metric_id": "pass-rate",
+      "selector": {
+        "prefix": "| 通过率 | ",
+        "suffix": "% |"
+      }
+    },
+    {
+      "id": "references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "flow",
+          "label": "Figure 1"
+        }
+      ]
+    },
+    {
+      "id": "regression-claim",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "这是本轮软件回归的实测结果。",
+      "kind": "task-inference",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "passed/executed/skipped fields",
+          "lineage": "local-unittest-run"
+        },
+        {
+          "artifact": "log",
+          "locator": "final summary: Ran 84 tests; OK",
+          "lineage": "local-unittest-run"
+        }
+      ],
+      "limitations": "only executed engineering tests",
+      "alternative": "untested defects may remain",
+      "audit_id": "evidence-audit"
+    },
+    {
+      "id": "evidence-audit",
+      "type": "audit",
+      "artifact": "audit",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "data",
+        "log",
+        "validator",
+        "pdf-validator",
+        "syntax-validator",
+        "report-tests",
+        "document-tests"
+      ],
+      "claim_ids": [
+        "regression-claim"
+      ]
+    }
+  ],
+  "view_artifact": "view"
+}

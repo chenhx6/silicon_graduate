@@ -268,3 +268,12 @@ Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就�
 `python3 system/scripts/wiki_research_cycle.py --root . knowledge/methods/evidence-driven-research-cycle.md` 检查 Markdown 中的 `research-cycle` JSON 或直接 JSON。输入限定本仓库 knowledge/outputs/system/tmp 内；拒绝符号链接越界。检查计划/执行、假设树、失败条件、声明的证据谱系、灵敏度以及开发/确认和评测器的一致性。不执行 action、不读 raw、不验证声明哈希对应的实际字节，也不替代科学审计。
 
 回归：`python3 -m unittest system.tests.test_research_cycle`。其中包含普通仓库与 linked worktree 的 Git 元数据预检；`wiki_automation_preflight.py` 用 Git 原生命令解析 admin/common 目录后完成写入探针。
+
+
+## 报告契约与交付核验
+
+`report_qa.py` 提供 check/view/verify/summary/render-pages/registry-check。参数见 `python3 system/scripts/report_qa.py --help`，协议见 `.agents/skills/documents-qa/references/report-contracts.md`。它以固定 ID 关联报告树、节点依赖、输入、图表、科学核验及验收动作，输出绑定实际字节的回执和定向返工清单；不执行任意契约命令。
+
+`report_pdf_qa.py` 使用现有 Poppler 工具读取 PDF 页数、字体、文字与页面边界。渲染页图保存在新建的 tmp 子目录，视觉核验由 Agent 实际完成并登记。最终 QA 与 PDF/页图身份绑定。
+
+`documents_qa.py --delivery PATH ...` 显式覆盖生成物和 `raw/writing/gpt/`、`raw/proposal/` 工作文稿；默认扫描范围继续保护原始材料。现有 hook 记录四态并跟踪已注册报告，发布预检核对所有 active 报告的完整回执。

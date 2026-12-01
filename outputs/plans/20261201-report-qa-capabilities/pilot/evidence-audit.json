@@ -1,0 +1,22 @@
+{
+  "schema": "wiki-report-audit-v1",
+  "reviewer": "codex-main",
+  "producer": "codex-main",
+  "basis": "self-audit",
+  "scope": "scientific",
+  "status": "passed",
+  "checked_claim_ids": [
+    "regression-claim"
+  ],
+  "evidence_boundary": "Engineering run summary checked against the actual raw unittest log and selected input files; not a nuclear-physics finding or independent scientific replication.",
+  "files": {
+    "report": "789b15b5840014e2256882bd3dd947df57e3aff87a925fb827d2c6fc2dce0709",
+    "data": "e20c993fb2b1ef53125374b93bd021c7793cf005bb68903865e316f3e5c610db",
+    "log": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78",
+    "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
+    "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
+    "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
+    "report-tests": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
+    "document-tests": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+  }
+}

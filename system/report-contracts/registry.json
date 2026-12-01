@@ -1,0 +1,11 @@
+{
+  "schema": "wiki-report-registry-v1",
+  "reports": [
+    {
+      "id": "report-qa-capabilities",
+      "contract": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
+      "receipt": "outputs/plans/20261201-report-qa-capabilities/pilot/qa.json",
+      "active": true
+    }
+  ]
+}

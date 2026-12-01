@@ -18,6 +18,7 @@ import tempfile
 import uuid
 from pathlib import Path
 
+from report_qa import registry_gate
 from wiki_boundary_check import scan_boundary
 from wiki_archive_gate import all_manifests, changed_archive_scope, manifest_kind, run_check as check_archives
 
@@ -114,6 +115,10 @@ def main() -> int:
         result["archive_gate"] = archive
         if not archive["ok"]:
             raise ValueError(f"research archive gate failed: {archive['failure_count']} issue(s)")
+        report_gate = registry_gate(root)
+        result["report_gate"] = report_gate
+        if not report_gate["ok"]:
+            raise ValueError("registered report delivery gate failed; run report_qa check and inspect its receipt")
         default = config_default(root / ".codex" / "config.toml")
         result["config_default"] = default
         if args.expected_profile and default != args.expected_profile:

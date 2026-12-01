@@ -354,6 +354,17 @@ git push origin HEAD:main
 
 Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。
 
+整份报告使用 [报告生产流程](system/workflows/report-production.md)：先声明章节、节点、口径、证据和产物，再登记到 `system/report-contracts/registry.json`。生成物与授权的工作写作文件可以显式检查：
+
+```bash
+python3 system/scripts/documents_qa.py --delivery outputs/reports/TOPIC/report.md
+python3 system/scripts/report_qa.py view PATH/contract.json --output outputs/reports/TOPIC/sop.md
+python3 system/scripts/report_qa.py check PATH/contract.json --receipt outputs/reports/TOPIC/qa.json
+python3 system/scripts/report_qa.py verify outputs/reports/TOPIC/qa.json
+```
+
+完整实例与字段说明见 [报告契约](.agents/skills/documents-qa/references/report-contracts.md)。重跑时用 `--previous` 获取定向返工清单；hook 的两轮修复预算耗尽仍保留原失败状态。最终 PDF 另做实际构建、全页渲染与 Agent 逐页核验，记录实际检查范围。
+
 在仓库根目录运行：
 
 ```bash

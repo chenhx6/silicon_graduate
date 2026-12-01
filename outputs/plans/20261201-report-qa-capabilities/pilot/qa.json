@@ -1,0 +1,308 @@
+{
+  "schema": "wiki-report-receipt-v1",
+  "run_id": "099f7ea96e9e4cbdad180dff5a3b69fb",
+  "created_at": "2026-12-01T15:09:46.589230+00:00",
+  "manifest": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
+  "contract_id": "report-qa-capabilities",
+  "contract_sha256": "899d585e8df02e7fd3d4ec507d80e56f651d2cb0028d847659b7b9e28982a77a",
+  "evaluator_sha256": "5142b97d29ed3e6907f7a7b719f32f1044e6ea1850f32bedb9b4b51052414150",
+  "status": "passed",
+  "release_allowed": true,
+  "checks": [
+    {
+      "id": "artifact.data",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.log",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.report",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "syntax.report",
+      "status": "passed",
+      "required": true,
+      "reason": "syntax checked",
+      "details": {
+        "diagnostics": []
+      }
+    },
+    {
+      "id": "artifact.view",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "syntax.view",
+      "status": "passed",
+      "required": true,
+      "reason": "syntax checked",
+      "details": {
+        "diagnostics": []
+      }
+    },
+    {
+      "id": "artifact.flow",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.audit",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.validator",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.pdf-validator",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.syntax-validator",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.report-tests",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.document-tests",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "section.validation",
+      "status": "passed",
+      "required": true,
+      "reason": "section present",
+      "details": {}
+    },
+    {
+      "id": "section.coverage",
+      "status": "passed",
+      "required": true,
+      "reason": "section present",
+      "details": {}
+    },
+    {
+      "id": "section.limits",
+      "status": "passed",
+      "required": true,
+      "reason": "section present",
+      "details": {}
+    },
+    {
+      "id": "view",
+      "status": "passed",
+      "required": true,
+      "reason": "generated view must exactly match current contract",
+      "details": {}
+    },
+    {
+      "id": "headings",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "count",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "rate-summary",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "rate-table",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "references",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "regression-claim",
+      "status": "passed",
+      "required": true,
+      "reason": "declared assertion satisfied",
+      "details": {}
+    },
+    {
+      "id": "evidence-audit",
+      "status": "passed",
+      "required": true,
+      "reason": "Agent audit identity and declared scope verified; truth remains Agent responsibility",
+      "details": {
+        "basis": "self-audit",
+        "reviewer": "codex-main"
+      }
+    }
+  ],
+  "artifacts": {
+    "data": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/run-data.json",
+      "kind": "data",
+      "sha256": "e20c993fb2b1ef53125374b93bd021c7793cf005bb68903865e316f3e5c610db"
+    },
+    "log": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/test-run.txt",
+      "kind": "evidence",
+      "sha256": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78"
+    },
+    "report": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/report.md",
+      "kind": "document",
+      "sha256": "789b15b5840014e2256882bd3dd947df57e3aff87a925fb827d2c6fc2dce0709"
+    },
+    "view": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/sop.md",
+      "kind": "generated",
+      "sha256": "957eab6224d701316a9ca62c61c3bf1a91d1df9ce634be57c8b707f607e4ac09"
+    },
+    "flow": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/flow.svg",
+      "kind": "figure",
+      "sha256": "61c00a4766f4291cb182683cfd14935d504c5c695ed113d09bc73ea65f71ea1b"
+    },
+    "audit": {
+      "path": "outputs/plans/20261201-report-qa-capabilities/pilot/evidence-audit.json",
+      "kind": "audit",
+      "sha256": "5e084b312d401ace3e3f8606f5e00bbb2060f4f6e1ad02a5d93584c9b39bf0e5"
+    },
+    "validator": {
+      "path": "system/scripts/report_qa.py",
+      "kind": "code",
+      "sha256": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb"
+    },
+    "pdf-validator": {
+      "path": "system/scripts/report_pdf_qa.py",
+      "kind": "code",
+      "sha256": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0"
+    },
+    "syntax-validator": {
+      "path": "system/scripts/documents_qa.py",
+      "kind": "code",
+      "sha256": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7"
+    },
+    "report-tests": {
+      "path": "system/tests/test_report_qa.py",
+      "kind": "code",
+      "sha256": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761"
+    },
+    "document-tests": {
+      "path": "system/tests/test_documents_qa.py",
+      "kind": "code",
+      "sha256": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+    }
+  },
+  "issues": [],
+  "affected_nodes": [],
+  "attachments": {},
+  "boundary": "Declared checks and audit provenance, not scientific truth certification.",
+  "contract_version": "1",
+  "tools": {},
+  "input_artifacts": {
+    "data": "e20c993fb2b1ef53125374b93bd021c7793cf005bb68903865e316f3e5c610db",
+    "log": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78",
+    "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
+    "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
+    "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
+    "report-tests": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
+    "document-tests": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+  },
+  "changed_artifacts": [],
+  "criteria_changed": false,
+  "observed_attachments": {},
+  "changed_attachments": [],
+  "rerun_plan": [],
+  "nodes": {
+    "inputs": {
+      "owner": "evidence-preparer",
+      "affected": false,
+      "acceptance": {
+        "artifact.data": "passed",
+        "artifact.log": "passed"
+      }
+    },
+    "write": {
+      "owner": "writer",
+      "affected": false,
+      "acceptance": {
+        "headings": "passed",
+        "count": "passed",
+        "rate-summary": "passed",
+        "rate-table": "passed",
+        "references": "passed"
+      }
+    },
+    "review": {
+      "owner": "agent-reviewer",
+      "affected": false,
+      "acceptance": {
+        "regression-claim": "passed",
+        "evidence-audit": "passed"
+      }
+    },
+    "release": {
+      "owner": "delivery-agent",
+      "affected": false,
+      "acceptance": {
+        "headings": "passed",
+        "count": "passed",
+        "rate-summary": "passed",
+        "rate-table": "passed",
+        "references": "passed",
+        "regression-claim": "passed",
+        "evidence-audit": "passed"
+      }
+    }
+  },
+  "elapsed_seconds": 3.827711
+}

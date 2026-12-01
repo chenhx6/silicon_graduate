@@ -2,7 +2,7 @@
 
 ## 增量入口
 
-`documents_qa.py` 是只读检查器。增量检查处理 staged、unstaged 和未忽略的新文档。全库检查读取 Git 维护的根目录文档、`.agents/skills/`、`knowledge/`、`system/` 和 `outputs/` 中的 Markdown 与 LaTeX，跳过 `raw/`、缓存、临时目录与标记为生成物的文件。
+`documents_qa.py` 是只读检查器。增量检查处理 staged、unstaged 和未忽略的新文档。全库检查读取 Git 维护的根目录文档、`.agents/skills/`、`knowledge/`、`system/` 和 `outputs/` 中的 Markdown 与 LaTeX，默认跳过 `raw/`、缓存、临时目录与标记为生成物的文件。显式 `--delivery PATH ...` 检查生成文件及授权的 `raw/writing/gpt/`、`raw/proposal/` 工作源文件；报告契约按精确清单核对实际交付产物。
 
 | 规则 | 检查范围 |
 | --- | --- |
@@ -13,7 +13,7 @@
 | `TABLE_HEADER`、`TABLE_ROW` | 直接核对源码列数，可发现解析器已丢弃的内容。核对单元格内容归属。 |
 | `MATH_RENDER` | `--render` 调用 Pandoc，用 GFM 的源位置定位无法转成 MathML 的公式。用户宏和实现差异需按目标渲染器核对。 |
 
-`UserPromptSubmit` 保存本轮 Git HEAD 和原有脏文档的内容指纹。`Stop` 检查本轮实际变动的文档，也覆盖本轮已经提交的文档。遇到诊断会给 Codex 返回行号并要求修复，最多继续两轮；超限时在 `tmp/documents-qa/hooks/` 给出完整清单。Hook 只做快速结构检查。新会话需按 Codex 的项目信任流程确认项目 hook。手动运行同一检查器不依赖 hook 信任。测试入口为 `python3 -m unittest system.tests.test_documents_qa -v`。
+`UserPromptSubmit` 保存本轮 Git HEAD 和原有脏文档的内容指纹。`Stop` 检查本轮实际变动的文档，也覆盖本轮已经提交的文档。遇到诊断会给 Codex 返回行号并要求修复，最多继续两轮；超限时在 `tmp/documents-qa/hooks/` 给出完整清单。Hook 只做快速结构检查，并跟踪已注册报告的输入/产物身份；成功、失败、未检查和工具异常有独立回执。两轮结束后保留原状态，不因允许结束本轮而放行报告。完整报告和 PDF 使用 [报告契约验收](report-contracts.md)，发布 preflight 核对本批相关注册报告的完整回执。新会话需按 Codex 的项目信任流程确认项目 hook。手动运行同一检查器不依赖 hook 信任。测试入口为 `python3 -m unittest system.tests.test_documents_qa -v`。
 
 ## 社区工具与适用边界
 

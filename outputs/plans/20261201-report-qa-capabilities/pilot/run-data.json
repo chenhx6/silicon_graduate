@@ -1,0 +1,7 @@
+{
+  "executed": 84,
+  "passed": 84,
+  "skipped": 0,
+  "scope": "document QA, report QA, agent tools and research-cycle regression",
+  "command": "python3 -m unittest system.tests.test_documents_qa system.tests.test_report_qa system.tests.test_agent_ops system.tests.test_research_cycle -v"
+}

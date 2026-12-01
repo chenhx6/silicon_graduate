@@ -1828,6 +1828,8 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Methods
 
+- [[report-production-and-verifiable-qa]]：报告契约、数值与证据核验、最终产物回执、依赖失效和定向返工。
+
 - [[icc-mixing-probability-domain]] - ICC实际参数的物理域/Jacobian、sharedCov、convolutionrecipe与pure端点尾部；mean相合不认证interval。
 
 - [[configuration-occupation-audit]] - 组态valence/unpaired列的Z/N和条件number-parity审计；完整输入与active标签/旁观者分开。

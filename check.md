@@ -364,3 +364,13 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 显式探索按 `.agents/skills/wiki-research/SKILL.md` 接入现有 L3/L4；治理变化同步用户指南。检查竞争解释、来源谱系、最接近工作与查新边界、反驳条件/灵敏度、空结果价值、失败分支复活条件及恢复点。固定评测和基线；参与选择的材料不再称未见确认，同源恢复不称独立验证。审核历史不参与准入。
 
 使用可选记录时执行 `python3 system/scripts/wiki_research_cycle.py --root . <path>`，记录通过只说明结构自洽。相关回归执行 `python3 -m unittest system.tests.test_research_cycle system.tests.test_agent_ops`。linked worktree 的 `.git` 可为文件，自动化预检须核对 Git 解析出的 admin/common 目录；不把它误判成缺权限。全库 lint 应与任务前基线比较，本轮不得引入 error，既有问题如实保留。
+
+
+## 报告级交付与回执
+
+- 整份报告按 `system/workflows/report-production.md` 声明结构、节点规格、口径、产物与验收，登记当前报告；普通文档修订不额外制造报告。
+- 生成视图从单一契约生成并检查一致性，生成物及显式授权写作源文件进入验收范围，原始材料保持只读。
+- 报告中的指标、计数、章节、图表引用和主张与对应输入对账；Agent 核验直接来源、误差、竞争解释和适用条件。
+- 最终 PDF 有实际编译、日志、字体/页数检查、全页渲染和逐页 Agent 核验；科学与视觉记录绑定真实文件身份，自审不伪称独立评审。
+- 完整 `report_qa.py check/verify` 回执绑定契约、评测器和最终产物；failed/not_checked/tool_error 不因 hook 结束而升级为 passed。发布 preflight 核对所有 active 注册报告，提交后再检查回执身份。
+- 输入改变按依赖闭包返工并重验；历史回执保留，未知成本不填零。相关回归为 `python3 -m unittest system.tests.test_documents_qa system.tests.test_report_qa`。

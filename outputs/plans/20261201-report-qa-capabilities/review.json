@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-report-code-review-v1",
+  "reviewer": "native-subagent:01a231fc-22ad-7792-9281-7c87472c122a",
+  "basis": "Independent agent context; no conversation fork; not independent scientific evidence",
+  "findings": [
+    {
+      "id": "foreign-receipt",
+      "correction": "Registry receipt bound to its declared contract",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "post-commit-gate",
+      "correction": "All active reports checked after commit",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "selection-dependencies",
+      "correction": "Receipt and page evidence changes included in hook/publication selection",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "attachment-coverage",
+      "correction": "Exact audited page inventory required",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "resolved-path-boundary",
+      "correction": "Output and protected-path policies checked after symlink resolution",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "working-source-discovery",
+      "correction": "Delivery discovery includes authorized writing paths",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "mandatory-pdf",
+      "correction": "Visual gate needs a successful mandatory PDF check",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "selector-cardinality",
+      "correction": "Metric/cardinality assertions require positive matches",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "implicit-dependencies",
+      "correction": "Evidence, metric and check dependencies participate in invalidation",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "hook-tool-version",
+      "correction": "Tool identity changes select reports in hook",
+      "status": "resolved-and-rechecked"
+    },
+    {
+      "id": "optional-audit",
+      "correction": "Malformed unused optional visual audit does not become mandatory failure",
+      "status": "resolved-and-rechecked"
+    }
+  ],
+  "open_findings": [],
+  "execution_scope": "Original nine concrete repros closed; second pair re-run and closed. Reviewer ran 41/42 before YAML ordering correction, then the YAML/view checks 3/3. Main suite provides final integrated coverage.",
+  "scratch_evidence": [
+    "tmp/bounded-review-k9swoztu",
+    "tmp/bounded-frozen-review-q7jrrgkd",
+    "tmp/bounded-two-gap-closure-0n1t_m7t"
+  ]
+}
