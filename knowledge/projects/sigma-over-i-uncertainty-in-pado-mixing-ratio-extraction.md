@@ -30,7 +30,9 @@ High-risk scope boundary: keep Draper/Cejnar `sigma`, project/user `sigma/I`, La
 
 Why is it unsafe or model-dependent to preset a single `sigma/I` value when extracting in-beam gamma-ray mixing ratios from angular-distribution and polarization observables?
 
-2026-12-01 的开放问题是，一个带误差的 $(R_{\mathrm{ADO}},P)$ 点，在未指定 $\sigma/I$ 时能区分哪些有符号的 $\delta$ 分支？应分别判断同一观测有多个精确原像、不同预测落在同一实验误差范围，以及映射密度在某支出现较高峰值。已有两种几何的 P–ADO 确定性注入和带符号雅可比图可供核对。正则分支上的局部面积因子不能单独决定共享同一观测区域的各支权重。见 [[pdm-two-geometry-recovery-20261125-source]]、[[pdm-signed-jacobian-maps-20261126-source]]。
+2026-12-01 确立的 P–ADO 研究目标是从一个实测 $(P,R_{\mathrm{ADO}})$ 点及其误差得到有符号的 $\delta$ 估计及不确定度。沿用磁子态离散高斯布居，宽度 $\sigma/I$ 未知。检验时同时核对注入参数对在观测空间的残差及其二维相容范围。原像是否唯一、分支权重和峰位偏移均作为估计值的诊断。见 [[yamazaki-1967-aligned-angular-coefficients]]、[[pdm-two-geometry-recovery-20261125-source]]、[[pdm-signed-jacobian-maps-20261126-source]]。
+
+在 125°/90° 的冻结 P–ADO 注入 `O02`，真值为 $\delta=-5$、$\sigma/I=0.30$。在真值宽度截面，仅按观测吻合度取角峰，取正切得到 $-5.005$，同一截面乘绝对雅可比后得到 $-0.547$。在宽度域积分后，两种角峰的正切分别为 $-1.080$ 和 $-0.608$。这是既有 `results.json` 的 `old_injections/O02/diagnostics` 四项对照，在该案例中小幅值峰来自中心以外的观测权重及其映射。实验误差情景优先采用同一实测谱线的成对绝对误差并保留不对称性；$^{74}$Br 的 347.5 和 1155.6 keV 两线有相同的 $P=-0.11$，偏振误差分别为 0.03 和 0.36。参见 [[pdm-two-geometry-recovery-20261125-source]]、[[guo-2024-chiral-wobbler-74br]] 补充材料 Table I 以及 [[lv-2022-evidence-against-wobbling-135pr]] 主文 Table 1。
 
 ## Synthesis Readiness
 
