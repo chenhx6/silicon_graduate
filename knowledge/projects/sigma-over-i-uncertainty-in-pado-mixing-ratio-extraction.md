@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-07-13
+updated: 2026-12-01
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -29,6 +29,8 @@ High-risk scope boundary: keep Draper/Cejnar `sigma`, project/user `sigma/I`, La
 ## Research Question
 
 Why is it unsafe or model-dependent to preset a single `sigma/I` value when extracting in-beam gamma-ray mixing ratios from angular-distribution and polarization observables?
+
+2026-12-01 的开放问题是，一个带误差的 $(R_{\mathrm{ADO}},P)$ 点，在未指定 $\sigma/I$ 时能区分哪些有符号的 $\delta$ 分支？应分别判断同一观测有多个精确原像、不同预测落在同一实验误差范围，以及映射密度在某支出现较高峰值。已有两种几何的 P–ADO 确定性注入和带符号雅可比图可供核对。正则分支上的局部面积因子不能单独决定共享同一观测区域的各支权重。见 [[pdm-two-geometry-recovery-20261125-source]]、[[pdm-signed-jacobian-maps-20261126-source]]。
 
 ## Synthesis Readiness
 
