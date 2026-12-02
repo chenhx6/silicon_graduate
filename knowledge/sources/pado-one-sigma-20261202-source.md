@@ -28,7 +28,7 @@ tags: [pado, mixing-ratio, spin-alignment, confidence-set, research-method]
 
 ## Scope and Reading Depth
 
-一条跃迁只用 $P$、$R_{\rm ADO}$ 及当前对称边缘误差。以共同的轴对称高斯取向宽度为自由参数。精确投影的覆盖保证有前向响应正确、协方差已知且联合误差正态的条件。
+一条跃迁只用 $P$、$R_{\mathrm{ADO}}$ 及当前对称边缘误差。以共同的轴对称高斯取向宽度为自由参数。精确投影的覆盖保证有前向响应正确、协方差已知且联合误差正态的条件。
 
 ## Extracted Pages
 
