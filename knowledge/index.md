@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-one-sigma-20261202-source]] — P–ADO 的一维剖面、定向投影覆盖、窄支反例和中文方法稿。
 - [[pado-single-point-20261202-source]] — P–ADO 单点混合比、双几何注入、三核实测复算与特殊角组。
 - [[aoki-1979-linear-polarization-coefficients]] — 线偏振混合系数制表与多角取向消元先例。
 - [[pdm-signed-jacobian-maps-20261126-source]] — 两组注入与135Pr 747.3 keV的带符号二维Jacobian、零线及边界差分核验。

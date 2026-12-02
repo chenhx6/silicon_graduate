@@ -54,6 +54,67 @@ $$
 
 若单线轴对称且偏振分母与强度比分母同组，取 $\cos^2\theta_a=5/7$、$\cos^2\theta_b=1/7$，强度差和偏振项均消去四阶。得到 $P F_2(\delta)-3(R-1)G_2(\delta)=0$。在规定相位和非零二阶信号下，$5\to4$ 由于纯 $E2$ 二阶系数为零，有限混合比可代数解出。高幅值或弱偏振可能仍给无界对比集合。真实角接受度要用普通和缔合勒让德函数的加权矩重算。[[aoki-1979-linear-polarization-coefficients]] 和 [[aoki-1982-ta177-ge-polarimetry]] 给出相关的多角反演先例。本次未在所核原文中确认相同两角组合，优先权保留。
 
+## 一维误差、保守定向投影与审稿反例
+
+[[pado-one-sigma-20261202-source]] 区分三个量。$\hat\delta$ 由联合高斯残差的全局最小值给出，保留同一中心的并列根。$\Delta Q=1$ 是正则线性模型的一维一倍标准差，在有限弱取向时可欠覆盖。定向投影用白化取向响应切线将接受椭圆放长，在已知联合正态协方差且响应正确时，完整投影的覆盖不低于 68.27%。它的线性极限实际覆盖为约 75.10%，旧 68.27% 圆盘投影约为 87.03%。场景内区间长度的改进不能当作等实际覆盖下的比较。
+
+给定 $^{135}$Pr 747.3 keV 的公开中心、声明有效角组和对称误差，中心估计 $-0.5304$，$\Delta Q=1$ 数值集合 $[-1.104,-0.324]$，定向估计端点约 $[-1.285,-0.304]$。绝对残差构造的定向外包络整体在负支，且在 $\delta=-1.05,-0.95$ 均有独立回代见证。因此该工作模型能确定负号，两种主导多极性仍相容。26°/90° 注入 $\delta=-5,s=3$ 时，两路独立的重复计算复得常用剖面的明显欠覆盖，其中 32,768 次的连续曲线判定纳入 18,523 次。
+
+审稿的反例说明统一加密网格不能保证找全定向集合，原数值输出适合作近似端点。正分母清除结合 Bernstein 外向舍入可为关键判断给出保守外包络，保留未决窄支与纯 $E2$ 的单独状态。真实门谱、协方差、角组有效接受度和辐射响应的校准仍直接决定实验外推。以 $^{80}$Se 812.8 keV 为例，采用原刊边缘误差时，任意两项相关系数也不能使无门单线均值与观测在 95% 圆盘下相容。
+
+```research-cycle
+{
+  "schema": "wiki-research-cycle-v1",
+  "question": "未知取向宽度时，一个 P–ADO 点能否给有符号混合比和一维一倍标准差？",
+  "hypotheses": [
+    {
+      "id": "PA68-A",
+      "claim": "一维剖面阈值在正则区给出实验常用的误差，在弱取向区可能失准。",
+      "alternative": "欠覆盖来自固定真比值时的网格误差。",
+      "prediction": "用独立网格和连续上下界仍能在有限大宽度观测到欠覆盖。",
+      "falsifier": "提高数值精度后，纳入比例恢复到标称误差水平。",
+      "minimum_check": "两条随机流重放 26 度分子几何的有限大宽度场景。",
+      "null_value": "区分统计失准与原数值搜索遗漏。",
+      "novelty": {"status": "search-incomplete", "limits": "结论是指定 P–ADO 响应的反例，剖面似然有既有统计框架。"}
+    },
+    {
+      "id": "PA68-B",
+      "claim": "由候选取向切向定向的接受域有至少 68.27% 的投影覆盖。",
+      "alternative": "完整投影成立，有限网格可能遗漏可接受分支。",
+      "prediction": "解析概率不依赖未知宽度，保守外包络保留已知窄支。",
+      "falsifier": "切向依赖本次观测或所交付外包络排除直接可行见证。",
+      "minimum_check": "重新积分阈值并用独立审稿者构造的可行窄支回归。",
+      "null_value": "无论形状是否更窄，所得覆盖解释仍可用于比较。",
+      "novelty": {"status": "search-incomplete", "limits": "接受域反演有先例，当前结果针对单点取向切向。"}
+    }
+  ],
+  "cycles": [
+    {
+      "id": "PA68-Coverage",
+      "hypothesis_id": "PA68-A",
+      "selection_reason": "直接比较常规一倍标准差读法与弱取向失准。",
+      "action": {"state": "executed", "description": "独立重复模拟并用连续曲线距离界判定纳入。", "artifact": "raw/writing/pado/20261201-research/one-sigma/audits/numerics/v2.json"},
+      "evidence": [{"source_id": "pado-one-sigma-20261202-source", "locator": "PA68-2", "lineage": "共用响应，独立程序和噪声种子", "kind": "model-result"}],
+      "outcome": "supports",
+      "verification": {"basis": "independent-reference", "scope": "有限弱取向的单个已声明模型场景"},
+      "belief_revision": "有限 s=3 的纳入比例约 56.5%，超过蒙特卡罗误差可以解释的差距。",
+      "next_action": "仅在新的真实角组或误差证据取得后外推到阵列数据。"
+    },
+    {
+      "id": "PA68-Projection",
+      "hypothesis_id": "PA68-B",
+      "selection_reason": "防止端点扫描的稳定性掩盖漏支。",
+      "action": {"state": "executed", "description": "独立积分校验覆盖，再用保守外包络回放审稿反例。", "artifact": "raw/writing/pado/20261201-research/one-sigma/data/directional_enclosures.json"},
+      "evidence": [{"source_id": "pado-one-sigma-20261202-source", "locator": "PA68-1，PA68-3，PA68-4", "lineage": "候选参数枢轴量及保守区间计算", "kind": "model-result"}],
+      "outcome": "supports",
+      "verification": {"basis": "independent-reference", "scope": "真实高斯概率、反例见证和所存二进制响应的包络"},
+      "belief_revision": "数值端点是预览，符号排除可由范围更宽的外包络支持。",
+      "next_action": "从同门的独立固定多极对照和计数核验真实实验的适用性。"
+    }
+  ]
+}
+```
+
 ## Synthesis Readiness
 
 - Status: ready for bounded writing-support synthesis.

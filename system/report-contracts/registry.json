@@ -12,6 +12,18 @@
       "contract": "outputs/plans/20261202-pado-single-point/contract.json",
       "receipt": "outputs/plans/20261202-pado-single-point/qa.local.json",
       "active": false
+    },
+    {
+      "id": "pado-one-sigma-report",
+      "contract": "outputs/plans/20261202-pado-one-sigma/research-report/contract.json",
+      "receipt": "outputs/plans/20261202-pado-one-sigma/research-report/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-one-sigma-paper",
+      "contract": "outputs/plans/20261202-pado-one-sigma/manuscript/contract.json",
+      "receipt": "outputs/plans/20261202-pado-one-sigma/manuscript/qa.local.json",
+      "active": false
     }
   ]
 }

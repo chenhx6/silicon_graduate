@@ -1,0 +1,682 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-one-sigma-report",
+  "version": "1.0.0",
+  "title": "P–ADO 单点混合比研究报告",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261201-research/one-sigma/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "references",
+      "path": "raw/writing/pado/20261201-research/one-sigma/references.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "numbers",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/quantities.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "rows",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/experimental-rows.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/one-sigma/analysis/one_sigma.py",
+      "kind": "code"
+    },
+    {
+      "id": "render-code",
+      "path": "raw/writing/pado/20261201-research/one-sigma/analysis/render.py",
+      "kind": "code"
+    },
+    {
+      "id": "certificate-code",
+      "path": "raw/writing/pado/20261201-research/one-sigma/analysis/directional_enclosure.py",
+      "kind": "code"
+    },
+    {
+      "id": "data",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/deterministic.json",
+      "kind": "data"
+    },
+    {
+      "id": "repeats",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/coverage.json",
+      "kind": "data"
+    },
+    {
+      "id": "metrics",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/metrics.json",
+      "kind": "data"
+    },
+    {
+      "id": "calibration",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/calibration.json",
+      "kind": "data"
+    },
+    {
+      "id": "enclosures",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/directional_enclosures.json",
+      "kind": "data"
+    },
+    {
+      "id": "witnesses",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/headline_enclosures.json",
+      "kind": "data"
+    },
+    {
+      "id": "geometry-response",
+      "path": "raw/writing/pado/20261201-research/one-sigma/data/response_sensitivity.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "exact-roots",
+      "path": "raw/writing/pado/20261201-research/data/exact_roots.json",
+      "kind": "data"
+    },
+    {
+      "id": "geometry",
+      "path": "raw/writing/pado/20261201-research/data/geometry.json",
+      "kind": "data"
+    },
+    {
+      "id": "response-code",
+      "path": "raw/writing/pado/20261201-research/data/response-code.zip",
+      "kind": "source"
+    },
+    {
+      "id": "coverage-audit",
+      "path": "raw/writing/pado/20261201-research/one-sigma/audits/numerics/v2.json",
+      "kind": "audit"
+    },
+    {
+      "id": "preprint-statistics",
+      "path": "raw/papers/gpt/query/20261202-pado-one-sigma/feldman-cousins-arxiv.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "reviews",
+      "path": "raw/writing/pado/20261201-research/one-sigma/audits/peer-review/synthesis.md",
+      "kind": "evidence"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261202-pado-one-sigma/research-report/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261201-research/one-sigma/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "raw/writing/pado/20261201-research/one-sigma/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261202-pado-one-sigma/research-report/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261202-pado-one-sigma/research-report/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261202-pado-one-sigma/research-report/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261202-pado-one-sigma/research-report/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "figure-1",
+      "path": "raw/writing/pado/20261201-research/one-sigma/figures/response-branches.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "figure-2",
+      "path": "raw/writing/pado/20261201-research/one-sigma/figures/acceptance-shapes.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "figure-3",
+      "path": "raw/writing/pado/20261201-research/one-sigma/figures/repeated-inclusions.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "figure-4",
+      "path": "raw/writing/pado/20261201-research/one-sigma/figures/pr-747-profile.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "figure-5",
+      "path": "raw/writing/pado/20261201-research/one-sigma/figures/mixed-experiments.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "visual-style",
+      "path": "raw/writing/pado/20261201-research/one-sigma/layout.tex",
+      "kind": "source-text"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "research",
+      "reader_question": "一个观测点能支持哪些分支？",
+      "presentation": "真值、重复覆盖、公开谱线和证书",
+      "acceptance": [
+        "artifact.data",
+        "artifact.repeats",
+        "artifact.enclosures"
+      ],
+      "depends_on": [],
+      "owner": "P–ADO 研究总控",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "inputs": [
+        "code",
+        "certificate-code",
+        "experiment",
+        "geometry",
+        "response-code"
+      ],
+      "outputs": [
+        "data",
+        "repeats",
+        "metrics",
+        "calibration",
+        "enclosures",
+        "witnesses",
+        "geometry-response"
+      ]
+    },
+    {
+      "id": "write",
+      "reader_question": "误差与相位怎样呈现？",
+      "presentation": "文稿、图表和范围",
+      "acceptance": [
+        "body-headings",
+        "figures",
+        "numeric-injections",
+        "numeric-pr-center",
+        "numeric-pdm-hit"
+      ],
+      "depends_on": [
+        "research"
+      ],
+      "owner": "P–ADO 研究总控",
+      "metric_ids": [
+        "injections",
+        "pr-center",
+        "pdm-hit"
+      ],
+      "evidence_ids": [],
+      "inputs": [
+        "data",
+        "metrics",
+        "render-code",
+        "exact-roots"
+      ],
+      "outputs": [
+        "tex",
+        "references",
+        "numbers",
+        "rows",
+        "readback",
+        "figure-1",
+        "figure-2",
+        "figure-3",
+        "figure-4",
+        "figure-5"
+      ]
+    },
+    {
+      "id": "build",
+      "reader_question": "最终排版的图表和正文是否能使用？",
+      "presentation": "PDF、页图、回执",
+      "acceptance": [
+        "bound-build",
+        "pages",
+        "page-audit"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "owner": "P–ADO 研究总控",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "inputs": [
+        "tex",
+        "references",
+        "rows",
+        "figure-1",
+        "figure-2",
+        "figure-3",
+        "figure-4",
+        "figure-5"
+      ],
+      "outputs": [
+        "build",
+        "visual",
+        "pdf",
+        "log"
+      ]
+    },
+    {
+      "id": "audit",
+      "reader_question": "现在的主张由哪一项证据支持？",
+      "presentation": "真实实验边界与独立复核",
+      "acceptance": [
+        "science-audit",
+        "coverage-theorem",
+        "weak-alignment-counterexample",
+        "experiment-boundary",
+        "fourth-rank"
+      ],
+      "depends_on": [
+        "build"
+      ],
+      "owner": "P–ADO 研究总控",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "inputs": [
+        "tex",
+        "pdf",
+        "data",
+        "repeats",
+        "coverage-audit",
+        "reviews"
+      ],
+      "outputs": [
+        "science"
+      ]
+    }
+  ],
+  "view_artifact": "view",
+  "metrics": [
+    {
+      "id": "injections",
+      "definition": "Ninjections",
+      "numerator": "按数据文件读取",
+      "denominator": "1",
+      "grain": "每个固定方法及输入",
+      "time_window": "本次续研",
+      "missing_rule": "有缺值即失败",
+      "unit": "1",
+      "decimals": 0,
+      "source": {
+        "artifact": "metrics",
+        "pointer": "/deterministic/injections"
+      }
+    },
+    {
+      "id": "pr-center",
+      "definition": "PrFit",
+      "numerator": "按数据文件读取",
+      "denominator": "1",
+      "grain": "每个固定方法及输入",
+      "time_window": "本次续研",
+      "missing_rule": "有缺值即失败",
+      "unit": "1",
+      "decimals": 3,
+      "source": {
+        "artifact": "metrics",
+        "pointer": "/selected_cases/L22_747p3/best_fits/0/delta"
+      }
+    },
+    {
+      "id": "pdm-hit",
+      "definition": "NPdmGood",
+      "numerator": "按数据文件读取",
+      "denominator": "1",
+      "grain": "每个固定方法及输入",
+      "time_window": "本次续研",
+      "missing_rule": "有缺值即失败",
+      "unit": "1",
+      "decimals": 0,
+      "source": {
+        "artifact": "metrics",
+        "pointer": "/deterministic/truth_included/pdm"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "numeric-injections",
+      "type": "metric",
+      "artifact": "readback",
+      "metric_id": "injections",
+      "selector": {
+        "prefix": "`Ninjections` = ",
+        "suffix": " [1]"
+      }
+    },
+    {
+      "id": "numeric-pr-center",
+      "type": "metric",
+      "artifact": "readback",
+      "metric_id": "pr-center",
+      "selector": {
+        "prefix": "`PrFit` = ",
+        "suffix": " [1]"
+      }
+    },
+    {
+      "id": "numeric-pdm-hit",
+      "type": "metric",
+      "artifact": "readback",
+      "metric_id": "pdm-hit",
+      "selector": {
+        "prefix": "`NPdmGood` = ",
+        "suffix": " [1]"
+      }
+    },
+    {
+      "id": "coverage-theorem",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "c_2=1.3291704204",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "calibration",
+          "locator": "directional_cut 与独立标准正态积分",
+          "lineage": "当前数学推导"
+        },
+        {
+          "artifact": "preprint-statistics",
+          "locator": "§II.B",
+          "lineage": "接受域反演的既有统计框架"
+        }
+      ],
+      "limitations": "声称在声明的响应、几何、误差或模拟下成立",
+      "alternative": "失配、未知联合误差、不同角组和未决数值单元均需另查",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "weak-alignment-counterexample",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "18\\,523",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "coverage-audit",
+          "locator": "连续曲线上下界与第二个随机种子",
+          "lineage": "独立数值实现"
+        },
+        {
+          "artifact": "repeats",
+          "locator": "N02_P10_s3",
+          "lineage": "原模拟"
+        }
+      ],
+      "limitations": "声称在声明的响应、几何、误差或模拟下成立",
+      "alternative": "失配、未知联合误差、不同角组和未决数值单元均需另查",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "experiment-boundary",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "30.67",
+      "kind": "task-inference",
+      "sources": [
+        {
+          "artifact": "experiment",
+          "locator": "B26_812p8 原刊边缘误差与线身份",
+          "lineage": "Biswas 主文与补件"
+        },
+        {
+          "artifact": "witnesses",
+          "locator": "Pr 的同支拟合和反向见证",
+          "lineage": "当前响应模型"
+        },
+        {
+          "artifact": "enclosures",
+          "locator": "外包络和接缝",
+          "lineage": "当前响应模型"
+        }
+      ],
+      "limitations": "声称在声明的响应、几何、误差或模拟下成立",
+      "alternative": "失配、未知联合误差、不同角组和未决数值单元均需另查",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "fourth-rank",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "2\\sqrt{10}",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "geometry",
+          "locator": "special_angles_degrees 与 contrast_examples",
+          "lineage": "冻结的辐射响应和独立角动量计算"
+        }
+      ],
+      "limitations": "声称在声明的响应、几何、误差或模拟下成立",
+      "alternative": "失配、未知联合误差、不同角组和未决数值单元均需另查",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "body-headings",
+      "type": "headings",
+      "artifact": "readback",
+      "headings": [
+        "怎样从结果表读出混合比",
+        "由辐射模型找出全部中心解",
+        "给一维参数构造不确定度",
+        "真值测试与重复观测",
+        "三核实测点能提供什么判断",
+        "角组可以消掉取向，但精度仍由观测决定",
+        "完整实验清单与可复算边界",
+        "数值复核和使用条件"
+      ]
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "claim_ids": [
+        "coverage-theorem",
+        "weak-alignment-counterexample",
+        "experiment-boundary",
+        "fourth-rank"
+      ],
+      "targets": [
+        "calibration",
+        "coverage-audit",
+        "data",
+        "enclosures",
+        "experiment",
+        "geometry",
+        "pdf",
+        "preprint-statistics",
+        "repeats",
+        "reviews",
+        "tex",
+        "witnesses"
+      ]
+    },
+    {
+      "id": "bound-build",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "pdf",
+        "log",
+        "references",
+        "numbers",
+        "rows",
+        "visual-style",
+        "figure-1",
+        "figure-2",
+        "figure-3",
+        "figure-4",
+        "figure-5"
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 9
+    },
+    {
+      "id": "page-audit",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "pdf"
+      ],
+      "pages": 9
+    },
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "readback",
+      "figures": [
+        {
+          "artifact": "figure-1",
+          "label": "图 1"
+        },
+        {
+          "artifact": "figure-2",
+          "label": "图 2"
+        },
+        {
+          "artifact": "figure-3",
+          "label": "图 3"
+        },
+        {
+          "artifact": "figure-4",
+          "label": "图 4"
+        },
+        {
+          "artifact": "figure-5",
+          "label": "图 5"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "parent": null,
+      "title": "怎样从结果表读出混合比",
+      "artifact": "readback",
+      "heading": "怎样从结果表读出混合比",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-2",
+      "parent": null,
+      "title": "由辐射模型找出全部中心解",
+      "artifact": "readback",
+      "heading": "由辐射模型找出全部中心解",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-3",
+      "parent": null,
+      "title": "给一维参数构造不确定度",
+      "artifact": "readback",
+      "heading": "给一维参数构造不确定度",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-4",
+      "parent": null,
+      "title": "真值测试与重复观测",
+      "artifact": "readback",
+      "heading": "真值测试与重复观测",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-5",
+      "parent": null,
+      "title": "三核实测点能提供什么判断",
+      "artifact": "readback",
+      "heading": "三核实测点能提供什么判断",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-6",
+      "parent": null,
+      "title": "角组可以消掉取向，但精度仍由观测决定",
+      "artifact": "readback",
+      "heading": "角组可以消掉取向，但精度仍由观测决定",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-7",
+      "parent": null,
+      "title": "完整实验清单与可复算边界",
+      "artifact": "readback",
+      "heading": "完整实验清单与可复算边界",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    },
+    {
+      "id": "section-8",
+      "parent": null,
+      "title": "数值复核和使用条件",
+      "artifact": "readback",
+      "heading": "数值复核和使用条件",
+      "node_ids": [
+        "research",
+        "write",
+        "audit"
+      ]
+    }
+  ]
+}

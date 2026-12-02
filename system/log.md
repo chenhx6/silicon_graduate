@@ -7587,3 +7587,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-02 — P–ADO 单点有符号混合比
 
 - 完成未知高斯取向宽度的单点反演、全套注入与三核实测复算、PDM 同输入比较、特殊角组消元与纯多极边界检验。长期记录见 [[pado-single-point-20261202-source]]，本地成品与审查入口见对应 handoff。
+
+## 2026-12-02 — P–ADO 一维误差和期刊稿
+
+- 完成混合比剖面、定向覆盖和弱取向独立复算。按照三份盲态模拟审稿补入窄支包络、已刊谱线条件边界和单点估计工具。两份 XeLaTeX 交付经独立合同验收，复算附件在干净目录复跑。可复用结果见 [[pado-one-sigma-20261202-source]]。
