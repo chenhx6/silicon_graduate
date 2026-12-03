@@ -12,7 +12,7 @@ updated: 2026-11-19
 
 ## 自动检查入口
 
-文档编辑按 [documents_QA](.agents/skills/documents-qa/SKILL.md) 检查本轮路径。Stop Hook 按本轮新增语法诊断触发修复。指定路径的显式检查报告全文件诊断。交付 PDF 前另做实际编译和版面验收。
+文档编辑按 [documents_QA](.agents/skills/documents-qa/SKILL.md) 检查本轮路径。Stop Hook 按本轮新增语法诊断触发修复。工具异常时从当轮回执核对失败阶段，并显式检查交付文件。交付 PDF 前另做实际编译和版面验收。
 
 归档编辑 hook 核验指定或 Git 发现的归档相关变动。发布预检同时复核全库已登记的必归档来源、归档清单与生效的报告回执。
 

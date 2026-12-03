@@ -8,15 +8,17 @@
   "checked_claim_ids": [
     "regression-claim"
   ],
-  "evidence_boundary": "Engineering self-audit of the four-suite unittest log and the bound inputs. Its 87 executed tests, 87 passes, and zero skips agree with the report data.",
+  "evidence_boundary": "Engineering self-audit of the five-suite unittest log and bound inputs. The log records 93 passes and zero skips, including worker deadlines, invalid worker output, and protection of complete report receipts.",
   "files": {
-    "report": "1860c43e9ff934adc0cb097d7473ecae32f3f38241b123b7bf7cef7af102ee96",
-    "data": "243f412e651d6aa067af9b99bba70c79df688067e3130957e6951d9a5dbff156",
-    "log": "8105d0e56dace2f17092643adc76ecfe6339089e563b4685a4553d90b995c6b7",
+    "report": "35921d91185b9d5da1ad226fc27d2a6e83e7d42c5135defa8dad326846682a26",
+    "data": "c209713e5991e75ea632051df0a2919d4bbdf0436c0749b635f0f1c8fac14402",
+    "log": "4a3512466e96ed43549cee9f7d2f5c6d3ae9f995b3e57434dbc849ef174bf9e3",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
     "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
-    "report-tests": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
-    "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5"
+    "report-tests": "6bdce7827543055f951d8c3951e0ca7dac978df5824385d4ad8df30a47d2a2d2",
+    "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5",
+    "document-hook": "90129ae8017aa79b72fb94a57794742d18e75ac768b1e848251a91c7b0e74873",
+    "hook-tests": "9d72648e70cf97eb95b7766c30ce83f1e500ad209b2f607ff7b652a28ac39c62"
   }
 }

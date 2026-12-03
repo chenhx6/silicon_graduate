@@ -1,7 +1,7 @@
 {
-  "executed": 87,
-  "passed": 87,
+  "executed": 93,
+  "passed": 93,
   "skipped": 0,
-  "scope": "document QA, report QA, agent tools and research-cycle regression",
-  "command": "python3 -B -m unittest system.tests.test_documents_qa system.tests.test_report_qa system.tests.test_agent_ops system.tests.test_research_cycle -v"
+  "scope": "document QA and hook execution, report QA, agent tools and research-cycle regression",
+  "command": "python3 -B -m unittest system.tests.test_documents_qa system.tests.test_report_qa system.tests.test_agent_ops system.tests.test_research_cycle system.tests.test_documents_qa_hook_paths -v"
 }

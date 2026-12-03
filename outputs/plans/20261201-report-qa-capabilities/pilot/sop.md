@@ -24,7 +24,7 @@ Contract: report-qa-capabilities / 1
 | acceptance | artifact.data, artifact.log |
 | depends_on |  |
 | owner | evidence-preparer |
-| inputs | data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests |
+| inputs | data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests, document-hook, hook-tests |
 | outputs |  |
 
 ### Node write
@@ -38,7 +38,7 @@ Contract: report-qa-capabilities / 1
 | acceptance | headings, count, rate-summary, rate-table, references |
 | depends_on | inputs |
 | owner | writer |
-| inputs | data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests |
+| inputs | data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests, document-hook, hook-tests |
 | outputs | report, flow, view |
 
 ### Node review
@@ -52,7 +52,7 @@ Contract: report-qa-capabilities / 1
 | acceptance | regression-claim, evidence-audit |
 | depends_on | write |
 | owner | agent-reviewer |
-| inputs | report, data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests |
+| inputs | report, data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests, document-hook, hook-tests |
 | outputs | audit |
 
 ### Node release
@@ -66,7 +66,7 @@ Contract: report-qa-capabilities / 1
 | acceptance | headings, count, rate-summary, rate-table, references, regression-claim, evidence-audit |
 | depends_on | review |
 | owner | delivery-agent |
-| inputs | report, view, flow, audit, data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests |
+| inputs | report, view, flow, audit, data, log, validator, pdf-validator, syntax-validator, report-tests, document-tests, document-hook, hook-tests |
 | outputs |  |
 
 ## Metric definitions
@@ -191,7 +191,7 @@ Contract: report-qa-capabilities / 1
     {
       "artifact": "log",
       "lineage": "local-unittest-run",
-      "locator": "final summary: Ran 87 tests; OK"
+      "locator": "final summary: Ran 93 tests; OK"
     }
   ],
   "type": "claim"
@@ -216,7 +216,9 @@ Contract: report-qa-capabilities / 1
     "pdf-validator",
     "syntax-validator",
     "report-tests",
-    "document-tests"
+    "document-tests",
+    "document-hook",
+    "hook-tests"
   ],
   "type": "audit"
 }

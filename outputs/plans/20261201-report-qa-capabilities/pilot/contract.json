@@ -58,6 +58,16 @@
       "id": "document-tests",
       "path": "system/tests/test_documents_qa.py",
       "kind": "code"
+    },
+    {
+      "id": "document-hook",
+      "path": "system/scripts/documents_qa_hook.py",
+      "kind": "code"
+    },
+    {
+      "id": "hook-tests",
+      "path": "system/tests/test_documents_qa_hook_paths.py",
+      "kind": "code"
     }
   ],
   "metrics": [
@@ -98,7 +108,9 @@
         "pdf-validator",
         "syntax-validator",
         "report-tests",
-        "document-tests"
+        "document-tests",
+        "document-hook",
+        "hook-tests"
       ],
       "outputs": [],
       "metric_ids": [],
@@ -129,7 +141,9 @@
         "pdf-validator",
         "syntax-validator",
         "report-tests",
-        "document-tests"
+        "document-tests",
+        "document-hook",
+        "hook-tests"
       ],
       "outputs": [
         "report",
@@ -164,7 +178,9 @@
         "pdf-validator",
         "syntax-validator",
         "report-tests",
-        "document-tests"
+        "document-tests",
+        "document-hook",
+        "hook-tests"
       ],
       "outputs": [
         "audit"
@@ -203,7 +219,9 @@
         "pdf-validator",
         "syntax-validator",
         "report-tests",
-        "document-tests"
+        "document-tests",
+        "document-hook",
+        "hook-tests"
       ],
       "outputs": [],
       "metric_ids": [],
@@ -311,7 +329,7 @@
         },
         {
           "artifact": "log",
-          "locator": "final summary: Ran 87 tests; OK",
+          "locator": "final summary: Ran 93 tests; OK",
           "lineage": "local-unittest-run"
         }
       ],
@@ -332,7 +350,9 @@
         "pdf-validator",
         "syntax-validator",
         "report-tests",
-        "document-tests"
+        "document-tests",
+        "document-hook",
+        "hook-tests"
       ],
       "claim_ids": [
         "regression-claim"

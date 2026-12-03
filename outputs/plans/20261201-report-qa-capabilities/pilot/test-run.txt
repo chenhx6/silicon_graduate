@@ -17,6 +17,7 @@ test_table_header (system.tests.test_documents_qa.TextQA.test_table_header) ... 
 test_table_math_code_and_alias_pipes (system.tests.test_documents_qa.TextQA.test_table_math_code_and_alias_pipes) ... ok
 test_tex_comments_verbatim_and_environment (system.tests.test_documents_qa.TextQA.test_tex_comments_verbatim_and_environment) ... ok
 test_authoring_source_discovery_and_receipt_change (system.tests.test_report_qa.HookDeliveryQA.test_authoring_source_discovery_and_receipt_change) ... ok
+test_passing_quick_report_still_requires_complete_receipt (system.tests.test_report_qa.HookDeliveryQA.test_passing_quick_report_still_requires_complete_receipt) ... ok
 test_registered_data_only_change_is_observed_by_hook (system.tests.test_report_qa.HookDeliveryQA.test_registered_data_only_change_is_observed_by_hook) ... ok
 test_tool_version_change_selects_registered_report_in_hook (system.tests.test_report_qa.HookDeliveryQA.test_tool_version_change_selects_registered_report_in_hook) ... ok
 test_actual_pdf_fonts_geometry_and_wrong_page_count (system.tests.test_report_qa.PDFDeliveryQA.test_actual_pdf_fonts_geometry_and_wrong_page_count) ... ok
@@ -85,8 +86,13 @@ test_review_history_does_not_gate (system.tests.test_research_cycle.RecordTests.
 test_tree_unknown_parent_and_cycle (system.tests.test_research_cycle.RecordTests.test_tree_unknown_parent_and_cycle) ... ok
 test_unverified_execution_cannot_promote (system.tests.test_research_cycle.RecordTests.test_unverified_execution_cannot_promote) ... ok
 test_valid_plan_and_execution (system.tests.test_research_cycle.RecordTests.test_valid_plan_and_execution) ... ok
+test_both_events_prune_other_files_before_document_reads (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_prune_other_files_before_document_reads) ... ok
+test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure) ... ok
+test_project_deadlines_reserve_time_to_report_worker_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_project_deadlines_reserve_time_to_report_worker_failure) ... ok
+test_supervised_hook_checks_new_document_and_records_phases (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_supervised_hook_checks_new_document_and_records_phases) ... ok
+test_worker_exit_and_invalid_output_record_tool_errors (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_worker_exit_and_invalid_output_record_tool_errors) ... ok
 
 ----------------------------------------------------------------------
-Ran 87 tests in 20.377s
+Ran 93 tests in 9.993s
 
 OK

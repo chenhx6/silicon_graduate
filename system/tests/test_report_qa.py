@@ -383,7 +383,9 @@ class HookDeliveryQA(ReportFixture):
         self.put('system/data.json', {'selected': 2, 'total': 5})
         response=hook.handle(self.root,dict(payload,hook_event_name='Stop'))
         self.assertIn('Delivery remains',response['systemMessage'])
-        report=qa.load(self.root/'outputs/qa.json');self.assertFalse(report['release_allowed'])
+        self.assertFalse((self.root/'outputs/qa.json').exists())
+        turn=qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
+        report=qa.load(self.root/turn['reports'][0]['receipt']);self.assertFalse(report['release_allowed'])
         self.assertEqual(report['affected_nodes'],['input','write'])
 
 
@@ -407,6 +409,7 @@ class HookDeliveryQA(ReportFixture):
         self.put(qa.REGISTRY,{'schema':'wiki-report-registry-v1','reports':[{'id':'demo','contract':'system/report.json','receipt':'outputs/qa.json'}]})
         with patch.object(qa,'tool_versions',return_value={'pandoc':'old'}),patch.object(syntax,'check_render',return_value=[]):
             qa.save_receipt(self.root,'outputs/qa.json',self.check())
+        full_receipt = (self.root/'outputs/qa.json').read_bytes()
         for args in [('init','-q'),('add','--','system','outputs'),('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')]:
             subprocess.run(['git','-C',str(self.root),*args],check=True,capture_output=True)
         payload={'session_id':'tool-fixture','turn_id':'turn','hook_event_name':'UserPromptSubmit'}
@@ -414,8 +417,30 @@ class HookDeliveryQA(ReportFixture):
         self.put('outputs/reports/unrelated.md','valid document')
         with patch.object(qa,'tool_versions',return_value={'pandoc':'new'}):
             response=hook.handle(self.root,dict(payload,hook_event_name='Stop'))
+            self.assertFalse(qa.registry_gate(self.root)['ok'])
         self.assertIn('Delivery remains',response['systemMessage'])
-        self.assertEqual(qa.load(self.root/'outputs/qa.json')['status'],'not_checked')
+        self.assertEqual((self.root/'outputs/qa.json').read_bytes(), full_receipt)
+        turn=qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
+        self.assertEqual(qa.load(self.root/turn['reports'][0]['receipt'])['status'],'not_checked')
+
+    def test_passing_quick_report_still_requires_complete_receipt(self):
+        import subprocess
+        self.put(qa.REGISTRY, {'schema': 'wiki-report-registry-v1', 'reports': [
+            {'id': 'demo', 'contract': 'system/report.json', 'receipt': 'outputs/qa.json'}]})
+        for args in [('init','-q'),('add','--','system','outputs'),('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')]:
+            subprocess.run(['git','-C',str(self.root),*args],check=True,capture_output=True)
+        payload = {'session_id': 'report-fixture', 'turn_id': 'passing-quick', 'hook_event_name': 'UserPromptSubmit'}
+        hook.handle(self.root, payload)
+        self.put('system/data.json', {'selected': 1, 'total': 5, 'metadata': 'changed'})
+        response = hook.handle(self.root, dict(payload, hook_event_name='Stop'))
+        self.assertIn('Run the complete report QA', response['systemMessage'])
+        turn = qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
+        self.assertEqual(turn['reports'][0]['quick_status'], 'passed')
+        self.assertEqual(turn['status'], 'not_checked')
+        self.assertFalse(turn['delivery_allowed'])
+        self.assertFalse(qa.load(self.root/turn['reports'][0]['receipt'])['release_allowed'])
+        self.assertFalse((self.root/'outputs/qa.json').exists())
+        self.assertFalse(qa.registry_gate(self.root)['ok'])
 
 @unittest.skipUnless(shutil.which('pdflatex') and shutil.which('pdfinfo') and shutil.which('pdftoppm'), 'PDF toolchain unavailable')
 class PDFDeliveryQA(ReportFixture):

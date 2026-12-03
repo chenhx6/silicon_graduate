@@ -15,7 +15,9 @@
 
 `UserPromptSubmit` 保存本轮 Git HEAD，并记录已有未提交文档的内容与诊断指纹。`Stop` 对本轮实际变动的文档比较起点和当前诊断，也覆盖本轮已经提交的文档。历史诊断写入回执的 `inherited_issues`，新增诊断才触发至多两轮修复。`*-issues.json` 保留阻塞时的诊断，`*-qa.json` 记录当前结果。显式文档检查仍报告指定文件的全部语法问题。
 
-Hook 跟踪已注册报告的输入和产物身份。成功、失败、未检查和工具异常分别记录。停止自动修复后，注册报告仍按[报告契约验收](report-contracts.md)和发布 preflight 核对完整回执。新会话按 Codex 的项目信任流程确认项目 hook。手动运行同一检查器可独立验证，测试入口为 `python3 -m unittest system.tests.test_documents_qa -v`。
+两个事件各有 35 秒工作预算。耗尽预算时，hook 结束工作进程，在 Codex 的 45 秒命令限时内返回工具异常和中断阶段，并尝试保存带 `execution` 计时的回执。启动失败的回执可供结束事件引用。
+
+Hook 跟踪已注册报告的输入和产物身份。快速检查写入本轮临时回执。完整报告按[报告契约验收](report-contracts.md)生成发布回执，发布预检核对该回执与实际文件。新会话按 Codex 的项目信任流程确认项目 hook。测试入口为 `python3 -m unittest system.tests.test_documents_qa system.tests.test_documents_qa_hook_paths -v`。
 
 ## 社区工具与适用边界
 

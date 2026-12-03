@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-03
 ---
 
+## 2026-12-03 — 文档 hook 的工作限时与诊断回执
+
+在 Codex 的 45 秒命令限时内给两个 hook 事件设置 35 秒工作预算。并行枚举已跟踪和未跟踪文档，记录各阶段用时。用实际配置回放，正常起点和结束分别用时 11.89 秒和 11.80 秒，注入 Git 长延迟后两个事件均在 35.7 秒内返回 `HOOK_DEADLINE`，回执定位到 `git_enumeration`。快检写入本轮临时目录，正式报告继续按实际文件核对完整回执。试点 93 项回归与归档入口 22 项回归均通过。[试点回执](../outputs/plans/20261201-report-qa-capabilities/pilot/qa.json)。
+
 ## 2026-12-03 — 李智焕课程迁移的内转换与分支强度
 
 从 ¹³³Cs 低能级联复算光子分支、总跃迁分支、布居闭合与寿命强度。归档 DDEP 评价说明、DAE 电子谱和四个 BrIcc 响应，保留 K、L 壳物理域冲突及 M 壳原表差异。见 [[li-zhihuan-icc-branching-20261203]] 与[回执](../outputs/plans/20261203-li-course-icc.md)。后续接有实测计时谱的能级寿命提取。

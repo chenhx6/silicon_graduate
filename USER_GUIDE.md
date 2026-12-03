@@ -352,7 +352,7 @@ git push origin HEAD:main
 
 ## 8. 自动 lint
 
-Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。Stop Hook 按本轮新增语法诊断触发修复。发生过阻塞时，从钩子消息中的 `*-qa.json` 核对当前结果。
+Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。Stop Hook 按本轮新增语法诊断触发修复。从钩子消息中的 `*-qa.json` 核对当前结果和工具异常的发生阶段。报告快检结果保存在本轮临时目录。
 
 归档编辑 hook 核验本轮指定或 Git 发现的相关变动。推送前的发布预检还会复核所有必归档来源和生效的归档清单。
 

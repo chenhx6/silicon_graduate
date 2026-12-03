@@ -1,9 +1,11 @@
-"""Regression for document-only Git discovery in both QA hook events."""
+"""Git discovery and subprocess timeout regressions for both QA hook events."""
 
+import json
 from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import monotonic
 import unittest
 from unittest.mock import patch
 
@@ -37,6 +39,81 @@ class HookDocumentPaths(unittest.TestCase):
     def event(self, name):
         payload = {'hook_event_name': name, 'session_id': 'fixture', 'turn_id': 'discovery'}
         return hook.handle(self.root, payload)
+
+    def supervised_payload(self, event, turn):
+        return {'hook_event_name': event, 'session_id': 'fixture', 'turn_id': turn}
+
+    def read_receipt(self, payload):
+        path = hook.turn_cache(self.root) / f'{hook.turn_key(payload)}-qa.json'
+        return json.loads(path.read_text(encoding='utf-8'))
+
+    def replace_worker(self, code, children):
+        launch = subprocess.Popen
+
+        def substitute(command, **kwargs):
+            if command[-2] == '--worker':
+                process = launch([sys.executable, '-c', code], **kwargs)
+                children.append(process)
+                return process
+            return launch(command, **kwargs)
+
+        return patch.object(hook.subprocess, 'Popen', side_effect=substitute)
+
+    def test_supervised_hook_checks_new_document_and_records_phases(self):
+        start = self.supervised_payload('UserPromptSubmit', 'regular')
+        self.assertEqual(hook.run_hook(self.root, start), {})
+        self.write('knowledge/新文档.md', '$$\n')
+        stop = self.supervised_payload('Stop', 'regular')
+        response = hook.run_hook(self.root, stop)
+        self.assertEqual(response['decision'], 'block')
+        receipt = self.read_receipt(stop)
+        self.assertEqual(receipt['status'], 'failed')
+        self.assertIn('git_enumeration', receipt['execution']['completed_stages_seconds'])
+        self.assertIn('document_comparison', receipt['execution']['completed_stages_seconds'])
+
+    def test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure(self):
+        progress = hook.TRACE_PREFIX.decode() + json.dumps({'stage': 'git_enumeration'})
+        code = f'import sys, time\nprint({progress!r}, file=sys.stderr, flush=True)\ntime.sleep(60)\n'
+        for event in ('UserPromptSubmit', 'Stop'):
+            with self.subTest(event=event):
+                payload = self.supervised_payload(event, event)
+                if event == 'Stop':
+                    self.assertEqual(hook.handle(self.root, dict(payload, hook_event_name='UserPromptSubmit')), {})
+                children = []
+                started = monotonic()
+                with self.replace_worker(code, children):
+                    response = hook.run_hook(self.root, payload, timeout=1)
+                self.assertLess(monotonic() - started, 7)
+                self.assertIsNotNone(children[0].poll())
+                self.assertIn('HOOK_DEADLINE at git_enumeration', response['systemMessage'])
+                receipt = self.read_receipt(payload)
+                self.assertEqual(receipt['event'], event)
+                self.assertFalse(receipt['delivery_allowed'])
+                self.assertEqual(receipt['execution']['budget_seconds'], 1)
+                if event == 'UserPromptSubmit':
+                    stop = self.supervised_payload('Stop', event)
+                    self.assertIn('UserPromptSubmit tool_error', hook.handle(self.root, stop)['systemMessage'])
+                    self.assertEqual(self.read_receipt(stop), receipt)
+
+    def test_worker_exit_and_invalid_output_record_tool_errors(self):
+        for code, issue in (('raise SystemExit(7)', 'WORKER_EXIT'), ("print('no JSON')", 'WORKER_PROTOCOL')):
+            with self.subTest(issue=issue):
+                payload = self.supervised_payload('Stop', issue)
+                with self.replace_worker(code, []):
+                    response = hook.run_hook(self.root, payload)
+                self.assertIn(issue, response['systemMessage'])
+                receipt = self.read_receipt(payload)
+                self.assertEqual(receipt['issues'][0]['code'], issue)
+                self.assertFalse(receipt['delivery_allowed'])
+
+    def test_project_deadlines_reserve_time_to_report_worker_failure(self):
+        project = Path(__file__).resolve().parents[2]
+        config = json.loads((project / '.codex/hooks.json').read_text(encoding='utf-8'))
+        for event in hook.HOOK_EVENTS:
+            with self.subTest(event=event):
+                for group in config['hooks'][event]:
+                    for command in group['hooks']:
+                        self.assertGreater(command['timeout'], hook.WORK_TIMEOUT_SECONDS + hook.RECEIPT_TIMEOUT_SECONDS + 4)
 
     def test_both_events_prune_other_files_before_document_reads(self):
         self.write('notes.md', 'Edited note.\n')

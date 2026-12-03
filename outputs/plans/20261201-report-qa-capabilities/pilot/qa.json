@@ -1,10 +1,10 @@
 {
   "schema": "wiki-report-receipt-v1",
-  "run_id": "dea2b4293b7b46af98ebd45df824f13b",
-  "created_at": "2026-12-03T09:55:01.922257+00:00",
+  "run_id": "d0be6122c05f4ffcbb72bce558d25893",
+  "created_at": "2026-12-03T12:44:44.332316+00:00",
   "manifest": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
   "contract_id": "report-qa-capabilities",
-  "contract_sha256": "eaa34d45bf9417bbfb9aa79de455f65e96c39eb5df3066cfed2b8e3b6aaa4977",
+  "contract_sha256": "caa58a34bb5caa357c8d6a82068244e971a27e1cf40fd50a214cb9b6df2b6077",
   "evaluator_sha256": "5142b97d29ed3e6907f7a7b719f32f1044e6ea1850f32bedb9b4b51052414150",
   "status": "passed",
   "release_allowed": true,
@@ -105,6 +105,20 @@
       "details": {}
     },
     {
+      "id": "artifact.document-hook",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
+      "id": "artifact.hook-tests",
+      "status": "passed",
+      "required": true,
+      "reason": "declared artifact exists and was hashed",
+      "details": {}
+    },
+    {
       "id": "section.validation",
       "status": "passed",
       "required": true,
@@ -189,22 +203,22 @@
     "data": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/run-data.json",
       "kind": "data",
-      "sha256": "243f412e651d6aa067af9b99bba70c79df688067e3130957e6951d9a5dbff156"
+      "sha256": "c209713e5991e75ea632051df0a2919d4bbdf0436c0749b635f0f1c8fac14402"
     },
     "log": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/test-run.txt",
       "kind": "evidence",
-      "sha256": "8105d0e56dace2f17092643adc76ecfe6339089e563b4685a4553d90b995c6b7"
+      "sha256": "4a3512466e96ed43549cee9f7d2f5c6d3ae9f995b3e57434dbc849ef174bf9e3"
     },
     "report": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/report.md",
       "kind": "document",
-      "sha256": "1860c43e9ff934adc0cb097d7473ecae32f3f38241b123b7bf7cef7af102ee96"
+      "sha256": "35921d91185b9d5da1ad226fc27d2a6e83e7d42c5135defa8dad326846682a26"
     },
     "view": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/sop.md",
       "kind": "generated",
-      "sha256": "1e734fe6c6c8d3a20db3e392263684de2e08cfe61bb706af30badb3e0785424d"
+      "sha256": "32dfb47445c06cadb15caf56bdccc2fdecdbb922bc08beb1980b3da59bf0a258"
     },
     "flow": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/flow.svg",
@@ -214,7 +228,7 @@
     "audit": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/evidence-audit.json",
       "kind": "audit",
-      "sha256": "a46ebdda7010cbb1c0eb0eb504debace08b776bde7ffab6486e7cc800ea8504f"
+      "sha256": "b7ab3df09f5b214d43c1d8667564fad75a51adf23885edd1f8251f47c59a6abd"
     },
     "validator": {
       "path": "system/scripts/report_qa.py",
@@ -234,12 +248,22 @@
     "report-tests": {
       "path": "system/tests/test_report_qa.py",
       "kind": "code",
-      "sha256": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761"
+      "sha256": "6bdce7827543055f951d8c3951e0ca7dac978df5824385d4ad8df30a47d2a2d2"
     },
     "document-tests": {
       "path": "system/tests/test_documents_qa.py",
       "kind": "code",
       "sha256": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5"
+    },
+    "document-hook": {
+      "path": "system/scripts/documents_qa_hook.py",
+      "kind": "code",
+      "sha256": "90129ae8017aa79b72fb94a57794742d18e75ac768b1e848251a91c7b0e74873"
+    },
+    "hook-tests": {
+      "path": "system/tests/test_documents_qa_hook_paths.py",
+      "kind": "code",
+      "sha256": "9d72648e70cf97eb95b7766c30ce83f1e500ad209b2f607ff7b652a28ac39c62"
     }
   },
   "issues": [],
@@ -254,19 +278,24 @@
   "contract_version": "1",
   "tools": {},
   "input_artifacts": {
-    "data": "243f412e651d6aa067af9b99bba70c79df688067e3130957e6951d9a5dbff156",
-    "log": "8105d0e56dace2f17092643adc76ecfe6339089e563b4685a4553d90b995c6b7",
+    "data": "c209713e5991e75ea632051df0a2919d4bbdf0436c0749b635f0f1c8fac14402",
+    "log": "4a3512466e96ed43549cee9f7d2f5c6d3ae9f995b3e57434dbc849ef174bf9e3",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
     "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
-    "report-tests": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
-    "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5"
+    "report-tests": "6bdce7827543055f951d8c3951e0ca7dac978df5824385d4ad8df30a47d2a2d2",
+    "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5",
+    "document-hook": "90129ae8017aa79b72fb94a57794742d18e75ac768b1e848251a91c7b0e74873",
+    "hook-tests": "9d72648e70cf97eb95b7766c30ce83f1e500ad209b2f607ff7b652a28ac39c62"
   },
   "changed_artifacts": [
     "audit",
     "data",
+    "document-hook",
+    "hook-tests",
     "log",
     "report",
+    "report-tests",
     "view"
   ],
   "criteria_changed": true,
@@ -356,5 +385,5 @@
       }
     }
   },
-  "elapsed_seconds": 3.327301
+  "elapsed_seconds": 2.352228
 }
