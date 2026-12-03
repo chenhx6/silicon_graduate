@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-03
 ---
 
+## 2026-12-03 — 李智焕课程迁移实测快定时
+
+从 FATIMA 发表矢量谱读回 ¹³³Cs 两态的正反计时箱。独立瞬发校准下对账质心和删失卷积，并用真实 ¹⁰⁰Zr 本底修正与条件侧馈检验分母。见 [[li-zhihuan-fast-timing-20261203]] 和[回执](../outputs/plans/20261203-li-course-fast-timing.md)。后续接 RDDS 同门峰和微分衰变曲线。
+
 ## 2026-12-03 — 文档 hook 的工作限时与诊断回执
 
 在 Codex 的 45 秒命令限时内给两个 hook 事件设置 35 秒工作预算。并行枚举已跟踪和未跟踪文档，记录各阶段用时。用实际配置回放，正常起点和结束分别用时 11.89 秒和 11.80 秒，注入 Git 长延迟后两个事件均在 35.7 秒内返回 `HOOK_DEADLINE`，回执定位到 `git_enumeration`。快检写入本轮临时目录，正式报告继续按实际文件核对完整回执。试点 93 项回归与归档入口 22 项回归均通过。[试点回执](../outputs/plans/20261201-report-qa-capabilities/pilot/qa.json)。

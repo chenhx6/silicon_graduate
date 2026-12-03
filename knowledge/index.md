@@ -1144,6 +1144,8 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-fast-timing-20261203]] — ¹³³Cs 实测快定时矢量谱、PRD、窗口和侧馈控制。
+- [[ensdf-cs133-adopted-2011-fast-timing-lineage]] — ¹³³Cs 评价半衰期与旧快定时输入的来源关系。
 - [[li-zhihuan-icc-branching-20261203]] — ¹³³Cs 光子与总分支、壳层物理域与寿命强度。
 - [[cs133-icc-branching-direct-inputs-20261203]] — DDEP 评价说明、独立电子谱和 BrIcc 原样响应。
 - [[li-zhihuan-polarimetry-branches-20261203]] — EXILL 实测偏振校准计数、门角色与混合比分支似然对照。

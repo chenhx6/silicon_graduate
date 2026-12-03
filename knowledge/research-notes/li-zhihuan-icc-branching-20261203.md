@@ -98,3 +98,5 @@ tags: [internal-conversion, bricc, transition-strength, branching, ba133, cs133]
 ## Promotion or Rejection History
 
 2026-12-03 登记真实标准源分支、电子谱物理域和绝对强度换算。电子谱矛盾仍待原件数据厘清。[复算回执](../../outputs/plans/20261203-li-course-icc.md)
+
+关于该核素的寿命实测、瞬发响应差和窗口敏感性，见 [[li-zhihuan-fast-timing-20261203]]。
