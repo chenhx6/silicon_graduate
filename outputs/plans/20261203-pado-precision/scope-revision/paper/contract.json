@@ -1,0 +1,488 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-precision-paper-scope",
+  "version": "1.1.0",
+  "title": "单点 P–ADO 混合比中文期刊稿（常规实测点口径）",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261201-research/precision/scope-revision/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261201-research/precision/scope-revision/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "tmp/pado-scope-revision/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261203-pado-precision/scope-revision/paper/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261203-pado-precision/scope-revision/paper/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261203-pado-precision/scope-revision/paper/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261203-pado-precision/scope-revision/paper/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261203-pado-precision/scope-revision/paper/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "data",
+      "path": "raw/writing/pado/20261201-research/precision/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "model",
+      "path": "raw/writing/pado/20261201-research/precision/precision.py",
+      "kind": "code"
+    },
+    {
+      "id": "response",
+      "path": "raw/writing/pado/20261201-research/precision/response_checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "design",
+      "path": "raw/writing/pado/20261201-research/precision/design_results.json",
+      "kind": "data"
+    },
+    {
+      "id": "utility",
+      "path": "raw/writing/pado/20261201-research/precision/design_utility_results.json",
+      "kind": "data"
+    },
+    {
+      "id": "design-code",
+      "path": "raw/writing/pado/20261201-research/precision/design_scan.py",
+      "kind": "code"
+    },
+    {
+      "id": "inputs",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "references",
+      "path": "raw/writing/pado/20261201-research/precision/references.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "se",
+      "path": "raw/papers/gpt/query/20261119-pdm-delta-broad/10.1016_j.physletb.2026.140929.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "pr",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "curves",
+      "path": "raw/writing/pado/20261201-research/precision/curves.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-rows",
+      "path": "raw/writing/pado/20261201-research/precision/paper-rows.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "npr-template",
+      "path": "raw/writing/pado/20261201-research/one-sigma/template/npr.cls",
+      "kind": "source"
+    },
+    {
+      "id": "brief",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "research",
+      "reader_question": "一个点在固定误差下携带多少有符号混合比信息？",
+      "presentation": "理论、逐线复算和模拟覆盖",
+      "owner": "Codex research",
+      "metric_ids": [],
+      "evidence_ids": [
+        "inputs",
+        "se",
+        "pr"
+      ],
+      "acceptance": [
+        "artifact.data",
+        "artifact.response",
+        "artifact.design"
+      ],
+      "depends_on": [],
+      "inputs": [
+        "model",
+        "design-code",
+        "inputs"
+      ],
+      "outputs": [
+        "data",
+        "response",
+        "design",
+        "utility",
+        "curves",
+        "paper-rows"
+      ]
+    },
+    {
+      "id": "write",
+      "reader_question": "如何呈现可辨识性、定量精度与实验边界？",
+      "presentation": "LaTeX 与实际图表",
+      "owner": "Codex research",
+      "metric_ids": [],
+      "evidence_ids": [
+        "data",
+        "design",
+        "response"
+      ],
+      "acceptance": [
+        "bound-build",
+        "figures"
+      ],
+      "depends_on": [
+        "research"
+      ],
+      "inputs": [
+        "references",
+        "data",
+        "response",
+        "design",
+        "utility",
+        "curves",
+        "paper-rows",
+        "brief"
+      ],
+      "outputs": [
+        "tex",
+        "pdf",
+        "log",
+        "readback",
+        "build"
+      ]
+    },
+    {
+      "id": "deliver",
+      "reader_question": "最终文件是否绑定实际算例、公式和逐页渲染？",
+      "presentation": "事实定位和逐页验收",
+      "owner": "Codex self-audit",
+      "metric_ids": [],
+      "evidence_ids": [
+        "data",
+        "response",
+        "design"
+      ],
+      "acceptance": [
+        "pdf-pages",
+        "page-audit",
+        "science-audit",
+        "rank",
+        "resolution",
+        "se-result",
+        "pr-errors",
+        "angle-scan",
+        "ordinary-lines"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "inputs": [
+        "tex",
+        "pdf",
+        "data",
+        "response",
+        "design"
+      ],
+      "outputs": [
+        "science",
+        "visual",
+        "view"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "part-1",
+      "parent": null,
+      "title": "引言",
+      "artifact": "readback",
+      "heading": "引言",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    },
+    {
+      "id": "part-2",
+      "parent": null,
+      "title": "由二阶辐射系数产生的同点",
+      "artifact": "readback",
+      "heading": "由二阶辐射系数产生的同点",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    },
+    {
+      "id": "part-3",
+      "parent": null,
+      "title": "固定观测误差下的精度界",
+      "artifact": "readback",
+      "heading": "固定观测误差下的精度界",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    },
+    {
+      "id": "part-4",
+      "parent": null,
+      "title": "全取向置信集合的构造",
+      "artifact": "readback",
+      "heading": "全取向置信集合的构造",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    },
+    {
+      "id": "part-5",
+      "parent": null,
+      "title": "注入与已刊观测复算",
+      "artifact": "readback",
+      "heading": "注入与已刊观测复算",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    },
+    {
+      "id": "part-6",
+      "parent": null,
+      "title": "结论",
+      "artifact": "readback",
+      "heading": "结论",
+      "node_ids": [
+        "write",
+        "deliver"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "pdf-pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 4
+    },
+    {
+      "id": "page-audit",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "pdf"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "bound-build",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "targets": [
+        "tex",
+        "pdf",
+        "log",
+        "references",
+        "curves",
+        "paper-rows",
+        "npr-template"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "tex",
+        "model",
+        "data",
+        "response",
+        "design",
+        "utility",
+        "inputs",
+        "se",
+        "pr",
+        "brief"
+      ],
+      "claim_ids": [
+        "rank",
+        "resolution",
+        "se-result",
+        "pr-errors",
+        "angle-scan",
+        "ordinary-lines"
+      ]
+    },
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "tex",
+      "figures": [
+        {
+          "artifact": "curves",
+          "label": "{../curves.pdf}"
+        }
+      ]
+    },
+    {
+      "id": "rank",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "1.45647",
+      "kind": "model-result",
+      "audit_id": "science-audit",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "rank_two_geometry_check",
+          "lineage": "独立光子振幅与解析二阶系数"
+        }
+      ],
+      "limitations": "单线轴对称响应，秩四不可达",
+      "alternative": "更高自旋保留秩四，按实际角响应检验"
+    },
+    {
+      "id": "resolution",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "0.9004",
+      "kind": "task-inference",
+      "audit_id": "science-audit",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "cases.retained.separation",
+          "lineage": "固定误差与可回代参数对"
+        }
+      ],
+      "limitations": "共同的对称正态协方差与理想有限窗，概率是重复测量的界",
+      "alternative": "几何能提高分离，单次已观测集合由反演计算"
+    },
+    {
+      "id": "se-result",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "[-1.829,-1.399]",
+      "kind": "model-result",
+      "audit_id": "science-audit",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "cases.B26_783p5.marginal_normal_set",
+          "lineage": "单线模型条件复算"
+        },
+        {
+          "artifact": "se",
+          "locator": "Table 1 与补充材料 Eq. (2)",
+          "lineage": "刊载观测误差"
+        }
+      ],
+      "limitations": "使用名义环，共同门和响应需实验核验",
+      "alternative": "原作者的联合拟合还用另一角观测"
+    },
+    {
+      "id": "pr-errors",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "(0.105,0.040)",
+      "kind": "model-result",
+      "audit_id": "science-audit",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "cases.L22_747p3",
+          "lineage": "保持原中心和对称工作误差的复算"
+        },
+        {
+          "artifact": "pr",
+          "locator": "p.3 Table 1",
+          "lineage": "发表原表"
+        }
+      ],
+      "limitations": "对称化，后向环权与近 90 度代表环为工作响应",
+      "alternative": "等混合两侧都有回代见证"
+    },
+    {
+      "id": "angle-scan",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "[-5.953,-4.031]",
+      "kind": "model-result",
+      "audit_id": "science-audit",
+      "sources": [
+        {
+          "artifact": "utility",
+          "locator": "best_by_objective 与 paired_repeats",
+          "lineage": "以同一真值及固定工作误差重新生成的响应"
+        },
+        {
+          "artifact": "utility",
+          "locator": "selected_validation",
+          "lineage": "连续竞争域数值包围"
+        }
+      ],
+      "limitations": "理想角响应与条件注入，几何搜索按样点细化",
+      "alternative": "弱取向或其它真值仍可产生宽集合"
+    },
+    {
+      "id": "ordinary-lines",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "对测量线无需设定特殊条件",
+      "kind": "task-inference",
+      "sources": [
+        {
+          "artifact": "brief",
+          "locator": "研究目标及验收与交付",
+          "lineage": "本轮课题口径"
+        },
+        {
+          "artifact": "inputs",
+          "locator": "25 条公开谱线登记",
+          "lineage": "原中心、原误差、原角组输入"
+        }
+      ],
+      "limitations": "限于本课题的 M1/E2 混合跃迁。反演仍须按具体谱线的实验响应和实际误差计算。",
+      "alternative": "特殊角组来自补充的模拟设计，所有解和实际精度由原测量给出。",
+      "audit_id": "science-audit"
+    }
+  ],
+  "metrics": [],
+  "view_artifact": "view"
+}

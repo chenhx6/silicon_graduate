@@ -16,7 +16,7 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The precision study established two geometry-independent rank-two aliases, conditional quantitative extraction for the 783.5-keV line in 80Se, and a fixed-error precision limit for the standard 5→4 injection. The experimental extension needs matched acceptance and covariance evidence. See [[pado-precision-20261203-source]].
+Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The precision study established two geometry-independent rank-two aliases, conditional quantitative extraction for the 783.5-keV line in 80Se, and a fixed-error precision limit for the standard 5→4 injection. Apply the inference to ordinary lines with their original angular groups and uncertainties. Report the precision and any competing branches found for each line. See [[pado-precision-20261203-source]].
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].
 
@@ -30,7 +30,7 @@ High-risk scope boundary: keep Draper/Cejnar `sigma`, project/user `sigma/I`, La
 
 Why is it unsafe or model-dependent to preset a single `sigma/I` value when extracting in-beam gamma-ray mixing ratios from angular-distribution and polarization observables?
 
-单点 P–ADO 课题以工作目录的 [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md) 为研究定义。目标是从同一条跃迁的一对实测观测得到有符号的 $E2/M1$ 混合比 $\delta$ 的中心值和精度足以使用的约 68.27% 一维不确定度。实测中心、误差和几何随原实验固定，离散高斯取向宽度 $\sigma/I_i$ 遍历全域。保留全部相容分支，区分精确同点、观测误差下的混淆和唯一分支约束过宽。定号及判别主导多极是中间检验。PDM 和其它候选以共同输入比较覆盖与精度。见 [[yamazaki-1967-aligned-angular-coefficients]]、[[pado-one-sigma-20261202-source]]、[[pado-balanced-angles-20261203-source]]。
+单点 P–ADO 课题以工作目录的 [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md) 为研究定义。目标是从同一条跃迁的一对实测观测得到有符号的 $E2/M1$ 混合比 $\delta$ 的中心值和精度足以使用的约 68.27% 一维不确定度。常规混合跃迁按其原实验角组、实测中心和误差进入统一反演，无需按自旋、取向、角组或精度预筛。离散高斯取向宽度 $\sigma/I_i$ 遍历全域。保留全部相容分支，区分精确同点、观测误差下的混淆和唯一分支约束过宽。定号及判别主导多极是中间检验。PDM 和其它候选以共同输入比较覆盖与精度。见 [[yamazaki-1967-aligned-angular-coefficients]]、[[pado-one-sigma-20261202-source]]、[[pado-balanced-angles-20261203-source]]。
 
 在 125°/90° 的冻结 P–ADO 注入 `O02`，真值为 $\delta=-5$、$\sigma/I=0.30$。在真值宽度截面，仅按观测吻合度取角峰，取正切得到 $-5.005$，同一截面乘绝对雅可比后得到 $-0.547$。在宽度域积分后，两种角峰的正切分别为 $-1.080$ 和 $-0.608$。这是既有 `results.json` 的 `old_injections/O02/diagnostics` 四项对照，在该案例中小幅值峰来自中心以外的观测权重及其映射。见 [[pdm-two-geometry-recovery-20261125-source]]。
 
