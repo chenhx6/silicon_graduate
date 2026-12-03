@@ -1142,6 +1142,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-polarimetry-branches-20261203]] — EXILL 实测偏振校准计数、门角色与混合比分支似然对照。
 - [[li-zhihuan-hpge-summing-20261203]] — HPGe 实测峰面积、核数据分母、簇内真符合求和与近远几何双比。
 - [[lnhb-ddep-eu152-decay-2004]] — LNHB 评价分支与光子能量。
 - [[kulp-2007-eu152-coincidences]] — ¹⁵²Sm 双线及符合效率原文。

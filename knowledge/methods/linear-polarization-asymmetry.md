@@ -113,6 +113,7 @@ The special `|P|=1` cases in Jones 2002 require particular alignment and pure tr
 
 ## Sources
 
+- [[li-zhihuan-polarimetry-branches-20261203]] — 逐方向净峰与几何零点的复算，¹³³Cs 符号候选和 ¹⁵²Sm 的互换开门检查。
 - [[herzan-2015-193bi-spectroscopy]] HE15-9/10：共同393/394观测与clover实际a(E)/Q(E)；[[nndc-2017-193bi-level-scheme-evaluation]] N193-5保留Q及(E2)/negativePOL矛盾。
 - [[rose-brink-1967-phase-defined-angular-distributions]] RB67-2/11：population与photon helicity的相干差/和；下方模型是任务重构，不是作者实验。
 

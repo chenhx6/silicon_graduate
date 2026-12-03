@@ -7604,3 +7604,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 按 87 项新版回归重建试点日志、审计与验收回执。归档枚举按来源页和清单过滤，生命周期检查核验编辑涉及的原件集合。组合回归 110 项通过。
 - 重跑 12 条 HPGe 谱线和三组响应，定向归档 11.21 秒通过。完整发布预检核验 714 份来源页和 4 个清单，归档和报告门通过。复算见 [[li-zhihuan-hpge-summing-20261203]]。
+
+## 2026-12-03 — 李智焕课程线偏振
+
+- 复算 EXILL 无偏振校准净计数与同级联的双向偏振，按合成峰窗和旁带核验几何约定及混合比候选似然。见 [[li-zhihuan-polarimetry-branches-20261203]]。
