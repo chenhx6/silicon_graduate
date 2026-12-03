@@ -24,6 +24,18 @@
       "contract": "outputs/plans/20261202-pado-one-sigma/manuscript/contract.json",
       "receipt": "outputs/plans/20261202-pado-one-sigma/manuscript/qa.local.json",
       "active": false
+    },
+    {
+      "id": "pado-balanced-report",
+      "contract": "outputs/plans/20261203-pado-balanced/report/contract.json",
+      "receipt": "outputs/plans/20261203-pado-balanced/report/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-balanced-paper",
+      "contract": "outputs/plans/20261203-pado-balanced/paper/contract.json",
+      "receipt": "outputs/plans/20261203-pado-balanced/paper/qa.local.json",
+      "active": false
     }
   ]
 }

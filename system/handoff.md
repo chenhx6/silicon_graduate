@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-02
 ---
 
+## 2026-12-03 — P–ADO 有限角组与旧角组复算
+
+用共同强度分母导出有限角组的干涉定号和四阶全配平方法。逐个自旋检验有向支和物理幅度，给出有限线段的 68.27% 覆盖构造。旧 Pr 747.3 keV 的全宽度校准外包络为负且跨过 −1。后续实验需要同门首击记录、共同分母和联合误差。见 [[pado-balanced-angles-20261203-source]] 与[双稿回执](../outputs/plans/20261203-pado-balanced/README.md)。稳定指针为 `main` 的 `research: balance finite angle groups for single-point P-ADO`。
+
 ## 2026-12-02 — P–ADO 一维误差与中文方法稿
 
 定向接受椭圆给出条件覆盖下界。34 个中心重新隔离回代，54 个误差场景重复模拟，并用独立随机流证实有限弱取向的剖面欠覆盖。三位盲态模拟审稿指出窄支遗漏及真实门谱证据不足，修订稿提供保守外包络、主例直接见证、角组敏感性和独立复算包。见 [[pado-one-sigma-20261202-source]] 及[双稿验收](../outputs/plans/20261202-pado-one-sigma/README.md)。研究报告、期刊稿和投稿附件在 `raw/writing/pado/20261201-research/one-sigma/`。Git 稳定指针为 `main` 的 `research: document calibrated P-ADO single-point inference`。论文按方法研究限定实测解释，期刊交接须由作者填写署名、基金、数据链接和版权材料。

@@ -1,0 +1,369 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-balanced-paper",
+  "version": "1.0.0",
+  "title": "有限角组 P–ADO 中文方法稿",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261201-research/open-study/manuscript.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261201-research/open-study/manuscript.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "references",
+      "path": "raw/writing/pado/20261201-research/open-study/references.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "log",
+      "path": "raw/writing/pado/20261201-research/open-study/manuscript.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261203-pado-balanced/paper/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "results",
+      "path": "raw/writing/pado/20261201-research/open-study/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "fixed",
+      "path": "raw/writing/pado/20261201-research/open-study/fixed-geometry-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "spin",
+      "path": "raw/writing/pado/20261201-research/open-study/spin-review.log",
+      "kind": "audit"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/open-study/study.py",
+      "kind": "code"
+    },
+    {
+      "id": "fixed-code",
+      "path": "raw/writing/pado/20261201-research/open-study/fixed_geometry.py",
+      "kind": "code"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261203-pado-balanced/paper/build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261203-pado-balanced/paper/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261203-pado-balanced/paper/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261203-pado-balanced/paper/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "confidence",
+      "path": "raw/writing/pado/20261201-research/open-study/confidence.pdf",
+      "kind": "figure"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "research",
+      "reader_question": "单点对符号和幅值提供多少约束？",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "presentation": "声明模型、计算或验证产物",
+      "acceptance": [
+        "artifact.results",
+        "artifact.fixed"
+      ],
+      "depends_on": [],
+      "owner": "Codex P–ADO study",
+      "inputs": [
+        "code",
+        "fixed-code",
+        "spin"
+      ],
+      "outputs": [
+        "results",
+        "fixed"
+      ]
+    },
+    {
+      "id": "build",
+      "reader_question": "是否按预期展示观测、误差和图？",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "presentation": "声明模型、计算或验证产物",
+      "acceptance": [
+        "headings",
+        "figures",
+        "pages",
+        "bound-build",
+        "page-audit"
+      ],
+      "depends_on": [
+        "research"
+      ],
+      "owner": "Codex P–ADO study",
+      "inputs": [
+        "results",
+        "fixed",
+        "references"
+      ],
+      "outputs": [
+        "tex",
+        "pdf",
+        "log",
+        "readback",
+        "build",
+        "visual",
+        "confidence"
+      ]
+    },
+    {
+      "id": "audit",
+      "reader_question": "覆盖和实测判断有哪些可复核边界？",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "presentation": "声明模型、计算或验证产物",
+      "acceptance": [
+        "sign",
+        "segment",
+        "fixed-pr",
+        "science-audit"
+      ],
+      "depends_on": [
+        "build",
+        "research"
+      ],
+      "owner": "Codex P–ADO study",
+      "inputs": [
+        "results",
+        "fixed",
+        "tex",
+        "pdf",
+        "code",
+        "fixed-code",
+        "spin"
+      ],
+      "outputs": [
+        "science"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "parent": null,
+      "title": "引言",
+      "artifact": "readback",
+      "heading": "引言",
+      "node_ids": [
+        "research",
+        "build",
+        "audit"
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": null,
+      "title": "共同分母与有限角矩",
+      "artifact": "readback",
+      "heading": "共同分母与有限角矩",
+      "node_ids": [
+        "research",
+        "build",
+        "audit"
+      ]
+    },
+    {
+      "id": "s3",
+      "parent": null,
+      "title": "混合比的分支与覆盖",
+      "artifact": "readback",
+      "heading": "混合比的分支与覆盖",
+      "node_ids": [
+        "research",
+        "build",
+        "audit"
+      ]
+    },
+    {
+      "id": "s4",
+      "parent": null,
+      "title": "计算检验与实测点的重分析",
+      "artifact": "readback",
+      "heading": "计算检验与实测点的重分析",
+      "node_ids": [
+        "research",
+        "build",
+        "audit"
+      ]
+    },
+    {
+      "id": "s5",
+      "parent": null,
+      "title": "讨论与结论",
+      "artifact": "readback",
+      "heading": "讨论与结论",
+      "node_ids": [
+        "research",
+        "build",
+        "audit"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "headings",
+      "type": "headings",
+      "artifact": "readback",
+      "headings": [
+        "引言",
+        "共同分母与有限角矩",
+        "混合比的分支与覆盖",
+        "计算检验与实测点的重分析",
+        "讨论与结论"
+      ]
+    },
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "readback",
+      "figures": [
+        {
+          "artifact": "confidence",
+          "label": "图 1"
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 4
+    },
+    {
+      "id": "page-audit",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "pdf"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "bound-build",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "pdf",
+        "log",
+        "references",
+        "confidence"
+      ]
+    },
+    {
+      "id": "sign",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "G_4&=-F_4/12",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "results",
+          "locator": "interference_only_design",
+          "lineage": "代数和有限角组注入"
+        },
+        {
+          "artifact": "spin",
+          "locator": "符号化 Racah 与独立光子振幅比较",
+          "lineage": "不同实现"
+        }
+      ],
+      "limitations": "共同分母、声明的响应矩、相位与联合正态误差；新几何只做模拟。",
+      "alternative": "分母或门后布居不共同，抵消不成立。",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "segment",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "1.65726",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "code",
+          "locator": "cut_for_length, Segment.from_groups",
+          "lineage": "端点解析和数值积分"
+        },
+        {
+          "artifact": "results",
+          "locator": "thresholds, simulation",
+          "lineage": "解析和仿真"
+        }
+      ],
+      "limitations": "共同分母、声明的响应矩、相位与联合正态误差；新几何只做模拟。",
+      "alternative": "无限直线丢掉方向与物理最大幅度，简单区间端点不能保证找全。",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "fixed-pr",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "[-1.230,-0.3095]",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "fixed",
+          "locator": "worst_p_directional_outer, point_comparisons",
+          "lineage": "发表的数值和旧响应的条件重分析"
+        }
+      ],
+      "limitations": "原测量的联合协方差未公开。对称化并采用零相关工作误差。",
+      "alternative": "全范围内不存在统一的单分支；中心值与多极主导性有独立证据。",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "tex",
+        "pdf",
+        "code",
+        "fixed-code",
+        "results",
+        "fixed",
+        "spin"
+      ],
+      "claim_ids": [
+        "sign",
+        "segment",
+        "fixed-pr"
+      ]
+    }
+  ],
+  "view_artifact": "view"
+}

@@ -7591,3 +7591,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-02 — P–ADO 一维误差和期刊稿
 
 - 完成混合比剖面、定向覆盖和弱取向独立复算。按照三份盲态模拟审稿补入窄支包络、已刊谱线条件边界和单点估计工具。两份 XeLaTeX 交付经独立合同验收，复算附件在干净目录复跑。可复用结果见 [[pado-one-sigma-20261202-source]]。
+
+## [2026-12-03] research | P–ADO finite-acceptance identification
+
+- Derived and checked the interference-only and full-balancing angular conditions, the physical segment confidence set, and the old-geometry Pr result. Linked source and local reports in the project handoff.
