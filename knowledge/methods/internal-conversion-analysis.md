@@ -158,6 +158,7 @@ A^{-1}\simeq\begin{pmatrix}1470.1759&-9929.5437\\-30.68229&213.98167\end{pmatrix
 
 ## Sources
 
+- [[li-zhihuan-icc-branching-20261203]] — ¹³³Cs 低能支的布居归一、壳层物理域与实测寿命换算。
 - [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]
 - [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]
 - [[nndc-2018-164yb-pdco-reference-records]] N164-4/6/10/13；实际参考记录的同量/独立性边界。

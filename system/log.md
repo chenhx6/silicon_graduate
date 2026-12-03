@@ -7608,3 +7608,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-03 — 李智焕课程线偏振
 
 - 复算 EXILL 无偏振校准净计数与同级联的双向偏振，按合成峰窗和旁带核验几何约定及混合比候选似然。见 [[li-zhihuan-polarimetry-branches-20261203]]。
+
+## 2026-12-03 — 李智焕课程内转换与绝对强度
+
+- 核对 ¹³³Cs 的 160.6 keV 总分支归一、81 keV 转换概率和按能级寿命换算的光子强度。归档独立电子谱、DDEP 说明及四份 BrIcc 响应，保留壳层物理域与原表差异，见 [[li-zhihuan-icc-branching-20261203]]。
