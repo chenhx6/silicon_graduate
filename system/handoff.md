@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-02
+updated: 2026-12-03
 ---
+
+## 2026-12-03 — 报告发布门与 HPGe 复算交付
+
+试点用新版四组回归的 87 项通过日志重做审计，完整回执和注册检查通过。编辑 hook 定向检查归档，HPGe 的四份来源页与三个清单在 11.21 秒内通过。ROOT 重跑 12 条谱线和三组响应，对账结果一致。完整发布预检核验 714 份来源页和 4 个清单，零归档错误。见[试点回执](../outputs/plans/20261201-report-qa-capabilities/pilot/qa.json)和 [HPGe 复算回执](../outputs/plans/20261203-li-course-hpge-summing.md)。
 
 ## 2026-12-03 — P–ADO 的 $E2$ 占优判定
 

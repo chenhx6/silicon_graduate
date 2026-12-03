@@ -50,6 +50,11 @@ python3 system/scripts/wiki_hook.py after-edit --root .
 python3 system/scripts/wiki_hook.py session-summary --root .
 ```
 
+归档编辑检查使用指定的来源页与清单。省略路径时检查 Git 发现的归档相关变动。
+Git 忽略的清单可作为显式路径传入。发布预检另外复核所有必归档来源和生效的全库清单。
+
+Codex 的文档 QA 由[项目钩子配置](../../.codex/hooks.json)在消息提交和回合结束时触发。`documents_qa_hook.py` 让 Git 按维护目录和 Markdown、LaTeX 后缀枚举变动路径，回合结束时也覆盖本轮已提交的文档。每轮结果保存在 `tmp/documents-qa/hooks/`。指定文件可运行 `python3 system/scripts/documents_qa.py --delivery PATH` 检查。
+
 研究材料归档门由 `wiki_archive_gate.py` 提供。创建或修改
 `knowledge/sources/` 页面、下载论文/学位论文、保存网页图片或登记私有数据时，
 必须让 source 页的 `raw_file` 指向仓库内材料；单文件同时填写 `raw_sha256`，集合

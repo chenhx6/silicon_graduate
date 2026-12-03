@@ -191,7 +191,7 @@ Contract: report-qa-capabilities / 1
     {
       "artifact": "log",
       "lineage": "local-unittest-run",
-      "locator": "final summary: Ran 84 tests; OK"
+      "locator": "final summary: Ran 87 tests; OK"
     }
   ],
   "type": "claim"

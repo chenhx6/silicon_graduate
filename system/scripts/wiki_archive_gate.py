@@ -22,6 +22,7 @@ except ImportError:
 RAW_ROOT = Path("raw")
 SOURCE_ROOT = Path("knowledge/sources")
 ARCHIVE_TYPES = ("papers", "theses", "notes", "figures", "data", "reports")
+CHANGED_ARCHIVE_PATHSPECS = (SOURCE_ROOT.as_posix(), ":(top,glob)**/manifest.json")
 SHA256_RE = re.compile(r"[a-fA-F0-9]{64}")
 PROVENANCE_ONLY_FIELDS = {"library_file", "actual_body_file", "public_staging_file", "staging_file"}
 
@@ -295,13 +296,16 @@ def manifests(root: Path) -> list[Path]:
 
 def changed_paths(root: Path) -> list[str]:
     commands = [
-        ["git", "-C", str(root), "diff", "--name-only", "--diff-filter=ACMRT", "-z", "--"],
-        ["git", "-C", str(root), "diff", "--cached", "--name-only", "--diff-filter=ACMRT", "-z", "--"],
-        ["git", "-C", str(root), "ls-files", "--others", "--exclude-standard", "-z", "--"],
+        ["diff", "--name-only", "--no-renames", "--diff-filter=ACMT", "-z"],
+        ["diff", "--cached", "--name-only", "--no-renames", "--diff-filter=ACMT", "-z"],
+        ["ls-files", "--others", "--exclude-standard", "-z"],
     ]
     paths: set[str] = set()
     for command in commands:
-        result = subprocess.run(command, capture_output=True, check=False, timeout=30)
+        result = subprocess.run(
+            ["git", "-C", str(root), *command, "--", *CHANGED_ARCHIVE_PATHSPECS],
+            capture_output=True, check=False, timeout=30,
+        )
         if result.returncode:
             raise ValueError("cannot determine changed archive scope: " + result.stderr.decode(errors="replace").strip())
         paths.update(value.decode("utf-8") for value in result.stdout.split(b"\0") if value)

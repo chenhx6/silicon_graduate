@@ -352,7 +352,9 @@ git push origin HEAD:main
 
 ## 8. 自动 lint
 
-Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。
+Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。Stop Hook 按本轮新增语法诊断触发修复。发生过阻塞时，从钩子消息中的 `*-qa.json` 核对当前结果。
+
+归档编辑 hook 核验本轮指定或 Git 发现的相关变动。推送前的发布预检还会复核所有必归档来源和生效的归档清单。
 
 整份报告使用 [报告生产流程](system/workflows/report-production.md)：先声明章节、节点、口径、证据和产物，再登记到 `system/report-contracts/registry.json`。生成物与授权的工作写作文件可以显式检查：
 

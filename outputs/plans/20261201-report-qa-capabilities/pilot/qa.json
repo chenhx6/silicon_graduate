@@ -1,10 +1,10 @@
 {
   "schema": "wiki-report-receipt-v1",
-  "run_id": "099f7ea96e9e4cbdad180dff5a3b69fb",
-  "created_at": "2026-12-01T15:09:46.589230+00:00",
+  "run_id": "dea2b4293b7b46af98ebd45df824f13b",
+  "created_at": "2026-12-03T09:55:01.922257+00:00",
   "manifest": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
   "contract_id": "report-qa-capabilities",
-  "contract_sha256": "899d585e8df02e7fd3d4ec507d80e56f651d2cb0028d847659b7b9e28982a77a",
+  "contract_sha256": "eaa34d45bf9417bbfb9aa79de455f65e96c39eb5df3066cfed2b8e3b6aaa4977",
   "evaluator_sha256": "5142b97d29ed3e6907f7a7b719f32f1044e6ea1850f32bedb9b4b51052414150",
   "status": "passed",
   "release_allowed": true,
@@ -189,22 +189,22 @@
     "data": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/run-data.json",
       "kind": "data",
-      "sha256": "e20c993fb2b1ef53125374b93bd021c7793cf005bb68903865e316f3e5c610db"
+      "sha256": "243f412e651d6aa067af9b99bba70c79df688067e3130957e6951d9a5dbff156"
     },
     "log": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/test-run.txt",
       "kind": "evidence",
-      "sha256": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78"
+      "sha256": "8105d0e56dace2f17092643adc76ecfe6339089e563b4685a4553d90b995c6b7"
     },
     "report": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/report.md",
       "kind": "document",
-      "sha256": "789b15b5840014e2256882bd3dd947df57e3aff87a925fb827d2c6fc2dce0709"
+      "sha256": "1860c43e9ff934adc0cb097d7473ecae32f3f38241b123b7bf7cef7af102ee96"
     },
     "view": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/sop.md",
       "kind": "generated",
-      "sha256": "957eab6224d701316a9ca62c61c3bf1a91d1df9ce634be57c8b707f607e4ac09"
+      "sha256": "1e734fe6c6c8d3a20db3e392263684de2e08cfe61bb706af30badb3e0785424d"
     },
     "flow": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/flow.svg",
@@ -214,7 +214,7 @@
     "audit": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/evidence-audit.json",
       "kind": "audit",
-      "sha256": "5e084b312d401ace3e3f8606f5e00bbb2060f4f6e1ad02a5d93584c9b39bf0e5"
+      "sha256": "a46ebdda7010cbb1c0eb0eb504debace08b776bde7ffab6486e7cc800ea8504f"
     },
     "validator": {
       "path": "system/scripts/report_qa.py",
@@ -239,33 +239,85 @@
     "document-tests": {
       "path": "system/tests/test_documents_qa.py",
       "kind": "code",
-      "sha256": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+      "sha256": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5"
     }
   },
   "issues": [],
-  "affected_nodes": [],
+  "affected_nodes": [
+    "inputs",
+    "release",
+    "review",
+    "write"
+  ],
   "attachments": {},
   "boundary": "Declared checks and audit provenance, not scientific truth certification.",
   "contract_version": "1",
   "tools": {},
   "input_artifacts": {
-    "data": "e20c993fb2b1ef53125374b93bd021c7793cf005bb68903865e316f3e5c610db",
-    "log": "be9fac7a546b3d3d78a373e10fc89f767f68077885b8ec50c0ade74a6e20ae78",
+    "data": "243f412e651d6aa067af9b99bba70c79df688067e3130957e6951d9a5dbff156",
+    "log": "8105d0e56dace2f17092643adc76ecfe6339089e563b4685a4553d90b995c6b7",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
     "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
     "report-tests": "f2a2174f3ea010a4defeeb89766c8be47cb78c634cff9d18e47311ed98439761",
-    "document-tests": "3f9006c6aebdcd1973ba81711f3fe090b21e1ed99b89fe11b3478eb4118579dc"
+    "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5"
   },
-  "changed_artifacts": [],
-  "criteria_changed": false,
+  "changed_artifacts": [
+    "audit",
+    "data",
+    "log",
+    "report",
+    "view"
+  ],
+  "criteria_changed": true,
   "observed_attachments": {},
   "changed_attachments": [],
-  "rerun_plan": [],
+  "rerun_plan": [
+    {
+      "node_id": "inputs",
+      "owner": "evidence-preparer",
+      "checks": [
+        "artifact.data",
+        "artifact.log"
+      ]
+    },
+    {
+      "node_id": "write",
+      "owner": "writer",
+      "checks": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references"
+      ]
+    },
+    {
+      "node_id": "review",
+      "owner": "agent-reviewer",
+      "checks": [
+        "regression-claim",
+        "evidence-audit"
+      ]
+    },
+    {
+      "node_id": "release",
+      "owner": "delivery-agent",
+      "checks": [
+        "headings",
+        "count",
+        "rate-summary",
+        "rate-table",
+        "references",
+        "regression-claim",
+        "evidence-audit"
+      ]
+    }
+  ],
   "nodes": {
     "inputs": {
       "owner": "evidence-preparer",
-      "affected": false,
+      "affected": true,
       "acceptance": {
         "artifact.data": "passed",
         "artifact.log": "passed"
@@ -273,7 +325,7 @@
     },
     "write": {
       "owner": "writer",
-      "affected": false,
+      "affected": true,
       "acceptance": {
         "headings": "passed",
         "count": "passed",
@@ -284,7 +336,7 @@
     },
     "review": {
       "owner": "agent-reviewer",
-      "affected": false,
+      "affected": true,
       "acceptance": {
         "regression-claim": "passed",
         "evidence-audit": "passed"
@@ -292,7 +344,7 @@
     },
     "release": {
       "owner": "delivery-agent",
-      "affected": false,
+      "affected": true,
       "acceptance": {
         "headings": "passed",
         "count": "passed",
@@ -304,5 +356,5 @@
       }
     }
   },
-  "elapsed_seconds": 3.827711
+  "elapsed_seconds": 3.327301
 }

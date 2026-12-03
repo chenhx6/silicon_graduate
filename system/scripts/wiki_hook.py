@@ -10,6 +10,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+try:
+    from .wiki_archive_gate import changed_paths as changed_archive_paths
+except ImportError:
+    from wiki_archive_gate import changed_paths as changed_archive_paths
 
 PROTECTED = (Path(".git"), Path(".codex"), Path("raw/zotero/wiki-inbox.bib"))
 GIT_TIMEOUT_SECONDS = 30
@@ -114,17 +118,24 @@ def changed_paths(root: Path) -> list[Path]:
     return paths
 
 
-def archive_gate(root: Path, candidates: list[Path]) -> dict[str, object]:
-    relevant = [
-        item.as_posix()
-        for item in candidates
-        if item.parts[:2] == ("knowledge", "sources")
-        or item.name == "manifest.json"
-    ]
+def archive_gate(root: Path, candidates: list[Path] | None) -> dict[str, object]:
+    if candidates is None:
+        try:
+            relevant = changed_archive_paths(root)
+        except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
+            return {"ok": False, "skipped": False, "error": f"archive path discovery failed: {exc}"}
+    else:
+        relevant = [
+            item.as_posix()
+            for item in candidates
+            if item.parts[:2] == ("knowledge", "sources") or item.name == "manifest.json"
+        ]
+    if not relevant:
+        return {"ok": True, "skipped": True, "reason": "no archive paths in the edit scope"}
     script = root / "system/scripts/wiki_archive_gate.py"
     try:
         result = subprocess.run(
-            [sys.executable, str(script), "check", "--root", str(root), "--changed", *relevant],
+            [sys.executable, str(script), "check", "--root", str(root), "--", *relevant],
             text=True,
             capture_output=True,
             check=False,
@@ -141,9 +152,13 @@ def archive_gate(root: Path, candidates: list[Path]) -> dict[str, object]:
 
 
 def after_edit(root: Path, paths: list[str] | None = None) -> dict[str, object]:
+    candidates = [relative_candidate(root, item) for item in paths] if paths else changed_paths(root)
+    diff_command = ["git", "-C", str(root), "diff", "--check", "--no-renames"]
+    if paths:
+        diff_command.extend(["--", *(f":(literal){path.as_posix()}" for path in candidates)])
     try:
         diff = subprocess.run(
-            ["git", "-C", str(root), "diff", "--check"],
+            diff_command,
             text=True,
             capture_output=True,
             check=False,
@@ -151,8 +166,7 @@ def after_edit(root: Path, paths: list[str] | None = None) -> dict[str, object]:
         )
     except subprocess.TimeoutExpired:
         diff = subprocess.CompletedProcess([], 124, "", "timed out")
-    candidates = [relative_candidate(root, item) for item in paths] if paths else changed_paths(root)
-    archive_result = archive_gate(root, candidates)
+    archive_result = archive_gate(root, candidates if paths else None)
     shell_checks: list[dict[str, object]] = []
     for relative in candidates:
         if relative.suffix not in {".sh", ".bash"} and relative.name not in {"pre-commit", "pre-push"}:

@@ -111,8 +111,45 @@ class GitHookQA(unittest.TestCase):
     def test_nothing_changed_ignores_existing_dirty_docs(self):
         self.write('already.md', '$$\n')
         self.assertEqual(self.run_event('UserPromptSubmit'), {})
-        with patch.object(hook, 'scan', side_effect=AssertionError('no file should be linted')):
+        with patch.object(hook, 'check_bytes', side_effect=AssertionError('no file should be linted')):
             self.assertEqual(self.run_event('Stop'), {})
+
+    def test_appending_to_committed_legacy_document_does_not_block(self):
+        self.write('kept.md', 'Old ' + r'$x \a1$' + '\n')
+        self.commit()
+        self.run_event('UserPromptSubmit')
+        self.write('kept.md', 'New note.\n\nOld ' + r'$x \a1$' + '\n')
+        self.commit()
+        self.assertEqual(self.run_event('Stop'), {})
+        receipt = next((self.root / 'tmp/documents-qa/hooks').glob('*-qa.json'))
+        result = json.loads(receipt.read_text())
+        self.assertEqual(result['status'], 'passed')
+        self.assertEqual(result['issues'], [])
+        self.assertEqual([issue['line'] for issue in result['inherited_issues']], [3])
+        self.assertEqual(qa.scan(self.root, ['kept.md'])['issues'][0].code, 'TEX_FRAGMENT_A')
+
+    def test_dirty_baseline_allows_one_existing_occurrence_and_blocks_another(self):
+        bad_line = r'Old $x \a1$' + '\n'
+        self.write('already.md', bad_line)
+        self.run_event('UserPromptSubmit')
+        self.write('already.md', bad_line + '\n' + bad_line)
+        response = self.run_event('Stop')
+        self.assertEqual(response['decision'], 'block')
+        self.assertIn('1 new syntax issue', response['reason'])
+        self.assertIn('already.md:3', response['reason'])
+        self.assertNotIn('already.md:1', response['reason'])
+        self.write('already.md', bad_line + '\nAppended note.\n')
+        self.assertIn('passed', self.run_event('Stop', active=True)['systemMessage'])
+        receipt = next((self.root / 'tmp/documents-qa/hooks').glob('*-qa.json'))
+        self.assertEqual(json.loads(receipt.read_text())['status'], 'passed')
+
+    def test_context_change_can_introduce_an_issue_on_an_unchanged_line(self):
+        math_line = r'Old $x \a1$' + '\n'
+        self.write('kept.md', '```\n' + math_line + '```\n')
+        self.commit()
+        self.run_event('UserPromptSubmit')
+        self.write('kept.md', 'Note\n' + math_line)
+        self.assertIn('kept.md:2 TEX_FRAGMENT_A', self.run_event('Stop')['reason'])
 
     def test_two_retries_then_checklist(self):
         self.run_event('UserPromptSubmit')
@@ -131,7 +168,7 @@ class GitHookQA(unittest.TestCase):
         self.write('kept.md', r'$r_0 \a1.07$')
         self.assertNotIn('already.md', self.run_event('Stop')['reason'])
         self.write('kept.md', r'$r_0 \approx 1.07$')
-        self.assertEqual(self.run_event('Stop', active=True), {})
+        self.assertIn('passed', self.run_event('Stop', active=True)['systemMessage'])
         self.assertEqual((self.root / 'already.md').read_text(), '$$\n')
 
     def test_detects_committed_during_turn_and_nonrepo_skips(self):

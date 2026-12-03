@@ -1,4 +1,7 @@
+test_appending_to_committed_legacy_document_does_not_block (system.tests.test_documents_qa.GitHookQA.test_appending_to_committed_legacy_document_does_not_block) ... ok
+test_context_change_can_introduce_an_issue_on_an_unchanged_line (system.tests.test_documents_qa.GitHookQA.test_context_change_can_introduce_an_issue_on_an_unchanged_line) ... ok
 test_detects_committed_during_turn_and_nonrepo_skips (system.tests.test_documents_qa.GitHookQA.test_detects_committed_during_turn_and_nonrepo_skips) ... ok
+test_dirty_baseline_allows_one_existing_occurrence_and_blocks_another (system.tests.test_documents_qa.GitHookQA.test_dirty_baseline_allows_one_existing_occurrence_and_blocks_another) ... ok
 test_nothing_changed_ignores_existing_dirty_docs (system.tests.test_documents_qa.GitHookQA.test_nothing_changed_ignores_existing_dirty_docs) ... ok
 test_repair_passes_and_preexisting_dirty_preserved (system.tests.test_documents_qa.GitHookQA.test_repair_passes_and_preexisting_dirty_preserved) ... ok
 test_scope (system.tests.test_documents_qa.GitHookQA.test_scope) ... ok
@@ -84,6 +87,6 @@ test_unverified_execution_cannot_promote (system.tests.test_research_cycle.Recor
 test_valid_plan_and_execution (system.tests.test_research_cycle.RecordTests.test_valid_plan_and_execution) ... ok
 
 ----------------------------------------------------------------------
-Ran 84 tests in 173.802s
+Ran 87 tests in 20.377s
 
 OK

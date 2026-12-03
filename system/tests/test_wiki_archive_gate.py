@@ -155,6 +155,23 @@ class ArchiveGateTests(unittest.TestCase):
         self.assertEqual(result.returncode, 1)
         self.assertIn("source-unarchived", result.stdout)
 
+    def test_archive_candidates_keep_staged_sources_and_worktree_manifests(self):
+        root = self.make_repo()
+        subprocess.run(["git", "init", "-q", str(root)], check=True, capture_output=True)
+        source = root / "knowledge/sources/staged.md"
+        source.write_text("---\ntype: source\n---\n")
+        _, manifest = self.make_manifest(root)
+        unrelated = root / "README.md"
+        unrelated.write_text("An unrelated edit.\n")
+        subprocess.run(
+            ["git", "-C", str(root), "add", "--", str(source), str(unrelated)],
+            check=True, capture_output=True,
+        )
+        self.assertEqual(changed_paths(root), [
+            source.relative_to(root).as_posix(),
+            manifest.relative_to(root).as_posix(),
+        ])
+
     def test_registered_manifest_rechecked_when_raw_is_git_ignored(self):
         root = self.make_repo()
         subprocess.run(["git", "init", "-q", str(root)], check=True, capture_output=True)
@@ -255,6 +272,34 @@ class ArchiveGateTests(unittest.TestCase):
                 patch.object(wiki_hook, "archive_gate", return_value={"ok": False}), \
                 patch.object(wiki_hook.subprocess, "run", return_value=successful_diff):
             self.assertFalse(wiki_hook.after_edit(root)["ok"])
+
+    def test_edit_with_explicit_paths_checks_only_the_given_archive_paths(self):
+        root = self.make_repo()
+        manifest = Path("raw/figures/gpt/query/edited/manifest.json")
+        completed = subprocess.CompletedProcess([], 0, '{"ok": true}', "")
+        with patch.object(wiki_hook, "changed_archive_paths") as discover, \
+                patch.object(wiki_hook.subprocess, "run", return_value=completed) as run:
+            result = wiki_hook.after_edit(root, [manifest.as_posix(), "README.md"])
+        self.assertTrue(result["ok"])
+        discover.assert_not_called()
+        self.assertEqual(run.call_args_list[0].args[0][-2:], [
+            f":(literal){manifest.as_posix()}", ":(literal)README.md",
+        ])
+        self.assertEqual(run.call_args.args[0][-2:], ["--", manifest.as_posix()])
+        self.assertNotIn("--changed", run.call_args.args[0])
+
+    def test_implicit_archive_edits_use_discovered_paths_and_surface_errors(self):
+        root = self.make_repo()
+        path = "knowledge/sources/new.md"
+        completed = subprocess.CompletedProcess([], 1, '{"ok": false}', "")
+        with patch.object(wiki_hook, "changed_archive_paths", return_value=[path]), \
+                patch.object(wiki_hook.subprocess, "run", return_value=completed) as run:
+            self.assertFalse(wiki_hook.archive_gate(root, None)["ok"])
+        self.assertEqual(run.call_args.args[0][-2:], ["--", path])
+        with patch.object(wiki_hook, "changed_archive_paths", side_effect=ValueError("cannot list changes")):
+            result = wiki_hook.archive_gate(root, None)
+        self.assertFalse(result["ok"])
+        self.assertIn("cannot list changes", result["error"])
 
     def test_session_summary_returns_failure_for_failed_archive_gate(self):
         root = self.make_repo()

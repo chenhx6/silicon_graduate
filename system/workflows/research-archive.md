@@ -78,10 +78,11 @@ python3 system/scripts/wiki_archive_gate.py check --root . --full
 因此被 Git 忽略的 raw 材料丢失也会失败。缺档、错哈希、空清单、外部路径或声明
 路径不存在均返回非零退出码；不自动修复、覆盖、删除或下载。
 
-归档门已接入 `wiki_automation_preflight.py`，每日 runner 与现有 Git 发布脚本会
-执行它；显式 `wiki_hook.py after-edit` 和 `session-summary` 也执行检查。它不是
-安装到 Codex 或 `.git/hooks/` 的全局拦截器，不能发现完全没有登记的下载。技能入口为
-`.agents/skills/research-archive/SKILL.md`；`AGENTS.md` 负责在任务开始时路由到本规则。
+`wiki_hook.py after-edit` 和 `session-summary` 定向核验编辑涉及的来源页与清单。
+省略路径时采用暂存、未暂存和未跟踪的归档相关变动。Git 忽略的清单可显式传入。
+每日 runner 和 Git 发布脚本通过 `wiki_automation_preflight.py` 复核整个 `--changed`
+范围，包括已有登记。未登记的下载仍需按技能入口 `.agents/skills/research-archive/SKILL.md`
+记录，任务路由见 `AGENTS.md`。
 
 `--full` 用于全库缺档盘点。历史缺口单列恢复队列，不自动降低检查标准、修改原件
 哈希或清除 review 状态；有界检查通过不等于全库已完成归档。

@@ -1142,6 +1142,12 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-hpge-summing-20261203]] — HPGe 实测峰面积、核数据分母、簇内真符合求和与近远几何双比。
+- [[lnhb-ddep-eu152-decay-2004]] — LNHB 评价分支与光子能量。
+- [[kulp-2007-eu152-coincidences]] — ¹⁵²Sm 双线及符合效率原文。
+- [[nuclear-experiment-methods-and-data-analysis-courses-20261201]] — 课件与课程原件入口，串联 HPGe 标定、少计数拟合和 γ–γ 符合。
+- [[li-zhihuan-experimental-data-analysis-case-followup-20261202]] — EURICA 实测标准源谱复算，及 PPAC、DSSD、运动学与衰变案例的对照验收。
+
 ### 133Ce深入学习与两篇学位论文补充
 
 - [[paul-1991-n75-electromagnetic-properties-triaxiality]] — N=75带内电磁量的原实验/模型与WK22引用谱系；非现代Band4时钟或actual输入。
