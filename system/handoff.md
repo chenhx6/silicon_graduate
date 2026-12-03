@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-02
 ---
 
+## 2026-12-03 — P–ADO 的 $E2$ 占优判定
+
+原配平算例支持负号，光子强度份额横跨 50%。校订版第 3 页修正显式式，第 7–8 页用同真值和同误差比较保留四阶的 $26^\circ/90^\circ$ 有限窗。该设计注入可排除 $M1$ 主导，未知相关系数时亦可。弱取向及旧 Pr 实测仍留双主导分支。后续用真实同门的首击、共同分母和响应标定核验。见 [[pado-dominance-20261203-source]] 和[回执](../outputs/plans/20261203-pado-balanced/README.md#续研报告校订)。稳定指针为 `main` 的 `research: test single-point P-ADO dominance at the 50 percent boundary`。
+
 ## 2026-12-03 — P–ADO 有限角组与旧角组复算
 
 用共同强度分母导出有限角组的干涉定号和四阶全配平方法。逐个自旋检验有向支和物理幅度，给出有限线段的 68.27% 覆盖构造。旧 Pr 747.3 keV 的全宽度校准外包络为负且跨过 −1。后续实验需要同门首击记录、共同分母和联合误差。见 [[pado-balanced-angles-20261203-source]] 与[双稿回执](../outputs/plans/20261203-pado-balanced/README.md)。稳定指针为 `main` 的 `research: balance finite angle groups for single-point P-ADO`。

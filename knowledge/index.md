@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-dominance-20261203-source]] — 单点判定主导多极的角响应、误差门槛及布居边界。
 - [[pado-balanced-angles-20261203-source]] — P–ADO 有限角组配平、干涉定号、线段覆盖与旧角组复算。
 - [[pado-one-sigma-20261202-source]] — P–ADO 的一维剖面、定向投影覆盖、窄支反例和中文方法稿。
 - [[pado-single-point-20261202-source]] — P–ADO 单点混合比、双几何注入、三核实测复算与特殊角组。

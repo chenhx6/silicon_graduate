@@ -7595,3 +7595,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-03] research | P–ADO finite-acceptance identification
 
 - Derived and checked the interference-only and full-balancing angular conditions, the physical segment confidence set, and the old-geometry Pr result. Linked source and local reports in the project handoff.
+
+## [2026-12-03] research | P–ADO 单点主导多极验收
+
+- 校订配平手算式，按光子强度份额 50% 判决。全宽度复算显示原配平示例无法判定主导成分，保留四阶的 $26^\circ/90^\circ$ 半宽 $3^\circ$ 设计在指定注入和误差下可支持 $E2$ 占优。分析边界和报告见 [[pado-dominance-20261203-source]]。

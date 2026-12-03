@@ -22,6 +22,8 @@ tags: [pado, mixing-ratio, spin-alignment, finite-geometry, confidence-set]
 
 # P–ADO 有限角组配平与单点混合比续研
 
+第 3 页显式式的校订、主导多极判据和有限角窗复算见 [[pado-dominance-20261203-source]]。
+
 ## Bibliographic Record
 
 本地续研报告、中文方法稿与计算包的字节身份由 `raw_file` 清单绑定。研究报告第 1–3 页给共同分母、角矩条件、相位与自旋判据，第 4–6 页给覆盖、模拟、仪器与旧角组实测复算。论文使用《原子核物理评论》官方模板。

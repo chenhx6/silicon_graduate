@@ -36,6 +36,12 @@
       "contract": "outputs/plans/20261203-pado-balanced/paper/contract.json",
       "receipt": "outputs/plans/20261203-pado-balanced/paper/qa.local.json",
       "active": false
+    },
+    {
+      "id": "pado-balanced-revised-report",
+      "contract": "outputs/plans/20261203-pado-balanced/revision/contract.json",
+      "receipt": "outputs/plans/20261203-pado-balanced/revision/qa.local.json",
+      "active": false
     }
   ]
 }
