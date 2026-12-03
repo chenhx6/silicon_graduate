@@ -16,7 +16,7 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-Current task: the earlier synthesis-planning round is complete, and a new four-source gamma-spectroscopy-method ingest has been attached to this project as additional evidence about how `delta` extraction can still remain assumption- or branch-dependent even when DCO, polarization, or ICC constraints are added.
+Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The precision study established two geometry-independent rank-two aliases, conditional quantitative extraction for the 783.5-keV line in 80Se, and a fixed-error precision limit for the standard 5→4 injection. The experimental extension needs matched acceptance and covariance evidence. See [[pado-precision-20261203-source]].
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].
 
@@ -30,7 +30,7 @@ High-risk scope boundary: keep Draper/Cejnar `sigma`, project/user `sigma/I`, La
 
 Why is it unsafe or model-dependent to preset a single `sigma/I` value when extracting in-beam gamma-ray mixing ratios from angular-distribution and polarization observables?
 
-2026-12-01 确立的 P–ADO 研究目标是从同一条跃迁的一个实测 $(P,R_{\mathrm{ADO}})$ 点及其误差得到有符号的 $E2/M1$ 混合比 $\delta$ 的估计及不确定度。沿用磁子态离散高斯布居，宽度 $\sigma/I$ 未知。PDM 是一种候选方案，可以与直接在观测平面联合拟合的结果比较。两者使用相同的前向响应、测量精度和取向范围，核对参数对代回后的残差及其二维相容范围。见 [[yamazaki-1967-aligned-angular-coefficients]]、[[pdm-two-geometry-recovery-20261125-source]]、[[pdm-signed-jacobian-maps-20261126-source]]。
+单点 P–ADO 课题以工作目录的 [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md) 为研究定义。目标是从同一条跃迁的一对实测观测得到有符号的 $E2/M1$ 混合比 $\delta$ 的中心值和精度足以使用的约 68.27% 一维不确定度。实测中心、误差和几何随原实验固定，离散高斯取向宽度 $\sigma/I_i$ 遍历全域。保留全部相容分支，区分精确同点、观测误差下的混淆和唯一分支约束过宽。定号及判别主导多极是中间检验。PDM 和其它候选以共同输入比较覆盖与精度。见 [[yamazaki-1967-aligned-angular-coefficients]]、[[pado-one-sigma-20261202-source]]、[[pado-balanced-angles-20261203-source]]。
 
 在 125°/90° 的冻结 P–ADO 注入 `O02`，真值为 $\delta=-5$、$\sigma/I=0.30$。在真值宽度截面，仅按观测吻合度取角峰，取正切得到 $-5.005$，同一截面乘绝对雅可比后得到 $-0.547$。在宽度域积分后，两种角峰的正切分别为 $-1.080$ 和 $-0.608$。这是既有 `results.json` 的 `old_injections/O02/diagnostics` 四项对照，在该案例中小幅值峰来自中心以外的观测权重及其映射。见 [[pdm-two-geometry-recovery-20261125-source]]。
 
@@ -143,7 +143,15 @@ $$
 
 在指定 80 个生成场景中，保留四阶的圆盘评估确定了 13 个 $M1$ 与 9 个带符号的 $E2$ 占优。配平线段评估确定了 12 个 $M1$ 占优。弱取向的两种主导分支和旧 Pr 实测点的相容性边界继续保留。实验验收以同门共同分母、有效角矩与联合误差为输入。两几何中的同误差量级用于模拟比较，实际计数和共同接受度仍须验证。全配平 $5\to4$ 的显式公式采用校订版第 3 页。
 
-使用原 $^{135}$Pr 747.3 keV 中心和有效角响应时，边缘误差若能达到 $(0.050,0.040)$，可在未知相关系数下把 68.27% 集合包围于 $[-0.925,-0.374]$。实际不确定度和中心仍须复测。对 $26^\circ/90^\circ$ 注入，若布居偏离单一高斯而为两种宽度的混合，存在 $M1$ 占优的回代见证。真实样品的有效布居和共同门是新测量的主要边界。
+原 $^{135}$Pr 747.3 keV 点的对称工作误差为 $(0.105,0.040)$，其中 $0.105$ 为 Lv 等表 1 所报偏振两侧误差幅度的平均。旧报告的 $(0.050,0.040)$ 及相应 $[-0.925,-0.374]$ 属于假设精度下的灵敏度计算。实测点的结论须由原发表的中心、误差和几何支持。对 $26^\circ/90^\circ$ 注入，若布居偏离单一高斯而为两种宽度的混合，存在 $M1$ 占优的回代见证。真实样品的有效布居和共同门是新测量的主要边界。
+
+## 单点混合比的精度与全局适用域
+
+[[pado-precision-20261203-source]] 给出全取向无先验的 68.27% 反演和精度上界。用共分母 Bernstein 包围连续的混合比箱及取向域，校准白化矩形外侧距离的最不利角点概率。只知两项边缘高斯误差时，用原坐标矩形与尾概率并集界，保留未知相关性。整数 $1\to1$ 的 $\delta=-0.5,-2$ 在相同 $s$ 的二阶角分布和偏振系数完全相同。半整数 $3/2\to5/2$ 的 $(\delta,s)=(0.1,0.80)$ 与约 $(2.8,1.45647)$ 也有相同二阶量。秩四不可达，单线更换角组不解开这两对。较高自旋的全域同点须按实际秩四响应检验。
+
+在同协方差高斯误差下，两个参数状态的白化均值距离为 $d$。若 $\delta$ 间隔大于目标区间直径，覆盖至少为 $\gamma$ 的任何置信集合，在任一状态下同时覆盖真值且达到该宽度的概率至多为 $\Phi(d-\Phi^{-1}(\gamma))$。任一点估计在相隔两状态上达到小于半间隔误差的最坏点成功率至多为 $\Phi(d/2)$。对保留四阶的 $5\to4$ 有限窗注入，$\delta=-5$ 和 $-2.99$ 的已回代竞争点给 $d=0.9004$。绝对精度 $\pm1$ 的点估计在两状态的较低成功率至多 67.4%。这约束固定条件的重复测量。
+
+以发表角组及工作响应复算 $^{80}$Se 783.5 keV，得到 $\hat\delta=-1.586$，只用两项边缘误差的保守集合约 $[-1.829,-1.399]$。Pr 747.3 keV 原发表误差经对称化后，集合仍跨越 $-1$。Se 419.1 keV 的大正分支位于取向边界且与文献不同输入的结果冲突，应作为门谱和有效响应的反例检查。选取理想有限窗 $(\theta_P,\theta_a,\theta_b)=(90^\circ,78.5^\circ,3^\circ)$ 时，$-5$ 注入中心的 68.27% 集合约 $[-5.953,-4.031]$。相同噪声的 4,096 次重放中，984 次返回覆盖且总宽不超过 2 的有符号单支，完整落在 $[-6,-4]$ 内的仅 14 次。只用边缘误差时，同一个模拟中心的区间为约 $[-6.206,-0.734]$。这是固定工作误差的重新生成模拟。半整数大幅比的真实同门阳性基准尚缺。出处与范围见 [[biswas-2026-o6-like-80se-polarization-mixing]]、[[lv-2022-evidence-against-wobbling-135pr]]、[[guo-2022-low-spin-wobbling-187au]]。
 
 ## Synthesis Readiness
 
