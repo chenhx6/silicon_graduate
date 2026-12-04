@@ -82,6 +82,8 @@ tags: [dsam, gamma-spectroscopy, lifetime, side-feeding, contamination, stopping
 
 ⁷⁴Br 的逐门 ROOT 直方图、速度轨迹数据库、各角接受度与联合拟合输出未取得。后续可从同次采集的薄靶速度参照与厚靶线形出发，建立可传播到分支和绝对强度的寿命误差。
 
+薄靶与厚靶为两次不同配置时的校准边界，以及同一能级的两支绝对强度复算，见 [[li-zhihuan-velocity-strength-20261204]]。
+
 ## Human Review
 
 主会话核对原刊图表、六组矢量数据与合成模型。独立 Agent 回核 Singh 和 Sun 的真实选门、侧馈、阻止本领及先验含义。

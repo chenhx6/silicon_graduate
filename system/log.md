@@ -7629,3 +7629,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-04 — 李智焕课程 DSAM 线形
 
 - 回读 ⁷⁴Br 发表的六幅谱，核对观测净峰、污染分量与共享时间尺度。用外部实测例核查停止和侧馈约束，见 [[li-zhihuan-dsam-20261204]]。
+
+## 2026-12-04 — 李智焕课程薄靶测速与绝对强度
+
+- 回读 ¹³¹Ce 原刊的薄靶峰距及厚靶窗口质心，核查两类馈入约束。复算 ¹³³Cs 同态两支的绝对强度、共同寿命协方差和支比，见 [[li-zhihuan-velocity-strength-20261204]]。

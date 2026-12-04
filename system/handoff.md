@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-04
 ---
 
+## 2026-12-04 — 李智焕课程薄靶测速与绝对强度
+
+从 ¹³¹Ce 原刊回读 plunger 的移位／静止峰距与厚靶两角质心，分别核对初速度、减速和馈入的约束。以 ¹³³Cs 同一初态两支演练寿命协方差及支比抵消。见 [[li-zhihuan-velocity-strength-20261204]] 和[复算回执](../outputs/plans/20261204-li-course-velocity-strength.md)。续接弱带间分支、上限及 $Q_t$ 换算。
+
 ## 2026-12-04 — 李智焕课程迁移的 DSAM 线形
 
 读取 ⁷⁴Br 两角组三条实测线形，复算污染峰、角位移和拟合残差。合成计数检验侧馈遗漏与减速共尺度，兼查 ¹³¹Ce 和 ³¹S 原文的校准。见 [[li-zhihuan-dsam-20261204]] 与[回执](../outputs/plans/20261204-li-course-dsam.md)。
