@@ -96,3 +96,5 @@ tags: [fast-timing, gcd, prd, lifetimes, cs133, feeding, censoring]
 ## Promotion or Rejection History
 
 2026-12-03 登记实测发表图的复算、独立瞬发校准、本底与未识别馈入的定量边界。[复算回执](../../outputs/plans/20261203-li-course-fast-timing.md)
+
+同门位移和未位移峰的距离复算及直接馈入门见 [[li-zhihuan-rdds-20261204]]。

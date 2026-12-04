@@ -7621,3 +7621,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-03 — 李智焕课程实测快定时
 
 - 读取 ¹³³Cs 已发表正反计时谱，核对删失卷积、瞬发零点、时间窗与侧馈控制。归档 ENSDF 评价及旧快定时参考条目，见 [[li-zhihuan-fast-timing-20261203]]。
+
+## 2026-12-04 — 李智焕课程反冲距离复算
+
+- 回读 ⁹⁸Ru 单环退取向校正和 ¹⁵⁶Dy 直接馈入门的实测两峰，核对总强度、导数、馈入残量和束流曝光，见 [[li-zhihuan-rdds-20261204]]。
