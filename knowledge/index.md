@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-weak-branch-20261204]] — ¹⁰⁰Ru 的门谱和分支闭合，¹⁶³Lu 的实际弱支上限与四极矩。
 - [[li-zhihuan-velocity-strength-20261204]] — ¹³¹Ce 薄靶测速与厚靶质心，¹³³Cs 双支绝对强度及协方差。
 - [[li-zhihuan-dsam-20261204]] — ⁷⁴Br 两角实测谱、污染峰、侧馈与减速时间尺度。
 - [[li-zhihuan-rdds-20261204]] — ⁹⁸Ru 与 ¹⁵⁶Dy 实测反冲距离、同门峰和 DDCM 导数分母。

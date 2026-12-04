@@ -7633,3 +7633,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-04 — 李智焕课程薄靶测速与绝对强度
 
 - 回读 ¹³¹Ce 原刊的薄靶峰距及厚靶窗口质心，核查两类馈入约束。复算 ¹³³Cs 同态两支的绝对强度、共同寿命协方差和支比，见 [[li-zhihuan-velocity-strength-20261204]]。
+
+## 2026-12-04 — 李智焕课程弱带间分支与上限
+
+- 复算 ¹⁰⁰Ru 千分级和百分级弱支的谱窗及出射分母，核对 ¹⁶³Lu 不同采集的带间上限、混合比双解和四极矩，见 [[li-zhihuan-weak-branch-20261204]]。
