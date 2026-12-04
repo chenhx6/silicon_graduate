@@ -7625,3 +7625,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-04 — 李智焕课程反冲距离复算
 
 - 回读 ⁹⁸Ru 单环退取向校正和 ¹⁵⁶Dy 直接馈入门的实测两峰，核对总强度、导数、馈入残量和束流曝光，见 [[li-zhihuan-rdds-20261204]]。
+
+## 2026-12-04 — 李智焕课程 DSAM 线形
+
+- 回读 ⁷⁴Br 发表的六幅谱，核对观测净峰、污染分量与共享时间尺度。用外部实测例核查停止和侧馈约束，见 [[li-zhihuan-dsam-20261204]]。

@@ -100,3 +100,5 @@ Dewald 图 42 左中各读得 22 个距离点。沿作者给寿命的区间约 2
 ## Promotion or Rejection History
 
 2026-12-04 写入实际峰面积与求导分母的证据，保留单环读图的归一差异和数据边界。[复算回执](../../outputs/plans/20261204-li-course-rdds.md)
+
+厚靶实测线形和停止时间尺度条件见 [[li-zhihuan-dsam-20261204]]。

@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-dsam-20261204]] — ⁷⁴Br 两角实测谱、污染峰、侧馈与减速时间尺度。
 - [[li-zhihuan-rdds-20261204]] — ⁹⁸Ru 与 ¹⁵⁶Dy 实测反冲距离、同门峰和 DDCM 导数分母。
 - [[li-zhihuan-fast-timing-20261203]] — ¹³³Cs 实测快定时矢量谱、PRD、窗口和侧馈控制。
 - [[ensdf-cs133-adopted-2011-fast-timing-lineage]] — ¹³³Cs 评价半衰期与旧快定时输入的来源关系。
