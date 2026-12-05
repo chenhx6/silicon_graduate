@@ -7649,3 +7649,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程多门复用与事件重抽
 
 - 复算课程 ¹⁵²Sm 两两峰盒和三重构造，验证共享事件及重估时间背景缩放对门和、门差和门比区间的影响，见 [[li-zhihuan-event-resampling-20261205]]。
+
+## 2026-12-05 — 李智焕课程随机窗缩放留出
+
+- 复算课程远近等宽侧窗、跨子核留出盒及分层缩放的注入误报和净信号回收，见 [[li-zhihuan-background-transfer-20261205]]。

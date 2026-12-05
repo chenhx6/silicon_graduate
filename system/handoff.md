@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程随机窗缩放与分层留出
+
+复算 EURICA 等宽远近时间壳层和跨子核能区预测，检验本底缩放跨时间块与探测器对迁移时的误差。见 [[li-zhihuan-background-transfer-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-background-transfer.md)。续接束相位、非平稳本底和独立时间块留出。
+
 ## 2026-12-05 — 李智焕课程多门复用与事件重抽
 
 用课程 ¹⁵²Sm 三组保存峰盒构造逐格一致的两击／三击样本，核对真实双门投影和事件并集的分母。比较事件联动重抽、独立重抽及冻结时间缩放对和、差、比值的误差。见 [[li-zhihuan-event-resampling-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-event-resampling.md)。续接本底缩放的探测器对、能量与时间块迁移。
