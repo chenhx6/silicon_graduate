@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-changepoint-20261205]] — 时钟断点、有效曝光、报警延迟与短块寿命偏差。
 - [[li-zhihuan-partial-pooling-20261205]] — 稀疏运行校准的部分汇聚、相反像素漂移和独立报警。
 - [[li-zhihuan-sparse-auxiliaries-20261205]] — 稀疏侧窗与迁移标定的联合寿命拟合、零控制子集和阈值校准。
 - [[li-zhihuan-spatial-ownership-20261205]] — DSSD 邻位找回、重植入抢占与有符号位置校准。

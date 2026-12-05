@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程迁移中的运行变点与短块校准
+
+核对 Gerst 的重置和停束，整块留出比较曝光校正、报警延迟、离线回溯和新段启动校准。见 [[li-zhihuan-changepoint-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-changepoint.md)。续接缓漂、短时毛刺及再标定周期。
+
 ## 2026-12-05 — 李智焕进阶 6.3 的部分汇聚与运行漂移
 
 复算等宽时间片，比较局部与部分汇聚的验收预测，用独立监测和整块留出检验两处相反像素漂移。见 [[li-zhihuan-partial-pooling-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-partial-pooling.md)。续接变点切分、短运行校准和报警延迟。
