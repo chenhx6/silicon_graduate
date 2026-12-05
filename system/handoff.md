@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕进阶 6.3 的部分汇聚与运行漂移
+
+复算等宽时间片，比较局部与部分汇聚的验收预测，用独立监测和整块留出检验两处相反像素漂移。见 [[li-zhihuan-partial-pooling-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-partial-pooling.md)。续接变点切分、短运行校准和报警延迟。
+
 ## 2026-12-05 — 李智焕进阶 6.3 的稀疏辅助计数
 
 复算低计数保存谱及非等宽重分箱，用独立留出比较固定侧窗和迁移率、联合计数似然及近峰标记。见 [[li-zhihuan-sparse-auxiliaries-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-sparse-auxiliaries.md)。续接运行和像素辅助率的部分汇聚与整块漂移留出。
