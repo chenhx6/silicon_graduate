@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程同像素重植入竞争
+
+复算第 6.2 节植入和候选重数，区分固定窗占用与已知植入之后的重植入概率。留出检验最近归属、下次植入截尾和一对一竞争。见 [[li-zhihuan-reimplant-competition-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-reimplant-competition.md)。续接 ²¹⁰Ra 的邻位空间迁移及其与重植入竞争的耦合。
+
 ## 2026-12-05 — 李智焕课程双 α 链的反时与错像素控制
 
 复算第 6.2 节双能框和换序溢出界，区分整段错配、固定第一命中的错配和同能污染标记。见 [[li-zhihuan-double-alpha-controls-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-double-alpha-controls.md)。续接重植入竞争下的子命中归属、硬 veto 与竞争匹配。

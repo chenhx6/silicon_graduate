@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-reimplant-competition-20261205]] — 候选重数、重植入截尾和允许空配对的竞争归属。
 - [[li-zhihuan-double-alpha-controls-20261205]] — 双 α 能框、换序溢出界与共享命中下的对照。
 - [[li-zhihuan-decay-block-holdout-20261205]] — 植入衰变侧窗实测复算、束相位漂移和整块留出。
 - [[li-zhihuan-background-transfer-20261205]] — 实测随机时窗、跨能区负对照和分层留出。

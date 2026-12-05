@@ -7661,3 +7661,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程双 α 链控制
 
 - 复算双能框、换序溢出界和 SHIP 末级偶然率。用共享候选流检验反时、错像素和同能标记，见 [[li-zhihuan-double-alpha-controls-20261205]]。
+
+## 2026-12-05 — 李智焕课程同像素重植入竞争
+
+- 区分课程植入行与候选引用，检验独立留出中的最近归属、重植入截尾、一对一概率及寿命拟合，见 [[li-zhihuan-reimplant-competition-20261205]]。
