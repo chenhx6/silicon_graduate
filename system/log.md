@@ -7681,3 +7681,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程迁移中的运行变点
 
 - 核对跨 DAQ 重置和联合活时间，用整块留出检验停采误报、变点延迟和启动校准，见 [[li-zhihuan-changepoint-20261205]]。
+
+## 2026-12-06 — 李智焕课程迁移中的缓漂与短脉冲
+
+- 复算有符号 `hcross` 分箱，用独立回放比较缓漂、两类毛刺及校准周期，见 [[li-zhihuan-drift-response-20261206]]。
