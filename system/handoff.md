@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕进阶 6.3 的稀疏辅助计数
+
+复算低计数保存谱及非等宽重分箱，用独立留出比较固定侧窗和迁移率、联合计数似然及近峰标记。见 [[li-zhihuan-sparse-auxiliaries-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-sparse-auxiliaries.md)。续接运行和像素辅助率的部分汇聚与整块漂移留出。
+
 ## 2026-12-05 — 李智焕 ²¹⁰Ra 课例的邻位迁移与植入竞争
 
 复算 ²¹¹Ac 三类空间和 ²¹⁰Ra 同像素能窗，检验邻位找回、更晚植入抢占和方向校准漂移。见 [[li-zhihuan-spatial-ownership-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-spatial-ownership.md)。续接进阶 6.3 的低计数控制与联合拟合。

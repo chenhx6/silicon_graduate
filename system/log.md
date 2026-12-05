@@ -7669,3 +7669,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕 ²¹⁰Ra 课例的邻位迁移与植入竞争
 
 - 复算保存谱的空间和能窗差异，用独立校准与留出区分邻位找回、植入抢占及活时间，见 [[li-zhihuan-spatial-ownership-20261205]]。
+
+## 2026-12-05 — 李智焕进阶 6.3 的稀疏辅助计数
+
+- 复算非等宽重分箱，检验稀疏侧窗、迁移标定以及近峰标记进入联合寿命似然后的留出表现，见 [[li-zhihuan-sparse-auxiliaries-20261205]]。
