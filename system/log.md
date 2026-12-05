@@ -7657,3 +7657,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程植入–衰变整块留出
 
 - 复算进阶 6.2 节正负侧窗和能区份额，量化独立整块留出的相位漂移、停采、末端和首候选观察过程，见 [[li-zhihuan-decay-block-holdout-20261205]]。
+
+## 2026-12-05 — 李智焕课程双 α 链控制
+
+- 复算双能框、换序溢出界和 SHIP 末级偶然率。用共享候选流检验反时、错像素和同能标记，见 [[li-zhihuan-double-alpha-controls-20261205]]。
