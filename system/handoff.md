@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程多门复用与事件重抽
+
+用课程 ¹⁵²Sm 三组保存峰盒构造逐格一致的两击／三击样本，核对真实双门投影和事件并集的分母。比较事件联动重抽、独立重抽及冻结时间缩放对和、差、比值的误差。见 [[li-zhihuan-event-resampling-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-event-resampling.md)。续接本底缩放的探测器对、能量与时间块迁移。
+
 ## 2026-12-05 — 李智焕课程低计数偏振与同能污染
 
 回读 EXILL 源测和裂变的效率零点，复算 AGATA 两个 E2 控制的归一。通过峰窗、侧窗及污染伴随门量化同能污染、零点迁移和传递率做错时的分支偏好。见 [[li-zhihuan-polarization-controls-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-polarization-controls.md)。续接共同事例的多门计数与事件级误差。

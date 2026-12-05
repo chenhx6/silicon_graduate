@@ -7645,3 +7645,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程低计数偏振控制
 
 - 对账 EXILL 两次采集的效率零点和 AGATA 控制线，量化侧窗与同能污染伴随门对符号推断的不同作用，见 [[li-zhihuan-polarization-controls-20261205]]。
+
+## 2026-12-05 — 李智焕课程多门复用与事件重抽
+
+- 复算课程 ¹⁵²Sm 两两峰盒和三重构造，验证共享事件及重估时间背景缩放对门和、门差和门比区间的影响，见 [[li-zhihuan-event-resampling-20261205]]。
