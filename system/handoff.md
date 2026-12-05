@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-06
 ---
 
+## 2026-12-06 — 李智焕 HPGe 课例的增益漂移与合谱
+
+复算公开标准源谱的能区留出，比较逐块对齐和原箱联合拟合，检验共享刻度误差对峰位覆盖及产额比的影响。见 [[li-zhihuan-gain-alignment-20261206]] 和[复算回执](../outputs/plans/20261206-li-course-gain-alignment.md)。续接近邻峰线形、弱支产额和上限。
+
 ## 2026-12-06 — 李智焕课程迁移中的缓漂、短脉冲与校准周期
 
 复算 EURICA 保存有符号时差，用独立运行区分物理脉冲、监测毛刺与缓漂，分别比较控制采集和在线更新周期。见 [[li-zhihuan-drift-response-20261206]] 和[复算回执](../outputs/plans/20261206-li-course-drift-response.md)。续接用真实校准线检验增益漂移、合谱与校准误差传播。

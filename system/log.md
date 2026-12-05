@@ -7685,3 +7685,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-06 — 李智焕课程迁移中的缓漂与短脉冲
 
 - 复算有符号 `hcross` 分箱，用独立回放比较缓漂、两类毛刺及校准周期，见 [[li-zhihuan-drift-response-20261206]]。
+
+## 2026-12-06 — 李智焕 HPGe 课例的增益漂移与合谱
+
+- 复算 HPGe 源谱留出线，用逐块回放检验窄窗面积、合谱展宽与共享刻度误差，见 [[li-zhihuan-gain-alignment-20261206]]。
