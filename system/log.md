@@ -7653,3 +7653,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程随机窗缩放留出
 
 - 复算课程远近等宽侧窗、跨子核留出盒及分层缩放的注入误报和净信号回收，见 [[li-zhihuan-background-transfer-20261205]]。
+
+## 2026-12-05 — 李智焕课程植入–衰变整块留出
+
+- 复算进阶 6.2 节正负侧窗和能区份额，量化独立整块留出的相位漂移、停采、末端和首候选观察过程，见 [[li-zhihuan-decay-block-holdout-20261205]]。

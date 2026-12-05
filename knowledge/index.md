@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-decay-block-holdout-20261205]] — 植入衰变侧窗实测复算、束相位漂移和整块留出。
 - [[li-zhihuan-background-transfer-20261205]] — 实测随机时窗、跨能区负对照和分层留出。
 - [[li-zhihuan-event-resampling-20261205]] — 三峰盒的三重符合边界、跨门复用和时间缩放的联合重抽。
 - [[li-zhihuan-polarization-controls-20261205]] — 实测偏振零点迁移、连续本底与同能污染的联合计数检验。

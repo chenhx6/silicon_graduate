@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程植入–衰变整块留出
+
+复算第 6.2 节等宽侧窗和长延迟能区差异，用完整合成运行对比冻结相位模型、独立监测、曝光掩码与首候选。见 [[li-zhihuan-decay-block-holdout-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-decay-block-holdout.md)。续接母子能窗、异像素与反时控制如何区分长寿命污染和偶然本底。
+
 ## 2026-12-05 — 李智焕课程随机窗缩放与分层留出
 
 复算 EURICA 等宽远近时间壳层和跨子核能区预测，检验本底缩放跨时间块与探测器对迁移时的误差。见 [[li-zhihuan-background-transfer-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-background-transfer.md)。续接束相位、非平稳本底和独立时间块留出。
