@@ -7641,3 +7641,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程弱线多角与偏振
 
 - 回读 ¹⁶³Lu 双门谱及角响应，核对两根的条件 E2 强度、DCO 门向和偏振计数功效。归档 Jensen 2004 方法原件，见 [[li-zhihuan-angular-branches-20261205]]。
+
+## 2026-12-05 — 李智焕课程低计数偏振控制
+
+- 对账 EXILL 两次采集的效率零点和 AGATA 控制线，量化侧窗与同能污染伴随门对符号推断的不同作用，见 [[li-zhihuan-polarization-controls-20261205]]。

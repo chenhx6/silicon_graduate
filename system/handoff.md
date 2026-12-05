@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕课程低计数偏振与同能污染
+
+回读 EXILL 源测和裂变的效率零点，复算 AGATA 两个 E2 控制的归一。通过峰窗、侧窗及污染伴随门量化同能污染、零点迁移和传递率做错时的分支偏好。见 [[li-zhihuan-polarization-controls-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-polarization-controls.md)。续接共同事例的多门计数与事件级误差。
+
 ## 2026-12-05 — 李智焕课程弱线多角联合拟合
 
 回读 ¹⁶³Lu 476 keV 双门谱与同自旋响应，归档判定 DCO 角组门向的刊版原件。保留实测两根及各自的 E2 份额，用独立偏振注入量化混峰稀释。见 [[li-zhihuan-angular-branches-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-angular-branches.md)。续接低计数偏振的效率和本底联合拟合。
