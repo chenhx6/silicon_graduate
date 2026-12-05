@@ -1144,6 +1144,8 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-angular-branches-20261205]] — ¹⁶³Lu 弱线实测双门谱、角量双解与偏振计数检验。
+- [[jensen-2004-lu163-coexisting-wobbling]] — 157 MeV 采集的角矩阵门向与 DCO 参考曲线。
 - [[li-zhihuan-weak-branch-20261204]] — ¹⁰⁰Ru 的门谱和分支闭合，¹⁶³Lu 的实际弱支上限与四极矩。
 - [[li-zhihuan-velocity-strength-20261204]] — ¹³¹Ce 薄靶测速与厚靶质心，¹³³Cs 双支绝对强度及协方差。
 - [[li-zhihuan-dsam-20261204]] — ⁷⁴Br 两角实测谱、污染峰、侧馈与减速时间尺度。

@@ -7637,3 +7637,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-04 — 李智焕课程弱带间分支与上限
 
 - 复算 ¹⁰⁰Ru 千分级和百分级弱支的谱窗及出射分母，核对 ¹⁶³Lu 不同采集的带间上限、混合比双解和四极矩，见 [[li-zhihuan-weak-branch-20261204]]。
+
+## 2026-12-05 — 李智焕课程弱线多角与偏振
+
+- 回读 ¹⁶³Lu 双门谱及角响应，核对两根的条件 E2 强度、DCO 门向和偏振计数功效。归档 Jensen 2004 方法原件，见 [[li-zhihuan-angular-branches-20261205]]。
