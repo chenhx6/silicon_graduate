@@ -7665,3 +7665,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-05 — 李智焕课程同像素重植入竞争
 
 - 区分课程植入行与候选引用，检验独立留出中的最近归属、重植入截尾、一对一概率及寿命拟合，见 [[li-zhihuan-reimplant-competition-20261205]]。
+
+## 2026-12-05 — 李智焕 ²¹⁰Ra 课例的邻位迁移与植入竞争
+
+- 复算保存谱的空间和能窗差异，用独立校准与留出区分邻位找回、植入抢占及活时间，见 [[li-zhihuan-spatial-ownership-20261205]]。

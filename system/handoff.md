@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-05
 ---
 
+## 2026-12-05 — 李智焕 ²¹⁰Ra 课例的邻位迁移与植入竞争
+
+复算 ²¹¹Ac 三类空间和 ²¹⁰Ra 同像素能窗，检验邻位找回、更晚植入抢占和方向校准漂移。见 [[li-zhihuan-spatial-ownership-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-spatial-ownership.md)。续接进阶 6.3 的低计数控制与联合拟合。
+
 ## 2026-12-05 — 李智焕课程同像素重植入竞争
 
 复算第 6.2 节植入和候选重数，区分固定窗占用与已知植入之后的重植入概率。留出检验最近归属、下次植入截尾和一对一竞争。见 [[li-zhihuan-reimplant-competition-20261205]] 和[复算回执](../outputs/plans/20261205-li-course-reimplant-competition.md)。续接 ²¹⁰Ra 的邻位空间迁移及其与重植入竞争的耦合。
