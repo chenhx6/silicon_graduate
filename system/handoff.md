@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## 2026-12-07 — 李智焕 HPGe 课例的近邻峰与单侧上限
+
+复算 79–81 keV 实测合并峰的窗口及尾部依赖，用四块回放比较原箱、对齐合谱、弱峰误报与上限覆盖。见 [[li-zhihuan-close-peaks-20261207]] 和[复算回执](../outputs/plans/20261207-li-course-close-peaks.md)。续接独立孤峰尾形的能区及率条件迁移。
 
 ## 2026-12-06 — 李智焕 HPGe 课例的增益漂移与合谱
 

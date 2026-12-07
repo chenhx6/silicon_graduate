@@ -1144,6 +1144,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[li-zhihuan-close-peaks-20261207]] — HPGe 近邻峰的尾部控制、原箱联合拟合与弱峰上限。
 - [[li-zhihuan-gain-alignment-20261206]] — HPGe 留出线、逐块对齐和共享刻度协方差。
 - [[li-zhihuan-drift-response-20261206]] — 有符号时差、缓漂与脉冲控制、采集和更新周期。
 - [[li-zhihuan-changepoint-20261205]] — 时钟断点、有效曝光、报警延迟与短块寿命偏差。

@@ -7689,3 +7689,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-06 — 李智焕 HPGe 课例的增益漂移与合谱
 
 - 复算 HPGe 源谱留出线，用逐块回放检验窄窗面积、合谱展宽与共享刻度误差，见 [[li-zhihuan-gain-alignment-20261206]]。
+
+## 2026-12-07 — 李智焕 HPGe 课例的近邻峰与单侧上限
+
+- 复算 ¹³³Ba 近邻谱的线形敏感性，比较原箱联合和对齐合谱的弱峰误报、面积及上限，见 [[li-zhihuan-close-peaks-20261207]]。
