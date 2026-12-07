@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-03
+updated: 2026-12-08
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -16,7 +16,7 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The precision study established two geometry-independent rank-two aliases, conditional quantitative extraction for the 783.5-keV line in 80Se, and a fixed-error precision limit for the standard 5→4 injection. Apply the inference to ordinary lines with their original angular groups and uncertainties. Report the precision and any competing branches found for each line. See [[pado-precision-20261203-source]].
+Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The recommended analysis in [[pado-solution-20261208-source]] uses a forward fit and inverts endpoint-calibrated prediction boxes over the full alignment family. The 68.27% coverage floor uses fixed Gaussian marginals with arbitrary dependence and assumes the stated response. Apply it to ordinary lines with their original experimental angular groups and uncertainties. Conditional performance and experimental response validation have separate evidence. See the [single-line CLI and reports](../../raw/writing/pado/20261201-research/solution/README.md).
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].
 
@@ -39,6 +39,8 @@ Why is it unsafe or model-dependent to preset a single `sigma/I` value when extr
 准备阶段用独立编写的 $9j$ 单光子参考实现按冻结输入复算。对于 $5\to4$、$\delta=-5$、$\sigma/I=0.30$，`O02` 与 `N02` 在 90° 预测的偏振均为 0.248152。分子角从 125° 改为 26°，分母角保持 90°，模型强度比从 0.708454 变为 0.651464。两种实现对四个观测分量的绝对差均低于 $2\times10^{-15}$。这些理想几何中心可复用于多个估计方法的同输入对照。见 [[pdm-two-geometry-recovery-20261125-source]] 的 `O02`、`N02` 及参考实现 `raw/code/PDM/GUI/tests/reference/angular_correlation.py`。
 
 ## 从一个点估计有符号的混合比
+
+2026-12-08 的统一构造对每个混合比分箱包围全取向预测，使用每块预测矩形的最不利正态边缘概率分配误拒绝量。它在名义响应与原边缘误差下给出 Se 783.5 keV 的约 $-1.586^{+0.172}_{-0.173}$、Au 376 keV 的约 $-0.255^{+0.116}_{-0.169}$。Au 两侧均超出小幅值绝对 0.10 的示例目标。Pr 747.3 keV 保持原对称化误差，仍跨 $-1$。普通非等角的 $2\to1$ 有异号精确同点。40 个原注入全纳入真值，按先定幅值标准只有 26°/90° 的 $+0.1$ 两档在无涨落中心通过。Se 固定多极响应的失配说明名义区间尚需实测同门响应验证。完整初态自旋、曲线折叠、联合误差、先验与剖面对照见 [[pado-solution-20261208-source]]。
 
 对给定初末态和探测响应，采用 $y=(P,R_{\mathrm{ADO}})$ 与已知对称观测协方差。令 $F(\delta,s)$ 为已经校准的单线模型，$s=\sigma/I_i$。对每个 $\delta$ 在全宽度域最小化
 

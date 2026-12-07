@@ -1,0 +1,703 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-solution-report",
+  "version": "1.0.0",
+  "title": "从一个 P–ADO 实验点提取有符号的混合比",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261201-research/solution/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261201-research/solution/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "tmp/pado-solution/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "data",
+      "path": "raw/writing/pado/20261201-research/solution/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/solution/solve.py",
+      "kind": "code"
+    },
+    {
+      "id": "estimate",
+      "path": "raw/writing/pado/20261201-research/solution/estimate.py",
+      "kind": "code"
+    },
+    {
+      "id": "input",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "references",
+      "path": "raw/writing/pado/20261201-research/solution/references.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "injections",
+      "path": "raw/writing/pado/20261201-research/data/injection_suite.json",
+      "kind": "data"
+    },
+    {
+      "id": "experimental-replay",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite.json",
+      "kind": "data"
+    },
+    {
+      "id": "independent",
+      "path": "raw/writing/pado/20261201-research/solution/validation/repetitions.json",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/solution/validation/matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "tensor",
+      "path": "raw/writing/pado/20261201-research/solution/tensor-route/verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "profile",
+      "path": "raw/writing/pado/20261201-research/solution/profile-benchmark/weak_alignment.json",
+      "kind": "data"
+    },
+    {
+      "id": "prior",
+      "path": "raw/writing/pado/20261201-research/solution/prior-sensitivity/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "probability",
+      "path": "raw/writing/pado/20261201-research/solution/probability-review/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "stability",
+      "path": "raw/writing/pado/20261201-research/solution/verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261208-pado-solution/report/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261208-pado-solution/report/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261208-pado-solution/report/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261208-pado-solution/report/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261208-pado-solution/report/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "se",
+      "path": "raw/papers/gpt/query/20261119-pdm-delta-broad/10.1016_j.physletb.2026.140929.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "se-si",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "pr",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "pr-si",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr supplementary.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "au",
+      "path": "raw/papers/2022_Guo et al_Probing the nature of the conjectured low-spin wobbling bands in atomic nuclei3.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "au-si",
+      "path": "raw/papers/2022_Guo et al_Probing the nature of the conjectured low-spin wobbling bands in atomic nuclei supplement.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "response-curves",
+      "path": "raw/writing/pado/20261201-research/solution/response-curves.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "methods",
+      "path": "raw/writing/pado/20261201-research/solution/methods.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "injection-coverage",
+      "path": "raw/writing/pado/20261201-research/solution/injection-coverage.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "experiment-rows",
+      "path": "raw/writing/pado/20261201-research/solution/experiment-rows.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "injections-O",
+      "path": "raw/writing/pado/20261201-research/solution/injections-O.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "injections-N",
+      "path": "raw/writing/pado/20261201-research/solution/injections-N.tex",
+      "kind": "source-text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "parent": null,
+      "title": "结论及一条谱线的完整读法",
+      "artifact": "readback",
+      "heading": "结论及一条谱线的完整读法",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-2",
+      "parent": null,
+      "title": "一个观测点怎样编码混合比",
+      "artifact": "readback",
+      "heading": "一个观测点怎样编码混合比",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-3",
+      "parent": null,
+      "title": "如何算中心及 68.27\\% 不确定度",
+      "artifact": "readback",
+      "heading": "如何算中心及 68.27\\% 不确定度",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-4",
+      "parent": null,
+      "title": "精确折叠与固定误差给出的界",
+      "artifact": "readback",
+      "heading": "精确折叠与固定误差给出的界",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-5",
+      "parent": null,
+      "title": "两套原角组的指定真值注入",
+      "artifact": "readback",
+      "heading": "两套原角组的指定真值注入",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-6",
+      "parent": null,
+      "title": "三核实测点逐条复算",
+      "artifact": "readback",
+      "heading": "三核实测点逐条复算",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-7",
+      "parent": null,
+      "title": "多路线的比较与选择",
+      "artifact": "readback",
+      "heading": "多路线的比较与选择",
+      "node_ids": [
+        "write"
+      ]
+    },
+    {
+      "id": "section-8",
+      "parent": null,
+      "title": "复算和交付位置",
+      "artifact": "readback",
+      "heading": "复算和交付位置",
+      "node_ids": [
+        "write"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "inputs",
+      "reader_question": "物理响应、观测和误差是否保持来源身份？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "data",
+        "code",
+        "estimate",
+        "input",
+        "injections",
+        "independent",
+        "matrix",
+        "tensor",
+        "profile",
+        "prior",
+        "probability",
+        "stability",
+        "se",
+        "se-si",
+        "pr",
+        "pr-si",
+        "au",
+        "au-si"
+      ],
+      "presentation": "冻结输入与独立验证数值",
+      "acceptance": [
+        "artifact.scope",
+        "artifact.data",
+        "artifact.input",
+        "artifact.matrix"
+      ],
+      "depends_on": [],
+      "owner": "Codex research",
+      "inputs": [
+        "scope",
+        "data",
+        "code",
+        "estimate",
+        "input",
+        "injections",
+        "independent",
+        "matrix",
+        "tensor",
+        "profile",
+        "prior",
+        "probability",
+        "stability",
+        "se",
+        "se-si",
+        "pr",
+        "pr-si",
+        "au",
+        "au-si"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "write",
+      "reader_question": "方法如何给中心和约 68.27% 集合？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "data"
+      ],
+      "presentation": "图表、推导和结论",
+      "acceptance": [
+        "figures"
+      ],
+      "depends_on": [
+        "inputs"
+      ],
+      "owner": "Codex research",
+      "inputs": [
+        "scope",
+        "data",
+        "code",
+        "estimate",
+        "input",
+        "injections",
+        "independent",
+        "matrix",
+        "tensor",
+        "profile",
+        "prior",
+        "probability",
+        "stability",
+        "se",
+        "se-si",
+        "pr",
+        "pr-si",
+        "au",
+        "au-si"
+      ],
+      "outputs": [
+        "tex",
+        "references",
+        "view",
+        "readback",
+        "response-curves",
+        "methods",
+        "injection-coverage",
+        "experiment-rows",
+        "injections-O",
+        "injections-N"
+      ]
+    },
+    {
+      "id": "review",
+      "reader_question": "数学保证和逐线结果如何回到证据？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "data",
+        "tensor",
+        "probability"
+      ],
+      "presentation": "身份绑定的科学复核",
+      "acceptance": [
+        "science",
+        "coverage-claim",
+        "range-claim",
+        "alias-claim",
+        "repeats-claim",
+        "pdm-claim"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "owner": "Codex research",
+      "inputs": [
+        "au",
+        "au-si",
+        "code",
+        "data",
+        "experimental-replay",
+        "independent",
+        "input",
+        "matrix",
+        "pr",
+        "pr-si",
+        "prior",
+        "probability",
+        "profile",
+        "se",
+        "se-si",
+        "tensor",
+        "tex"
+      ],
+      "outputs": [
+        "science"
+      ]
+    },
+    {
+      "id": "render",
+      "reader_question": "是否正确编译，所有页是否可读？",
+      "metric_ids": [],
+      "evidence_ids": [],
+      "presentation": "XeLaTeX 与逐页图像",
+      "acceptance": [
+        "build-log",
+        "pdf",
+        "visual"
+      ],
+      "depends_on": [
+        "review"
+      ],
+      "owner": "Codex research",
+      "inputs": [
+        "tex",
+        "references",
+        "readback",
+        "response-curves",
+        "methods",
+        "injection-coverage",
+        "experiment-rows",
+        "injections-O",
+        "injections-N"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build",
+        "visual"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "tex",
+      "figures": [
+        {
+          "artifact": "response-curves",
+          "label": "fig:curves"
+        },
+        {
+          "artifact": "methods",
+          "label": "fig:sets"
+        },
+        {
+          "artifact": "injection-coverage",
+          "label": "fig:cover"
+        }
+      ]
+    },
+    {
+      "id": "pdf",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 9
+    },
+    {
+      "id": "build-log",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "targets": [
+        "tex",
+        "log",
+        "pdf",
+        "references",
+        "response-curves",
+        "methods",
+        "injection-coverage"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "coverage-claim",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "覆盖不低于",
+      "sources": [
+        {
+          "artifact": "code",
+          "locator": "marginal_padding, DirectBands",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "data",
+          "locator": "nominal, checks",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "matrix",
+          "locator": "coverage_check; raw_boxes",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        }
+      ],
+      "limitations": "条件是固定响应和给定正态边缘。",
+      "alternative": "弱取向仍可能覆盖保守但无辨识力。",
+      "audit_id": "science"
+    },
+    {
+      "id": "range-claim",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "model-result",
+      "needle": "1.759",
+      "sources": [
+        {
+          "artifact": "input",
+          "locator": "cases/B26_783p5、L22_747p3、G22_376",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "data",
+          "locator": "cases 中同三条的 marginal-optimized",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "se",
+          "locator": "PDF 4 表 1",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "pr",
+          "locator": "PDF 3 表 1",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "au",
+          "locator": "PDF 3 图 3(a,b)",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "se-si",
+          "locator": "PDF 3–4，16",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "pr-si",
+          "locator": "PDF 1、3–5",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "au-si",
+          "locator": "PDF 1–4",
+          "lineage": "原报告与同实验补充资料"
+        },
+        {
+          "artifact": "experimental-replay",
+          "locator": "fixed multipole controls",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        }
+      ],
+      "limitations": "数值绑定名义角组、同门单线布居、对称误差。",
+      "alternative": "门、有限接受度和相关性构成范围。",
+      "audit_id": "science"
+    },
+    {
+      "id": "alias-claim",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "model-result",
+      "needle": "3.51396075",
+      "sources": [
+        {
+          "artifact": "tensor",
+          "locator": "opposite_sign_gaussian_alias/existence_bracket",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "probability",
+          "locator": "aliases,N02_P10",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        }
+      ],
+      "limitations": "指定相位/响应和固定统计误差。",
+      "alternative": "一般模型的有限误差近邻与精确共点有不同机制。",
+      "audit_id": "science"
+    },
+    {
+      "id": "repeats-claim",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "model-result",
+      "needle": "8192",
+      "sources": [
+        {
+          "artifact": "data",
+          "locator": "各行 methods/*/simulation",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "independent",
+          "locator": "54 行独立噪声",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "matrix",
+          "locator": "1008 快验",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "profile",
+          "locator": "N02 原角组有限弱取向",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        }
+      ],
+      "limitations": "模型内复算；拟合状态的模拟。",
+      "alternative": "实测真集合及未知响应没有由模拟独立验证。",
+      "audit_id": "science"
+    },
+    {
+      "id": "pdm-claim",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "model-result",
+      "needle": "两个精确中心根",
+      "sources": [
+        {
+          "artifact": "prior",
+          "locator": "O02 两档 exact root / coverage；Pr E2 mass",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        },
+        {
+          "artifact": "probability",
+          "locator": "aliases",
+          "lineage": "项目冻结计算或可追溯独立复算"
+        }
+      ],
+      "limitations": "角密度与 δ 密度分开；对照含先验。",
+      "alternative": "坐标体积或截断可改变峰；本输入的 likelihood 保持等精确。",
+      "audit_id": "science"
+    },
+    {
+      "id": "science",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "au",
+        "au-si",
+        "code",
+        "data",
+        "experimental-replay",
+        "independent",
+        "input",
+        "matrix",
+        "pr",
+        "pr-si",
+        "prior",
+        "probability",
+        "profile",
+        "se",
+        "se-si",
+        "tensor",
+        "tex"
+      ],
+      "claim_ids": [
+        "coverage-claim",
+        "range-claim",
+        "alias-claim",
+        "repeats-claim",
+        "pdm-claim"
+      ]
+    },
+    {
+      "id": "visual",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "tex",
+        "pdf",
+        "response-curves",
+        "methods",
+        "injection-coverage"
+      ],
+      "pages": 9
+    }
+  ],
+  "view_artifact": "view"
+}

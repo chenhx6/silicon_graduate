@@ -66,6 +66,18 @@
       "contract": "outputs/plans/20261203-pado-precision/scope-revision/paper/contract.json",
       "receipt": "outputs/plans/20261203-pado-precision/scope-revision/paper/qa.local.json",
       "active": false
+    },
+    {
+      "id": "pado-solution-report",
+      "contract": "outputs/plans/20261208-pado-solution/report/contract.json",
+      "receipt": "outputs/plans/20261208-pado-solution/report/qa.local.json",
+      "active": true
+    },
+    {
+      "id": "pado-solution-paper",
+      "contract": "outputs/plans/20261208-pado-solution/paper/contract.json",
+      "receipt": "outputs/plans/20261208-pado-solution/paper/qa.local.json",
+      "active": true
     }
   ]
 }

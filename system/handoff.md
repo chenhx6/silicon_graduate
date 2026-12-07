@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-07
+updated: 2026-12-08
 ---
+
+## 2026-12-08 — 单点 P–ADO 有符号混合比方法
+
+推荐全取向响应包围及边缘误差校准，提供原生单线输入、逐线 68.27% 集合，完成指定注入、三核实测及多个反演路线的独立核验。见 [[pado-solution-20261208-source]] 与[交付回执](../outputs/plans/20261208-pado-solution/acceptance.md)。实验外推仍需核实同门响应及 Se 固定多极失配。稳定提交指针为 `main` / `research: deliver single-point P-ADO mixing ratio inference`。
 
 ## 2026-12-07 — 李智焕 HPGe 课例的近邻峰与单侧上限
 

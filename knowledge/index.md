@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-solution-20261208-source]] — 全取向反演、只知边缘误差的覆盖、原误差下的幅值精度及三核成稿。
 - [[pado-precision-20261203-source]] — 单点混合比的全局同点、定量精度界和三核复算。
 - [[robins-van-der-vaart-2006-adaptive-confidence-sets]] — 统一覆盖的置信集合直径与检验功效。
 - [[pado-dominance-20261203-source]] — 单点判定主导多极的角响应、误差门槛及布居边界。
