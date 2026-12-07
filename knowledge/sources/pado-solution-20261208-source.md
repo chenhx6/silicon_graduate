@@ -13,7 +13,7 @@ year: 2026
 canonical_source: "Wiki P–ADO full-alignment inversion and precision, 2026-12-08"
 citation_key: PADOSolution20261208
 raw_file: "raw/writing/pado/20261201-research/solution/manifest.json"
-raw_sha256: "59b0daa5aedb28745a486bc28c8e3673676bf6d7b593a048c11561d8d82c6095"
+raw_sha256: "75184260a544f48ac74c1b16b9e5e1fffc3f301538ca71139578f4cf0bde34ed"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-precision-20261203-source, yamazaki-1967-aligned-angular-coefficients, droste-1996-pdco-formalism, starosta-1999-pdco-experimental-test, robins-van-der-vaart-2006-adaptive-confidence-sets, biswas-2026-o6-like-80se-polarization-mixing, lv-2022-evidence-against-wobbling-135pr, guo-2022-low-spin-wobbling-187au]
