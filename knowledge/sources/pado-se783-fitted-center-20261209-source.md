@@ -16,6 +16,8 @@ raw_file: "raw/writing/pado/20261201-research/se783-fit-study/manifest.json"
 raw_sha256: "460103a425d50cff812b1e6bc16eeb238780dc24cffe686cce0c67333916ba9c"
 raw_storage_status: archived-local
 archive_required: true
+precision_extension_file: "raw/writing/pado/20261201-research/se783-fit-study/fifteen-percent/manifest.json"
+precision_extension_sha256: "5dcbeb9e9c646d14d963c5abec2d256028cf756f25e130418b7f2f90526e8b26"
 evidence_sources: [biswas-2026-o6-like-80se-polarization-mixing, pado-signed-tails-20261209-source, pado-branch-coupling-20261208-source]
 tags: [pado, mixing-ratio, nuclear-alignment, arbitrary-dependence]
 ---
@@ -41,6 +43,7 @@ tags: [pado, mixing-ratio, nuclear-alignment, arbitrary-dependence]
 | PCS-1 | 原点中心 $-1.586446$，条件区间 $[-1.88785,-1.27400]$，两侧宽度约 $0.3014$ 与 $0.3124$。 | model-result | direct | `certificate.json` 的 `original_point_interval`、`reference`，Biswas 2026 表 1 |
 | PCS-2 | 68.2882% 全域覆盖下界与 88.6474% 最坏严格重复下界同时成立。功效合取含名义真值、原幅值窗、对逐次全部拟合中心的两侧宽度及逐次保根。 | model-result | direct | `certificate.json` 的 `full_domain_coverage_lower`、`worst_normal_marginal_dependence_power_lower`、`risk_proof_details` |
 | PCS-3 | 双图册及取向紧化端均检验。1,836 个闭活动格中的所有全域拟合中心均允许有符号窄报，余区为全物理域。正态边缘用输运对偶的连续积分证明最坏功效，无需输入相关系数。 | model-result | direct | `geometry.json`；整数对偶见 `certificate.json` |
+| PCS-4 | 同时收紧预设幅值窗和逐次拟合中心两侧至 15%。重校准的条件覆盖至少 68.2802%，重复严格精度至少 68.5127%。原点区间 $[-1.80852,-1.35333]$。 | model-result | direct | `fifteen-percent/certificate.json` 和单点回放 |
 
 ## Competing Interpretations and Limitations
 
@@ -48,4 +51,4 @@ tags: [pado, mixing-ratio, nuclear-alignment, arbitrary-dependence]
 
 ## Extracted Pages
 
-[方法和接口](../../raw/writing/pado/20261201-research/se783-fit-study/README.md) · [数值证书](../../raw/writing/pado/20261201-research/se783-fit-study/certificate.json)
+[方法和接口](../../raw/writing/pado/20261201-research/se783-fit-study/README.md) · [20% 数值证书](../../raw/writing/pado/20261201-research/se783-fit-study/certificate.json) · [15% 加严复算](../../raw/writing/pado/20261201-research/se783-fit-study/fifteen-percent/README.md)

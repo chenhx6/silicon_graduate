@@ -11,6 +11,7 @@ updated: 2026-11-26
 
 - [[pado-signed-tails-20261209-source]] — 原角组的纯 E2 尾部界、同号狭区间与共用规则。
 - [[pado-se783-fitted-center-20261209-source]] — Se 783.5 原单点的全域覆盖及逐次拟合两侧精度。
+- [[pado-se-acquisition-20261209-source]] — Se 同门级联和采集线索，附原件及检索记录。
 - [[pado-poisson-overlap-alias-20261209-source]] — 原反号同点的合成共享计数判别界。
 - [[pado-pr-au-acquisition-20261209-source]] — Pr 候选提案、原名义端口及 Au 实验终端的档案依据。
 - [[dufour-1997-impossibility-unbounded-confidence-sets]] — 不可辨识极限与统一覆盖的无界置信集合。
