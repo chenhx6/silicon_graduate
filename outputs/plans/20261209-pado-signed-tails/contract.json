@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "pado-signed-confidence-tails",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "单点 P–ADO 的有符号尾部及可达精度",
   "artifacts": [
     {
@@ -72,6 +72,16 @@
     {
       "id": "dufour",
       "path": "raw/papers/gpt/query/20261209-pado-honest-coverage/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-fifteen-percent",
+      "path": "raw/writing/pado/20261201-research/se783-fit-study/fifteen-percent/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-centered",
+      "path": "raw/writing/pado/20261201-research/se783-fit-study/certificate.json",
       "kind": "data"
     },
     {
@@ -177,6 +187,8 @@
         "matrix",
         "dufour",
         "count-law",
+        "se-fifteen-percent",
+        "se-centered",
         "aliases",
         "tails",
         "projection",
@@ -197,6 +209,8 @@
         "matrix",
         "dufour",
         "count-law",
+        "se-fifteen-percent",
+        "se-centered",
         "aliases",
         "tails",
         "projection",
@@ -217,6 +231,8 @@
         "matrix",
         "dufour",
         "count-law",
+        "se-fifteen-percent",
+        "se-centered",
         "aliases",
         "tails",
         "projection",
@@ -229,6 +245,8 @@
       "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
       "acceptance": [
         "overlap-control",
+        "se-15-width",
+        "se-20-width",
         "alias",
         "pure-tail",
         "copula-tail",
@@ -250,6 +268,8 @@
         "matrix",
         "dufour",
         "count-law",
+        "se-fifteen-percent",
+        "se-centered",
         "aliases",
         "tails",
         "projection",
@@ -377,6 +397,40 @@
         }
       ],
       "limitations": "合成共享泊松计数与原一阶误差，保持边缘计数率。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-15-width",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "68.5127",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-fifteen-percent",
+          "locator": "worst_normal_marginal_dependence_power_lower",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "逐次两侧及预设真值窗统一缩至 15%，原名义响应。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-20-width",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "88.6474",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-centered",
+          "locator": "worst_normal_marginal_dependence_power_lower",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "逐次两侧及预设真值窗合取，原名义响应。",
       "alternative": "真实响应或采样模型变化须重新核验。",
       "audit_id": "science-check"
     },
@@ -562,6 +616,8 @@
         "report",
         "paper",
         "count-law",
+        "se-fifteen-percent",
+        "se-centered",
         "aliases",
         "tails",
         "projection",
@@ -573,6 +629,8 @@
       ],
       "claim_ids": [
         "overlap-control",
+        "se-15-width",
+        "se-20-width",
         "alias",
         "pure-tail",
         "copula-tail",

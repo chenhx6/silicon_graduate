@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # 单点 P–ADO 的有符号尾部及可达精度
 
-Contract: pado-signed-confidence-tails / 1.1.0
+Contract: pado-signed-confidence-tails / 1.2.0
 
 ## Report structure
 
@@ -19,12 +19,12 @@ Contract: pado-signed-confidence-tails / 1.1.0
 | --- | --- |
 | reader_question | 哪些原注入仍属固定验收范围？ |
 | metric_ids | frozen |
-| evidence_ids | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| evidence_ids | definition, matrix, dufour, count-law, se-fifteen-percent, se-centered, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | presentation | 冻结逐例矩阵、中文 LaTeX 与版本化核验 |
 | acceptance | count-frozen |
 | depends_on |  |
 | owner | Codex integrator |
-| inputs | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| inputs | definition, matrix, dufour, count-law, se-fifteen-percent, se-centered, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | outputs |  |
 
 ### Node claim-review
@@ -33,12 +33,12 @@ Contract: pado-signed-confidence-tails / 1.1.0
 | --- | --- |
 | reader_question | 原输入的精度能到哪里？ |
 | metric_ids |  |
-| evidence_ids | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| evidence_ids | definition, matrix, dufour, count-law, se-fifteen-percent, se-centered, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | presentation | 冻结逐例矩阵、中文 LaTeX 与版本化核验 |
-| acceptance | overlap-control, alias, pure-tail, copula-tail, direction, repeated-upper, repeated-lower, se-sensitivity, spin-pass, pr, au, science-check |
+| acceptance | overlap-control, se-15-width, se-20-width, alias, pure-tail, copula-tail, direction, repeated-upper, repeated-lower, se-sensitivity, spin-pass, pr, au, science-check |
 | depends_on | evidence |
 | owner | Codex integrator |
-| inputs | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| inputs | definition, matrix, dufour, count-law, se-fifteen-percent, se-centered, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | outputs | report, paper, tails-fig, rates-fig, prior-groups, prior-fit, prior-study, science, view |
 
 ### Node delivery
@@ -94,6 +94,50 @@ Contract: pado-signed-confidence-tails / 1.1.0
       "artifact": "count-law",
       "lineage": "原冻结响应、原测量输入或原件",
       "locator": "cases/P20/equal_weight_two_branch_correct_probability_upper"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check se-15-width
+
+```json
+{
+  "alternative": "真实响应或采样模型变化须重新核验。",
+  "artifact": "paper",
+  "audit_id": "science-check",
+  "id": "se-15-width",
+  "kind": "model-result",
+  "limitations": "逐次两侧及预设真值窗统一缩至 15%，原名义响应。",
+  "needle": "68.5127",
+  "sources": [
+    {
+      "artifact": "se-fifteen-percent",
+      "lineage": "原冻结响应、原测量输入或原件",
+      "locator": "worst_normal_marginal_dependence_power_lower"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check se-20-width
+
+```json
+{
+  "alternative": "真实响应或采样模型变化须重新核验。",
+  "artifact": "report",
+  "audit_id": "science-check",
+  "id": "se-20-width",
+  "kind": "model-result",
+  "limitations": "逐次两侧及预设真值窗合取，原名义响应。",
+  "needle": "88.6474",
+  "sources": [
+    {
+      "artifact": "se-centered",
+      "lineage": "原冻结响应、原测量输入或原件",
+      "locator": "worst_normal_marginal_dependence_power_lower"
     }
   ],
   "type": "claim"
@@ -327,6 +371,8 @@ Contract: pado-signed-confidence-tails / 1.1.0
   "artifact": "science",
   "claim_ids": [
     "overlap-control",
+    "se-15-width",
+    "se-20-width",
     "alias",
     "pure-tail",
     "copula-tail",
@@ -347,6 +393,8 @@ Contract: pado-signed-confidence-tails / 1.1.0
     "report",
     "paper",
     "count-law",
+    "se-fifteen-percent",
+    "se-centered",
     "aliases",
     "tails",
     "projection",

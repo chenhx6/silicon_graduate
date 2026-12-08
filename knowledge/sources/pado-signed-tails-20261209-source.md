@@ -13,7 +13,7 @@ canonical_source: "Wiki P–ADO signed-tail precision and original observations,
 year: 2026
 citation_key: PADOSignedTails20261209
 raw_file: "raw/writing/pado/20261201-research/tail-study/manifest.json"
-raw_sha256: "32645ad21caad94d3c0fd4d906900a134fb0d5efcbb5788aa915de8ab9cedd36"
+raw_sha256: "adf2decf48f8b3ebdf902a2fa6d9cda73b1275878bf93f70fe23644e29419bef"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-uniform-rule-20261209-source, pado-fitted-center-20261209-source, pado-single-point-20261202-source, dufour-1997-impossibility-unbounded-confidence-sets, biswas-2026-o6-like-80se-polarization-mixing, pado-pr-au-acquisition-20261209-source]
