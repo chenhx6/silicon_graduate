@@ -7741,3 +7741,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-09 — P–ADO 一倍标准差的有符号尾部
 
 - 在原观测、角组和误差上认证纯 E2 极限的无限实轴长度下界，复核原 O09、O10 同点，补齐 40 注入和三核 14 条名义拟合的连续区间与重复证据。当前严格全套未通过。见 [[pado-signed-tails-20261209-source]] 和 [交付](../outputs/plans/20261209-pado-signed-tails/acceptance.md)。
+
+## 2026-12-09 — P–ADO 连续校准和实验门响应
+
+- 完成原 40 项注入、14 条名义测量及 11 条控制或缺项审计，冻结 36 张接受图。Se 783.5 的 14.6% 可达性和 12.86% 排除严格区分覆盖与重复指标。证据和文稿见 [[pado-continuous-profile-20261209-source]]。

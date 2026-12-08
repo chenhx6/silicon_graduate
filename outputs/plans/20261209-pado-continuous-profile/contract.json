@@ -1,0 +1,607 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-continuous-profile",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 连续剖面校准与可达精度",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/accepted/replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "compile",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/accepted/lock.json",
+      "kind": "data"
+    },
+    {
+      "id": "bounds",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/summary.json",
+      "kind": "data"
+    },
+    {
+      "id": "attained",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/attainability/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "impossible",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/stat/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/experiment/au-gate-monitor.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-calibration",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/sensitivity/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "zip",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "reference-figures",
+      "path": "raw/writing/pado/20261201-research/tail-study/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "feldman",
+      "path": "raw/papers/gpt/query/20261207-pado-confidence-inversion/feldman-cousins-1998-full.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261209-pado-continuous-profile/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261209-pado-continuous-profile/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261209-pado-continuous-profile/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "current-fig",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/profile-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "old-tails",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/pure-tail-bounds.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "old-group",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/uniform-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "old-fit",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/fit-centered-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "old-controls",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/prior-controls.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-next20261209/build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-audit",
+      "path": "outputs/plans/20261209-pado-continuous-profile/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261209-pado-continuous-profile/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/profile-cert-study/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-next20261209/build/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-audit",
+      "path": "outputs/plans/20261209-pado-continuous-profile/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261209-pado-continuous-profile/paper-build.local.json",
+      "kind": "record"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "哪些原注入仍属固定验收范围？",
+      "metric_ids": [
+        "frozen"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "feldman",
+        "bounds",
+        "compile",
+        "attained",
+        "impossible",
+        "au",
+        "se-calibration"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "count-frozen"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "feldman",
+        "bounds",
+        "compile",
+        "attained",
+        "impossible",
+        "au",
+        "se-calibration"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "claim-review",
+      "reader_question": "原输入的精度能到哪里？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "feldman",
+        "bounds",
+        "compile",
+        "attained",
+        "impossible",
+        "au",
+        "se-calibration"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "fourty",
+        "belt",
+        "se-width-attained",
+        "se-width-exclusion",
+        "trial",
+        "au-gate",
+        "se-effects",
+        "science-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "feldman",
+        "bounds",
+        "compile",
+        "attained",
+        "impossible",
+        "au",
+        "se-calibration"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "current-fig",
+        "old-tails",
+        "old-group",
+        "old-fit",
+        "old-controls",
+        "science",
+        "view"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "中文版报告、论文及复算能否独立检查？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "manifest"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "report-references",
+        "report-pdf-check",
+        "report-compiled",
+        "report-visual-check",
+        "paper-references",
+        "paper-pdf-check",
+        "paper-compiled",
+        "paper-visual-check"
+      ],
+      "depends_on": [
+        "claim-review"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "paper",
+        "manifest"
+      ],
+      "outputs": [
+        "zip",
+        "report-pdf",
+        "report-log",
+        "report-audit",
+        "report-build",
+        "paper-pdf",
+        "paper-log",
+        "paper-audit",
+        "paper-build"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "parent": null,
+      "title": "固定输入和全回放",
+      "heading": "固定输入和全回放",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": null,
+      "title": "全域覆盖、定量宽度和同门约束",
+      "heading": "全域覆盖、定量宽度和同门约束",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    },
+    {
+      "id": "s3",
+      "parent": null,
+      "title": "交付与复算",
+      "heading": "交付与复算",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "frozen",
+      "definition": "冻结的原 P–ADO 注入数",
+      "numerator": "原注入数",
+      "denominator": "原冻结全表",
+      "grain": "每一几何、误差档、真值组合",
+      "time_window": "2026-12-09 核验",
+      "missing_rule": "不得排除原行",
+      "decimals": 0,
+      "unit": "项",
+      "source": {
+        "artifact": "bounds",
+        "pointer": "/roster/original_injections"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "fourty",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "40",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "bounds",
+          "locator": "roster/original_injections",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "原定义和逐例记录一致。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "belt",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "0.3173",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "compile",
+          "locator": "records/*/*/max_certified_rejection",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "冻结连续校准，物理响应为名义值。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-width-attained",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "69.7655",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "attained",
+          "locator": "rule/worst_repeat_lower",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "已知原谱线开发，任意固定正态边缘依赖。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-width-exclusion",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "68.2613",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "impossible",
+          "locator": "settings/.1286/common_gaussian_errors/-1",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "共同反相关竞争态，原名义响应和两边缘。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "trial",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "1,487/2,048",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "matrix",
+          "locator": "records/B26_783p5/results/independent/repeat/independent",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "原名义拟合态，独立模拟。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-gate",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "1.399",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "digitization_envelopes/independent_one_pixel_per_ordinate",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "图形读数包围没有统计覆盖，检验同门共用尺度。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-effects",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "0.47344",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-calibration",
+          "locator": "cases/B26_783p5",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "规定压力设置和边缘误差，实际校准偏差未知。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "feldman",
+        "report",
+        "paper",
+        "bounds",
+        "compile",
+        "attained",
+        "impossible",
+        "au",
+        "se-calibration"
+      ],
+      "claim_ids": [
+        "fourty",
+        "belt",
+        "se-width-attained",
+        "se-width-exclusion",
+        "trial",
+        "au-gate",
+        "se-effects"
+      ]
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "current-fig",
+          "label": "profile-precision.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compiled",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "current-fig",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "current-fig"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "current-fig",
+          "label": "profile-precision.pdf"
+        },
+        {
+          "artifact": "old-tails",
+          "label": "pure-tail-bounds.pdf"
+        },
+        {
+          "artifact": "old-group",
+          "label": "uniform-precision.pdf"
+        },
+        {
+          "artifact": "old-fit",
+          "label": "fit-centered-precision.pdf"
+        },
+        {
+          "artifact": "old-controls",
+          "label": "prior-controls.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 10
+    },
+    {
+      "id": "paper-compiled",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "current-fig",
+        "old-tails",
+        "old-group",
+        "old-fit",
+        "old-controls",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-audit",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "current-fig",
+        "old-tails",
+        "old-group",
+        "old-fit",
+        "old-controls"
+      ],
+      "pages": 10
+    },
+    {
+      "id": "count-frozen",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "frozen",
+      "selector": {
+        "prefix": "冻结原注入共 ",
+        "suffix": " 项"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

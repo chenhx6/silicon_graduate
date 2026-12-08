@@ -120,6 +120,12 @@
       "contract": "outputs/plans/20261209-pado-signed-tails/contract.json",
       "receipt": "outputs/plans/20261209-pado-signed-tails/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-continuous-profile",
+      "contract": "outputs/plans/20261209-pado-continuous-profile/contract.json",
+      "receipt": "outputs/plans/20261209-pado-continuous-profile/qa.local.json",
+      "active": true
     }
   ]
 }
