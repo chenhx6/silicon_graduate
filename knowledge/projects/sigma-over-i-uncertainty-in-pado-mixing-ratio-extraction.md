@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-09
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -16,7 +16,7 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The recommended analysis in [[pado-solution-20261208-source]] uses a forward fit and inverts endpoint-calibrated prediction boxes over the full alignment family. The 68.27% coverage floor uses fixed Gaussian marginals with arbitrary dependence and assumes the stated response. Apply it to ordinary lines with their original experimental angular groups and uncertainties. Conditional performance and experimental response validation have separate evidence. See the [single-line CLI and reports](../../raw/writing/pado/20261201-research/solution/README.md).
+Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). The baseline in [[pado-solution-20261208-source]] inverts endpoint-calibrated prediction boxes over the full alignment family. [[pado-branch-coupling-20261208-source]] gives a strictly precise original high-error injection, a bound on further improvement, and the frozen-suite counterexample. The 68.27% coverage floor uses fixed Gaussian marginals with arbitrary dependence and assumes the stated response. Conditional precision and experimental response validation have separate evidence. See the [single-line CLI](../../raw/writing/pado/20261201-research/solution/README.md) and [current reports](../../raw/writing/pado/20261201-research/coupling/README.md).
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].
 
@@ -40,7 +40,9 @@ Why is it unsafe or model-dependent to preset a single `sigma/I` value when extr
 
 ## 从一个点估计有符号的混合比
 
-最新验收见 [[pado-exact-repeat-20261208-source]]。对冻结两套原几何的 20 个独立观测中心，全域精确计数为 25 组根，其中 125°/90° 有五个双根中心。Pr 450.2、Se 338.5 的短侧置信带和 Pr 747.3 的命名触发在原点满足两侧 0.10。Pr 747.3 在其名义拟合态，保留精确根的任意规则在最坏正态边缘依赖下至多达到 32.421875% 的重复精度。Se 纯级联的逐对实验响应仍缺。原两角组、两档误差的严格全套未通过。上一轮 Au 376、Se 671.8 名义窄窗和完整范围见 [[pado-frontier-20261208-source]]；历史原输入逐条保留。
+最新验收见 [[pado-branch-coupling-20261208-source]]。原 $26^\circ/90^\circ$、$+0.1$ 高偏振误差档用两轴阶梯评分达到至少 71.6237% 的最坏重复精度，窗外精确像和统计耦合给出 72.7724% 的上界。三标准差观测盒回退在原点必报 $[0.000001,0.199999]$，覆盖至少 68.2810%，该注入重复达标至少 70.3201%。全套严格验收仍未通过。原 $125^\circ/90^\circ$ 的 $-10,-5$ 两个冻结态有互斥目标幅值窗，零相关下两项中较低的重复达标率至多为 67.6232%、66.7151%。Se 783.5 与 419.1 keV 的名义拟合态在原 20% 幅值窗的最坏重复下界为 91.0000%、78.9344%。419.1 的名义正支与刊表负支有明确响应冲突。实际逐线门窗、曝光和偏振响应仍缺。
+
+[[pado-exact-repeat-20261208-source]] 在冻结两套原几何的 20 个独立观测中心全域计数 25 组根，125°/90° 有五个双根中心。Pr 450.2、Se 338.5 的短侧置信带和 Pr 747.3 的命名触发在原点满足两侧 0.10。Pr 747.3 在其名义拟合态，保留精确根的任意规则在最坏正态边缘依赖下至多达到 32.421875% 的重复精度。Au 376、Se 671.8 的名义窄窗见 [[pado-frontier-20261208-source]]。
 
 [[pado-fold-common-noise-region-20261208]] 延拓原 $125^\circ/90^\circ$ 的四对混合比分支。在 P10 原误差和零相关联合高斯下，O09、O10 的异号精确双解概率分别至少为 40.375%、43.283%，O01、O02 的同号幅值分离概率分别至少为 3.214%、3.369%。区间证书在整个参数带上保持两支精度窗严格不交，可将原噪声下的模型歧义量化为重复观测的频率。
 

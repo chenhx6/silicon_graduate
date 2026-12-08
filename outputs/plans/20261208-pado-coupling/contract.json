@@ -1,0 +1,624 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-branch-coupling",
+  "title": "固定原误差的单点 P–ADO 随机化精度与反例",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/coupling/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "score",
+      "path": "raw/writing/pado/20261201-research/coupling/n06-p20-score.json",
+      "kind": "data"
+    },
+    {
+      "id": "upper",
+      "path": "raw/writing/pado/20261201-research/coupling/n06-p20-upper.json",
+      "kind": "data"
+    },
+    {
+      "id": "strict",
+      "path": "raw/writing/pado/20261201-research/coupling/strict-bounds.json",
+      "kind": "data"
+    },
+    {
+      "id": "finite",
+      "path": "raw/writing/pado/20261201-research/coupling/finite-fallback-guarantees.json",
+      "kind": "data"
+    },
+    {
+      "id": "original",
+      "path": "raw/writing/pado/20261201-research/coupling/original-point.json",
+      "kind": "data"
+    },
+    {
+      "id": "independent",
+      "path": "raw/writing/pado/20261201-research/coupling/review/independent-result.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/coupling/experiment/response-evidence.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-repeat",
+      "path": "raw/writing/pado/20261201-research/coupling/measured/rectangle-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-gap",
+      "path": "raw/writing/pado/20261201-research/coupling/measured/published-reference-gap.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/coupling/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/coupling/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "score-figure",
+      "path": "raw/writing/pado/20261201-research/coupling/precision-rules.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-figure",
+      "path": "raw/writing/pado/20261201-research/coupling/next-summary.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261208-pado-coupling/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261208-pado-coupling/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261208-pado-coupling/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/coupling/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/coupling/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-coupling/render/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261208-pado-coupling/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261208-pado-coupling/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/coupling/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/coupling/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-coupling/render/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261208-pado-coupling/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261208-pado-coupling/paper-build.local.json",
+      "kind": "record"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原输入、实测证据和逐例数据是否闭合？",
+      "metric_ids": [
+        "injection-count"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "score",
+        "upper",
+        "strict",
+        "finite",
+        "original",
+        "independent",
+        "se",
+        "se-repeat",
+        "se-gap",
+        "manifest",
+        "summary"
+      ],
+      "presentation": "逐例科学证据及可复查稿件",
+      "acceptance": [
+        "artifact.definition",
+        "artifact.matrix",
+        "injection-count"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "score",
+        "upper",
+        "strict",
+        "finite",
+        "original",
+        "independent",
+        "se",
+        "se-repeat",
+        "se-gap",
+        "manifest",
+        "summary"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "draft",
+      "reader_question": "原点、重复精度和探测响应对应哪些证明？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "score",
+        "upper",
+        "strict",
+        "finite",
+        "original",
+        "independent",
+        "se",
+        "se-repeat",
+        "se-gap",
+        "manifest",
+        "summary"
+      ],
+      "presentation": "逐例科学证据及可复查稿件",
+      "acceptance": [
+        "practical-coverage",
+        "narrow-window",
+        "improved-repeat",
+        "improved-upper",
+        "finite-list-limit",
+        "se-gated-control",
+        "se-measured-repeat",
+        "se-reference-response",
+        "science-claims",
+        "report-references",
+        "paper-references"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "score",
+        "upper",
+        "strict",
+        "finite",
+        "original",
+        "independent",
+        "se",
+        "se-repeat",
+        "se-gap",
+        "manifest",
+        "summary"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "score-figure",
+        "prior-figure",
+        "view",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告和稿件能否编译和复查？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "score-figure",
+        "prior-figure"
+      ],
+      "presentation": "逐例科学证据及可复查稿件",
+      "acceptance": [
+        "report-pages",
+        "paper-pages",
+        "report-compile",
+        "paper-compile",
+        "report-visual-check",
+        "paper-visual-check",
+        "artifact.package"
+      ],
+      "depends_on": [
+        "draft"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "paper",
+        "score-figure",
+        "prior-figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-visual",
+        "paper-visual",
+        "package"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "parent": null,
+      "title": "阳性注入与精度界",
+      "heading": "阳性注入与精度界",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-2",
+      "parent": null,
+      "title": "全套的独立反例",
+      "heading": "全套的独立反例",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-3",
+      "parent": null,
+      "title": "真实响应与文档交付",
+      "heading": "真实响应与文档交付",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "原两几何和两档误差逐例注入总数",
+      "numerator": "原注入真值条件数",
+      "denominator": "冻结矩阵",
+      "grain": "条件",
+      "time_window": "2026-12-08 原输入回放",
+      "unit": "项",
+      "decimals": 0,
+      "missing_rule": "缺失时逐例登记并保持原分母",
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/original_scope/injected_truth"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "practical-coverage",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "68.2810",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "finite",
+          "locator": "variants/balanced/coverage_lower",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "冻结名义响应、原正态边缘及任意依赖。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "narrow-window",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "0.000001,0.199999",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original",
+          "locator": "region",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "已知 N06 高误差档在原中心，定量窄窗只对本固定规则成立。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "improved-repeat",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "71.6237",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "score",
+          "locator": "certified_strict_success_lower",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "同一 N06 P20 生成态。完整域及 4.06u 回退均可使用。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "improved-upper",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "72.7724",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "upper",
+          "locator": "bounds/0/upper",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "任意正态边缘依赖、原响应、逐次完整保根及全域覆盖。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "finite-list-limit",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "67.6232",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "strict",
+          "locator": "finite_list_without_coverage_or_geometry_of_outputs/O_P10",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "固定两原态，原零相关正态模型与互斥精度窗。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "se-gated-control",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "1.3147,1.7738",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "se_dsam_display",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "刊图所核窗口和本底处理，角比的两倍边缘误差仅作敏感性核查。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "se-measured-repeat",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "89.7010",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-repeat",
+          "locator": "cases/B26_783p5/worst_dependence_strict_repeat_lower",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "原实测误差，冻结的名义拟合态和已知命名设计，实际逐线探测响应另核。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "se-reference-response",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "10 和 7 个原标准差",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-gap",
+          "locator": "marginal_standardized_gap_lower",
+          "lineage": "原冻结输入的独立数值复核"
+        }
+      ],
+      "limitations": "名义点角响应，相对刊表负支全取向的边缘残差。",
+      "alternative": "原角组、响应及误差模型有变化时重新核查。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "science-claims",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "score",
+        "upper",
+        "strict",
+        "finite",
+        "original",
+        "independent",
+        "se",
+        "se-repeat",
+        "se-gap",
+        "report",
+        "paper"
+      ],
+      "claim_ids": [
+        "practical-coverage",
+        "narrow-window",
+        "improved-repeat",
+        "improved-upper",
+        "finite-list-limit",
+        "se-gated-control",
+        "se-measured-repeat",
+        "se-reference-response"
+      ]
+    },
+    {
+      "id": "injection-count",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "全部原注入计数为 ",
+        "suffix": " 项"
+      }
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "score-figure",
+          "label": "precision-rules.pdf"
+        },
+        {
+          "artifact": "prior-figure",
+          "label": "next-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pages",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 5
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "score-figure",
+        "prior-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "score-figure",
+        "prior-figure"
+      ],
+      "pages": 5
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "score-figure",
+          "label": "precision-rules.pdf"
+        },
+        {
+          "artifact": "prior-figure",
+          "label": "next-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pages",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 6
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "score-figure",
+        "prior-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "score-figure",
+        "prior-figure"
+      ],
+      "pages": 6
+    }
+  ],
+  "view_artifact": "view"
+}

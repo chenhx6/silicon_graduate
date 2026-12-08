@@ -96,6 +96,12 @@
       "contract": "outputs/plans/20261208-pado-exact-repeat/contract.json",
       "receipt": "outputs/plans/20261208-pado-exact-repeat/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-branch-coupling",
+      "contract": "outputs/plans/20261208-pado-coupling/contract.json",
+      "receipt": "outputs/plans/20261208-pado-coupling/qa.local.json",
+      "active": true
     }
   ]
 }
