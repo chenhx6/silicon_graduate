@@ -84,6 +84,12 @@
       "contract": "outputs/plans/20261208-pado-precision-continuation/contract.json",
       "receipt": "outputs/plans/20261208-pado-precision-continuation/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-frontier",
+      "contract": "outputs/plans/20261208-pado-frontier/contract.json",
+      "receipt": "outputs/plans/20261208-pado-frontier/qa.local.json",
+      "active": true
     }
   ]
 }

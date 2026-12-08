@@ -7705,3 +7705,11 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-08 — 单点 P–ADO 原误差幅值验收续研
 
 - 复核四组原 125°/90° 精确同点、40 项窗内重复功效界、零相关下的新定量结果，以及 Se 五环门权与普适比值修正。原条件下全项尚未通过，参见 [[pado-precision-acceptance-20261208-source]]。
+
+## [2026-12-08] research | certify P–ADO fold overlap under frozen noise
+
+- 对 O01、O02、O09、O10 用原角组、原中心与原两档误差认证连续双根区，复算证书、分段失败和概率在 `raw/writing/pado/20261201-research/frontier/folds/`，知识增量见 [[pado-fold-common-noise-region-20261208]]。
+
+## 2026-12-08 — 单点 P–ADO 窄窗和全相关域精度
+
+- Au 376 与 Se 671.8 的原观测在任意正态边缘依赖下得到名义窄窗。独立振幅、共同像、统一方向窗、计数依赖反例、三核响应和全部原验收记录见 [[pado-frontier-20261208-source]]。四个冻结同点仍使全套严格精度无法通过。

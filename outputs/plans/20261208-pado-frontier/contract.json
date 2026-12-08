@@ -1,0 +1,996 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-frontier",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的窄区间、精确双解与实验响应",
+  "artifacts": [
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/frontier/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/frontier/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-frontier/delivery/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261208-pado-frontier/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261208-pado-frontier/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "amendment",
+      "path": "raw/writing/pado/20261201-research/frontier/manuscript-amendment.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "amendment-pdf",
+      "path": "raw/writing/pado/20261201-research/frontier/manuscript-amendment.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "amendment-log",
+      "path": "tmp/pado-frontier/delivery/manuscript-amendment.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "amendment-build",
+      "path": "outputs/plans/20261208-pado-frontier/amendment-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "amendment-visual",
+      "path": "outputs/plans/20261208-pado-frontier/amendment-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/frontier/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "replay",
+      "path": "raw/writing/pado/20261201-research/frontier/reporting-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "windows",
+      "path": "raw/writing/pado/20261201-research/frontier/independent-windows.json",
+      "kind": "data"
+    },
+    {
+      "id": "folds",
+      "path": "raw/writing/pado/20261201-research/frontier/fold-refinement.json",
+      "kind": "data"
+    },
+    {
+      "id": "power",
+      "path": "raw/writing/pado/20261201-research/frontier/precision/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "attainability",
+      "path": "raw/writing/pado/20261201-research/frontier/precision/attainability.json",
+      "kind": "data"
+    },
+    {
+      "id": "response",
+      "path": "raw/writing/pado/20261201-research/frontier/response/bounds.json",
+      "kind": "data"
+    },
+    {
+      "id": "figures-source",
+      "path": "raw/writing/pado/20261201-research/frontier/response/figure-checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "response-envelope",
+      "path": "raw/writing/pado/20261201-research/frontier/response-envelope.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-se-control",
+      "path": "raw/writing/pado/20261201-research/continuation/response/diagnostics.json",
+      "kind": "data"
+    },
+    {
+      "id": "exact-alias",
+      "path": "raw/writing/pado/20261201-research/continuation/limits/certificates.json",
+      "kind": "data"
+    },
+    {
+      "id": "problem",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/frontier/frontier-summary.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261208-pado-frontier/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261208-pado-frontier/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261208-pado-frontier/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "common",
+      "path": "raw/writing/pado/20261201-research/frontier/common/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "copula-proof",
+      "path": "raw/writing/pado/20261201-research/frontier/copula-power-bound.json",
+      "kind": "data"
+    },
+    {
+      "id": "copula-control",
+      "path": "raw/writing/pado/20261201-research/frontier/common/copula-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-gates",
+      "path": "raw/writing/pado/20261201-research/frontier/response-secondary/au-gate-spectra.json",
+      "kind": "data"
+    },
+    {
+      "id": "same-law",
+      "path": "raw/writing/pado/20261201-research/frontier/identifiability/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "orthogonal-limit",
+      "path": "raw/writing/pado/20261201-research/frontier/rectangular-power-limit.json",
+      "kind": "data"
+    },
+    {
+      "id": "dependence-theory",
+      "path": "raw/writing/pado/20261201-research/frontier/dependence-limit.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "rectangle-attainability",
+      "path": "raw/writing/pado/20261201-research/frontier/marginal-attainability.json",
+      "kind": "data"
+    },
+    {
+      "id": "transport-principle",
+      "path": "raw/papers/gpt/query/20261208-pado-copula-duality/beiglboeck-schachermayer-2011-duality.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/frontier/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/frontier/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261208-pado-frontier/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261208-pado-frontier/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-frontier/delivery/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "old-response-plot",
+      "path": "raw/writing/pado/20261201-research/solution/response-curves.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-source-bundle",
+      "path": "raw/writing/pado/20261201-research/frontier/paper-source.zip",
+      "kind": "data"
+    }
+  ],
+  "sections": [
+    {
+      "id": "report-section-1",
+      "parent": null,
+      "title": "原观测能给出多准的混合比",
+      "heading": "原观测能给出多准的混合比",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "report-section-2",
+      "parent": null,
+      "title": "不指定取向宽度的构造与回代",
+      "heading": "不指定取向宽度的构造与回代",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "report-section-3",
+      "parent": null,
+      "title": "全局双解和两档原噪声",
+      "heading": "全局双解和两档原噪声",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "report-section-4",
+      "parent": null,
+      "title": "覆盖与重复定量精度",
+      "heading": "覆盖与重复定量精度",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "report-section-5",
+      "parent": null,
+      "title": "实验响应的证据边界",
+      "heading": "实验响应的证据边界",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "report-section-6",
+      "parent": null,
+      "title": "逐例验收及复算文件",
+      "heading": "逐例验收及复算文件",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "amendment-section-1",
+      "parent": null,
+      "title": "摘要替换文字",
+      "heading": "摘要替换文字",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "amendment-section-2",
+      "parent": null,
+      "title": "统计方法与可重复的主张",
+      "heading": "统计方法与可重复的主张",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "amendment-section-3",
+      "parent": null,
+      "title": "实验结果与讨论替换文字",
+      "heading": "实验结果与讨论替换文字",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "是否只读入原输入与有定位的证书？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "problem",
+        "matrix",
+        "replay",
+        "windows",
+        "folds",
+        "power",
+        "attainability",
+        "response",
+        "figures-source",
+        "response-envelope",
+        "pr-se-control",
+        "exact-alias",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle"
+      ],
+      "presentation": "中文研究报告和期刊稿修订",
+      "acceptance": [
+        "artifact.problem",
+        "artifact.matrix"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "problem",
+        "matrix",
+        "replay",
+        "windows",
+        "folds",
+        "power",
+        "attainability",
+        "response",
+        "figures-source",
+        "response-envelope",
+        "pr-se-control",
+        "exact-alias",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "draft",
+      "reader_question": "报告如何给单点的估计与可信精度？",
+      "metric_ids": [
+        "rho0-count",
+        "nuisance-count"
+      ],
+      "evidence_ids": [
+        "problem",
+        "matrix",
+        "replay",
+        "windows",
+        "folds",
+        "power",
+        "attainability",
+        "response",
+        "figures-source",
+        "response-envelope",
+        "pr-se-control",
+        "exact-alias",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle"
+      ],
+      "presentation": "中文研究报告和期刊稿修订",
+      "acceptance": [
+        "report-references",
+        "amendment-references",
+        "verify-rho0-count",
+        "verify-nuisance-count",
+        "paper-references"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "problem",
+        "matrix",
+        "replay",
+        "windows",
+        "folds",
+        "power",
+        "attainability",
+        "response",
+        "figures-source",
+        "response-envelope",
+        "pr-se-control",
+        "exact-alias",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle"
+      ],
+      "outputs": [
+        "report",
+        "amendment",
+        "figure",
+        "readback",
+        "view",
+        "paper"
+      ]
+    },
+    {
+      "id": "review",
+      "reader_question": "冻结条件、数值、反例和模型外推是否与证据吻合？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "amendment",
+        "attainability",
+        "exact-alias",
+        "figures-source",
+        "folds",
+        "matrix",
+        "power",
+        "pr-se-control",
+        "replay",
+        "report",
+        "response",
+        "response-envelope",
+        "windows",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle",
+        "paper"
+      ],
+      "presentation": "中文研究报告和期刊稿修订",
+      "acceptance": [
+        "narrow-window",
+        "fold-frequency",
+        "repeated-precision",
+        "response-gaps",
+        "paper-scope",
+        "scientific",
+        "paper-results"
+      ],
+      "depends_on": [
+        "draft"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "amendment",
+        "attainability",
+        "exact-alias",
+        "figures-source",
+        "folds",
+        "matrix",
+        "power",
+        "pr-se-control",
+        "replay",
+        "report",
+        "response",
+        "response-envelope",
+        "windows",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle",
+        "paper"
+      ],
+      "outputs": [
+        "science"
+      ]
+    },
+    {
+      "id": "build",
+      "reader_question": "编译、嵌入字体和逐页照片是否一致？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "amendment",
+        "figure",
+        "paper",
+        "old-response-plot"
+      ],
+      "presentation": "中文研究报告和期刊稿修订",
+      "acceptance": [
+        "report-pages",
+        "report-compile",
+        "report-page-audit",
+        "amendment-pages",
+        "amendment-compile",
+        "amendment-page-audit",
+        "paper-pages",
+        "paper-compile",
+        "paper-page-audit",
+        "artifact.paper-source-bundle"
+      ],
+      "depends_on": [
+        "review"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "amendment",
+        "figure",
+        "paper",
+        "old-response-plot"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "amendment-pdf",
+        "amendment-log",
+        "amendment-build",
+        "amendment-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual",
+        "paper-source-bundle"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "rho0-count",
+      "definition": "覆盖约 68.27% 下重复精度上界未到目标的原注入数量",
+      "numerator": "达到反例标准的原注入",
+      "denominator": "40 个冻结注入",
+      "grain": "每个注入",
+      "time_window": "2026-12-08 固定回放",
+      "missing_rule": "保持缺项，不填 0",
+      "unit": "项",
+      "decimals": 0,
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/repeat_target_excluded_in_injections/rho0"
+      }
+    },
+    {
+      "id": "nuisance-count",
+      "definition": "覆盖约 68.27% 下重复精度上界未到目标的原注入数量",
+      "numerator": "达到反例标准的原注入",
+      "denominator": "40 个冻结注入",
+      "grain": "每个注入",
+      "time_window": "2026-12-08 固定回放",
+      "missing_rule": "保持缺项，不填 0",
+      "unit": "项",
+      "decimals": 0,
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/repeat_target_excluded_in_injections/nuisance"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "narrow-window",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.343750",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "replay",
+          "locator": "cases/G22_376 与 cases/B26_671p8",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "windows",
+          "locator": "shared_budget",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        }
+      ],
+      "limitations": "冻结已知案例和正态边缘，无需给定依赖",
+      "alternative": "不同响应需重新验证",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "fold-frequency",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "40.032",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "folds",
+          "locator": "cases/O09/P10, O10, O01, O02",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "exact-alias",
+          "locator": "cases/O01,O02,O09,O10",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "same-law",
+          "locator": "精确根与参数相关噪声的可辨条件",
+          "lineage": "独立角色复算的连续模型或计数对照"
+        }
+      ],
+      "limitations": "原 125 度角组及两档 Gaussian 标准差",
+      "alternative": "共点事件频率和估计错误率不同",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "repeated-precision",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "36 项",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "matrix",
+          "locator": "repeat_target_excluded_in_injections",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "power",
+          "locator": "combined_excluded_out_of_40",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "attainability",
+          "locator": "cases/N06_P10, N06_P20",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "common",
+          "locator": "N06 P10/P20 和全部 54 个冻结回放",
+          "lineage": "独立角色复算的连续模型或计数对照"
+        },
+        {
+          "artifact": "copula-proof",
+          "locator": "四项公共子概率上界",
+          "lineage": "独立角色复算的连续模型或计数对照"
+        },
+        {
+          "artifact": "copula-control",
+          "locator": "保持正态边缘的两个窗外态",
+          "lineage": "独立角色复算的连续模型或计数对照"
+        },
+        {
+          "artifact": "orthogonal-limit",
+          "locator": "全宽度和分位起点单元",
+          "lineage": "原观测误差及已归档 Borel 输运对偶的有限样本推导"
+        },
+        {
+          "artifact": "dependence-theory",
+          "locator": "三步等价定理",
+          "lineage": "原观测误差及已归档 Borel 输运对偶的有限样本推导"
+        },
+        {
+          "artifact": "rectangle-attainability",
+          "locator": "两个预选窗口的成功域",
+          "lineage": "原观测误差及已归档 Borel 输运对偶的有限样本推导"
+        },
+        {
+          "artifact": "transport-principle",
+          "locator": "Theorem 1, PDF 1–2",
+          "lineage": "原观测误差及已归档 Borel 输运对偶的有限样本推导"
+        }
+      ],
+      "limitations": "覆盖与附加重复功效分别定义",
+      "alternative": "原点偶尔达到窗宽仍可能",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "response-gaps",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.23910",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "response",
+          "locator": "Pr_all_positive_weights_closed",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "response-envelope",
+          "locator": "G22_376 checked_events",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "figures-source",
+          "locator": "Au 和 Pr 刊版标记",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "pr-se-control",
+          "locator": "812.8 共享门模型",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "au-gates",
+          "locator": "刊补图 1(g,h,j,k) 中的 376 keV 双比",
+          "lineage": "独立角色复算的连续模型或计数对照"
+        }
+      ],
+      "limitations": "名义响应与声明的 P/R 偏移容器",
+      "alternative": "完整同门响应尚缺",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "paper-scope",
+      "type": "claim",
+      "artifact": "amendment",
+      "needle": "至少 38 个",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "matrix",
+          "locator": "repeat_target_excluded_in_injections",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "folds",
+          "locator": "cases/O09,O10",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        },
+        {
+          "artifact": "replay",
+          "locator": "名义重放集合",
+          "lineage": "冻结 P–ADO 模型和原件定位"
+        }
+      ],
+      "limitations": "条件方法文章的独立修订件",
+      "alternative": "无全套普适通过主张",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "scientific",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "amendment",
+        "attainability",
+        "exact-alias",
+        "figures-source",
+        "folds",
+        "matrix",
+        "power",
+        "pr-se-control",
+        "replay",
+        "report",
+        "response",
+        "response-envelope",
+        "windows",
+        "common",
+        "copula-proof",
+        "copula-control",
+        "au-gates",
+        "same-law",
+        "orthogonal-limit",
+        "dependence-theory",
+        "rectangle-attainability",
+        "transport-principle",
+        "paper"
+      ],
+      "claim_ids": [
+        "narrow-window",
+        "fold-frequency",
+        "repeated-precision",
+        "response-gaps",
+        "paper-scope",
+        "paper-results"
+      ]
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "frontier-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pages",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "figure",
+        "report-log",
+        "report-pdf"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-page-audit",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "figure",
+        "report-pdf"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "amendment-references",
+      "type": "references",
+      "artifact": "amendment",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "frontier-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amendment-pages",
+      "type": "pdf",
+      "artifact": "amendment-pdf",
+      "pages": 2
+    },
+    {
+      "id": "amendment-compile",
+      "type": "build-log",
+      "artifact": "amendment-log",
+      "binding_artifact": "amendment-build",
+      "targets": [
+        "amendment",
+        "figure",
+        "amendment-log",
+        "amendment-pdf"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "amendment-page-audit",
+      "type": "audit",
+      "artifact": "amendment-visual",
+      "scope": "visual",
+      "targets": [
+        "amendment",
+        "figure",
+        "amendment-pdf"
+      ],
+      "pages": 2
+    },
+    {
+      "id": "verify-rho0-count",
+      "type": "metric",
+      "artifact": "readback",
+      "metric_id": "rho0-count",
+      "selector": {
+        "prefix": "零相关 ",
+        "suffix": " 项"
+      }
+    },
+    {
+      "id": "verify-nuisance-count",
+      "type": "metric",
+      "artifact": "readback",
+      "metric_id": "nuisance-count",
+      "selector": {
+        "prefix": "未知高斯相关 ",
+        "suffix": " 项"
+      }
+    },
+    {
+      "id": "paper-results",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "确定性上界降至 64.0",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "matrix",
+          "locator": "40+14 映射",
+          "lineage": "冻结 P–ADO 输入与连续证书"
+        },
+        {
+          "artifact": "orthogonal-limit",
+          "locator": "N06_P20 upper_on_rectangle_minimum_power",
+          "lineage": "冻结 P–ADO 输入与连续证书"
+        },
+        {
+          "artifact": "dependence-theory",
+          "locator": "确定性 Borel 成功域化约",
+          "lineage": "冻结 P–ADO 输入与连续证书"
+        }
+      ],
+      "limitations": "覆盖始终针对名义响应，64% 限正态边缘任意依赖的确定性报告",
+      "alternative": "联合高斯分支可能达到目标，完整原验收仍受同点反例限制",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "fig:precision"
+        },
+        {
+          "artifact": "old-response-plot",
+          "label": "fig:response"
+        }
+      ]
+    },
+    {
+      "id": "paper-pages",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-log",
+        "paper-pdf",
+        "figure",
+        "old-response-plot"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-page-audit",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure",
+        "old-response-plot"
+      ],
+      "pages": 5
+    }
+  ],
+  "view_artifact": "view"
+}
