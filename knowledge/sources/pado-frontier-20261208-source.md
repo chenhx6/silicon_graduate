@@ -13,7 +13,7 @@ year: 2026
 canonical_source: "Wiki P–ADO fixed-error frontier, 2026-12-08"
 citation_key: PADOFrontier20261208
 raw_file: "raw/writing/pado/20261201-research/frontier/manifest.json"
-raw_sha256: "4ca055be7bcbcc1a14cd921497cc4722bdbe14cef72de201d7ccaa82a9852ffa"
+raw_sha256: "43fc1049681ca72f574dd93593dcd32277bdabdcb46c6c152c14843bd1a4d769"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-fold-common-noise-region-20261208, pado-precision-acceptance-20261208-source, pado-solution-20261208-source, guo-2022-low-spin-wobbling-187au, lv-2022-evidence-against-wobbling-135pr, biswas-2026-o6-like-80se-polarization-mixing]
