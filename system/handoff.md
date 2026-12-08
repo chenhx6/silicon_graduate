@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-08 — 单点 P–ADO 的严格幅值验收
+
+原条件下全套定量验收仍未通过。零相关像素复算使 Au 376、Se 671.8 和三个指定注入中心达到判据。跨幅值精度窗的精确同点覆盖四组原 125°/90° 注入，两档误差均适用。固定误差下的重复精度界和 Se 原实验同门响应缺口见 [[pado-precision-acceptance-20261208-source]] 与[验收回执](../outputs/plans/20261208-pado-precision-continuation/acceptance.md)。原题和两份上一轮成稿为固定基线。稳定提交指针为 `main` / `research: test strict single-point P-ADO precision limits`。
+
 ## 2026-12-08 — 单点 P–ADO 有符号混合比方法
 
 推荐全取向响应包围及边缘误差校准，提供原生单线输入、逐线 68.27% 集合，完成指定注入、三核实测及多个反演路线的独立核验。见 [[pado-solution-20261208-source]] 与[交付回执](../outputs/plans/20261208-pado-solution/acceptance.md)。实验外推仍需核实同门响应及 Se 固定多极失配。稳定提交指针为 `main` / `research: deliver single-point P-ADO mixing ratio inference`。

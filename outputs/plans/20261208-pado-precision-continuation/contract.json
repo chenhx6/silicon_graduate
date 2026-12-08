@@ -1,0 +1,524 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-precision-continuation",
+  "version": "1.0.0",
+  "title": "原误差下的单点 P–ADO 混合比验收续研",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261201-research/continuation/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261201-research/continuation/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "fig",
+      "path": "raw/writing/pado/20261201-research/continuation/gain.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "limits",
+      "path": "raw/writing/pado/20261201-research/continuation/limits/certificates.json",
+      "kind": "data"
+    },
+    {
+      "id": "window",
+      "path": "raw/writing/pado/20261201-research/continuation/equivalence-rho0.json",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/continuation/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "px",
+      "path": "raw/writing/pado/20261201-research/continuation/power/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "audit-px",
+      "path": "raw/writing/pado/20261201-research/continuation/power/locked-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "transfer",
+      "path": "raw/writing/pado/20261201-research/continuation/pixel-transfer/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "signed",
+      "path": "raw/writing/pado/20261201-research/continuation/pixel-transfer/signed-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/continuation/response/diagnostics.json",
+      "kind": "data"
+    },
+    {
+      "id": "oblique",
+      "path": "raw/writing/pado/20261201-research/continuation/oblique-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "marginal",
+      "path": "raw/writing/pado/20261201-research/continuation/marginal/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "certificate",
+      "path": "raw/writing/pado/20261201-research/continuation/robust-au-pilot.json",
+      "kind": "data"
+    },
+    {
+      "id": "problem",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/continuation/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "romano",
+      "path": "raw/papers/gpt/query/20261208-pado-equivalence-precision/romano-2005-optimal-equivalence.pdf",
+      "kind": "source"
+    },
+    {
+      "id": "log",
+      "path": "tmp/pado-strict/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "readback",
+      "path": "outputs/plans/20261208-pado-precision-continuation/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261208-pado-precision-continuation/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261208-pado-precision-continuation/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261208-pado-precision-continuation/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261208-pado-precision-continuation/sop.md",
+      "kind": "generated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "parent": null,
+      "title": "验收结果",
+      "heading": "验收结果",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-2",
+      "parent": null,
+      "title": "连续域校准与效率检验",
+      "heading": "连续域校准与效率检验",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-3",
+      "parent": null,
+      "title": "跨出目标窗的严格反例",
+      "heading": "跨出目标窗的严格反例",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-4",
+      "parent": null,
+      "title": "有限误差下的目标窗功效上界",
+      "heading": "有限误差下的目标窗功效上界",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-5",
+      "parent": null,
+      "title": "名义响应与原实验的可检验差别",
+      "heading": "名义响应与原实验的可检验差别",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "section-6",
+      "parent": null,
+      "title": "当前可复算的验收状态",
+      "heading": "当前可复算的验收状态",
+      "artifact": "readback",
+      "node_ids": [
+        "draft"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "输入了哪些物理响应和验收证据？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "limits",
+        "window",
+        "matrix",
+        "px",
+        "audit-px",
+        "transfer",
+        "signed",
+        "se",
+        "oblique",
+        "marginal",
+        "certificate",
+        "problem",
+        "manifest",
+        "romano"
+      ],
+      "presentation": "中文报告及可核底层证据",
+      "acceptance": [
+        "artifact.problem",
+        "artifact.matrix"
+      ],
+      "depends_on": [],
+      "owner": "Codex curator",
+      "inputs": [
+        "limits",
+        "window",
+        "matrix",
+        "px",
+        "audit-px",
+        "transfer",
+        "signed",
+        "se",
+        "oblique",
+        "marginal",
+        "certificate",
+        "problem",
+        "manifest",
+        "romano"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "draft",
+      "reader_question": "哪些定量命题可由固定误差下的证据复算？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "limits",
+        "window",
+        "matrix",
+        "px",
+        "audit-px",
+        "transfer",
+        "signed",
+        "se",
+        "oblique",
+        "marginal",
+        "certificate",
+        "problem",
+        "manifest",
+        "romano"
+      ],
+      "presentation": "中文报告及可核底层证据",
+      "acceptance": [
+        "references"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex curator",
+      "inputs": [
+        "limits",
+        "window",
+        "matrix",
+        "px",
+        "audit-px",
+        "transfer",
+        "signed",
+        "se",
+        "oblique",
+        "marginal",
+        "certificate",
+        "problem",
+        "manifest",
+        "romano"
+      ],
+      "outputs": [
+        "tex",
+        "fig",
+        "readback",
+        "view"
+      ]
+    },
+    {
+      "id": "review",
+      "reader_question": "正文与直接证据是否一致？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "audit-px",
+        "limits",
+        "matrix",
+        "px",
+        "romano",
+        "se",
+        "signed",
+        "tex",
+        "transfer",
+        "window"
+      ],
+      "presentation": "中文报告及可核底层证据",
+      "acceptance": [
+        "scientific",
+        "exact-alias",
+        "repeat-upper",
+        "conditional-gain",
+        "experimental-response"
+      ],
+      "depends_on": [
+        "draft"
+      ],
+      "owner": "Codex curator",
+      "inputs": [
+        "audit-px",
+        "limits",
+        "matrix",
+        "px",
+        "romano",
+        "se",
+        "signed",
+        "tex",
+        "transfer",
+        "window"
+      ],
+      "outputs": [
+        "science"
+      ]
+    },
+    {
+      "id": "compile-report",
+      "reader_question": "源、PDF、图、编译日志与逐页视觉能否核对？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "tex",
+        "fig"
+      ],
+      "presentation": "中文报告及可核底层证据",
+      "acceptance": [
+        "pages",
+        "compile",
+        "visual-audit"
+      ],
+      "depends_on": [
+        "review"
+      ],
+      "owner": "Codex curator",
+      "inputs": [
+        "tex",
+        "fig"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build",
+        "visual"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "exact-alias",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "四组的两个真值成功窗严格不交",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "limits",
+          "locator": "stored_alternate_injection_root_ids; cases/O01,O02,O09,O10 proof and gaps",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        }
+      ],
+      "limitations": "原 5→4、125°/90°，固定离散高斯取向响应",
+      "alternative": "另一个 +1 同点的精度窗相交",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "repeat-upper",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "达到 34 项",
+      "kind": "task-inference",
+      "sources": [
+        {
+          "artifact": "window",
+          "locator": "cases: matched-axis brackets and upper power",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "limits",
+          "locator": "anchored_set and feasible_rho",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "matrix",
+          "locator": "ruling_out_centered_by_rho0 and ruling_out_centered_at_some_rho",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "romano",
+          "locator": "§2 Theorem 2.1",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        }
+      ],
+      "limitations": "正态误差与名义响应，针对重复测量。",
+      "alternative": "单次恰好给出窄区间的可能性仍可存在",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "conditional-gain",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "缩小约 37.0",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "px",
+          "locator": "limits/pixel_rescaled_replay and nominal baselines",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "audit-px",
+          "locator": "independent coverage integral",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "transfer",
+          "locator": "N05 N07 N09 and B26_671p8",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "signed",
+          "locator": "strict one-signed component repetition counts",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        }
+      ],
+      "limitations": "零相关联合正态下的固定规则再分析，无新实验",
+      "alternative": "非零相关可使覆盖低于标称；未知相关只能采用已证明相应覆盖的方案",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "experimental-response",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "上限约 1.406",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "812p8 pure cascade at published angles and normalization comparison",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        }
+      ],
+      "limitations": "纯 E2–E2、点环、方位均匀、共用门权及公共衰减",
+      "alternative": "矩阵各有条件门权时旧界不适用",
+      "audit_id": "scientific"
+    },
+    {
+      "id": "references",
+      "type": "references",
+      "artifact": "tex",
+      "figures": [
+        {
+          "artifact": "fig",
+          "label": "fig:gain"
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 4
+    },
+    {
+      "id": "compile",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "targets": [
+        "tex",
+        "fig",
+        "log",
+        "pdf"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "scientific",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "audit-px",
+        "limits",
+        "matrix",
+        "px",
+        "romano",
+        "se",
+        "signed",
+        "tex",
+        "transfer",
+        "window"
+      ],
+      "claim_ids": [
+        "exact-alias",
+        "repeat-upper",
+        "conditional-gain",
+        "experimental-response"
+      ]
+    },
+    {
+      "id": "visual-audit",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "tex",
+        "pdf",
+        "fig"
+      ],
+      "pages": 4
+    }
+  ],
+  "view_artifact": "view"
+}

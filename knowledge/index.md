@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-response-20261208-source]] — ⁸⁰Se 812.8 keV 的正反门见证、归一化反证及逐线响应缺件。
+- [[pado-precision-acceptance-20261208-source]] — 固定原误差的严格验收、像素反演 gain 与原指定注入的精度反例。
 - [[pado-solution-20261208-source]] — 全取向反演、只知边缘误差的覆盖、原误差下的幅值精度及三核成稿。
 - [[pado-precision-20261203-source]] — 单点混合比的全局同点、定量精度界和三核复算。
 - [[robins-van-der-vaart-2006-adaptive-confidence-sets]] — 统一覆盖的置信集合直径与检验功效。

@@ -7701,3 +7701,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-08 — 李智焕 HPGe 课例的孤峰尾形迁移
 
 - 复算六条孤峰和双目标留翼检验，用独立尾尺度校准回放核对弱峰误报、产额与上限，见 [[li-zhihuan-tail-transfer-20261208]]。
+
+## 2026-12-08 — 单点 P–ADO 原误差幅值验收续研
+
+- 复核四组原 125°/90° 精确同点、40 项窗内重复功效界、零相关下的新定量结果，以及 Se 五环门权与普适比值修正。原条件下全项尚未通过，参见 [[pado-precision-acceptance-20261208-source]]。

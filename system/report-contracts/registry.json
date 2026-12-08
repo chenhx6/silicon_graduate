@@ -78,6 +78,12 @@
       "contract": "outputs/plans/20261208-pado-solution/paper/contract.json",
       "receipt": "outputs/plans/20261208-pado-solution/paper/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-precision-continuation",
+      "contract": "outputs/plans/20261208-pado-precision-continuation/contract.json",
+      "receipt": "outputs/plans/20261208-pado-precision-continuation/qa.local.json",
+      "active": true
     }
   ]
 }
