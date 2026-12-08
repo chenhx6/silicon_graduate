@@ -10,6 +10,7 @@ updated: 2026-11-26
 ## PDM 三模式软件与验证
 
 - [[pado-signed-tails-20261209-source]] — 原角组的纯 E2 尾部界、同号狭区间与共用规则。
+- [[pado-poisson-overlap-alias-20261209-source]] — 原反号同点的合成共享计数判别界。
 - [[pado-pr-au-acquisition-20261209-source]] — Pr 候选提案、原名义端口及 Au 实验终端的档案依据。
 - [[dufour-1997-impossibility-unbounded-confidence-sets]] — 不可辨识极限与统一覆盖的无界置信集合。
 
