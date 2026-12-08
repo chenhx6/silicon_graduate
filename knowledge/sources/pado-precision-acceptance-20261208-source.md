@@ -13,7 +13,7 @@ year: 2026
 canonical_source: "Wiki P–ADO strict precision continuation, 2026-12-08"
 citation_key: PADOPrecisionAcceptance20261208
 raw_file: "raw/writing/pado/20261201-research/continuation/manifest.json"
-raw_sha256: "0cc8b341cab132581a5f14e8dea50ec5b9453b591e1e4c8881d86d88e6bdf4f8"
+raw_sha256: "fafba4634ee8b3ac9811190dd15619d2fae663623dc77aafb1ecb1b8e269daa0"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-solution-20261208-source, robins-van-der-vaart-2006-adaptive-confidence-sets, biswas-2026-o6-like-80se-polarization-mixing, lv-2022-evidence-against-wobbling-135pr, guo-2022-low-spin-wobbling-187au]
@@ -38,7 +38,7 @@ tags: [pado, mixing-ratio, identifiability, confidence-set, detector-response]
 
 | ID | 结果 | claim_kind | evidence_level | locator |
 | --- | --- | --- | --- | --- |
-| PAV-1 | 原 $125^\circ/90^\circ$ 的 $-10,-5,+5,+10$ 与另一根的目标窗严格不交，两档仍成立。后两组有异号竞争。有限幅值同点由光子振幅及区间不动点核验。 | theory | direct | 报告 §3，`limits/certificates.json` 中的 O01、O02、O09、O10 |
+| PAV-1 | 原 $125^\circ/90^\circ$ 的 $-10,-5,+5,+10$ 与另一根的目标窗严格不交，两档仍成立。后两组有异号竞争。有限幅值同点由光子振幅及区间不动点核验。四个中心周围均有非零面积的共同可达观测邻域，两分支的幅值窗依然不交。 | theory | direct | 报告 §3，`limits/certificates.json` 中的 O01、O02、O09、O10，`alias-neighborhood.json` |
 | PAV-2 | 两态功效及同坐标两侧竞争给完整定心事件的上界。已知零相关下 33/40 个注入的该上界低于 68.27%，未知相关要求统一有效时合并为 34/40。14 条名义拟合态中有 10 个低于。N02 P10、Pr 747.3、Au 376 的零相关上界分别约 38.09%、33.46%、57.08%。 | task-inference | direct | 报告 §4，`acceptance-matrix.json`、`equivalence-rho0.json`；Romano 2005 §2 定理 2.1 的正态等效性先例 |
 | PAV-3 | 固定像素 Neyman 反演给 Au 376 约 $-0.255_{-0.097}^{+0.083}$、Se 671.8 约 $+0.223_{-0.066}^{+0.082}$。26°/90° 的低偏振误差档 $-0.1,+0.5,+5$ 亦在无涨落中心达标。覆盖限于给定联合正态零相关。Au 拟合态若用原零相关掩模而真 $\rho=-0.50$，覆盖降至约 65.17%。 | model-result | direct | 报告 §§1–2，`power/locked-audit.json`、`pixel-transfer/results.json` |
 | PAV-4 | 允许未知高斯相关的旋转矩形使 26°/90°、$\delta_0=+0.1$、$u_P=0.10$ 的零相关严格命中从 1,894 增至 2,844/4,096。Au 原观测端点没有改变。未知任意依赖下的非对称尾分配在十例耦合回放未整体提高严格达标率。 | model-result | direct | `oblique-results.json`，`marginal/README.md` 及结果 |
@@ -50,5 +50,5 @@ tags: [pado, mixing-ratio, identifiability, confidence-set, detector-response]
 
 ## Extracted Pages
 
-- 报告第 1–2 页为改进、定量表及精确同点；第 3 页为功效界和 Se 比值检验；第 4 页为交付和原件。
+- 报告第 1–2 页为改进、定量表及精确同点；第 3 页为邻域证书与功效界，第 4 页为 Se 比值检验、交付与原件。
 - [逐例 40+14 对账](../../raw/writing/pado/20261201-research/continuation/acceptance-matrix.json) 给出所有原观测中心的分支状态及概率界。

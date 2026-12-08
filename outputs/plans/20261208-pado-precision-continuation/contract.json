@@ -25,6 +25,11 @@
       "kind": "data"
     },
     {
+      "id": "neighborhood",
+      "path": "raw/writing/pado/20261201-research/continuation/alias-neighborhood.json",
+      "kind": "data"
+    },
+    {
       "id": "window",
       "path": "raw/writing/pado/20261201-research/continuation/equivalence-rho0.json",
       "kind": "data"
@@ -189,6 +194,7 @@
       "metric_ids": [],
       "evidence_ids": [
         "limits",
+        "neighborhood",
         "window",
         "matrix",
         "px",
@@ -212,6 +218,7 @@
       "owner": "Codex curator",
       "inputs": [
         "limits",
+        "neighborhood",
         "window",
         "matrix",
         "px",
@@ -234,6 +241,7 @@
       "metric_ids": [],
       "evidence_ids": [
         "limits",
+        "neighborhood",
         "window",
         "matrix",
         "px",
@@ -258,6 +266,7 @@
       "owner": "Codex curator",
       "inputs": [
         "limits",
+        "neighborhood",
         "window",
         "matrix",
         "px",
@@ -287,6 +296,7 @@
         "audit-px",
         "limits",
         "matrix",
+        "neighborhood",
         "px",
         "romano",
         "se",
@@ -311,6 +321,7 @@
         "audit-px",
         "limits",
         "matrix",
+        "neighborhood",
         "px",
         "romano",
         "se",
@@ -365,6 +376,11 @@
         {
           "artifact": "limits",
           "locator": "stored_alternate_injection_root_ids; cases/O01,O02,O09,O10 proof and gaps",
+          "lineage": "Frozen computation or explicitly located primary methods source"
+        },
+        {
+          "artifact": "neighborhood",
+          "locator": "paired interval contraction in each observation neighborhood",
           "lineage": "Frozen computation or explicitly located primary methods source"
         }
       ],
@@ -492,6 +508,7 @@
         "audit-px",
         "limits",
         "matrix",
+        "neighborhood",
         "px",
         "romano",
         "se",

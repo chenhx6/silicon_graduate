@@ -22,12 +22,12 @@ Contract: pado-precision-continuation / 1.0.0
 | --- | --- |
 | reader_question | 输入了哪些物理响应和验收证据？ |
 | metric_ids |  |
-| evidence_ids | limits, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
+| evidence_ids | limits, neighborhood, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
 | presentation | 中文报告及可核底层证据 |
 | acceptance | artifact.problem, artifact.matrix |
 | depends_on |  |
 | owner | Codex curator |
-| inputs | limits, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
+| inputs | limits, neighborhood, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
 | outputs |  |
 
 ### Node draft
@@ -36,12 +36,12 @@ Contract: pado-precision-continuation / 1.0.0
 | --- | --- |
 | reader_question | 哪些定量命题可由固定误差下的证据复算？ |
 | metric_ids |  |
-| evidence_ids | limits, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
+| evidence_ids | limits, neighborhood, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
 | presentation | 中文报告及可核底层证据 |
 | acceptance | references |
 | depends_on | evidence |
 | owner | Codex curator |
-| inputs | limits, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
+| inputs | limits, neighborhood, window, matrix, px, audit-px, transfer, signed, se, oblique, marginal, certificate, problem, manifest, romano |
 | outputs | tex, fig, readback, view |
 
 ### Node review
@@ -50,12 +50,12 @@ Contract: pado-precision-continuation / 1.0.0
 | --- | --- |
 | reader_question | 正文与直接证据是否一致？ |
 | metric_ids |  |
-| evidence_ids | audit-px, limits, matrix, px, romano, se, signed, tex, transfer, window |
+| evidence_ids | audit-px, limits, matrix, neighborhood, px, romano, se, signed, tex, transfer, window |
 | presentation | 中文报告及可核底层证据 |
 | acceptance | scientific, exact-alias, repeat-upper, conditional-gain, experimental-response |
 | depends_on | draft |
 | owner | Codex curator |
-| inputs | audit-px, limits, matrix, px, romano, se, signed, tex, transfer, window |
+| inputs | audit-px, limits, matrix, neighborhood, px, romano, se, signed, tex, transfer, window |
 | outputs | science |
 
 ### Node compile-report
@@ -92,6 +92,11 @@ Contract: pado-precision-continuation / 1.0.0
       "artifact": "limits",
       "lineage": "Frozen computation or explicitly located primary methods source",
       "locator": "stored_alternate_injection_root_ids; cases/O01,O02,O09,O10 proof and gaps"
+    },
+    {
+      "artifact": "neighborhood",
+      "lineage": "Frozen computation or explicitly located primary methods source",
+      "locator": "paired interval contraction in each observation neighborhood"
     }
   ],
   "type": "claim"
@@ -256,6 +261,7 @@ Contract: pado-precision-continuation / 1.0.0
     "audit-px",
     "limits",
     "matrix",
+    "neighborhood",
     "px",
     "romano",
     "se",
