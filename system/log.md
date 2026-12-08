@@ -7697,3 +7697,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-08 — 单点 P–ADO 有符号混合比方法
 
 - 对原两几何注入及 Se、Pr、Au 的配对原始观测复算，给出全取向边缘误差校准、异号同点及固定误差的精度界。编制中文报告与期刊稿并核对名义响应的纯多极对照。见 [[pado-solution-20261208-source]]。
+
+## 2026-12-08 — 李智焕 HPGe 课例的孤峰尾形迁移
+
+- 复算六条孤峰和双目标留翼检验，用独立尾尺度校准回放核对弱峰误报、产额与上限，见 [[li-zhihuan-tail-transfer-20261208]]。
