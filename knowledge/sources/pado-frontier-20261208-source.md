@@ -13,7 +13,7 @@ year: 2026
 canonical_source: "Wiki P–ADO fixed-error frontier, 2026-12-08"
 citation_key: PADOFrontier20261208
 raw_file: "raw/writing/pado/20261201-research/frontier/manifest.json"
-raw_sha256: "43fc1049681ca72f574dd93593dcd32277bdabdcb46c6c152c14843bd1a4d769"
+raw_sha256: "bce4832f616d98ec9c8b07694c310ecd8578c8b36b782da89fb15bb50e67dfc4"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-fold-common-noise-region-20261208, pado-precision-acceptance-20261208-source, pado-solution-20261208-source, guo-2022-low-spin-wobbling-187au, lv-2022-evidence-against-wobbling-135pr, biswas-2026-o6-like-80se-polarization-mixing]
@@ -51,6 +51,8 @@ tags: [pado, mixing-ratio, identifiability, confidence-set, detector-response]
 窄窗是同一已知研究案例的冻结设计与回放。它们的端点来自覆盖构造。差值可描述上下范围，但不代表对局部高斯标准差的直接估计。统一方向窗优先面向小幅值，通过连续模型和全部 54 行重放，其中 14 条名义实验拟合在方向分支无一达到该幅值门槛。普通边缘反演与命名窗的结果按各自条件使用。
 
 同均值本身不能保证一般计数实验同分布。原固定输入允许共享联合高斯误差律，因此要求统一保证仍必须面对确切同分布态。未知绝对产额可使一类计数模型同分布；已知绝对计数律或事例重叠模型则需要原实验独立证据。Au 的刊图响应敏感性无法认证逐门绝对效率。Pr 近角偏振与刊作者的作图条件未完全对齐。Se 812.8 的共门响应校验失败，见 [[pado-se-response-20261208-source]]。
+
+补充随机化复算中，高偏振误差档的一个预选窄窗以任意依赖覆盖为约束，得到 68.369% 的最坏重复功效下界。经独立振幅验证，它会以约 31.638% 的概率从精确中心丢掉窗外根 $\delta=0.200001$。强制保留精确逆像的第二候选只认证了 61.017% 的严格功效下界。［[固定候选、复算及反例](../../raw/writing/pado/20261201-research/frontier/randomized-pilot/README.md)］
 
 ## Extracted Pages
 
