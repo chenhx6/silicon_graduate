@@ -1,0 +1,554 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-uniform-rule",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 共用规则的整组精度与条件响应",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/uniform-study/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "group",
+      "path": "raw/writing/pado/20261201-research/uniform-study/group-upper.json",
+      "kind": "data"
+    },
+    {
+      "id": "o06",
+      "path": "raw/writing/pado/20261201-research/uniform-study/rho0/O06-coverage.json",
+      "kind": "data"
+    },
+    {
+      "id": "n05",
+      "path": "raw/writing/pado/20261201-research/uniform-study/rho0/N05-coverage.json",
+      "kind": "data"
+    },
+    {
+      "id": "model-audit",
+      "path": "raw/writing/pado/20261201-research/uniform-study/model-only/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/uniform-study/response/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/uniform-study/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "zip",
+      "path": "raw/writing/pado/20261201-research/uniform-study/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "new-figure",
+      "path": "raw/writing/pado/20261201-research/uniform-study/uniform-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fit-figure",
+      "path": "raw/writing/pado/20261201-research/uniform-study/fit-centered-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-figure",
+      "path": "raw/writing/pado/20261201-research/uniform-study/prior-controls.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261209-pado-uniform-rule/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261209-pado-uniform-rule/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261209-pado-uniform-rule/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/uniform-study/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/uniform-study/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-fair/render/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-vision",
+      "path": "outputs/plans/20261209-pado-uniform-rule/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261209-pado-uniform-rule/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/uniform-study/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/uniform-study/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-fair/render/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-vision",
+      "path": "outputs/plans/20261209-pado-uniform-rule/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261209-pado-uniform-rule/paper-build.local.json",
+      "kind": "record"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原输入是否覆盖全冻结表？",
+      "metric_ids": [
+        "original"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "group",
+        "o06",
+        "n05",
+        "model-audit",
+        "se",
+        "manifest",
+        "summary"
+      ],
+      "presentation": "逐例复算、研究报告及期刊稿",
+      "acceptance": [
+        "artifact.definition",
+        "artifact.matrix",
+        "count-original"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "group",
+        "o06",
+        "n05",
+        "model-audit",
+        "se",
+        "manifest",
+        "summary"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "draft",
+      "reader_question": "拟合宽度、覆盖和仪器响应各由何种证据支持？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "group",
+        "o06",
+        "n05",
+        "model-audit",
+        "se",
+        "manifest",
+        "summary"
+      ],
+      "presentation": "逐例复算、研究报告及期刊稿",
+      "acceptance": [
+        "o10-group-limit",
+        "n20-group-limit",
+        "o06-fit-precision",
+        "n05-fit-precision",
+        "generic-p20",
+        "se-marginals",
+        "science-check",
+        "report-references",
+        "paper-references"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "group",
+        "o06",
+        "n05",
+        "model-audit",
+        "se",
+        "manifest",
+        "summary"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "new-figure",
+        "fit-figure",
+        "prior-figure",
+        "science",
+        "view"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "PDF 和原稿能否复算和审阅？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "new-figure",
+        "fit-figure",
+        "prior-figure"
+      ],
+      "presentation": "逐例复算、研究报告及期刊稿",
+      "acceptance": [
+        "artifact.zip",
+        "report-pdf-check",
+        "report-compile",
+        "report-visual-check",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-visual-check"
+      ],
+      "depends_on": [
+        "draft"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "paper",
+        "new-figure",
+        "fit-figure",
+        "prior-figure"
+      ],
+      "outputs": [
+        "zip",
+        "report-pdf",
+        "report-log",
+        "report-vision",
+        "report-build",
+        "paper-pdf",
+        "paper-log",
+        "paper-vision",
+        "paper-build"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-1",
+      "parent": null,
+      "title": "原组共同规则与逐项证据",
+      "heading": "原组共同规则与逐项证据",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "sec-2",
+      "parent": null,
+      "title": "三核门响应与实际限制",
+      "heading": "三核门响应与实际限制",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "sec-3",
+      "parent": null,
+      "title": "中文文稿与复算",
+      "heading": "中文文稿与复算",
+      "artifact": "summary",
+      "node_ids": [
+        "draft"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "original",
+      "definition": "覆盖两几何两误差档的原注入总数",
+      "numerator": "原注入数",
+      "denominator": "冻结表",
+      "grain": "单注入条件",
+      "time_window": "2026-12-09 本轮回放",
+      "missing_rule": "逐项登记，保留冻结分母",
+      "decimals": 0,
+      "unit": "项",
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/original_scope/injected_truth"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "o10-group-limit",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "21.9247",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "group",
+          "locator": "results/O_P10_independent_honest/upper",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "名义原角组与误差、零相关正常模型；共同规则的最差精度。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "n20-group-limit",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "25.3401",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "group",
+          "locator": "results/N_P20_independent_honest/upper",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "名义原 26° 高误差，共同规则的最差精度。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "o06-fit-precision",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "70.0320",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o06",
+          "locator": "anchor_repeat_probability_interval/0",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "独立高斯，预定 O06。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "n05-fit-precision",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "72.4152",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "n05",
+          "locator": "anchor_repeat_probability_interval/0",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "独立高斯，预定 N05。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "generic-p20",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "5.84902",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "model-audit",
+          "locator": "groups/N_P20/anchor_trigger_min_probability",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "冻结模型编译方法与允许任意正态边缘耦合。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-marginals",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "1.327155",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "kr_marginal_transfer/2/kr_eta_upper",
+          "lineage": "冻结原响应的独立复算"
+        }
+      ],
+      "limitations": "共同门无关、正曝光响应，限定刊表的指定控制。",
+      "alternative": "实验门、响应或协方差若不同，核验对应前向模型与风险。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "group",
+        "o06",
+        "n05",
+        "model-audit",
+        "se",
+        "report",
+        "paper"
+      ],
+      "claim_ids": [
+        "o10-group-limit",
+        "n20-group-limit",
+        "o06-fit-precision",
+        "n05-fit-precision",
+        "generic-p20",
+        "se-marginals"
+      ]
+    },
+    {
+      "id": "count-original",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "original",
+      "selector": {
+        "prefix": "冻结原注入共 ",
+        "suffix": " 项"
+      }
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "new-figure",
+          "label": "uniform-precision.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "new-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-vision",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "new-figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "new-figure",
+          "label": "uniform-precision.pdf"
+        },
+        {
+          "artifact": "fit-figure",
+          "label": "fit-centered-precision.pdf"
+        },
+        {
+          "artifact": "prior-figure",
+          "label": "prior-controls.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 8
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "new-figure",
+        "fit-figure",
+        "prior-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-vision",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "new-figure",
+        "fit-figure",
+        "prior-figure"
+      ],
+      "pages": 8
+    }
+  ],
+  "view_artifact": "view"
+}

@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-uniform-rule-20261209-source]] — 四原组共用规则的精度界、零相关逐点设计与纯级联门响应。
 - [[pado-fitted-center-20261209-source]] — 每次全域拟合中心的两侧宽度、原 40 个注入与三核响应复核。
 - [[pado-branch-coupling-20261208-source]] — 原 P20 注入的保根随机规则、固定列表的独立反例与 Se 同批分选证据。
 - [[pado-exact-repeat-20261208-source]] — 全域精确分支、Pr 747.3 原点窄窗与最坏重复精度、Se 纯级联探测器对。

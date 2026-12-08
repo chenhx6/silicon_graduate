@@ -108,6 +108,12 @@
       "contract": "outputs/plans/20261209-pado-fitted-center/contract.json",
       "receipt": "outputs/plans/20261209-pado-fitted-center/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-uniform-rule",
+      "contract": "outputs/plans/20261209-pado-uniform-rule/contract.json",
+      "receipt": "outputs/plans/20261209-pado-uniform-rule/qa.local.json",
+      "active": true
     }
   ]
 }
