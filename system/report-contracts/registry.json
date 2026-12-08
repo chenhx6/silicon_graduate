@@ -90,6 +90,12 @@
       "contract": "outputs/plans/20261208-pado-frontier/contract.json",
       "receipt": "outputs/plans/20261208-pado-frontier/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-exact-repeat",
+      "contract": "outputs/plans/20261208-pado-exact-repeat/contract.json",
+      "receipt": "outputs/plans/20261208-pado-exact-repeat/qa.local.json",
+      "active": true
     }
   ]
 }

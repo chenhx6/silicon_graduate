@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-exact-repeat-20261208-source]] — 全域精确分支、Pr 747.3 原点窄窗与最坏重复精度、Se 纯级联探测器对。
 - [[pado-frontier-20261208-source]] — 原误差下的窄窗、全相关域双解频率、逐例定量验收和同门响应。
 - [[pado-fold-common-noise-region-20261208]] — 四组原 125°/90° 注入的连续双解区与原噪声概率下界。
 - [[pado-se-response-20261208-source]] — ⁸⁰Se 812.8 keV 的正反门见证、归一化反证及逐线响应缺件。

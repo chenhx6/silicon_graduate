@@ -7713,3 +7713,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-08 — 单点 P–ADO 窄窗和全相关域精度
 
 - Au 376 与 Se 671.8 的原观测在任意正态边缘依赖下得到名义窄窗。独立振幅、共同像、统一方向窗、计数依赖反例、三核响应和全部原验收记录见 [[pado-frontier-20261208-source]]。四个冻结同点仍使全套严格精度无法通过。
+
+## 2026-12-08 — 单点 P–ADO 的精确分支和逐次保留
+
+- 复算两个原几何的 25 个有限根、三条实测条件窄窗、Pr 747.3 的最坏依赖重复精度、原 P20 的保根随机规则及 Se 纯级联探测器对。研究复算和名义响应边界见 [[pado-exact-repeat-20261208-source]]。原全套严格精度未通过。

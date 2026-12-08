@@ -1,0 +1,535 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-exact-repeat",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 精确根、原点精度及重复精度续研",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/next/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "physics",
+      "path": "raw/writing/pado/20261201-research/next/physics/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "interval",
+      "path": "raw/writing/pado/20261201-research/next/interval/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-image",
+      "path": "raw/writing/pado/20261201-research/next/interval/pr747-image-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "power",
+      "path": "raw/writing/pado/20261201-research/next/power/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/next/experiment/pair-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "figures-source",
+      "path": "raw/writing/pado/20261201-research/next/experiment/figure-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/next/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/next/next-summary.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/next/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261208-pado-exact-repeat/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "receipt-summary",
+      "path": "outputs/plans/20261208-pado-exact-repeat/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261208-pado-exact-repeat/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/next/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/next/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-next/delivery/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261208-pado-exact-repeat/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261208-pado-exact-repeat/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/next/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/next/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-next/delivery/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261208-pado-exact-repeat/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261208-pado-exact-repeat/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "part-1",
+      "parent": null,
+      "title": "原点与重复精度",
+      "heading": "原点与重复精度",
+      "artifact": "receipt-summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "part-2",
+      "parent": null,
+      "title": "全域精确根",
+      "heading": "全域精确根",
+      "artifact": "receipt-summary",
+      "node_ids": [
+        "draft"
+      ]
+    },
+    {
+      "id": "part-3",
+      "parent": null,
+      "title": "覆盖与实际探测响应",
+      "heading": "覆盖与实际探测响应",
+      "artifact": "receipt-summary",
+      "node_ids": [
+        "draft"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原输入和逐例证据是否可回看？",
+      "metric_ids": [
+        "root-count"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "physics",
+        "interval",
+        "pr-image",
+        "power",
+        "experiment",
+        "figures-source",
+        "manifest",
+        "receipt-summary"
+      ],
+      "presentation": "可复算的中文研究报告与期刊稿",
+      "acceptance": [
+        "artifact.definition",
+        "artifact.matrix",
+        "finite-roots-metric"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "physics",
+        "interval",
+        "pr-image",
+        "power",
+        "experiment",
+        "figures-source",
+        "manifest",
+        "receipt-summary"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "draft",
+      "reader_question": "实测原点、重复精度和共同门响应是否逐一对应？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "physics",
+        "interval",
+        "pr-image",
+        "power",
+        "experiment",
+        "figures-source",
+        "manifest",
+        "receipt-summary"
+      ],
+      "presentation": "可复算的中文研究报告与期刊稿",
+      "acceptance": [
+        "new-point",
+        "all-roots",
+        "pr-hard",
+        "protected-power",
+        "se-pairs",
+        "paper-claim",
+        "science-claims",
+        "report-references",
+        "paper-references"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "physics",
+        "interval",
+        "pr-image",
+        "power",
+        "experiment",
+        "figures-source",
+        "manifest",
+        "receipt-summary"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "figure",
+        "view",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "PDF 和包能否重新编译与审阅？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "figure"
+      ],
+      "presentation": "可复算的中文研究报告与期刊稿",
+      "acceptance": [
+        "report-pages",
+        "report-compile",
+        "report-visual-audit",
+        "paper-pages",
+        "paper-compile",
+        "paper-visual-audit",
+        "artifact.package"
+      ],
+      "depends_on": [
+        "draft"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "paper",
+        "figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual",
+        "package"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "root-count",
+      "definition": "20 个原独立观测中心的有限精确参数根计数",
+      "numerator": "有限精确参数对",
+      "denominator": "20 个不同注入中心",
+      "grain": "每个原点",
+      "time_window": "2026-12-08 全域回放",
+      "missing_rule": "无根计 0，未认证不能计为 0",
+      "unit": "组",
+      "decimals": 0,
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/summary/finite_parameter_pairs_at_twenty_centers"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "new-point",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.63038,-0.43039",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "interval",
+          "locator": "records/L22_747p3/localized",
+          "lineage": "本次独立振幅或输运证据"
+        }
+      ],
+      "limitations": "以原发表误差、名义探测响应及已知案例冻结规则为条件。",
+      "alternative": "原响应或联合误差若改变，需以各自条件重新校准。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "all-roots",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "25 组有限参数解",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "physics",
+          "locator": "center_cases",
+          "lineage": "本次独立振幅或输运证据"
+        }
+      ],
+      "limitations": "仅原冻结中心和名义响应。",
+      "alternative": "原响应或联合误差若改变，需以各自条件重新校准。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "pr-hard",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "32.421875",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-image",
+          "locator": "certified_pairs",
+          "lineage": "本次独立振幅或输运证据"
+        }
+      ],
+      "limitations": "允许任意正态边缘依赖，逐次保留精确根。",
+      "alternative": "原响应或联合误差若改变，需以各自条件重新校准。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "protected-power",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "63.9305",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "power",
+          "locator": "cases/N06_P20/protected_randomized",
+          "lineage": "本次独立振幅或输运证据"
+        }
+      ],
+      "limitations": "名义原角组，两个固定正态边缘及原 P20。",
+      "alternative": "原响应或联合误差若改变，需以各自条件重新校准。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "se-pairs",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "1.17233",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "experiment",
+          "locator": "bounds_by_157_triad_max_azimuth_error_deg/0",
+          "lineage": "本次独立振幅或输运证据"
+        }
+      ],
+      "limitations": "干净下游门，三台等方位间隔，等曝光且仅排除自身。",
+      "alternative": "原响应或联合误差若改变，需以各自条件重新校准。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "paper-claim",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "32.421875",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-image",
+          "locator": "certified_pairs",
+          "lineage": "逐块独立验根"
+        }
+      ],
+      "limitations": "原正态边缘与最坏依赖，名义拟合态。",
+      "alternative": "联合独立有另外的独立统计上界。",
+      "audit_id": "science-claims"
+    },
+    {
+      "id": "science-claims",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "matrix",
+        "physics",
+        "interval",
+        "pr-image",
+        "power",
+        "experiment",
+        "figures-source"
+      ],
+      "claim_ids": [
+        "new-point",
+        "all-roots",
+        "pr-hard",
+        "protected-power",
+        "se-pairs",
+        "paper-claim"
+      ]
+    },
+    {
+      "id": "finite-roots-metric",
+      "type": "metric",
+      "artifact": "receipt-summary",
+      "metric_id": "root-count",
+      "selector": {
+        "prefix": "支计数为 ",
+        "suffix": " 组"
+      }
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "next-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pages",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual-audit",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "next-summary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pages",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual-audit",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure"
+      ],
+      "pages": 5
+    }
+  ],
+  "view_artifact": "view"
+}
