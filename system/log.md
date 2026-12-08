@@ -7717,3 +7717,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-08 — 单点 P–ADO 的精确分支和逐次保留
 
 - 复算两个原几何的 25 个有限根、三条实测条件窄窗、Pr 747.3 的最坏依赖重复精度、原 P20 的保根随机规则及 Se 纯级联探测器对。研究复算和名义响应边界见 [[pado-exact-repeat-20261208-source]]。原全套严格精度未通过。
+
+## 2026-12-08 — 李智焕 HPGe 课例的尾形联合剖面
+
+- 对账两条孤峰原始箱，比较孤峰控制、尾幅和弱峰搜索的联合剖面，见 [[li-zhihuan-joint-tail-20261208]]。

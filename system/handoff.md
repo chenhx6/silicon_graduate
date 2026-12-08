@@ -25,6 +25,10 @@ updated: 2026-12-08
 
 推荐全取向响应包围及边缘误差校准，提供原生单线输入、逐线 68.27% 集合，完成指定注入、三核实测及多个反演路线的独立核验。见 [[pado-solution-20261208-source]] 与[交付回执](../outputs/plans/20261208-pado-solution/acceptance.md)。实验外推仍需核实同门响应及 Se 固定多极失配。稳定提交指针为 `main` / `research: deliver single-point P-ADO mixing ratio inference`。
 
+## 2026-12-08 — 李智焕 HPGe 课例的尾形联合剖面
+
+对账两条原始控制峰，比较固定、共享和有界差尾尺度的弱峰产额及上限。见 [[li-zhihuan-joint-tail-20261208]] 和[复算回执](../outputs/plans/20261208-li-course-joint-tail.md)。续接独立运行的尾尺度迁移范围和最坏覆盖。
+
 ## 2026-12-08 — 李智焕 HPGe 课例的孤峰尾形迁移
 
 复算六条孤峰的尾形，遮住两条目标峰的翼区检验模板，并用独立孤峰校准回放检验弱峰面积及上限。见 [[li-zhihuan-tail-transfer-20261208]] 和[复算回执](../outputs/plans/20261208-li-course-tail-transfer.md)。续接尾形控制谱和弱峰搜索谱的联合剖面。
