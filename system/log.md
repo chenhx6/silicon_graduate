@@ -7729,3 +7729,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-09 — 两条 Se 原实测线的单点定量复验
 
 - 在原对称误差和名义响应下认证 783.5、419.1 keV 的完整保根及重复精度，确认 419.1 的原点无名义精确根，刊表负支的名义响应与原观测存在可量化冲突。见 [[pado-branch-coupling-20261208-source]] 的 PBC-6。
+
+## 2026-12-09 — P–ADO 每次全域拟合中心的两侧精度
+
+- 固定原几何与两档误差，认证 26°/90° 的 +0.1 两项同时满足含真、真值窗和全域拟合中心的两侧 0.10。更新 40 项统一规则逐例表、两条 Se 的重复界、Pr 图示曝光与极角证书、Au 独立门谱和角比尺度界。见 [[pado-fitted-center-20261209-source]]。严格全套未通过。
