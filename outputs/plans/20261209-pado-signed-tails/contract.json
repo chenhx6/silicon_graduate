@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "pado-signed-confidence-tails",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "单点 P–ADO 的有符号尾部及可达精度",
   "artifacts": [
     {
@@ -47,6 +47,11 @@
     {
       "id": "pr",
       "path": "raw/writing/pado/20261201-research/tail-study/experiment/pr-response-checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "count-law",
+      "path": "raw/writing/pado/20261201-research/tail-study/count-law/results.json",
       "kind": "data"
     },
     {
@@ -171,6 +176,7 @@
         "definition",
         "matrix",
         "dufour",
+        "count-law",
         "aliases",
         "tails",
         "projection",
@@ -190,6 +196,7 @@
         "definition",
         "matrix",
         "dufour",
+        "count-law",
         "aliases",
         "tails",
         "projection",
@@ -209,6 +216,7 @@
         "definition",
         "matrix",
         "dufour",
+        "count-law",
         "aliases",
         "tails",
         "projection",
@@ -220,6 +228,7 @@
       ],
       "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
       "acceptance": [
+        "overlap-control",
         "alias",
         "pure-tail",
         "copula-tail",
@@ -240,6 +249,7 @@
         "definition",
         "matrix",
         "dufour",
+        "count-law",
         "aliases",
         "tails",
         "projection",
@@ -353,6 +363,23 @@
     }
   ],
   "checks": [
+    {
+      "id": "overlap-control",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "64.7521",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "count-law",
+          "locator": "cases/P20/equal_weight_two_branch_correct_probability_upper",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "合成共享泊松计数与原一阶误差，保持边缘计数率。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
     {
       "id": "alias",
       "artifact": "report",
@@ -534,6 +561,7 @@
         "dufour",
         "report",
         "paper",
+        "count-law",
         "aliases",
         "tails",
         "projection",
@@ -544,6 +572,7 @@
         "au-archive"
       ],
       "claim_ids": [
+        "overlap-control",
         "alias",
         "pure-tail",
         "copula-tail",

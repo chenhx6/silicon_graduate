@@ -13,7 +13,7 @@ canonical_source: "Wiki P–ADO signed-tail precision and original observations,
 year: 2026
 citation_key: PADOSignedTails20261209
 raw_file: "raw/writing/pado/20261201-research/tail-study/manifest.json"
-raw_sha256: "006c624883250c50025d1aa7e57efcc5c5cff81f06667b67a17a36f24c06cea0"
+raw_sha256: "32645ad21caad94d3c0fd4d906900a134fb0d5efcbb5788aa915de8ab9cedd36"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-uniform-rule-20261209-source, pado-fitted-center-20261209-source, pado-single-point-20261202-source, dufour-1997-impossibility-unbounded-confidence-sets, biswas-2026-o6-like-80se-polarization-mixing, pado-pr-au-acquisition-20261209-source]
@@ -43,6 +43,8 @@ tags: [pado, signed-mixing-ratio, confidence-set, identifiability]
 | PST-3 | 定向矩形对角投影的固定规则在已知零相关高斯模型下有至少 68.2736% 的一维覆盖。原点有三项注入及 Se 783.5、671.8 keV 的两项名义实验拟合满足宽度。原 N06/P20 给 $[0.04854,0.12943]$，这条定向规则的严格重复精度上界为 57.0559%。 | model-result | direct | `rectangle/results.json`、`rectangle/union-witness.json` |
 | PST-4 | 每组共用一条确定性规则并对全域校准，在已知零相关时 N06/P10、N06/P20 的严格重复概率分别至少为 86.5773%、75.7671%。规则开发读取该组注入表，冻结运行只读取一个原点。 | model-result | direct | `common-rule/N_P10-lower.json`、`common-rule/N_P20-lower.json` |
 | PST-5 | 以全部原边缘标准差不变重算，Se 671.8 的右幅值误差在 $\rho=+0.25$ 达 0.10628，Se 783.5 在测试的 $\rho=+0.75$ 也失去严格精度。实测条目的精度与真实联合误差和门下响应有关。 | model-result | direct | `rectangle/results.json` 中两线的 `known_correlation_sensitivity_same_frozen_marginals`，Biswas 2026 补充表 I |
+
+| PST-6 | 既有 O09 合成计数机制允许支间共享份额不同。原高误差一阶目标下，任意合法分流的等权两态正确率上界为 64.7521%，具有竞争态覆盖时固定窄窗上界为 61.2352%。 | model-result | direct | `count-law/README.md`、`count-law/results.json` 的 P20 |
 
 ## Competing Interpretations and Limitations
 

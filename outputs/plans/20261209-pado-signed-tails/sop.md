@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # 单点 P–ADO 的有符号尾部及可达精度
 
-Contract: pado-signed-confidence-tails / 1.0.0
+Contract: pado-signed-confidence-tails / 1.1.0
 
 ## Report structure
 
@@ -19,12 +19,12 @@ Contract: pado-signed-confidence-tails / 1.0.0
 | --- | --- |
 | reader_question | 哪些原注入仍属固定验收范围？ |
 | metric_ids | frozen |
-| evidence_ids | definition, matrix, dufour, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| evidence_ids | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | presentation | 冻结逐例矩阵、中文 LaTeX 与版本化核验 |
 | acceptance | count-frozen |
 | depends_on |  |
 | owner | Codex integrator |
-| inputs | definition, matrix, dufour, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| inputs | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | outputs |  |
 
 ### Node claim-review
@@ -33,12 +33,12 @@ Contract: pado-signed-confidence-tails / 1.0.0
 | --- | --- |
 | reader_question | 原输入的精度能到哪里？ |
 | metric_ids |  |
-| evidence_ids | definition, matrix, dufour, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| evidence_ids | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | presentation | 冻结逐例矩阵、中文 LaTeX 与版本化核验 |
-| acceptance | alias, pure-tail, copula-tail, direction, repeated-upper, repeated-lower, se-sensitivity, spin-pass, pr, au, science-check |
+| acceptance | overlap-control, alias, pure-tail, copula-tail, direction, repeated-upper, repeated-lower, se-sensitivity, spin-pass, pr, au, science-check |
 | depends_on | evidence |
 | owner | Codex integrator |
-| inputs | definition, matrix, dufour, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
+| inputs | definition, matrix, dufour, count-law, aliases, tails, projection, repeat-bound, shared, spins, pr, au-archive |
 | outputs | report, paper, tails-fig, rates-fig, prior-groups, prior-fit, prior-study, science, view |
 
 ### Node delivery
@@ -77,6 +77,28 @@ Contract: pado-signed-confidence-tails / 1.0.0
 ```
 
 ## Acceptance checks
+
+### Check overlap-control
+
+```json
+{
+  "alternative": "真实响应或采样模型变化须重新核验。",
+  "artifact": "paper",
+  "audit_id": "science-check",
+  "id": "overlap-control",
+  "kind": "model-result",
+  "limitations": "合成共享泊松计数与原一阶误差，保持边缘计数率。",
+  "needle": "64.7521",
+  "sources": [
+    {
+      "artifact": "count-law",
+      "lineage": "原冻结响应、原测量输入或原件",
+      "locator": "cases/P20/equal_weight_two_branch_correct_probability_upper"
+    }
+  ],
+  "type": "claim"
+}
+```
 
 ### Check alias
 
@@ -304,6 +326,7 @@ Contract: pado-signed-confidence-tails / 1.0.0
 {
   "artifact": "science",
   "claim_ids": [
+    "overlap-control",
     "alias",
     "pure-tail",
     "copula-tail",
@@ -323,6 +346,7 @@ Contract: pado-signed-confidence-tails / 1.0.0
     "dufour",
     "report",
     "paper",
+    "count-law",
     "aliases",
     "tails",
     "projection",
