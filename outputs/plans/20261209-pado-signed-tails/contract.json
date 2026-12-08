@@ -1,0 +1,679 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-signed-confidence-tails",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的有符号尾部及可达精度",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "source-text"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/tail-study/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "tails",
+      "path": "raw/writing/pado/20261201-research/tail-study/pure-limit/limits.json",
+      "kind": "data"
+    },
+    {
+      "id": "aliases",
+      "path": "raw/writing/pado/20261201-research/tail-study/independent-audit/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "projection",
+      "path": "raw/writing/pado/20261201-research/tail-study/rectangle/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "repeat-bound",
+      "path": "raw/writing/pado/20261201-research/tail-study/rectangle/union-witness.json",
+      "kind": "data"
+    },
+    {
+      "id": "shared",
+      "path": "raw/writing/pado/20261201-research/tail-study/common-rule/N_P20-lower.json",
+      "kind": "data"
+    },
+    {
+      "id": "spins",
+      "path": "raw/writing/pado/20261201-research/tail-study/rectangle/spin-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/tail-study/experiment/pr-response-checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/tail-study/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "zip",
+      "path": "raw/writing/pado/20261201-research/tail-study/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "au-archive",
+      "path": "raw/papers/gpt/query/20261209-pado-pr-au-acquisition/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "dufour",
+      "path": "raw/papers/gpt/query/20261209-pado-honest-coverage/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261209-pado-signed-tails/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261209-pado-signed-tails/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261209-pado-signed-tails/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "tails-fig",
+      "path": "raw/writing/pado/20261201-research/tail-study/pure-tail-bounds.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "rates-fig",
+      "path": "raw/writing/pado/20261201-research/tail-study/common-rule-power.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-groups",
+      "path": "raw/writing/pado/20261201-research/tail-study/uniform-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-fit",
+      "path": "raw/writing/pado/20261201-research/tail-study/fit-centered-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-study",
+      "path": "raw/writing/pado/20261201-research/tail-study/prior-controls.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/tail-study/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/tail-study/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-tail20261209/build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-audit",
+      "path": "outputs/plans/20261209-pado-signed-tails/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261209-pado-signed-tails/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/tail-study/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/tail-study/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-tail20261209/build/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-audit",
+      "path": "outputs/plans/20261209-pado-signed-tails/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261209-pado-signed-tails/paper-build.local.json",
+      "kind": "record"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "哪些原注入仍属固定验收范围？",
+      "metric_ids": [
+        "frozen"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "dufour",
+        "aliases",
+        "tails",
+        "projection",
+        "repeat-bound",
+        "shared",
+        "spins",
+        "pr",
+        "au-archive"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "count-frozen"
+      ],
+      "depends_on": [],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "dufour",
+        "aliases",
+        "tails",
+        "projection",
+        "repeat-bound",
+        "shared",
+        "spins",
+        "pr",
+        "au-archive"
+      ],
+      "outputs": []
+    },
+    {
+      "id": "claim-review",
+      "reader_question": "原输入的精度能到哪里？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "dufour",
+        "aliases",
+        "tails",
+        "projection",
+        "repeat-bound",
+        "shared",
+        "spins",
+        "pr",
+        "au-archive"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "alias",
+        "pure-tail",
+        "copula-tail",
+        "direction",
+        "repeated-upper",
+        "repeated-lower",
+        "se-sensitivity",
+        "spin-pass",
+        "pr",
+        "au",
+        "science-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "definition",
+        "matrix",
+        "dufour",
+        "aliases",
+        "tails",
+        "projection",
+        "repeat-bound",
+        "shared",
+        "spins",
+        "pr",
+        "au-archive"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "tails-fig",
+        "rates-fig",
+        "prior-groups",
+        "prior-fit",
+        "prior-study",
+        "science",
+        "view"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "中文版报告、论文及复算能否独立检查？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "manifest"
+      ],
+      "presentation": "冻结逐例矩阵、中文 LaTeX 与版本化核验",
+      "acceptance": [
+        "report-references",
+        "report-pdf-check",
+        "report-compiled",
+        "report-visual-check",
+        "paper-references",
+        "paper-pdf-check",
+        "paper-compiled",
+        "paper-visual-check"
+      ],
+      "depends_on": [
+        "claim-review"
+      ],
+      "owner": "Codex integrator",
+      "inputs": [
+        "report",
+        "paper",
+        "manifest"
+      ],
+      "outputs": [
+        "zip",
+        "report-pdf",
+        "report-log",
+        "report-audit",
+        "report-build",
+        "paper-pdf",
+        "paper-log",
+        "paper-audit",
+        "paper-build"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "parent": null,
+      "title": "固定原任务与输入",
+      "heading": "固定原任务与输入",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": null,
+      "title": "证明、构造与实验回链",
+      "heading": "证明、构造与实验回链",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    },
+    {
+      "id": "s3",
+      "parent": null,
+      "title": "LaTeX、图表和重放",
+      "heading": "LaTeX、图表和重放",
+      "artifact": "summary",
+      "node_ids": [
+        "claim-review"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "frozen",
+      "definition": "冻结的原 P–ADO 注入数",
+      "numerator": "原注入数",
+      "denominator": "原冻结全表",
+      "grain": "每一几何、误差档、真值组合",
+      "time_window": "2026-12-09 核验",
+      "missing_rule": "不得排除原行",
+      "decimals": 0,
+      "unit": "项",
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/original_scope/injected_truth"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "alias",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "-0.464357969",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "aliases",
+          "locator": "finite_aliases/O09",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "共同误差律，根来自原理想响应。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pure-tail",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "66.7795",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "tails",
+          "locator": "cases/O02_P20/lower_probability_each_sign_has_infinite_Lebesgue_length",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "已知零相关，原范围上的一维覆盖。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "copula-tail",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "66.5829",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "tails",
+          "locator": "cases/O02_P20/arbitrary_normal_margin_dependence",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "同一规则对全部正态边缘依赖覆盖。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "direction",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "68.2736",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "projection",
+          "locator": "coverage_lower_interval_rho0",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "固定已知高斯协方差，按原名义响应。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "repeated-upper",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "57.0559",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "repeat-bound",
+          "locator": "strict_repeat_probability_upper",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "只约束定向方案的既定幅值和符号规则。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "repeated-lower",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "75.7671",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "shared",
+          "locator": "certified_precision_probabilities_lower/N06_P20",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "用原实验配置与原注入册开发的共用规则。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-sensitivity",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "0.10628",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "projection",
+          "locator": "measured/B26_671p8/known_correlation_sensitivity_same_frozen_marginals",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "原边缘误差与名义响应，所列一个相关对照。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "spin-pass",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "13 项",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "spins",
+          "locator": "rows/*/rows",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "只检查扩展自旋的原点宽度。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr",
+      "artifact": "paper",
+      "type": "claim",
+      "needle": "39 个",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "nominal_geometry/ports",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "名义目录及已显示控制的响应证据。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au",
+      "artifact": "report",
+      "type": "claim",
+      "needle": "107.64",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-archive",
+          "locator": "HIRFL 2020 operations report PDF 2, printed p. 206, Table 3 row 16",
+          "lineage": "原冻结响应、原测量输入或原件"
+        }
+      ],
+      "limitations": "氧束的候选检索项，需对应原实验号。",
+      "alternative": "真实响应或采样模型变化须重新核验。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "dufour",
+        "report",
+        "paper",
+        "aliases",
+        "tails",
+        "projection",
+        "repeat-bound",
+        "shared",
+        "spins",
+        "pr",
+        "au-archive"
+      ],
+      "claim_ids": [
+        "alias",
+        "pure-tail",
+        "copula-tail",
+        "direction",
+        "repeated-upper",
+        "repeated-lower",
+        "se-sensitivity",
+        "spin-pass",
+        "pr",
+        "au"
+      ]
+    },
+    {
+      "id": "report-references",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "tails-fig",
+          "label": "pure-tail-bounds.pdf"
+        },
+        {
+          "artifact": "rates-fig",
+          "label": "common-rule-power.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-compiled",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "tails-fig",
+        "rates-fig",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "tails-fig",
+        "rates-fig"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "paper-references",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "tails-fig",
+          "label": "pure-tail-bounds.pdf"
+        },
+        {
+          "artifact": "prior-groups",
+          "label": "uniform-precision.pdf"
+        },
+        {
+          "artifact": "prior-fit",
+          "label": "fit-centered-precision.pdf"
+        },
+        {
+          "artifact": "prior-study",
+          "label": "prior-controls.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 9
+    },
+    {
+      "id": "paper-compiled",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "tails-fig",
+        "prior-groups",
+        "prior-fit",
+        "prior-study",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-audit",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "tails-fig",
+        "prior-groups",
+        "prior-fit",
+        "prior-study"
+      ],
+      "pages": 9
+    },
+    {
+      "id": "count-frozen",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "frozen",
+      "selector": {
+        "prefix": "冻结原注入共 ",
+        "suffix": " 项"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

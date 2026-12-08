@@ -16,7 +16,7 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-Current task: follow the single-point P–ADO research definition in [01-research-question.md](../../raw/writing/pado/20261201-research/01-research-question.md). [[pado-uniform-rule-20261209-source]] bounds the worst injection under any shared rule for each of the four original geometry and error groups. It also gives attained fitted-center precision at two nominated states under known zero correlation and new Se/Kr gate-response controls. [[pado-fitted-center-20261209-source]] retains the two original $+0.1$ attainability results under arbitrary dependence and the Pr/Au response checks. The complete strict suite remains unattainable under its original nominal statistical conditions. See the [single-line CLI](../../raw/writing/pado/20261201-research/solution/README.md) and [current reports](../../raw/writing/pado/20261201-research/uniform-study/README.md).
+继续依照 [唯一课题定义](../../raw/writing/pado/20261201-research/01-research-question.md) 研究同一条跃迁的一对 $P,R_{\mathrm{ADO}}$。[[pado-signed-tails-20261209-source]] 给出原几何的有限混合态与纯 E2 同点、原一倍标准差覆盖下两符号的无限尾部概率、原点定向区间和冻结共用规则的重复精度。Se 783.5 和 671.8 keV 的名义原点区间达到宽度，但对协方差与同门响应敏感。原四组全套仍未通过，共用规则的整组上界见 [[pado-uniform-rule-20261209-source]]。正式入口为 [最新报告和期刊稿](../../raw/writing/pado/20261201-research/tail-study/README.md)，通用 [单线反演程序](../../raw/writing/pado/20261201-research/solution/README.md) 仍可逐线复算。
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].
 
@@ -40,7 +40,7 @@ Why is it unsafe or model-dependent to preset a single `sigma/I` value when extr
 
 ## 从一个点估计有符号的混合比
 
-最新验收见 [[pado-branch-coupling-20261208-source]]。原 $26^\circ/90^\circ$、$+0.1$ 高偏振误差档用两轴阶梯评分达到至少 71.6237% 的最坏重复精度，窗外精确像和统计耦合给出 72.7724% 的上界。三标准差观测盒回退在原点必报 $[0.000001,0.199999]$，覆盖至少 68.2810%，该注入重复达标至少 70.3201%。全套严格验收仍未通过。原 $125^\circ/90^\circ$ 的 $-10,-5$ 两个冻结态有互斥目标幅值窗，零相关下两项中较低的重复达标率至多为 67.6232%、66.7151%。Se 783.5 与 419.1 keV 的名义拟合态在原 20% 幅值窗的最坏重复下界为 91.0000%、78.9344%。419.1 的名义正支与刊表负支有明确响应冲突。实际逐线门窗、曝光和偏振响应仍缺。
+上一阶段保根耦合验收见 [[pado-branch-coupling-20261208-source]]。原 $26^\circ/90^\circ$、$+0.1$ 高偏振误差档用两轴阶梯评分达到至少 71.6237% 的最坏重复精度，窗外精确像和统计耦合给出 72.7724% 的上界。三标准差观测盒回退在原点必报 $[0.000001,0.199999]$，覆盖至少 68.2810%，该注入重复达标至少 70.3201%。全套严格验收仍未通过。原 $125^\circ/90^\circ$ 的 $-10,-5$ 两个冻结态有互斥目标幅值窗，零相关下两项中较低的重复达标率至多为 67.6232%、66.7151%。Se 783.5 与 419.1 keV 的名义拟合态在原 20% 幅值窗的最坏重复下界为 91.0000%、78.9344%。419.1 的名义正支与刊表负支有明确响应冲突。实际逐线门窗、曝光和偏振响应仍缺。
 
 [[pado-exact-repeat-20261208-source]] 在冻结两套原几何的 20 个独立观测中心全域计数 25 组根，125°/90° 有五个双根中心。Pr 450.2、Se 338.5 的短侧置信带和 Pr 747.3 的命名触发在原点满足两侧 0.10。Pr 747.3 在其名义拟合态，保留精确根的任意规则在最坏正态边缘依赖下至多达到 32.421875% 的重复精度。Au 376、Se 671.8 的名义窄窗见 [[pado-frontier-20261208-source]]。
 

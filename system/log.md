@@ -7737,3 +7737,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-09 — 单点 P–ADO 各原组共用规则的精度上界
 
 - 复核原零相关和约 68.27% 全域覆盖下四组最差重复精度上界。两条低误差原注入补齐定制移动区间的上下界，完成无真值编译候选的 40 项原输入回放。三条 Se 纯级联与同批 Kr 控制限定门无关归一及同环掩码的解释范围。见 [[pado-uniform-rule-20261209-source]]。原全套仍未通过。
+
+## 2026-12-09 — P–ADO 一倍标准差的有符号尾部
+
+- 在原观测、角组和误差上认证纯 E2 极限的无限实轴长度下界，复核原 O09、O10 同点，补齐 40 注入和三核 14 条名义拟合的连续区间与重复证据。当前严格全套未通过。见 [[pado-signed-tails-20261209-source]] 和 [交付](../outputs/plans/20261209-pado-signed-tails/acceptance.md)。
