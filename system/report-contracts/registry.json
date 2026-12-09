@@ -132,6 +132,12 @@
       "contract": "outputs/plans/20261209-pado-global-geometry/contract.json",
       "receipt": "outputs/plans/20261209-pado-global-geometry/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-correlation-study",
+      "contract": "outputs/plans/20261209-pado-correlation-study/contract.json",
+      "receipt": "outputs/plans/20261209-pado-correlation-study/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-known-correlation-precision-20261209-source]] — 原误差下的已知相关幅值界、Se 783.5 的 13.45% 及同门标定复核。
 - [[pado-global-geometry-20261209-source]] — 原 26° 响应的全局唯一与半整数折叠、取向自由下的局部信息及两档重复精度。
 - [[pado-pr135-same-campaign-gates-20261209-source]] — ¹³⁵Pr 同采集文献的原角比分选与未公开的逐环权重。
 - [[pado-se419-provenance-20261209-source]] — ⁸⁰Se 419.1 的原级联、独立寿命下限和有符号比值来源。
