@@ -16,6 +16,8 @@ raw_file: "raw/writing/pado/20261201-research/correlation-study/manifest.json"
 raw_sha256: "24625d2ad670e7c91cd76195d2af9179b61d4ff37c2a43e8cbb91e07fd830881"
 supporting_originals_file: "raw/papers/gpt/query/20261209-pado-response-transfer/manifest.json"
 supporting_originals_sha256: "0cd83de2e2c053060290bb119eeaf956ebba536141a9f6fcd154bba759f758b8"
+se783_calibration_file: "raw/writing/pado/20261201-research/se783-calibration-extension/manifest.json"
+se783_calibration_sha256: "af7ef5f296eddb0c1117c24e2b4f29018a3001330c74edfae44e600611203c6b"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-global-geometry-20261209-source, pado-se419-trigger-selection-20261209-source, pado-se783-fourteen-five-20261209-source, pado-pr135-same-campaign-gates-20261209-source, guo-2022-low-spin-wobbling-187au]
@@ -46,6 +48,7 @@ tags: [pado, mixing-ratio, confidence-set, detector-response]
 | PKC-4 | 原 O09 在各档连续响应预算内，经拓扑度认证的异号且异主导观测共同区，以原同点为均值时，全高斯相关概率下界分别至少 8.0942%、6.6451%。只知边缘时有避开这片认证区的耦合。 | model-result | direct | `area/certificate.json` 的 `dominance_P10` 与 `dominance_P20` |
 | PKC-5 | Se 419.1 的一个固定点阵响应在原点同时有 \(\delta=-0.025\) 与约 \(+71.1633\) 两个正则根。338.5 的原点也与同一权相容，且未用于构造权。 | model-result | direct | `gate/certificate.json` / `opposite_sign_and_dominance`；Biswas 刊补 PDF 16 Table I |
 | PKC-6 | Au 相同条件门和正权可保持 319 E2 的 \(P,R\) 与平坦曝光一致，而 376、462 的响应改变。Au 原误差未调整，标量压力设定仍属条件模型。 | model-result | direct | `au/results.json`；Guo SI PDF 1–3、Urban PDF 57、59、77 |
+| PKC-7 | Se 783.5 降触发后校准盒覆盖可认证至 \(\lambda=0.001\)。采用 \(\lambda=0.0004\) 的盒时，在允许均值移动并使用名义全域拟合中心的严格重复口径下达标至少 68.27530%。原未降触发规则在 \(\lambda=0.004\) 有合法边缘耦合使覆盖至多 68.19609%。 | model-result | direct | `se783-calibration-extension/attenuated-001.json`、`power-box-0004.json`、`weighted-adversary-004.json` |
 
 ## Competing Interpretations and Limitations
 
@@ -53,4 +56,4 @@ tags: [pado, mixing-ratio, confidence-set, detector-response]
 
 ## Extracted Pages
 
-[研究报告和期刊稿](../../raw/writing/pado/20261201-research/correlation-study/README.md) · [逐例表](../../raw/writing/pado/20261201-research/correlation-study/acceptance-matrix.json) · [相关区间证明](../../raw/writing/pado/20261201-research/correlation-study/rho/README.md) · [Au 原件与附件读档](../../raw/writing/pado/20261201-research/correlation-study/au/README.md)
+[研究报告和期刊稿](../../raw/writing/pado/20261201-research/correlation-study/README.md) · [逐例表](../../raw/writing/pado/20261201-research/correlation-study/acceptance-matrix.json) · [相关区间证明](../../raw/writing/pado/20261201-research/correlation-study/rho/README.md) · [Au 原件与附件读档](../../raw/writing/pado/20261201-research/correlation-study/au/README.md) · [Se 783.5 校准续证](../../raw/writing/pado/20261201-research/se783-calibration-extension/README.md)
