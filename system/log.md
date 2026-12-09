@@ -7753,3 +7753,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-09 — P–ADO 已知高斯相关的幅值精度续研
 
 - 以原 40 项注入和三核原误差认证连续相关排除区。名义 Se 783.5 的相对半宽收至 13.45%，保留原正态边缘的任意依赖。独立复算 Se 419.1 的固定门异号同点、O09 连续共同区及 Au 同门控制转移反例。见 [[pado-known-correlation-precision-20261209-source]]。原全套定量未通过。
+
+## 2026-12-09 — P–ADO 标定重拟合、真门与重复精度
+
+- 复算全标定拟合根和旧端点反例。Se 783.5 保持原误差，13.45% 小盒及 20% 的较大盒在严格合同上得到条件通过。名义排除界推进到 12.965%。真门权与纯多极控制、同门事件计数分别核证。原全套严格验收未通过。见 [[pado-response-profile-se783-20261209-source]]。

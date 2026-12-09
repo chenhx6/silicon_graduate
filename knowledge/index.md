@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-response-profile-se783-20261209-source]] — 原单点的逐次标定重拟合、Se 783.5 的可达幅值与干净真门反例。
 - [[pado-known-correlation-precision-20261209-source]] — 原误差下的已知相关幅值界、Se 783.5 的 13.45% 及同门标定复核。
 - [[pado-global-geometry-20261209-source]] — 原 26° 响应的全局唯一与半整数折叠、取向自由下的局部信息及两档重复精度。
 - [[pado-pr135-same-campaign-gates-20261209-source]] — ¹³⁵Pr 同采集文献的原角比分选与未公开的逐环权重。
