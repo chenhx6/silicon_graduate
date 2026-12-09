@@ -14,6 +14,8 @@ year: 2026
 citation_key: PADOSe419TriggerSelection20261209
 raw_file: "raw/writing/pado/20261201-research/se419-trigger-study/manifest.json"
 raw_sha256: "cb09d557da3d8b55a4bf4b4a784b074433090fb5bf3ab5de023ec953e51f7a58"
+response_alias_file: "raw/writing/pado/20261201-research/se419-trigger-study/response-alias/manifest.json"
+response_alias_sha256: "0a35bfd431c8f0077904cfddfa058daa63fcd028213560e20c5af5114cb219bf"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-global-geometry-20261209-source, pado-se419-provenance-20261209-source, biswas-2026-o6-like-80se-polarization-mixing]
@@ -41,6 +43,7 @@ tags: [80se, pado, gamma-cascade, polarization, identifiability]
 | PST-1 | 固定终端门及任一个中间方向，对另外一个中间光子作全角迹。对 \([-0.15,-0.02]\)、全取向和原五点环，全部两门方位均有 \(P<0.18\)。 | model-result | direct | `three-continuous.json`，50 个配对配置，200 个有理方位图 |
 | PST-2 | 同时择取两枚中间光子，在 \((\delta,s)=(-0.08,0.059)\) 构造共同门权约 \((0.278736,0.721264)\)。\(157^\circ\) 两槽位权约 \((0.729479,0.270521)\)，精确回代 \((P,R)=(0.20,1.21)\)。 | model-result | direct | `witness-input.json`、`witness.json` 的 `combined_P_interval` 与 `simultaneous_R_match` |
 | PST-3 | 同一假设布局在 \(\delta\in[-0.0802,-0.0798]\)、\(s\in[0.05895,0.05905]\) 全闭盒都允许选择正门权与槽权复现原单点。权重可随候选态而变。 | model-result | direct | `witness-window.json` 两个 `fixed_157_slot_R_at_common_gate_weight` 区间分别在 1.21 两侧 |
+| PST-4 | 保持同一假设点阵、门槽和原两观测，以另外两组正权精确回代 \((\delta,s)=(+0.10,0.090),(-5,0.350)\)。连同负小比分支，三态窗互斥。同一采样律下最差点估计成功率至多 \(1/3\)。 | model-result | direct | `response-alias/small-positive.json`、`response-alias/large-negative.json` 及条件概率说明 |
 
 ## Competing Interpretations and Limitations
 
@@ -48,4 +51,4 @@ tags: [80se, pado, gamma-cascade, polarization, identifiability]
 
 ## Extracted Pages
 
-[两项证明及复算](../../raw/writing/pado/20261201-research/se419-trigger-study/README.md) · [主研究报告](../../raw/writing/pado/20261201-research/global-geometry-study/report.pdf) · [原始谱线独立证据](pado-se419-provenance-20261209-source.md)
+[两项证明及复算](../../raw/writing/pado/20261201-research/se419-trigger-study/README.md) · [三态续报 PDF](../../raw/writing/pado/20261201-research/se419-trigger-study/response-alias/supplement.pdf) · [主研究报告](../../raw/writing/pado/20261201-research/global-geometry-study/report.pdf) · [原始谱线独立证据](pado-se419-provenance-20261209-source.md)
