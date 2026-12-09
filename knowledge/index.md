@@ -12,6 +12,7 @@ updated: 2026-11-26
 - [[pado-global-geometry-20261209-source]] — 原 26° 响应的全局唯一与半整数折叠、取向自由下的局部信息及两档重复精度。
 - [[pado-pr135-same-campaign-gates-20261209-source]] — ¹³⁵Pr 同采集文献的原角比分选与未公开的逐环权重。
 - [[pado-se419-provenance-20261209-source]] — ⁸⁰Se 419.1 的原级联、独立寿命下限和有符号比值来源。
+- [[pado-se419-trigger-selection-20261209-source]] — ⁸⁰Se 419.1 的单中间光子偏振上界与全链共同门权反例。
 - [[pado-continuous-profile-20261209-source]] — 连续剖面、Se 783.5 的精度界与原门响应。
 - [[pado-se783-fourteen-five-20261209-source]] — 原 Se 783.5 名义点的 14.5% 逐次精度续证。
 - [[pado-profile-repeat-integral-20261209-source]] — 冻结剖面规则在原噪声下的逐例重复上界。
