@@ -22,6 +22,8 @@ tags: [pado, mixing-ratio, confidence-set, fitted-center, detector-response]
 
 # 单点 P–ADO 的拟合中心精度与三核条件响应
 
+**Pr 图轴更正。** 本阶段 `pr/` 中 450.2 keV 的绿轴诊断被后续复算修正。Fig. 2(e) 的底刻度为 2。更正后的装机数加权角比约为 0.51772，与原刊 \(0.49(4)\) 相容。747.3 与 813.2 的绿轴在同一检查中确认。见 [[pado-global-geometry-20261209-source]] 及[更正记录](../../raw/writing/pado/20261201-research/global-geometry-study/experiment/correction.json)。
+
 ## Summary
 
 原 \(26^\circ/90^\circ\) 的 \(+0.1\) 注入两档都能做到含真、保持预定符号，而且区间端点相对每次全域拟合中心的两侧各不超过 0.10。方法保留所有精确原像，对固定原正态边缘的任意依赖给出覆盖。Se 两条原线的名义重复精度被量化为低于目标。新 Pr 与 Au 证据限制有限角接受度、门选择、归一和混峰的解释。原全套仍有冻结反例。

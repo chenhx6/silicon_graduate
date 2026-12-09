@@ -126,6 +126,12 @@
       "contract": "outputs/plans/20261209-pado-continuous-profile/contract.json",
       "receipt": "outputs/plans/20261209-pado-continuous-profile/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-global-geometry",
+      "contract": "outputs/plans/20261209-pado-global-geometry/contract.json",
+      "receipt": "outputs/plans/20261209-pado-global-geometry/qa.local.json",
+      "active": true
     }
   ]
 }

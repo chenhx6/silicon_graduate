@@ -7745,3 +7745,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-09 — P–ADO 连续校准和实验门响应
 
 - 完成原 40 项注入、14 条名义测量及 11 条控制或缺项审计，冻结 36 张接受图。Se 783.5 的 14.6% 可达性和 12.86% 排除严格区分覆盖与重复指标。证据和文稿见 [[pado-continuous-profile-20261209-source]]。
+
+## 2026-12-09 — 原 P–ADO 响应的全局几何和重复精度
+
+- 在原角组、原 40 注入和三核实测输入上复算全域响应。认证 26°/90° 的唯一域、半整数折叠、原异号同点对响应扰动的充分包络、弱取向极限和 Se 419.1 名义逐次精度。Se 的干净 664.5 keV 下游门压力检验、Pr 450.2 绿轴更正和同采集档案见 [[pado-global-geometry-20261209-source]]。原全套未通过。
