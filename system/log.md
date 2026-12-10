@@ -7781,3 +7781,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-10 — Au 真门开角界与 P–ADO 全套验收续证
 
 - 376 在声明的各向同性真门模型中，任意开角和配对权都无法进入原误差盒。462 另有 316.50 真门的原误差内回代。全套逐例表加入七条谱线的条件响应证书，原 54 行和 11 条控制或缺项逐项核对。原严格定量未通过。见 [[pado-au-opening-bound-20261210-source]] 和 [[pado-suite-response-update-20261210-source]]。
+
+## 2026-12-10 — 原注入两档幅值同点的独立再核证
+
+- 用独立光子振幅和区间收缩重放四个必测原点的竞争幅比。给同一观测分布的竞争态至少 68.27% 覆盖时，四个原点的严格重复成功至多 31.73%。原正负幅比和所有原误差照旧。见 [[pado-frozen-alias-replay-20261210-source]]。

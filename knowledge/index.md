@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-frozen-alias-replay-20261210-source]] — 四个必测注入的同点及 31.73% 严格成功上界重放。
 - [[pado-suite-response-update-20261210-source]] — 原全套 54 行、11 条控制或缺项及七条实验响应的续证。
 - [[pado-au-opening-bound-20261210-source]] — Au 376 与 462 原观测下的各向同性真门开角界、归一及相容回代。
 - [[pado-pr-ring-polytope-20261210-source]] — Pr 三条原线的十顶点角组响应、全宽度外包与原误差盒纯 E2 回代。
