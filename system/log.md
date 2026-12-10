@@ -7826,3 +7826,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — Se 五环图对整类固定槽位清洁响应的续验
 
 - [[pado-se-dsam-transfer-closure-20261211-source]] 将单条候选曝光带的排除扩为整个固定点槽、共同环乘积曝光模型的给定纯控制下检验。三环净面积比上界 1.70，低于同尺度清洁转用的图读下沿 2.09。公开分选无法确证转用前提。
+
+## 2026-12-11 — Se 寿命与控制采用独立取向的转用核证
+
+- [[pado-se-dsam-transfer-closure-20261211-source]] 放开寿命和控制的离散高斯宽度，以非负三次单项式约束逐盒核证寿命三环净面积比至多 2.05。即使两个宽度独立，固定槽位的清洁共同曝光仍与保守图读 2.09 不相容。原控制同次角比与偏振仍共用一个布居。
