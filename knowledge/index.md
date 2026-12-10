@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se671-open-route-20261210-source]] — Se 671.8 直达 1449.3 路径的有效曝光阈值和反号精确回代。
 - [[pado-se671-terminal-cascade-20261210-source]] — Se 671.8 清洁终端门的精确正支、带误差的异号回代与衰减公式。
 - [[pado-se-coincidence-provenance-20261210-source]] — Se–Kr 同采集分选原件、1449.3 旁路及同环掩码检验。
 - [[pado-se783-continuous-frontier-20261209-source]] — 名义幅比半宽夹在 13.103% 与 13.293% 之间，原 20% 标定盒和连续方位的条件界。

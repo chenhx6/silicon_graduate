@@ -7769,3 +7769,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-10 — Se 671.8 的中间光子全迹及同采集核查
 
 - 在原两项观测和误差下，真门条件模型有 $+0.13,+0.22$ 两个精确幅比，纯 E2 对照强度逐项相同。原误差的 68.29% 外包络为 $[-0.05,+0.80]$。新归档的 Kr 刊补和会议原件揭示同采集分选口径及 1449.3 keV 旁路的实物定位，真实逐线配对权仍未取得。见 [[pado-se671-terminal-cascade-20261210-source]] 和 [[pado-se-coincidence-provenance-20261210-source]]。原定量全套未通过。
+
+## 2026-12-10 — Se 671.8 的 1449.3 keV 直达路径
+
+- 原点在声明两路径模型且直达有效曝光不超过 14% 时保持 $0<\delta<0.36$。在 19%、66% 的两套响应中分别有 $\delta=-0.005,+1.20$ 的原点精确回代。曝光份额来自响应模型，原刊核分支比并未测定该权。见 [[pado-se671-open-route-20261210-source]]。
