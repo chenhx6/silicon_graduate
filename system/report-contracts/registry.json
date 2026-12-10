@@ -162,6 +162,12 @@
       "contract": "outputs/plans/20261210-pado-current-delivery/contract.json",
       "receipt": "outputs/plans/20261210-pado-current-delivery/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-report-evidence-20261211",
+      "contract": "outputs/plans/20261211-pado-final-evidence/contract.json",
+      "receipt": "outputs/plans/20261211-pado-final-evidence/qa.local.json",
+      "active": true
     }
   ]
 }
