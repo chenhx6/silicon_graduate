@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-joint-validation-20261211-source]] — Se 联合标定盒的确定性定量、O09 任意边缘依赖的保根排除和同采集五环原图核验。
 - [[pado-band-validation-20261211-source]] — 原 Se 的未知相关带严格重复、O05 正例、异相关保根上界和纯控制候选响应。
 - [[pado-continuation-20261211-source]] — 取向曲线置信投影、原中等相关正例、弱取向整序列同点与 Se 乘积曝光。
 - [[pado-report-evidence-20261211-source]] — 现行图文报告、中文期刊稿、条件正例和原全套结论。

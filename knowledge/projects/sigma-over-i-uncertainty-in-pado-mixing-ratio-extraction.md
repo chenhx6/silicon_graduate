@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-joint-validation-20261211-source]] 给出当前中文图文报告、中文期刊稿和原 40 个注入、14 条名义混合线及 11 条对照或缺项的逐例表。Se 783.5 的原点在通过声明标定和联合误差校验时，名义中心为 $-1.586446$，一维区间为 $[-1.814366,-1.347751]$。旧角组 O09 的有限取向反号同点及窗外根概率界仍排除原全套严格定量验收。原五环寿命谱可条件排除一条候选曝光带，真实逐门尺度和杂峰分解待核。
+
 继续依照 [唯一课题定义](../../raw/writing/pado/20261201-research/01-research-question.md) 研究同一条跃迁的一对 $P,R_{\mathrm{ADO}}$。[[pado-global-geometry-20261209-source]] 证明原 26°/90° 的 $5\to4$ 在非各向同性点响应唯一，同角组的半整数对照发生折叠。新移动区间在固定联合高斯相关族上通过 $+0.1$ 的两档重复测试，原全套仍未通过。[当前研究报告和期刊稿](../../raw/writing/pado/20261201-research/global-geometry-study/README.md)给出原误差下的局部信息、全域分支和重复精度，以及 Pr 450.2 的读图更正。通用 [单线反演程序](../../raw/writing/pado/20261201-research/solution/README.md) 可逐线复算。[[pado-signed-tails-20261209-source]] 与 [[pado-uniform-rule-20261209-source]] 保留原四组的纯 E2 尾部和整组上界。
 
 Completed source rows: [[draper-1970-gaussian-substate-side-feeding]]; [[zobel-1980-magnetic-substate-distributions]]; [[zobel-1983-energy-projectile-alignment]]; [[cejnar-1996-spin-deorientation-alpha-2n-gamma]]; [[radeck-2012-deorientation-lifetime-98ru-rdds]]; [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]; [[chiara-2012-cu65-cu67-core-coupled-protons]]; [[summary-2013-bases-spin-parity-assignments]]; [[gray-2020-hyperfine-fields-g-factor-measurements]]; [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]; [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]; [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]; [[kramer-flecken-1989-use-dco-ratios]]; [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]; [[rusev-2009-multipole-mixing-ratios-11b]]; [[diamond-1966-nuclear-alignment-heavy-ion-reactions]].

@@ -180,6 +180,12 @@
       "contract": "outputs/plans/20261211-pado-band-validation/contract.json",
       "receipt": "outputs/plans/20261211-pado-band-validation/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-joint-validation-20261211",
+      "contract": "outputs/plans/20261211-pado-joint-validation/contract.json",
+      "receipt": "outputs/plans/20261211-pado-joint-validation/qa.local.json",
+      "active": true
     }
   ]
 }
