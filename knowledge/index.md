@@ -9,6 +9,15 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-current-delivery-20261210-source]] — 当前中文研究报告、修订期刊稿、原逐例表及运行入口。
+- [[pado-o09-forbidden-root-20261210-source]] — 原 +5 低误差档的窗外精确根与连续重复精度上界。
+- [[pado-se783-mask-20261210-source]] — Se 783.5 的共同曝光、同环偏振分选对照和原点同解。
+- [[pado-au-gate-provenance-20261210-source]] — Au 原七门、313 翼窗及逐分选缺件的公开档案核验。
+- [[pado-pr-known-response-precision-20261210-source]] — ¹³⁵Pr 三条原线的固定已知分环响应和连续相关精度界。
+- [[pado-gate-and-inverse-synthesis-20261210-source]] — 单点分支、Au 真门与全套精度的 LaTeX 续研报告。
+- [[pado-au-finite-gates-20261210-source]] — Au 两条线固定目标高斯边缘的有限上游取向同点、同路径 E2 门及分选证书。
+- [[pado-au376-minimax-repeat-20261210-source]] — Au 376 原 0.10 及 0.171 半宽的连续最坏重复精度界。
+- [[pado-algebraic-inversion-20261210-source]] — 原 54 行的精确中心和端点拓扑、折叠与完全取向边界。
 - [[pado-se783-calibration-303-20261210-source]] — Se 783.5 固定原两误差、原 20% 合同至 0.303 的宽标定盒。
 - [[pado-frozen-alias-replay-20261210-source]] — 四个必测注入的同点及 31.73% 严格成功上界重放。
 - [[pado-suite-response-update-20261210-source]] — 原全套 54 行、11 条控制或缺项及七条实验响应的续证。

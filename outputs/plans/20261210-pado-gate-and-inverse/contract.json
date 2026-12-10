@@ -1,0 +1,457 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-gate-and-inverse-20261210",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的分支核验和 Au 有限取向",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/ledger/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "algebra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/algebraic-inversion-20261210/verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "branches",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/algebraic-inversion-20261210/folds.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-gate",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/au-finite-20261210/same-marginal.json",
+      "kind": "data"
+    },
+    {
+      "id": "repeat",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/au376-repeat-20261210/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/calibration-20261210/extension-final.303-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "aliases",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "source-zip",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261210-pado-gate-and-inverse/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261210-pado-gate-and-inverse/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/main.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/main.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "au-intervals",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/solution-update-20261210/au-intervals.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-dec-synthesis/main.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "build-record",
+      "path": "outputs/plans/20261210-pado-gate-and-inverse/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science-audit",
+      "path": "outputs/plans/20261210-pado-gate-and-inverse/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual-audit",
+      "path": "outputs/plans/20261210-pado-gate-and-inverse/visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "inputs",
+      "reader_question": "原几何及原误差下有哪些输入？",
+      "depends_on": [],
+      "inputs": [
+        "definition",
+        "matrix",
+        "summary"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "summary"
+      ],
+      "acceptance": [
+        "count"
+      ],
+      "metric_ids": [
+        "input-rows"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "原冻结观测、连续证书与 LaTeX 报告"
+    },
+    {
+      "id": "proof",
+      "reader_question": "同一实验点能得到什么混合比信息？",
+      "depends_on": [
+        "inputs"
+      ],
+      "inputs": [
+        "definition",
+        "matrix",
+        "algebra",
+        "branches",
+        "au-gate",
+        "repeat",
+        "se",
+        "aliases"
+      ],
+      "outputs": [
+        "report",
+        "science-audit",
+        "view"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "algebra",
+        "branches",
+        "au-gate",
+        "repeat",
+        "se",
+        "aliases"
+      ],
+      "acceptance": [
+        "root-count",
+        "fold-cut",
+        "gate-identification",
+        "nominal-repeat",
+        "wide-repeat",
+        "calibration",
+        "original-obstruction",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "原冻结观测、连续证书与 LaTeX 报告"
+    },
+    {
+      "id": "deliver",
+      "reader_question": "PDF、源码和图能否核对？",
+      "depends_on": [
+        "proof"
+      ],
+      "inputs": [
+        "report",
+        "au-intervals",
+        "manifest",
+        "source-zip"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "build-record",
+        "visual-audit"
+      ],
+      "evidence_ids": [
+        "report",
+        "au-intervals",
+        "manifest",
+        "source-zip"
+      ],
+      "acceptance": [
+        "refs",
+        "pdf",
+        "compile",
+        "visual"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "原冻结观测、连续证书与 LaTeX 报告"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s0",
+      "parent": null,
+      "artifact": "summary",
+      "title": "原输入的代数反演",
+      "heading": "原输入的代数反演",
+      "node_ids": [
+        "inputs"
+      ]
+    },
+    {
+      "id": "s1",
+      "parent": null,
+      "artifact": "summary",
+      "title": "Au 的响应和精度",
+      "heading": "Au 的响应和精度",
+      "node_ids": [
+        "proof"
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": null,
+      "artifact": "summary",
+      "title": "交付及其适用范围",
+      "heading": "交付及其适用范围",
+      "node_ids": [
+        "deliver"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "count",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "input-rows",
+      "selector": {
+        "prefix": "保留 ",
+        "suffix": " 个原注入"
+      }
+    },
+    {
+      "id": "root-count",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "440 个",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "algebra",
+          "locator": "forward_9j_checks/comparisons",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "原名义单光子核的振幅交叉复算",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "fold-cut",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.05498683817",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "branches",
+          "locator": "O09_P10/regular_sheets/events",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "固定原角比的假设折叠压力测试",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "gate-identification",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.13,-0.35",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-gate",
+          "locator": "cases/0",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "清洁316.5门、候选曝光权及同目标高斯边缘",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "nominal-repeat",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "40.824261",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "repeat",
+          "locator": "certificates/witness-original.json",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "原0.10半宽、任意正态边缘依赖、保根",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "wide-repeat",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.212535",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "repeat",
+          "locator": "certificates/witness-wide-coverage.json",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "原正态边缘与0.171半宽的概率上界",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "calibration",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.29168",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "uniform_strict_repeat_lower",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "冻结原 Se 783.5 读数与标量标定域",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "original-obstruction",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "aliases",
+          "locator": "strict_repeat_upper_under_common_law",
+          "lineage": "原输入的可重放科学证书"
+        }
+      ],
+      "limitations": "原几何、原两误差档和共同误差律的精确冲突",
+      "alternative": "实际响应与联合计数条件须在各谱线分别核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science-audit",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "report",
+        "algebra",
+        "branches",
+        "au-gate",
+        "repeat",
+        "se",
+        "aliases"
+      ],
+      "claim_ids": [
+        "root-count",
+        "fold-cut",
+        "gate-identification",
+        "nominal-repeat",
+        "wide-repeat",
+        "calibration",
+        "original-obstruction"
+      ]
+    },
+    {
+      "id": "refs",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "au-intervals",
+          "label": "au-intervals.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pdf",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "build-record",
+      "targets": [
+        "report",
+        "report-pdf",
+        "au-intervals",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "visual",
+      "type": "audit",
+      "artifact": "visual-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "au-intervals"
+      ],
+      "pages": 3
+    }
+  ],
+  "metrics": [
+    {
+      "id": "input-rows",
+      "definition": "原冻结名义反演行数",
+      "numerator": "原注入40",
+      "denominator": "原全套名义响应和注入表",
+      "grain": "一条谱线或一个注入误差档",
+      "time_window": "2026-12-10",
+      "missing_rule": "纯多极或缺项11条仍登记于原表",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

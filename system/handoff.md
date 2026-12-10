@@ -3,6 +3,14 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-10 — 已知 Pr 响应的精度与当前中文交付
+
+[[pado-pr-known-response-precision-20261210-source]] 在原两项误差、同一已知分环权和任何已知固定高斯相关下，对 Pr 747.3、450.2 给出原 0.10 半宽的严格重复上限 53.77632%、60.82651%。813.2 的连续相关区间为 $[-0.95,1]$，上限 65.16578%。[[pado-se783-mask-20261210-source]] 固定假设探测响应，仅切换同环偏振分选就产生两个原点幅比。[[pado-o09-forbidden-root-20261210-source]] 将低档已知零相关上限压至约 29.042%。[[pado-au-gate-provenance-20261210-source]] 核实两原门读法，公开档案仍无同次采集逐对曝光。[[pado-current-delivery-20261210-source]] 给出本轮研究报告、中文稿和逐例更新。原严格科学验收仍未通过。
+
+## 2026-12-10 — 单点分支证书与 Au 的有限取向真门
+
+[[pado-algebraic-inversion-20261210-source]] 复核原 54 行精确中心与两种误差投影的分支和端点。[[pado-au-finite-gates-20261210-source]] 在有限 316.5 keV 清洁门模型中核证 Au 376、462 两对幅比同点，且每对共享同一未选门目标高斯边缘。[[pado-au376-minimax-repeat-20261210-source]] 给出 Au 376 原 0.10 半宽的最坏重复上界 40.824261%。[[pado-gate-and-inverse-synthesis-20261210-source]] 的 [LaTeX 报告交付](../outputs/plans/20261210-pado-gate-and-inverse/acceptance.md) 已通过文档核验。原四个必测同点仍排除全套严格达标，实际 Au 七门及 313 翼窗的原逐环、逐对净峰与曝光仍待核对。
+
 ## 2026-12-10 — Se 783.5 的较宽标量盒
 
 [[pado-se783-calibration-303-20261210-source]] 对原 20% 合同，确定规则通过 0.302，随机规则通过 0.303。原 0.303 确定裁剪的覆盖复算未闭合，0.304 仍是未决。实际门响应和全套严格定量验收仍待研究。
