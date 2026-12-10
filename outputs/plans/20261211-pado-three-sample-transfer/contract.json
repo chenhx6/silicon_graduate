@@ -1,0 +1,632 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-three-sample-transfer-20261211",
+  "version": "1.0.0",
+  "title": "原 P–ADO 单点的三核响应续研报告和期刊稿",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-validation-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "original-alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-box",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/se-statistics/deterministic-445.json",
+      "kind": "data"
+    },
+    {
+      "id": "metric",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/se-statistics/metric-audit-445.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/se-statistics/dual-46347.json",
+      "kind": "data"
+    },
+    {
+      "id": "response-test",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/response-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/pr813/pr813-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/au462/replay_462.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/au462/control400.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "archive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "inverse",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/inverse-examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "response",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/frontier-and-rings.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "scientific",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-se-three-alignment/doc/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-se-three-alignment/doc/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-three-sample-transfer/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "哪些原实验和注入进入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "acceptance": [
+        "original-count"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    },
+    {
+      "id": "science",
+      "reader_question": "原单点可定到多准，何时严格定量不可能？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "metric",
+        "se-upper",
+        "response-test",
+        "pr",
+        "au",
+        "au-figure"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "view",
+        "scientific"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "metric",
+        "se-upper",
+        "response-test",
+        "pr",
+        "au",
+        "au-figure"
+      ],
+      "acceptance": [
+        "exact-alias",
+        "scalar-calibration",
+        "fit-centers",
+        "three-rival-exclusion",
+        "conditional-target-floor",
+        "figure-transfer",
+        "moderate-contrast",
+        "pr-bound",
+        "au-bound",
+        "au-control",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告和稿件的编译、图件与每页视觉证据如何追溯？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "inverse",
+        "response",
+        "archive",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "inverse",
+        "response",
+        "archive",
+        "package"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf-check",
+        "report-compile",
+        "report-pages",
+        "paper-figures",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frozen",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结原数据",
+      "heading": "冻结原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "evidence",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "三核续研结果",
+      "heading": "三核续研结果",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "documents",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "图文和复算",
+      "heading": "图文和复算",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "exact-alias",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original-alias",
+          "locator": "cases/O09",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原共同测量律与有限取向反号同点",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "scalar-calibration",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.46581",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-box",
+          "locator": "strict_repeat_probability_lower",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "冻结名义响应、原两误差、声明的相关与标定域",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "fit-centers",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "1132",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "metric",
+          "locator": "complete closed-cell audit",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "完整取向、固定和联合标定全域拟合",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "three-rival-exclusion",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.26987592",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-upper",
+          "locator": "dual/strict_repeat_probability_upper",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原固定相关共同协方差，两套允许标定",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "conditional-target-floor",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "0.503",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "response-test",
+          "locator": "profile_exclusion_all_signed_charts",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "清洁级联、同尺度及固定槽位共用环曝光",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "figure-transfer",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.5022889",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "response-test",
+          "locator": "target_R_upper_in_original_bonferroni_rectangle",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原正态边缘与逐环图读转用",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "moderate-contrast",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "61.4835",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "response-test",
+          "locator": "response_union_rivals_using_only_three_ring_total",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原名义及合计环控制的竞争响应联合覆盖",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr-bound",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.25949",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "independent_radiation_implementations/helicity",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原四环权能精确回代原点，已知固定高斯律",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-bound",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "40.89",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "independent_gaussian_fixed_clean_repeat_NP_bounds/0.1",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原独立高斯及清洁点角已知响应",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-control",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "400.15",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-figure",
+          "locator": "source",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "刊补图读区间，实验逐门效率和散射样本待核",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "scientific",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "metric",
+        "se-upper",
+        "response-test",
+        "pr",
+        "au",
+        "au-figure"
+      ],
+      "claim_ids": [
+        "exact-alias",
+        "scalar-calibration",
+        "fit-centers",
+        "three-rival-exclusion",
+        "conditional-target-floor",
+        "figure-transfer",
+        "moderate-contrast",
+        "pr-bound",
+        "au-bound",
+        "au-control"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "response",
+          "label": "frontier-and-rings.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "response",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "response"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "response",
+          "label": "frontier-and-rings.pdf"
+        },
+        {
+          "artifact": "inverse",
+          "label": "inverse-examples.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "response",
+        "inverse",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "response",
+        "inverse"
+      ],
+      "pages": 5
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档个数",
+      "numerator": "原注入 40",
+      "denominator": "原注入案例集合",
+      "grain": "一行注入和原误差档",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极或缺项另记",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

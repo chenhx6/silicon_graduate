@@ -186,6 +186,12 @@
       "contract": "outputs/plans/20261211-pado-joint-validation/contract.json",
       "receipt": "outputs/plans/20261211-pado-joint-validation/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-three-sample-transfer-20261211",
+      "contract": "outputs/plans/20261211-pado-three-sample-transfer/contract.json",
+      "receipt": "outputs/plans/20261211-pado-three-sample-transfer/qa.local.json",
+      "active": true
     }
   ]
 }

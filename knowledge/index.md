@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se783-box-follow-on-20261211-source]] — Se 原单点在 0.453375 名义标定盒通过严格重复。
+- [[pado-se-three-sample-transfer-20261211-source]] — Se 名义 0.445 标定正例、逐环响应转用、Pr 813.2 与 Au 462 原误差精度。
 - [[pado-se-dsam-transfer-closure-20261211-source]] — 原 Se 五环寿命图与三条纯 E2 控制的共同响应排除。
 - [[pado-joint-validation-20261211-source]] — Se 联合标定盒的确定性定量、O09 任意边缘依赖的保根排除和同采集五环原图核验。
 - [[pado-band-validation-20261211-source]] — 原 Se 的未知相关带严格重复、O05 正例、异相关保根上界和纯控制候选响应。
