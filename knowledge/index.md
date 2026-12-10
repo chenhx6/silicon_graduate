@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-suite-response-update-20261210-source]] — 原全套 54 行、11 条控制或缺项及七条实验响应的续证。
+- [[pado-au-opening-bound-20261210-source]] — Au 376 与 462 原观测下的各向同性真门开角界、归一及相容回代。
 - [[pado-pr-ring-polytope-20261210-source]] — Pr 三条原线的十顶点角组响应、全宽度外包与原误差盒纯 E2 回代。
 - [[pado-se671-open-route-20261210-source]] — Se 671.8 直达 1449.3 路径的有效曝光阈值和反号精确回代。
 - [[pado-se671-terminal-cascade-20261210-source]] — Se 671.8 清洁终端门的精确正支、带误差的异号回代与衰减公式。

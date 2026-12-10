@@ -7777,3 +7777,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-10 — Pr 原分环权与三条 P–ADO 线
 
 - 由原图绿色误差条和三条刊表角比中心构造 10 顶点的相容响应域。三条线的原中心外包络均为窄负支。用固定原误差估计，747.3 的幅比达到 $[-9.98036,-0.26673]$，813.2 和 450.2 都有纯 E2 的正权回代和无界外包。原图分选与刊表实际逐线门的等同性尚待核查。见 [[pado-pr-ring-polytope-20261210-source]]。
+
+## 2026-12-10 — Au 真门开角界与 P–ADO 全套验收续证
+
+- 376 在声明的各向同性真门模型中，任意开角和配对权都无法进入原误差盒。462 另有 316.50 真门的原误差内回代。全套逐例表加入七条谱线的条件响应证书，原 54 行和 11 条控制或缺项逐项核对。原严格定量未通过。见 [[pado-au-opening-bound-20261210-source]] 和 [[pado-suite-response-update-20261210-source]]。
