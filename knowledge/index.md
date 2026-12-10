@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-band-validation-20261211-source]] — 原 Se 的未知相关带严格重复、O05 正例、异相关保根上界和纯控制候选响应。
 - [[pado-continuation-20261211-source]] — 取向曲线置信投影、原中等相关正例、弱取向整序列同点与 Se 乘积曝光。
 - [[pado-report-evidence-20261211-source]] — 现行图文报告、中文期刊稿、条件正例和原全套结论。
 - [[pado-pr-counting-correlation-20261211-source]] — 原 Pr 分选中独立后角方差约束相关性，与近反相关正例对照。

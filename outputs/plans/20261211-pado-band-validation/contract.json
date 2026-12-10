@@ -1,0 +1,540 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-band-validation-20261211",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 当前中文报告和期刊稿",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "zero",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/tube/strict-zero.json",
+      "kind": "data"
+    },
+    {
+      "id": "band",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/tube/band-eighth.json",
+      "kind": "data"
+    },
+    {
+      "id": "interval",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/tube/union-at-original.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/se-common-response/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "hetero",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/different-correlation/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "o05",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/o05/o05-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "archive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-band-validation/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-band-validation/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "crossing",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/validation-20261211/repeat-and-cells.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "scientific",
+      "path": "outputs/plans/20261211-pado-band-validation/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-band-delivery-1211/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-band-validation/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-band-validation/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-band-delivery-1211/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-band-validation/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-band-validation/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "哪些原测量和模拟进入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "acceptance": [
+        "original-count"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "保留原科学证据及现行双文稿交付"
+    },
+    {
+      "id": "content",
+      "reader_question": "单点的可达幅比和严格精度是多少？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "zero",
+        "band",
+        "interval",
+        "hetero",
+        "o05",
+        "controls"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "view",
+        "scientific"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "zero",
+        "band",
+        "interval",
+        "hetero",
+        "o05",
+        "controls"
+      ],
+      "acceptance": [
+        "original-alias",
+        "se-zero",
+        "se-band",
+        "se-interval",
+        "heterogeneous",
+        "o05-plus",
+        "common-response",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "保留原科学证据及现行双文稿交付"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告、论文、编译和页图能否直接查验？",
+      "depends_on": [
+        "content"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "crossing",
+        "archive",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "crossing",
+        "archive",
+        "package"
+      ],
+      "acceptance": [
+        "figure-reference",
+        "report-check",
+        "report-compile",
+        "report-pages",
+        "paper-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "保留原科学证据及现行双文稿交付"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intake",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结原数据",
+      "heading": "冻结原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "proof",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "相关带和纯多极验证",
+      "heading": "相关带和纯多极验证",
+      "node_ids": [
+        "content"
+      ]
+    },
+    {
+      "id": "files",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "original-alias",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "cases/O09",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "原固定几何和共用采样律",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-zero",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "73.47144",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "zero",
+          "locator": "strict_repeat_lower",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "已知零相关与原固定名义响应",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-band",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.47356",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "band",
+          "locator": "strict_repeat_lower_for_unknown_rho_union",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "先验关联带，不是实测相关",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-interval",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-1.757658",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "interval",
+          "locator": "reported_outer_endpoints_six_digits",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "原名义响应的连续并",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "heterogeneous",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "43.5728",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "hetero",
+          "locator": "geometry/P20/full_correlation_certificates",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "原 P20 保精确根与分支依赖相关",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "o05-plus",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "73.16205",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o05",
+          "locator": "success_probability_continuous",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "原两误差，已知案例定制规则",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "common-response",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-3.39565844",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "controls",
+          "locator": "endpoint_witnesses",
+          "lineage": "固定原输入的独立研究证书"
+        }
+      ],
+      "limitations": "同清洁门候选、候选曝光及公共 K",
+      "alternative": "真实响应须按逐线门和效率证据确认。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "scientific",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "zero",
+        "band",
+        "interval",
+        "hetero",
+        "o05",
+        "controls"
+      ],
+      "claim_ids": [
+        "original-alias",
+        "se-zero",
+        "se-band",
+        "se-interval",
+        "heterogeneous",
+        "o05-plus",
+        "common-response"
+      ]
+    },
+    {
+      "id": "figure-reference",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "crossing",
+          "label": "repeat-and-cells.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "crossing",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "crossing"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 16
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf"
+      ],
+      "pages": 16
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "原冻结注入行数",
+      "numerator": "原注入40",
+      "denominator": "原全套名义响应和注入表",
+      "grain": "一个原注入误差档",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极或缺项另记",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}
