@@ -168,6 +168,12 @@
       "contract": "outputs/plans/20261211-pado-final-evidence/contract.json",
       "receipt": "outputs/plans/20261211-pado-final-evidence/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-inverse-continuation-20261211",
+      "contract": "outputs/plans/20261211-pado-inverse-continuation/contract.json",
+      "receipt": "outputs/plans/20261211-pado-inverse-continuation/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-continuation-20261211-source]] — 取向曲线置信投影、原中等相关正例、弱取向整序列同点与 Se 乘积曝光。
 - [[pado-report-evidence-20261211-source]] — 现行图文报告、中文期刊稿、条件正例和原全套结论。
 - [[pado-pr-counting-correlation-20261211-source]] — 原 Pr 分选中独立后角方差约束相关性，与近反相关正例对照。
 - [[pado-pr813-anticorrelation-20261210-source]] — 同一原点在近完全已知反相关下可达到原幅比精度的条件正例。

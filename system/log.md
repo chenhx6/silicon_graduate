@@ -7810,3 +7810,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — P–ADO 当前中文报告与期刊稿
 
 - 将 Pr 的条件正例、原计数限制和当前原逐例表整合到 [[pado-report-evidence-20261211-source]]。原四同点仍排除全套严格验收。报告和稿件使用原观测、原误差和原几何。
+
+## 2026-12-11 — 取向曲线校准与中等相关续研
+
+- [[pado-continuation-20261211-source]] 保留原 40 项注入、原三核测量及误差。新增按模型冻结的两条原注入严格正例、中等相关的可达与排除证书、两原几何的弱取向整序列同点、Se 乘积曝光和纯级联对照。检验了通用曲线规则的三组原输入与名义 Se 重复率。修订报告、期刊稿及逐例表。
