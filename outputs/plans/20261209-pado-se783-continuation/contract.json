@@ -1,0 +1,745 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "version": "1.0.0",
+  "id": "pado-se783-continuation",
+  "title": "P–ADO 单点的名义精度界、标定盒与连续真门检验",
+  "artifacts": [
+    {
+      "id": "definition",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-supplement",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "borel",
+      "path": "raw/papers/gpt/query/20261209-pado-borel-transport/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "source-zip",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "nominal",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/nominal/certificate-13293-slack.json",
+      "kind": "data"
+    },
+    {
+      "id": "exclusion",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/nominal/exclusion-certificate-13103-roots.json",
+      "kind": "data"
+    },
+    {
+      "id": "wide-box",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/calibration/crop.25-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "box-limit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/calibration/limits_certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "gate-tv",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gate/tv-extension/summary.json",
+      "kind": "data"
+    },
+    {
+      "id": "gate-free-azimuth",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/azimuth/gaussian-final.json",
+      "kind": "data"
+    },
+    {
+      "id": "gate-discrete-azimuth",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gate/tv-extension/gaussian-risk.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "outputs/plans/20261209-pado-se783-continuation/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261209-pado-se783-continuation/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science-audit",
+      "path": "outputs/plans/20261209-pado-se783-continuation/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "supported-gate",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/gate-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "supported-gate-a",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/gate-precision-a.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "supported-gate-b",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/gate-precision-b.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "correlation-map",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/correlation-map.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fit-centered-precision",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/fit-centered-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "inverse-image-and-precision",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/inverse-image-and-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "prior-controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/prior-controls.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "profile-precision",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/profile-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "pure-tail-bounds",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/pure-tail-bounds.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "uniform-precision",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/uniform-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-next-gate/delivery/source/report-build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-audit",
+      "path": "outputs/plans/20261209-pado-se783-continuation/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261209-pado-se783-continuation/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/continuation/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-next-gate/delivery/source/paper-build/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-audit",
+      "path": "outputs/plans/20261209-pado-se783-continuation/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261209-pado-se783-continuation/paper-build.local.json",
+      "kind": "record"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "matrix",
+      "reader_question": "哪些输入进入原验收？",
+      "depends_on": [],
+      "inputs": [
+        "definition",
+        "matrix"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "definition",
+        "matrix"
+      ],
+      "acceptance": [
+        "frozen-count"
+      ],
+      "metric_ids": [
+        "frozen"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "冻结输入、可重放证明和中文 LaTeX"
+    },
+    {
+      "id": "science",
+      "reader_question": "固定输入能给出多高的混合比精度？",
+      "depends_on": [
+        "matrix"
+      ],
+      "inputs": [
+        "definition",
+        "matrix",
+        "se-supplement",
+        "borel",
+        "nominal",
+        "exclusion",
+        "wide-box",
+        "box-limit",
+        "gate-tv",
+        "gate-discrete-azimuth",
+        "gate-free-azimuth"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "science-audit",
+        "view"
+      ],
+      "evidence_ids": [
+        "definition",
+        "matrix",
+        "se-supplement",
+        "borel",
+        "nominal",
+        "exclusion",
+        "wide-box",
+        "box-limit",
+        "gate-tv",
+        "gate-discrete-azimuth",
+        "gate-free-azimuth"
+      ],
+      "acceptance": [
+        "nominal-width",
+        "nominal-coverage",
+        "nominal-repeat",
+        "nominal-exclusion",
+        "wide-coverage",
+        "wide-repeat",
+        "wide-limit",
+        "gate-root",
+        "gate-range",
+        "gate-azimuth",
+        "coverage-condition",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "冻结输入、可重放证明和中文 LaTeX"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告、论文和图能否复核？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "manifest",
+        "source-zip",
+        "supported-gate",
+        "supported-gate-a",
+        "supported-gate-b",
+        "correlation-map",
+        "fit-centered-precision",
+        "inverse-image-and-precision",
+        "prior-controls",
+        "profile-precision",
+        "pure-tail-bounds",
+        "uniform-precision"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-audit",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-audit"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "manifest",
+        "source-zip",
+        "supported-gate",
+        "supported-gate-a",
+        "supported-gate-b",
+        "correlation-map",
+        "fit-centered-precision",
+        "inverse-image-and-precision",
+        "prior-controls",
+        "profile-precision",
+        "pure-tail-bounds",
+        "uniform-precision"
+      ],
+      "acceptance": [
+        "report-refs",
+        "report-pages",
+        "report-compiled",
+        "report-visual",
+        "paper-refs",
+        "paper-pages",
+        "paper-compiled",
+        "paper-visual"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "冻结输入、可重放证明和中文 LaTeX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-0",
+      "parent": null,
+      "title": "固定输入及验收范围",
+      "artifact": "summary",
+      "heading": "固定输入及验收范围",
+      "node_ids": [
+        "matrix"
+      ]
+    },
+    {
+      "id": "section-1",
+      "parent": null,
+      "title": "名义与标定响应",
+      "artifact": "summary",
+      "heading": "名义与标定响应",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "section-2",
+      "parent": null,
+      "title": "真门、实验边界和交付",
+      "artifact": "summary",
+      "heading": "真门、实验边界和交付",
+      "node_ids": [
+        "science"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "frozen",
+      "definition": "冻结的原注入数",
+      "numerator": "原全表原注入行数",
+      "denominator": "原两几何、两误差、十个真值的全表",
+      "grain": "几何、误差档和真值",
+      "time_window": "2026-12-09 的原冻结基线",
+      "missing_rule": "保留所有冻结行",
+      "decimals": 0,
+      "unit": "项",
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "nominal-width",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "13.293",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "nominal",
+          "locator": "relative_halfwidth",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "固定名义响应和原正态边缘。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "nominal-coverage",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.27000060",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "nominal",
+          "locator": "coverage_lower",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "两正态边缘可任意依赖。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "nominal-repeat",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.29150983",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "nominal",
+          "locator": "strict_repeat_lower",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "锚点生成与严格逐次宽度。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "nominal-exclusion",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.26332417",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "exclusion",
+          "locator": "strict_repeat_upper_outward",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "保根和统一覆盖的任意合规规则。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "wide-coverage",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.28",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "wide-box",
+          "locator": "one_dimensional_coverage_lower",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "原 20% 合同的 .25 条件盒。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "wide-repeat",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.56804",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "wide-box",
+          "locator": "uniform_strict_repeat_lower",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "宽盒的严格逐次精度。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "wide-limit",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.22518",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "box-limit",
+          "locator": "procedure_free_exclusions/.399",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "共同高斯 rho=-.999 两对手见证。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "gate-root",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "47.3",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gate-tv",
+          "locator": "tv_bounds",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "原极角、假设方位点阵的三套精确竞争幅值。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "gate-range",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-6.452,-1.330",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gate-discrete-azimuth",
+          "locator": "results",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "原边缘误差，给定假设方位点阵和真门。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "gate-azimuth",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "-20,-1.230",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gate-free-azimuth",
+          "locator": "results",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "原极角、允许连续方位及干净真门假设。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "coverage-condition",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.29206",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gate-free-azimuth",
+          "locator": "results/4/band",
+          "lineage": "独立物理原件或冻结证书及回代"
+        }
+      ],
+      "limitations": "两正态边缘包包含，原控制约束给定。",
+      "alternative": "实际逐线响应与联合误差须由原分选核证。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science-audit",
+      "scope": "scientific",
+      "targets": [
+        "definition",
+        "matrix",
+        "se-supplement",
+        "borel",
+        "report",
+        "paper",
+        "nominal",
+        "exclusion",
+        "wide-box",
+        "box-limit",
+        "gate-tv",
+        "gate-discrete-azimuth",
+        "gate-free-azimuth"
+      ],
+      "claim_ids": [
+        "nominal-width",
+        "nominal-coverage",
+        "nominal-repeat",
+        "nominal-exclusion",
+        "wide-coverage",
+        "wide-repeat",
+        "wide-limit",
+        "gate-root",
+        "gate-range",
+        "gate-azimuth",
+        "coverage-condition"
+      ]
+    },
+    {
+      "id": "report-refs",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "supported-gate",
+          "label": "gate-precision.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pages",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compiled",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "supported-gate",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual",
+      "type": "audit",
+      "artifact": "report-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "supported-gate"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-refs",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "supported-gate-a",
+          "label": "gate-precision-a.pdf"
+        },
+        {
+          "artifact": "supported-gate-b",
+          "label": "gate-precision-b.pdf"
+        },
+        {
+          "artifact": "correlation-map",
+          "label": "correlation-map.pdf"
+        },
+        {
+          "artifact": "fit-centered-precision",
+          "label": "fit-centered-precision.pdf"
+        },
+        {
+          "artifact": "inverse-image-and-precision",
+          "label": "inverse-image-and-precision.pdf"
+        },
+        {
+          "artifact": "prior-controls",
+          "label": "prior-controls.pdf"
+        },
+        {
+          "artifact": "profile-precision",
+          "label": "profile-precision.pdf"
+        },
+        {
+          "artifact": "pure-tail-bounds",
+          "label": "pure-tail-bounds.pdf"
+        },
+        {
+          "artifact": "uniform-precision",
+          "label": "uniform-precision.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pages",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 14
+    },
+    {
+      "id": "paper-compiled",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "supported-gate-a",
+        "supported-gate-b",
+        "correlation-map",
+        "fit-centered-precision",
+        "inverse-image-and-precision",
+        "prior-controls",
+        "profile-precision",
+        "pure-tail-bounds",
+        "uniform-precision",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual",
+      "type": "audit",
+      "artifact": "paper-audit",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "supported-gate-a",
+        "supported-gate-b",
+        "correlation-map",
+        "fit-centered-precision",
+        "inverse-image-and-precision",
+        "prior-controls",
+        "profile-precision",
+        "pure-tail-bounds",
+        "uniform-precision"
+      ],
+      "pages": 14
+    },
+    {
+      "id": "frozen-count",
+      "type": "metric",
+      "artifact": "summary",
+      "metric_id": "frozen",
+      "selector": {
+        "prefix": "冻结原注入共 ",
+        "suffix": " 项"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

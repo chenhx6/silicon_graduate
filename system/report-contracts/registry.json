@@ -144,6 +144,12 @@
       "contract": "outputs/plans/20261209-pado-response-profile-study/contract.json",
       "receipt": "outputs/plans/20261209-pado-response-profile-study/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se783-continuation",
+      "contract": "outputs/plans/20261209-pado-se783-continuation/contract.json",
+      "receipt": "outputs/plans/20261209-pado-se783-continuation/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -9,6 +9,11 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se671-terminal-cascade-20261210-source]] — Se 671.8 清洁终端门的精确正支、带误差的异号回代与衰减公式。
+- [[pado-se-coincidence-provenance-20261210-source]] — Se–Kr 同采集分选原件、1449.3 旁路及同环掩码检验。
+- [[pado-se783-continuous-frontier-20261209-source]] — 名义幅比半宽夹在 13.103% 与 13.293% 之间，原 20% 标定盒和连续方位的条件界。
+- [[beiglbock-schachermayer-2008-borel-transport-duality]] — 固定边缘、Borel 代价的输运对偶及有界势逼近。
+- [[pado-se783-gate-direction-20261209-source]] — Se 783.5 的真门置信外包络、竞争幅比所需门权差异与独立开角复算。
 - [[pado-response-profile-se783-20261209-source]] — 原单点的逐次标定重拟合、Se 783.5 的可达幅值与干净真门反例。
 - [[pado-known-correlation-precision-20261209-source]] — 原误差下的已知相关幅值界、Se 783.5 的 13.45% 及同门标定复核。
 - [[pado-global-geometry-20261209-source]] — 原 26° 响应的全局唯一与半整数折叠、取向自由下的局部信息及两档重复精度。
