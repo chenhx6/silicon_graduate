@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-pr813-anticorrelation-20261210-source]] — 同一原点在近完全已知反相关下可达到原幅比精度的条件正例。
 - [[pado-current-delivery-20261210-source]] — 当前中文研究报告、修订期刊稿、原逐例表及运行入口。
 - [[pado-o09-forbidden-root-20261210-source]] — 原 +5 低误差档的窗外精确根与连续重复精度上界。
 - [[pado-se783-mask-20261210-source]] — Se 783.5 的共同曝光、同环偏振分选对照和原点同解。

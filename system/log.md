@@ -7798,3 +7798,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 用原分环权域和共同固定高斯误差核查三条 Pr 线。原 0.10 半宽对 747.3、450.2 在全相关域的上限为 53.77632%、60.82651%。813.2 对 $[-0.95,1]$ 上限为 65.16578%。复算证据见 [[pado-pr-known-response-precision-20261210-source]]。
 - 分别核证 [[pado-se783-mask-20261210-source]] 的不同偏振掩码、[[pado-o09-forbidden-root-20261210-source]] 的原低档窗外根功效，以及 [[pado-au-gate-provenance-20261210-source]] 的原分选和公开档案。四页研究报告、十四页中文期刊稿和保持原全部字段的逐例表见 [[pado-current-delivery-20261210-source]]。
+
+## 2026-12-11 — Pr 813.2 的近完全反相关可达精度
+
+- 用原固定误差与分环响应示例验证，当已知 $\rho\in[-1,-0.99999915]$ 时，相关域内按全域残差、真值窗及保根联合验收，严格重复下界 68.27007677%。直接投影给出非奇异端点的原点区间约 $[-0.40472754,-0.34400061]$。见 [[pado-pr813-anticorrelation-20261210-source]]。
