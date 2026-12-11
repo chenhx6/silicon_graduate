@@ -1,0 +1,616 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-positive-edge-20261211",
+  "version": "1.0.0",
+  "title": "P–ADO 单点的相关边界和符合响应核验",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "o07",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/o07/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se895",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/se895/final-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au462",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/au462/clean-wing.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-counts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/au462/gate-counts.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/ordered-calibration/ordered-check.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-nndc",
+      "path": "raw/papers/gpt/query/20261211-pado-se-ordered-gate-trace/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/numbers.tex",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-positive-edge/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-positive-edge/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-positive-edge/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "alias-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/inverse-examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "repeat-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/repeat-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "control-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/correlation-and-counts.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-positive-edge-20261211/publication/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-positive-edge/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-positive-edge/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/positive-correlation-frontier-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-positive-edge-20261211/publication/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-positive-edge/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-positive-edge/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "按哪组原实验和注入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger"
+      ],
+      "acceptance": [
+        "original-count",
+        "excluded-count"
+      ],
+      "metric_ids": [
+        "injection-count",
+        "repeat-exclusion-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "science",
+      "reader_question": "严格重复何时达标，真实条件如何核对？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "numbers",
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "o07",
+        "se895",
+        "au462",
+        "au-counts",
+        "se-original",
+        "controls",
+        "se-nndc"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "evidence_ids": [
+        "numbers",
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "o07",
+        "se895",
+        "au462",
+        "au-counts",
+        "se-original",
+        "controls",
+        "se-nndc"
+      ],
+      "acceptance": [
+        "opposite-sign",
+        "o07-all",
+        "se895-pass",
+        "se895-measured",
+        "au-real-gate",
+        "ordered-result",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "文稿、图件和每页验收在哪里？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "manifest",
+        "package",
+        "numbers"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "manifest",
+        "package",
+        "numbers"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf-check",
+        "report-compile",
+        "report-pages",
+        "paper-figures",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "原数据",
+      "heading": "原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学结果",
+      "heading": "科学结果",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "交付核验",
+      "heading": "交付核验",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "excluded-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "repeat-exclusion-count",
+      "selector": {
+        "prefix": "全部相关排除已证 ",
+        "suffix": " 档注入"
+      }
+    },
+    {
+      "id": "opposite-sign",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "cases/O09",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "有限取向、原旧角组和共同观测律",
+      "alternative": "实际分选响应须单独核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "o07-all",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "65.23126",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o07",
+          "locator": "strict_repeat_upper_all_known_common_gaussian_rho",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "原注入共同固定高斯和单点覆盖",
+      "alternative": "原点唯一时仍受相近竞争态限制",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se895-pass",
+      "type": "claim",
+      "artifact": "numbers",
+      "needle": "68.99557",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se895",
+          "locator": "strict_repeat_lower",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "固定名义点角响应，发表误差及指定相关带",
+      "alternative": "源事例不支持直接把条件值作为实测结果",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se895-measured",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "+0.06",
+      "kind": "direct-report",
+      "sources": [
+        {
+          "artifact": "se-original",
+          "locator": "PDF 16 表 I，895.2(7)",
+          "lineage": "原发表数据"
+        }
+      ],
+      "limitations": "文献报告值和原两项输入",
+      "alternative": "本工作名义单光子反演采用完整取向",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-real-gate",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "54.966",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au462",
+          "locator": "strict_repeat_upper",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "清洁 316.50 级联，固定权和共同高斯误差",
+      "alternative": "真实翼窗的清洁份额仍须核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "ordered-result",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "3.157",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "controls",
+          "locator": "checks/157_to_90_over_reverse",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "两个固定响应的条件正反比",
+      "alternative": "本次没有该分选的真实两方向净峰",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "numbers",
+        "question",
+        "ledger",
+        "alias",
+        "o07",
+        "se895",
+        "au462",
+        "au-counts",
+        "se-original",
+        "controls",
+        "se-nndc"
+      ],
+      "claim_ids": [
+        "opposite-sign",
+        "o07-all",
+        "se895-pass",
+        "se895-measured",
+        "au-real-gate",
+        "ordered-result"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "repeat-figure",
+          "label": "repeat-precision.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "correlation-and-counts.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 7
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "numbers",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "numbers",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "repeat-figure",
+          "label": "repeat-precision.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "correlation-and-counts.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "numbers",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "numbers",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure"
+      ],
+      "pages": 7
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档数",
+      "numerator": "一档按一行计",
+      "denominator": "冻结原注入集合",
+      "grain": "各原几何和两档误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极和缺项另列",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    },
+    {
+      "id": "repeat-exclusion-count",
+      "definition": "全部已知共同固定高斯相关下的规则无关排除注入档数",
+      "numerator": "全相关严格上界小于68.27%",
+      "denominator": "40档原注入",
+      "grain": "单行固定原误差与几何",
+      "time_window": "2026-12-11",
+      "missing_rule": "只计连续覆盖整个闭相关域",
+      "decimals": 0,
+      "unit": "档",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/all_correlations_excluded_with_recorded_rivals/truth injection"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

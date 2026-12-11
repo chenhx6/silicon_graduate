@@ -7858,3 +7858,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 固定曲线管的数值交付与共用相关带
 
 [[pado-frozen-repeat-followup-20261211-source]] 对 Se 783.5 的 4648 个闭格归档有理报告端点，认证可执行名义规则的原 20% 精度。N01 P10 在未知带内相关条件下用单一固定表，完整重放覆盖以及至少 68.30123% 的严格重复下界。实测门响应和联合误差仍待核。原 O09 限制保留。
+
+## 2026-12-11 — 原 P–ADO 的正相关与真门前沿
+
+[[pado-positive-correlation-frontier-20261211-source]] 核定原 O07 P10 的已知共同高斯全相关排除，使原注入由 32/40 增至 33/40。Se 895.2 名义近正相关条件通过，Au 462 清洁真门模型有 54.966% 的重复上界。[[pado-se-ordered-gate-trace-20261211-source]] 归档有序分选核读与同批 Kr 机读记录。中文报告和稿件、逐例表与复算均版本化。原全套仍受 O09 同点排除。

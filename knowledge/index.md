@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-positive-correlation-frontier-20261211-source]] — O07 全相关排除、Se 895.2 条件正例、Au 462 真门精度界。
+- [[pado-se-ordered-gate-trace-20261211-source]] — Se 783.5 的有序分选资料、同批 Kr 机读档案和真实净峰缺项。
 - [[pado-frozen-repeat-followup-20261211-source]] — Se 原数学曲线管正证书和 N06 的可执行闭格外包。
 - [[pado-repeat-audit-20261211-source]] — 原 54 行重复精度、三组注入的条件正证书与 Se 有序环标定。
 - [[pado-se-exact-contrast-20261211-source]] — Se 精确中心的非互易性 1.80 排除及原误差矩形边界。
