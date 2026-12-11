@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-n07-edge-20261211-source]] — N07 P10 的中负相关条件可达与规则无关排除接续。
+- [[pado-o09-copula-transport-20261211-source]] — O09 任意正态边缘依赖下的失败掩码概率极值。
 - [[pado-o09-global-fit-20261211-source]] — O09 全局拟合精度界、N07 和 O05 条件正证以及 Se 实验响应核验。
 - [[pado-spin-direction-20261211-source]] — 升一阶整数及半整数跃迁在两原角组的同号异主导双解。
 - [[pado-angle-threshold-20261211-source]] — 原两角组的分支阈值、Se 多项标定、O05 和 Au 续证。
