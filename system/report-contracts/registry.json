@@ -233,6 +233,12 @@
       "id": "pado-o09-global-fit-20261211",
       "contract": "outputs/plans/20261211-pado-o09-global-fit/contract.json",
       "receipt": "outputs/plans/20261211-pado-o09-global-fit/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-multi-window-selector-20261211",
+      "contract": "outputs/plans/20261211-pado-multi-window-selector/contract.json",
+      "receipt": "outputs/plans/20261211-pado-multi-window-selector/qa.local.json",
       "active": true
     }
   ]
