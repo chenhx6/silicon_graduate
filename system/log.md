@@ -7862,3 +7862,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 原 P–ADO 的正相关与真门前沿
 
 [[pado-positive-correlation-frontier-20261211-source]] 核定原 O07 P10 的已知共同高斯全相关排除，使原注入由 32/40 增至 33/40。Se 895.2 名义近正相关条件通过，Au 462 清洁真门模型有 54.966% 的重复上界。[[pado-se-ordered-gate-trace-20261211-source]] 归档有序分选核读与同批 Kr 机读记录。中文报告和稿件、逐例表与复算均版本化。原全套仍受 O09 同点排除。
+
+## 2026-12-11 — 原 O05 中等正相关前沿
+
+[[pado-o05-power-frontier-20261211-source]] 将原 O05 P10 的共同高斯相关条件正例向左、任意覆盖规则的排除向右推进。沿原误差、全取向、全部根和拟合中心双侧精度重放。仍保留正反边界间的未决开段及完整原题的 O09 限制。

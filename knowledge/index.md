@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-o05-power-frontier-20261211-source]] — 原 O05 注入的中等正相关正反界与全覆盖规则。
 - [[pado-positive-correlation-frontier-20261211-source]] — O07 全相关排除、Se 895.2 条件正例、Au 462 真门精度界。
 - [[pado-se-ordered-gate-trace-20261211-source]] — Se 783.5 的有序分选资料、同批 Kr 机读档案和真实净峰缺项。
 - [[pado-frozen-repeat-followup-20261211-source]] — Se 原数学曲线管正证书和 N06 的可执行闭格外包。

@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-o05-power-frontier-20261211-source]] 补充原 $-0.1$ 注入的中等正相关可达与排除，保持原两项误差、整窗、每个拟合中心的双侧精度及全域覆盖。
+
 [[pado-positive-correlation-frontier-20261211-source]] 是当前中文报告、独立期刊稿和逐例表。原 O07 P10 在全部共同已知高斯相关下的规则无关严格重复上界为 65.23126%，原注入全相关排除增至 33/40。Se 895.2 在固定名义响应和未知带内相关 $[0.9995,1]$ 有 68.99557% 的严格下界，真实计数相关仍需核。Au 462 的清洁 316.50 keV 门模型有独立 54.966% 上界。[[pado-se-ordered-gate-trace-20261211-source]] 核实 Se 783.5 的两臂定义与同批 Kr 原件，两个候选响应仍须靠同次有序净峰裁决。原全套未通过。
 
 [[pado-frozen-repeat-followup-20261211-source]] 补齐冻结数学规则中余下的 Se 783.5，在固定名义响应及已知零相关时严格重复下界 73.75893%。与 N06 P10 合计两项数学规则的条件正例，其余 52 项原规则排除。N06 P10 另外给可执行闭格外包，中心并入规则通过。实验 Se 的真实符合权和联合误差仍需核查。
