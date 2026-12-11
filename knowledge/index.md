@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-response-robustness-20261211-source]] — 固定真门的 Se 严格重复、有限标定、Pr 反号和 Au 独立环权。
+- [[pr813-external-geometry-20261211-source]] — Pr 角响应的外部公开仪器配置及转用边界。
 - [[pado-o05-power-frontier-20261211-source]] — 原 O05 注入的中等正相关正反界与全覆盖规则。
 - [[pado-positive-correlation-frontier-20261211-source]] — O07 全相关排除、Se 895.2 条件正例、Au 462 真门精度界。
 - [[pado-se-ordered-gate-trace-20261211-source]] — Se 783.5 的有序分选资料、同批 Kr 机读档案和真实净峰缺项。

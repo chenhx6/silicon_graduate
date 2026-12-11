@@ -210,6 +210,12 @@
       "contract": "outputs/plans/20261211-pado-positive-edge/contract.json",
       "receipt": "outputs/plans/20261211-pado-positive-edge/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-response-robustness-20261211",
+      "contract": "outputs/plans/20261211-pado-response-robustness/contract.json",
+      "receipt": "outputs/plans/20261211-pado-response-robustness/qa.local.json",
+      "active": true
     }
   ]
 }

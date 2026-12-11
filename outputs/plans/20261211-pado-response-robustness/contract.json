@@ -1,0 +1,626 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-response-robustness-20261211",
+  "version": "1.0.0",
+  "title": "P–ADO 单点的标定精度、有限响应与逐次验收",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o05-power-frontier-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "o05-positive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/o05/belt-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "o05-negative",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/o05/exclusion-negative-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-calibration",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/se-calibration/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-repeat",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/se-calibration/repeat/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-2deg",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/pr813/finite-support-2-r92.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/pr813/fixed-response-alias.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-instrument",
+      "path": "raw/papers/gpt/query/20261211-pr813-response-geometry/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-separated",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/au462/clean-separated.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-count",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/au462/count-covariance.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-varying",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/au462/varying-contamination.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-response-robustness/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-response-robustness/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-response-robustness/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "alias-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/inverse-examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "control-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/response-calibration.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-next-response-summary/publication/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-response-robustness/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-response-robustness/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-robustness-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-next-response-summary/publication/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-response-robustness/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-response-robustness/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "按哪组原实验和注入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger"
+      ],
+      "acceptance": [
+        "original-count",
+        "excluded-count"
+      ],
+      "metric_ids": [
+        "injection-count",
+        "repeat-exclusion-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "science",
+      "reader_question": "严格重复何时达标，真实条件如何核对？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "o05-positive",
+        "o05-negative",
+        "se-calibration",
+        "se-repeat",
+        "pr-2deg",
+        "pr-alias",
+        "pr-instrument",
+        "au-separated",
+        "au-count",
+        "au-varying"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "o05-positive",
+        "o05-negative",
+        "se-calibration",
+        "se-repeat",
+        "pr-2deg",
+        "pr-alias",
+        "pr-instrument",
+        "au-separated",
+        "au-count",
+        "au-varying"
+      ],
+      "acceptance": [
+        "opposite-sign",
+        "se-center-budget",
+        "se-repeat-valid",
+        "pr-alias-valid",
+        "au-separated-valid",
+        "au-contamination",
+        "o05-uniform",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "文稿、图件和每页验收在哪里？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "alias-figure",
+        "control-figure",
+        "manifest",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "alias-figure",
+        "control-figure",
+        "manifest",
+        "package"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf-check",
+        "report-compile",
+        "report-pages",
+        "paper-figures",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "原数据",
+      "heading": "原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学结果",
+      "heading": "科学结果",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "交付核验",
+      "heading": "交付核验",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "excluded-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "repeat-exclusion-count",
+      "selector": {
+        "prefix": "全部相关排除已证 ",
+        "suffix": " 档注入"
+      }
+    },
+    {
+      "id": "opposite-sign",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "cases/O09",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "有限取向和原共同观测律",
+      "alternative": "其余条件可分别核验",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-center-budget",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.772",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-calibration",
+          "locator": "witnesses/B/uniform_exposure_good",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "指定有序响应、条件标定盒及原点",
+      "alternative": "不是逐次重复精度",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-repeat-valid",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "69.35324",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-repeat",
+          "locator": "strict_repeat_probability_lower",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "固定候选 B 的精确门响应和原零相关误差",
+      "alternative": "真实有序净峰和响应转用尚未核定",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr-alias-valid",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.372137",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-alias",
+          "locator": "verification_two_numerical_formulations",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "声明的同一固定有限角响应",
+      "alternative": "实际的近环权尚未确定",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-separated-valid",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "58.89326",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-separated",
+          "locator": "strict_repeat_method_independent_upper",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "清洁真门、完全独立近角权和已知共律",
+      "alternative": "实际翼窗与污染须核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-contamination",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "61.97408",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-varying",
+          "locator": "strict_repeat_method_independent_upper",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "校正后污染分量可随物理态变化且在规定盒内",
+      "alternative": "真实翼窗分选污染份额未测得",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "o05-uniform",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "0.22975",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o05-positive",
+          "locator": "rho_exact",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "原共同取向响应和原正态误差",
+      "alternative": "使用须知范围",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "alias",
+        "o05-positive",
+        "o05-negative",
+        "se-calibration",
+        "se-repeat",
+        "pr-2deg",
+        "pr-alias",
+        "pr-instrument",
+        "au-separated",
+        "au-count",
+        "au-varying"
+      ],
+      "claim_ids": [
+        "opposite-sign",
+        "se-center-budget",
+        "se-repeat-valid",
+        "pr-alias-valid",
+        "au-separated-valid",
+        "au-contamination",
+        "o05-uniform"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "response-calibration.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "alias-figure",
+        "control-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "alias-figure",
+        "control-figure"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "response-calibration.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "alias-figure",
+        "control-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "alias-figure",
+        "control-figure"
+      ],
+      "pages": 5
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档数",
+      "numerator": "一档按一行计",
+      "denominator": "冻结原注入集合",
+      "grain": "各原几何和两档误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极和缺项另列",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    },
+    {
+      "id": "repeat-exclusion-count",
+      "definition": "全部已知共同固定高斯相关下的规则无关排除注入档数",
+      "numerator": "全相关严格上界小于68.27%",
+      "denominator": "40档原注入",
+      "grain": "单行固定原误差与几何",
+      "time_window": "2026-12-11",
+      "missing_rule": "只计连续覆盖整个闭相关域",
+      "decimals": 0,
+      "unit": "档",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/all_correlations_excluded_with_recorded_rivals/truth injection"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

@@ -7866,3 +7866,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 原 O05 中等正相关前沿
 
 [[pado-o05-power-frontier-20261211-source]] 将原 O05 P10 的共同高斯相关条件正例向左、任意覆盖规则的排除向右推进。沿原误差、全取向、全部根和拟合中心双侧精度重放。仍保留正反边界间的未决开段及完整原题的 O09 限制。
+
+## 2026-12-11 — 单点 P–ADO 的真门重复和有限响应
+
+[[pado-response-robustness-20261211-source]] 更新中文报告、独立期刊稿和原54行。固定 Se 783.5 B 真门原误差严格重复 69.35324%，与有限标定原点证分别核定。Pr 有有限角上界与同一固定响应反号反例；Au 独立近角权及连续残留条件仍严格排除。原 O05 共用表保护 $[0.22975,0.50]$，原 O09 全套限制不变。
