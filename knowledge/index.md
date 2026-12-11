@@ -9,7 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
-- [[pado-composite-belt-20261212-source]] — 单点全取向反演、原误差下严格重复、O09 异号同律和三核响应边界。
+- [[pado-composite-belt-20261212-source]] — 单点全取向反演、原误差下严格重复、O09 有限接受度异号同点和三核响应边界。
+- [[rupnik-1998-au187-conversion-coefficients]] — ¹⁸⁷Au 内转换系数原刊表及 462.1 keV 的幅值对照。
 - [[schafer-stark-2009-optimal-expected-confidence-size]] — 置信集合的期望大小、参考分布与覆盖的原始统计方法。
 - [[pado-frontier-au-control-20261212-source]] — N07 共同精度临界段、O09 多取向长度和 Au 纯 E2 近能双线。
 - [[pado-curve-fallback-continuation-20261211-source]] — 共同精度闭段、取向方向联合回退、两类自旋及 Se 直达支归一。

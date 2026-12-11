@@ -264,6 +264,12 @@
       "contract": "outputs/plans/20261212-pado-composite-belt/contract.json",
       "receipt": "outputs/plans/20261212-pado-composite-belt/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-npr-submission-20261212",
+      "contract": "outputs/plans/20261212-pado-npr-submission/contract.json",
+      "receipt": "outputs/plans/20261212-pado-npr-submission/qa.local.json",
+      "active": true
     }
   ]
 }

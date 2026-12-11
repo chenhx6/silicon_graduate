@@ -16,6 +16,14 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[《原子核物理评论》投稿稿与独立复算附件](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/README.md)登记原输入的完整论证。两项读数都保留两位小数时，按完整舍入格校准三张固定表，O06 P10、N05 P10、N06 P10、N06 P20 仍通过。全域覆盖至少 68.40012%，严格重复率下界依次为 70.01816%、72.44605%、86.09813%、83.49170%。旧 N06 P20 矩形直接转用的两位小数重复率仅约 20.25422%。原 36 档的规则无关排除依然适用。 [连续域和保根复算](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/rounded-decimals/README.md)
+
+对 O09 做了[三角组有限接受度检验](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/finite-aperture/README.md)。偏振、角比分子与分母各有独立的固定非负角权，支撑半宽各为 $6^\circ$。原 $\delta=+5$、$s=0.30$ 的观测按每组新响应重算，仍有 $-0.9<\delta<-0.1$ 的精确同点。在共用误差律下，原 $[4,6]$ 窄窗概率上界仍为 31.73%。证书适用于理想斯托克斯响应和各态共用的角权。原实验净峰、门的传递与逐线实效角权仍需核定。
+
+[Se 783.5 keV 的逐态相关复算](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/se-covariance-envelope/README.md)在原名义响应及原 $(0.03,0.03)$ 误差下，按清洁近角分母共享计数模型分别约束各态的相关性。只要 $Q\le0.218$ 且 $\max(a,a^{-1})\le1.03$，中心约为 $-1.586446$，原点外包 $[-1.758035,-1.439718]$，保持全域覆盖至少 68.30180%，原名义拟合态的严格重复率至少 68.47644%。放宽到 $Q\le0.230$ 另证严格重复至少 68.27134%。原分选是否符合清洁计数及名义角响应仍需实测核定。
+
+三核的公开响应复核仍未取得绑定刊表的逐线净峰、曝光和协方差。[[rupnik-1998-au187-conversion-coefficients]] 的 Au 462.1 keV 结果检验名义中心 $\hat\delta\simeq-0.27455$，其预测转换系数高于 Rupnik 中心约 3.97 个转换标准误。Rupnik 的换算带与较大负幅比区间重叠。定号和覆盖仍沿用原单点反演。 [实测响应与转换对照](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/response-evidence.md)
+
 [[pado-composite-belt-20261212-source]] 保存当前中文研究报告、中文稿、完整 40/14/11 逐例表和复算包。同一幅比段的全部取向共享一个观测接受域，连续覆盖由闭均值盒和高斯位移界认证，保全局中心用平方残差差的仿射性核验。原零相关四档共用表覆盖至少 68.27119%。原 125° P10 和 P20 的十行平均角长新上界分别为 36.66999°、48.00913°，低于原曲线法的 36.69849°、49.54441° 下界。原 26° P10 的 N06 在共用规则下再证中心约 +0.10 和 $[+0.0625,+0.125]$，严格重复至少 76.67545%。实测制表按预定模型参考网格固定，再读实验数值。独立审查证明按读数选更短表会欠覆盖，零相关表也不外推到未知相关。原 O09 的 $+5$ 与约 $-0.464358$ 同观测同律，主导多极相反。任何逐态达标的规则在原 $+5$ 注入给出原窄报的概率至多 31.73%，因此原严格全套无法同时满足。
 
 原零相关连续高斯律下，原 40 档的严格定量已逐次对账。预先按几何和误差分档选择固定规则时，O06 P10、N05 P10、N06 P10、N06 P20 可同时通过，N05 和 N06 的 P10 共用同表。其余 36 档有规则无关的排除证书。两原角组扩展至整数、半整数等八组的 3584 档，其中 3358 档由单竞争态排除精度门。PDM 同输入角密度的 O02 两档各模拟 320 次都遗漏 $-5$ 真幅比。N06 P20 的普通矩形表在原连续观测下严格重复至少 74.7649%，对两轴三位小数的舍入律另证至少 70.3702%。 [同输入对账](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/README.md)

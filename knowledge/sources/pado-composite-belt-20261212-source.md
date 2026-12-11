@@ -47,6 +47,10 @@ tags: [pado, mixing-ratio, alignment, confidence-coverage, identifiability]
 | CB-7 | 原零相关连续高斯工作律下，固定分档流程可同时通过 O06 P10、N05 P10、N06 P10、N06 P20；同一档内只读一张预定表。四者严格重复下界分别为 70.0320%、71.3297%、91.1424%、74.7649%。其余 36 个原注入的严格重复概率上界低于 68.27%。P20 的固定矩形在两项读数四舍五入到 0.001 后仍通过，覆盖及严格重复下界分别为 68.3339%、70.3702%。 | model-result | interval-and-dual-certification | `same-input/original-40-reconciliation.json`，`same-input/p20-rectangles.json` 和 `same-input/apply_design.py` |
 | CB-8 | 两原几何的 3584 档跨自旋与取向检验中，3358 档由一个窗外竞争态排除严格精度。归一化单光子响应在 $s\ge3.33$ 时，两档原误差的严格重复率至多 68.23652%、67.51002%。 | mathematical-result | analytic-and-directed-replay | `spin-power/README.md` 和 `spin-power/certificate.json` |
 | CB-9 | PDM 式角密度的同输入 68.27% 质量集合在 O02 两档原点和各 320 次复算中均漏掉真值 $-5$；P20 的原点角密度峰约为 $-0.54862$。该角密度质量与逐态覆盖有各自的检验口径。 | model-result | finite-simulation-and-grid-check | `same-input/pdm-replay.json`、`same-input/README.md` |
+| CB-10 | 原误差下按两位小数报告重新校准，原零相关高斯律的四个可达档仍通过，统一覆盖至少 68.40012%。旧 N06 P20 规则直接转用的严格重复率约 20.25422%。按实际舍入格重新校准后，N06 P20 的严格重复率至少 83.49170%。原 36 档排除适用于舍入规则。 | model-result | certified-frozen-replay | `journal-npr/rounded-decimals/README.md` 及三表、连续覆盖和保中心审计 |
+| CB-11 | 独立转换原刊的 Au 462.1 keV 一倍标准误换算带与名义 P–ADO 较大负幅比支重叠。名义中心的预测转换量高于原刊转换中心约 3.97 个转换标准误。 | model-comparison | fixed-response-external-diagnostic | [[rupnik-1998-au187-conversion-coefficients]] 表 II，`journal-npr/au-conversion-check.json` |
+| CB-12 | O09 的三个角组分别允许固定非负角权在 $90^\circ$、$125^\circ$、$90^\circ$ 附近各偏离至 $6^\circ$。按这些权重生成的 $+5$ 原真态存在 $-0.9<\delta<-0.1$ 的精确等观测态。 | model-result | continuous-degree-certificate | `journal-npr/finite-aperture/results.json` 的绕数和分段方向 |
+| CB-13 | Se 783.5 keV 的清洁近角共享计数包络允许相关随态变化。原名义响应下 $Q\le0.218$ 给中心约 $-1.586446$、区间 $[-1.758035,-1.439718]$、全域覆盖 68.30180% 以上和严格重复 68.47644% 以上。$Q\le0.230$ 也给 68.27134% 以上的严格重复率。两套的 $\max(a,a^{-1})\le1.03$。 | model-result | conditional-continuous-domain-certificate | `journal-npr/se-covariance-envelope/results.json` 的两套原点、相关界及格概率 |
 
 ## Competing Interpretations and Limitations
 
@@ -55,3 +59,5 @@ tags: [pado, mixing-ratio, alignment, confidence-coverage, identifiability]
 ## Extracted Pages
 
 [工作目录总入口](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/README.md) · [逐例复算](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/acceptance-matrix.json) · [验收记录](../../outputs/plans/20261212-pado-composite-belt/acceptance.md)
+
+[期刊投稿稿、LaTeX 与独立复算附件](../../raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/journal-npr/README.md)

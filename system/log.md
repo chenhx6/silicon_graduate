@@ -7940,3 +7940,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | P–ADO 单点全取向置信反演及定量边界
 
 完成 [[pado-composite-belt-20261212-source]] 的两份中文 LaTeX 文稿、逐例台账、无优化器回放与归档。保留两原几何、两误差档和全高斯取向。原零相关 40 档中 4 档可达，36 档对任一逐态覆盖规则不可达。固定分档入口已回放，跨自旋精度界及 PDM 同输入复算入稿。O09 同律反例继续排除普适窄估计，三核原选门与曝光证据边界继续记录。稳定指针为 `main` / `research: deliver full-alignment PADO inversion and precision bounds`。
+
+## [2026-12-12] research | P–ADO 投稿稿、有限角接受度与 Se 逐态协方差界
+
+更新 [[pado-composite-belt-20261212-source]]，保留原 40/14/11 数据和唯一研究规格。独立审稿复核 O09、原 4/36 和舍入表，作者稿补充规则选择性与控制线依赖。区间绕数证书给出三个角组各 6° 的 O09 新同点。Se 的逐态相关界、单侧角比回退及闭格积分给原名义拟合态的两套严格正证，仍以清洁近角共享计数和原名义核为条件。Au 462.1 的内转换复核只约束幅值。稿件独立编译、逐页目检及计算包解包回放均登记在投稿验收。原全套严格精度仍不可达。
