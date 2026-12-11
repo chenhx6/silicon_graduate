@@ -251,6 +251,12 @@
       "id": "pado-curve-fallback-20261211",
       "contract": "outputs/plans/20261211-pado-curve-fallback/contract.json",
       "receipt": "outputs/plans/20261211-pado-curve-fallback/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-frontier-au-control-20261212",
+      "contract": "outputs/plans/20261212-pado-frontier-au-control/contract.json",
+      "receipt": "outputs/plans/20261212-pado-frontier-au-control/qa.local.json",
       "active": true
     }
   ]

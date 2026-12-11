@@ -16,6 +16,12 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-frontier-au-control-20261212-source]] 保存当前报告和 40/14/11 台账。原 \(26^\circ\) 的三例共同表可达右端到 \(-0.3125\)，N07 规则无关排除从 \(-0.311845\) 连至 \(1\)。原零相关 O09 两档同时覆盖两个取向时的平均射影角长度至少 76.07897°、84.44316°。Au 469.85/471.77 纯 E2 双线的角比与偏振可条件区分两套原点同解响应，原图精度与实际转用仍未核定。原严格全套仍受 O09 共律反例限制。
+
+[Au 双线的污染附记](../../raw/writing/pado/20261201-research/response-profile-study/frontier-and-au-control-20261212-au-contamination/README.md) 给出共同近角分母下，杂峰角比上限为 2 时的条件分离污染上界。无漂移为 6.2605%，有 2% 配对倾斜和 3% 相对角比增益时为 2.1220%。原 Band 9 的 470.67 keV 与清洁双线高能分量份额 41/96 的名义峰心相同，峰心检验单独无法核定污染。原 462 的观测和误差不变。计算清单 SHA-256 `b0b3e0e0ba883e4d27f8f5e2cc74d52f7bd1ba426186fcd9a0b54cbc38b282ca`。
+
+[未舍入一倍标准差的 N07 补证](../../raw/writing/pado/20261201-research/response-profile-study/frontier-and-au-control-20261212-n07-one-sigma/README.md) 保留原精度窗及原误差。在 \(2\Phi(1)-1\) 门槛下，闭段 \([-0.311775,-0.31170654296875]\) 的严格功效至多 68.26889019%，仍低于门槛。十进制 0.6827 的主结果另有较左边界。计算清单 SHA-256 `957d30656dc7ccd1014687e74ef24560b602abe63d5f7b0f943a2abf5ef8a202`。
+
 [[pado-curve-fallback-continuation-20261211-source]] 保存当前中文报告、稿件及 40/14/11 台账。原 \(26^\circ/90^\circ\) P10 三例在四个相接闭段共同通过，合并为 \([-0.34375,-0.314453125]\)，末段 N07 严格重复至少 68.27526%。径向及取向方向联合校准回退在七个原点中六个缩短角外包，严格通过原行仍沿原表。半整数合成响应有整盒连续反号同点，整数合成控制可高功效定号而幅值窄报上界约 32%。新 Se 分支归一外证仍待原有序峰裁决，原 O09 阻止全套通过。
 
 [原 54 行平均集合长度下界](../../raw/writing/pado/20261201-research/response-profile-study/curve-fallback-continuation-20261211-expected-length/README.md) 以原零相关工作律，将 Neyman–Pearson 的逐幅比重合概率下界作射影角积分。原 O09 两档平均角总长分别至少 74.3347°、83.1526°。按有号实轴长度时，固定共同高斯误差的任一处报告都必须有无限期望长度，原因是正负两尾中的点纳入概率分别具有正下界。统计覆盖仍按原每个幅比检验。复算清单 SHA-256 `1b1b6d042f7df95f84bd9d557f8620562cfefb38fa6a63fcb748ac5b13196ef0`。
