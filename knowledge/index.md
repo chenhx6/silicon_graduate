@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-marked-counts-20261212-source]] — 半整数自旋的解析正例、O09 的固定计数界及 Pr 原谱。
 - [[pado-state-dependent-likelihood-20261212-source]] — O09 两态联合误差的区分门槛、高精度计数比和 Se 原校准。
 - [[pado-composite-belt-20261212-source]] — 单点全取向反演、原误差下严格重复、O09 有限接受度异号同点和三核响应边界。
 - [[rupnik-1998-au187-conversion-coefficients]] — ¹⁸⁷Au 内转换系数原刊表及 462.1 keV 的幅值对照。
