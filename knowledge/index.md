@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-low-spin-identification-20261212-source]] — 低自旋的精确分支、域外拟合正例和 Se 783.5 原误差外包。
 - [[pado-marked-counts-20261212-source]] — 半整数自旋的解析正例、O09 的固定计数界及 Pr 原谱。
 - [[pado-state-dependent-likelihood-20261212-source]] — O09 两态联合误差的区分门槛、高精度计数比和 Se 原校准。
 - [[pado-composite-belt-20261212-source]] — 单点全取向反演、原误差下严格重复、O09 有限接受度异号同点和三核响应边界。
