@@ -1,0 +1,585 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-angle-threshold-20261211",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的临界几何和三核原误差",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-joint-calibration-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/geometry-threshold.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "o05",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/o05/o05-positive-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/se-counts/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-negative",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/se-counts/negative.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-review",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/se-counts/review.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/au462/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-clean",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/au462/forward-clean.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-residual",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/au462/forward-residual.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-angle-threshold/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-angle-threshold/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-angle-threshold/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-angle-threshold/publication/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-angle-threshold/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-angle-threshold/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-angle-threshold/publication/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-angle-threshold/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-angle-threshold/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "原观测与两档误差是否完整？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "acceptance": [
+        "original-count"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "原台账和逐个输入证据"
+    },
+    {
+      "id": "science",
+      "reader_question": "原几何何时失去单值且原点可以多准？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "geometry",
+        "o05",
+        "se",
+        "se-negative",
+        "se-review",
+        "au",
+        "au-clean",
+        "au-residual"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "geometry",
+        "o05",
+        "se",
+        "se-negative",
+        "se-review",
+        "au",
+        "au-clean",
+        "au-residual"
+      ],
+      "acceptance": [
+        "critical-geometry",
+        "cubic-conditioning",
+        "frozen-alias",
+        "o05-extension",
+        "se-calibration",
+        "se-factorization",
+        "se-low-count",
+        "au-wings",
+        "science-audit"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "一个原实测点、临界判据、条件重复与反例"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "中文图文和复算包能否重放？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "figure",
+        "manifest",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "figure",
+        "manifest",
+        "package"
+      ],
+      "acceptance": [
+        "report-figure",
+        "report-pdf",
+        "report-build",
+        "report-review",
+        "paper-figure",
+        "paper-pdf",
+        "paper-build",
+        "paper-review"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "两份 PDF、实际页图与运行回执"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结输入",
+      "heading": "冻结输入",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学核验",
+      "heading": "科学核验",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "中文交付",
+      "heading": "中文交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档数",
+      "numerator": "一档按一行计",
+      "denominator": "冻结原注入集合",
+      "grain": "各原几何和两档误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极和缺项另列",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "critical-geometry",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "38.3844194243",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "geometry",
+          "locator": "/critical_effective_theta_degrees_closed_bracket",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原 5→4 共同分母模型和固定非负分子角矩",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "cubic-conditioning",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "77.41893",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "geometry",
+          "locator": "/critical_state/critical_cubic_conditioning",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "严格在临界态的 r 水平曲线上",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "frozen-alias",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "/cases/O09",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "两态共用冻结误差律并保证点态覆盖",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "o05-extension",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.68270385328813",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o05",
+          "locator": "/strict_repeat_interval",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原 P10 两误差和新声明相关闭段",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-calibration",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "950",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "/models/saturated/selected",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "给定态独立、可转用纯控制、自由曝光",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-factorization",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "820",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "/models/factorized/selected",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "另假设命中与门曝光因子化",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-low-count",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "201",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-negative",
+          "locator": "/two_state/N_impossible_through",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "条件独立、名义零相关且清洁控制不超过 201",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-wings",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "55.36022",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "/cases/printed_A_and_Q_derivative_sensitivity/applications",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原误差与声明真门响应、计数方差或条件相关范围",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "geometry",
+        "o05",
+        "se",
+        "se-negative",
+        "se-review",
+        "au",
+        "au-clean",
+        "au-residual"
+      ],
+      "claim_ids": [
+        "critical-geometry",
+        "cubic-conditioning",
+        "frozen-alias",
+        "o05-extension",
+        "se-calibration",
+        "se-factorization",
+        "se-low-count",
+        "au-wings"
+      ]
+    },
+    {
+      "id": "report-figure",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "geometry-threshold.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-build",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-review",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "paper-figure",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "geometry-threshold.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-build",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-review",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure"
+      ],
+      "pages": 5
+    }
+  ],
+  "view_artifact": "view"
+}

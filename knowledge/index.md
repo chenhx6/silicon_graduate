@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-spin-direction-20261211-source]] — 升一阶整数及半整数跃迁在两原角组的同号异主导双解。
+- [[pado-angle-threshold-20261211-source]] — 原两角组的分支阈值、Se 多项标定、O05 和 Au 续证。
 - [[pado-se-retuned-counts-20261211-source]] — Se 加权规则的 3400 万和 3700 万条件计数充分例。
 - [[pado-se-weighted-calibration-20261211-source]] — Se 783.5 的加权纯控制及未知相关下的 A/B 共用规则。
 - [[pado-se-b-joint-calibration-20261211-source]] — Se 783.5 的 A/B 共用标定、实测误差重复精度及目标臂精确同点。

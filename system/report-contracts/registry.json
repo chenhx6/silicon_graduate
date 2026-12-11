@@ -221,6 +221,12 @@
       "id": "pado-se-joint-calibration-20261211",
       "contract": "outputs/plans/20261211-pado-se-joint-calibration/contract.json",
       "receipt": "outputs/plans/20261211-pado-se-joint-calibration/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-angle-threshold-20261211",
+      "contract": "outputs/plans/20261211-pado-angle-threshold/contract.json",
+      "receipt": "outputs/plans/20261211-pado-angle-threshold/qa.local.json",
       "active": true
     }
   ]
