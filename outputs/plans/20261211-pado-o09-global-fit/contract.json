@@ -1,0 +1,609 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-o09-global-fit-20261211",
+  "version": "1.0.0",
+  "title": "原 P–ADO 全域拟合上界与条件正证",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "global-fit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/global-fit-cells.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "geometry-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/geometry-threshold.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "independent",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/independent.json",
+      "kind": "data"
+    },
+    {
+      "id": "o05",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/o05/positive-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "o05-negative",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/o05/negative-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "n07",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/n07/n07-final-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/se-response/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-method",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/angle-threshold-20261211/se-counts/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-1211-fit-bound/publication/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/o09-global-fit-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-1211-fit-bound/publication/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-o09-global-fit/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "原观测与两档误差是否完整？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "acceptance": [
+        "original-count"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "原台账和逐个输入证据"
+    },
+    {
+      "id": "science",
+      "reader_question": "原几何何时失去单值且原点可以多准？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "global-fit",
+        "independent",
+        "o05",
+        "o05-negative",
+        "n07",
+        "se",
+        "se-method"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "global-fit",
+        "independent",
+        "o05",
+        "o05-negative",
+        "n07",
+        "se",
+        "se-method"
+      ],
+      "acceptance": [
+        "global-fit-P10",
+        "global-fit-P20",
+        "fixed-fit-marginal",
+        "frozen-alias",
+        "o05-negative",
+        "o05-positive",
+        "n07-extension",
+        "se-response",
+        "se-overlap",
+        "science-audit"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "一个原实测点、临界判据、条件重复与反例"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "中文图文和复算包能否重放？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "figure",
+        "geometry-figure",
+        "manifest",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "figure",
+        "geometry-figure",
+        "manifest",
+        "package"
+      ],
+      "acceptance": [
+        "report-figure",
+        "report-pdf",
+        "report-build",
+        "report-review",
+        "paper-figure",
+        "paper-pdf",
+        "paper-build",
+        "paper-review"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "两份 PDF、实际页图与运行回执"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结输入",
+      "heading": "冻结输入",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学核验",
+      "heading": "科学核验",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "中文交付",
+      "heading": "中文交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档数",
+      "numerator": "一档按一行计",
+      "denominator": "冻结原注入集合",
+      "grain": "各原几何和两档误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极和缺项另列",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "global-fit-P10",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "6.32443",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "global-fit",
+          "locator": "/tiers/P10/strict_repeat_upper",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原 P10、已知零相关及全部全局最优中心",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "global-fit-P20",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "6.64062",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "global-fit",
+          "locator": "/tiers/P20/strict_repeat_upper",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原 P20、已知零相关及全部全局最优中心",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "fixed-fit-marginal",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "12.38845",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "global-fit",
+          "locator": "/tiers/P20/arbitrary_copula_upper_for_zero_correlation_fitting_criterion",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "任意依赖但零相关拟合度量固定",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "frozen-alias",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "/cases/O09",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "两态共用冻结误差律及点态覆盖",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "o05-negative",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.2265255",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o05-negative",
+          "locator": "/closed_exclusion_span_exact",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原两误差与共用固定高斯相关",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "o05-positive",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.68270535694758",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o05",
+          "locator": "/strict_repeat_interval",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "同一张闭格表，限定相关带",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "n07-extension",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.68937870312069",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "n07",
+          "locator": "/strict_repeat_lower",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "原输入加固定共用联合高斯相关带",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-response",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.96514",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "/Kr_mirror_test/Kr_display_ratio_checks",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "未校正原同尺度单台产额及镜向接受条件",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-overlap",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "793.5",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "/Se_display",
+          "lineage": "冻结输入、原文定位、数值重放"
+        }
+      ],
+      "limitations": "实测级联的可核查路径，未声称已测得重合率",
+      "alternative": "分别保留实验响应、精确原像与原误差下统计精度的证据边界",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "previous",
+        "alias",
+        "global-fit",
+        "independent",
+        "o05",
+        "o05-negative",
+        "n07",
+        "se",
+        "se-method"
+      ],
+      "claim_ids": [
+        "global-fit-P10",
+        "global-fit-P20",
+        "fixed-fit-marginal",
+        "frozen-alias",
+        "o05-negative",
+        "o05-positive",
+        "n07-extension",
+        "se-response",
+        "se-overlap"
+      ]
+    },
+    {
+      "id": "report-figure",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "global-fit-cells.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-build",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-review",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-figure",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "global-fit-cells.pdf"
+        },
+        {
+          "artifact": "geometry-figure",
+          "label": "geometry-threshold.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-build",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure",
+        "geometry-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-review",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "figure",
+        "geometry-figure"
+      ],
+      "pages": 5
+    }
+  ],
+  "view_artifact": "view"
+}
