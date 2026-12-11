@@ -7880,3 +7880,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 有序纯控制的加权曝光与未知相关
 
 [[pado-se-weighted-calibration-20261211-source]] 重放原 Se 两个候选的共用小相关规则，并以各有序格的角响应传播标定误差。B 的构造计数充分例降至零相关 4200 万及未知小相关 4800 万。报告的全套限制与实测原分选缺件仍适用。
+
+
+## 2026-12-11 — Se 原观测表的低计数复核
+
+[[pado-se-retuned-counts-20261211-source]] 保持目标表和完整幅比取向域，冻结 0.58 的纯控计数门。重算 3400 万零相关 B 与 3700 万未知小相关 B 的严格重复、原点、跨候选误触和联合代价。
