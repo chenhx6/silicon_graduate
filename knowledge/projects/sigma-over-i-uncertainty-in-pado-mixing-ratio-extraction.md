@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-09
+updated: 2026-12-11
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -16,7 +16,9 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-[[pado-response-robustness-20261211-source]] 是现行报告、稿件和逐例表入口。固定 Se 783.5 B 真门及已知零相关，原输入的 20% 严格重复至少 69.35324%。有限标定下的原点预算单列。Pr 813.2 的同一固定有限角响应出现精确异号原像，另核证两类有限角上界。Au 462 放开独立近角权后，清洁门和有限残留条件各有精度上界。O05 一张冻结表覆盖相关区间 $[0.22975,0.50]$。真实联合误差和分选响应未闭，原全套仍有 O09 反例。
+[[pado-se-b-joint-calibration-20261211-source]] 是现行报告、稿件和完整逐例表入口。Se 783.5 的共用 A/B 规则同时计入有限纯控制计数与原目标误差。已知零相关时全域覆盖至少 68.33329%，两个条件参考态的严格重复至少 82.77686% 和 69.03305%。固定纯控制概率后仍有目标后角尺度精确同点。原同次逐对净峰及响应转用未核定，原 O09 共律反号原像排除原全套严格通过。
+
+[[pado-response-robustness-20261211-source]] 保存固定 Se 783.5 B 真门的原零相关正例与原点标定预算。Pr 813.2 的同一固定有限角响应出现精确异号原像，另核证两类有限角上界。Au 462 放开独立近角权后，清洁门和有限残留条件各有精度上界。O05 一张冻结表覆盖相关区间 $[0.22975,0.50]$。
 
 [[pado-o05-power-frontier-20261211-source]] 补充原 $-0.1$ 注入的中等正相关可达与排除，保持原两项误差、整窗、每个拟合中心的双侧精度及全域覆盖。
 

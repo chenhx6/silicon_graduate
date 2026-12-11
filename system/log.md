@@ -7870,3 +7870,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 单点 P–ADO 的真门重复和有限响应
 
 [[pado-response-robustness-20261211-source]] 更新中文报告、独立期刊稿和原54行。固定 Se 783.5 B 真门原误差严格重复 69.35324%，与有限标定原点证分别核定。Pr 有有限角上界与同一固定响应反号反例；Au 独立近角权及连续残留条件仍严格排除。原 O05 共用表保护 $[0.22975,0.50]$，原 O09 全套限制不变。
+
+
+## 2026-12-11 — 单点 P–ADO 的有限校准联合重复
+
+[[pado-se-b-joint-calibration-20261211-source]] 登记 Se 783.5 的 A/B 共用规则、有限计数下的联合相关带、独立有限计数上界及固定纯控概率时的目标尺度同点。原 O09 限制与 40/14/11 台账保留。两份 PDF 合计 11 页完成视觉核对，报告门通过 74 项。归档独立 Surrey 学位原件。真实同次净峰和协方差仍缺，原全套严格验收尚未通过。
