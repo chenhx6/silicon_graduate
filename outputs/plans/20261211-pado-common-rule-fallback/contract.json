@@ -1,0 +1,746 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-common-rule-fallback-20261211",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 共用报告与回退反演",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "triple",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "old-pair",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/old-geometry/positive-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "old-dual",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/old-geometry/negative-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "old-fit-dual",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/old-geometry/frontier/negative-fit-masked.json",
+      "kind": "data"
+    },
+    {
+      "id": "old-first-pass",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/old-geometry/frontier/positive-426875-431.json",
+      "kind": "data"
+    },
+    {
+      "id": "fallback",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/fallback-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "review-stress",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/fallback-review/stress.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/au462/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/pr813/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "published-pr",
+      "path": "raw/papers/gpt/query/20261211-pr813-close-control/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "published-nc",
+      "path": "raw/papers/gpt/query/20261211-pado-confidence-belt/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "reporting",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/reporting-regions.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "intervals",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/precision-and-fallback.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "reader",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "old-notes",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/old-geometry/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "review-notes",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/fallback-review/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "au-notes",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/au462/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "pr-notes",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/pr813/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-1211-v-robust/publication/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-audit",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-window-common-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-1211-v-robust/publication/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-audit",
+      "path": "outputs/plans/20261211-pado-common-rule-fallback/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "是否保留原观测与全验收行？",
+      "presentation": "原课题与冻结台账",
+      "owner": "Codex integrator",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "acceptance": [
+        "original-count",
+        "summary-render"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "acceptance"
+      ]
+    },
+    {
+      "id": "science",
+      "reader_question": "共同规则的覆盖和可达精度是什么？",
+      "presentation": "原两角组的联合认证、回退和实验响应证据",
+      "owner": "Codex integrator",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "published-pr",
+        "published-nc",
+        "triple",
+        "old-pair",
+        "old-dual",
+        "old-fit-dual",
+        "old-first-pass",
+        "fallback",
+        "review-stress",
+        "alias",
+        "pr",
+        "au"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "acceptance": [
+        "joint-26",
+        "power-26neg",
+        "power-26plus",
+        "power-26mid",
+        "joint-125",
+        "dual-125",
+        "joint-frontier-exclusion",
+        "joint-frontier-first-pass",
+        "fallback-n01",
+        "closed-stress",
+        "alias-limit",
+        "pr-transfer",
+        "au-statewise",
+        "science-audit"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "published-pr",
+        "published-nc",
+        "triple",
+        "old-pair",
+        "old-dual",
+        "old-fit-dual",
+        "old-first-pass",
+        "fallback",
+        "review-stress",
+        "alias",
+        "pr",
+        "au"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "图文文稿和正文证书能否复算？",
+      "presentation": "源码包、PDF 逐页核验",
+      "owner": "Codex integrator",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "reporting",
+        "intervals",
+        "package",
+        "manifest"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-audit",
+        "paper-audit"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf",
+        "report-build",
+        "report-review",
+        "paper-figures",
+        "paper-pdf",
+        "paper-build",
+        "paper-review"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "reporting",
+        "intervals",
+        "package",
+        "manifest"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结输入",
+      "heading": "冻结输入",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学核验",
+      "heading": "科学核验",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "中文交付",
+      "heading": "中文交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "原真值及误差组合数",
+      "numerator": "每种误差按单独一行",
+      "denominator": "原两角组两档误差",
+      "grain": "固定注入",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极及缺输入单列",
+      "unit": "个",
+      "decimals": 0,
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "summary-render",
+      "type": "render",
+      "artifact": "acceptance"
+    },
+    {
+      "id": "joint-26",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.27011633",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "triple",
+          "locator": "/global_coverage_lower",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "原 26° 共同高斯相关带，仅名义响应",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "power-26neg",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.27076",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "triple",
+          "locator": "/three_strict_originals/N05_P10/strict_repeat_lower_upper",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "原两误差及双侧宽度",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "power-26plus",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "86.19046",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "triple",
+          "locator": "/three_strict_originals/N06_P10/strict_repeat_lower_upper",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "同一原规则与原两误差",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "power-26mid",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.68375",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "triple",
+          "locator": "/three_strict_originals/N07_P10/strict_repeat_lower_upper",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "同一原规则与原两误差",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "joint-125",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.27010622",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "old-pair",
+          "locator": "/coverage_lower",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "原 125° 共用正相关子带",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "dual-125",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.20773",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "old-dual",
+          "locator": "/upper_bound_on_minimum_of_both_strict_powers",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "同一规则的两真态最小严格功效",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "joint-frontier-exclusion",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "0.42186",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "old-fit-dual",
+          "locator": "/rho_closed",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "保留全部精确原像后的联合排除",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "joint-frontier-first-pass",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.28948",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "old-first-pass",
+          "locator": "/strict_repeat/O05_P10",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "首个新增共同相关闭段的严格功效",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "fallback-n01",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "[-22.261,-1.556]",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "fallback",
+          "locator": "/observations/N01/charts/reciprocal_delta",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "较宽外包络，无法据此声称原精度通过",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "closed-stress",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "[0.0995,0.1005]",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "review-stress",
+          "locator": "/adjusted_score_upper_for_band_all_s_and_rho",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "特定读数和声明高斯相关闭带",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "alias-limit",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "原 O09 P10/P20 重放",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "同均值且联合律相同的原工作模型",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pr-transfer",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "1.008998",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "/bounds_5deg/transfer/nd815",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "实际门后两臂尺度待核；印刷精度敏感",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-statewise",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "62.13124",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "/one_admissible_rival_law_for_every_reference_law_in_old_clean_budget",
+          "lineage": "固定原输入的独立计算或闭域证书"
+        }
+      ],
+      "limitations": "原清洁真门及计数方差边界",
+      "alternative": "原精确分支、误差宽度与实测响应可转用分别核验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "published-pr",
+        "published-nc",
+        "triple",
+        "old-pair",
+        "old-dual",
+        "old-fit-dual",
+        "old-first-pass",
+        "fallback",
+        "review-stress",
+        "alias",
+        "pr",
+        "au"
+      ],
+      "claim_ids": [
+        "joint-26",
+        "power-26neg",
+        "power-26plus",
+        "power-26mid",
+        "joint-125",
+        "dual-125",
+        "joint-frontier-exclusion",
+        "joint-frontier-first-pass",
+        "fallback-n01",
+        "closed-stress",
+        "alias-limit",
+        "pr-transfer",
+        "au-statewise"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "reporting",
+          "label": "reporting-regions.pdf"
+        },
+        {
+          "artifact": "intervals",
+          "label": "precision-and-fallback.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-build",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "report-log",
+        "reporting",
+        "intervals"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-review",
+      "type": "audit",
+      "artifact": "report-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "reporting",
+        "intervals"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "reporting",
+          "label": "reporting-regions.pdf"
+        },
+        {
+          "artifact": "intervals",
+          "label": "precision-and-fallback.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-build",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "paper-log",
+        "reporting",
+        "intervals"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-review",
+      "type": "audit",
+      "artifact": "paper-audit",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "reporting",
+        "intervals"
+      ],
+      "pages": 5
+    }
+  ],
+  "view_artifact": "view"
+}
