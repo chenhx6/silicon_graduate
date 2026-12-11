@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-curve-fallback-continuation-20261211-source]] — 共同精度闭段、取向方向联合回退、两类自旋及 Se 直达支归一。
 - [[pado-signed-tail-bound-20261211-source]] — 纯 E2 两侧无界尾的概率下界和原 16 个大幅比案例。
 - [[pado-common-rule-fallback-20261211-source]] — 两原角组的共用报告、共同功效上界、覆盖预算回退及 Pr/Au 响应。
 - [[pado-near-zero-two-sign-20261211-source]] — 近零相关及原已知零相关下 N05/N06 的共用一维报告。

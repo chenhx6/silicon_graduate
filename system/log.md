@@ -7928,3 +7928,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 纯 E2 处的有号无界尾
 
 [[pado-signed-tail-bound-20261211-source]] 用正负有限幅比逼近同一纯极限观测律，证明正负无界的分别与同时出现频率。在原 16 项大幅比注入用共同高斯律传回概率下界，全部沿用原误差。
+
+## 2026-12-11 — 原 P–ADO 三窗细化、联合回退及 Se 核查
+
+[[pado-curve-fallback-continuation-20261211-source]] 保存原角组在四个相接相关段的共同精度、径向与取向方向联合校准、两类合成自旋控制和 Se 真实分支归一。完整 40/14/11 逐例台账、双 PDF 和 LaTeX 已核验。全套严格验收仍受 O09 共律反号同点排除。

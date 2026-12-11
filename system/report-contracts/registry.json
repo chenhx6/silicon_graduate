@@ -245,6 +245,12 @@
       "id": "pado-common-rule-fallback-20261211",
       "contract": "outputs/plans/20261211-pado-common-rule-fallback/contract.json",
       "receipt": "outputs/plans/20261211-pado-common-rule-fallback/qa.local.json",
+      "active": false
+    },
+    {
+      "id": "pado-curve-fallback-20261211",
+      "contract": "outputs/plans/20261211-pado-curve-fallback/contract.json",
+      "receipt": "outputs/plans/20261211-pado-curve-fallback/qa.local.json",
       "active": true
     }
   ]
