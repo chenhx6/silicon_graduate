@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-weighted-calibration-20261211-source]] — Se 783.5 的加权纯控制及未知相关下的 A/B 共用规则。
 - [[pado-se-b-joint-calibration-20261211-source]] — Se 783.5 的 A/B 共用标定、实测误差重复精度及目标臂精确同点。
 - [[russell-2025-surrey-quadrupole-deformation-se80]] — Se 第二 \(2^+\) 态独立库仑激发的产额和初步矩阵元。
 - [[pado-response-robustness-20261211-source]] — 固定真门的 Se 严格重复、有限标定、Pr 反号和 Au 独立环权。

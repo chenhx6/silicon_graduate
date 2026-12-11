@@ -7875,3 +7875,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-11 — 单点 P–ADO 的有限校准联合重复
 
 [[pado-se-b-joint-calibration-20261211-source]] 登记 Se 783.5 的 A/B 共用规则、有限计数下的联合相关带、独立有限计数上界及固定纯控概率时的目标尺度同点。原 O09 限制与 40/14/11 台账保留。两份 PDF 合计 11 页完成视觉核对，报告门通过 74 项。归档独立 Surrey 学位原件。真实同次净峰和协方差仍缺，原全套严格验收尚未通过。
+
+
+## 2026-12-11 — 有序纯控制的加权曝光与未知相关
+
+[[pado-se-weighted-calibration-20261211-source]] 重放原 Se 两个候选的共用小相关规则，并以各有序格的角响应传播标定误差。B 的构造计数充分例降至零相关 4200 万及未知小相关 4800 万。报告的全套限制与实测原分选缺件仍适用。
