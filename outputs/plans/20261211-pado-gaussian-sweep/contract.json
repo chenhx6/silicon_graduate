@@ -1,0 +1,567 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-gaussian-sweep-20261211",
+  "version": "1.0.0",
+  "title": "原 P–ADO 单点的取向扫掠置信反演与分选核查",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/three-sample-transfer-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "original-alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-box",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-scalar/positive-46182.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-scalar/upper-46286.json",
+      "kind": "data"
+    },
+    {
+      "id": "projection",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/projection-comparison.json",
+      "kind": "data"
+    },
+    {
+      "id": "o06",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/o06-p20/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-exposure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-nonreciprocal/gamma-109.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-witness",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-nonreciprocal/witness-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "archive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "inverse",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/inverse-examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "response",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/sweep-and-frontier.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "scientific",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-swept-projection/doc/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-swept-projection/doc/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-gaussian-sweep/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "哪些原实验和注入进入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "acceptance"
+      ],
+      "acceptance": [
+        "original-count"
+      ],
+      "metric_ids": [
+        "injection-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    },
+    {
+      "id": "science",
+      "reader_question": "原单点可定到多准，何时严格定量不可能？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "se-upper",
+        "projection",
+        "o06",
+        "se-exposure",
+        "se-witness"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "view",
+        "scientific"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "se-upper",
+        "projection",
+        "o06",
+        "se-exposure",
+        "se-witness"
+      ],
+      "acceptance": [
+        "exact-alias",
+        "scalar-calibration",
+        "scalar-upper",
+        "exact-centers",
+        "all-correlation-o06",
+        "exposure-ratio-bound",
+        "nonreciprocal-center",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告和稿件的编译、图件与每页视觉证据如何追溯？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "inverse",
+        "response",
+        "archive",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "inverse",
+        "response",
+        "archive",
+        "package"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf-check",
+        "report-compile",
+        "report-pages",
+        "paper-figures",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "按原输入和证据边界核对两个中文文稿"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frozen",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结原数据",
+      "heading": "冻结原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "evidence",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "统一反演与分选证据",
+      "heading": "统一反演与分选证据",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "documents",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "图文和证据交付",
+      "heading": "图文和证据交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "exact-alias",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original-alias",
+          "locator": "cases/O09",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原共同测量律与有限取向反号同点",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "scalar-calibration",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.2730289",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-box",
+          "locator": "strict_repeat_lower",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "冻结名义响应、原两误差、声明的相关与标定域",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "scalar-upper",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.26999328",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-upper",
+          "locator": "strict_repeat_upper",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "带内相关和盒内标定的共同覆盖",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "exact-centers",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "63",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "projection",
+          "locator": "counts/retained_exact_center_candidates",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "已知零相关的原 54 行",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "all-correlation-o06",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "67.368744",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o06",
+          "locator": "known_common_gaussian_uniform_strict_repeat_upper",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "原几何、原误差及任意已知共同固定相关",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "exposure-ratio-bound",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "1.09",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-exposure",
+          "locator": "case pressure of hit and gate factors",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "固定点槽、纯控和候选清洁门",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "nonreciprocal-center",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "-2.5974",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-witness",
+          "locator": "strict_20_percent_window_comparison",
+          "lineage": "原输入研究证书"
+        }
+      ],
+      "limitations": "两候选曝光共享同一图读和同一误差律",
+      "alternative": "实验口径须根据同门计数、角组与标定核对。",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "scientific",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "previous",
+        "original-alias",
+        "se-box",
+        "se-upper",
+        "projection",
+        "o06",
+        "se-exposure",
+        "se-witness"
+      ],
+      "claim_ids": [
+        "exact-alias",
+        "scalar-calibration",
+        "scalar-upper",
+        "exact-centers",
+        "all-correlation-o06",
+        "exposure-ratio-bound",
+        "nonreciprocal-center"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "response",
+          "label": "sweep-and-frontier.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "response",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "response"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "response",
+          "label": "sweep-and-frontier.pdf"
+        },
+        {
+          "artifact": "inverse",
+          "label": "inverse-examples.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "response",
+        "inverse",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "response",
+        "inverse"
+      ],
+      "pages": 5
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档个数",
+      "numerator": "原注入 40",
+      "denominator": "原注入案例集合",
+      "grain": "一行注入和原误差档",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极或缺项另记",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}

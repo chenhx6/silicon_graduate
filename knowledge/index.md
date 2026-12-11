@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-exact-contrast-20261211-source]] — Se 精确中心的非互易性 1.80 排除及原误差矩形边界。
+- [[pado-gaussian-sweep-20261211-source]] — 原 54 行统一反演、0.46182 标量盒、O06 全段排除和 Se 两端环响应。
 - [[pado-se783-box-follow-on-20261211-source]] — Se 原单点在 0.453375 名义标定盒通过严格重复。
 - [[pado-se-three-sample-transfer-20261211-source]] — Se 名义 0.445 标定正例、逐环响应转用、Pr 813.2 与 Au 462 原误差精度。
 - [[pado-se-dsam-transfer-closure-20261211-source]] — 原 Se 五环寿命图与三条纯 E2 控制的共同响应排除。
