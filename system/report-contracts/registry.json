@@ -198,6 +198,12 @@
       "contract": "outputs/plans/20261211-pado-gaussian-sweep/contract.json",
       "receipt": "outputs/plans/20261211-pado-gaussian-sweep/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-repeat-audit-20261211",
+      "contract": "outputs/plans/20261211-pado-repeat-audit/contract.json",
+      "receipt": "outputs/plans/20261211-pado-repeat-audit/qa.local.json",
+      "active": true
     }
   ]
 }

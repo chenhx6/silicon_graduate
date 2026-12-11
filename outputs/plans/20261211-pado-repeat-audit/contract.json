@@ -1,0 +1,683 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-repeat-audit-20261211",
+  "version": "1.0.0",
+  "title": "P–ADO 单点重复精度与响应核验",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/repeat-upper.json",
+      "kind": "data"
+    },
+    {
+      "id": "lower",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/repeat-lower.json",
+      "kind": "data"
+    },
+    {
+      "id": "n01",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/n01/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se671",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/se671/closest-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se671-upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/se671/upper-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-counts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/se671/overlap.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/ordered-control/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-witness",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-nonreciprocal/witness-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-box",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/gaussian-sweep-20261211/se-scalar/positive-46182.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "manifest",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261211-pado-repeat-audit/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "view",
+      "path": "outputs/plans/20261211-pado-repeat-audit/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261211-pado-repeat-audit/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "alias-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/inverse-examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "repeat-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/repeat-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "control-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/frontier-and-calibration.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-repeat-publication/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261211-pado-repeat-audit/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261211-pado-repeat-audit/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-repeat-publication/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261211-pado-repeat-audit/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261211-pado-repeat-audit/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "按哪组原实验和注入验收？",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "ledger",
+        "acceptance"
+      ],
+      "outputs": [],
+      "evidence_ids": [
+        "question",
+        "ledger"
+      ],
+      "acceptance": [
+        "original-count",
+        "excluded-count"
+      ],
+      "metric_ids": [
+        "injection-count",
+        "repeat-exclusion-count"
+      ],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "science",
+      "reader_question": "严格重复何时达标，真实条件如何核对？",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "ledger",
+        "previous",
+        "upper",
+        "lower",
+        "alias",
+        "n01",
+        "se671",
+        "se671-upper",
+        "se-counts",
+        "se-original",
+        "controls",
+        "se-box",
+        "se-witness"
+      ],
+      "outputs": [
+        "report",
+        "paper"
+      ],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "previous",
+        "upper",
+        "lower",
+        "alias",
+        "n01",
+        "se671",
+        "se671-upper",
+        "se-counts",
+        "se-original",
+        "controls",
+        "se-box",
+        "se-witness"
+      ],
+      "acceptance": [
+        "opposite-sign",
+        "repeat-tool",
+        "repeat-math",
+        "n01-band",
+        "se671-band",
+        "se671-real",
+        "se671-counts",
+        "se-ordered",
+        "se-scalar",
+        "science-check"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    },
+    {
+      "id": "delivery",
+      "reader_question": "文稿、图件和每页验收在哪里？",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "manifest",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "report-log",
+        "report-build",
+        "report-visual",
+        "paper-pdf",
+        "paper-log",
+        "paper-build",
+        "paper-visual"
+      ],
+      "evidence_ids": [
+        "report",
+        "paper",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "manifest",
+        "package"
+      ],
+      "acceptance": [
+        "report-figures",
+        "report-pdf-check",
+        "report-compile",
+        "report-pages",
+        "paper-figures",
+        "paper-pdf-check",
+        "paper-compile",
+        "paper-pages"
+      ],
+      "metric_ids": [],
+      "owner": "Codex integrator",
+      "presentation": "中文稿、逐例证书与实际 PDF 核对"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "原数据",
+      "heading": "原数据",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学结果",
+      "heading": "科学结果",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "交付核验",
+      "heading": "交付核验",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injection-count",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "excluded-count",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "repeat-exclusion-count",
+      "selector": {
+        "prefix": "冻结通用规则排除 ",
+        "suffix": " 行的严格重复"
+      }
+    },
+    {
+      "id": "opposite-sign",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "-0.464358",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "cases/O09",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "有限取向、原旧角组和共同观测律",
+      "alternative": "不同选门的实验响应须单独核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "repeat-tool",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "63.1434",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "upper",
+          "locator": "rows/N06_P20",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "冻结扫掠规则和已知零相关",
+      "alternative": "移动区间规则有独立条件正证书",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "repeat-math",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "70.39177",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "lower",
+          "locator": "strict_probability_lower_exact",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "数学扫掠集合与原低误差档",
+      "alternative": "有限深度程序可能额外保留未决幅比格",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "n01-band",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.53964",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "n01",
+          "locator": "positive rule and strict probability lower",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "固定名义响应和指定强负相关带",
+      "alternative": "相邻排除区域使用规则无关的上界",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se671-band",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "68.2801932",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se671",
+          "locator": "strict_repeat_lower",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "原误差和声明的闭相关子带",
+      "alternative": "实际协方差和门权未知",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se671-real",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "+0.52",
+      "kind": "direct-report",
+      "sources": [
+        {
+          "artifact": "se-original",
+          "locator": "PDF 16 表 I，671.8(7)",
+          "lineage": "原发表数据"
+        }
+      ],
+      "limitations": "文献报告值，非 P–ADO 名义模型的估计",
+      "alternative": "名义反演为 +0.22254",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se671-counts",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.7345",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-counts",
+          "locator": "count_checks / angular_count_scale=4/3",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "清洁一阶泊松计数及等单台有效曝光",
+      "alternative": "共用本底和事例权可改变相关",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-ordered",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "85 个",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "controls",
+          "locator": "two_cell/unrestricted_two_cells",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "两个固定响应和清洁独立的唯一入选事例",
+      "alternative": "不同门与归一或重叠须实测核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-scalar",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "68.2730289",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-box",
+          "locator": "strict_repeat_lower",
+          "lineage": "锁定模型和数值证书"
+        }
+      ],
+      "limitations": "固定名义标定族和未知相关带",
+      "alternative": "实际响应还可出现两套有序权重",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report",
+        "paper",
+        "question",
+        "ledger",
+        "upper",
+        "lower",
+        "alias",
+        "n01",
+        "se671",
+        "se671-upper",
+        "se-counts",
+        "se-original",
+        "controls",
+        "se-box",
+        "se-witness"
+      ],
+      "claim_ids": [
+        "opposite-sign",
+        "repeat-tool",
+        "repeat-math",
+        "n01-band",
+        "se671-band",
+        "se671-real",
+        "se671-counts",
+        "se-ordered",
+        "se-scalar"
+      ]
+    },
+    {
+      "id": "report-figures",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "repeat-figure",
+          "label": "repeat-precision.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "frontier-and-calibration.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 6
+    },
+    {
+      "id": "report-compile",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-pages",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure"
+      ],
+      "pages": 6
+    },
+    {
+      "id": "paper-figures",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "alias-figure",
+          "label": "inverse-examples.pdf"
+        },
+        {
+          "artifact": "repeat-figure",
+          "label": "repeat-precision.pdf"
+        },
+        {
+          "artifact": "control-figure",
+          "label": "frontier-and-calibration.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 6
+    },
+    {
+      "id": "paper-compile",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pages",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "alias-figure",
+        "repeat-figure",
+        "control-figure"
+      ],
+      "pages": 6
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injection-count",
+      "definition": "冻结原注入误差档数",
+      "numerator": "一档按一行计",
+      "denominator": "冻结原注入集合",
+      "grain": "各原几何和两档误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "纯多极和缺项另列",
+      "decimals": 0,
+      "unit": "个",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/injection_cases"
+      }
+    },
+    {
+      "id": "repeat-exclusion-count",
+      "definition": "冻结规则在已知零相关下的重复精度排除行数",
+      "numerator": "重复定量上界低于68.27%",
+      "denominator": "54行原名义输入",
+      "grain": "单行固定原误差",
+      "time_window": "2026-12-11",
+      "missing_rule": "无上界的条目不能计为排除",
+      "decimals": 0,
+      "unit": "行",
+      "source": {
+        "artifact": "ledger",
+        "pointer": "/frozen_rule_repeat_audit_20261211/repeat_excluded_count_known_rho_zero"
+      }
+    }
+  ],
+  "view_artifact": "view"
+}
