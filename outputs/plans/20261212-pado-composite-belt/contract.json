@@ -1,0 +1,890 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-composite-belt-20261212",
+  "version": "1.1.0",
+  "title": "单点 P–ADO 的共用置信带与精度",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/summary.json",
+      "kind": "data"
+    },
+    {
+      "id": "reconciliation",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "p20-rectangles",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/p20-rectangles.json",
+      "kind": "data"
+    },
+    {
+      "id": "fixed-design",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/fixed-design-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "pdm",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/pdm-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "spin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/spin-power/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "same-input-readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "n07",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/n07-bridge/bridge-receipt.json",
+      "kind": "data"
+    },
+    {
+      "id": "opponent",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/n07-bridge/exclusion-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/se-control/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/pr-control/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/au-control/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "disk",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/certificates/unknown-gaussian-correlation-disk.json",
+      "kind": "data"
+    },
+    {
+      "id": "curve",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/unknown-gaussian-curve/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "directional",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/o09-directional/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "review-data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/independent-review/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "archive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/manifest.json",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/source-package.zip",
+      "kind": "data"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "response-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/point-response.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "pdm-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/o02-mapping.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "tex-results",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "se-readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/se-control/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "pr-readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/pr-control/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "review-readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/independent-review/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "n07-readme",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/n07-frontier/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261212-pado-composite-belt/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261212-pado-composite-belt/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science-record",
+      "path": "outputs/plans/20261212-pado-composite-belt/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-1212-composite-belt/final/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261212-pado-composite-belt/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-audit",
+      "path": "outputs/plans/20261212-pado-composite-belt/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-1212-composite-belt/final/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261212-pado-composite-belt/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-audit",
+      "path": "outputs/plans/20261212-pado-composite-belt/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "reader_question": "原观测和验收数量来自哪里？",
+      "presentation": "对照唯一原题和实际逐例表",
+      "owner": "Codex",
+      "depends_on": [],
+      "inputs": [
+        "question",
+        "matrix",
+        "acceptance"
+      ],
+      "outputs": [],
+      "acceptance": [
+        "injection-total",
+        "acceptance-structure"
+      ],
+      "metric_ids": [
+        "injections"
+      ],
+      "evidence_ids": [
+        "question",
+        "matrix"
+      ]
+    },
+    {
+      "id": "science",
+      "reader_question": "有什么估计以及哪里不能定量？",
+      "presentation": "覆盖、严格重复、反号及纯控制证据",
+      "owner": "Codex",
+      "depends_on": [
+        "input"
+      ],
+      "inputs": [
+        "question",
+        "matrix",
+        "summary",
+        "alias",
+        "n07",
+        "opponent",
+        "se",
+        "pr",
+        "au",
+        "disk",
+        "curve",
+        "directional",
+        "reconciliation",
+        "p20-rectangles",
+        "fixed-design",
+        "spin",
+        "pdm",
+        "review-data"
+      ],
+      "outputs": [
+        "report",
+        "paper",
+        "tex-results"
+      ],
+      "acceptance": [
+        "average-comparison",
+        "small-positive",
+        "attainable-o09",
+        "o09-alias",
+        "n07-frontier",
+        "n07-exclusion",
+        "se-pure-check",
+        "pr-precision",
+        "au-fraction-transfer",
+        "arbitrary-copula-disk",
+        "all-rho-curve",
+        "directional-exclusion",
+        "all40-strict",
+        "power-p20",
+        "fixed-design-replay",
+        "spin-power",
+        "pdm-coverage-replay",
+        "adaptive-undercoverage",
+        "science-audit"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "summary",
+        "matrix",
+        "alias",
+        "n07",
+        "opponent",
+        "se",
+        "pr",
+        "au",
+        "disk",
+        "curve",
+        "directional",
+        "reconciliation",
+        "p20-rectangles",
+        "fixed-design",
+        "spin",
+        "pdm",
+        "review-data"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "两份中文文稿可直接核验吗？",
+      "presentation": "逐页和复算归档",
+      "owner": "Codex",
+      "depends_on": [
+        "science"
+      ],
+      "inputs": [
+        "report",
+        "paper",
+        "tex-results",
+        "figure",
+        "archive",
+        "package"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-audit",
+        "paper-audit"
+      ],
+      "acceptance": [
+        "report-figure",
+        "report-pdf",
+        "report-compilation",
+        "report-visual",
+        "paper-figure",
+        "paper-pdf",
+        "paper-compilation",
+        "paper-visual"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "figure",
+        "archive",
+        "package"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "input",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "冻结输入",
+      "heading": "冻结输入",
+      "node_ids": [
+        "input"
+      ]
+    },
+    {
+      "id": "science",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "科学核验",
+      "heading": "科学核验",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "中文交付",
+      "heading": "中文交付",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "injections",
+      "definition": "两原角组两档误差的冻结注入记录",
+      "numerator": "全部符合原目标输入的注入",
+      "denominator": "每误差档十项",
+      "grain": "每原几何、每幅比、每误差档",
+      "time_window": "2026-12-12",
+      "missing_rule": "原实测与纯控制或缺项另记",
+      "unit": "个",
+      "decimals": 0,
+      "source": {
+        "artifact": "matrix",
+        "pointer": "/injection_cases"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "injection-total",
+      "type": "metric",
+      "artifact": "acceptance",
+      "metric_id": "injections",
+      "selector": {
+        "prefix": "冻结验收共有 ",
+        "suffix": " 个注入"
+      }
+    },
+    {
+      "id": "acceptance-structure",
+      "type": "render",
+      "artifact": "acceptance"
+    },
+    {
+      "id": "average-comparison",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "36.66999",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "summary",
+          "locator": "/common_by_tier/OP10",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "固定零相关、十个原注入的等权平均；基线使用下界",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "small-positive",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "76.67545",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "matrix",
+          "locator": "/rows/N06_P10/continuous_composite_belt_fixed_rho0_20261212",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "严格重复下界，保原窗与全部拟合中心",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "attainable-o09",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "84.80014",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "summary",
+          "locator": "/o09_attainable_expected_angular_size/O09_P10",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "固定 O09 参考表的期望角长可达上界",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "o09-alias",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "原 125° 两档 O09 的反号原像",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "同均值并共用原观测误差模型",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "n07-frontier",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "68.2700076",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "n07",
+          "locator": "/strict_repeat_lower/N07",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原已声明相关闭段的严格重复下界",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "n07-exclusion",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "-0.311863548",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "opponent",
+          "locator": "/closed_slabs/0",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原 0.6827 目标及相同的精度窗",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-pure-check",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "0.392026",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "两控制线角比商的正分母区间",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "依赖曝光和掩码能否转用",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pr-precision",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "66.80635",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "/witnesses/balanced_precision/repeat_precision_bound",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原均值及等权反例；真实逐环曝光仍待核对",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-fraction-transfer",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "8.35",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "/clean_wing_471/transfer_bounds",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "条件转用，需原同门净峰与曝光",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "arbitrary-copula-disk",
+      "type": "claim",
+      "artifact": "tex-results",
+      "needle": "43.2025",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "disk",
+          "locator": "/minimum_disk_probability_over_all_normal_marginal_copulas",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "是圆盘覆盖下界. 反演集合覆盖可以更高",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "all-rho-curve",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "0.13902",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "curve",
+          "locator": "/rows/N06_P20/curve_calibrated/outer_delta",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原点两侧宽度和严格重复依据不同",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "directional-exclusion",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "1.96636",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "directional",
+          "locator": "/tier_results/P10/combined_certified_closed_exclusion",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "预定角比尾方向，允许任意高斯边缘联合依赖",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "all40-strict",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "余下 36 档",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "reconciliation",
+          "locator": "/rows",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原联合高斯零相关工作律下，固定分档读表四档达到严格门",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "power-p20",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "70.3702",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "p20-rectangles",
+          "locator": "/cases/three_decimals/strict_repeat_lower",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "原零相关高斯，在两项读数各四舍五入到 0.001 的明确量化律下",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "fixed-design-replay",
+      "type": "claim",
+      "artifact": "same-input-readme",
+      "needle": "一个按响应设计分档的预定流程",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "fixed-design",
+          "locator": "四项原点和 O02、O09 复算",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "由原几何和误差选表，每档只有一条固定规则",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "spin-power",
+      "type": "claim",
+      "artifact": "paper",
+      "needle": "3358 档",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "spin",
+          "locator": "/spin_geometry_blocks",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "非负单光子响应权，原误差下 有限的跨自旋验证",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pdm-coverage-replay",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "各 320 次抽样",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pdm",
+          "locator": "/rows 中的 O02_P10 与 O02_P20",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "角密度质量和抽样覆盖分列，模拟不是全域覆盖证书",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "adaptive-undercoverage",
+      "type": "claim",
+      "artifact": "report",
+      "needle": "56.41062",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "review-data",
+          "locator": "/O09_P20_coverage/shorter_each_reading_upper",
+          "lineage": "用冻结输入的闭域计算或独立原件定位"
+        }
+      ],
+      "limitations": "同一读数按长度切表；定表按固定参考设计",
+      "alternative": "区别条件覆盖、文件化原观测及严格定量验收",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-figure",
+      "type": "references",
+      "artifact": "report",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "belt-precision.pdf"
+        },
+        {
+          "artifact": "response-figure",
+          "label": "point-response.pdf"
+        },
+        {
+          "artifact": "pdm-figure",
+          "label": "o02-mapping.pdf"
+        }
+      ]
+    },
+    {
+      "id": "report-pdf",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 7
+    },
+    {
+      "id": "report-compilation",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "targets": [
+        "report",
+        "report-pdf",
+        "tex-results",
+        "figure",
+        "response-figure",
+        "pdm-figure",
+        "report-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "report-visual",
+      "type": "audit",
+      "artifact": "report-audit",
+      "scope": "visual",
+      "targets": [
+        "report",
+        "report-pdf",
+        "tex-results",
+        "figure",
+        "response-figure",
+        "pdm-figure"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-figure",
+      "type": "references",
+      "artifact": "paper",
+      "figures": [
+        {
+          "artifact": "figure",
+          "label": "belt-precision.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper-pdf",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    },
+    {
+      "id": "paper-compilation",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "tex-results",
+        "figure",
+        "paper-log"
+      ],
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-visual",
+      "type": "audit",
+      "artifact": "paper-audit",
+      "scope": "visual",
+      "targets": [
+        "paper",
+        "paper-pdf",
+        "tex-results",
+        "figure"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science-record",
+      "scope": "scientific",
+      "targets": [
+        "tex-results",
+        "summary",
+        "matrix",
+        "report",
+        "alias",
+        "n07",
+        "opponent",
+        "se",
+        "paper",
+        "pr",
+        "au",
+        "disk",
+        "curve",
+        "directional",
+        "reconciliation",
+        "p20-rectangles",
+        "same-input-readme",
+        "fixed-design",
+        "spin",
+        "pdm",
+        "review-data",
+        "question"
+      ],
+      "claim_ids": [
+        "average-comparison",
+        "small-positive",
+        "attainable-o09",
+        "o09-alias",
+        "n07-frontier",
+        "n07-exclusion",
+        "se-pure-check",
+        "pr-precision",
+        "au-fraction-transfer",
+        "arbitrary-copula-disk",
+        "all-rho-curve",
+        "directional-exclusion",
+        "all40-strict",
+        "power-p20",
+        "fixed-design-replay",
+        "spin-power",
+        "pdm-coverage-replay",
+        "adaptive-undercoverage"
+      ]
+    }
+  ],
+  "view_artifact": "sop"
+}

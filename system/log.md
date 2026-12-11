@@ -7936,3 +7936,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-12 — 原 N07 相关边界、O09 多取向长度与 Au 双线
 
 [[pado-frontier-au-control-20261212-source]] 记录四段原 N07 共用表与连续右侧排除、O09 两档多取向平均长度及 Au 双线净峰转用的条件分离。原 40/14/11 逐例字段保持，报告、独立稿与原件核验。原等律反号点继续否证全套严格定量。
+
+## [2026-12-12] research | P–ADO 单点全取向置信反演及定量边界
+
+完成 [[pado-composite-belt-20261212-source]] 的两份中文 LaTeX 文稿、逐例台账、无优化器回放与归档。保留两原几何、两误差档和全高斯取向。原零相关 40 档中 4 档可达，36 档对任一逐态覆盖规则不可达。固定分档入口已回放，跨自旋精度界及 PDM 同输入复算入稿。O09 同律反例继续排除普适窄估计，三核原选门与曝光证据边界继续记录。稳定指针为 `main` / `research: deliver full-alignment PADO inversion and precision bounds`。
