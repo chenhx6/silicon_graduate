@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-frozen-repeat-followup-20261211-source]] — Se 原数学曲线管正证书和 N06 的可执行闭格外包。
 - [[pado-repeat-audit-20261211-source]] — 原 54 行重复精度、三组注入的条件正证书与 Se 有序环标定。
 - [[pado-se-exact-contrast-20261211-source]] — Se 精确中心的非互易性 1.80 排除及原误差矩形边界。
 - [[pado-gaussian-sweep-20261211-source]] — 原 54 行统一反演、0.46182 标量盒、O06 全段排除和 Se 两端环响应。

@@ -13,7 +13,7 @@ canonical_source: "December 11 original-input P–ADO repeat audit and response 
 year: 2026
 citation_key: PADORepeatAudit20261211
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/frozen-rule-audit-20261211/manifest.json"
-raw_sha256: "935b6a5feac88ceb4e93468de9195739dd0b5efa8a43782e9441908e48223e16"
+raw_sha256: "d2e99fcf44d2bd3a051b9f03f2b5c269faba43593a4f686c9962b266d0f026ad"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-gaussian-sweep-20261211-source, pado-se-exact-contrast-20261211-source, pado-global-geometry-20261209-source, pado-joint-validation-20261211-source]
