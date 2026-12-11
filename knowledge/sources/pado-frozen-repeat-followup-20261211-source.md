@@ -13,7 +13,7 @@ canonical_source: "December 11 frozen repeat audit computational addendum"
 year: 2026
 citation_key: PADORepeatFollowup20261211
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/repeat-audit-followup-20261211/manifest.json"
-raw_sha256: "a0379ee1e7ad21e4ca9a823dd42dcc981b0c2b626948f6fdfac9dbb1b9184ecd"
+raw_sha256: "e5657ec0b2e6f853e500b9aa1000822f22f447b3a97f627c8e713e68dd2eef11"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-repeat-audit-20261211-source, pado-joint-validation-20261211-source, pado-gaussian-sweep-20261211-source]
@@ -41,7 +41,7 @@ Se 783.5 原两项误差不变，在固定名义单光子响应和已知零相�
 | PRF-1 | Se 783.5 的全域曲线管在名义已知零相关时，严格重复概率下界 73.75893%，原账本算法上界约 83.0049%。原中心为 $-1.586446$，原点外包约 $[-1.752674,-1.442254]$。4648 个闭格同时通过真值纳入、全中心纳入及宽度检查，按向外有理端点执行数值规则。 | model-result | direct-computation | `se783-tube.json` 的 `bound`、`counts`、`convex_response_image` |
 | PRF-2 | N06 P10 的闭格数值保护窗可外包数学扫掠和全部拟合中心。10,565 个格的每个端点对所有拟合中心的宽度均小于 0.10，故可执行报告继承 70.39177% 的中心并入正式下界。 | model-result | direct-computation | `n06-numerical-guard.json`、`n06_envelope.py` |
 | PRF-3 | 已知零相关冻结数学规则的 54 行结果已补足两条正例及其余 52 行的原算法专项排除。原全套仍由 O09 反号同点方法无关地排除。 | model-result | direct-computation | `acceptance-matrix.json` 的 `frozen_rule_followup_20261211` |
-| PRF-4 | N01 P10 的共用表在 $[-0.993,-0.9735]$ 保持覆盖，在 $[-0.993,-0.9738]$ 严格重复至少 68.30123%。原三张子带表任一直接转用均有欠覆盖反例。 | model-result | direct-computation | `n01-combined/certificate.json` 的 `common_rule`、`baseline_mergers` |
+| PRF-4 | N01 P10 的共用表在 $[-0.993,-0.9735]$ 保持覆盖，在 $[-0.993,-0.9738]$ 严格重复至少 68.30123%。原三张子带表任一直接转用均有欠覆盖反例。共用表在 $-0.9735$ 的严格重复上界为 68.24849%。 | model-result | direct-computation | `n01-combined/certificate.json` 的 `common_rule`、`baseline_mergers`，`n01-combined/endpoint.json` |
 
 ## Competing Interpretations and Limitations
 
