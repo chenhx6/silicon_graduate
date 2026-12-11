@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-near-zero-two-sign-20261211-source]] — 近零相关及原已知零相关下 N05/N06 的共用一维报告。
 - [[pado-multi-window-selector-20261211-source]] — 原 P10 的同一多窗报告规则和 Pr、Se 同母态/原门控制续证。
 - [[pado-n07-edge-20261211-source]] — N07 P10 的中负相关条件可达与规则无关排除接续。
 - [[pado-o09-copula-transport-20261211-source]] — O09 任意正态边缘依赖下的失败掩码概率极值。
