@@ -30,6 +30,16 @@
       "kind": "data"
     },
     {
+      "id": "strict-correlated-full-bin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/equal-upper/rho-dual-threshold-24.json",
+      "kind": "data"
+    },
+    {
+      "id": "strict-correlated-quad",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/equal-upper/rho-dual-24-quadrature.json",
+      "kind": "data"
+    },
+    {
       "id": "strict-printed",
       "path": "raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/equal-retention/eq-rule-rho-proof.json",
       "kind": "data"
@@ -228,6 +238,8 @@
         "halfspin-ledger",
         "experimental-ledger",
         "strict-full-bin",
+        "strict-correlated-full-bin",
+        "strict-correlated-quad",
         "strict-printed",
         "strict-full-bin-power",
         "lineage",
@@ -247,6 +259,7 @@
       "presentation": "Se 的连续响应和原舍入，O09 的同律，N09 原容差和三核分选",
       "acceptance": [
         "se-full-bin",
+        "se-full-bin-rho",
         "se-deterministic",
         "se-gate-physics",
         "se-cross-model",
@@ -265,6 +278,8 @@
         "halfspin-ledger",
         "experimental-ledger",
         "strict-full-bin",
+        "strict-correlated-full-bin",
+        "strict-correlated-quad",
         "strict-printed",
         "strict-full-bin-power",
         "lineage",
@@ -349,7 +364,29 @@
         }
       ],
       "limitations": "等保留和中心转换系数，独立高斯，原印刷真均值域",
-      "alternative": "闭格的共同通过仍待证明",
+      "alternative": "独立高斯的闭格共同通过仍待证明",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-full-bin-rho",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.228702",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "strict-correlated-full-bin",
+          "locator": "固定相关 1/24 的两真态、各竞争态、Hermite 及尾界",
+          "lineage": "原数据、角响应及方法的有向复算"
+        },
+        {
+          "artifact": "strict-correlated-quad",
+          "locator": "独立螺旋度复算及定积分区间",
+          "lineage": "原数据、角响应及方法的有向复算"
+        }
+      ],
+      "limitations": "等保留及中心转换系数，保持原两项高斯边缘，真均值遍历原印刷格",
+      "alternative": "不改精确原点小相关带正证，独立高斯的全格能力仍未决",
       "audit_id": "science-check"
     },
     {
@@ -529,6 +566,8 @@
         "halfspin-ledger",
         "experimental-ledger",
         "strict-full-bin",
+        "strict-correlated-full-bin",
+        "strict-correlated-quad",
         "strict-printed",
         "strict-full-bin-power",
         "lineage",
@@ -549,6 +588,7 @@
       ],
       "claim_ids": [
         "se-full-bin",
+        "se-full-bin-rho",
         "se-deterministic",
         "se-gate-physics",
         "se-cross-model",

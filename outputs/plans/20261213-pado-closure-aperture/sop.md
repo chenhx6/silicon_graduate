@@ -18,12 +18,12 @@ Contract: pado-closure-aperture-20261213 / 1.0.0
 | --- | --- |
 | reader_question | 在原点、原角组和原误差下，哪些幅比和精度可以核证？ |
 | metric_ids |  |
-| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, strict-full-bin, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
+| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
 | presentation | Se 的连续响应和原舍入，O09 的同律，N09 原容差和三核分选 |
-| acceptance | se-full-bin, se-deterministic, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, original-suite, science-check |
+| acceptance | se-full-bin, se-full-bin-rho, se-deterministic, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, original-suite, science-check |
 | depends_on |  |
 | owner | Codex |
-| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, strict-full-bin, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
+| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
 | outputs | report-source, paper-source, science |
 
 ### Node delivery
@@ -48,7 +48,7 @@ Contract: pado-closure-aperture-20261213 / 1.0.0
 
 ```json
 {
-  "alternative": "闭格的共同通过仍待证明",
+  "alternative": "独立高斯的闭格共同通过仍待证明",
   "artifact": "report-source",
   "audit_id": "science-check",
   "id": "se-full-bin",
@@ -65,6 +65,33 @@ Contract: pado-closure-aperture-20261213 / 1.0.0
       "artifact": "strict-full-bin-power",
       "lineage": "原数据、角响应及方法的有向复算",
       "locator": "原印刷格第一条单态上界"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check se-full-bin-rho
+
+```json
+{
+  "alternative": "不改精确原点小相关带正证，独立高斯的全格能力仍未决",
+  "artifact": "report-source",
+  "audit_id": "science-check",
+  "id": "se-full-bin-rho",
+  "kind": "model-result",
+  "limitations": "等保留及中心转换系数，保持原两项高斯边缘，真均值遍历原印刷格",
+  "needle": "68.228702",
+  "sources": [
+    {
+      "artifact": "strict-correlated-full-bin",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "固定相关 1/24 的两真态、各竞争态、Hermite 及尾界"
+    },
+    {
+      "artifact": "strict-correlated-quad",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "独立螺旋度复算及定积分区间"
     }
   ],
   "type": "claim"
@@ -284,6 +311,7 @@ Contract: pado-closure-aperture-20261213 / 1.0.0
   "artifact": "science",
   "claim_ids": [
     "se-full-bin",
+    "se-full-bin-rho",
     "se-deterministic",
     "se-gate-physics",
     "se-cross-model",
@@ -301,6 +329,8 @@ Contract: pado-closure-aperture-20261213 / 1.0.0
     "halfspin-ledger",
     "experimental-ledger",
     "strict-full-bin",
+    "strict-correlated-full-bin",
+    "strict-correlated-quad",
     "strict-printed",
     "strict-full-bin-power",
     "lineage",
