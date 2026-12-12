@@ -330,6 +330,12 @@
       "contract": "outputs/plans/20261213-pado-se-gate-delivery/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-gate-delivery/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-mixed-response-20261213",
+      "contract": "outputs/plans/20261213-pado-mixed-response/contract.json",
+      "receipt": "outputs/plans/20261213-pado-mixed-response/qa.local.json",
+      "active": true
     }
   ]
 }

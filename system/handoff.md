@@ -3,6 +3,12 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-13 — P–ADO 复合门与原两位小数精度
+
+同一轮另做固定产额检验。三个门均共享同一等权曝光、入角组前相对产额固定 \((0.100,0.897,0.003)\) 时，仅让两个物理取向变化，仍有连续精确同点 \([-1.636,-1.538]\)。354 个闭压缩盒已重放。这个较窄模型的原 20% 严格重复仍未判。 [固定产额附记](../raw/writing/pado/20261201-research/response-profile-study/pado-mixed-response-20261213/se-fixed-yield/README.md)
+
+[[pado-mixed-response-20261213-source]] 已交付 Se 三门连续精确同点、两位小数全高斯相关覆盖规则和同套等权反例，Au 七门的原 0.10 同律精度界，以及 O09 的四态最优取舍。[[pado-se-gate-window-audit-20261213-source]] 补齐同次 Kr 1044.2 的两角臂数字谱和 1177.1 相邻能区的核谱学证据。原 40 档 4/36、补充半整数 13/27、三核原值 25 条已对账。实际 Se 原门、逐对净峰及联合误差仍缺。下轮可检验两臂能量去重、允许不同臂曝光的模型与完整净计数响应。 [中文复合门报告和作者稿](../raw/writing/pado/20261201-research/response-profile-study/pado-mixed-response-20261213/README.md)。原生目标保持进行。稳定指针 `main` / `research: certify mixed-gate PADO inversion and limits`。
+
 ## 2026-12-13 — Se 两套同点门的有序角类诊断
 
 [[pado-se-gate-delivery-20261213-source]] 的新版五页报告和七页作者稿已收录、构建并核验。原 O09 可在共同加性误差和可转用的清洁 Poisson 模型中完整同律。全套严格目标仍 active。已完成可操作条件反演、全原点族分选诊断和两响应集合。更改实测定量状态所需的原证据为 Se 783.5 选门、逐对带旁带净峰和原误差协方差，以及 Pr、Au 的同次门记录。稳定指针 `main` / `docs: publish the revised PADO gate response report`。
