@@ -300,6 +300,12 @@
       "contract": "outputs/plans/20261212-pado-npr-clean-gate-revision/contract.json",
       "receipt": "outputs/plans/20261212-pado-npr-clean-gate-revision/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-four-control-family-next-20261212",
+      "contract": "outputs/plans/20261212-pado-four-control-family-next/contract.json",
+      "receipt": "outputs/plans/20261212-pado-four-control-family-next/qa.local.json",
+      "active": true
     }
   ]
 }

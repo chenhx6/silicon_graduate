@@ -1,0 +1,666 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-four-control-family-next-20261212",
+  "version": "1.0.0",
+  "title": "从单点 P–ADO 提取有号幅比的四控制续研",
+  "artifacts": [
+    {
+      "id": "scope",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md"
+    },
+    {
+      "id": "original40",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json"
+    },
+    {
+      "id": "se-fixed",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/se783/certificate.json"
+    },
+    {
+      "id": "se-exact",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/exact60.json.gz"
+    },
+    {
+      "id": "se-noise",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/one-sigma60.json.gz"
+    },
+    {
+      "id": "se-control",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/control-contrast.json"
+    },
+    {
+      "id": "se40-anchor",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/anchor40.json"
+    },
+    {
+      "id": "se40-noise",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/one-sigma40.json.gz"
+    },
+    {
+      "id": "se40-origin",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/uniform40/origin.json"
+    },
+    {
+      "id": "se40-common",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/uniform40/certificate.json.gz"
+    },
+    {
+      "id": "se40-rounded",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/uniform40/rounded-certificate.json.gz"
+    },
+    {
+      "id": "se40-rho",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/uniform40/rounded-correlation-band.json"
+    },
+    {
+      "id": "se-audit",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/review/independent-audit.txt"
+    },
+    {
+      "id": "se-two",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/rival-certificate.json"
+    },
+    {
+      "id": "se-joint",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se783/joint-certificate.json"
+    },
+    {
+      "id": "pr",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/pr747/result.json"
+    },
+    {
+      "id": "pr-window",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/pr747/source-windows.json"
+    },
+    {
+      "id": "se-small",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se671/certificate.json"
+    },
+    {
+      "id": "half",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/halfspin/certificate.json"
+    },
+    {
+      "id": "half-more",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/halfspin-frontier/certificate.json"
+    },
+    {
+      "id": "half-p20",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/halfspin-p20/certificate.json"
+    },
+    {
+      "id": "ledger",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/response-status.json"
+    },
+    {
+      "id": "overview",
+      "kind": "document",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/README.md"
+    },
+    {
+      "id": "report-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/report.tex"
+    },
+    {
+      "id": "report-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/report.pdf"
+    },
+    {
+      "id": "research-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/se-exposure.pdf"
+    },
+    {
+      "id": "paper-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/journal-npr-revision/paper.tex"
+    },
+    {
+      "id": "paper-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/journal-npr-revision/paper.pdf"
+    },
+    {
+      "id": "article-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/journal-npr-revision/belt-precision.pdf"
+    },
+    {
+      "id": "acceptance",
+      "kind": "document",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/acceptance.md"
+    },
+    {
+      "id": "sop",
+      "kind": "generated",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/sop.md"
+    },
+    {
+      "id": "science",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/science.local.json"
+    },
+    {
+      "id": "report-log",
+      "kind": "build-log",
+      "path": "tmp/pado-se-full-four-window-next/report-build/report.log"
+    },
+    {
+      "id": "report-build",
+      "kind": "record",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/report-build.local.json"
+    },
+    {
+      "id": "report-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/report-visual.local.json"
+    },
+    {
+      "id": "paper-log",
+      "kind": "build-log",
+      "path": "tmp/pado-se-full-four-window-next/npr-build/paper.log"
+    },
+    {
+      "id": "paper-build",
+      "kind": "record",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/paper-build.local.json"
+    },
+    {
+      "id": "paper-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-four-control-family-next/paper-visual.local.json"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "哪些单点精度可以在原输入下核定？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "original40",
+        "se-fixed",
+        "se-exact",
+        "se-noise",
+        "se-control",
+        "se40-anchor",
+        "se40-noise",
+        "se40-origin",
+        "se40-common",
+        "se40-rounded",
+        "se40-rho",
+        "se-audit",
+        "se-two",
+        "se-joint",
+        "pr",
+        "pr-window",
+        "se-small",
+        "half",
+        "half-more",
+        "half-p20",
+        "ledger",
+        "overview"
+      ],
+      "presentation": "连续响应族与逐线条件定量",
+      "acceptance": [
+        "original",
+        "precise-fixed",
+        "se-60-projection",
+        "se-40-strict",
+        "se-40-round",
+        "se-power",
+        "pr-747",
+        "se-671",
+        "half-n08",
+        "half-more-success",
+        "half-p20-success",
+        "science-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "se-fixed",
+        "se-exact",
+        "se-noise",
+        "se-control",
+        "se40-anchor",
+        "se40-noise",
+        "se40-origin",
+        "se40-common",
+        "se40-rounded",
+        "se40-rho",
+        "se-audit",
+        "se-two",
+        "se-joint",
+        "pr",
+        "pr-window",
+        "se-small",
+        "half",
+        "half-more",
+        "half-p20",
+        "ledger",
+        "overview"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "可复算的原测量证据如何进入两份 LaTeX 成果？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "research-figure",
+        "article-figure"
+      ],
+      "presentation": "中文报告与期刊作者稿",
+      "acceptance": [
+        "report-pdf-check",
+        "report-visual-check",
+        "report-build-check",
+        "paper-pdf-check",
+        "paper-visual-check",
+        "paper-build-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "paper-source",
+        "research-figure",
+        "article-figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-visual",
+        "paper-visual"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence-section",
+      "parent": null,
+      "title": "证据与逐例复算",
+      "heading": "证据与逐例复算",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery-section",
+      "parent": null,
+      "title": "PDF 与 LaTeX",
+      "heading": "PDF 与 LaTeX",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "original",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 档可达，36 档排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "原 40 行及分类",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "原两几何、两误差档和共同零相关工作律",
+      "alternative": "其他联合误差律及自旋独立检验",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "precise-fixed",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "79.49955",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-fixed",
+          "locator": "strict_original_generator_repeat_lower",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "固定清洁门候选、共同独立高斯",
+      "alternative": "真实分选的同门曝光待核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-60-projection",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.30870",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-exact",
+          "locator": "reported_delta_outer",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "se-noise",
+          "locator": "reported_delta_outer 与径向覆盖",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "候选清洁门、四控制真均值在边缘窗内，权比至多 60，原目标独立高斯",
+      "alternative": "边缘窗未传播为控制读数的联合置信度",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-40-strict",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "74.78433",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se40-origin",
+          "locator": "原点中心与保宽",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "se40-common",
+          "locator": "全域覆盖及严格重复",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "se-audit",
+          "locator": "独立有理数闭格复验",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "真控制均值固定窗、清洁门、归一候选、权比至多40及共同独立高斯读数",
+      "alternative": "固定表围绕已发表点构造，实际曝光待核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-40-round",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "70.25331",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se40-rounded",
+          "locator": "完整舍入格的中心与重复",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "se40-rho",
+          "locator": "逐态高斯相关带",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "0.01读数舍入、原两标准差及公开校准候选",
+      "alternative": "实际逐线协方差无原件",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-power",
+      "type": "claim",
+      "artifact": "paper-source",
+      "needle": "67.61206",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-two",
+          "locator": "cases 的目标两量上界",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "se-joint",
+          "locator": "cases 的十量联合上界",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "共享候选模型和已声明共同协方差，竞争态之间曝权可异",
+      "alternative": "固定已校准权的正例仍成立",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr-747",
+      "type": "claim",
+      "artifact": "paper-source",
+      "needle": "44.1291",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "strict_repeat_upper_all_common_gaussian_correlations",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        },
+        {
+          "artifact": "pr-window",
+          "locator": "同批提供近门窗口的能级链",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "固定候选 450.2 上游混合门、保留原边缘误差",
+      "alternative": "实际角比门、逐环权和净峰待核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-671",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.59961",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-small",
+          "locator": "positive 与两个精确根",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "固定清洁门和两根共同极端反相关模型",
+      "alternative": "原零相关情况下的严格上界远低于门槛",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "half-n08",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "76.12384",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "half",
+          "locator": "new_positive/repeat_proof",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "补充自旋序列和两原几何中的 26 度，P10 零相关",
+      "alternative": "不改变原 40 行归类",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "half-more-success",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "75.87037",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "half-more",
+          "locator": "new_positives/N02_P10；new_positives/O06_P10",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "半整数补充 N02 及 O06 的同条件证书",
+      "alternative": "不能外推原整数和未判档",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "half-p20-success",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "69.92974",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "half-p20",
+          "locator": "N02_P20 以及 O07_P20 的有向证明",
+          "lineage": "冻结输入、前向响应与可重放的连续证书"
+        }
+      ],
+      "limitations": "补充半整数两角组P20零相关",
+      "alternative": "原整数定量主表和真实实验分别核查",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "original40",
+        "se-fixed",
+        "se-exact",
+        "se-noise",
+        "se-control",
+        "se40-anchor",
+        "se40-noise",
+        "se40-origin",
+        "se40-common",
+        "se40-rounded",
+        "se40-rho",
+        "se-audit",
+        "se-two",
+        "se-joint",
+        "pr",
+        "pr-window",
+        "se-small",
+        "half",
+        "half-more",
+        "half-p20",
+        "ledger",
+        "report-source",
+        "paper-source",
+        "overview"
+      ],
+      "claim_ids": [
+        "original",
+        "precise-fixed",
+        "se-60-projection",
+        "se-40-strict",
+        "se-40-round",
+        "se-power",
+        "pr-747",
+        "se-671",
+        "half-n08",
+        "half-more-success",
+        "half-p20-success"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "research-figure"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "research-figure",
+        "report-log"
+      ],
+      "binding_artifact": "report-build",
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "article-figure"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "article-figure",
+        "paper-log"
+      ],
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on"
+    }
+  ],
+  "view_artifact": "sop"
+}

@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — 单点 P–ADO 四控制未知曝光族和原读数舍入
+
+[[pado-four-control-family-next-20261212-source]] 将原 Se 783.5 的全局拟合中心在四控制真窗和臂内曝光比≤40 的清洁候选族上夹在 $[-2.078,-2.068]$。原误差盘外包 $[-2.45,-1.71]$。连续共用表原严格重复至少 74.78433%，两位小数仍至少 70.31815%，未知逐态相关绝对值≤0.036 时两位小数表仍至少 70.25331%。曝光比≤39.50 时声明的四共同校准窗不可行。曝光比至多 80/100 的候选族有原两量严格重复上界 67.43044%/55.26822%，给全部控制的联合误差仍见反例。Pr 747.3 上游混合门的原半宽 0.10 在全共同相关下至多 44.1291%。补充半整数累计 10 通过、27 排除、3 未判。原 40 档 4/36 和 O09 同律不变，实际三核响应与联合误差未核。 [报告、期刊作者稿与复算](../raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/README.md)。稳定指针为 `main` / `research: certify single-point PADO with uncertain exposure`。
+
 ## 2026-12-12 — Se 1035.2 对旧固定响应的筛选
 
 [[pado-se-1035-control-falsification-20261212-source]] 使用纯 E2 1035.2 同一清洁末端门假设，全取向内排除旧 12.63、27.74、63.61 三套固定反例权。该控制提供真实分选可检验的区分条件，四控制对其余曝光的定量能力仍待核。 稳定指针为 `main` / `research: test three Se responses against the 1035-keV control`。
