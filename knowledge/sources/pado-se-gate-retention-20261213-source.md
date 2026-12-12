@@ -13,7 +13,7 @@ canonical_source: "Biswas 2026 main and supplement, Rajbanshi 2025 and Rahaman 2
 year: 2026
 citation_key: PADOSeGateRetention20261213
 raw_file: "raw/papers/gpt/query/20261213-pado-se-gate-retention/manifest.json"
-raw_sha256: "4e86d7049c7855848e33d290cfe2e91894d104938ac804b0cea2f700df541ea1"
+raw_sha256: "7e343ec1b4cd7b9259b0ea0efc683ac69f8fcc0fda8086c44575041b4a9156e8"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [biswas-2026-o6-like-80se-polarization-mixing, pado-se-original-sort-audit-20261212-source, pado-se-ordered-gate-trace-20261211-source]
@@ -37,7 +37,7 @@ tags: [pado, se80, count-provenance, coincidence-response]
 
 ## Competing Interpretations and Limitations
 
-共同标量权能吸收显式门归一、能窗保留及效率修正，方向等权本身不限制该标量。去重或不同母样本引入另外的响应。原型三门产额盒若要用于原测量，须从原分选核其三窗标量保留比、两类观测共同角权和联合误差。同谱系 Kr 图检验比较的是读图与表项的转用。SCOAP³ 终版、刊补和公开预稿预览均未给该线逐对净峰。 [本地原件和获取边界](../../raw/papers/gpt/query/20261213-pado-se-gate-retention/manifest.json)
+共同标量权能吸收显式门归一、能窗保留及效率修正，方向等权本身不限制该标量。去重或不同母样本引入另外的响应。原型三门产额盒若要用于原测量，须从原分选核其三窗标量保留比、两类观测共同角权和联合误差。同谱系 Kr 图检验比较的是读图与表项的转用。SCOAP³ 终版和刊补未给该线逐对净峰，出版社预稿 PDF 的访问未取得正文。 [本地原件和获取边界](../../raw/papers/gpt/query/20261213-pado-se-gate-retention/manifest.json)
 
 ## Bibliographic Record
 
