@@ -336,6 +336,12 @@
       "contract": "outputs/plans/20261213-pado-mixed-response/contract.json",
       "receipt": "outputs/plans/20261213-pado-mixed-response/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-fixed-sort-precision-20261213",
+      "contract": "outputs/plans/20261213-pado-fixed-sort-precision/contract.json",
+      "receipt": "outputs/plans/20261213-pado-fixed-sort-precision/qa.local.json",
+      "active": true
     }
   ]
 }

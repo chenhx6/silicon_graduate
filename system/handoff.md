@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-13 — 固定产额原精度通过、去重和 Pr 同响应界
+
+[[pado-fixed-sort-precision-20261213-source]] 核 Se 固定三门产额的原两位小数严格重复 69.62039%、覆盖 68.35097%，元组和全取向均沿冻结。连续 $|\rho|\le1/128$ 也通过。Se 去重的有限孔径两响应存在原窗外同点，Pr 747.3 和 813.2 给同响应双对手原精度上界，并核定两条原绘图曲线不能共分母。已交付新版中文图文报告、作者稿、原 40/补 40/三核 25 台账。原全套严格仍未过，原生目标保持进行。下一步优先用实际原门逐对净峰和记录区分配对、共事件去重、全相关；可扩大连续可覆盖的相关带与物理正证响应族。 [当前包](../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/README.md)。稳定指针 `main` / `research: certify strict PADO precision for a fixed sort`。
+
 ## 2026-12-13 — P–ADO 复合门与原两位小数精度
 
 同一轮另做固定产额检验。三个门均共享同一等权曝光、入角组前相对产额固定 \((0.100,0.897,0.003)\) 时，仅让两个物理取向变化，仍有连续精确同点 \([-1.636,-1.538]\)。354 个闭压缩盒已重放。这个较窄模型的原 20% 严格重复仍未判。 [固定产额附记](../raw/writing/pado/20261201-research/response-profile-study/pado-mixed-response-20261213/se-fixed-yield/README.md)
