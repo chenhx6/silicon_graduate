@@ -16,6 +16,8 @@ raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-fixed-
 raw_sha256: "ac5dda21f7864b1a00ab0949b8ff981bf77115e690938e23bbccd255ffe6e57a"
 raw_storage_status: archived-local
 archive_required: true
+stability_file: "raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-local-stability/manifest.json"
+stability_sha256: "e1f96096c73e20d084d2188b62ed05f719c944747d062972910a2697a5bda9da"
 evidence_sources: [pado-mixed-response-20261213-source, pado-se-gate-window-audit-20261213-source, lv-2022-evidence-against-wobbling-135pr, pado-pr-known-response-precision-20261210-source]
 tags: [pado, mixing-ratio, se80, pr135, confidence-coverage, detector-response]
 ---
@@ -42,6 +44,7 @@ Se 的固定产额是 \((0.100,0.897,0.003)\)，两项工作标准误均为 0.03
 | PFS-2 | 任意共同联合高斯相关的方向反演在原两位小数给 \([-1.762,-1.417]\) 的外包，原覆盖至少 68.2962%。原舍入格的 1483 个闭子格各有精确生成态。统计区间结果与原窄报重复通过是不同证明。 | conditional-model-result | directional separation and full quantization-cell roots | [独立几何复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-exact/README.md) |
 | PFS-3 | 两套固定去重候选分别有 \(-1.18,-0.92\) 及 \(-2.20,-1.35\) 精确回代原目标点。每对取共同加性误差时原 20% 严格重复至多 31.73%。第一个候选的两态主导多极相反。 | conditional-model-result | coherent three-direction response and interval contraction | [分选计量单位复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-event-union/PROOF.md) |
 | PFS-4 | Pr 747.3 和 813.2 的固定候选同响应双对手分别给上界 33.97203%、39.09596%，适用于任意共同高斯相关。原图 Fig. 2(b,d) 的两条理论线均与固定取向的共享强度分母模型不相容，不能据图认定真实环权。 | conditional-model-result and source-analysis | two-rival likelihood inequality and independent vector-source determinant | [Pr 原件、拟合和相同误差界](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/pr/README.md) |
+| PFS-5 | 固定 Se 产额、原误差及真幅比仍在 \([-1.63884,-1.53039]\) 时，两位小数确定性表允许真均值在原点的 0.00060 欧氏邻域变化，严格重复至少 68.82252%。这是远小于完整印刷舍入格的真均值稳定性下界。 | conditional-model-result | directed truth-band mass and Gaussian total variation | [局部真均值复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-local-stability/README.md) |
 
 ## Competing Interpretations and Limitations
 
