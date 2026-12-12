@@ -13,7 +13,7 @@ canonical_source: "Se 783 shared exposure alias and control-window necessity, 20
 year: 2026
 citation_key: PADOSeWindowNecessity20261212
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/manifest.json"
-raw_sha256: "92d7ec9dfb719e3199e89470dcdb97bbd7f731cb52e017eecd3c4fb41e636488"
+raw_sha256: "38dd55652061e904e02f32d3bd7c5ec5222eac5d7183989560079014e8ae0599"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-joint-exposure-frontier-20261212-source, pado-four-control-family-next-20261212-source, biswas-2026-o6-like-80se-polarization-mixing]
@@ -47,4 +47,4 @@ Biswas 等，Phys. Lett. B 881, 140929 (2026)，刊补 PDF 16 表 I 给原 783.5
 
 ## Extracted Pages
 
-[独立真窗作用，证书和复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/README.md)
+[独立真窗作用，证书和复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/README.md) · [补充半整数 40 档逐行台账](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.csv)
