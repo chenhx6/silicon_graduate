@@ -13,7 +13,7 @@ canonical_source: "O09 frozen-readout finite-aperture degree certificate, 2026-1
 year: 2026
 citation_key: PADOFixedCenterO0920261212
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/o09-fixed-center-aperture-20261212/manifest.json"
-raw_sha256: "773946efd282539857cac3b663862123bb4f64bc4feb14840a30a1992002364e"
+raw_sha256: "18db803164b886302bff7bc1ff2989c74f47a9394d3bbdb24ed39ae456a16b23"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-composite-belt-20261212-source, pado-response-evidence-next-20261212-source]
