@@ -324,6 +324,12 @@
       "contract": "outputs/plans/20261212-pado-common-calibration/contract.json",
       "receipt": "outputs/plans/20261212-pado-common-calibration/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-gate-delivery-20261213",
+      "contract": "outputs/plans/20261213-pado-se-gate-delivery/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-gate-delivery/qa.local.json",
+      "active": true
     }
   ]
 }

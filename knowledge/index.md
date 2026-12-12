@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-gate-delivery-20261213-source]] — 中文报告与期刊作者稿，纳入先发门和并集反演。
 - [[pado-se-upstream-ordered-marks-20261213-source]] — Se 两套同点候选的近角有序标记和污染界。
 - [[pado-se-upstream-gate-tests-20261212-source]] — Se 两上游纯门、精确中心及两候选单点固定置信集合。
 - [[pado-common-calibration-aliases-20261212-source]] — Se 固定真窗及小相关精度、随机纯控同点、Au 七门和 O09 计数律。

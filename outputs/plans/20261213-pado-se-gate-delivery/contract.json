@@ -1,0 +1,635 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-se-gate-delivery-20261213",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 中文报告、期刊稿与 Se 响应候选",
+  "artifacts": [
+    {
+      "id": "scope",
+      "kind": "document",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md"
+    },
+    {
+      "id": "original40",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json"
+    },
+    {
+      "id": "O09",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/o09-directional/results.json"
+    },
+    {
+      "id": "half40",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json"
+    },
+    {
+      "id": "experiment",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json"
+    },
+    {
+      "id": "se58",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se58/certificate-58-rounded.json.gz"
+    },
+    {
+      "id": "se59",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/certificate-59-balanced.json.gz"
+    },
+    {
+      "id": "se60",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/se60/certificate-60.json.gz"
+    },
+    {
+      "id": "origin60",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/se60/origin-60-tighter.json.gz"
+    },
+    {
+      "id": "same-means",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/certificate.json"
+    },
+    {
+      "id": "same-exposure",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/fixed-exposure.json"
+    },
+    {
+      "id": "au",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/au376/certificate.json"
+    },
+    {
+      "id": "overview",
+      "kind": "document",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/README.md"
+    },
+    {
+      "id": "acceptance",
+      "kind": "document",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/acceptance.md"
+    },
+    {
+      "id": "report-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/report.tex"
+    },
+    {
+      "id": "paper-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/journal-npr-revision/paper.tex"
+    },
+    {
+      "id": "paper-aux",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/journal-npr-revision/results.tex"
+    },
+    {
+      "id": "paper-package",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/journal-npr-revision/paper-source.zip"
+    },
+    {
+      "id": "report-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/report.pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/journal-npr-revision/paper.pdf"
+    },
+    {
+      "id": "report-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/summary.pdf"
+    },
+    {
+      "id": "paper-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-gate-candidate-delivery-20261213/journal-npr-revision/belt-precision.pdf"
+    },
+    {
+      "id": "report-log",
+      "kind": "build-log",
+      "path": "tmp/pado-se-gate-delivery/build/report.log"
+    },
+    {
+      "id": "paper-log",
+      "kind": "build-log",
+      "path": "tmp/pado-se-gate-delivery/paper-build/paper.log"
+    },
+    {
+      "id": "report-build",
+      "kind": "record",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/report-build.local.json"
+    },
+    {
+      "id": "paper-build",
+      "kind": "record",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/paper-build.local.json"
+    },
+    {
+      "id": "report-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/report-visual.local.json"
+    },
+    {
+      "id": "paper-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/paper-visual.local.json"
+    },
+    {
+      "id": "science",
+      "kind": "audit",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/science.local.json"
+    },
+    {
+      "id": "sop",
+      "kind": "generated",
+      "path": "outputs/plans/20261213-pado-se-gate-delivery/sop.md"
+    },
+    {
+      "id": "cap60-correlation",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/se60-correlation/correlation-band.json.gz"
+    },
+    {
+      "id": "random-calibration",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/finite-calibration/certificate.json"
+    },
+    {
+      "id": "count-law",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/count-law/results.json"
+    },
+    {
+      "id": "provenance",
+      "kind": "data",
+      "path": "raw/papers/gpt/query/20261212-pado-se-original-sort-audit/manifest.json"
+    },
+    {
+      "id": "gate1045",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/gate1045/certificate.json"
+    },
+    {
+      "id": "gate1177",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/gate1177/certificate.json"
+    },
+    {
+      "id": "response-union",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/combined.json"
+    },
+    {
+      "id": "gate-mark-family",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/mark-family/certificate.json.gz"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "给定原始观测和误差，哪些幅比精度可以核证？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "original40",
+        "O09",
+        "half40",
+        "experiment",
+        "se58",
+        "se59",
+        "se60",
+        "origin60",
+        "same-means",
+        "same-exposure",
+        "au",
+        "overview",
+        "cap60-correlation",
+        "random-calibration",
+        "count-law",
+        "provenance",
+        "gate1045",
+        "gate1177",
+        "response-union",
+        "gate-mark-family"
+      ],
+      "presentation": "原 O09 同律、Se 固定真窗及相同观测、Au 七门及原误差",
+      "acceptance": [
+        "cap60",
+        "shared-ten",
+        "shared-response",
+        "O09-fold",
+        "au-seven",
+        "suite",
+        "science-check",
+        "upstream-gates",
+        "gate-combination"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "O09",
+        "half40",
+        "experiment",
+        "se58",
+        "se59",
+        "se60",
+        "origin60",
+        "same-means",
+        "same-exposure",
+        "au",
+        "overview",
+        "cap60-correlation",
+        "random-calibration",
+        "count-law",
+        "provenance",
+        "gate1045",
+        "gate1177",
+        "response-union",
+        "gate-mark-family"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "图文报告和独立作者稿能否检查和重放？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "report-figure",
+        "paper-figure",
+        "paper-aux"
+      ],
+      "presentation": "中文 PDF、可编译源码和实际页图",
+      "acceptance": [
+        "report-pdf-check",
+        "report-visual-check",
+        "report-build-check",
+        "paper-pdf-check",
+        "paper-visual-check",
+        "paper-build-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "paper-source",
+        "report-figure",
+        "paper-figure",
+        "paper-aux"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-visual",
+        "paper-visual",
+        "paper-package"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence-section",
+      "parent": null,
+      "title": "证据与逐行复算",
+      "heading": "证据与逐行复算",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery-section",
+      "parent": null,
+      "title": "PDF 与 LaTeX",
+      "heading": "PDF 与 LaTeX",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "cap60",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.27005924",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se60",
+          "locator": "coverage_lower / strict_repeat_lower",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "origin60",
+          "locator": "outer_delta_t",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "se59",
+          "locator": "coverage_lower",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "se58",
+          "locator": "rounded_observation",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "cap60-correlation",
+          "locator": "rho_band / coverage_lower / strict_repeat_lower",
+          "lineage": "同一连续表的相关正态有向复算"
+        }
+      ],
+      "limitations": "四纯控真窗、清洁候选曝光族及原独立连续高斯工作律",
+      "alternative": "有原误差的随机纯控制另核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "shared-ten",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "9.01094",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "same-means",
+          "locator": "cases[1] / common_predicted_pooled_ordered_P_R",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "random-calibration",
+          "locator": "outer.global_delta_outer_open",
+          "lineage": "独立的有向 Bernstein 闭区间排除"
+        },
+        {
+          "artifact": "provenance",
+          "locator": "原刊门及公开原件访问清单",
+          "lineage": "出版社、SCOAP³、DAE 以及装置原件"
+        }
+      ],
+      "limitations": "时变曝光候选，物理均值相同，共同加性误差时等分布",
+      "alternative": "四固定真窗排除此见证",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "shared-response",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "40.03908",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "same-exposure",
+          "locator": "cases[1] / necessary_relative_halfwidth_lower",
+          "lineage": "原题固定输入及原归档计算"
+        }
+      ],
+      "limitations": "同一固定曝光及纯控取向，目标两项采用共同误差律",
+      "alternative": "实际分选未核定",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "O09-fold",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "96.15",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "O09",
+          "locator": "negative_root_at_analytic_generator_mean / roots_at_frozen_y",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "count-law",
+          "locator": "O09_rival_over_truth_yield_if_matching_effective_exposures",
+          "lineage": "冻结辐射核和独立计数推导"
+        }
+      ],
+      "limitations": "固定几何、全取向和原两档边缘误差；概率结论依共同加性律或声明的清洁泊松构造",
+      "alternative": "已知独立绝对产额是不同输入",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-seven",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "57.4876",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "display_stress_and_equal_transfer / original_strict_precision_upper",
+          "lineage": "原题固定输入及原归档计算"
+        }
+      ],
+      "limitations": "七门候选清洁路径、固定权族、原误差和同一高斯相关",
+      "alternative": "图窗尺度、馈入及实际各门净峰未核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "suite",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "其余 36 档",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "all frozen 40 cases",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "half40",
+          "locator": "40 supplementary cases",
+          "lineage": "原题固定输入及原归档计算"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 line identities",
+          "lineage": "原题固定输入及原归档计算"
+        }
+      ],
+      "limitations": "原整数和补充半整数网格与三核原记录分别审核",
+      "alternative": "逐例响应和联合误差条件保留",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "original40",
+        "O09",
+        "half40",
+        "experiment",
+        "se58",
+        "se59",
+        "se60",
+        "origin60",
+        "same-means",
+        "same-exposure",
+        "au",
+        "overview",
+        "report-source",
+        "paper-source",
+        "cap60-correlation",
+        "random-calibration",
+        "count-law",
+        "provenance",
+        "gate1045",
+        "gate1177",
+        "response-union",
+        "gate-mark-family"
+      ],
+      "claim_ids": [
+        "cap60",
+        "shared-ten",
+        "shared-response",
+        "O09-fold",
+        "au-seven",
+        "suite",
+        "upstream-gates",
+        "gate-combination"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 5
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure"
+      ],
+      "pages": 5
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "report-log"
+      ],
+      "binding_artifact": "report-build",
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-aux",
+        "paper-package"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-aux",
+        "paper-package",
+        "paper-log"
+      ],
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on"
+    },
+    {
+      "id": "upstream-gates",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "69.59429",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gate1045",
+          "locator": "strict_certificates.continuous",
+          "lineage": "原件和定向模型复核"
+        },
+        {
+          "artifact": "gate1177",
+          "locator": "r_lower_for_all_projective_amplitudes",
+          "lineage": "原件和定向模型复核"
+        }
+      ],
+      "limitations": "候选槽位、各臂归一及已知门，使用不固定的母态取向",
+      "alternative": "实际伴随窗及尺度仍待原分选核对",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "gate-combination",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.27218689",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "response-union",
+          "locator": "uniform_coverage_lower",
+          "lineage": "原件和定向模型复核"
+        },
+        {
+          "artifact": "gate-mark-family",
+          "locator": "downstream_mark_probability_strict_lower",
+          "lineage": "原件和定向模型复核"
+        }
+      ],
+      "limitations": "确定的上游等臂与下游固定真窗候选，逐态高斯相关绝对值至多 1/64",
+      "alternative": "其余门与旧读数未核",
+      "audit_id": "science-check"
+    }
+  ],
+  "view_artifact": "sop"
+}

@@ -5,6 +5,8 @@ updated: 2026-12-08
 
 ## 2026-12-13 — Se 两套同点门的有序角类诊断
 
+[[pado-se-gate-delivery-20261213-source]] 的新版五页报告和七页作者稿已收录、构建并核验。原 O09 可在共同加性误差和可转用的清洁 Poisson 模型中完整同律。全套严格目标仍 active。已完成可操作条件反演、全原点族分选诊断和两响应集合。更改实测定量状态所需的原证据为 Se 783.5 选门、逐对带旁带净峰和原误差协方差，以及 Pr、Au 的同次门记录。稳定指针 `main` / `docs: publish the revised PADO gate response report`。
+
 [[pado-se-upstream-ordered-marks-20261213-source]] 的续证将固定下游见证扩至全 60 倍固定真窗原点族。六类角对的合并标记在固定上游原点态严格低于 0.133946，在下游全原点族严格高于 0.40。六个同类独立净事例可按阈值 2 作候选响应诊断。统计与原始分选边界见 [全族重放](../raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/mark-family/README.md)。稳定指针 `main` / `research: separate the Se downstream origin family by ordered marks`。
 
 [[pado-se-upstream-ordered-marks-20261213-source]] 给 1045.2 和 665.8 两个固定同点候选的有序角类分离、单事例二态正确率和污染灵敏度。原门、分选净峰和逐对响应仍需原采集核定。原生目标继续，优先核实际门和适用的共同曝光约束。稳定指针 `main` / `research: verify ordered marks for Se gate alternatives`。

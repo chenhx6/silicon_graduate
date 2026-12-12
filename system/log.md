@@ -8039,3 +8039,4 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 同点的 1045.2 及 665.8 两种固定见证对近臂伙伴标记在清洁模型中分别预期约 13.3946%、77.8713%。二态判别在便于诊断的有限污染模型下也有严密正确率下界。实际逐对标记和干净谱峰尚未取得，原目标两量的反演条件不改。 [[pado-se-upstream-ordered-marks-20261213-source]]
 - 以 226 个闭盒重放下游 60 倍固定真窗的全部原点生成态，合并标记概率严格大于 40%。给原点的固定上游与下游全族的二项响应检验及污染灵敏度。实际净谱、邻近真均值和其他门另核。 [[pado-se-upstream-ordered-marks-20261213-source]]
+- 新版图文报告和作者稿收录先发门的正证与排除、原两量的两响应并集及以原有序分选核定门的实验口径。原生目标保留进行中，原全套严格精度状态以唯一原题和逐档记录为据。 [[pado-se-gate-delivery-20261213-source]]
