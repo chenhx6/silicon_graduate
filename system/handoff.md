@@ -5,6 +5,8 @@ updated: 2026-12-08
 
 ## 2026-12-13 — Se 两套同点门的有序角类诊断
 
+[[pado-se-upstream-ordered-marks-20261213-source]] 的续证将固定下游见证扩至全 60 倍固定真窗原点族。六类角对的合并标记在固定上游原点态严格低于 0.133946，在下游全原点族严格高于 0.40。六个同类独立净事例可按阈值 2 作候选响应诊断。统计与原始分选边界见 [全族重放](../raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/mark-family/README.md)。稳定指针 `main` / `research: separate the Se downstream origin family by ordered marks`。
+
 [[pado-se-upstream-ordered-marks-20261213-source]] 给 1045.2 和 665.8 两个固定同点候选的有序角类分离、单事例二态正确率和污染灵敏度。原门、分选净峰和逐对响应仍需原采集核定。原生目标继续，优先核实际门和适用的共同曝光约束。稳定指针 `main` / `research: verify ordered marks for Se gate alternatives`。
 
 ## 2026-12-12 — Se 783.5 两个上游门与共用单点置信集合

@@ -8038,3 +8038,4 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — Se 固定候选的有序分选诊断
 
 - 同点的 1045.2 及 665.8 两种固定见证对近臂伙伴标记在清洁模型中分别预期约 13.3946%、77.8713%。二态判别在便于诊断的有限污染模型下也有严密正确率下界。实际逐对标记和干净谱峰尚未取得，原目标两量的反演条件不改。 [[pado-se-upstream-ordered-marks-20261213-source]]
+- 以 226 个闭盒重放下游 60 倍固定真窗的全部原点生成态，合并标记概率严格大于 40%。给原点的固定上游与下游全族的二项响应检验及污染灵敏度。实际净谱、邻近真均值和其他门另核。 [[pado-se-upstream-ordered-marks-20261213-source]]
