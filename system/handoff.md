@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — Se 同均值生成族的统一精度与 INGA 校准
+
+[[pado-se-fiber-precision-20261212-source]] 续核 Se 783.5 原 $P,R$，覆盖仍遍历全幅比、全离散高斯取向。$0.75^\circ$ 任意角权及 $\lvert\rho\rvert\le1/32$ 的同时严格下界为 68.61269%。$3^\circ$ 局部圆锥、远角镜像 TV≤0.10、同一相关带的同时下界为 69.02748%，原点置信外包 $[-1.76514,-1.43568]$。另有 3.5° 极角部分镜像正证及 5° 等权逐态正证。无镜像限制的 6° 四对手上界 68.47143%，在 6.19025° 为 68.26983% 并排除统一达标。Saha/Sarkar 两装置原件归档，当前实测有效权和伙伴门仍未核定。原 $5\to4$ 仍 4/36，原生目标继续。稳定指针为 `main` / `research: certify Se same-mean precision with mirror calibration`。
+
 ## 2026-12-12 — Se 角权精度与 Pr/Au 原门续核
 
 [[pado-se-aperture-precision-20261212-source]] 延续原 Se 783.5 双读数及误差。独立角权的扩展响应族保固定 Mahalanobis 临界值。名义生成态在各组半宽 1.75°、零相关下严格重复至少 68.43333%，各组 1°、$\lvert\rho\rvert\le1/16$ 时至少 68.62271%。各组 6.25° 容许同原均值的另一生成态，统一覆盖下严格重复至多 68.24126%。Pr 813.2 新查 ¹³⁶Nd 812.1→330.0→975.0→798.7 高侧候选，Au 462 原两套曝光见证补峰矩门槛与方位跨度。真实伙伴门、污染净峰和逐对曝光仍缺。原 5→4 的 4/36 及未全套验收保持。稳定指针为 `main` / `research: quantify Se aperture precision and verify gates`。
