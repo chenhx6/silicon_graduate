@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-low-spin-paired-rivals-20261212-source]] — 半整数原角和原误差的新窄报正证及两侧竞争态界。
 - [[pado-response-evidence-next-20261212-source]] — Se 四维 E2 分界、Pr 全相关功效、Au 有限支持和 Se 触发条件。
 - [[pado-se-common-gain-band-20261212-source]] — 共用归一在 0.90–1.10 时的 Se 负号条件证书。
 - [[pado-se-finite-calibration-20261212-source]] — 传播两条纯 E2 校准误差后的 Se 有号幅比外包。

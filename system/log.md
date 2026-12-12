@@ -7988,3 +7988,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | 三核实测响应与原精度继续核证
 
 完成 [[pado-response-evidence-next-20261212-source]] 的四维支撑面证书和同权可行态、全相关功效界、Au 门环总变差以及 Se 三光子触发份额。独立复核、逐字节重放和三页报告已验。冻结输入及全套未通过状态保持。
+
+## [2026-12-12] research | 半整数补充点的正反精度界
+
+[[pado-low-spin-paired-rivals-20261212-source]] 对 125° P10 的 +0.5 给固定格正证，对三档此前未判项给两侧竞争态的有向积分排除。原 5→4 精度和三核实际响应边界保持。
