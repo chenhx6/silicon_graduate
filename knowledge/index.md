@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-au462-both-signs-20261212-source]] — Au 同响应原误差双符号及全相关严格精度上界。
 - [[pado-o09-fixed-center-aperture-20261212-source]] — 冻结 O09 读数上各三组有限角权的异号精确双解。
 - [[pado-low-spin-paired-rivals-20261212-source]] — 半整数原角和原误差的新窄报正证及两侧竞争态界。
 - [[pado-response-evidence-next-20261212-source]] — Se 四维 E2 分界、Pr 全相关功效、Au 有限支持和 Se 触发条件。

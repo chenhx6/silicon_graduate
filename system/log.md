@@ -7996,3 +7996,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | O09 冻结原读数的双支接受度证书
 
 [[pado-o09-fixed-center-aperture-20261212-source]] 保留原两个实验量和两档工作误差。各 4° 与 6° 的三组独立非负角权下，精确同点保留异号及异主导的两支。原全套严格验收继续。
+
+## [2026-12-12] research | Au 462.01 的双符号原误差限制
+
+[[pado-au462-both-signs-20261212-source]] 固定一套可排纯 E2 充分条件族内的响应，以原两项误差证明异号相容和全共同高斯相关的严格重复上界。实际门、曝光及混入还需原分选。
