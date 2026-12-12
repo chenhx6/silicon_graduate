@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — Se 55/75 曝光前沿及补充半整数完结
+
+[[pado-joint-exposure-frontier-20261212-source]] 归档 Se 783.5 的 48、55 联合中心正证和 75–77 反例。55 证书用同一曝光闭合全域漏盖，原点 $[-2.429999,-1.765601]$，全域覆盖至少 69.00236%，严格重复至少 68.50197%。75 对手和逐中心宽度给至多 67.92469%。纯级联固定样本检验、探测器角类归并和覆盖回退已复算。半整数补充 13/27 逐档结案，原 40 档 4/36 和 O09 同律保留。下一轮从 56–74 的未判前沿、真实逐对响应和误差转用续接。 [补充报告与当前作者稿](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212/README.md)。稳定指针为 `main` / `research: close the PADO half-spin grid and extend the Se exposure frontier`。
+
 ## 2026-12-12 — 单点 P–ADO 四控制未知曝光族和原读数舍入
 
 [[pado-four-control-family-next-20261212-source]] 将原 Se 783.5 的全局拟合中心在四控制真窗和臂内曝光比≤40 的清洁候选族上夹在 $[-2.078,-2.068]$。原误差盘外包 $[-2.45,-1.71]$。连续共用表原严格重复至少 74.78433%，两位小数仍至少 70.31815%，未知逐态相关绝对值≤0.036 时两位小数表仍至少 70.25331%。曝光比≤39.50 时声明的四共同校准窗不可行。曝光比至多 80/100 的候选族有原两量严格重复上界 67.43044%/55.26822%，给全部控制的联合误差仍见反例。Pr 747.3 上游混合门的原半宽 0.10 在全共同相关下至多 44.1291%。补充半整数累计 10 通过、27 排除、3 未判。原 40 档 4/36 和 O09 同律不变，实际三核响应与联合误差未核。 [报告、期刊作者稿与复算](../raw/writing/pado/20261201-research/response-profile-study/four-control-family-next-20261212/README.md)。稳定指针为 `main` / `research: certify single-point PADO with uncertain exposure`。

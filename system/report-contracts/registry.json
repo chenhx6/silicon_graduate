@@ -306,6 +306,12 @@
       "contract": "outputs/plans/20261212-pado-four-control-family-next/contract.json",
       "receipt": "outputs/plans/20261212-pado-four-control-family-next/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-joint-exposure-frontier-20261212",
+      "contract": "outputs/plans/20261212-pado-joint-exposure-frontier/contract.json",
+      "receipt": "outputs/plans/20261212-pado-joint-exposure-frontier/qa.local.json",
+      "active": true
     }
   ]
 }
