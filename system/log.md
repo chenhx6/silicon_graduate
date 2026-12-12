@@ -8021,3 +8021,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-12 — Se 随机纯控与 58 倍固定真窗
 
 - 保持原两量和误差。固定真窗 58 倍的连续及原舍入严格重复过门；四控按其原误差抽样、不固定真窗时，40 倍内同点双对手将联合严格重复限制在 45.12241%。Au 全正互易响应仍有异号相容。25 例逐档核对，主 4/36 及半整数 13/27 维持。 [[pado-joint-noisy-controls-20261212-source]]
+
+## 2026-12-12 — Se 59 倍连续表及有序校准边界
+
+- 59 倍固定四真窗表已重放，全域覆盖至少 68.80006%，严格重复至少 68.82221%。有序控线只看一个角类，可以区分三套冻结候选，但有更宽响应族的反例。目标的原误差、整数 4/36 及半整数 13/27 不变。 [[pado-se-cap59-coverage-20261212-source]] [[pado-se-ordered-alias-information-20261212-source]]

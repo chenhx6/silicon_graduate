@@ -13,7 +13,7 @@ canonical_source: "Exact near-arm ordered control probabilities for three Se 783
 year: 2026
 citation_key: PADOOrderedControlAliases20261212
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/manifest.json"
-raw_sha256: "f861465945cc943a5ec651ba4d253d63dee814a5ce20a71f4ea741a39499d378"
+raw_sha256: "4af553c3f6a8b3ac2edf371397ae41cd829283cb04339fab710d1d76590e2230"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-joint-noisy-controls-20261212-source, pado-joint-exposure-frontier-20261212-source, biswas-2026-o6-like-80se-polarization-mixing]
@@ -40,6 +40,7 @@ Biswas 等，Phys. Lett. B 881, 140929 (2026)，刊补表 I 给目标两项和�
 | --- | --- | --- | --- | --- |
 | OAI-1 | $(90^\circ,157^\circ,\lvert\Delta\phi\rvert=90^\circ)$ 类的单事例概率约为 0.12364843、0.01237471、0.00964808。九次的单类出现事件，在三态加二值控线的联合有限模型，给参考态严格重复至少 69.51365%，两对手覆盖至少 89.39841% 和 91.64439%。 | conditional-model-result | exact-linear-exposure-replay-and-directed-binomial-power | [有序标志证书](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/README.md) |
 | OAI-2 | 固定两条同条件独立洁净控线事例时，保留两对手的覆盖，任一规则的参考态严格重复至多 64.72183%。界使用全部 21 类的所有有序结局，对随机规则也成立。 | conditional-model-result | directed-finite-outcome-dual | [两对手容量](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/certificate.json) |
+| OAI-3 | 扩大至未固定纯控真窗的 40 倍候选族，新的 $-1.65$ 对手在原目标精确同点，且原选择的单角类概率与参考态距不超过 $1.80\times10^{-9}$。九个二值标记下的严格重复在联合全域保覆盖约束下至多 31.73001%。 | conditional-model-result | exact-mean-alias-and-total-variation | [新增物理反例](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/same-mass.json) |
 
 ## Competing Interpretations and Limitations
 

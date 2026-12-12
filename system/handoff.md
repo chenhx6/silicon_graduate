@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — Se 59 倍连续原误差全域覆盖
+
+[[pado-se-cap59-coverage-20261212-source]] 归档 59 倍固定真窗的 9164 格连续表，覆盖至少 68.80006%，严格重复至少 68.82221%，原点 $[-2.420399,-1.779801]$。条件相关上限 0.0162 仍过原门。[[pado-se-ordered-alias-information-20261212-source]] 给三个精确同点候选的有序角类九次对照，并有扩族后近同二值分布的严格反例。原题保持，60 倍覆盖和真实 Se、Pr、Au 分选仍未核。 [最新复算](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/README.md)。稳定指针为 `main` / `research: certify the Se exposure-59 frontier`。
+
 ## 2026-12-12 — 随机控制误差与 Se 58、Au 对称配对
 
 [[pado-joint-noisy-controls-20261212-source]] 核证固定真窗 Se 783.5 曝光上限 58，连续及原两位小数严格重复下界为 69.10906%、68.78389%。有限误差四控抽样则允许曝光比低于 40 的精确同目标窗外对手，允许读取四控制的联合高斯严格上界 45.12241%。Au 462 全正对称保留率候选仍保异号，原严格上界 40.01767%。三核 25 行、LaTeX 报告和作者稿已复算，真实分选及误差相关待核。原 40 档 4/36，补充半整数 13/27，原生目标继续。 [档案](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/README.md)。稳定指针为 `main` / `research: distinguish calibrated PADO precision from noisy controls`。

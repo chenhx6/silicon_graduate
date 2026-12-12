@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-se-cap59-coverage-20261212-source]] 给 Se 783.5 原误差下 59 倍固定真窗连续全域正证。9164 格表覆盖至少 68.80006%，原点严格重复至少 68.82221%。允许各态相关绝对值至多 0.0162 仍至少 68.27127% 和 68.78263%。同批 [[pado-se-ordered-alias-information-20261212-source]] 将单角类九次三态正证和扩族后几乎同二值数据律的上界分别核证。实际逐对曝光、伴随能窗、控制真窗和相关均待原件。60 倍未从连续域闭合，原全套还受 O09 同律反例限制。 [59 倍证书](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/README.md)
+
 [[pado-se-ordered-alias-information-20261212-source]] 以同点的 $-2.071398,-1.65,-2.487$ 三态为对象，原两目标分布相同。预定取 90° 臂的九个独立洁净纯控事例，以其中是否出现伙伴为 157°、折叠相对方位为 90° 的单类标记，三态联合有限实验的参考态严格重复至少 69.51365%。若固定两次控制记录，保全部 21 类仍有 64.72183% 方法无关上界。仅核证该有限候选，未用于主两量验收。 [复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/README.md)
 
 [[pado-joint-noisy-controls-20261212-source]] 扩展原 Se 783.5 的固定四控制真窗覆盖到曝光上限 58，连续严格重复至少 69.10906%，原两位小数严格重复至少 68.78389%。用原误差抽样四纯控而不限制真窗时，$-2.071398,-1.65,-2.487$ 在小于 40 的响应里精确同目标均值，允许规则读取四控的十维独立高斯严格重复至多 45.12241%。Au 462 的全正对称配对候选仍保异号，任意共同高斯相关下原半宽 0.10 的重复至多 40.01767%。核对 14 条名义混合线、10 条纯控、1 条缺偏振。主 40 档 4/36 和补充半整数 13/27 不变。实际分选与联合误差尚未核定。 [报告和作者稿](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/README.md)
