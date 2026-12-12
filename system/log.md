@@ -7980,3 +7980,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | 带纯控制误差的 Se 同门投影
 
 [[pado-se-finite-calibration-20261212-source]] 合并两纯 E2 控制的同均值读数，以联合高斯二次域传播校准噪声。连续投影给有限负幅比的约 68.27% 外包。加做任意联合依赖的边缘误差投影，负号仍保留。真实分选与相关性继续保留证据边界。
+
+## [2026-12-12] research | Se 归一灵敏度的负号证书
+
+完成 [[pado-se-common-gain-band-20261212-source]]。共享臂间增益 0.90–1.10 时，原误差和任意边缘依赖下定号保持，置信外包 $[-25,-0.40]$。实际逐线增益仍待曝光核定。
