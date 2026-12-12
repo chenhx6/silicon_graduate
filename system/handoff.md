@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — 随机控制误差与 Se 58、Au 对称配对
+
+[[pado-joint-noisy-controls-20261212-source]] 核证固定真窗 Se 783.5 曝光上限 58，连续及原两位小数严格重复下界为 69.10906%、68.78389%。有限误差四控抽样则允许曝光比低于 40 的精确同目标窗外对手，允许读取四控制的联合高斯严格上界 45.12241%。Au 462 全正对称保留率候选仍保异号，原严格上界 40.01767%。三核 25 行、LaTeX 报告和作者稿已复算，真实分选及误差相关待核。原 40 档 4/36，补充半整数 13/27，原生目标继续。 [档案](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/README.md)。稳定指针为 `main` / `research: distinguish calibrated PADO precision from noisy controls`。
+
 ## 2026-12-12 — Se 55/75 曝光前沿及补充半整数完结
 
 [[pado-joint-exposure-frontier-20261212-source]] 归档 Se 783.5 的 48、55 联合中心正证和 75–77 反例。55 证书用同一曝光闭合全域漏盖，原点 $[-2.429999,-1.765601]$，全域覆盖至少 69.00236%，严格重复至少 68.50197%。75 对手和逐中心宽度给至多 67.92469%。纯级联固定样本检验、探测器角类归并和覆盖回退已复算。半整数补充 13/27 逐档结案，原 40 档 4/36 和 O09 同律保留。下一轮从 56–74 的未判前沿、真实逐对响应和误差转用续接。 [补充报告与当前作者稿](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212/README.md)。稳定指针为 `main` / `research: close the PADO half-spin grid and extend the Se exposure frontier`。

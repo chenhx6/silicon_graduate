@@ -1,0 +1,531 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-joint-exposure-noisy-controls-20261212",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 有限校准误差补充报告与作者稿",
+  "artifacts": [
+    {
+      "id": "scope",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md"
+    },
+    {
+      "id": "original40",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json"
+    },
+    {
+      "id": "half40",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json"
+    },
+    {
+      "id": "se56",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se57/certificate-56.json.gz"
+    },
+    {
+      "id": "se57",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se57/certificate-57.json.gz"
+    },
+    {
+      "id": "se58",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se58/certificate-58-tight.json.gz"
+    },
+    {
+      "id": "se58-rounded",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se58/certificate-58-rounded.json.gz"
+    },
+    {
+      "id": "se58-corr",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/se58/correlation-58-tight.json"
+    },
+    {
+      "id": "finite",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/finite-calibration/certificate.json"
+    },
+    {
+      "id": "dual",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/finite-calibration/dual-certificate.json"
+    },
+    {
+      "id": "validation",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/finite-calibration/validation-design.json"
+    },
+    {
+      "id": "dual-independent",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/finite-calibration/independent-dual.json"
+    },
+    {
+      "id": "au",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/au462/reciprocal-response.json"
+    },
+    {
+      "id": "au-folded",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/au462/result.json"
+    },
+    {
+      "id": "experiment",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json"
+    },
+    {
+      "id": "overview",
+      "kind": "document",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/README.md"
+    },
+    {
+      "id": "acceptance",
+      "kind": "document",
+      "path": "outputs/plans/20261212-pado-noisy-controls/acceptance.md"
+    },
+    {
+      "id": "report-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/report.tex"
+    },
+    {
+      "id": "paper-source",
+      "kind": "source-text",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/journal-npr-revision/paper.tex"
+    },
+    {
+      "id": "paper-style",
+      "kind": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/journal-npr-revision/paper-source.zip"
+    },
+    {
+      "id": "report-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/report.pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "kind": "pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/journal-npr-revision/paper.pdf"
+    },
+    {
+      "id": "research-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/summary.pdf"
+    },
+    {
+      "id": "paper-figure",
+      "kind": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/journal-npr-revision/belt-precision.pdf"
+    },
+    {
+      "id": "report-log",
+      "kind": "build-log",
+      "path": "tmp/pado-joint-exposure-noisy-controls-replay/build/report.log"
+    },
+    {
+      "id": "paper-log",
+      "kind": "build-log",
+      "path": "tmp/pado-joint-exposure-noisy-controls-replay/paper-build/paper.log"
+    },
+    {
+      "id": "report-build",
+      "kind": "record",
+      "path": "outputs/plans/20261212-pado-noisy-controls/report-build.local.json"
+    },
+    {
+      "id": "paper-build",
+      "kind": "record",
+      "path": "outputs/plans/20261212-pado-noisy-controls/paper-build.local.json"
+    },
+    {
+      "id": "report-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-noisy-controls/report-visual.local.json"
+    },
+    {
+      "id": "paper-visual",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-noisy-controls/paper-visual.local.json"
+    },
+    {
+      "id": "science",
+      "kind": "audit",
+      "path": "outputs/plans/20261212-pado-noisy-controls/science.local.json"
+    },
+    {
+      "id": "sop",
+      "kind": "generated",
+      "path": "outputs/plans/20261212-pado-noisy-controls/sop.md"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "两量原误差下的可达区和排除区是什么？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "original40",
+        "half40",
+        "se56",
+        "se57",
+        "se58",
+        "se58-rounded",
+        "se58-corr",
+        "finite",
+        "dual",
+        "validation",
+        "dual-independent",
+        "au",
+        "au-folded",
+        "experiment",
+        "overview"
+      ],
+      "presentation": "全域曝光响应、计数标定与半整数",
+      "acceptance": [
+        "fixed-windows",
+        "rounded",
+        "finite-calibration",
+        "window-qualification",
+        "reciprocal-au",
+        "suite",
+        "science-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "half40",
+        "se56",
+        "se57",
+        "se58",
+        "se58-rounded",
+        "se58-corr",
+        "finite",
+        "dual",
+        "validation",
+        "dual-independent",
+        "au",
+        "au-folded",
+        "experiment",
+        "overview"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "补充报告和中文作者稿能否重现？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "research-figure",
+        "paper-figure"
+      ],
+      "presentation": "PDF、LaTeX 和页图",
+      "acceptance": [
+        "report-pdf-check",
+        "report-visual-check",
+        "report-build-check",
+        "paper-pdf-check",
+        "paper-visual-check",
+        "paper-build-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "paper-source",
+        "research-figure",
+        "paper-figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-build",
+        "paper-build",
+        "report-visual",
+        "paper-visual",
+        "paper-style"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence-section",
+      "parent": null,
+      "title": "证据与逐行复算",
+      "heading": "证据与逐行复算",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery-section",
+      "parent": null,
+      "title": "PDF 与 LaTeX",
+      "heading": "PDF 与 LaTeX",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "fixed-windows",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "69.80000",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se56",
+          "locator": "coverage_lower",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "se57",
+          "locator": "coverage_lower",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "se58",
+          "locator": "continuous and full-domain certificate",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "se58-corr",
+          "locator": "density ratio bound",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "原两误差、固定四条真窗、共同候选曝光族",
+      "alternative": "随机校准须另计",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "rounded",
+      "type": "claim",
+      "artifact": "paper-source",
+      "needle": "68.78389",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se58-rounded",
+          "locator": "全舍入格、共同原点严格重复",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "原读数按两位小数舍入，保联合全局中心",
+      "alternative": "连续两数用不同表",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "finite-calibration",
+      "type": "claim",
+      "artifact": "paper-source",
+      "needle": "45.12241",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "finite",
+          "locator": "exact common target mean, original four pure response errors",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "dual",
+          "locator": "directed finite numerical proof",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "dual-independent",
+          "locator": "conditional one-dimensional double-precision cross-check",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "允许额外读取四条纯控制，独立十维共同误差",
+      "alternative": "固定已验证真窗是不同条件",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "window-qualification",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "31.56592",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "validation",
+          "locator": "reference_probability_upper_to_qualify_using_original_summary_errors",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "单次独立验证、固定判据和原控线标准误",
+      "alternative": "统计过程若不同须另证",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "reciprocal-au",
+      "type": "claim",
+      "artifact": "paper-source",
+      "needle": "40.01767",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au",
+          "locator": "strict_repeat_bound and opposite_sign_compatible_examples",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "au-folded",
+          "locator": "candidate_results and support",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "候选正曝光及配对保留率对称，原两误差",
+      "alternative": "逐线真实配对计数仍缺",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "suite",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 档可达、36 档排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "all frozen original 40 rows",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "half40",
+          "locator": "supplementary half-integer grid",
+          "lineage": "原题固定输入及相应方向证书"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 real line identity audit",
+          "lineage": "原题固定输入及相应方向证书"
+        }
+      ],
+      "limitations": "原 5→4 格、补充半整数和三核实际证据分别约束",
+      "alternative": "条件定量不可替代完整验收",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "original40",
+        "half40",
+        "se56",
+        "se57",
+        "se58",
+        "se58-rounded",
+        "se58-corr",
+        "finite",
+        "dual",
+        "validation",
+        "dual-independent",
+        "au",
+        "au-folded",
+        "experiment",
+        "report-source",
+        "paper-source",
+        "overview"
+      ],
+      "claim_ids": [
+        "fixed-windows",
+        "rounded",
+        "finite-calibration",
+        "window-qualification",
+        "reciprocal-au",
+        "suite"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "research-figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "research-figure",
+        "report-log"
+      ],
+      "binding_artifact": "report-build",
+      "required_text": "Output written on"
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-log"
+      ],
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on"
+    }
+  ],
+  "view_artifact": "sop"
+}

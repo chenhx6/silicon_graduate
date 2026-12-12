@@ -312,6 +312,12 @@
       "contract": "outputs/plans/20261212-pado-joint-exposure-frontier/contract.json",
       "receipt": "outputs/plans/20261212-pado-joint-exposure-frontier/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-joint-exposure-noisy-controls-20261212",
+      "contract": "outputs/plans/20261212-pado-noisy-controls/contract.json",
+      "receipt": "outputs/plans/20261212-pado-noisy-controls/qa.local.json",
+      "active": true
     }
   ]
 }
