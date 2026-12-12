@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-se-ordered-alias-information-20261212-source]] 以同点的 $-2.071398,-1.65,-2.487$ 三态为对象，原两目标分布相同。预定取 90° 臂的九个独立洁净纯控事例，以其中是否出现伙伴为 157°、折叠相对方位为 90° 的单类标记，三态联合有限实验的参考态严格重复至少 69.51365%。若固定两次控制记录，保全部 21 类仍有 64.72183% 方法无关上界。仅核证该有限候选，未用于主两量验收。 [复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/README.md)
+
 [[pado-joint-noisy-controls-20261212-source]] 扩展原 Se 783.5 的固定四控制真窗覆盖到曝光上限 58，连续严格重复至少 69.10906%，原两位小数严格重复至少 68.78389%。用原误差抽样四纯控而不限制真窗时，$-2.071398,-1.65,-2.487$ 在小于 40 的响应里精确同目标均值，允许规则读取四控的十维独立高斯严格重复至多 45.12241%。Au 462 的全正对称配对候选仍保异号，任意共同高斯相关下原半宽 0.10 的重复至多 40.01767%。核对 14 条名义混合线、10 条纯控、1 条缺偏振。主 40 档 4/36 和补充半整数 13/27 不变。实际分选与联合误差尚未核定。 [报告和作者稿](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/README.md)
 
 [[pado-se-cap60-cell-calibration-20261212-source]] 在上限 60 的 10047 格中，以 26 个窗外物理对手给共同成功质量的可达下界 68.86812% 与子格上界 68.93129%。80 态限制生成 9057、9032 格候选表，几何质量下界 68.43991%、68.30242%，旧未闭盒两表已核。全域覆盖仍缺相邻参数闭盒。两个精确原点的逐态规则无关上界分别为 81.70846%、90.54976%。 [60 倍续证](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-cap60-capacity/README.md)

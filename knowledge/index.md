@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-ordered-alias-information-20261212-source]] — Se 三个同点态的纯控制有序计数正反界。
 - [[pado-joint-noisy-controls-20261212-source]] — Se 固定真窗 58 倍、随机纯控功效反例、Au 互易配对。
 - [[pado-se-cap60-cell-calibration-20261212-source]] — 曝光上限 60 的有限对手容量、逐态界及局部覆盖。
 - [[pado-se-calibration-window-necessity-20261212-source]] — 仅限曝光仍有原点同律双幅比，纯线真窗另核。
