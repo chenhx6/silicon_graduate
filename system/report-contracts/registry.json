@@ -282,6 +282,12 @@
       "contract": "outputs/plans/20261212-pado-se-joint-control/contract.json",
       "receipt": "outputs/plans/20261212-pado-se-joint-control/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-response-evidence-next-20261212",
+      "contract": "outputs/plans/20261212-pado-response-evidence-next/contract.json",
+      "receipt": "outputs/plans/20261212-pado-response-evidence-next/qa.local.json",
+      "active": true
     }
   ]
 }

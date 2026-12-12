@@ -1,0 +1,427 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-response-evidence-next-20261212",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 续研：三核的条件响应与严格精度",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "original40",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "overview",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "response-status",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/response-status.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-old",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-joint-control-20261212/finite-calibration/pooled-control-proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-base",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/se-pooled/edge-tree.json.gz",
+      "kind": "data"
+    },
+    {
+      "id": "se-extra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/se-pooled/extra-tree.json.gz",
+      "kind": "data"
+    },
+    {
+      "id": "se-witness",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/se-pooled/edge-witness.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-dependence",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/se-pooled/dependence-witness.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-power",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/pr813/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-response",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/au462/response-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-display",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/au462/peak-display.json",
+      "kind": "data"
+    },
+    {
+      "id": "se419-cap",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/se419/cap-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/response-evidence.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/response-evidence-next-20261212/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "latex-log",
+      "path": "tmp/pado-response-evidence-next-20261212/latex/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261212-pado-response-evidence-next/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261212-pado-response-evidence-next/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "build-record",
+      "path": "outputs/plans/20261212-pado-response-evidence-next/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261212-pado-response-evidence-next/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261212-pado-response-evidence-next/visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "各原测量下可以核定哪些精度、分支和候选响应条件？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "original40",
+        "overview",
+        "response-status",
+        "se-old",
+        "se-base",
+        "se-extra",
+        "se-witness",
+        "se-dependence",
+        "pr-power",
+        "au-response",
+        "au-display",
+        "se419-cap"
+      ],
+      "presentation": "原误差、三个核素的条件结论、有限校准、严格功效和逐线缺件",
+      "acceptance": [
+        "original-bound",
+        "se-joint",
+        "se-near-boundary",
+        "se-dependence",
+        "pr-power",
+        "au-finite",
+        "se419-fraction",
+        "science-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "overview",
+        "response-status",
+        "se-old",
+        "se-base",
+        "se-extra",
+        "se-witness",
+        "se-dependence",
+        "pr-power",
+        "au-response",
+        "au-display",
+        "se419-cap"
+      ],
+      "outputs": [
+        "report-source",
+        "science"
+      ]
+    },
+    {
+      "id": "layout",
+      "reader_question": "报告能否在图文中清楚区分实测、外包和条件反例？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "figure"
+      ],
+      "presentation": "三页 XeLaTeX，条件结果表和 Se/Pr 矢量图",
+      "acceptance": [
+        "pdf-check",
+        "visual-check",
+        "build-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "latex-log",
+        "build-record",
+        "visual"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "scientific",
+      "parent": null,
+      "title": "原输入与科学核验",
+      "heading": "原输入与科学核验",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "构建与交付",
+      "heading": "构建与交付",
+      "artifact": "acceptance",
+      "node_ids": [
+        "layout"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "original-bound",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 档可达，36 档排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "原工作律逐行对账",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "冻结每档误差和原零相关工作律",
+      "alternative": "改动响应或误差不继承这一验收",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-joint",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "[-7.50,-1.001]",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-old",
+          "locator": "全域八段证书",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        },
+        {
+          "artifact": "se-base",
+          "locator": "[-1,-0.94]闭排除",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        },
+        {
+          "artifact": "se-extra",
+          "locator": "[-1.001,-1]闭排除",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "共同候选清洁门和三条线的独立高斯律",
+      "alternative": "误差任意相依时仍采用较宽证书",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-near-boundary",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4.69319892",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-witness",
+          "locator": "73 个有理正权和四维联合残差",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "同一套响应的可行见证",
+      "alternative": "候选权的反差很高，真实响应须核定",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-dependence",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4.71793365",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-dependence",
+          "locator": "joint_q_stated_rho_interval",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "原边缘误差，固定曝光，已知目标相关 0.041",
+      "alternative": "四维独立模型沿新排除树",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr-power",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "53.0472",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-power",
+          "locator": "closed_response_family.strict_repeat_upper_all_rho_target_only",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "清洁真门和所证连续有序权族",
+      "alternative": "近完全反相关正证使用另一响应核",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "au-finite",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "[-39,+0.07]",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-response",
+          "locator": "robust_tail_exclusion.closed_outer_delta_support",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        },
+        {
+          "artifact": "au-display",
+          "locator": "两项原展示峰心盒宽",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "原高斯边缘及有序权和残留充分条件",
+      "alternative": "真实曝光和 5% 残留未经分选确认",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se419-fraction",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "2.9369",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se419-cap",
+          "locator": "0.166 全域证书",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        },
+        {
+          "artifact": "response-status",
+          "locator": "B26_419p1 的原偏振份额阈值",
+          "lineage": "原刊或冻结观测、固定响应核及可重放证书"
+        }
+      ],
+      "limitations": "候选清洁末端门、刊表负小幅比支及原偏振高斯边缘",
+      "alternative": "未使用角比为该份额建立额外界",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report-source",
+        "scope",
+        "original40",
+        "overview",
+        "response-status",
+        "se-old",
+        "se-base",
+        "se-extra",
+        "se-witness",
+        "se-dependence",
+        "pr-power",
+        "au-response",
+        "au-display",
+        "se419-cap"
+      ],
+      "claim_ids": [
+        "original-bound",
+        "se-joint",
+        "se-near-boundary",
+        "se-dependence",
+        "pr-power",
+        "au-finite",
+        "se419-fraction"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "visual-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "build-check",
+      "type": "build-log",
+      "artifact": "latex-log",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure",
+        "latex-log"
+      ],
+      "binding_artifact": "build-record",
+      "required_text": "Output written on"
+    }
+  ],
+  "view_artifact": "sop"
+}

@@ -7984,3 +7984,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | Se 归一灵敏度的负号证书
 
 完成 [[pado-se-common-gain-band-20261212-source]]。共享臂间增益 0.90–1.10 时，原误差和任意边缘依赖下定号保持，置信外包 $[-25,-0.40]$。实际逐线增益仍待曝光核定。
+
+## [2026-12-12] research | 三核实测响应与原精度继续核证
+
+完成 [[pado-response-evidence-next-20261212-source]] 的四维支撑面证书和同权可行态、全相关功效界、Au 门环总变差以及 Se 三光子触发份额。独立复核、逐字节重放和三页报告已验。冻结输入及全套未通过状态保持。

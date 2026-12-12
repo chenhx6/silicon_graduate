@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-response-evidence-next-20261212-source]] — Se 四维 E2 分界、Pr 全相关功效、Au 有限支持和 Se 触发条件。
 - [[pado-se-common-gain-band-20261212-source]] — 共用归一在 0.90–1.10 时的 Se 负号条件证书。
 - [[pado-se-finite-calibration-20261212-source]] — 传播两条纯 E2 校准误差后的 Se 有号幅比外包。
 - [[pado-se-joint-control-20261212-source]] — Se 原误差下的同门反演、相干 E1 修订和 6° 逐态严格正证。
