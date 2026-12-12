@@ -342,6 +342,12 @@
       "contract": "outputs/plans/20261213-pado-fixed-sort-precision/contract.json",
       "receipt": "outputs/plans/20261213-pado-fixed-sort-precision/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-single-point-robustness-20261213",
+      "contract": "outputs/plans/20261213-pado-single-point-robustness/contract.json",
+      "receipt": "outputs/plans/20261213-pado-single-point-robustness/qa.local.json",
+      "active": true
     }
   ]
 }

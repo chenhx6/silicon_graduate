@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-13 — 原印刷格、三门保留率和两原角组的精度
+
+[[pado-single-point-robustness-20261213-source]] 交付新版中文 LaTeX 图文报告与《原子核物理评论》作者稿。Se 窄产额盒、相关绝对值至多 $1/128$、全印刷真均值格条件下，原点报约 $[-1.790320,-1.383826]$，一致覆盖至少 68.29000%、逐原态严格窄报至少 68.40017%。[[pado-se-gate-retention-20261213-source]] 核两项原计数单位、图文和先发保留必要条件。等保留和 16 倍先发保留候选的两个物理态精确生成原点，$\delta\simeq-1.9975165$ 和 $-1.58$，可对照决定原响应的分选资料，联合原误差保守报 $[-2.32,-1.35]$。原 N09 P10 在 $\pm1$ 内的严格上界为 58.68430%，容差 1.4375 的确定性规则达至少 68.9518%，原标准误不变。O09/O10 分臂计数及 Au 完整块结果分别重放。原主 4/36、补充 13/27、三核 25 条对账及唯一题设沿用。原生目标保持进行。实际三核窗、去重、逐对净峰及误差律仍待原分选核定。 [本轮证书、独立复核及交付](../raw/writing/pado/20261201-research/response-profile-study/pado-single-point-robustness-20261213/README.md)。稳定指针 `main` / `research: verify PADO precision across the printed mean bin`。
+
 ## 2026-12-13 — 固定产额原精度通过、去重和 Pr 同响应界
 
 固定候选原两位小数的小相关带另核通过。重新校准的确定性表在 $|\rho|\le1/128$ 时覆盖至少 68.27454%、逐原点态严格重复至少 69.00983%，表仍只读原两数且在原点报 $[-1.793402,-1.366698]$。另有随机化表。 [完整舍入小相关带](../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-rounded-rho/README.md)。伴随增量稳定指针 `main` / `research: verify rounded PADO precision with small Gaussian correlation`。

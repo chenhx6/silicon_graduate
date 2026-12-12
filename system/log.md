@@ -8051,3 +8051,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 原两量的固定产额候选完成确定性舍入、连续及连续小相关带严格证书，范围遍历两个取向及射影幅比。去重后用三方向相干交集验证原点同律反例。Pr 747.3、813.2 两侧竞争及理论原图的共享分母排除增补。已校中文图文和作者稿，原主 40 档仍 4/36，其他逐例沿原记录。实际实验排序归一与误差仍需核实。 [[pado-fixed-sort-precision-20261213-source]]
 - 在固定候选与原真幅比外包上，用高斯总变差认证小范围真均值扰动后仍有严格重复保证。保持原 0.03 误差与冻结报告表。 [[pado-fixed-sort-precision-20261213-source]]
 - 另核证固定 Se 候选原两位小数完整舍入表在小相关闭带内的精度。确定性方案逐态覆盖至少 68.27454%，逐原点态严格重复至少 69.00983%，原两数读出保持。 [[pado-fixed-sort-precision-20261213-source]]
+
+## 2026-12-13 — 单点 P–ADO 全印刷格和三门保留原像
+
+- 核证原 Se 窄产额盒及小相关全真均值印刷格的严格正证。逐门等保留和先发窗 16 倍保留两候选的同观测律由独立螺旋度复算。另保存 O09/O10 计数、N09 唯一根有限误差和 Au 原角效率复放。新版中文图文报告及期刊作者稿经排版验收。原全套未过，原生目标继续。稳定指针 `main` / `research: verify PADO precision across the printed mean bin`。
