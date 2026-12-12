@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-se-cap60-cell-calibration-20261212-source]] 在上限 60 的 10047 格中，以 26 个窗外物理对手给共同成功质量的可达下界 68.86812% 与子格上界 68.93129%。80 态限制生成 9057、9032 格候选表，几何质量下界 68.43991%、68.30242%，旧未闭盒两表已核。全域覆盖仍缺相邻参数闭盒。两个精确原点的逐态规则无关上界分别为 81.70846%、90.54976%。 [60 倍续证](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-cap60-capacity/README.md)
+
 [[pado-se-calibration-window-necessity-20261212-source]] 以同一固定配对权、臂内曝光比均低于 10、相同的纯线取向，证明移除未核定的四控制真窗后，Se 783.5 原点允许 $-2.1$ 与 $-5$ 精确同律。原窗不交，任一态严格重复至多 31.73%。该对照的共同纯控角比约 0.908772，与印刷真窗冲突。同一 40 倍相容候选也见证，自旋零纯线有序计数能核定候选曝光，却无法单独核定 1035.2 keV 的偏振真窗。 [反例复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/README.md)
 
 [[pado-joint-exposure-frontier-20261212-source]] 将 Se 783.5 的四控制同一曝光联合拟合推进至臂内曝光上限 55。原点全部联合中心外包 $[-2.165,-2.027]$，共用表报 $[-2.429999,-1.765601]$，原独立高斯全域覆盖至少 69.00236%、严格重复至少 68.50197%。上限 75 时融合窗外对手和逐中心宽度反例，规则无关上界 67.92469%。56–74 的整数上限仍待判定。候选 73 个有序点槽归并为 37 个响应等价角类，固定纯级联计数可检验类平均曝光并核算窄表回退后的覆盖。真实逐对响应及误差分布未从原分选核定。补充半整数 40 档全部判定为 13 可达、27 排除。主 40 档 4/36 及 O09 异号同律继续适用。 [中文报告和新作者稿](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212/README.md)
