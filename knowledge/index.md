@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-1035-control-falsification-20261212-source]] — 1035.2 纯控制在全取向下核证三套旧固定曝光冲突。
 - [[pado-npr-clean-gate-revision-20261212-source]] — 纳入 Se 清洁门正证和 Pr/Au 原误差反例的中文期刊稿修订。
 - [[pado-clean-gate-precision-next-20261212-source]] — Se 四纯线相容严格正证、Pr 下游混合门、半整数与原 O09 宽度。
 - [[pado-au462-both-signs-20261212-source]] — Au 同响应原误差双符号及全相关严格精度上界。

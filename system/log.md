@@ -8004,3 +8004,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | 四纯线相容 Se 正证及 Pr 450.2 严格上界
 
 [[pado-clean-gate-precision-next-20261212-source]] 提供原两量同一固定响应正反证、半整数两个共用正例和 O09 宽度窄带。原观测、原误差、全部取向、分支和原半宽均保留。报告与复算已核证。
+
+## [2026-12-12] research | 纯 E2 控制排除三套旧同门见证
+
+[[pado-se-1035-control-falsification-20261212-source]] 的连续 Bernstein 证书定向核证三套具体旧权无法复刻 1035.2 边缘窗，保留真实共同门的证据条件。
