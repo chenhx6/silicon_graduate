@@ -8055,3 +8055,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — 单点 P–ADO 全印刷格和三门保留原像
 
 - 核证原 Se 窄产额盒及小相关全真均值印刷格的严格正证。逐门等保留和先发窗 16 倍保留两候选的同观测律由独立螺旋度复算。另保存 O09/O10 计数、N09 唯一根有限误差和 Au 原角效率复放。新版中文图文报告及期刊作者稿经排版验收。原全套未过，原生目标继续。稳定指针 `main` / `research: verify PADO precision across the printed mean bin`。
+
+## 2026-12-13 — 等保留物理闭合与有限孔径的单点证书
+
+- Se 783.5 得到全域覆盖、保全部拟合和原 20% 严格窄报的等保留确定性表。独立有向验收与两点功效上界入档。Au 462.01 有限孔径、等响应高斯功效和 Pr 813.2 全有序槽的定号及同律结果写入新版报告与作者稿。原全套未通过，继续保持原生目标。稳定指针 `main` / `research: certify equal-retention PADO precision and aperture limits`。

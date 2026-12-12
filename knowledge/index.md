@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-closure-aperture-20261213-source]] — Se 等保留原精度正证及全印刷格上界，Pr 与 Au 的有限孔径和原误差。
 - [[pado-single-point-robustness-20261213-source]] — Se 连续门产额、全印刷格及原协方差正证，O09 计数、N09 精度和 Au 环块。
 - [[pado-se-gate-retention-20261213-source]] — Se 逐门保留率的级联约束、两种原分母和同次 Kr 图读。
 - [[pado-fixed-sort-precision-20261213-source]] — Se 固定产额原精度通过、有限孔径去重同点与 Pr 原图和同响应界。
