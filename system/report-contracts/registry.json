@@ -276,6 +276,12 @@
       "contract": "outputs/plans/20261212-pado-center-precision-addendum/contract.json",
       "receipt": "outputs/plans/20261212-pado-center-precision-addendum/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-joint-control-20261212",
+      "contract": "outputs/plans/20261212-pado-se-joint-control/contract.json",
+      "receipt": "outputs/plans/20261212-pado-se-joint-control/qa.local.json",
+      "active": true
     }
   ]
 }

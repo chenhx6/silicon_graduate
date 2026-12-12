@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-joint-control-20261212-source]] — Se 原误差下的同门反演、相干 E1 修订和 6° 逐态严格正证。
 - [[pado-se-strict-acceptance-20261212-source]] — Se 4.875° 逐态精度正证和兼容纯控制的固定真门双解。
 - [[pado-se-center-precision-20261212-source]] — Se 保中心精度正反证、纯控制与中文报告增补。
 - [[pado-se-fiber-precision-20261212-source]] — Se 同均值全生成族的精度、四对手界和 INGA 镜像角权。
