@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-13 — Se 两套同点门的有序角类诊断
+
+[[pado-se-upstream-ordered-marks-20261213-source]] 给 1045.2 和 665.8 两个固定同点候选的有序角类分离、单事例二态正确率和污染灵敏度。原门、分选净峰和逐对响应仍需原采集核定。原生目标继续，优先核实际门和适用的共同曝光约束。稳定指针 `main` / `research: verify ordered marks for Se gate alternatives`。
+
 ## 2026-12-12 — Se 783.5 两个上游门与共用单点置信集合
 
 [[pado-se-upstream-gate-tests-20261212-source]] 已核证 1045.2 清洁上游等臂的连续、小相关与原两位小数严格正例，1177.1 纯门的全有号 \(R>0.63\)，以及上游与已证 665.8 下游候选只读取目标两数的并集覆盖。原点共用集合 \( [-2.420399,-1.292673092] \)，两根共律严格上界 31.73%。物理实测门和响应尺度仍缺，原题和主 40、补 40、实验 25 逐项基线继续。 [门级复算](../raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/README.md)。稳定指针为 `main` / `research: certify Se upstream gates and combine PADO responses`。
