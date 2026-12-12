@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-upstream-gate-tests-20261212-source]] — Se 两上游纯门、精确中心及两候选单点固定置信集合。
 - [[pado-common-calibration-aliases-20261212-source]] — Se 固定真窗及小相关精度、随机纯控同点、Au 七门和 O09 计数律。
 - [[pado-se-original-sort-audit-20261212-source]] — Se 终版、刊补和会议原件的展示门与原分选证据。
 - [[pado-se-cap59-coverage-20261212-source]] — Se 59 倍连续固定窗全域覆盖和相关带。

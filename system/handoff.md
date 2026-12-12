@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — Se 783.5 两个上游门与共用单点置信集合
+
+[[pado-se-upstream-gate-tests-20261212-source]] 已核证 1045.2 清洁上游等臂的连续、小相关与原两位小数严格正例，1177.1 纯门的全有号 \(R>0.63\)，以及上游与已证 665.8 下游候选只读取目标两数的并集覆盖。原点共用集合 \( [-2.420399,-1.292673092] \)，两根共律严格上界 31.73%。物理实测门和响应尺度仍缺，原题和主 40、补 40、实验 25 逐项基线继续。 [门级复算](../raw/writing/pado/20261201-research/response-profile-study/se-upstream-gate-tests-20261212/README.md)。稳定指针为 `main` / `research: certify Se upstream gates and combine PADO responses`。
+
 ## 2026-12-12 — P–ADO 同点、60 倍固定真窗和随机纯控
 
 [[pado-common-calibration-aliases-20261212-source]] 已归档 Se 60 倍连续表及小相关闭带，59 倍随机纯控的十均值和固定曝光同点反例，全域联合球外包，以及 Au 七门和 O09 计数等律。原 40 档 4/36，补充半整数 13/27，原 25 条实验对账保留。[[pado-se-original-sort-audit-20261212-source]] 已核 Se 终版、刊补、会议原件和独立装置出处，665.8 为展示门，实际逐线伴随门和原有序响应、联合误差仍缺。原生目标仍进行，后续优先可核的逐对校准和无响应外推的同输入推断。 [本轮报告和作者稿](../raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/README.md)。稳定指针为 `main` / `research: certify PADO precision and equal-law alternatives`。
