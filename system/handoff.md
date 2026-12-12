@@ -5,6 +5,8 @@ updated: 2026-12-08
 
 ## 2026-12-13 — 固定产额原精度通过、去重和 Pr 同响应界
 
+固定候选原两位小数的小相关带另核通过。重新校准的确定性表在 $|\rho|\le1/128$ 时覆盖至少 68.27454%、逐原点态严格重复至少 69.00983%，表仍只读原两数且在原点报 $[-1.793402,-1.366698]$。另有随机化表。 [完整舍入小相关带](../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-rounded-rho/README.md)。伴随增量稳定指针 `main` / `research: verify rounded PADO precision with small Gaussian correlation`。
+
 固定候选的确定性舍入表在已声明的真幅比带内，对距原均值 0.00060 的小闭邻域也逐态严格重复至少 68.82252%。连续两个表有对应认证。整个印刷格的真均值重复仍需另核。 [均值扰动复算](../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-local-stability/README.md)。伴随增量稳定指针 `main` / `research: verify local stability of the PADO precision rule`。
 
 [[pado-fixed-sort-precision-20261213-source]] 核 Se 固定三门产额的原两位小数严格重复 69.62039%、覆盖 68.35097%，元组和全取向均沿冻结。连续 $|\rho|\le1/128$ 也通过。Se 去重的有限孔径两响应存在原窗外同点，Pr 747.3 和 813.2 给同响应双对手原精度上界，并核定两条原绘图曲线不能共分母。已交付新版中文图文报告、作者稿、原 40/补 40/三核 25 台账。原全套严格仍未过，原生目标保持进行。下一步优先用实际原门逐对净峰和记录区分配对、共事件去重、全相关；可扩大连续可覆盖的相关带与物理正证响应族。 [当前包](../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/README.md)。稳定指针 `main` / `research: certify strict PADO precision for a fixed sort`。

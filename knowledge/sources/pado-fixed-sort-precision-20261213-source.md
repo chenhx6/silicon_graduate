@@ -18,6 +18,8 @@ raw_storage_status: archived-local
 archive_required: true
 stability_file: "raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-local-stability/manifest.json"
 stability_sha256: "e1f96096c73e20d084d2188b62ed05f719c944747d062972910a2697a5bda9da"
+rounded_rho_file: "raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-rounded-rho/manifest.json"
+rounded_rho_sha256: "16695a81cf625a53415c0beab18ebf34d441e4ec46d6fa58151c88916cd743df"
 evidence_sources: [pado-mixed-response-20261213-source, pado-se-gate-window-audit-20261213-source, lv-2022-evidence-against-wobbling-135pr, pado-pr-known-response-precision-20261210-source]
 tags: [pado, mixing-ratio, se80, pr135, confidence-coverage, detector-response]
 ---
@@ -45,6 +47,7 @@ Se 的固定产额是 \((0.100,0.897,0.003)\)，两项工作标准误均为 0.03
 | PFS-3 | 两套固定去重候选分别有 \(-1.18,-0.92\) 及 \(-2.20,-1.35\) 精确回代原目标点。每对取共同加性误差时原 20% 严格重复至多 31.73%。第一个候选的两态主导多极相反。 | conditional-model-result | coherent three-direction response and interval contraction | [分选计量单位复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-event-union/PROOF.md) |
 | PFS-4 | Pr 747.3 和 813.2 的固定候选同响应双对手分别给上界 33.97203%、39.09596%，适用于任意共同高斯相关。原图 Fig. 2(b,d) 的两条理论线均与固定取向的共享强度分母模型不相容，不能据图认定真实环权。 | conditional-model-result and source-analysis | two-rival likelihood inequality and independent vector-source determinant | [Pr 原件、拟合和相同误差界](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/pr/README.md) |
 | PFS-5 | 固定 Se 产额、原误差及真幅比仍在 \([-1.63884,-1.53039]\) 时，两位小数确定性表允许真均值在原点的 0.00060 欧氏邻域变化，严格重复至少 68.82252%。这是远小于完整印刷舍入格的真均值稳定性下界。 | conditional-model-result | directed truth-band mass and Gaussian total variation | [局部真均值复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-local-stability/README.md) |
+| PFS-6 | 重新校准原两个读数的完整两位小数格，\(\lvert\rho\rvert\le1/128\) 的确定性表在原点仍报 \([-1.793402,-1.366698]\)，全域覆盖至少 68.27454%，每个原点生成态严格重复至少 69.00983%。预校准随机化表分别至少 68.36148% 和 69.79000%。 | conditional-model-result | directed all-fit quantization and Gaussian correlation transfer | [舍入小相关闭带](../../raw/writing/pado/20261201-research/response-profile-study/pado-fixed-sort-precision-20261213/se-rounded-rho/README.md) |
 
 ## Competing Interpretations and Limitations
 
