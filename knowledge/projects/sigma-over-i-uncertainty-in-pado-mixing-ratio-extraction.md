@@ -16,7 +16,9 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
-[[pado-se-cap59-coverage-20261212-source]] 给 Se 783.5 原误差下 59 倍固定真窗连续全域正证。9164 格表覆盖至少 68.80006%，原点严格重复至少 68.82221%。允许各态相关绝对值至多 0.0162 仍至少 68.27127% 和 68.78263%。同批 [[pado-se-ordered-alias-information-20261212-source]] 将单角类九次三态正证和扩族后几乎同二值数据律的上界分别核证。实际逐对曝光、伴随能窗、控制真窗和相关均待原件。60 倍未从连续域闭合，原全套还受 O09 同律反例限制。 [59 倍证书](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/README.md)
+[[pado-common-calibration-aliases-20261212-source]] 给 Se 783.5 的 60 倍固定四真窗连续表，独立工作律下覆盖至少 68.27005924%、逐原点态严格重复至少 68.30242158%，原点 $[-2.420399,-1.784201]$。各态高斯相关允许 $[-0.025,0.025]$ 时同一表仍分别达到 68.27218689%、68.27072658%。纯控按原误差抽样、真均值自由时，59 倍有相同目标及控制数据律的窗外竞争解，且固定一套曝光也可出现双解。随机控线独立联合球诊断支持负号及 E2 占优，合并 $Q_8$ 外包为 $(-3.95,-1.12)$，含能精确生成目标点的 $-3.60$ 和 $-1.20$。Au 376 的七门候选模型给 57.4876% 严格重复上限，O09 的自由产额标记泊松模型也可严格同律。原 40 档 4/36、补充半整数 13/27、25 条实验身份保留。 [[pado-se-original-sort-audit-20261212-source]] 核终版和刊补中的 665.8 展示门，实际 783.5 ADO 伴随能窗和有序计数仍缺。 [报告和作者稿](../../raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/README.md)
+
+[[pado-se-cap59-coverage-20261212-source]] 给 Se 783.5 原误差下 59 倍固定真窗连续全域正证。9164 格表覆盖至少 68.80006%，原点严格重复至少 68.82221%。允许各态相关绝对值至多 0.0162 仍至少 68.27127% 和 68.78263%。同批 [[pado-se-ordered-alias-information-20261212-source]] 将单角类九次三态正证和扩族后几乎同二值数据律的上界分别核证。 [59 倍证书](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/README.md)
 
 [[pado-se-ordered-alias-information-20261212-source]] 以同点的 $-2.071398,-1.65,-2.487$ 三态为对象，原两目标分布相同。预定取 90° 臂的九个独立洁净纯控事例，以其中是否出现伙伴为 157°、折叠相对方位为 90° 的单类标记，三态联合有限实验的参考态严格重复至少 69.51365%。若固定两次控制记录，保全部 21 类仍有 64.72183% 方法无关上界。仅核证该有限候选，未用于主两量验收。 [复算](../../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-ordered-marks/README.md)
 

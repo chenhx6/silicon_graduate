@@ -8025,3 +8025,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-12 — Se 59 倍连续表及有序校准边界
 
 - 59 倍固定四真窗表已重放，全域覆盖至少 68.80006%，严格重复至少 68.82221%。有序控线只看一个角类，可以区分三套冻结候选，但有更宽响应族的反例。目标的原误差、整数 4/36 及半整数 13/27 不变。 [[pado-se-cap59-coverage-20261212-source]] [[pado-se-ordered-alias-information-20261212-source]]
+
+## 2026-12-12 — P–ADO 同点与标定误差的三路复核
+
+- 固定四条纯线真窗时，Se 783.5 的 60 倍连续表在独立工作律与各态 $|\rho|\le0.025$ 下达到全域覆盖和逐原点严格精度。带原误差的随机纯控可有十均值精确同点，固定同一曝光也有窗外竞争幅比。联合校准诊断给有号有限外包。
+- Au 376 七门核证展示谱条件份额及候选族原误差严格上界，O09 另核绝对产额自由下的同一标记泊松律。终版、刊补与会议原件证实 Se 的展示门和分选边界。重放证书、中文图文报告及作者稿纳入同一归档。原主 4/36、补充半整数 13/27 和原生目标保持。 [[pado-common-calibration-aliases-20261212-source]] [[pado-se-original-sort-audit-20261212-source]]

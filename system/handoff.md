@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-12 — P–ADO 同点、60 倍固定真窗和随机纯控
+
+[[pado-common-calibration-aliases-20261212-source]] 已归档 Se 60 倍连续表及小相关闭带，59 倍随机纯控的十均值和固定曝光同点反例，全域联合球外包，以及 Au 七门和 O09 计数等律。原 40 档 4/36，补充半整数 13/27，原 25 条实验对账保留。[[pado-se-original-sort-audit-20261212-source]] 已核 Se 终版、刊补、会议原件和独立装置出处，665.8 为展示门，实际逐线伴随门和原有序响应、联合误差仍缺。原生目标仍进行，后续优先可核的逐对校准和无响应外推的同输入推断。 [本轮报告和作者稿](../raw/writing/pado/20261201-research/response-profile-study/pado-common-calibration-aliases-20261212/README.md)。稳定指针为 `main` / `research: certify PADO precision and equal-law alternatives`。
+
 ## 2026-12-12 — Se 59 倍连续原误差全域覆盖
 
 [[pado-se-cap59-coverage-20261212-source]] 归档 59 倍固定真窗的 9164 格连续表，覆盖至少 68.80006%，严格重复至少 68.82221%，原点 $[-2.420399,-1.779801]$。条件相关上限 0.0162 仍过原门。[[pado-se-ordered-alias-information-20261212-source]] 给三个精确同点候选的有序角类九次对照，并有扩族后近同二值分布的严格反例。原题保持，60 倍覆盖和真实 Se、Pr、Au 分选仍未核。 [最新复算](../raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212-cap59/README.md)。稳定指针为 `main` / `research: certify the Se exposure-59 frontier`。
