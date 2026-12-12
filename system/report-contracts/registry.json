@@ -270,6 +270,12 @@
       "contract": "outputs/plans/20261212-pado-npr-submission/contract.json",
       "receipt": "outputs/plans/20261212-pado-npr-submission/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-center-precision-addendum-20261212",
+      "contract": "outputs/plans/20261212-pado-center-precision-addendum/contract.json",
+      "receipt": "outputs/plans/20261212-pado-center-precision-addendum/qa.local.json",
+      "active": true
     }
   ]
 }

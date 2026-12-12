@@ -1,0 +1,382 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-center-precision-addendum-20261212",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 拟合中心与纯多极对照报告增补",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "original40",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "allrows",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/acceptance-matrix.json",
+      "kind": "data"
+    },
+    {
+      "id": "secontrol",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "centers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/center-ceiling.json",
+      "kind": "data"
+    },
+    {
+      "id": "recalibrated",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/recalibrated-1deg.json",
+      "kind": "data"
+    },
+    {
+      "id": "relaxed",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/relaxed.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/control-adequacy.json",
+      "kind": "data"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/addendum.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/center-conflict.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/addendum.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261212-pado-center-precision-addendum/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261212-pado-center-precision-addendum/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "latex-log",
+      "path": "tmp/pado-se-center-1212/latex/addendum.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "build-record",
+      "path": "outputs/plans/20261212-pado-center-precision-addendum/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261212-pado-center-precision-addendum/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261212-pado-center-precision-addendum/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "recalibrated-small",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/recalibrated-09375.json",
+      "kind": "data"
+    },
+    {
+      "id": "shared-window",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/se-center-precision-20261212/shared-window.json",
+      "kind": "data"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "science",
+      "reader_question": "同一原点的单态、逐态及同时精度分别能到哪里？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "original40",
+        "allrows",
+        "centers",
+        "recalibrated",
+        "relaxed",
+        "controls",
+        "secontrol",
+        "recalibrated-small",
+        "shared-window"
+      ],
+      "presentation": "原测量和覆盖、成功事件、反证及校准阈值",
+      "acceptance": [
+        "frozen-grid",
+        "center-conflict",
+        "strict-positive",
+        "relaxed-positive",
+        "control",
+        "strict-simultaneous-positive",
+        "shared-window-limit",
+        "scientific-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "allrows",
+        "centers",
+        "recalibrated",
+        "relaxed",
+        "controls",
+        "secontrol",
+        "recalibrated-small",
+        "shared-window"
+      ],
+      "outputs": [
+        "report-source",
+        "science"
+      ]
+    },
+    {
+      "id": "layout",
+      "reader_question": "概率界和必败区域能否在渲染稿中直接读出？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "figure"
+      ],
+      "presentation": "中文三页增补，原误差单位图和三核证据表",
+      "acceptance": [
+        "build-check",
+        "pdf-check",
+        "visual-check"
+      ],
+      "depends_on": [
+        "science"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "latex-log",
+        "build-record",
+        "visual"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "scientific-section",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "原输入与证书",
+      "heading": "原输入与证书",
+      "node_ids": [
+        "science"
+      ]
+    },
+    {
+      "id": "layout-section",
+      "parent": null,
+      "artifact": "acceptance",
+      "title": "构建、版面与复算",
+      "heading": "构建、版面与复算",
+      "node_ids": [
+        "layout"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "frozen-grid",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "余下 36 档",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "/proved_impossible_rows",
+          "lineage": "冻结工作模型下的可复算结果及其归档来源"
+        }
+      ],
+      "limitations": "固定零相关原误差及原 40 档",
+      "alternative": "不同响应及相关律需分开检验",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "center-conflict",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "66.79627",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "centers",
+          "locator": "/cases/1/simultaneous_success_for_two_same_mean_states_upper",
+          "lineage": "冻结工作模型下的可复算结果及其归档来源"
+        }
+      ],
+      "limitations": "只限制同一次严格报告同时达标",
+      "alternative": "参考单态上限仍大于门槛",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "strict-positive",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.35008",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "recalibrated",
+          "locator": "/guaranteed_strict_repeat_per_same_mean_state",
+          "lineage": "冻结工作模型下的可复算结果及其归档来源"
+        }
+      ],
+      "limitations": "角组各 1 度半宽且共同零相关",
+      "alternative": "同次报告同时达标概率另行检查",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "relaxed-positive",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.44302",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "relaxed",
+          "locator": "/worst_case_relaxed_repeat_probability_lower",
+          "lineage": "冻结工作模型下的可复算结果及其归档来源"
+        }
+      ],
+      "limitations": "只要求含真和真值窗",
+      "alternative": "不能当作严格保中心成功",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "control",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.1417",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "controls",
+          "locator": "clean_terminal_gate_opening_law_requirement",
+          "lineage": "冻结工作模型下的可复算结果及其归档来源"
+        }
+      ],
+      "limitations": "仅在清洁 665.8 真终端门且 K=1 时使用",
+      "alternative": "公共标量归一和实际伙伴门都需核实",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "strict-simultaneous-positive",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.47804",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "recalibrated-small",
+          "locator": "/guaranteed_strict_repeat_simultaneously",
+          "lineage": "连续闭格的逐态通过格取交集"
+        }
+      ],
+      "limitations": "固定零相关及各 0.9375 度任意非负角权",
+      "alternative": "各度量需同步核定实际门和曝光",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "shared-window-limit",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "67.10862",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "shared-window",
+          "locator": "/cases/1/rigorous_simultaneous_relaxed_probability_upper",
+          "lineage": "同均值两个允许真态与联合真值窗两侧对手"
+        }
+      ],
+      "limitations": "共同零相关原误差，逐态覆盖的条件下限制同一次报告同时成功",
+      "alternative": "逐态宽松通过对应另一个量词",
+      "audit_id": "scientific-check"
+    },
+    {
+      "id": "scientific-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report-source",
+        "scope",
+        "original40",
+        "allrows",
+        "centers",
+        "recalibrated",
+        "relaxed",
+        "controls",
+        "secontrol",
+        "recalibrated-small",
+        "shared-window"
+      ],
+      "claim_ids": [
+        "frozen-grid",
+        "center-conflict",
+        "strict-positive",
+        "relaxed-positive",
+        "control",
+        "strict-simultaneous-positive",
+        "shared-window-limit"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "visual-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "build-check",
+      "type": "build-log",
+      "artifact": "latex-log",
+      "binding_artifact": "build-record",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure",
+        "latex-log"
+      ],
+      "required_text": "Output written on"
+    }
+  ],
+  "view_artifact": "sop"
+}

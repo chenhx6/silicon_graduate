@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-center-precision-20261212-source]] — Se 保中心精度正反证、纯控制与中文报告增补。
 - [[pado-se-fiber-precision-20261212-source]] — Se 同均值全生成族的精度、四对手界和 INGA 镜像角权。
 - [[pado-se-aperture-precision-20261212-source]] — Se 原测量的角权精度与统一上界，Pr 高侧候选及 Au 峰形。
 - [[pado-low-spin-identification-20261212-source]] — 低自旋的精确分支、域外拟合正例和 Se 783.5 原误差外包。
