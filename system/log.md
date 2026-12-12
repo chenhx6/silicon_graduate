@@ -7976,3 +7976,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | 核证 Se 同门幅比范围与 6° 逐态严格精度
 
 完成 [[pado-se-joint-control-20261212-source]] 的图文增补和复算。纯控固定框内保留原误差、全取向、同门线性权和纯多极接点。修正 664.5 间接级联的相干迹，低对比同律反证由独立模型重放。5° 和 6° 的正证分别来自原点生成域外包收紧及端点和最后真值段细化。核证证据不替代逐线原始选门、曝光或联合误差。
+
+## [2026-12-12] research | 带纯控制误差的 Se 同门投影
+
+[[pado-se-finite-calibration-20261212-source]] 合并两纯 E2 控制的同均值读数，以联合高斯二次域传播校准噪声。连续投影给有限负幅比的约 68.27% 外包。加做任意联合依赖的边缘误差投影，负号仍保留。真实分选与相关性继续保留证据边界。
