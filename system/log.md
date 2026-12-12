@@ -8000,3 +8000,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-12] research | Au 462.01 的双符号原误差限制
 
 [[pado-au462-both-signs-20261212-source]] 固定一套可排纯 E2 充分条件族内的响应，以原两项误差证明异号相容和全共同高斯相关的严格重复上界。实际门、曝光及混入还需原分选。
+
+## [2026-12-12] research | 四纯线相容 Se 正证及 Pr 450.2 严格上界
+
+[[pado-clean-gate-precision-next-20261212-source]] 提供原两量同一固定响应正反证、半整数两个共用正例和 O09 宽度窄带。原观测、原误差、全部取向、分支和原半宽均保留。报告与复算已核证。

@@ -1,0 +1,369 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-clean-gate-precision-next-20261212",
+  "version": "1.0.0",
+  "title": "清洁门的单点 P–ADO 原误差定量验收",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "original40",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/se783/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "rho",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/se783/refit-band.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-audit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/se783/independent-audit.txt",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/pr450/result.json",
+      "kind": "data"
+    },
+    {
+      "id": "half",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/halfspin/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "o09",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/o09/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "overview",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/response-status.json",
+      "kind": "data"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/clean-gate-precision-next-20261212/precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "latex-log",
+      "path": "tmp/pado-se-four-control-next/latex/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261212-pado-clean-gate-precision-next/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261212-pado-clean-gate-precision-next/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "build-record",
+      "path": "outputs/plans/20261212-pado-clean-gate-precision-next/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261212-pado-clean-gate-precision-next/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261212-pado-clean-gate-precision-next/visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原条件下可以核定何种精度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "original40",
+        "se",
+        "rho",
+        "se-audit",
+        "pr",
+        "half",
+        "o09",
+        "overview",
+        "ledger"
+      ],
+      "presentation": "固定响应正反例、跨相关与原O09的宽度",
+      "acceptance": [
+        "orig-policy",
+        "se-condition",
+        "se-correlation",
+        "pr-condition",
+        "halfspin-certificate",
+        "o09-only-width",
+        "science-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "original40",
+        "se",
+        "rho",
+        "se-audit",
+        "pr",
+        "half",
+        "o09",
+        "overview",
+        "ledger"
+      ],
+      "outputs": [
+        "report-source",
+        "science"
+      ]
+    },
+    {
+      "id": "layout",
+      "reader_question": "端点与上下界能否由图段辨认？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "figure"
+      ],
+      "presentation": "三页XeLaTeX和分支图",
+      "acceptance": [
+        "pdf-check",
+        "build-check",
+        "visual-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "figure"
+      ],
+      "outputs": [
+        "report-pdf",
+        "latex-log",
+        "build-record",
+        "visual"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "science",
+      "parent": null,
+      "title": "原输入与科学复算",
+      "heading": "原输入与科学复算",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "构建与交付",
+      "heading": "构建与交付",
+      "artifact": "acceptance",
+      "node_ids": [
+        "layout"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "orig-policy",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 档可达，36 档排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "original40",
+          "locator": "四例及 36 个规则无关排除",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "冻结两原几何和原两误差档",
+      "alternative": "其它已声明的相关律另验",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-condition",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "79.49955",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se",
+          "locator": "strict_original_generator_repeat_lower",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        },
+        {
+          "artifact": "se-audit",
+          "locator": "Rules 10197",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "固定候选清洁末端门和原零相关高斯误差",
+      "alternative": "开放曝光时仍有旧条件别解",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "se-correlation",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "78.52249",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "rho",
+          "locator": "strict_repeat_uniform_lower",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "固定候选门，联合高斯相关在 [-0.40,0.40]",
+      "alternative": "其它协方差或有序权需独立检验",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pr-condition",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "54.7405",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "all_gaussian_correlations_power",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "450.2 清洁下游混合门的声明候选权",
+      "alternative": "实际角比门及逐环曝光未被确认",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "halfspin-certificate",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "82.38354",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "half",
+          "locator": "windows 对 N06 和 N07 的严格核证",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "半整数补充 3/2→1/2 的原 26°/P20",
+      "alternative": "原强取向与其它自旋不能替代同一验收",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "o09-only-width",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "322 条窄带",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o09",
+          "locator": "strips_all_fit_centres_inside_window",
+          "lineage": "有哈希冻结原件、响应或连续证书"
+        }
+      ],
+      "limitations": "原整数 O09 两档，共同零相关",
+      "alternative": "完整的宽度单因失败域仍可比已证区域大",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "science-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "report-source",
+        "scope",
+        "original40",
+        "se",
+        "rho",
+        "se-audit",
+        "pr",
+        "half",
+        "o09",
+        "overview",
+        "ledger"
+      ],
+      "claim_ids": [
+        "orig-policy",
+        "se-condition",
+        "se-correlation",
+        "pr-condition",
+        "halfspin-certificate",
+        "o09-only-width"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "visual-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "build-check",
+      "type": "build-log",
+      "artifact": "latex-log",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "figure",
+        "latex-log"
+      ],
+      "binding_artifact": "build-record",
+      "required_text": "Output written on"
+    }
+  ],
+  "view_artifact": "sop"
+}
