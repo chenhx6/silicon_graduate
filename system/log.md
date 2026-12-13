@@ -8077,3 +8077,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — 原分选归一与非高斯精度
 
 - 核 Se 同环响应的归一不确定、Au 462.01 刊图角臂计数和有限孔径响应族，完成 O09 原矩上界和显式计数耦合检验，更新中文报告及期刊作者稿。原全套未通过，原生目标继续。 [[pado-original-transfer-20261213-source]]
+
+## 2026-12-13 — Se 原误差增益正例及纯线对照
+
+- 复算 Se 的 140 格确定性规则及增益和相关带的全域正证。核纯线 812.8 条件增益排除、Pr 813.2 与 726.0 同掩码的大幅比尾和原注入矩混合极限。更新报告与作者稿。 [[pado-gain-and-controls-20261213-source]]

@@ -1,0 +1,503 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-gain-and-controls-20261213",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 受限增益正例及纯线对照",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "injections",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-fitting",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/gain/gain98-det310-fit-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-coverage",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/gain/gain98-det310-rho16-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-power",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/gain/gain98-det310-hermite-16.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-wider",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/gain/gain975-refined-det311-certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-control",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/se-controls/controls-cert.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-azimuth",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/se-controls/azimuth-cert.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-display",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/se-controls/figure-products.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-same-mask",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/pr/counterexample.json",
+      "kind": "data"
+    },
+    {
+      "id": "o-n-moments",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/injections/summary.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-previous",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/precision.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/moment-limits.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-power",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/se-full-bin-power.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round7/report-build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round7/paper-build/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-gain-and-controls/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence-section",
+      "parent": null,
+      "title": "研究证据",
+      "heading": "研究证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery-section",
+      "parent": null,
+      "title": "中文报告与稿件",
+      "heading": "中文报告与稿件",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "同一原实验点能在什么响应条件下达到原宽度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "gain-fitting",
+        "gain-coverage",
+        "gain-power",
+        "gain-wider",
+        "se-control",
+        "se-azimuth",
+        "se-display",
+        "pr-same-mask",
+        "o-n-moments",
+        "au-previous"
+      ],
+      "presentation": "原输入、完整拟合包络及条件正反证",
+      "acceptance": [
+        "original-scope",
+        "gain-table",
+        "se-pure",
+        "pr-control",
+        "injection-moments",
+        "scientific-proof"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "gain-fitting",
+        "gain-coverage",
+        "gain-power",
+        "gain-wider",
+        "se-control",
+        "se-azimuth",
+        "se-display",
+        "pr-same-mask",
+        "o-n-moments",
+        "au-previous"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告、稿件与复算是否可独立核读？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "中文 PDF、LaTeX 与原分选定位",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "paper-source",
+        "report-figure",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "acceptance"
+      ],
+      "outputs": [
+        "report-build",
+        "report-visual",
+        "report-pdf",
+        "paper-build",
+        "paper-visual",
+        "paper-pdf",
+        "paper-package",
+        "sop"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-scope",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 可达、36 排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "injections",
+          "locator": "40 individual original cases",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "40 half-integer rows",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 published rows and references",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "original errors and frozen geometries",
+      "alternative": "no pooled verdict across different working error laws",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "gain-table",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "69.02785",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "gain-fitting",
+          "locator": "140 closed envelope replays",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "gain-coverage",
+          "locator": "126 amplitude arcs with certified rejection cap",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "gain-power",
+          "locator": "separately directed Hermite and cell interpolation",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "fixed full companion polarization and cross-ring ADO with gain 0.98 to 1",
+      "alternative": "published measured response has not been identified",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "se-pure",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "1.254105",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-control",
+          "locator": "spin-zero polarization and unscaled angular moment",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "se-azimuth",
+          "locator": "regular-ring phase family interval upper",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "se-display",
+          "locator": "two versions of 665.8 display vectors",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "clean same analyzed gate and equal pair weights conditional on original sorting",
+      "alternative": "shared display alone does not identify analysis gate",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "pr-control",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.36",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-same-mask",
+          "locator": "same-mask target center and reciprocal tails",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "positive specific weights and 4 degree aperture with original errors",
+      "alternative": "source records do not certify the high opposed-azimuth concentration",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "injection-moments",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "61.03020",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o-n-moments",
+          "locator": "all 16 large amplitudes and seven fixed-covariance laws",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "same archived fit metric, original error means and covariance only",
+      "alternative": "a quantified actual Gaussian data law gives separate original results",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "scientific-proof",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "gain-fitting",
+        "gain-coverage",
+        "gain-power",
+        "gain-wider",
+        "se-control",
+        "se-azimuth",
+        "se-display",
+        "pr-same-mask",
+        "o-n-moments",
+        "au-previous",
+        "report-source",
+        "paper-source"
+      ],
+      "claim_ids": [
+        "original-scope",
+        "gain-table",
+        "se-pure",
+        "pr-control",
+        "injection-moments"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "paper-package"
+      ],
+      "pages": 10
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 10
+    }
+  ],
+  "view_artifact": "sop"
+}

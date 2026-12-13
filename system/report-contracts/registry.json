@@ -378,6 +378,12 @@
       "contract": "outputs/plans/20261213-pado-original-transfer/contract.json",
       "receipt": "outputs/plans/20261213-pado-original-transfer/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-gain-and-controls-20261213",
+      "contract": "outputs/plans/20261213-pado-gain-and-controls/contract.json",
+      "receipt": "outputs/plans/20261213-pado-gain-and-controls/qa.local.json",
+      "active": true
     }
   ]
 }
