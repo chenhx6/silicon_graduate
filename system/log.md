@@ -8063,3 +8063,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — 真均值局部窄报及原四峰面积协方差
 
 - 证明 Se 783.5 等保留固定候选在原误差中可对非零真均值邻域逐态给原 20% 窄报。开放源审计核清原选门、联合协方差与标记重叠的证据边界。全印刷真均值格的零相关定向上界和像外控制另档。新版中文报告和作者稿完成核验，原目标继续。稳定指针 `main` / `research: certify Se neighborhood precision and audit original covariance`。
+
+## 2026-12-13 — Se 原舍入格拟合与 Pr 747.3 前后门
+
+- 证明 Se 清洁等保留候选在真均值每轴偏离 0.004 的闭区间保有原 20% 精度，报表只用原 P、R。记录原格全局拟合外包、独立高斯整格对偶及 Pr 747.3 的原环强度、纯线控制和前后门候选。中文报告及作者稿已核。原全套未通过，原生目标继续。稳定指针 `main` / `research: verify complete rounded-bin fits and wider Se precision`。

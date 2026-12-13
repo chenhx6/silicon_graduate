@@ -360,6 +360,12 @@
       "contract": "outputs/plans/20261213-pado-mean-neighborhood/contract.json",
       "receipt": "outputs/plans/20261213-pado-mean-neighborhood/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-rounded-certificates-20261213",
+      "contract": "outputs/plans/20261213-pado-se-rounded-certificates/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-rounded-certificates/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-rounded-certificates-20261213-source]] — Se 整格拟合存在性、0.004 真均值邻域严窄正证与 Pr 747.3 前后门。
 - [[pado-mean-neighborhood-20261213-source]] — Se 等保留真均值邻域可达、完整印刷格像外上界与原峰面积协方差需求。
 - [[pado-closure-aperture-20261213-source]] — Se 等保留原精度正证及全印刷格上界，Pr 与 Au 的有限孔径和原误差。
 - [[pado-single-point-robustness-20261213-source]] — Se 连续门产额、全印刷格及原协方差正证，O09 计数、N09 精度和 Au 环块。
