@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-13 — 硒单点放开纯线资格
+
+[[pado-se-free-weights-20261213-source]] 去除纯线真角比限制后，40% 曝光候选的原点置信外包为 $[-1.480,-1.005]$。原中心一生成态的严格率上界 66.425%。无曝光下限时同点可跨 E2 和 M1 占优。共掩码下的纯线检验可直接约束竞争根。原全套验收仍未通过，后续核实际门、两线的配权转用及可见联合律。 [图文报告第 5 节](../raw/writing/pado/20261201-research/response-profile-study/pado-se-free-weights-20261213/report.pdf#page=4)
+
 ## 2026-12-13 — 单点 P–ADO 的高斯边缘稳健窄报
 
 [[pado-marginal-belt-20261213-source]] 对 Se 783.5 keV 同一 40% 跨环响应族，98 格确定性表在任意高斯边缘依赖下给原点 $[-1.430,-1.265]$，覆盖至少 68.27%，完整真均值格严格窄报至少 72.3553%。边缘 CDF 容差为偏振 0.003、角比 0.011 时仍至少 69.5553%，固定矩匹配清洁计数形状在这两界内。精确高斯另证格外有限投影。保留前两张大表的物理漏盖反例、规则无关独立上界、O09 原度量两档的独立对称矩反例及 Se 原刊寿命门槛。原整数 4/36、补充半整数 13/27、三核 25 条，唯一题设未改。实际逐对排序与响应仍待直接证据，原全套未过，原生目标进行。 [中文报告、作者稿、复算](../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/README.md)。稳定指针为 `main` / `research: certify PADO precision from Gaussian marginals`。

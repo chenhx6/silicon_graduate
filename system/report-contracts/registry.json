@@ -408,6 +408,12 @@
       "contract": "outputs/plans/20261213-pado-marginal-belt/contract.json",
       "receipt": "outputs/plans/20261213-pado-marginal-belt/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-free-weights-20261213",
+      "contract": "outputs/plans/20261213-pado-se-free-weights/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-free-weights/qa.local.json",
+      "active": true
     }
   ]
 }
