@@ -8089,3 +8089,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-13 10:05] research | certify P–ADO gain mixtures and pair-exposure limits
 
 - 保原题、原两量、误差和物理域。复放硒增益上沿 1.165 的严格抽签规则，核查单位标量增益下逐对曝光反例、镨唯一拟合宽度与金的选门似然。两份中文 PDF 和源码核验。原生目标继续。
+
+## [2026-12-13 11:00] research | verify Se ordered-control marks and rectangle repeat limits
+
+- 为两条硒同点态构造纯线角对分类分数，并用原误差下连续配对竞争态检验宽响应族的矩形报告重复精度。

@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-ordered-pair-diagnostic-20261213-source]] — 硒原点两套响应的纯线有序角对判别及独立净事例量级。
 - [[pado-pair-exposure-20261213-source]] — Se 增益 1.165 严格正例、单位增益逐对权反证、Pr 固定响应及 Au 原门似然。
 - [[pado-calibration-frontiers-20261213-source]] — Se 整段增益共用表与原分选核验、Pr 有限纯线对照及 Au 精度反证。
 - [[pado-gain-and-controls-20261213-source]] — 核 Se 受限增益正例和纯线边界、Pr 同掩码尾及原注入矩界。
