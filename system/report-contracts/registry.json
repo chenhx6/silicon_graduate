@@ -372,6 +372,12 @@
       "contract": "outputs/plans/20261213-pado-se-full-bin/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-full-bin/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-original-transfer-20261213",
+      "contract": "outputs/plans/20261213-pado-original-transfer/contract.json",
+      "receipt": "outputs/plans/20261213-pado-original-transfer/qa.local.json",
+      "active": true
     }
   ]
 }

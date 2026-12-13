@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-sort-provenance-20261213-source]] — 核原 Se 排序工具、分矩阵文字、公开数据入口和偏振刻度实现。
+- [[pado-original-transfer-20261213-source]] — Se 原分选归一、Au 连续孔径的原误差排除及 O09 的非高斯精度界。
 - [[pado-se-full-bin-20261213-source]] — Se 完整真均值格在固定清洁响应下的严格正证及相关性排除段。
 - [[pado-se-compton-mask-20261213-source]] — Se 原康普顿同环伴随的同点反例、实验核验量与公开资料定位。
 - [[pado-se-rounded-certificates-20261213-source]] — Se 整格拟合存在性、0.004 真均值邻域严窄正证与 Pr 747.3 前后门。

@@ -1,0 +1,536 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-original-transfer-20261213",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 原分选转用与非高斯精度",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "injections",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-whole",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/h1/verified-whole-cells.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-small",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/se/wider-band-cover.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-wide",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/se/all-gain-dual.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-cross",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/se/cross-tight-test.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-cross-dual",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/se/cross-gain-dual.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-detector",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/precision.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-display",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/angular-display.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-independent",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/direct-check.json",
+      "kind": "data"
+    },
+    {
+      "id": "o09-counts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/o09/receipt.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-candidates",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-rounded-certificates-20261213/pr747/fit-and-power.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-original-transfer/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-original-transfer/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/se-transfer.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-power",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/se-full-bin-power.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round6/report-build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round6/paper-build/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-original-transfer/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-original-transfer/report-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-original-transfer/paper-build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-original-transfer/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-original-transfer/paper-visual.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence-section",
+      "parent": null,
+      "title": "科学证据",
+      "heading": "科学证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery-section",
+      "parent": null,
+      "title": "报告与稿件",
+      "heading": "报告与稿件",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "同一原实验点能在什么响应条件下达到原宽度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "se-whole",
+        "se-small",
+        "se-wide",
+        "se-cross",
+        "se-cross-dual",
+        "au-detector",
+        "au-display",
+        "au-independent",
+        "o09-counts",
+        "pr-candidates"
+      ],
+      "presentation": "原输入、完整拟合包络及条件正反证",
+      "acceptance": [
+        "original-scope",
+        "se-conditional-rule",
+        "se-angle-normalization",
+        "au-quantitative",
+        "au-display-scale",
+        "o09-moments",
+        "pr-interval",
+        "scientific-proof"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "se-whole",
+        "se-small",
+        "se-wide",
+        "se-cross",
+        "se-cross-dual",
+        "au-detector",
+        "au-display",
+        "au-independent",
+        "o09-counts",
+        "pr-candidates"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告、稿件与复算是否可独立核读？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "中文 PDF、LaTeX 与原分选定位",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "report-source",
+        "paper-source",
+        "report-figure",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "acceptance"
+      ],
+      "outputs": [
+        "report-build",
+        "report-visual",
+        "report-pdf",
+        "paper-build",
+        "paper-visual",
+        "paper-pdf",
+        "paper-package",
+        "sop"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-scope",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "4 可达、36 排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "injections",
+          "locator": "40 individual original cases",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "40 half-integer rows",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 published rows and references",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "original errors and frozen geometries",
+      "alternative": "no pooled verdict across different working error laws",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "se-conditional-rule",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "76.09843194",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-whole",
+          "locator": "coverage and strict success certificate",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "cross-ring ADO and finite 3 degree candidate",
+      "alternative": "near-ring mask and actual gain unverified",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "se-angle-normalization",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "61.09085",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-wide",
+          "locator": "least directed strict upper among 9 truths",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "se-cross",
+          "locator": "physical true-mean cell envelope",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "se-cross-dual",
+          "locator": "cross-ring positive bound remains open",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "original marginal errors with independent Gaussian noise and full fit retention",
+      "alternative": "a physically different fixed cross-ring candidate can pass",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "au-quantitative",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.60826505",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-detector",
+          "locator": "rival and contrast bounds",
+          "lineage": "original inputs and directed replay"
+        },
+        {
+          "artifact": "au-independent",
+          "locator": "complex ray replay with unequal slots",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "declared finite aperture, residual and wing acceptance family only",
+      "alternative": "source lacks installed relative slot weights and joint errors",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "au-display-scale",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.02895",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-display",
+          "locator": "panels h and i ordinate reconstruction",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "source digitization of correlated angular plots",
+      "alternative": "count-efficiency correction differs from residual response gain",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "o09-moments",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "47.74109",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o09-counts",
+          "locator": "moment_certificate",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "fixed fit metric, given boundary means and variances",
+      "alternative": "other fit conventions require separately certified geometry",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "pr-interval",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "-0.50392",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-candidates",
+          "locator": "first gate and final gate alternatives",
+          "lineage": "original inputs and directed replay"
+        }
+      ],
+      "limitations": "source-conditioned candidate",
+      "alternative": "paired response is not fully observed",
+      "audit_id": "scientific-proof"
+    },
+    {
+      "id": "scientific-proof",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "se-whole",
+        "se-small",
+        "se-wide",
+        "se-cross",
+        "se-cross-dual",
+        "au-detector",
+        "au-display",
+        "au-independent",
+        "o09-counts",
+        "pr-candidates",
+        "report-source",
+        "paper-source"
+      ],
+      "claim_ids": [
+        "original-scope",
+        "se-conditional-rule",
+        "se-angle-normalization",
+        "au-quantitative",
+        "au-display-scale",
+        "o09-moments",
+        "pr-interval"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-geometry",
+        "paper-power",
+        "paper-numbers",
+        "paper-package"
+      ],
+      "pages": 9
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 9
+    }
+  ],
+  "view_artifact": "sop"
+}
