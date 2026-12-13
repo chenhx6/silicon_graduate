@@ -13,7 +13,7 @@ canonical_source: "Original single-point P–ADO gain and control analysis, 2026
 year: 2026
 citation_key: PADOGainControls20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/manifest.json"
-raw_sha256: "a5e7edfbf030f281cb493442e3a45a6255e805b1becdf18e668ad41e63f444ff"
+raw_sha256: "b060065d581364700ce6658dad2e037bb9d3100a44ae5c694b7803c8b7bbde9e"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-original-transfer-20261213-source, pado-se-sort-provenance-20261213-source, pado-se-full-bin-20261213-source]
@@ -42,6 +42,7 @@ Wiki 原单点 P–ADO 课题，2026 年 12 月 13 日增益与对照检验。�
 | PGC-2 | Se 原 812.8 纯 E2 控制的刊值 $1.72(13)$。若干净 665.8 分析门和等对权实际共享，任意规则均匀环方位配置且 $g\leq1$ 的候选控制比至多 1.254105，无法达到其二误差下沿。原谱只核共有显示门，实际分析门未核。 | source-audit and model-result | two primary figures and directed pure angular correlation | [Se 控制线](../../raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/se-controls/README.md) |
 | PGC-3 | Pr 813.2 的候选固定正矩阵，清洁 796.4 首发、目标与 726.0 纯线共用同一掩码和取向，在原中心约 $-0.36$ 且精确控制 $R_{726}=1.31$ 时，原两项误差仍保留纯 E2 和正负全尾 $\lvert\delta\rvert\ge10^4$。需要 75.5°–133.6° 有序块的近反向集中约 99.54%。 | model-result | directed finite aperture and shared-control inverse | [Pr 共享掩码检验](../../raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/pr/README.md) |
 | PGC-4 | 固定原拟合度量并允许原均值、方差和相关匹配但不固定分布，16 个 $\lvert\delta_0\rvert=5,10$ 原注入档在每个相关都有共同的失败抽样律，严格报告上界至多 61.03020%，零相关共同律至多 26.44522%。原高斯台账无变化。 | mathematical-result | directed forbidden boxes and exact mixtures with stipulated moments | [原注入矩界](../../raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/injections/proof.md) |
+| PGC-5 | Se 同一物理候选扩大至角比增益 $[0.975,1]$。加密拟合及 Hermite 复算后，145 格规则对高斯 $\lvert\rho\rvert\leq1/32$ 的全域覆盖和完整格严格功效分别至少为 68.272% 和 68.29714720%。原点确定报 $[-1.584,-1.1002]$，另一格采用冻结随机化。 | model-result | widened-band fit replay with matched joint coverage and power | [更宽增益带追加证书](../../raw/writing/pado/20261201-research/response-profile-study/pado-gain-and-controls-20261213/gain/README.md) |
 
 ## Competing Interpretations and Limitations
 
