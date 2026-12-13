@@ -8059,3 +8059,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — 等保留物理闭合与有限孔径的单点证书
 
 - Se 783.5 得到全域覆盖、保全部拟合和原 20% 严格窄报的等保留确定性表。独立有向验收与两点功效上界入档。Au 462.01 有限孔径、等响应高斯功效和 Pr 813.2 全有序槽的定号及同律结果写入新版报告与作者稿。原全套未通过，继续保持原生目标。稳定指针 `main` / `research: certify equal-retention PADO precision and aperture limits`。
+
+## 2026-12-13 — 真均值局部窄报及原四峰面积协方差
+
+- 证明 Se 783.5 等保留固定候选在原误差中可对非零真均值邻域逐态给原 20% 窄报。开放源审计核清原选门、联合协方差与标记重叠的证据边界。全印刷真均值格的零相关定向上界和像外控制另档。新版中文报告和作者稿完成核验，原目标继续。稳定指针 `main` / `research: certify Se neighborhood precision and audit original covariance`。

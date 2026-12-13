@@ -354,6 +354,12 @@
       "contract": "outputs/plans/20261213-pado-closure-aperture/contract.json",
       "receipt": "outputs/plans/20261213-pado-closure-aperture/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-mean-neighborhood-20261213",
+      "contract": "outputs/plans/20261213-pado-mean-neighborhood/contract.json",
+      "receipt": "outputs/plans/20261213-pado-mean-neighborhood/qa.local.json",
+      "active": true
     }
   ]
 }
