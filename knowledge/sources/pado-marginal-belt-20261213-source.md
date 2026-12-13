@@ -13,7 +13,7 @@ canonical_source: "Single-point P–ADO marginal transport and original-input pr
 year: 2026
 citation_key: PADOMarginalBelt20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/manifest.json"
-raw_sha256: "05704e4d2a862f35cca3e0fbd539dde0b2366935a41dd03450b2c8fac7f9bea9"
+raw_sha256: "a012041616dceb688ab7bc430c94e1fa827e04242d6299b6193c10ac4e0d3ee4"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-directional-width-20261213-source, pado-directional-marginals-20261213-source, pado-se-original-sort-audit-20261212-source, pado-frozen-alias-replay-20261210-source]
@@ -44,6 +44,7 @@ Biswas 等，《Physics Letters B》881, 140929 (2026)，主文 Fig. 1 和 PDF �
 | PMB-4 | 精确高斯边缘下，格外追加按原误差 4.4 倍的矩形全取向投影，并保留全部全局拟合，覆盖至少 68.2701795%。格外模拟读数 $(0.14,0.39)$ 得有限有号外包 $[-2.25,-0.94]$。 | model-result | tail bound and directed global projection | [格外原误差复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/fallback/README.md) |
 | PMB-5 | 原刊寿命、逐对停止时间至多 4.70 ps、静止峰全接收条件下，783.5/812.8 的在飞末级光子比例至多约 18.30%、5.12%。仅有两窗多普勒失收且增益至多 1.165 时，候选纯线角比低于 1.574。共享掩码且资格角比至少 1.59，还要求至少一对曝光至多约 79.18% 名义值。 | model-result | original lifetime locators and independent acceptance calculation | [原件和候选模型](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-terminal/README.md) |
 | PMB-6 | O09 的 $+5$ 与约 $-0.464358$ 精确同点。在规则可见输入同律时，原 $[4,6]$ 窄窗的严格成功率至多 31.73%。仅给原矩时，独立对称连续误差的见证使原度量两档最坏严格率为零。任意正定二次度量的另证给 P10 为零、P20 至多 2.213623%。 | model-result | exact inverse and independent moment-matched adversaries | [原共同律及两种度量回放](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/o09/README.md) |
+| PMB-7 | 只固定两项原前两矩时，联合残差圆盘的全域覆盖至少 68.27975%。同一候选响应下原点得 $[-1.68,-1.075]$，对应 E2 强度份额 53.61%–73.84%。整集支持负号且 E2 占优，仍超出原规定严格宽度。 | model-result | second-moment probability bound and directed full-domain projection | [两点外侧排除](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/moment-projection/README.md) |
 
 ## Competing Interpretations and Limitations
 
