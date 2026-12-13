@@ -390,6 +390,12 @@
       "contract": "outputs/plans/20261213-pado-calibration-frontiers/contract.json",
       "receipt": "outputs/plans/20261213-pado-calibration-frontiers/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-pair-exposure-20261213",
+      "contract": "outputs/plans/20261213-pado-pair-exposure/contract.json",
+      "receipt": "outputs/plans/20261213-pado-pair-exposure/qa.local.json",
+      "active": true
     }
   ]
 }

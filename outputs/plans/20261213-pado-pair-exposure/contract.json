@@ -1,0 +1,641 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-pair-exposure-20261213",
+  "version": "1.1.0",
+  "title": "单点 P–ADO 原误差、配对响应和增益整带验收",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "integer",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "o09",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/fixed-design-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "reference-band",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/certificate-114.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-1165",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-gain/cert-frozen1165.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-115",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-gain/cert-frozen115.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-delivery",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-gain/verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "gain-upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-gain/multi-upper1165.json",
+      "kind": "data"
+    },
+    {
+      "id": "mask-mismatch",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-response/mask-mismatch.json",
+      "kind": "data"
+    },
+    {
+      "id": "pair-exposure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-response/pair-exposure.json",
+      "kind": "data"
+    },
+    {
+      "id": "unit-gain-alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-response/common-weights.json",
+      "kind": "data"
+    },
+    {
+      "id": "projected-interval",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-response/projected-interval.json",
+      "kind": "data"
+    },
+    {
+      "id": "projected-fits",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-response/projected-fits.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/pr/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-spectra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/au/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "pr-original",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr supplementary.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "au-original",
+      "path": "raw/papers/2022_Guo et al_Probing the nature of the conjectured low-spin wobbling bands in atomic nuclei supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-pair-exposure/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-pair-exposure/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-pair-exposure/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "exposure-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-pair-exposure.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/se-gain-bands.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round10/report-build-checked/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-pair-exposure/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-pair-exposure/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pair-exposure-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round10/paper-build-checked/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-pair-exposure/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-pair-exposure/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "parent": null,
+      "title": "研究证据",
+      "heading": "研究证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "中文报告与稿件",
+      "heading": "中文报告与稿件",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原单点在什么实验响应和误差条件下达到原定量宽度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "reference-band",
+        "gain-1165",
+        "gain-115",
+        "gain-delivery",
+        "gain-upper",
+        "se-original",
+        "mask-mismatch",
+        "pair-exposure",
+        "unit-gain-alias",
+        "projected-interval",
+        "projected-fits",
+        "pr-proof",
+        "pr-original",
+        "au-spectra",
+        "au-original"
+      ],
+      "presentation": "拟合全域、重复精度及原分选核验",
+      "acceptance": [
+        "original-scope",
+        "se-extended-gain",
+        "se-mask-test",
+        "se-known-gain",
+        "se-bounded-exposure",
+        "pr-fixed-width",
+        "au-error-shape",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "reference-band",
+        "gain-1165",
+        "gain-115",
+        "gain-delivery",
+        "gain-upper",
+        "se-original",
+        "mask-mismatch",
+        "pair-exposure",
+        "unit-gain-alias",
+        "projected-interval",
+        "projected-fits",
+        "pr-proof",
+        "pr-original",
+        "au-spectra",
+        "au-original"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告和稿件是否可读、可复算？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "中文 XeLaTeX 报告、稿件、源码和实际页图",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-source",
+        "paper-source",
+        "paper-numbers",
+        "report-figure",
+        "paper-figure",
+        "exposure-figure"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-visual",
+        "paper-visual",
+        "paper-package",
+        "report-build",
+        "paper-build"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-scope",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.3173",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "scope",
+          "locator": "冻结原实验和宽度的验收",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "integer",
+          "locator": "40 integer rows",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "40 half-integer source rows",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 experimental or control rows",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "o09",
+          "locator": "original O09 equal-observation counterexample",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "冻结原响应和指定共同误差律",
+      "alternative": "态依赖误差需独立资格",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-extended-gain",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.87",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "reference-band",
+          "locator": "earlier deterministic table up to 1.14",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "gain-1165",
+          "locator": "exact global arcs, repeat arcs and all fits",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "gain-115",
+          "locator": "second positive band",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "gain-delivery",
+          "locator": "exact schedule and independent quadrature",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "gain-upper",
+          "locator": "method-independent upper bound",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "SI II and Table I",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "清洁跨环等配对响应，观测前抽签，相关绝对值至多 1/32",
+      "alternative": "未知真实逐对曝光可能改变宽度精度",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-mask-test",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.306465",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "mask-mismatch",
+          "locator": "same-ring polygon corners",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "pair-exposure",
+          "locator": "nominal floors and pair-vertex contrast",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "reference 812.8 and 783.5",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "两条线共用清洁末级门和标量增益",
+      "alternative": "分析门、逐类配对权或响应可变",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-known-gain",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "2.08",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "unit-gain-alias",
+          "locator": "same unit scalar gain across models, distinct positive masks and same target and control",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "target and pure line original angle ratio",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "两态共享目标误差律且响应权重未识别",
+      "alternative": "若曝光已独立定标，针对实际权重复核",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-bounded-exposure",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "最坏左、右宽分别为 0.23、0.20",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "projected-interval",
+          "locator": "full signed projection of the original target rectangle",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "projected-fits",
+          "locator": "all zero-residual solutions at the observed point",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "unit-gain-alias",
+          "locator": "known feasible anchor for zero residual in the qualified response family",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "at least 40 percent individual exposure and pure-control true-mean band at the declared shared clean gate",
+      "alternative": "strict repeat rate under this different full response family is unverified",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pr-fixed-width",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "65.14204",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-proof",
+          "locator": "fixed exact anchor, full resultant and conditional normal testing",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "pr-original",
+          "locator": "813.2 gate, 726.0 original control",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "特定清洁先发门和曝光，已知或未知每个共同高斯相关",
+      "alternative": "原分选仍待证明为同响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-error-shape",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "1.386",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-spectra",
+          "locator": "display spectral contrast and rational count likelihood inequalities",
+          "lineage": "frozen primary input or independent/directed replay"
+        },
+        {
+          "artifact": "au-original",
+          "locator": "Fig. 1(g–l) and noise discussion",
+          "lineage": "frozen primary input or independent/directed replay"
+        }
+      ],
+      "limitations": "显示图读和干净计数似然的物理边界",
+      "alternative": "邻峰分解、本底和联合误差尚缺",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "reference-band",
+        "gain-1165",
+        "gain-115",
+        "gain-delivery",
+        "gain-upper",
+        "se-original",
+        "mask-mismatch",
+        "pair-exposure",
+        "unit-gain-alias",
+        "projected-interval",
+        "projected-fits",
+        "pr-proof",
+        "pr-original",
+        "au-spectra",
+        "au-original",
+        "report-source",
+        "paper-source"
+      ],
+      "claim_ids": [
+        "original-scope",
+        "se-extended-gain",
+        "se-mask-test",
+        "se-known-gain",
+        "se-bounded-exposure",
+        "pr-fixed-width",
+        "au-error-shape"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "exposure-figure",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "exposure-figure"
+      ],
+      "pages": 6
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 6
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package"
+      ],
+      "pages": 8
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 8
+    }
+  ],
+  "view_artifact": "sop"
+}

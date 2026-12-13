@@ -8085,3 +8085,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-13 08:55] research | certify a joint P–ADO gain band and original response tests
 
 - 保持唯一题设、原角组、原误差和逐例台账。复算 Se 整段增益表、计入 Pr 控制误差、核验 Au E2 对手和 Se 同能相加，交付两份中文 PDF 与源码。原生研究目标继续。
+
+## [2026-12-13 10:05] research | certify P–ADO gain mixtures and pair-exposure limits
+
+- 保原题、原两量、误差和物理域。复放硒增益上沿 1.165 的严格抽签规则，核查单位标量增益下逐对曝光反例、镨唯一拟合宽度与金的选门似然。两份中文 PDF 和源码核验。原生目标继续。
