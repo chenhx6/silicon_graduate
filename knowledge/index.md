@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-product-20261214-source]] — 硒同环效率路径、95 格幅比报告及纯线转用检验。
 - [[pado-se-free-weights-20261213-source]] — 原硒单点的曝光阈值、两态精度界和纯线转用。
 - [[pado-marginal-belt-20261213-source]] — 硒两条高斯边缘的确定性窄报、原末级门与 O09 独立矩界。
 - [[pado-directional-marginals-20261213-source]] — 硒方向表的高斯边缘零协方差反例。
