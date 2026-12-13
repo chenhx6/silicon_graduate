@@ -13,7 +13,7 @@ canonical_source: "P–ADO rounded precision and original Pr gates package, 2026
 year: 2026
 citation_key: PADOSeRoundedCertificates20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-se-rounded-certificates-20261213/manifest.json"
-raw_sha256: "0a716fd396861d059ba0ded42b895f3b436958daa64007ecc0b3c75c4133e860"
+raw_sha256: "2e012742491185963956d76f62dc4bdecf10e30236c2e5196681738f83fbd710"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-mean-neighborhood-20261213-source, pado-closure-aperture-20261213-source, pado-fixed-sort-precision-20261213-source]
