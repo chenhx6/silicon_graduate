@@ -8097,3 +8097,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-13 12:32] research | certify the P–ADO directional belt for broad Se exposures
 
 - 原两观测、误差和全取向保持。全 Gaussian 相关下验证硒宽资格族方向接受区，复算零协方差原矩反例、等权镨及金正反门原宽度。作者稿、研究报告和证书归档。原目标继续。
+
+## [2026-12-13 12:55] research | verify Gaussian marginal limits of the directional P–ADO table
+
+- 用有限最小割及零协方差的确切连续耦合核验同一方向报告规则的最坏严格重复率。区域与原误差保持。
