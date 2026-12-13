@@ -402,6 +402,12 @@
       "contract": "outputs/plans/20261213-pado-directional-width/contract.json",
       "receipt": "outputs/plans/20261213-pado-directional-width/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-marginal-belt-20261213",
+      "contract": "outputs/plans/20261213-pado-marginal-belt/contract.json",
+      "receipt": "outputs/plans/20261213-pado-marginal-belt/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -8101,3 +8101,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-13 12:55] research | verify Gaussian marginal limits of the directional P–ADO table
 
 - 用有限最小割及零协方差的确切连续耦合核验同一方向报告规则的最坏严格重复率。区域与原误差保持。
+
+
+## [2026-12-13 13:51] research | certify single-point P–ADO with Gaussian marginal uncertainty
+
+- 固定原两数与误差，独立复算硒 98 格全域覆盖、原严格宽度、非高斯清洁计数边缘、两张旧表漏盖反例及格外有限回退。核原刊末级门、O09 可见同律和独立对称矩证书，完成报告与作者稿。原全套严格验收仍未过。

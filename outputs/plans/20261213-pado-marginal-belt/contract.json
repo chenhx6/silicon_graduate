@@ -1,0 +1,584 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-marginal-belt-20261213",
+  "version": "1.0.0",
+  "title": "两条高斯边缘下的单点 P–ADO 定量检验",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "integer",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "o09",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/o09/witness.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-exact",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/deterministic-98-proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-independent",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-review/se-independent.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-slack",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/coverage-cdf-distance-002.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-counts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/counts/nominal-counts.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-asym",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/coverage-cdf-asym.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-fallback",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/fallback/amended.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-terminal",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-terminal/se-terminal.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "fit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/fit-checked.json",
+      "kind": "data"
+    },
+    {
+      "id": "image",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/image-reverified.json",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-marginal-belt/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-marginal-belt/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-marginal-belt/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/ledger.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-marginal-belt.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-belt-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-marginal-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/se-marginal-belt.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round12/report-build-verified-final/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-marginal-belt/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-marginal-belt/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round12/paper-build-verified-final/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-marginal-belt/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-marginal-belt/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "parent": null,
+      "title": "研究证据",
+      "heading": "研究证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "中文研究报告和作者稿",
+      "heading": "中文研究报告和作者稿",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原单点在什么响应与误差律下能报告窄幅比？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "se-exact",
+        "se-independent",
+        "fit",
+        "image",
+        "se-original",
+        "se-slack",
+        "se-counts",
+        "se-asym",
+        "se-fallback",
+        "se-terminal",
+        "o09",
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment"
+      ],
+      "presentation": "全域输运覆盖、全真均值格原宽度、原分选检验与原同点边界",
+      "acceptance": [
+        "se-marginal-coverage",
+        "nearly-gaussian-marginals",
+        "count-model",
+        "se-fallback",
+        "se-terminal-bound",
+        "o09-joint-law",
+        "full-ledger",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "se-exact",
+        "se-independent",
+        "fit",
+        "image",
+        "se-original",
+        "se-slack",
+        "se-counts",
+        "se-asym",
+        "se-fallback",
+        "se-terminal",
+        "o09",
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "ledger",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "中文报告和作者稿能否直接阅读和重编译？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "原逐例台账、XeLaTeX、图件和真实页图",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-source",
+        "paper-source",
+        "ledger",
+        "paper-numbers",
+        "report-figure",
+        "paper-belt-figure",
+        "paper-marginal-figure"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-visual",
+        "paper-visual",
+        "paper-package",
+        "report-package",
+        "report-build",
+        "paper-build"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "se-marginal-coverage",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "72.3553",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-exact",
+          "locator": "38 continuous arcs, deterministic 98 cells and Fréchet strict bound",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "se-independent",
+          "locator": "independent vertex and coverage replay",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "fit",
+          "locator": "full global fit in every printed cell",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "image",
+          "locator": "continuous physical-image coverage",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "Table I, the two original measurements and lines",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "clean 665.8-keV gate and declared candidate cross-ring exposure family",
+      "alternative": "actual sorted experimental response has not been identified",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "nearly-gaussian-marginals",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "71.5553",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-slack",
+          "locator": "outward potentials over the CDF ball of radius 0.002",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "uniform deviation for each original Gaussian marginal CDF and declared response",
+      "alternative": "published standard errors alone do not bound the CDF distance",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "count-model",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "69.5553",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-counts",
+          "locator": "original polarization sensitivity and directed count CDF bounds",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "se-asym",
+          "locator": "asymmetric CDF tolerance through all physical arcs",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "illustrative clean count marginals matched to original mean and standard deviation",
+      "alternative": "background and net-peak distribution remain unverified",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-fallback",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.2701795",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-fallback",
+          "locator": "original coverage margin and example outside the table",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "exact Gaussian marginal tails and declared response",
+      "alternative": "the wider CDF class uses the original fallback",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-terminal-bound",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "1.574",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-terminal",
+          "locator": "main p. 5, supplement pp. 5 and 16, two-window upper",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "per-pair stop-time limit, qualified angle kernel and full stationary peak acceptance",
+      "alternative": "actual stopping-time tail and original sort are missing",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "o09-joint-law",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "o09",
+          "locator": "original visible common law, exact-root and moment certificates",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "scope",
+          "locator": "original observations, geometry and global fit criterion",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "integer",
+          "locator": "40 case reconciliation",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "frozen response and equally distributed visible pair",
+      "alternative": "state-dependent visible likelihood requires an independent measurement model",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "full-ledger",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "27 档排除",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "integer",
+          "locator": "40 original rows",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "40 half-integer supplementary rows",
+          "lineage": "frozen original or reproduced calculation"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 experimental and pure controls",
+          "lineage": "frozen original or reproduced calculation"
+        }
+      ],
+      "limitations": "declared baseline work models and candidate responses",
+      "alternative": "no claim of a validated real response for all lines",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "se-exact",
+        "se-independent",
+        "fit",
+        "image",
+        "se-original",
+        "se-slack",
+        "se-counts",
+        "se-asym",
+        "se-fallback",
+        "se-terminal",
+        "o09",
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "report-source",
+        "paper-source",
+        "ledger"
+      ],
+      "claim_ids": [
+        "se-marginal-coverage",
+        "nearly-gaussian-marginals",
+        "count-model",
+        "se-fallback",
+        "se-terminal-bound",
+        "o09-joint-law",
+        "full-ledger"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "ledger",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "ledger",
+        "report-package"
+      ],
+      "pages": 5
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 5
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-numbers",
+        "paper-package",
+        "paper-belt-figure",
+        "paper-marginal-figure",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-numbers",
+        "paper-package",
+        "paper-belt-figure",
+        "paper-marginal-figure"
+      ],
+      "pages": 10
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 10
+    }
+  ],
+  "view_artifact": "sop"
+}

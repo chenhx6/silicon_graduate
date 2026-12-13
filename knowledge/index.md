@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-marginal-belt-20261213-source]] — 硒两条高斯边缘的确定性窄报、原末级门与 O09 独立矩界。
 - [[pado-directional-marginals-20261213-source]] — 硒方向表的高斯边缘零协方差反例。
 - [[pado-directional-width-20261213-source]] — 硒宽曝光族的全高斯相关正证、原矩反例、等权镨与金的正反门。
 - [[pado-ordered-pair-diagnostic-20261213-source]] — 硒原点两套响应的纯线有序角对判别及独立净事例量级。
