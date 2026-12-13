@@ -438,6 +438,12 @@
       "contract": "outputs/plans/20261214-pado-se-calibration-path/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-calibration-path/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-point-frontier-20261214",
+      "contract": "outputs/plans/20261214-pado-point-frontier/contract.json",
+      "receipt": "outputs/plans/20261214-pado-point-frontier/qa.local.json",
+      "active": true
     }
   ]
 }

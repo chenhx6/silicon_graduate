@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-08
 ---
 
+## 2026-12-14 — 原两自旋的点估计必要条件
+
+[[pado-point-frontier-20261214-source]] 80 行十候选检验及半整数连续椭圆投影完成。125 度整数三态有两两可过、三态最优最差仅 63.1983% 的反例。原半整数连续拟合中心 22 档达标，原严格验收仍为整数 4/36、半整数 13/27、实验和对照 25 行。后续优先核整数全局拟合中心的逐态精度与区间增量，目标保持进行。 [报告、作者稿和复算](../raw/writing/pado/20261201-research/response-profile-study/pado-point-frontier-20261214/README.md)
+
 ## 2026-12-14 — 硒连续混合曝光和点估计量
 
 [[pado-se-calibration-path-20261214-source]] 全路径原点精确根连续，按相对误差取代表值约 $-2.11906$。已证 7.5% 联合高斯短路径和 0.2% 任意高斯边缘短路径的整格严格成功。41% 有格内上界，原已允许全路径有点估计限制。下一步核可转用的近臂计数与两短段之间的精度界。原全套未通过，原生目标继续。 [图文与作者稿](../raw/writing/pado/20261201-research/response-profile-study/pado-se-calibration-path-20261214/README.md)
