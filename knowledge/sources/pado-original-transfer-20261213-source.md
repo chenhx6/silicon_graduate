@@ -13,7 +13,7 @@ canonical_source: "P–ADO original response transfer and directed coverage stud
 year: 2026
 citation_key: PADOOriginalTransfer20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/manifest.json"
-raw_sha256: "8e99840ca7fadb62930ff029ff69b56143889fd79b3ea89ab959efe993d6d79f"
+raw_sha256: "671f4f1f045b71c86389cbbc5531123667c0ec5ff639bd3da64c4a978ceb95c4"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-se-full-bin-20261213-source, pado-se-compton-mask-20261213-source, pado-closure-aperture-20261213-source]
@@ -42,6 +42,7 @@ Wiki 单点 P–ADO 自主研究，2026 年 12 月 13 日复算。实验输入�
 | POT-2 | Au 462.01 的两刊图未校正远近面积比约 0.02895 和 0.03302。角比原印刷值加轴读包络可给原候选计数修正；它与响应中剩余相对增益分开。 | source-audit | original angular panel ordinate reconstruction | [两面板提取](../../raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/angular-display.json) |
 | POT-3 | Au 462.01 在声明的全连续响应族及共同高斯相关 $[-1,1]$ 下，完整印刷真均值格为参考时，原 $\pm0.10$ 严格重复至多 60.82651%。竞争态幅比 $-0.483$，似然距离至多 0.75，独立复振幅作实例重放。 | model-result | directed finite aperture and Neyman–Pearson bound | [Au 有向证明](../../raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/au/README.md) |
 | POT-4 | O09 在固定认证拟合度量下，仅知原中心和边缘方差时，P10、P20 严格重复上界分别为 $4713/9872$ 和 $18777/38288$，约 47.74109%、49.04148%。显式停止计数给全耦合输运上界。 | mathematical-result | directed failure mask and moment certificate | [非高斯与计数律](../../raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/o09/proof.md) |
+| POT-5 | Se 跨环未知增益 $[0.95,1]$ 的一张确定性表全域覆盖至少 68.27436904%，完整格严格重复下界为 59.39928004%。未知增益 $[0.98,1]$ 的另一张表虽有 72.32527% 严格动作概率下界，高馈入竞争态的原误差覆盖却至多 63.82361%。 | model-result | frozen-rule counterexample with directed probability | [增益试算和欠覆盖见证](../../raw/writing/pado/20261201-research/response-profile-study/pado-original-transfer-20261213/se/README.md) |
 
 ## Competing Interpretations and Limitations
 
