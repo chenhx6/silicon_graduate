@@ -8093,3 +8093,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-13 11:00] research | verify Se ordered-control marks and rectangle repeat limits
 
 - 为两条硒同点态构造纯线角对分类分数，并用原误差下连续配对竞争态检验宽响应族的矩形报告重复精度。
+
+## [2026-12-13 12:32] research | certify the P–ADO directional belt for broad Se exposures
+
+- 原两观测、误差和全取向保持。全 Gaussian 相关下验证硒宽资格族方向接受区，复算零协方差原矩反例、等权镨及金正反门原宽度。作者稿、研究报告和证书归档。原目标继续。

@@ -396,6 +396,12 @@
       "contract": "outputs/plans/20261213-pado-pair-exposure/contract.json",
       "receipt": "outputs/plans/20261213-pado-pair-exposure/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-directional-width-20261213",
+      "contract": "outputs/plans/20261213-pado-directional-width/contract.json",
+      "receipt": "outputs/plans/20261213-pado-directional-width/qa.local.json",
+      "active": true
     }
   ]
 }

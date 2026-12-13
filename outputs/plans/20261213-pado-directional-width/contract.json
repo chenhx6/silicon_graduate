@@ -1,0 +1,551 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-directional-width-20261213",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的方向接受区及三核原宽度",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "integer",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "o09",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/fixed-design-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "old-rectangle",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-ordered-pair-diagnostic-20261213/repeat-continuous-rivals.json",
+      "kind": "data"
+    },
+    {
+      "id": "geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/se-directional/geometric-proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "image",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/se-directional/image-verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "power",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/se-directional/published-rule.json",
+      "kind": "data"
+    },
+    {
+      "id": "moments",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/se-moment/moment-verification.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-uniform",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/pr/uniform.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-publication",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/pr/publication.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-width",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/au/width.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-exposure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/au/exposure.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "pr-original",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr supplementary.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "au-original",
+      "path": "raw/papers/2022_Guo et al_Probing the nature of the conjectured low-spin wobbling bands in atomic nuclei supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-directional-width/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-directional-width/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-directional-width/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/se-direction.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round11/report-build-delivery/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-directional-width/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-directional-width/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-directional-width-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round11/paper-build-delivery/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-directional-width/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-directional-width/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "parent": null,
+      "title": "研究证据",
+      "heading": "研究证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "中文研究报告和作者稿",
+      "heading": "中文研究报告和作者稿",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "保原观测时哪些响应族和误差律达到原严格精度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "geometry",
+        "image",
+        "power",
+        "old-rectangle",
+        "se-original",
+        "moments",
+        "pr-uniform",
+        "pr-publication",
+        "pr-original",
+        "au-exposure",
+        "au-width",
+        "au-original"
+      ],
+      "presentation": "方向覆盖、逐态宽度、原矩反例与原分选核验",
+      "acceptance": [
+        "original-scope",
+        "se-wide-power",
+        "se-moments",
+        "pr-uniform",
+        "au-physical",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "geometry",
+        "image",
+        "power",
+        "old-rectangle",
+        "se-original",
+        "moments",
+        "pr-uniform",
+        "pr-publication",
+        "pr-original",
+        "au-exposure",
+        "au-width",
+        "au-original"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告、作者稿与源码可读且一致吗？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "中文图文 PDF、XeLaTeX 源和实际页图",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-source",
+        "paper-source",
+        "paper-numbers",
+        "report-figure",
+        "paper-figure"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-visual",
+        "paper-visual",
+        "paper-package",
+        "report-build",
+        "paper-build"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-scope",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "31.73",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "scope",
+          "locator": "原输入和验收条件",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "integer",
+          "locator": "原 40 档",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "补充半整数 40 档",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "三核 25 个实验和对照",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "o09",
+          "locator": "原 O09 同律",
+          "lineage": "frozen original data or independently replayed physical proof"
+        }
+      ],
+      "limitations": "原条件与误差律",
+      "alternative": "态依赖额外信息需独立证据",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-wide-power",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "73.4122",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "geometry",
+          "locator": "both sign charts, 9 blocks, true mean enclosure",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "image",
+          "locator": "image of every observation point in every finite block",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "power",
+          "locator": "joint normal conditional enclosure across all correlations",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "old-rectangle",
+          "locator": "fixed raw-error rectangle repeat bound",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "原两数及纯线 table I",
+          "lineage": "frozen original data or independently replayed physical proof"
+        }
+      ],
+      "limitations": "固定设计、联合高斯和指定候选曝光",
+      "alternative": "实测需门与逐对响应核定",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-moments",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.66083956",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "moments",
+          "locator": "rounded zero-covariance and smooth law exact masses",
+          "lineage": "frozen original data or independently replayed physical proof"
+        }
+      ],
+      "limitations": "保留两个原标准差、零协方差及所有全局根宽度",
+      "alternative": "允许误差形状随物理态变化",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pr-uniform",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.23205",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-uniform",
+          "locator": "fixed uniform physical candidates and complementary Gaussian correlation subranges",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "pr-publication",
+          "locator": "axis digitization, exposure-equivalent permutations",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "pr-original",
+          "locator": "Table I, Fig. 4 and gate",
+          "lineage": "frozen original data or independently replayed physical proof"
+        }
+      ],
+      "limitations": "洁净共同门与相应纯线资格的候选",
+      "alternative": "实际分选未知",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-physical",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "59.282",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-exposure",
+          "locator": "reciprocal gate exposure and 400 fraction",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "au-width",
+          "locator": "full rounded true-mean cell for 376.7",
+          "lineage": "frozen original data or independently replayed physical proof"
+        },
+        {
+          "artifact": "au-original",
+          "locator": "Fig. 1(a,b,e,g,h) and Fig. 2",
+          "lineage": "frozen original data or independently replayed physical proof"
+        }
+      ],
+      "limitations": "配对能窗、计数尺度和有限孔径候选",
+      "alternative": "分臂净峰、实际响应和联合误差未核定",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "integer",
+        "halfspin",
+        "experiment",
+        "o09",
+        "geometry",
+        "image",
+        "power",
+        "old-rectangle",
+        "se-original",
+        "moments",
+        "pr-uniform",
+        "pr-publication",
+        "pr-original",
+        "au-exposure",
+        "au-width",
+        "au-original",
+        "report-source",
+        "paper-source"
+      ],
+      "claim_ids": [
+        "original-scope",
+        "se-wide-power",
+        "se-moments",
+        "pr-uniform",
+        "au-physical"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure"
+      ],
+      "pages": 3
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 3
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package"
+      ],
+      "pages": 9
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 9
+    }
+  ],
+  "view_artifact": "sop"
+}
