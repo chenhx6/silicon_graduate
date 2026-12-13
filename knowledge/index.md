@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-calibration-path-20261214-source]] — 硒连续曝光的精确原像、共用严格报告和点估计界。
 - [[pado-se-five-ring-20261214-source]] — 五环谱、分段互易曝光、84 格精度和竞争解。
 - [[pado-se-reciprocal-20261214-source]] — 同一组全角伴随权、纯线四项核验、精确双根和增益灵敏度。
 - [[pado-se-product-20261214-source]] — 硒同环效率路径、95 格幅比报告及纯线转用检验。

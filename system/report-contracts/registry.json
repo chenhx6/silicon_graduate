@@ -432,6 +432,12 @@
       "contract": "outputs/plans/20261214-pado-se-five-ring/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-five-ring/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-calibration-path-20261214",
+      "contract": "outputs/plans/20261214-pado-se-calibration-path/contract.json",
+      "receipt": "outputs/plans/20261214-pado-se-calibration-path/qa.local.json",
+      "active": true
     }
   ]
 }
