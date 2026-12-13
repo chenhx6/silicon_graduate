@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-common-rules-20261214-source]] 原 17 个正例在同一设计可共用规则。以方向分离量约束漏盖风险后，80 个无噪声中心的有限同号结果从 19 增至 49。
+
 [[pado-integer-centres-20261214-source]] 对 80 档分解出 49 档全局中心失败、14 档中心达标但区间失败和 17 档逐档严格正例。放开拟合中心后，两侧覆盖约束仍排除同样 63 档。
 
 [[pado-directional-marginals-20261213-source]] 在原硒方向表及曝光资格下，构造两边缘严格高斯且恰好零协方差的连续耦合。方向表在原精确中心的严格重复至多 67.79058917%，原印刷真均值格内一态至多 65.48967656%。其它规则的原精度仍待另核。
