@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-calibration-frontiers-20261213-source]] — Se 整段增益共用表与原分选核验、Pr 有限纯线对照及 Au 精度反证。
 - [[pado-gain-and-controls-20261213-source]] — 核 Se 受限增益正例和纯线边界、Pr 同掩码尾及原注入矩界。
 - [[pado-se-sort-provenance-20261213-source]] — 核原 Se 排序工具、分矩阵文字、公开数据入口和偏振刻度实现。
 - [[pado-original-transfer-20261213-source]] — Se 原分选归一、Au 连续孔径的原误差排除及 O09 的非高斯精度界。

@@ -384,6 +384,12 @@
       "contract": "outputs/plans/20261213-pado-gain-and-controls/contract.json",
       "receipt": "outputs/plans/20261213-pado-gain-and-controls/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-calibration-frontiers-20261213",
+      "contract": "outputs/plans/20261213-pado-calibration-frontiers/contract.json",
+      "receipt": "outputs/plans/20261213-pado-calibration-frontiers/qa.local.json",
+      "active": true
     }
   ]
 }

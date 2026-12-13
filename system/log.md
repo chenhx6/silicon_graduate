@@ -8081,3 +8081,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — Se 原误差增益正例及纯线对照
 
 - 复算 Se 的 140 格确定性规则及增益和相关带的全域正证。核纯线 812.8 条件增益排除、Pr 813.2 与 726.0 同掩码的大幅比尾和原注入矩混合极限。更新报告与作者稿。 [[pado-gain-and-controls-20261213-source]]
+
+## [2026-12-13 08:55] research | certify a joint P–ADO gain band and original response tests
+
+- 保持唯一题设、原角组、原误差和逐例台账。复算 Se 整段增益表、计入 Pr 控制误差、核验 Au E2 对手和 Se 同能相加，交付两份中文 PDF 与源码。原生研究目标继续。

@@ -1,0 +1,578 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-calibration-frontiers-20261213",
+  "version": "1.0.0",
+  "title": "单点 P–ADO 的整段增益共用表与三核原响应核验",
+  "artifacts": [
+    {
+      "id": "scope",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "document"
+    },
+    {
+      "id": "injections",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/original-40-reconciliation.json",
+      "kind": "data"
+    },
+    {
+      "id": "halfspin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-frontier-20261212-outside-controls/halfspin-40.json",
+      "kind": "data"
+    },
+    {
+      "id": "experiment",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/joint-exposure-noisy-controls-20261212/experimental-audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "alias",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/composite-belt-20261212/same-input/fixed-design-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-joint",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/certificate-114.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-joint109",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/certificate-109.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-pure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-gain/cross-pure-control-null.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-contrast",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-source/gain-contrast.json",
+      "kind": "data"
+    },
+    {
+      "id": "se-spectra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-source/window-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-control",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/pr/finite-control.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr-skew",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/pr/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-precision",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/au-precision/receipt.json",
+      "kind": "data"
+    },
+    {
+      "id": "au-independ",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/au-review/certificate.json",
+      "kind": "data"
+    },
+    {
+      "id": "original-icc",
+      "path": "raw/papers/gpt/query/20261212-pado-pr-au-public-data/rupnik-1998-187au.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "se-original",
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "pr-original",
+      "path": "raw/papers/2022_Lv et al_Evidence against the wobbling nature of low-spin bands in 135Pr supplementary.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "au-original",
+      "path": "raw/papers/2022_Guo et al_Probing the nature of the conjectured low-spin wobbling bands in atomic nuclei3.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-source",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-numbers",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/journal-npr/results.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-gain-bands.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/journal-npr/belt-precision.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-goal-round9/report-build-release/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-goal-round9/paper-build-release/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261213-pado-calibration-frontiers/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "parent": null,
+      "title": "研究证据",
+      "heading": "研究证据",
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "parent": null,
+      "title": "中文报告与稿件",
+      "heading": "中文报告与稿件",
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "原点在什么响应下能给出指定幅比精度？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "alias",
+        "se-joint",
+        "se-joint109",
+        "se-original",
+        "se-pure",
+        "se-contrast",
+        "se-spectra",
+        "pr-control",
+        "pr-skew",
+        "pr-original",
+        "au-precision",
+        "au-independ",
+        "original-icc",
+        "au-original"
+      ],
+      "presentation": "全域覆盖、严格宽度、同律反例和实验响应核查",
+      "acceptance": [
+        "scope-ledgers",
+        "same-point",
+        "se-wide",
+        "se-transfer",
+        "pr-finite",
+        "au-rival",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "alias",
+        "se-joint",
+        "se-joint109",
+        "se-original",
+        "se-pure",
+        "se-contrast",
+        "se-spectra",
+        "pr-control",
+        "pr-skew",
+        "pr-original",
+        "au-precision",
+        "au-independ",
+        "original-icc",
+        "au-original"
+      ],
+      "outputs": [
+        "report-source",
+        "paper-source",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "可核读、重编译及复算吗？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "报告与期刊稿及可独立编译源码包",
+      "acceptance": [
+        "report-build-check",
+        "report-visual-check",
+        "report-pdf-check",
+        "paper-build-check",
+        "paper-visual-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-source",
+        "paper-source",
+        "paper-numbers",
+        "report-figure",
+        "paper-figure"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "paper-pdf",
+        "report-log",
+        "paper-log",
+        "report-visual",
+        "paper-visual",
+        "paper-package",
+        "report-build",
+        "paper-build"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "scope-ledgers",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "补充半整数注入",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "scope",
+          "locator": "定量验收",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "injections",
+          "locator": "40 原整数逐例结果",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "halfspin",
+          "locator": "40 半整数逐例结果",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "experiment",
+          "locator": "25 实验和对照行",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "沿原误差、诊断条件及覆盖要求",
+      "alternative": "按源记录固定误差律范围",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "same-point",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.3173",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "alias",
+          "locator": "O09 反号精确同点和取向外包",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "同一响应及共同采样律",
+      "alternative": "态依赖误差需独立标定",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-wide",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.3480",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-joint",
+          "locator": "宽带拟合、全域覆盖、严格概率及哈希",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "se-joint109",
+          "locator": "较窄共用增益带",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "se-original",
+          "locator": "表 I 原 783.5 keV 两项误差和 §II",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "清洁跨环候选、声明的增益和高斯相关闭带",
+      "alternative": "原分选候选未核为实测响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "se-transfer",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "0.003349",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "se-pure",
+          "locator": "固定大增益带的两轴不相交",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "se-contrast",
+          "locator": "原控制误差的共同增益消元",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "se-spectra",
+          "locator": "1449.3 及近邻谱向量面积",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "限定共同洁净门及等跨环权，原分析门尚未定",
+      "alternative": "入窗污染、曝光或能量相加",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "pr-finite",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.3299",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "pr-control",
+          "locator": "原误差、±1% 增益和物理比较态",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "pr-skew",
+          "locator": "正权下小近反向比例反例",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "pr-original",
+          "locator": "表 1 726.0 keV",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "共用 796.4 keV 门与条件逐对曝光",
+      "alternative": "实际环、逐对曝光和控制峰分解仍需验证",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "au-rival",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "60.75",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au-precision",
+          "locator": "共同矩匹配、三高斯对手",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "au-independ",
+          "locator": "E2 对手和舍入覆盖反例",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "original-icc",
+          "locator": "Table II printed page 779",
+          "lineage": "frozen primary input or replay of the stated model"
+        },
+        {
+          "artifact": "au-original",
+          "locator": "Figure 3(b)",
+          "lineage": "frozen primary input or replay of the stated model"
+        }
+      ],
+      "limitations": "声明的有限孔径模型及各自误差律",
+      "alternative": "内部转换约束幅值而无符号并有不同来源结果",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "scope",
+        "injections",
+        "halfspin",
+        "experiment",
+        "alias",
+        "se-joint",
+        "se-joint109",
+        "se-original",
+        "se-pure",
+        "se-contrast",
+        "se-spectra",
+        "pr-control",
+        "pr-skew",
+        "pr-original",
+        "au-precision",
+        "au-independ",
+        "original-icc",
+        "au-original",
+        "report-source",
+        "paper-source"
+      ],
+      "claim_ids": [
+        "scope-ledgers",
+        "same-point",
+        "se-wide",
+        "se-transfer",
+        "pr-finite",
+        "au-rival"
+      ]
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "artifact": "report-visual",
+      "scope": "visual",
+      "targets": [
+        "report-source",
+        "report-pdf",
+        "report-figure"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "artifact": "paper-visual",
+      "scope": "visual",
+      "targets": [
+        "paper-source",
+        "paper-pdf",
+        "paper-figure",
+        "paper-numbers",
+        "paper-package"
+      ],
+      "pages": 8
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 8
+    }
+  ],
+  "view_artifact": "sop"
+}
