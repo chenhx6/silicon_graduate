@@ -13,7 +13,7 @@ canonical_source: "Single-point P–ADO marginal transport and original-input pr
 year: 2026
 citation_key: PADOMarginalBelt20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/manifest.json"
-raw_sha256: "a012041616dceb688ab7bc430c94e1fa827e04242d6299b6193c10ac4e0d3ee4"
+raw_sha256: "18b674f3ab98b730c8ca4847697873986ec4ef8c16bd3499005a0c0e512517f7"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-directional-width-20261213-source, pado-directional-marginals-20261213-source, pado-se-original-sort-audit-20261212-source, pado-frozen-alias-replay-20261210-source]

@@ -146,7 +146,7 @@
     },
     {
       "id": "report-log",
-      "path": "tmp/pado-goal-round12/report-build-verified-final/report.log",
+      "path": "tmp/pado-goal-round12/report-build-publication/report.log",
       "kind": "build-log"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "id": "paper-log",
-      "path": "tmp/pado-goal-round12/paper-build-verified-final/paper.log",
+      "path": "tmp/pado-goal-round12/paper-build-publication/paper.log",
       "kind": "build-log"
     },
     {
