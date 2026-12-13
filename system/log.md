@@ -8071,3 +8071,5 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — Se 完整真均值格与同环伴随差异
 
 - 在原 Se 783.5 误差、原角组和完整取向下，等保留候选的完整真均值格对绝对相关至多 1/64 达到覆盖及原 20% 严格验收。定向正反证、325 格拟合包络复算和康普顿同环掩码证据已保存。原主实验响应待核，O09 同律排除原注入全通过，原生目标继续。 [[pado-se-full-bin-20261213-source]] · [[pado-se-compton-mask-20261213-source]]
+
+- 第二套全同环偏振、跨环角比清洁响应以 153 格确定性规则通过完整格，得到原点 $[-1.588,-1.094]$。正负相关竞争态将零同环候选的未知相关带排除界推进到 0.036299。 [[pado-se-full-bin-20261213-source]]

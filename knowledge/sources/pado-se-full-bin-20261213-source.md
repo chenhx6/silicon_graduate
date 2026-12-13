@@ -13,7 +13,7 @@ canonical_source: "Se full-bin directed P–ADO inference and manuscript, 2026-1
 year: 2026
 citation_key: PADOSeFullMeanBin20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/manifest.json"
-raw_sha256: "ca80a8a8d5203176685e6794f99a9c62527542915ae3ea09c177739650f17ee7"
+raw_sha256: "8146479481ea2806b24c9198e02fbeb1c03d7b2c46ea7352fd8e2a76587a7be2"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-se-rounded-certificates-20261213-source, pado-se-compton-mask-20261213-source, pado-mean-neighborhood-20261213-source]
@@ -43,6 +43,8 @@ tags: [pado, se80, confidence, discrete-readout, correlation]
 | SFB-3 | 对固定原候选及每个共同正相关 $\rho\in[0.037740,0.038]$，全域覆盖 68.27% 的规则在完整真均值格内的最坏态严格重复至多 68.269990972%。允许随机化，并偏利计算格外的概率。 | model-result | directed upper bound with direct integration check | [规则无关的相关界](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/rho/README.md) |
 | SFB-4 | 允许康普顿同环伴随权在 $[0,1]$ 变化，原名义极角及 $3^\circ$ 半孔径候选均给 $[-30/13,-6/5]$ 外包，原两高斯边缘任意联合依赖的覆盖至少 68.29206341%，且该外包包住原闭舍入格全部全局拟合。 | model-result | marginal projection under continuous response uncertainty | [同环权的并集](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/se/README.md#同环伴随权未知时的并集反演) |
 | SFB-5 | 同时允许跨环角比尺度在 $[33/40,1]$ 变化，将两个观测的必要条件同时施加到同一组共享馈入。名义极角和 $3^\circ$ 半孔径均给 $[-30/13,-1.05]$ 外包，原误差覆盖至少 68.29206341%，保留负号与 $E2$ 占优。 | model-result | coupled population-polytope exclusion | [归一变化与联立裁剪](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/se/README.md#同环伴随权未知时的并集反演) |
+| SFB-6 | 若同一规则须覆盖不同物理态在对称带内可有的不同高斯相关，相关上限 0.036299 已排除完整真均值格的严格验收，规则无关上界为 68.26999881603%。保全部拟合的有限问题在 18 个真态和 25 个竞争态内可通过到半宽 0.02266，覆盖连续物理域的可达半宽仍为 1/64。 | model-result | mixed-correlation dual and finite positive benchmark | [对称带续算](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/rho/robust-band/README.md) |
+| SFB-7 | 全其它 Clover 等权偏振、跨环角比臂均值、$3^\circ$ 半孔径候选，同一原点报 $[-1.588,-1.094]$，代表性精确拟合 $-1.34002$。原对称误差和 $\lvert\rho\rvert\leq1/128$ 下，确定表的全域覆盖及完整格逐态严格窄报至少为 68.40936904%、76.09843194%。 | model-result | deterministic moving-fit certificate with independent continuum replay | [全同环固定规则](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/h1/README.md) |
 
 ## Competing Interpretations and Limitations
 

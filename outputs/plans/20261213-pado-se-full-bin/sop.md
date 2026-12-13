@@ -18,12 +18,12 @@ Contract: pado-se-full-bin-20261213 / 1.0.0
 | --- | --- |
 | reader_question | 在原点、原角组和原误差下，哪些幅比和精度可以核证？ |
 | metric_ids |  |
-| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, binned-power, bounded-pr747, transfer-pr747, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, se-rho-profile, wide-rho-coverage, wide-rho-power, main-rho-cover, main-rho-power, main-rho-audit, mask-aliases, mask-sources, fixed-cross, fixed-cross-cell, fixed-all, mask-union-points, mask-union-aperture, mask-gain-points, mask-gain-aperture, mask-joint-points, mask-joint-aperture, venue |
+| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, binned-power, bounded-pr747, transfer-pr747, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, se-rho-profile, wide-rho-coverage, wide-rho-power, main-rho-cover, main-rho-power, main-rho-audit, mask-aliases, mask-sources, fixed-cross, fixed-cross-cell, fixed-all, fixed-all-moving, fixed-all-atlas, fixed-all-alpha, robust-rho-upper, mask-union-points, mask-union-aperture, mask-gain-points, mask-gain-aperture, mask-joint-points, mask-joint-aperture, venue |
 | presentation | Se 的连续响应和原舍入，O09 的同律，N09 原容差和三核分选 |
-| acceptance | se-full-bin, se-full-bin-rho, se-deterministic, se-counting-covariance, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, au376-paired, pr747-caps, original-suite, complete-band-repeat, wide-band-repeat, mask-shift, mask-union, fixed-all-companions, angular-gain-range, science-check |
+| acceptance | se-full-bin, se-full-bin-rho, se-deterministic, se-counting-covariance, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, au376-paired, pr747-caps, original-suite, complete-band-repeat, wide-band-repeat, mask-shift, mask-union, fixed-all-companions, angular-gain-range, fixed-all-moving, unknown-rho-band, science-check |
 | depends_on |  |
 | owner | Codex |
-| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, binned-power, bounded-pr747, transfer-pr747, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, se-rho-profile, wide-rho-coverage, wide-rho-power, main-rho-cover, main-rho-power, main-rho-audit, mask-aliases, mask-sources, fixed-cross, fixed-cross-cell, fixed-all, mask-union-points, mask-union-aperture, mask-gain-points, mask-gain-aperture, mask-joint-points, mask-joint-aperture, venue |
+| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, binned-power, bounded-pr747, transfer-pr747, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, se-rho-profile, wide-rho-coverage, wide-rho-power, main-rho-cover, main-rho-power, main-rho-audit, mask-aliases, mask-sources, fixed-cross, fixed-cross-cell, fixed-all, fixed-all-moving, fixed-all-atlas, fixed-all-alpha, robust-rho-upper, mask-union-points, mask-union-aperture, mask-gain-points, mask-gain-aperture, mask-joint-points, mask-joint-aperture, venue |
 | outputs | report-source, paper-source, science |
 
 ### Node delivery
@@ -502,7 +502,7 @@ Contract: pado-se-full-bin-20261213 / 1.0.0
 
 ```json
 {
-  "alternative": "移动中心的严格重复仍未验证",
+  "alternative": "固定区间与圆盘投影为同一响应的不同规则",
   "artifact": "report-source",
   "audit_id": "science-check",
   "id": "fixed-all-companions",
@@ -567,6 +567,60 @@ Contract: pado-se-full-bin-20261213 / 1.0.0
 }
 ```
 
+### Check fixed-all-moving
+
+```json
+{
+  "alternative": "实际配对、增益及误差律待核定",
+  "artifact": "report-source",
+  "audit_id": "science-check",
+  "id": "fixed-all-moving",
+  "kind": "model-result",
+  "limitations": "全同环偏振、跨环角比、3 度半孔径的固定候选",
+  "needle": "76.09843194",
+  "sources": [
+    {
+      "artifact": "fixed-all-moving",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "153 格确定性表，146 个闭幅比片及原误差带"
+    },
+    {
+      "artifact": "fixed-all-atlas",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "完整真均值和观测格的移动中心约束"
+    },
+    {
+      "artifact": "fixed-all-alpha",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "对比较格遍历内转换系数"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check unknown-rho-band
+
+```json
+{
+  "alternative": "完整域的正构造到 1/64",
+  "artifact": "report-source",
+  "audit_id": "science-check",
+  "id": "unknown-rho-band",
+  "kind": "model-result",
+  "limitations": "已声明的清洁等保留零同环权，固定残差度量，状态允许不同相关",
+  "needle": "68.26999881603",
+  "sources": [
+    {
+      "artifact": "robust-rho-upper",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "正负两端覆盖竞争态的定向对偶及独立积分"
+    }
+  ],
+  "type": "claim"
+}
+```
+
 ### Check science-check
 
 ```json
@@ -591,7 +645,9 @@ Contract: pado-se-full-bin-20261213 / 1.0.0
     "mask-shift",
     "mask-union",
     "fixed-all-companions",
-    "angular-gain-range"
+    "angular-gain-range",
+    "fixed-all-moving",
+    "unknown-rho-band"
   ],
   "id": "science-check",
   "scope": "scientific",
@@ -635,6 +691,10 @@ Contract: pado-se-full-bin-20261213 / 1.0.0
     "fixed-cross",
     "fixed-cross-cell",
     "fixed-all",
+    "fixed-all-moving",
+    "fixed-all-atlas",
+    "fixed-all-alpha",
+    "robust-rho-upper",
     "mask-union-points",
     "mask-union-aperture",
     "mask-gain-points",

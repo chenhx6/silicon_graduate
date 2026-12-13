@@ -235,6 +235,26 @@
       "kind": "data"
     },
     {
+      "id": "fixed-all-moving",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/h1/verified-whole-cells.json",
+      "kind": "data"
+    },
+    {
+      "id": "fixed-all-atlas",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/h1/strict-atlas.json",
+      "kind": "data"
+    },
+    {
+      "id": "fixed-all-alpha",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/h1/fit-alpha-check.json",
+      "kind": "data"
+    },
+    {
+      "id": "robust-rho-upper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/rho/robust-band/upper-receipt.json",
+      "kind": "data"
+    },
+    {
       "id": "mask-union-points",
       "path": "raw/writing/pado/20261201-research/response-profile-study/pado-se-full-bin-20261213/se/mask-union-refined.json",
       "kind": "data"
@@ -402,6 +422,10 @@
         "fixed-cross",
         "fixed-cross-cell",
         "fixed-all",
+        "fixed-all-moving",
+        "fixed-all-atlas",
+        "fixed-all-alpha",
+        "robust-rho-upper",
         "mask-union-points",
         "mask-union-aperture",
         "mask-gain-points",
@@ -431,6 +455,8 @@
         "mask-union",
         "fixed-all-companions",
         "angular-gain-range",
+        "fixed-all-moving",
+        "unknown-rho-band",
         "science-check"
       ],
       "depends_on": [],
@@ -475,6 +501,10 @@
         "fixed-cross",
         "fixed-cross-cell",
         "fixed-all",
+        "fixed-all-moving",
+        "fixed-all-atlas",
+        "fixed-all-alpha",
+        "robust-rho-upper",
         "mask-union-points",
         "mask-union-aperture",
         "mask-gain-points",
@@ -927,7 +957,7 @@
         }
       ],
       "limitations": "固定全同环 Compton、3 度半孔径、原有序配对候选",
-      "alternative": "移动中心的严格重复仍未验证",
+      "alternative": "固定区间与圆盘投影为同一响应的不同规则",
       "audit_id": "science-check"
     },
     {
@@ -960,6 +990,50 @@
       ],
       "limitations": "跨度 33/40 到 1，遍历原同环与全取向",
       "alternative": "其他配对权族仍需原分选",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "fixed-all-moving",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "76.09843194",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "fixed-all-moving",
+          "locator": "153 格确定性表，146 个闭幅比片及原误差带",
+          "lineage": "原数据、角响应及方法的有向复算"
+        },
+        {
+          "artifact": "fixed-all-atlas",
+          "locator": "完整真均值和观测格的移动中心约束",
+          "lineage": "原数据、角响应及方法的有向复算"
+        },
+        {
+          "artifact": "fixed-all-alpha",
+          "locator": "对比较格遍历内转换系数",
+          "lineage": "原数据、角响应及方法的有向复算"
+        }
+      ],
+      "limitations": "全同环偏振、跨环角比、3 度半孔径的固定候选",
+      "alternative": "实际配对、增益及误差律待核定",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "unknown-rho-band",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "68.26999881603",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "robust-rho-upper",
+          "locator": "正负两端覆盖竞争态的定向对偶及独立积分",
+          "lineage": "原数据、角响应及方法的有向复算"
+        }
+      ],
+      "limitations": "已声明的清洁等保留零同环权，固定残差度量，状态允许不同相关",
+      "alternative": "完整域的正构造到 1/64",
       "audit_id": "science-check"
     },
     {
@@ -1007,6 +1081,10 @@
         "fixed-cross",
         "fixed-cross-cell",
         "fixed-all",
+        "fixed-all-moving",
+        "fixed-all-atlas",
+        "fixed-all-alpha",
+        "robust-rho-upper",
         "mask-union-points",
         "mask-union-aperture",
         "mask-gain-points",
@@ -1036,7 +1114,9 @@
         "mask-shift",
         "mask-union",
         "fixed-all-companions",
-        "angular-gain-range"
+        "angular-gain-range",
+        "fixed-all-moving",
+        "unknown-rho-band"
       ]
     },
     {
