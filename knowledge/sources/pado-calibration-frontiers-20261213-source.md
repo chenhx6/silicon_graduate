@@ -13,7 +13,7 @@ canonical_source: "Single-point P–ADO calibration frontiers, 2026-12-13"
 year: 2026
 citation_key: PADOCalibrationFrontiers20261213
 raw_file: "raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/manifest.json"
-raw_sha256: "e6cd339f383279d5428df29d371b40c18e2e20a98e1a6798244141a3e7dc20b5"
+raw_sha256: "449795d1bd4919cda2850e71b7283bc685075f1c594e3b9754883c394529dfbd"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-gain-and-controls-20261213-source, pado-original-transfer-20261213-source, pado-se-sort-provenance-20261213-source, pado-composite-belt-20261212-source, rupnik-1998-au187-conversion-coefficients]
@@ -39,8 +39,8 @@ Wiki 原 P–ADO 单点课题增量研究。Se 观测按 Biswas 等 Phys. Lett. 
 | ID | 主张 | 类型 | 定位 |
 | --- | --- | --- | --- |
 | PCF-1 | Se 清洁三门等保留、偏振全其它 Clover、跨环 ADO、3° 半孔径下，$g\in[0.975,1.14]$ 全带和高斯 $\lvert\rho\rvert\le1/32$，原点确定性报告 $[-1.5672,-1.1031]$。全域覆盖至少 68.272%，全真均值格严格重复至少 68.34803%。164 个窄报格核全部拟合与纯 E2。 | model-result | [整段证书](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/certificate-114.json) |
-| PCF-2 | $[0.975,1.09]$ 的 163 格主表原点报 $[-1.5744,-1.1021]$，覆盖至少 68.272%，严格重复至少 69.65125%。165 格替代表同端点且严格重复至少 69.66049%。$[0.975,1.165]$ 的具体表在一个原格真态至多 66.89706%，整类规则上界仍为 75.41562%。 | model-result | [宽带复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/README.md) |
-| PCF-3 | 若纯控制与目标实际严格共用干净 665.8 keV、跨环等权与增益，则目标角比大于 0.5661，与原角比三误差上沿 0.55 冲突。原展示谱还可能有邻近 Kr 668.4 入窗与 $783.5+665.8=1449.3$ 的能量相加。展示谱肩处理余量无法归属于直接支。消去共同增益并计原控制误差，任意跨线相关联合高斯单侧 $p\le0.02814$，仅高斯边缘上界 0.05492。 | source-audit and model-result | [实验分选核验](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-source/README.md) |
+| PCF-2 | $[0.975,1.09]$ 的 163 格主表原点报 $[-1.5744,-1.1021]$，覆盖至少 68.272%，严格重复至少 69.65125%。165 格替代表同端点且严格重复至少 69.66049%。$[0.975,1.165]$ 的具体表在一个原格真态至多 66.89706%，整类规则上界仍为 75.41562%。按 16 个闭真均值格分配窄报的试算给约 67.3353% 的采样候选，尚无严格正证。 | model-result | [宽带复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-union/README.md) |
+| PCF-3 | 若纯控制与目标实际严格共用干净 665.8 keV、跨环等权与增益，则目标角比大于 0.5661，与原角比三误差上沿 0.55 冲突。原展示谱还可能有邻近 Kr 668.4 入窗与 $783.5+665.8=1449.3$ 的能量相加。展示谱肩处理余量无法归属于直接支。消去共同增益并计原控制误差，任意跨线相关联合高斯单侧 $p\le0.02814$，仅高斯边缘上界 0.05492。末端门两个角比臂的共同同环权独立遍历 $[0,1]$ 后仍分别有 0.02805、0.05459 上界。共享角比权并允许两线各有一个剩余标量增益时，联合高斯任意相关的 $g_{783.5}/g_{812.8}$ 单侧 95% 上限为 0.96212。 | source-audit and model-result | [实验分选核验](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/se-source/README.md) |
 | PCF-4 | 计入 Pr 813.2 和纯控 726.0 的原误差，候选同门、逐对至多两倍名义、共同增益相对名义浮动 1% 时，联合覆盖至少 68.3299% 的排尾证明仍成立。全块近反向曝光均小于 1% 不足以排除两侧全尾。 | model-result | [有限对照与配对反例](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/pr/README.md) |
 | PCF-5 | Au 462.01 的原绝对宽度 0.10，在声明的同响应共同矩匹配律下严格重复至多 53.38064%。近均匀高斯子族的三态上界为 36.78343%。新对手 $\delta=-1.22$ 严格复现原角比，原矩匹配有界律下若原印刷格确定性排除该态，覆盖至多 60.75%。Rupnik 独立内转换的幅值中心约 1.218，误差跨主导分界。 | model-result with external magnitude comparison | [精度证明](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/au-precision/proof.md) · [独立审查](../../raw/writing/pado/20261201-research/response-profile-study/pado-calibration-frontiers-20261213/au-review/README.md) |
 
