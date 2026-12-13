@@ -40,6 +40,11 @@
       "kind": "data"
     },
     {
+      "id": "au376",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-neighborhood-20261213/au376/results.json",
+      "kind": "data"
+    },
+    {
       "id": "strict-full-bin",
       "path": "raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/equal-upper/printed-uniform-fine.json",
       "kind": "data"
@@ -255,6 +260,7 @@
         "neighborhood",
         "off-image",
         "covariance",
+        "au376",
         "strict-full-bin",
         "strict-correlated-full-bin",
         "strict-correlated-quad",
@@ -286,6 +292,7 @@
         "n09-width",
         "au-efficiency",
         "pr-sign",
+        "au376-paired",
         "original-suite",
         "science-check"
       ],
@@ -299,6 +306,7 @@
         "neighborhood",
         "off-image",
         "covariance",
+        "au376",
         "strict-full-bin",
         "strict-correlated-full-bin",
         "strict-correlated-quad",
@@ -573,6 +581,23 @@
       "audit_id": "science-check"
     },
     {
+      "id": "au376-paired",
+      "type": "claim",
+      "artifact": "report-source",
+      "needle": "54.053",
+      "kind": "model-result",
+      "sources": [
+        {
+          "artifact": "au376",
+          "locator": "有限孔径七门、原谱图面积和规则无关精度上界",
+          "lineage": "原数据、角响应及方法的有向复算"
+        }
+      ],
+      "limitations": "可分离原环候选，原边缘误差、共同高斯相关任意及全取向",
+      "alternative": "逐窗效率、峰宽和原有序探测对尚未唯一核定",
+      "audit_id": "science-check"
+    },
+    {
       "id": "original-suite",
       "type": "claim",
       "artifact": "report-source",
@@ -612,6 +637,7 @@
         "neighborhood",
         "off-image",
         "covariance",
+        "au376",
         "strict-full-bin",
         "strict-correlated-full-bin",
         "strict-correlated-quad",
@@ -644,6 +670,7 @@
         "n09-width",
         "au-efficiency",
         "pr-sign",
+        "au376-paired",
         "original-suite"
       ]
     },

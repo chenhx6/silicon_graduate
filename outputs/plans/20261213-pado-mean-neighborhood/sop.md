@@ -18,12 +18,12 @@ Contract: pado-mean-neighborhood-20261213 / 1.0.0
 | --- | --- |
 | reader_question | 在原点、原角组和原误差下，哪些幅比和精度可以核证？ |
 | metric_ids |  |
-| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, covariance, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
+| evidence_ids | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
 | presentation | Se 的连续响应和原舍入，O09 的同律，N09 原容差和三核分选 |
-| acceptance | se-full-bin, se-full-bin-rho, se-deterministic, se-counting-covariance, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, original-suite, science-check |
+| acceptance | se-full-bin, se-full-bin-rho, se-deterministic, se-counting-covariance, se-gate-physics, se-cross-model, count-bound, n09-width, au-efficiency, pr-sign, au376-paired, original-suite, science-check |
 | depends_on |  |
 | owner | Codex |
-| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, covariance, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
+| inputs | scope, original-ledger, halfspin-ledger, experimental-ledger, neighborhood, off-image, covariance, au376, strict-full-bin, strict-correlated-full-bin, strict-correlated-quad, strict-printed, strict-full-bin-power, lineage, exact-closure, cross-sort, rounded-closure, counting, unique-root-power, unique-root-possible, au-checked, au-display, pr-power, peer, overview, venue |
 | outputs | report-source, paper-source, science |
 
 ### Node delivery
@@ -299,6 +299,28 @@ Contract: pado-mean-neighborhood-20261213 / 1.0.0
 }
 ```
 
+### Check au376-paired
+
+```json
+{
+  "alternative": "逐窗效率、峰宽和原有序探测对尚未唯一核定",
+  "artifact": "report-source",
+  "audit_id": "science-check",
+  "id": "au376-paired",
+  "kind": "model-result",
+  "limitations": "可分离原环候选，原边缘误差、共同高斯相关任意及全取向",
+  "needle": "54.053",
+  "sources": [
+    {
+      "artifact": "au376",
+      "lineage": "原数据、角响应及方法的有向复算",
+      "locator": "有限孔径七门、原谱图面积和规则无关精度上界"
+    }
+  ],
+  "type": "claim"
+}
+```
+
 ### Check original-suite
 
 ```json
@@ -347,6 +369,7 @@ Contract: pado-mean-neighborhood-20261213 / 1.0.0
     "n09-width",
     "au-efficiency",
     "pr-sign",
+    "au376-paired",
     "original-suite"
   ],
   "id": "science-check",
@@ -359,6 +382,7 @@ Contract: pado-mean-neighborhood-20261213 / 1.0.0
     "neighborhood",
     "off-image",
     "covariance",
+    "au376",
     "strict-full-bin",
     "strict-correlated-full-bin",
     "strict-correlated-quad",
