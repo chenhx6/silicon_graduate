@@ -444,6 +444,12 @@
       "contract": "outputs/plans/20261214-pado-point-frontier/contract.json",
       "receipt": "outputs/plans/20261214-pado-point-frontier/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-integer-centres-20261214",
+      "contract": "outputs/plans/20261214-pado-integer-centres/contract.json",
+      "receipt": "outputs/plans/20261214-pado-integer-centres/qa.local.json",
+      "active": true
     }
   ]
 }

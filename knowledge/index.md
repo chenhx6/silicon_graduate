@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-integer-centres-20261214-source]] — 全局拟合、两侧竞争态及原 80 档精度界。
 - [[pado-point-frontier-20261214-source]] — 原十态共同判别、三态冲突及连续椭圆投影。
 - [[pado-se-calibration-path-20261214-source]] — 硒连续曝光的精确原像、共用严格报告和点估计界。
 - [[pado-se-five-ring-20261214-source]] — 五环谱、分段互易曝光、84 格精度和竞争解。
