@@ -366,6 +366,12 @@
       "contract": "outputs/plans/20261213-pado-se-rounded-certificates/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-rounded-certificates/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-se-full-bin-20261213",
+      "contract": "outputs/plans/20261213-pado-se-full-bin/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-full-bin/qa.local.json",
+      "active": true
     }
   ]
 }

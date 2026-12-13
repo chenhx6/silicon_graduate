@@ -8067,3 +8067,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-13 — Se 原舍入格拟合与 Pr 747.3 前后门
 
 - 证明 Se 清洁等保留候选在真均值每轴偏离 0.004 的闭区间保有原 20% 精度，报表只用原 P、R。记录原格全局拟合外包、独立高斯整格对偶及 Pr 747.3 的原环强度、纯线控制和前后门候选。中文报告及作者稿已核。原全套未通过，原生目标继续。稳定指针 `main` / `research: verify complete rounded-bin fits and wider Se precision`。
+
+## 2026-12-13 — Se 完整真均值格与同环伴随差异
+
+- 在原 Se 783.5 误差、原角组和完整取向下，等保留候选的完整真均值格对绝对相关至多 1/64 达到覆盖及原 20% 严格验收。定向正反证、325 格拟合包络复算和康普顿同环掩码证据已保存。原主实验响应待核，O09 同律排除原注入全通过，原生目标继续。 [[pado-se-full-bin-20261213-source]] · [[pado-se-compton-mask-20261213-source]]

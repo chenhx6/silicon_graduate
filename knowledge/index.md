@@ -9,6 +9,8 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-se-full-bin-20261213-source]] — Se 完整真均值格在固定清洁响应下的严格正证及相关性排除段。
+- [[pado-se-compton-mask-20261213-source]] — Se 原康普顿同环伴随的同点反例、实验核验量与公开资料定位。
 - [[pado-se-rounded-certificates-20261213-source]] — Se 整格拟合存在性、0.004 真均值邻域严窄正证与 Pr 747.3 前后门。
 - [[pado-mean-neighborhood-20261213-source]] — Se 等保留真均值邻域可达、完整印刷格像外上界与原峰面积协方差需求。
 - [[pado-closure-aperture-20261213-source]] — Se 等保留原精度正证及全印刷格上界，Pr 与 Au 的有限孔径和原误差。
