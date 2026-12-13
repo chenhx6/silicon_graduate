@@ -22,22 +22,35 @@ tags: [pado, se80, Gaussian-marginals, confidence-coverage, strict-repeat]
 
 # 两条高斯边缘下的单点 P–ADO 硒宽度及原 O09 限制
 
-## 条件反演与概率核验
+## Summary
 
-固定的 98 格确定性报告用于 $^{80}$Se 783.5 keV。原读数 $(0.18,0.46)$，原两项标准误 0.03，遍历 $s=\sigma/I_i\in[0,\infty]$。候选响应采用洁净 665.8 keV 末级门、名义 $3^\circ$ 半孔径、角比跨环各有序对至少保有 40% 臂内名义曝光、剩余增益 $[0.975,1.165]$、共享掩码下纯 812.8 keV 的真角比资格 $[1.59,1.85]$。原读数报告 $[-1.430,-1.265]$，代表精确根 $-1.330$，两侧宽 0.100、0.065。所有等优根的外包为 $[-1.385,-1.302]$。E2 强度份额约 61.54%–67.16%。 [原两数、表与复算入口](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/README.md)
+在给定候选响应下，固定确定性格表从 Se-80 783.5 keV 的原读数给有号区间。冻结规则在任意高斯边缘联合依赖下过覆盖与严格宽度，并可验证两条固定非高斯计数边缘。O09 的正负同点仍排除原全套通过。 [中文报告、作者稿及源码](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/README.md)
 
-两边缘各为原高斯误差，联合依赖任意。有限输运对偶及 38 个连续幅比图段给全物理域覆盖至少 68.2723445%。原真均值格内，98 个窄报格的观测矩形交概率为严格窄报率提供 72.3553% 的逐态下界。如各边缘累计分布与原高斯基准的距离绝对值在全轴至多 0.002，覆盖仍至少 68.27%，严格窄报至少 71.5553%。报告格外返回全有号域及纯 E2。全闭格图像和等优拟合独立核查。 [高斯边缘和近高斯证明](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/README.md)
+## Bibliographic Record
 
-112 格和 104 格的旧候选均有严格高斯边缘、零协方差的物理漏盖反例，漏盖率分别至少为 32.572438% 与 32.572455%。同一高斯边缘类中，允许随机化的闭格全保根报告的最坏严格重复率至多 89.423279%。要求两对手共用同一加性误差律时另有 90.494171% 上界。这些上界描述可继续优化的余量。 [独立审查、旧表反例及最坏上界](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-review/README.md)
+Biswas 等，《Physics Letters B》881, 140929 (2026)，主文 Fig. 1 和 PDF 第 5 页，刊补第 3–4 页式 (2)–(6)、第 5 页的寿命和第 16 页 Table I。原 O09 的观测和误差来自冻结注入台账。98 格反演、计数形状和严格精度界是本研究计算。 [原刊补 Table I](../../raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf#page=16)
 
-精确高斯边缘下，格外追加对原读数误差 4.4 倍矩形的全取向投影，并保留全部全局拟合。两边缘总尾部上界可与原漏盖直接相加，全域覆盖仍至少 68.2701795%。格外模拟读数 $(0.14,0.39)$ 给 $[-2.25,-0.94]$ 的有限有号外包。 [格外证书](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/fallback/README.md)
+## Scope and Reading Depth
 
-清洁计数复算给偏振与角比边缘距仿射矩匹配高斯的累计分布距离上界 0.00266442、0.01050443。角比模型的有向下界为 0.01049674。保原误差，采用偏振 0.003、角比 0.011 的边缘容差时，98 格任意依赖的全域覆盖至少 68.27%，原整格严格窄报至少 69.5553%。实际峰面积和本底抽样律仍待原分选核对。 [计数形状及容差](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/counts/README.md)
+使用同一跃迁原两量、角组及工作误差。遍历完整离散高斯取向和有号幅比，保留全局拟合和纯 E2。逐条复核原 Se 刊补、冻结注入、报告格全域图像和概率界。纯线及寿命仅用于检验响应资格。
 
-## 原实验与 O09
+## Key Results
 
-原 Se 主文的 665.8 keV 门只可定位为展示门。以原刊两级寿命、逐对停止时间至多 4.70 ps 及静止峰完整接收为条件，783.5/812.8 级联的在飞末级光子比例上界分别约 18.30%、5.12%。仅由两窗多普勒失收改变孔径接受，剩余增益至多 1.165 时给 812.8 keV 的 $R<1.574$。纯线资格 $R\ge1.59$ 与同掩码及同增益条件还要求至少一对的臂内曝光至多约 79.18% 名义值。真实运行配对、窗口和停止时间尾部仍待原分选核定。 [Biswas 主文 Fig. 1、第 5 页与刊补 Table I 的核查](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-terminal/README.md)
+| ID | 主张 | claim_kind | evidence_level | locator |
+| --- | --- | --- | --- | --- |
+| PMB-1 | Se 783.5 原 $(0.18,0.46)$，两标准误 0.03。在所列候选响应内，原点报 $[-1.430,-1.265]$，代表精确根 $-1.330$，到两端宽 0.100、0.065。原点闭格的全部等优解在 $[-1.385,-1.302]$。任意原高斯边缘耦合下，覆盖至少 68.2723445%，原真均值整格严格重复至少 72.3553%。 | model-result | directed transport, whole-grid fit and independent replay | [98 格、响应条件和覆盖](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/README.md) |
+| PMB-2 | 在正向均值和原标准误定义的高斯基准下，两条累计分布偏离上限各为 0.002 时，覆盖仍至少 68.27%，严格窄报至少 71.5553%。用偏振 0.003、角比 0.011 的容差时，严格率至少 69.5553%。仿射矩匹配的清洁计数原型满足后两界，两个 CDF 距离有向上界为 0.00266442、0.01050443。 | model-result | directed discrete probabilities and marginal transport | [计数及形状证书](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/counts/README.md) |
+| PMB-3 | 112 格、104 格旧表分别有漏盖至少 32.572438%、32.572455% 的精确高斯边缘零协方差反例。闭观测格全保根虽允许任意报告及随机化，真均值格的最坏严格重复率至多 89.423279%。限两态共用同一加性律时另有 90.494171% 的上界。 | model-result | explicit joint distributions with zero covariance and finite bounds | [独立复验及上界](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-review/README.md) |
+| PMB-4 | 精确高斯边缘下，格外追加按原误差 4.4 倍的矩形全取向投影，并保留全部全局拟合，覆盖至少 68.2701795%。格外模拟读数 $(0.14,0.39)$ 得有限有号外包 $[-2.25,-0.94]$。 | model-result | tail bound and directed global projection | [格外原误差复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-belt/fallback/README.md) |
+| PMB-5 | 原刊寿命、逐对停止时间至多 4.70 ps、静止峰全接收条件下，783.5/812.8 的在飞末级光子比例至多约 18.30%、5.12%。仅有两窗多普勒失收且增益至多 1.165 时，候选纯线角比低于 1.574。共享掩码且资格角比至少 1.59，还要求至少一对曝光至多约 79.18% 名义值。 | model-result | original lifetime locators and independent acceptance calculation | [原件和候选模型](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/se-terminal/README.md) |
+| PMB-6 | O09 的 $+5$ 与约 $-0.464358$ 精确同点。在规则可见输入同律时，原 $[4,6]$ 窄窗的严格成功率至多 31.73%。仅给原矩时，独立对称连续误差的见证使原度量两档最坏严格率为零。任意正定二次度量的另证给 P10 为零、P20 至多 2.213623%。 | model-result | exact inverse and independent moment-matched adversaries | [原共同律及两种度量回放](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/o09/README.md) |
 
-原 O09 的 $+5$ 与约 $-0.464358$ 在原响应下精确同点。两态在实际可见联合输入上同律时，原 $[4,6]$ 窄窗的严格成功率最多 31.73%。只知原两前矩时，独立对称的连续误差律给原度量下两档最坏严格成功率均为零。P10 对任意正定二次度量还有窗外精确根的零界，P20 对该更宽度量类的上界为 2.213623%。原停止计数示例在固定共同预算时两根的计数核相同。 [原计数条件与独立矩见证](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/o09/README.md)
+## Competing Interpretations and Limitations
 
-原主整数注入 40 档有 4 可达和 36 排除，补充半整数 40 档有 13 可达和 27 排除，三核实测及对照登记 25 条。研究全套仍未通过。 [中文图文报告、作者稿及源码](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/README.md)
+Se 候选使用洁净 665.8 keV 末级门、固定偏振核及 $3^\circ$ 半孔径。角比跨环有序对至少保有 40% 原名义曝光，剩余增益遍历 $[0.975,1.165]$，共掩码的纯线真角比取资格 $[1.59,1.85]$。名义资格、数学证书及原实际分选是不同证据。原刊 665.8 明示在展示谱，实际运行配对、分析峰区、共同掩码和真实误差律仍未核。原纯线刊值不能确定其真角比在资格窗内。真均值格也不能从一次观测落格推定。概率结论对已冻结的规则有效。
+
+原 40 个整数档有 4 可达、36 排除，补充半整数 40 档有 13 可达、27 排除。三核 25 条覆盖 14 条名义反演、10 条纯控制和 1 条偏振缺测。整套严格目标尚未通过。论文稿按条件方法与信息上限撰写。
+
+## Extracted Pages
+
+[Se 刊补式 (2) 与偏振响应](../../raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf#page=3) · [原寿命](../../raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf#page=5) · [表 I 的实测两数](../../raw/papers/gpt/query/20261120-pdm-response-validation/Biswas2026_80Se_supplement.pdf#page=16) · [逐项台账、报告和稿件](../../raw/writing/pado/20261201-research/response-profile-study/pado-marginal-belt-20261213/README.md)
