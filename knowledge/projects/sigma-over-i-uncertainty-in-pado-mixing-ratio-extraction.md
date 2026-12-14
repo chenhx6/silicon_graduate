@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-sym-20261214-source]] 镨 813.2 固定矩形的最坏保证因舍入降到约 68.05%，按理论角比选向可恢复条件 M1 判断，幅值精度仍受限。
+
 [[pado-envelope-20261214-source]] 硒 783.5 在给定误差带与曝光路径下已证明 32% 可行，36.34% 整段不可能。实际响应资格未确定。
 
 [[pado-adapt-20261214-source]] Se 783.5 的共用报告在联合高斯相关绝对值不超过 0.08 时已证至 B 份额 30%。39.6% 整段仍排除。实际路径资格尚未核实。
