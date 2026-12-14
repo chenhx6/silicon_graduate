@@ -22,6 +22,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 实测只把原始 P、角比及其误差作为数据。文献混合比是依赖原分析的对照，不能作为已知真值或调参目标。重点核查 INGA 等实验既往混合比可能不准确的情形，不预判实验有误。遇到冲突独立核对原分析假设、取向、全分支、符号约定、响应、选门、校准及测量依据，保留原始读数和不确定度，按证据区分可能解释。研究定义见 `raw/writing/pado/20261201-research/01-research-question.md`。
 
+[[pado-strip-20261214-source]] 单次取向端点修正完成，80 档中 21 档满足宽度要求。后续检查非连通置信段、弯曲轨迹与 INGA 分选。
+
 [[pado-single-20261214-source]] 已核验 80 档中心，72 档唯一。下一步改进单次误差表达及竞争支辨析，检查 INGA 的分选与符号。
 
 [[pado-se-window-20261214-source]] 硒 419.1 名义响应在正大幅比强取向带达到局部定量要求，与刊表负小比值冲突。1455.3 的定号上界 41.61%。
