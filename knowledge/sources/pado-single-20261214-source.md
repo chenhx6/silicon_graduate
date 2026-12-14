@@ -24,7 +24,9 @@ tags: [pado, injection, profile, INGA]
 
 ## Bibliographic Record
 
-[五页报告](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/appendix.pdf) · [方法](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/README.md) · [逐支宽度](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/ledger.csv)
+[五页报告勘误版](../../raw/writing/pado/20261201-research/response-profile-study/pado-path-20261214/single-corrected.pdf) · [原归档版](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/appendix.pdf) · [方法](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/README.md) · [逐支宽度](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/ledger.csv)
+
+首页负五示例的正确中心为 (0.248152, 0.708454)。原归档版误植了负一读数，实际计算使用正确输入，见 [[pado-path-20261214-source]]。
 
 ## Scope and Reading Depth
 

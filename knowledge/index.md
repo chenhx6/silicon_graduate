@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-path-20261214-source]] — 精确双根间的连续路径与负五示例勘误。
 - [[pado-offset-20261214-source]] — 端点与方向修正的单次分支对照。
 - [[pado-strip-20261214-source]] — 取向端点误差修正与单次宽度。
 - [[pado-single-20261214-source]] — 单次中心注入、误差与三核对照。
