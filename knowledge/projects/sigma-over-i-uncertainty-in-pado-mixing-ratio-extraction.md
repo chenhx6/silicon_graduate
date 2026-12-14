@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-real-arcs-20261214-source]] 双侧弧推广至共分母有理响应。Au 462.01 远环增强候选下正解依赖误差相关，Pr 747.3 负号与主导性分开判断。
+
 [[pado-arcs-20261214-source]] 双侧法将原中心入窗数从单侧的 14 提到 18，重复进窗并覆盖比例从 12.06% 到 13.70%。不能等同于原严格验收。
 
 [[pado-contrast-20261214-source]] 单光子共 90 度条件下得到全取向标量投影定理。125 度的 5→4 纯 E2 线段整体有有限竞解，26 度无正偏振重合。
