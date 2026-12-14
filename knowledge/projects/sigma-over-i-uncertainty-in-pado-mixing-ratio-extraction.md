@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-axis-20261214-source]] 同轴竞争解释 57 档排除，两任意竞争态的积分独立复算全部 63 档。三核拟合模拟另表。
+
 [[pado-pr-repeat-20261214-source]] 镨 813.2 候选分段表独立误差严格成功约 26.78%，同角比竞争解给出连续读数上界 36.92%。
 
 [[pado-sym-20261214-source]] 镨 813.2 固定矩形的最坏保证因舍入降到约 68.05%，按理论角比选向可恢复条件 M1 判断，幅值精度仍受限。
