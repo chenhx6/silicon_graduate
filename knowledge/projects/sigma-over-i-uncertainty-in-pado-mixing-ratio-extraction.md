@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-split-20261214-source]] Pr 813.2 的分母拆分候选给出全相关凸检验的必留幅比。80 个原中心逐点可行 44 或 39，不替代共同规则的严格重复验收。
+
 [[pado-real-arcs-20261214-source]] 双侧弧推广至共分母有理响应。Au 462.01 远环增强候选下正解依赖误差相关，Pr 747.3 负号与主导性分开判断。
 
 [[pado-arcs-20261214-source]] 双侧法将原中心入窗数从单侧的 14 提到 18，重复进窗并覆盖比例从 12.06% 到 13.70%。不能等同于原严格验收。
