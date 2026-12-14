@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-se-window-20261214-source]] 硒 419.1 名义响应在正大幅比强取向带达到局部定量要求，与刊表负小比值冲突。1455.3 的定号上界 41.61%。
+
 [[pado-axis-20261214-source]] 同轴竞争解释 57 档排除，两任意竞争态的积分独立复算全部 63 档。三核拟合模拟另表。
 
 [[pado-pr-repeat-20261214-source]] 镨 813.2 候选分段表独立误差严格成功约 26.78%，同角比竞争解给出连续读数上界 36.92%。
