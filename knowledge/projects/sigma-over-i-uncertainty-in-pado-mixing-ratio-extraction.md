@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-four-20261214-source]] 5→4 原 26 度 P10 的正小幅比连续通过。Se 783.5 在符合候选 A 下通过连续盒，在 B 下未过，未据此核定真实响应。
+
 [[pado-sheet-20261214-source]] 半整数 26 度 P10 在 δ 0.10 至 0.60、生成取向 0 至 0.35 上获得连续严格保证。镜像负支整段不可同样通过。
 
 [[pado-transfer-20261214-source]] 取向上限 1、幅比角上限 89 度下重新验证 17 档严格成功并给出生成取向稳定段。63 档排除仍成立。
