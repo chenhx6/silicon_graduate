@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-noise-20261214-source]] 70 档独立高斯重复检验，新增有限定号且含真值事件提高约 3.60 个百分点，同时增加漏盖。整数 26 度 P10 的 −5 基本无改善。
+
 [[pado-common-rules-20261214-source]] 原 17 个正例在同一设计可共用规则。以方向分离量约束漏盖风险后，80 个无噪声中心的有限同号结果从 19 增至 49。
 
 [[pado-integer-centres-20261214-source]] 对 80 档分解出 49 档全局中心失败、14 档中心达标但区间失败和 17 档逐档严格正例。放开拟合中心后，两侧覆盖约束仍排除同样 63 档。
