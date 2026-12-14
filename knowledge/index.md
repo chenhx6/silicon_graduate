@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-contrast-20261214-source]] — 四阶消元的精确取向范围与纯极限重合分类。
 - [[pado-noise-20261214-source]] — 有噪声单点配对检验、定号与漏盖。
 - [[pado-common-rules-20261214-source]] — 八种设计的共用规则与全域报告收紧。
 - [[pado-integer-centres-20261214-source]] — 全局拟合、两侧竞争态及原 80 档精度界。

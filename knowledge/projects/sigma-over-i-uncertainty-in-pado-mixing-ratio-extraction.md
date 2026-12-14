@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-contrast-20261214-source]] 单光子共 90 度条件下得到全取向标量投影定理。125 度的 5→4 纯 E2 线段整体有有限竞解，26 度无正偏振重合。
+
 [[pado-noise-20261214-source]] 70 档独立高斯重复检验，新增有限定号且含真值事件提高约 3.60 个百分点，同时增加漏盖。整数 26 度 P10 的 −5 基本无改善。
 
 [[pado-common-rules-20261214-source]] 原 17 个正例在同一设计可共用规则。以方向分离量约束漏盖风险后，80 个无噪声中心的有限同号结果从 19 增至 49。
