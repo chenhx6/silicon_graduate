@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-envelope-20261214-source]] 硒 783.5 在给定误差带与曝光路径下已证明 32% 可行，36.34% 整段不可能。实际响应资格未确定。
+
 [[pado-adapt-20261214-source]] Se 783.5 的共用报告在联合高斯相关绝对值不超过 0.08 时已证至 B 份额 30%。39.6% 整段仍排除。实际路径资格尚未核实。
 
 [[pado-wide-20261214-source]] Se 783.5 的共用规则在给定联合高斯带内证至候选 B 份额上限 17% 或 18%。允许从 A 至 39.6% 的整段时原要求失败。仍缺实际曝光与误差协方差。
