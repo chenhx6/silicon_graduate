@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-wide-20261214-source]] Se 783.5 的共用规则在给定联合高斯带内证至候选 B 份额上限 17% 或 18%。允许从 A 至 39.6% 的整段时原要求失败。仍缺实际曝光与误差协方差。
+
 [[pado-four-20261214-source]] 5→4 原 26 度 P10 的正小幅比连续通过。Se 783.5 在符合候选 A 下通过连续盒，在 B 下未过，未据此核定真实响应。
 
 [[pado-sheet-20261214-source]] 半整数 26 度 P10 在 δ 0.10 至 0.60、生成取向 0 至 0.35 上获得连续严格保证。镜像负支整段不可同样通过。
