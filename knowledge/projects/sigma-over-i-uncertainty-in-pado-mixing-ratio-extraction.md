@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-convex-20261214-source]] 44/39 个凸检验点态正例可按设计共用规则，非凸构造有 72 个中心。320 个偏移点检验揭示网格依赖，原严格重复正例仍为 17 档。
+
 [[pado-split-20261214-source]] Pr 813.2 的分母拆分候选给出全相关凸检验的必留幅比。80 个原中心逐点可行 44 或 39，不替代共同规则的严格重复验收。
 
 [[pado-real-arcs-20261214-source]] 双侧弧推广至共分母有理响应。Au 462.01 远环增强候选下正解依赖误差相关，Pr 747.3 负号与主导性分开判断。
