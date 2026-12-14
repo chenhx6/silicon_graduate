@@ -16,6 +16,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+[[pado-pr-repeat-20261214-source]] 镨 813.2 候选分段表独立误差严格成功约 26.78%，同角比竞争解给出连续读数上界 36.92%。
+
 [[pado-sym-20261214-source]] 镨 813.2 固定矩形的最坏保证因舍入降到约 68.05%，按理论角比选向可恢复条件 M1 判断，幅值精度仍受限。
 
 [[pado-envelope-20261214-source]] 硒 783.5 在给定误差带与曝光路径下已证明 32% 可行，36.34% 整段不可能。实际响应资格未确定。
