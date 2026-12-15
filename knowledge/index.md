@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-print-20261215-source]] — 指定幅比异号交点与显示精度。
 - [[pado-nearest-20261215-source]] — 物理像外最近点投影与负五折叠聚集。
 - [[pado-multiplicity-20261215-source]] — PDM 多根原像与真值窗质量的分配界限。
 - [[pado-synthesis-20261215-source]] — 综合报告、期刊稿、478 项复算与密度峰分解。
