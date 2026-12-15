@@ -604,6 +604,12 @@
       "contract": "outputs/plans/20261215-pado-conditional/contract.json",
       "receipt": "outputs/plans/20261215-pado-conditional/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-tail-20261215",
+      "contract": "outputs/plans/20261215-pado-tail/contract.json",
+      "receipt": "outputs/plans/20261215-pado-tail/qa.local.json",
+      "active": true
     }
   ]
 }
