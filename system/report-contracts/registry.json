@@ -71,145 +71,193 @@
       "id": "pado-solution-report",
       "contract": "outputs/plans/20261208-pado-solution/report/contract.json",
       "receipt": "outputs/plans/20261208-pado-solution/report/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-solution-paper",
       "contract": "outputs/plans/20261208-pado-solution/paper/contract.json",
       "receipt": "outputs/plans/20261208-pado-solution/paper/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-precision-continuation",
       "contract": "outputs/plans/20261208-pado-precision-continuation/contract.json",
       "receipt": "outputs/plans/20261208-pado-precision-continuation/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-frontier",
       "contract": "outputs/plans/20261208-pado-frontier/contract.json",
       "receipt": "outputs/plans/20261208-pado-frontier/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-exact-repeat",
       "contract": "outputs/plans/20261208-pado-exact-repeat/contract.json",
       "receipt": "outputs/plans/20261208-pado-exact-repeat/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-branch-coupling",
       "contract": "outputs/plans/20261208-pado-coupling/contract.json",
       "receipt": "outputs/plans/20261208-pado-coupling/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-fitted-center",
       "contract": "outputs/plans/20261209-pado-fitted-center/contract.json",
       "receipt": "outputs/plans/20261209-pado-fitted-center/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-uniform-rule",
       "contract": "outputs/plans/20261209-pado-uniform-rule/contract.json",
       "receipt": "outputs/plans/20261209-pado-uniform-rule/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-signed-confidence-tails",
       "contract": "outputs/plans/20261209-pado-signed-tails/contract.json",
       "receipt": "outputs/plans/20261209-pado-signed-tails/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-continuous-profile",
       "contract": "outputs/plans/20261209-pado-continuous-profile/contract.json",
       "receipt": "outputs/plans/20261209-pado-continuous-profile/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-global-geometry",
       "contract": "outputs/plans/20261209-pado-global-geometry/contract.json",
       "receipt": "outputs/plans/20261209-pado-global-geometry/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-correlation-study",
       "contract": "outputs/plans/20261209-pado-correlation-study/contract.json",
       "receipt": "outputs/plans/20261209-pado-correlation-study/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-response-profile-study",
       "contract": "outputs/plans/20261209-pado-response-profile-study/contract.json",
       "receipt": "outputs/plans/20261209-pado-response-profile-study/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se783-continuation",
       "contract": "outputs/plans/20261209-pado-se783-continuation/contract.json",
       "receipt": "outputs/plans/20261209-pado-se783-continuation/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-gate-and-inverse-20261210",
       "contract": "outputs/plans/20261210-pado-gate-and-inverse/contract.json",
       "receipt": "outputs/plans/20261210-pado-gate-and-inverse/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-current-delivery-20261210",
       "contract": "outputs/plans/20261210-pado-current-delivery/contract.json",
       "receipt": "outputs/plans/20261210-pado-current-delivery/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-report-evidence-20261211",
       "contract": "outputs/plans/20261211-pado-final-evidence/contract.json",
       "receipt": "outputs/plans/20261211-pado-final-evidence/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-inverse-continuation-20261211",
       "contract": "outputs/plans/20261211-pado-inverse-continuation/contract.json",
       "receipt": "outputs/plans/20261211-pado-inverse-continuation/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-band-validation-20261211",
       "contract": "outputs/plans/20261211-pado-band-validation/contract.json",
       "receipt": "outputs/plans/20261211-pado-band-validation/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-joint-validation-20261211",
       "contract": "outputs/plans/20261211-pado-joint-validation/contract.json",
       "receipt": "outputs/plans/20261211-pado-joint-validation/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-three-sample-transfer-20261211",
       "contract": "outputs/plans/20261211-pado-three-sample-transfer/contract.json",
       "receipt": "outputs/plans/20261211-pado-three-sample-transfer/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-gaussian-sweep-20261211",
       "contract": "outputs/plans/20261211-pado-gaussian-sweep/contract.json",
       "receipt": "outputs/plans/20261211-pado-gaussian-sweep/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-repeat-audit-20261211",
       "contract": "outputs/plans/20261211-pado-repeat-audit/contract.json",
       "receipt": "outputs/plans/20261211-pado-repeat-audit/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-positive-edge-20261211",
       "contract": "outputs/plans/20261211-pado-positive-edge/contract.json",
       "receipt": "outputs/plans/20261211-pado-positive-edge/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-response-robustness-20261211",
@@ -263,192 +311,262 @@
       "id": "pado-composite-belt-20261212",
       "contract": "outputs/plans/20261212-pado-composite-belt/contract.json",
       "receipt": "outputs/plans/20261212-pado-composite-belt/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-npr-submission-20261212",
       "contract": "outputs/plans/20261212-pado-npr-submission/contract.json",
       "receipt": "outputs/plans/20261212-pado-npr-submission/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-center-precision-addendum-20261212",
       "contract": "outputs/plans/20261212-pado-center-precision-addendum/contract.json",
       "receipt": "outputs/plans/20261212-pado-center-precision-addendum/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-joint-control-20261212",
       "contract": "outputs/plans/20261212-pado-se-joint-control/contract.json",
       "receipt": "outputs/plans/20261212-pado-se-joint-control/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-response-evidence-next-20261212",
       "contract": "outputs/plans/20261212-pado-response-evidence-next/contract.json",
       "receipt": "outputs/plans/20261212-pado-response-evidence-next/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-clean-gate-precision-next-20261212",
       "contract": "outputs/plans/20261212-pado-clean-gate-precision-next/contract.json",
       "receipt": "outputs/plans/20261212-pado-clean-gate-precision-next/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-npr-clean-gate-revision-20261212",
       "contract": "outputs/plans/20261212-pado-npr-clean-gate-revision/contract.json",
       "receipt": "outputs/plans/20261212-pado-npr-clean-gate-revision/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-four-control-family-next-20261212",
       "contract": "outputs/plans/20261212-pado-four-control-family-next/contract.json",
       "receipt": "outputs/plans/20261212-pado-four-control-family-next/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-joint-exposure-frontier-20261212",
       "contract": "outputs/plans/20261212-pado-joint-exposure-frontier/contract.json",
       "receipt": "outputs/plans/20261212-pado-joint-exposure-frontier/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-joint-exposure-noisy-controls-20261212",
       "contract": "outputs/plans/20261212-pado-noisy-controls/contract.json",
       "receipt": "outputs/plans/20261212-pado-noisy-controls/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-common-calibration-aliases-20261212",
       "contract": "outputs/plans/20261212-pado-common-calibration/contract.json",
       "receipt": "outputs/plans/20261212-pado-common-calibration/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-gate-delivery-20261213",
       "contract": "outputs/plans/20261213-pado-se-gate-delivery/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-gate-delivery/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-mixed-response-20261213",
       "contract": "outputs/plans/20261213-pado-mixed-response/contract.json",
       "receipt": "outputs/plans/20261213-pado-mixed-response/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-fixed-sort-precision-20261213",
       "contract": "outputs/plans/20261213-pado-fixed-sort-precision/contract.json",
       "receipt": "outputs/plans/20261213-pado-fixed-sort-precision/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-single-point-robustness-20261213",
       "contract": "outputs/plans/20261213-pado-single-point-robustness/contract.json",
       "receipt": "outputs/plans/20261213-pado-single-point-robustness/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-closure-aperture-20261213",
       "contract": "outputs/plans/20261213-pado-closure-aperture/contract.json",
       "receipt": "outputs/plans/20261213-pado-closure-aperture/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-mean-neighborhood-20261213",
       "contract": "outputs/plans/20261213-pado-mean-neighborhood/contract.json",
       "receipt": "outputs/plans/20261213-pado-mean-neighborhood/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-rounded-certificates-20261213",
       "contract": "outputs/plans/20261213-pado-se-rounded-certificates/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-rounded-certificates/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-full-bin-20261213",
       "contract": "outputs/plans/20261213-pado-se-full-bin/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-full-bin/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-original-transfer-20261213",
       "contract": "outputs/plans/20261213-pado-original-transfer/contract.json",
       "receipt": "outputs/plans/20261213-pado-original-transfer/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-gain-and-controls-20261213",
       "contract": "outputs/plans/20261213-pado-gain-and-controls/contract.json",
       "receipt": "outputs/plans/20261213-pado-gain-and-controls/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-calibration-frontiers-20261213",
       "contract": "outputs/plans/20261213-pado-calibration-frontiers/contract.json",
       "receipt": "outputs/plans/20261213-pado-calibration-frontiers/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-pair-exposure-20261213",
       "contract": "outputs/plans/20261213-pado-pair-exposure/contract.json",
       "receipt": "outputs/plans/20261213-pado-pair-exposure/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-directional-width-20261213",
       "contract": "outputs/plans/20261213-pado-directional-width/contract.json",
       "receipt": "outputs/plans/20261213-pado-directional-width/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-marginal-belt-20261213",
       "contract": "outputs/plans/20261213-pado-marginal-belt/contract.json",
       "receipt": "outputs/plans/20261213-pado-marginal-belt/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-free-weights-20261213",
       "contract": "outputs/plans/20261213-pado-se-free-weights/contract.json",
       "receipt": "outputs/plans/20261213-pado-se-free-weights/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-product-20261214",
       "contract": "outputs/plans/20261214-pado-se-product/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-product/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-reciprocal-20261214",
       "contract": "outputs/plans/20261214-pado-se-reciprocal/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-reciprocal/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-five-ring-20261214",
       "contract": "outputs/plans/20261214-pado-se-five-ring/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-five-ring/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-se-calibration-path-20261214",
       "contract": "outputs/plans/20261214-pado-se-calibration-path/contract.json",
       "receipt": "outputs/plans/20261214-pado-se-calibration-path/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-point-frontier-20261214",
       "contract": "outputs/plans/20261214-pado-point-frontier/contract.json",
       "receipt": "outputs/plans/20261214-pado-point-frontier/qa.local.json",
-      "active": true
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
     },
     {
       "id": "pado-integer-centres-20261214",
       "contract": "outputs/plans/20261214-pado-integer-centres/contract.json",
       "receipt": "outputs/plans/20261214-pado-integer-centres/qa.local.json",
+      "active": false,
+      "archived_by": "pado-synthesis-20261215",
+      "snapshot_record": "outputs/plans/20261215-pado-synthesis/history.json"
+    },
+    {
+      "id": "pado-synthesis-20261215",
+      "contract": "outputs/plans/20261215-pado-synthesis/contract.json",
+      "receipt": "outputs/plans/20261215-pado-synthesis/qa.local.json",
       "active": true
     }
   ]

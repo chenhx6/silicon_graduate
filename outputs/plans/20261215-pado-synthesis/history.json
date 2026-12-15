@@ -1,0 +1,457 @@
+{
+  "description": "旧题设归档复验，仅适用于历史报告。现行题设和综合报告继续单列核验。",
+  "snapshot": "raw/writing/pado/20261201-research/response-profile-study/pado-domain-20261214/historical-question-20261203.md",
+  "snapshot_sha256": "d262ca6b47f1a19a666eeab3e0f2f83eb70b020542d3a110743334335113b727",
+  "current_sha256": "96da72238393436bfb5b21abcf2ce25b3c91611df1b5d22abb47a132b7180d15",
+  "successor": "pado-synthesis-20261215",
+  "validated": [
+    {
+      "id": "pado-solution-report",
+      "contract": "outputs/plans/20261208-pado-solution/report/contract.json",
+      "receipt": "outputs/plans/20261208-pado-solution/report/qa.local.json",
+      "contract_sha256": "a871922ec7b72e297a5d3a77b633cbbdf287d77efe392d87ec05cac26603f220",
+      "receipt_sha256": "33bd7b5e31ff7df771b5afb1a12822ce2f3a3df22c1698e1607805103473034b",
+      "issues": []
+    },
+    {
+      "id": "pado-solution-paper",
+      "contract": "outputs/plans/20261208-pado-solution/paper/contract.json",
+      "receipt": "outputs/plans/20261208-pado-solution/paper/qa.local.json",
+      "contract_sha256": "e21d8ce5a1c1523584b655498b10d96bf120cc0ac5853b80a7d6536ab094bf0d",
+      "receipt_sha256": "009dde9ad9b60954eb97781d980d97752f1f8fb4d97ee137b84f4f03b3b613a5",
+      "issues": []
+    },
+    {
+      "id": "pado-precision-continuation",
+      "contract": "outputs/plans/20261208-pado-precision-continuation/contract.json",
+      "receipt": "outputs/plans/20261208-pado-precision-continuation/qa.local.json",
+      "contract_sha256": "c1fd48a893dd021200089ef0ddc3254b3288295e98575d058d22bd9f98373e58",
+      "receipt_sha256": "c3bce24960de14a1062eaf2f955ca1cfe0b153553530f8574b2b3e6d76a7c2d2",
+      "issues": []
+    },
+    {
+      "id": "pado-frontier",
+      "contract": "outputs/plans/20261208-pado-frontier/contract.json",
+      "receipt": "outputs/plans/20261208-pado-frontier/qa.local.json",
+      "contract_sha256": "f4dfd08f225d2332eb854210387fe7ada30d6615eaa7b8134a282ce4882311a5",
+      "receipt_sha256": "62123124f89a5ff8d9294e10537b5fed9e9c17e1867c983fdae0e27b52ae57b0",
+      "issues": []
+    },
+    {
+      "id": "pado-exact-repeat",
+      "contract": "outputs/plans/20261208-pado-exact-repeat/contract.json",
+      "receipt": "outputs/plans/20261208-pado-exact-repeat/qa.local.json",
+      "contract_sha256": "3cd777dfef94cd089e3b04ff78eab008d0045b8a0e617198b9fe2f1d3c60dc36",
+      "receipt_sha256": "2f7fc6b559c7cc7509019f52eba34e22276fa9034ad0e0bd84187b4e318553ee",
+      "issues": []
+    },
+    {
+      "id": "pado-branch-coupling",
+      "contract": "outputs/plans/20261208-pado-coupling/contract.json",
+      "receipt": "outputs/plans/20261208-pado-coupling/qa.local.json",
+      "contract_sha256": "ba65266a981489a4473a9a26e103620955c32529454dc66eaff040286db8180b",
+      "receipt_sha256": "547aa5454678c6cea31c1b79443294b006ba7729a5644abceccccd16eb4cc1c5",
+      "issues": []
+    },
+    {
+      "id": "pado-fitted-center",
+      "contract": "outputs/plans/20261209-pado-fitted-center/contract.json",
+      "receipt": "outputs/plans/20261209-pado-fitted-center/qa.local.json",
+      "contract_sha256": "ea1cff7ef026fc1627eecfc6d330ba09bd22b570fb187b77debf597b8e45a757",
+      "receipt_sha256": "dd75dc13b17e9fdbc8a79cf85d20770575e296cb60dfc1b6e109e17163ea055a",
+      "issues": []
+    },
+    {
+      "id": "pado-uniform-rule",
+      "contract": "outputs/plans/20261209-pado-uniform-rule/contract.json",
+      "receipt": "outputs/plans/20261209-pado-uniform-rule/qa.local.json",
+      "contract_sha256": "70105706fcd852913640d50ffb4ec9c9263debf8e7c5411378d4949f7ed1b8d9",
+      "receipt_sha256": "bbfab79a326eb8e0123f0cf2213afa9660e533576cef809705d8805b3dc17a08",
+      "issues": []
+    },
+    {
+      "id": "pado-signed-confidence-tails",
+      "contract": "outputs/plans/20261209-pado-signed-tails/contract.json",
+      "receipt": "outputs/plans/20261209-pado-signed-tails/qa.local.json",
+      "contract_sha256": "302a4f0e882f617a86a68699483843af03a74bd67c5b6fa154cbf25f27c8f05c",
+      "receipt_sha256": "3831469eabd59010736dbea7522b2f7ff4c97ba3cc6dfd9271e925973eabfad3",
+      "issues": []
+    },
+    {
+      "id": "pado-continuous-profile",
+      "contract": "outputs/plans/20261209-pado-continuous-profile/contract.json",
+      "receipt": "outputs/plans/20261209-pado-continuous-profile/qa.local.json",
+      "contract_sha256": "00accd811ee0482d17b8b1b2fd8dbd552bb9d6e7ebac4ec9407bec47b0186126",
+      "receipt_sha256": "bc9b2ef3a18c65f14d668b07242a0336f2d5f1a2111e3b103b8a415c1fe08b5c",
+      "issues": []
+    },
+    {
+      "id": "pado-global-geometry",
+      "contract": "outputs/plans/20261209-pado-global-geometry/contract.json",
+      "receipt": "outputs/plans/20261209-pado-global-geometry/qa.local.json",
+      "contract_sha256": "384a047ad306a8ca51f8dc25927879a36b0fd8078f360d28d2267f4c4124679b",
+      "receipt_sha256": "4a72484db0a6ef8bb84df2df921b1b90ae4893799b6ad06eceea62204348afe7",
+      "issues": []
+    },
+    {
+      "id": "pado-correlation-study",
+      "contract": "outputs/plans/20261209-pado-correlation-study/contract.json",
+      "receipt": "outputs/plans/20261209-pado-correlation-study/qa.local.json",
+      "contract_sha256": "47054553909f57138c45c7770c0d15d393dad2af69b6307c6d941c4bdff1c417",
+      "receipt_sha256": "490b9982540edd2266ec21501c6862c42ea7594afef321bff9a8031a96192a46",
+      "issues": []
+    },
+    {
+      "id": "pado-response-profile-study",
+      "contract": "outputs/plans/20261209-pado-response-profile-study/contract.json",
+      "receipt": "outputs/plans/20261209-pado-response-profile-study/qa.local.json",
+      "contract_sha256": "c8bb62a51f2fe5e83200d59e3f6559b4e274d6e90f1076d0eff694a40b585827",
+      "receipt_sha256": "db98112e0c485ea6fb03d0ad8e7f381e5d46282ec46bb2f4166400ebe26f5e59",
+      "issues": []
+    },
+    {
+      "id": "pado-se783-continuation",
+      "contract": "outputs/plans/20261209-pado-se783-continuation/contract.json",
+      "receipt": "outputs/plans/20261209-pado-se783-continuation/qa.local.json",
+      "contract_sha256": "67d0ef2c49acc72d9bb18848e0b8dabec7f25358fa383d3bf75fcb3fa76aeb40",
+      "receipt_sha256": "fd3f2e807cd9d67fe04544ac799515042c8fa65375ca8c10645a2fc568bc89dc",
+      "issues": []
+    },
+    {
+      "id": "pado-gate-and-inverse-20261210",
+      "contract": "outputs/plans/20261210-pado-gate-and-inverse/contract.json",
+      "receipt": "outputs/plans/20261210-pado-gate-and-inverse/qa.local.json",
+      "contract_sha256": "972bfc3b6d880471babee1e932cf0d4faf82a0be1b8e3141cb1e54b8cd975e81",
+      "receipt_sha256": "8fb517529135bc0718cf57fcb77123ee38373613967de157dad197bb0dd89643",
+      "issues": []
+    },
+    {
+      "id": "pado-current-delivery-20261210",
+      "contract": "outputs/plans/20261210-pado-current-delivery/contract.json",
+      "receipt": "outputs/plans/20261210-pado-current-delivery/qa.local.json",
+      "contract_sha256": "88af43c0684d0a5cc8d8357bda61916c8b2c62c0d80f7c0149afbd3723ad9a9c",
+      "receipt_sha256": "919de045d3dd4a580203c11cde39b55ae77b079aec3fc108b320eb1a03c4a7bf",
+      "issues": []
+    },
+    {
+      "id": "pado-report-evidence-20261211",
+      "contract": "outputs/plans/20261211-pado-final-evidence/contract.json",
+      "receipt": "outputs/plans/20261211-pado-final-evidence/qa.local.json",
+      "contract_sha256": "156f3340248ee292d7f705e78151286e032871d01ab4631a6b2dc4cc42ab4b5b",
+      "receipt_sha256": "87c8aff22958770f287c8b96228809d675533a7bec2f092c4c7c35eba9b5cc18",
+      "issues": []
+    },
+    {
+      "id": "pado-inverse-continuation-20261211",
+      "contract": "outputs/plans/20261211-pado-inverse-continuation/contract.json",
+      "receipt": "outputs/plans/20261211-pado-inverse-continuation/qa.local.json",
+      "contract_sha256": "4d9af3caf6362ecd65d4ca8f8e0275f8df11085aea599c3d17196975dc097681",
+      "receipt_sha256": "fa06c817e435de847752b2a4588c8248137e261a5a0b48ab2c240b78f145a4e6",
+      "issues": []
+    },
+    {
+      "id": "pado-band-validation-20261211",
+      "contract": "outputs/plans/20261211-pado-band-validation/contract.json",
+      "receipt": "outputs/plans/20261211-pado-band-validation/qa.local.json",
+      "contract_sha256": "f1b83f34b50be81341e9186b745220f73763cf55c9c7a5ba1d41e4a216163afc",
+      "receipt_sha256": "bb4dd16ca3db4d283b59fbc287a0ad05c99ee5760350d8a626a30302069e15f2",
+      "issues": []
+    },
+    {
+      "id": "pado-joint-validation-20261211",
+      "contract": "outputs/plans/20261211-pado-joint-validation/contract.json",
+      "receipt": "outputs/plans/20261211-pado-joint-validation/qa.local.json",
+      "contract_sha256": "03782055b370da19ef35953015024c5220596f6ad812075ea65751769ef4db4d",
+      "receipt_sha256": "23b06c31e29c981f68e0b99cb3ccd366cd57641e711cd224b0f4d619523cbdc0",
+      "issues": []
+    },
+    {
+      "id": "pado-three-sample-transfer-20261211",
+      "contract": "outputs/plans/20261211-pado-three-sample-transfer/contract.json",
+      "receipt": "outputs/plans/20261211-pado-three-sample-transfer/qa.local.json",
+      "contract_sha256": "80edd5b5bddab3a7ffd32a5dc84385ae8fefcf53003ff508974b9978d06cd8f1",
+      "receipt_sha256": "bc3c4ceb7f3dee3a1499179d6393a74d664b954ba9990c1d23bd52e559b46888",
+      "issues": []
+    },
+    {
+      "id": "pado-gaussian-sweep-20261211",
+      "contract": "outputs/plans/20261211-pado-gaussian-sweep/contract.json",
+      "receipt": "outputs/plans/20261211-pado-gaussian-sweep/qa.local.json",
+      "contract_sha256": "9e488b10e48a59720ce9f519970acc5b8a111099448a3c4e338d8f6e547b898f",
+      "receipt_sha256": "7ea226918aeb0d4533a35610ab8f7e13fd8ae0eb6c0119208202f2032ac9798d",
+      "issues": []
+    },
+    {
+      "id": "pado-repeat-audit-20261211",
+      "contract": "outputs/plans/20261211-pado-repeat-audit/contract.json",
+      "receipt": "outputs/plans/20261211-pado-repeat-audit/qa.local.json",
+      "contract_sha256": "821c56fb68476ddea4b49fc7733481c62cad87d8e54f1bff7dd351cbcb6bee69",
+      "receipt_sha256": "b8bcdab5f7c438e8f32927d3fc64002e829af4bf992a084c611af3c36770f29b",
+      "issues": []
+    },
+    {
+      "id": "pado-positive-edge-20261211",
+      "contract": "outputs/plans/20261211-pado-positive-edge/contract.json",
+      "receipt": "outputs/plans/20261211-pado-positive-edge/qa.local.json",
+      "contract_sha256": "8c74ef38c931e98011bdfb6b73280dfb600d3b1e03303d0f664a1e06665ad1ad",
+      "receipt_sha256": "9a9d6d3ad8ed88dd5934cdfe587746299db4dc7522c02ded0c1f9bdef8ae84ce",
+      "issues": []
+    },
+    {
+      "id": "pado-composite-belt-20261212",
+      "contract": "outputs/plans/20261212-pado-composite-belt/contract.json",
+      "receipt": "outputs/plans/20261212-pado-composite-belt/qa.local.json",
+      "contract_sha256": "d70c167e824addb8de864e17c183c92d3bce75f11838cec644c271dddbe1ca79",
+      "receipt_sha256": "89d7dd7ad9abc534b6efa49da5a18f4398b1f03ca8541d8a1f94fcdc3b6bb210",
+      "issues": []
+    },
+    {
+      "id": "pado-npr-submission-20261212",
+      "contract": "outputs/plans/20261212-pado-npr-submission/contract.json",
+      "receipt": "outputs/plans/20261212-pado-npr-submission/qa.local.json",
+      "contract_sha256": "0eca70669fb09044c5b2e8c2158646c4d8f9feee59fe497d251ee6d37bf2f558",
+      "receipt_sha256": "8c315dd214881f89eb979300834ab8f514ea4ec11b4c99e61e2f6c9b7506bed8",
+      "issues": []
+    },
+    {
+      "id": "pado-center-precision-addendum-20261212",
+      "contract": "outputs/plans/20261212-pado-center-precision-addendum/contract.json",
+      "receipt": "outputs/plans/20261212-pado-center-precision-addendum/qa.local.json",
+      "contract_sha256": "b92788a20eeb5b5076b195a0295fdaac8c2c3ed4d6992fe70ce02fd768125611",
+      "receipt_sha256": "661f2048a6247dc3719c9313a867f65d72c3a4bc222c5b86ff928cfcc48a035b",
+      "issues": []
+    },
+    {
+      "id": "pado-se-joint-control-20261212",
+      "contract": "outputs/plans/20261212-pado-se-joint-control/contract.json",
+      "receipt": "outputs/plans/20261212-pado-se-joint-control/qa.local.json",
+      "contract_sha256": "db56848db0912fa7cd674a461c235e805a4b76f394fe639ebe7069771884ada3",
+      "receipt_sha256": "d76f54510efc8c8b8c74037786f327fc1d1c7eefafa63c15214cc224d85147c2",
+      "issues": []
+    },
+    {
+      "id": "pado-response-evidence-next-20261212",
+      "contract": "outputs/plans/20261212-pado-response-evidence-next/contract.json",
+      "receipt": "outputs/plans/20261212-pado-response-evidence-next/qa.local.json",
+      "contract_sha256": "f5e1d8ccbcdd6df509a6102dccece070501266ad27b19655a311331a1a52ba23",
+      "receipt_sha256": "aa67c01532f5637ff0d5884627db2f1d9c6f1b0fb245ca8678eae0a053c14d13",
+      "issues": []
+    },
+    {
+      "id": "pado-clean-gate-precision-next-20261212",
+      "contract": "outputs/plans/20261212-pado-clean-gate-precision-next/contract.json",
+      "receipt": "outputs/plans/20261212-pado-clean-gate-precision-next/qa.local.json",
+      "contract_sha256": "2021370b773306f34d4176276ecb763f901e29e8af5a12271c55887177e49201",
+      "receipt_sha256": "f4ff74705359f0fe77b7be026c4eee942959df2df128cbc0bf758d92dd574361",
+      "issues": []
+    },
+    {
+      "id": "pado-npr-clean-gate-revision-20261212",
+      "contract": "outputs/plans/20261212-pado-npr-clean-gate-revision/contract.json",
+      "receipt": "outputs/plans/20261212-pado-npr-clean-gate-revision/qa.local.json",
+      "contract_sha256": "766aa07f3c8081312c7170e8888749ff7acb3a03ea7c2c9c45028a11ba5ab1b5",
+      "receipt_sha256": "8e72ca37bbaec3e4664bb84eede41da92c2ba0ac4c091cd20a30e3740559b7b4",
+      "issues": []
+    },
+    {
+      "id": "pado-four-control-family-next-20261212",
+      "contract": "outputs/plans/20261212-pado-four-control-family-next/contract.json",
+      "receipt": "outputs/plans/20261212-pado-four-control-family-next/qa.local.json",
+      "contract_sha256": "3683986fb26206de7ed69c07687e419dede2c000940b836a0551b789ae99a740",
+      "receipt_sha256": "5e5878fd16505fc55e979345fc7fe3ad88ae43c7199d26d3076b5e46969a0d00",
+      "issues": []
+    },
+    {
+      "id": "pado-joint-exposure-frontier-20261212",
+      "contract": "outputs/plans/20261212-pado-joint-exposure-frontier/contract.json",
+      "receipt": "outputs/plans/20261212-pado-joint-exposure-frontier/qa.local.json",
+      "contract_sha256": "65efae2fa31e3bbc3275d1b7a14ef135d52d69cae7a06c3e2823e7dd6714114e",
+      "receipt_sha256": "6ae216381a23507a3dbe6080dba46dd4ef7ba0ca5eaf7e6039640ab0d396a232",
+      "issues": []
+    },
+    {
+      "id": "pado-joint-exposure-noisy-controls-20261212",
+      "contract": "outputs/plans/20261212-pado-noisy-controls/contract.json",
+      "receipt": "outputs/plans/20261212-pado-noisy-controls/qa.local.json",
+      "contract_sha256": "2e7d498f44af381605c78e28b3d0b982f44c372eb9b229b6a11cf0cb865312f1",
+      "receipt_sha256": "9256c53d2d62fce6a9c4ca740019d50d8a5226f33b4f53688e63abc27080877c",
+      "issues": []
+    },
+    {
+      "id": "pado-common-calibration-aliases-20261212",
+      "contract": "outputs/plans/20261212-pado-common-calibration/contract.json",
+      "receipt": "outputs/plans/20261212-pado-common-calibration/qa.local.json",
+      "contract_sha256": "427ca22ddbed1c885447f4e8ae3dc9232126fdc04f5f6e816512a89159965ea4",
+      "receipt_sha256": "4b0f18b33ab53a34402734a917a48640af8a64ebc697e023679de8d1b2f885f3",
+      "issues": []
+    },
+    {
+      "id": "pado-se-gate-delivery-20261213",
+      "contract": "outputs/plans/20261213-pado-se-gate-delivery/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-gate-delivery/qa.local.json",
+      "contract_sha256": "e403bb5bb1ba6148fb550a78882aa7932173160db32cf2f5a0c0ab538032fb1e",
+      "receipt_sha256": "41db3eda9d694fe7abada4b33a627f6c1b44b31bcdd9c860a013bd51b068c428",
+      "issues": []
+    },
+    {
+      "id": "pado-mixed-response-20261213",
+      "contract": "outputs/plans/20261213-pado-mixed-response/contract.json",
+      "receipt": "outputs/plans/20261213-pado-mixed-response/qa.local.json",
+      "contract_sha256": "24d46696078164dcfb8826bf2545a883b016ecc64cf11340df56e192dec6c7fe",
+      "receipt_sha256": "b9f7b77331190229cf1fa2f5c7e10687ddfe4ef4d642c630e5b2bda0b66d0b14",
+      "issues": []
+    },
+    {
+      "id": "pado-fixed-sort-precision-20261213",
+      "contract": "outputs/plans/20261213-pado-fixed-sort-precision/contract.json",
+      "receipt": "outputs/plans/20261213-pado-fixed-sort-precision/qa.local.json",
+      "contract_sha256": "5a953708b866229421f4cba9ee178dfb9b3cf22ffac70125af1cb5240ffd100e",
+      "receipt_sha256": "448d777f9eb14bcf62e6995f5850102c1c1cdfe2eff6943bf67d3e0375764422",
+      "issues": []
+    },
+    {
+      "id": "pado-single-point-robustness-20261213",
+      "contract": "outputs/plans/20261213-pado-single-point-robustness/contract.json",
+      "receipt": "outputs/plans/20261213-pado-single-point-robustness/qa.local.json",
+      "contract_sha256": "92c49c429d99c78da8c4e5badd8322c414dab0395ca33cef4a93a6a02ab61244",
+      "receipt_sha256": "c085a55b537767b9815aa8857717cfac165b50fb0aea6328e096fbfcbb74ab4a",
+      "issues": []
+    },
+    {
+      "id": "pado-closure-aperture-20261213",
+      "contract": "outputs/plans/20261213-pado-closure-aperture/contract.json",
+      "receipt": "outputs/plans/20261213-pado-closure-aperture/qa.local.json",
+      "contract_sha256": "c0521cfe2104cb472d5605732c336ac06fb7016bfc09cfd7fba4131f6d72c497",
+      "receipt_sha256": "ace8ff3d3208ba882f6773107a1531fa0db9cb3dbb391ce3d750b80c58c3a509",
+      "issues": []
+    },
+    {
+      "id": "pado-mean-neighborhood-20261213",
+      "contract": "outputs/plans/20261213-pado-mean-neighborhood/contract.json",
+      "receipt": "outputs/plans/20261213-pado-mean-neighborhood/qa.local.json",
+      "contract_sha256": "2ce011430f52f78bbd0bab42487c3dd503c3e0d023cbe1d3f2fc47feb76ad3b0",
+      "receipt_sha256": "8b5123af33fb50cebb61af4389ca35f309ad7c435c7691df2074b151e17b0e02",
+      "issues": []
+    },
+    {
+      "id": "pado-se-rounded-certificates-20261213",
+      "contract": "outputs/plans/20261213-pado-se-rounded-certificates/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-rounded-certificates/qa.local.json",
+      "contract_sha256": "6eb81c7e5dc23221601a62331633726127b0b6b8d5280ef7dcf8b4d21416b661",
+      "receipt_sha256": "14b329ad6ba245edf935515725320f72bcd1cf4e336d2398283e1518578fe554",
+      "issues": []
+    },
+    {
+      "id": "pado-se-full-bin-20261213",
+      "contract": "outputs/plans/20261213-pado-se-full-bin/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-full-bin/qa.local.json",
+      "contract_sha256": "93950e849f2a44df0f53a35294f87df4f473b7af761eba5284808dc5a21a085f",
+      "receipt_sha256": "332b191eda750744bfca063cbbb3c18bdf7de6d29794bc999e89dc2bcc6e4c5d",
+      "issues": []
+    },
+    {
+      "id": "pado-original-transfer-20261213",
+      "contract": "outputs/plans/20261213-pado-original-transfer/contract.json",
+      "receipt": "outputs/plans/20261213-pado-original-transfer/qa.local.json",
+      "contract_sha256": "7871acf700b43b4d58f21347644c031c3c6cd744242f96f202c0061cf923a852",
+      "receipt_sha256": "562d09f8248eb4900b52f6e6d11c55b0dd827fe5607253ddcba6bcb5b7fb0305",
+      "issues": []
+    },
+    {
+      "id": "pado-gain-and-controls-20261213",
+      "contract": "outputs/plans/20261213-pado-gain-and-controls/contract.json",
+      "receipt": "outputs/plans/20261213-pado-gain-and-controls/qa.local.json",
+      "contract_sha256": "1afbf6e1f30a00aa8dfe0e740f3f8946c08e42398d20b6684fd90e00fc2dc134",
+      "receipt_sha256": "2a4dad5184b44a52fb9d78f988dffd85cf072e1abcb70579b2e1abaccd695ea4",
+      "issues": []
+    },
+    {
+      "id": "pado-calibration-frontiers-20261213",
+      "contract": "outputs/plans/20261213-pado-calibration-frontiers/contract.json",
+      "receipt": "outputs/plans/20261213-pado-calibration-frontiers/qa.local.json",
+      "contract_sha256": "e46ad90b32d3b50d7ab4d4e8eb99c6b17ea452930080138b42e6d1583435b5bd",
+      "receipt_sha256": "a99992d5b1864b0f77ecbd6af2342a487987e627c255314ce76575a89a858e8b",
+      "issues": []
+    },
+    {
+      "id": "pado-pair-exposure-20261213",
+      "contract": "outputs/plans/20261213-pado-pair-exposure/contract.json",
+      "receipt": "outputs/plans/20261213-pado-pair-exposure/qa.local.json",
+      "contract_sha256": "381f9519e56126c336f4a37d9caf9dd2780f28f4ab0ec489558a16badd7ab023",
+      "receipt_sha256": "9fa249506b76b722032d8caa4b942620b69683e3c2e37d338f1ac0c4b49bef1b",
+      "issues": []
+    },
+    {
+      "id": "pado-directional-width-20261213",
+      "contract": "outputs/plans/20261213-pado-directional-width/contract.json",
+      "receipt": "outputs/plans/20261213-pado-directional-width/qa.local.json",
+      "contract_sha256": "afe263cd9a257ae2870b70ff160305aa76901b146300d63d3d1750684a8972a6",
+      "receipt_sha256": "6c6f0246ee7424396be4c2f1a13067634b0590c0689847c7b9c3cab015b69579",
+      "issues": []
+    },
+    {
+      "id": "pado-marginal-belt-20261213",
+      "contract": "outputs/plans/20261213-pado-marginal-belt/contract.json",
+      "receipt": "outputs/plans/20261213-pado-marginal-belt/qa.local.json",
+      "contract_sha256": "d289bf5919a3daddec7f3d4289fc9bbb48742e16cad977c52801caab783faf8b",
+      "receipt_sha256": "8f278f9b3a0bc1d92a3fb43dddd59aab82ebd6241d4f982e6c7d4542ca25c03d",
+      "issues": []
+    },
+    {
+      "id": "pado-se-free-weights-20261213",
+      "contract": "outputs/plans/20261213-pado-se-free-weights/contract.json",
+      "receipt": "outputs/plans/20261213-pado-se-free-weights/qa.local.json",
+      "contract_sha256": "191f19e5c76ca9517ef6880357c3187e45b11286e8857cec3096103694b7a9c5",
+      "receipt_sha256": "1d15517e603966ae2151ea5b0b3014358d013b70923e1f35297843ad7e7d0c4e",
+      "issues": []
+    },
+    {
+      "id": "pado-se-product-20261214",
+      "contract": "outputs/plans/20261214-pado-se-product/contract.json",
+      "receipt": "outputs/plans/20261214-pado-se-product/qa.local.json",
+      "contract_sha256": "3cb3a1c9b388ad30906ad0494cbdd38ca87ffdf7ad4c60a2405db5ab9c5d9f85",
+      "receipt_sha256": "d70758a49e0c2c7bbb8a4ba129230786775d7d428ed27f75eda553829cc63a2c",
+      "issues": []
+    },
+    {
+      "id": "pado-se-reciprocal-20261214",
+      "contract": "outputs/plans/20261214-pado-se-reciprocal/contract.json",
+      "receipt": "outputs/plans/20261214-pado-se-reciprocal/qa.local.json",
+      "contract_sha256": "6df7696c997962d72eb2aa12643bba953ada70754b1008494cacc91f4456e4d7",
+      "receipt_sha256": "34cd44a578241530ead7988a6e3df9d3849b8bda9e447943d2aaf131d2e6c871",
+      "issues": []
+    },
+    {
+      "id": "pado-se-five-ring-20261214",
+      "contract": "outputs/plans/20261214-pado-se-five-ring/contract.json",
+      "receipt": "outputs/plans/20261214-pado-se-five-ring/qa.local.json",
+      "contract_sha256": "a5603f3fb776164edec50ad72178f569990174b3ec4506708270e4c58f44a701",
+      "receipt_sha256": "c97efe88372364ada6f21efaa2ec6040864236c36f0852f1ba3120b7598d4051",
+      "issues": []
+    },
+    {
+      "id": "pado-se-calibration-path-20261214",
+      "contract": "outputs/plans/20261214-pado-se-calibration-path/contract.json",
+      "receipt": "outputs/plans/20261214-pado-se-calibration-path/qa.local.json",
+      "contract_sha256": "6bfb053236c3594a781c9cab25ecbe61eaa0528893b37a65450459468b5dacfb",
+      "receipt_sha256": "5f72e74e7b313d2b74b7b0deb1dc251a6a7fc3e291052df9d2670bce53005f3d",
+      "issues": []
+    },
+    {
+      "id": "pado-point-frontier-20261214",
+      "contract": "outputs/plans/20261214-pado-point-frontier/contract.json",
+      "receipt": "outputs/plans/20261214-pado-point-frontier/qa.local.json",
+      "contract_sha256": "248d6a76b8b2f1d232f0ccfced896bd8feb29755f37f8efd8531b5f0d85503c5",
+      "receipt_sha256": "0723ef73c3323c0b088acc468055e87135dcc9e3cd0f0242cc7d2a14a957dc5f",
+      "issues": []
+    },
+    {
+      "id": "pado-integer-centres-20261214",
+      "contract": "outputs/plans/20261214-pado-integer-centres/contract.json",
+      "receipt": "outputs/plans/20261214-pado-integer-centres/qa.local.json",
+      "contract_sha256": "5f1b2a0c85322f04d35ed20e2349ce08c07c7f3150da98649c0eaf8b22ea6b08",
+      "receipt_sha256": "c2b8519241a7f107561c2c0836783fc73a3af285988bb1e6e63cc1b8b2476273",
+      "issues": []
+    }
+  ]
+}

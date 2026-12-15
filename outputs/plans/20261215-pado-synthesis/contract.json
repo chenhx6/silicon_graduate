@@ -1,0 +1,668 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-synthesis-20261215",
+  "title": "单点线偏振与角分布比反演综合研究",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "input",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "main",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-neutral-20261215/blind.json",
+      "kind": "data"
+    },
+    {
+      "id": "paired",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-pencil-20261215/opposite.json",
+      "kind": "data"
+    },
+    {
+      "id": "control",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-single-20261214/controls.json",
+      "kind": "data"
+    },
+    {
+      "id": "au",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-chord-20261215/printed.json",
+      "kind": "data"
+    },
+    {
+      "id": "path",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-path-20261214/locked.json",
+      "kind": "data"
+    },
+    {
+      "id": "limits",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-alignment-20261215/all.json",
+      "kind": "data"
+    },
+    {
+      "id": "moments",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-moments-20261215/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "arcs",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-arcs-20261214/calibration.json",
+      "kind": "data"
+    },
+    {
+      "id": "pdm",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/density.json",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/ledger.csv",
+      "kind": "data"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/density.py",
+      "kind": "data"
+    },
+    {
+      "id": "compare",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/assemble.py",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261215-pado-synthesis/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261215-pado-synthesis/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261215-pado-synthesis/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-density",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/density.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-geometry",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-data",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/data.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-controls",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/controls.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-paired",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/paired.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-integer",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/integer.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-half",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/half.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-experimental",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/experimental.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-example",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/example.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-synthesis/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261215-pado-synthesis/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261215-pado-synthesis/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-paper",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-density",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/density.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-data",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/data.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-npr",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/template/npr.cls",
+      "kind": "data"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-synthesis/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261215-pado-synthesis/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261215-pado-synthesis/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "input",
+        "main",
+        "paired",
+        "control",
+        "au",
+        "path",
+        "limits",
+        "moments",
+        "arcs",
+        "pdm",
+        "ledger",
+        "code",
+        "compare"
+      ],
+      "presentation": "双根证明、单次对照及实测限制",
+      "acceptance": [
+        "report-negative",
+        "report-same",
+        "report-count",
+        "report-mode",
+        "paper-negative",
+        "paper-same",
+        "paper-count",
+        "paper-mode",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "input",
+        "main",
+        "paired",
+        "control",
+        "au",
+        "path",
+        "limits",
+        "moments",
+        "arcs",
+        "pdm",
+        "ledger",
+        "code",
+        "compare"
+      ],
+      "outputs": [
+        "report-report",
+        "report-density",
+        "report-geometry",
+        "report-data",
+        "report-controls",
+        "report-paired",
+        "report-integer",
+        "report-half",
+        "report-experimental",
+        "report-example",
+        "paper-paper",
+        "paper-density",
+        "paper-geometry",
+        "paper-data",
+        "paper-npr",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告与论文能否分别复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "报告和期刊作者稿",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check",
+        "paper-visual-check",
+        "paper-build-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-density",
+        "report-geometry",
+        "report-data",
+        "report-controls",
+        "report-paired",
+        "report-integer",
+        "report-half",
+        "report-experimental",
+        "report-example",
+        "paper-paper",
+        "paper-density",
+        "paper-geometry",
+        "paper-data",
+        "paper-npr"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build",
+        "paper-pdf",
+        "paper-package",
+        "paper-log",
+        "paper-visual",
+        "paper-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "input",
+        "main",
+        "paired",
+        "control",
+        "au",
+        "path",
+        "limits",
+        "moments",
+        "arcs",
+        "pdm",
+        "ledger",
+        "code",
+        "compare",
+        "report-report",
+        "report-density",
+        "report-geometry",
+        "report-data",
+        "report-controls",
+        "report-paired",
+        "report-integer",
+        "report-half",
+        "report-experimental",
+        "report-example",
+        "paper-paper",
+        "paper-density",
+        "paper-geometry",
+        "paper-data",
+        "paper-npr"
+      ],
+      "claim_ids": [
+        "report-negative",
+        "report-same",
+        "report-count",
+        "report-mode",
+        "paper-negative",
+        "paper-same",
+        "paper-count",
+        "paper-mode"
+      ]
+    },
+    {
+      "id": "report-negative",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "11.81448",
+      "sources": [
+        {
+          "artifact": "main",
+          "locator": "5-125-10_-5.0、原80档",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "path",
+          "locator": "负五保持角比",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-same",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.01988",
+      "sources": [
+        {
+          "artifact": "paired",
+          "locator": "J=6，26度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-count",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "22 档",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "原80档 verdict",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "main",
+          "locator": "5-125-10_-5.0、原80档",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-mode",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "面积权",
+      "sources": [
+        {
+          "artifact": "pdm",
+          "locator": "原80档角密度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "code",
+          "locator": "积分及峰值",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-negative",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "11.81448",
+      "sources": [
+        {
+          "artifact": "main",
+          "locator": "5-125-10_-5.0、原80档",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "path",
+          "locator": "负五保持角比",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-same",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "0.01988",
+      "sources": [
+        {
+          "artifact": "paired",
+          "locator": "J=6，26度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-count",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "22 档",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "原80档 verdict",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "main",
+          "locator": "5-125-10_-5.0、原80档",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-mode",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "面积权",
+      "sources": [
+        {
+          "artifact": "pdm",
+          "locator": "原80档角密度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "code",
+          "locator": "积分及峰值",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-density",
+        "report-geometry",
+        "report-data",
+        "report-controls",
+        "report-paired",
+        "report-integer",
+        "report-half",
+        "report-experimental",
+        "report-example",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 10
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-density",
+        "report-geometry",
+        "report-data",
+        "report-controls",
+        "report-paired",
+        "report-integer",
+        "report-half",
+        "report-experimental",
+        "report-example",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 10
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "paper-visual",
+      "targets": [
+        "paper-paper",
+        "paper-density",
+        "paper-geometry",
+        "paper-data",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package"
+      ],
+      "pages": 6
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-paper",
+        "paper-density",
+        "paper-geometry",
+        "paper-data",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 6
+    }
+  ],
+  "view_artifact": "sop"
+}
