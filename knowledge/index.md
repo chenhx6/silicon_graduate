@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-maxdisk-20261215-source]] — 连续冲突概率与空集反例。
 - [[pado-lattice-20261215-source]] — 距离排序、取向端点及权重上限。
 - [[pado-print-20261215-source]] — 指定幅比异号交点与显示精度。
 - [[pado-nearest-20261215-source]] — 物理像外最近点投影与负五折叠聚集。

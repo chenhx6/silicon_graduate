@@ -574,6 +574,12 @@
       "contract": "outputs/plans/20261215-pado-lattice/contract.json",
       "receipt": "outputs/plans/20261215-pado-lattice/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-maxdisk-20261215",
+      "contract": "outputs/plans/20261215-pado-maxdisk/contract.json",
+      "receipt": "outputs/plans/20261215-pado-maxdisk/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -1,0 +1,399 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-maxdisk-20261215",
+  "title": "单点反演的精度与覆盖的共同限制",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "main",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-alignment-20261215/all.json",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/ledger.csv",
+      "kind": "data"
+    },
+    {
+      "id": "area",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/allarea.py",
+      "kind": "data"
+    },
+    {
+      "id": "arcs",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/circle.json",
+      "kind": "data"
+    },
+    {
+      "id": "stress",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/scan.json",
+      "kind": "data"
+    },
+    {
+      "id": "design",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/design.json",
+      "kind": "data"
+    },
+    {
+      "id": "high",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/fine-flex.json",
+      "kind": "data"
+    },
+    {
+      "id": "model",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/more-flex.json",
+      "kind": "data"
+    },
+    {
+      "id": "threshold",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/threshold.json",
+      "kind": "data"
+    },
+    {
+      "id": "test",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/cases.json",
+      "kind": "data"
+    },
+    {
+      "id": "old",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-lattice-20261215/wave_results.json",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261215-pado-maxdisk/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261215-pado-maxdisk/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261215-pado-maxdisk/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/figure.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-rows",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/rows.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-circle",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/circle.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-maxdisk-20261215/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-maxdisk/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261215-pado-maxdisk/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261215-pado-maxdisk/report-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "main",
+        "ledger",
+        "area",
+        "arcs",
+        "stress",
+        "design",
+        "high",
+        "model",
+        "threshold",
+        "test",
+        "old"
+      ],
+      "presentation": "面积下界、距离检验和实测限制",
+      "acceptance": [
+        "report-bound",
+        "report-ten",
+        "report-rank",
+        "report-stress",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "main",
+        "ledger",
+        "area",
+        "arcs",
+        "stress",
+        "design",
+        "high",
+        "model",
+        "threshold",
+        "test",
+        "old"
+      ],
+      "outputs": [
+        "report-report",
+        "report-figure",
+        "report-rows",
+        "report-circle",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "补充报告能否复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "方法补充报告",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-figure",
+        "report-rows",
+        "report-circle"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "main",
+        "ledger",
+        "area",
+        "arcs",
+        "stress",
+        "design",
+        "high",
+        "model",
+        "threshold",
+        "test",
+        "old",
+        "report-report",
+        "report-figure",
+        "report-rows",
+        "report-circle"
+      ],
+      "claim_ids": [
+        "report-bound",
+        "report-ten",
+        "report-rank",
+        "report-stress"
+      ]
+    },
+    {
+      "id": "report-bound",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "228",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "flex_conflict",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "area",
+          "locator": "bands 与 measure",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "high",
+          "locator": "全部 94 个参考点",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "model",
+          "locator": "384 档",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-ten",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "27\\%",
+      "sources": [
+        {
+          "artifact": "threshold",
+          "locator": "负十 0.27",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-rank",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.67276",
+      "sources": [
+        {
+          "artifact": "arcs",
+          "locator": "depth 5",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-stress",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "18 个",
+      "sources": [
+        {
+          "artifact": "stress",
+          "locator": "48 个中心",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "test",
+          "locator": "36 例",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "design",
+          "locator": "184 格",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-rows",
+        "report-circle",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-rows",
+        "report-circle",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    }
+  ],
+  "view_artifact": "sop"
+}
