@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-pencil-20261215-source]] — 同取向反号配对与 478 项伴随矩阵核查。
 - [[pado-alignment-20261215-source]] — 同取向异主导双根及 464 项取向诊断。
 - [[pado-neutral-20261215-source]] — 急弯区域中心对称椭圆与方向敏感性。
 - [[pado-moment-error-20261215-source]] — 取向曲线的端点校准、升阶双根与 310 项复算。
