@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-chord-20261215-source]] — 同取向有限误差配对及金 462 门敏感性。
 - [[pado-pencil-20261215-source]] — 同取向反号配对与 478 项伴随矩阵核查。
 - [[pado-alignment-20261215-source]] — 同取向异主导双根及 464 项取向诊断。
 - [[pado-neutral-20261215-source]] — 急弯区域中心对称椭圆与方向敏感性。
