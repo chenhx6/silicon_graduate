@@ -580,6 +580,12 @@
       "contract": "outputs/plans/20261215-pado-maxdisk/contract.json",
       "receipt": "outputs/plans/20261215-pado-maxdisk/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-endcap-20261215",
+      "contract": "outputs/plans/20261215-pado-endcap/contract.json",
+      "receipt": "outputs/plans/20261215-pado-endcap/qa.local.json",
+      "active": true
     }
   ]
 }

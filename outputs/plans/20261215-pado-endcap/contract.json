@@ -1,0 +1,405 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-endcap-20261215",
+  "title": "单点反演的取向端点修正与单位剖面",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "main",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-alignment-20261215/all.json",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/linear.csv",
+      "kind": "data"
+    },
+    {
+      "id": "extra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/extra.csv",
+      "kind": "data"
+    },
+    {
+      "id": "pilot",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/pilot.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/shape.py",
+      "kind": "data"
+    },
+    {
+      "id": "geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/captest.py",
+      "kind": "data"
+    },
+    {
+      "id": "limits",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/limit.json",
+      "kind": "data"
+    },
+    {
+      "id": "edge",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/edge.json",
+      "kind": "data"
+    },
+    {
+      "id": "shift",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/shift.json",
+      "kind": "data"
+    },
+    {
+      "id": "frozen",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/frozen.json",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261215-pado-endcap/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261215-pado-endcap/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261215-pado-endcap/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/figure.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-real",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/real.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-shift",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/shift.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-endcap-20261215/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-endcap/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261215-pado-endcap/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261215-pado-endcap/report-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "main",
+        "ledger",
+        "extra",
+        "pilot",
+        "proof",
+        "geometry",
+        "limits",
+        "edge",
+        "shift",
+        "frozen"
+      ],
+      "presentation": "端点补偿证明、独立新点和分支回代",
+      "acceptance": [
+        "report-gain",
+        "report-held",
+        "report-proof",
+        "report-witness",
+        "report-precision",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "main",
+        "ledger",
+        "extra",
+        "pilot",
+        "proof",
+        "geometry",
+        "limits",
+        "edge",
+        "shift",
+        "frozen"
+      ],
+      "outputs": [
+        "report-report",
+        "report-figure",
+        "report-real",
+        "report-shift",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "补充报告能否复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "方法补充报告",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-figure",
+        "report-real",
+        "report-shift"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "main",
+        "ledger",
+        "extra",
+        "pilot",
+        "proof",
+        "geometry",
+        "limits",
+        "edge",
+        "shift",
+        "frozen",
+        "report-report",
+        "report-figure",
+        "report-real",
+        "report-shift"
+      ],
+      "claim_ids": [
+        "report-gain",
+        "report-held",
+        "report-proof",
+        "report-witness",
+        "report-precision"
+      ]
+    },
+    {
+      "id": "report-gain",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "79/464",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "fit 及 fine",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "limits",
+          "locator": "unit 各项及 5-26-10_-5.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-held",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "15/48",
+      "sources": [
+        {
+          "artifact": "extra",
+          "locator": "i=0 至 55",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "frozen",
+          "locator": "design 与 files",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-proof",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.04950",
+      "sources": [
+        {
+          "artifact": "geometry",
+          "locator": "charts",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "proof",
+          "locator": "certify 及 shape",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-witness",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.31203",
+      "sources": [
+        {
+          "artifact": "limits",
+          "locator": "unit 各项及 5-26-10_-5.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-precision",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.10008",
+      "sources": [
+        {
+          "artifact": "edge",
+          "locator": "V027 shift 为 -0.01",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "shift",
+          "locator": "V027 和 V059",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-real",
+        "report-shift",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-real",
+        "report-shift",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    }
+  ],
+  "view_artifact": "sop"
+}
