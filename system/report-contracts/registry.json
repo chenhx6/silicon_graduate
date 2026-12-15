@@ -592,6 +592,12 @@
       "contract": "outputs/plans/20261215-pado-similar/contract.json",
       "receipt": "outputs/plans/20261215-pado-similar/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-null-20261215",
+      "contract": "outputs/plans/20261215-pado-null/contract.json",
+      "receipt": "outputs/plans/20261215-pado-null/qa.local.json",
+      "active": true
     }
   ]
 }
