@@ -586,6 +586,12 @@
       "contract": "outputs/plans/20261215-pado-endcap/contract.json",
       "receipt": "outputs/plans/20261215-pado-endcap/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-similar-20261215",
+      "contract": "outputs/plans/20261215-pado-similar/contract.json",
+      "receipt": "outputs/plans/20261215-pado-similar/qa.local.json",
+      "active": true
     }
   ]
 }
