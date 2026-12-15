@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-bent-20261216-source]] — 弯曲取向轨迹与横向补偿。
 - [[pado-tail-20261215-source]] — 低自旋条件分配与端点补偿。
 - [[pado-conditional-20261215-source]] — 四阶消元后的条件检验。
 - [[pado-null-20261215-source]] — 四阶消元、取向单调性与多支重合。
