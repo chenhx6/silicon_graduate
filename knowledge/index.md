@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-multiplicity-20261215-source]] — PDM 多根原像与真值窗质量的分配界限。
 - [[pado-synthesis-20261215-source]] — 综合报告、期刊稿、478 项复算与密度峰分解。
 - [[pado-chord-20261215-source]] — 同取向有限误差配对及金 462 门敏感性。
 - [[pado-pencil-20261215-source]] — 同取向反号配对与 478 项伴随矩阵核查。
