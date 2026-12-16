@@ -670,6 +670,12 @@
       "contract": "outputs/plans/20261216-pado-opt/contract.json",
       "receipt": "outputs/plans/20261216-pado-opt/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-atlas-20261216",
+      "contract": "outputs/plans/20261216-pado-atlas/contract.json",
+      "receipt": "outputs/plans/20261216-pado-atlas/qa.local.json",
+      "active": true
     }
   ]
 }
