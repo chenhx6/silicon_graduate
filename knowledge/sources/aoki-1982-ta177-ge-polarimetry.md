@@ -22,6 +22,11 @@ archive_required: true
 nuclei: [177Ta, 109Cd, 110Cd]
 observables: [linear-polarization-modulation, angular-distribution, internal-conversion, E2-M1-mixing-ratio]
 tags: [in-beam-spectroscopy, compton-polarimeter, angular-distribution, mixing-ratio]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "aoki_1982_familiar-arrangement-geli"
 ---
 
 # Measured angular coefficients and linear polarization in \(^{177}\mathrm{Ta}\)

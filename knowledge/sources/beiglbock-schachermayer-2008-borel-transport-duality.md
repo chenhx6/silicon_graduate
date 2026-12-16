@@ -19,6 +19,10 @@ raw_sha256: "cda2e8cf352b40c6b621000a9dc2507685ec54817f8236059cf1c1e337172c79"
 raw_storage_status: archived-local
 archive_required: true
 tags: [optimal-transport, statistical-inference, pado]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # 有界 Borel 代价的最优输运对偶

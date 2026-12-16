@@ -132,3 +132,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py pes --preset gamma_soft
 - [[davydov-filippov-triaxial-rotor-and-wobbling-dynamics]]：Davydov-Filippov 转子只有在 $\mathcal{R}_\gamma > 2.0$ 的刚性极限下才严格成立；
 - [[tidal-waves-in-transitional-nuclei]]：当 $\mathcal{R}_\gamma < 1.0$ 时，核表面转动演化为潮汐波表面行波；
 - [[triaxial-shape-coexistence]]：多个不同 $(\beta_0, \gamma_0)$ 极小共存导致低能单极 $E0$ 跃迁暴增。
+
+## 相关研究与核验线索
+
+- **由四极势能面求集体波函数**　计算 γ 方向的量子涨落还需要振动质量、转动惯量和积分测度。比较不同微观方案时，应核对惯性函数的定义和诱导场近似。 [[prochniak-rohozinski-2009-bohr-collective-hamiltonian|L. Próchniak（2009）]]

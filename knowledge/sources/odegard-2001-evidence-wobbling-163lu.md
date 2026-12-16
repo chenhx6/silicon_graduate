@@ -218,3 +218,8 @@ Supports/limits：保留作者的支持或反对解释，并将逐线测量、�
 | ID | Statement | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
 | OD01-D22-R122-1 | Fig5邻文明确交替自旋的一组连接因跃迁能量很低而受抑，数据不能给有意义的upper limits。缺少这些实验点不表示强度严格为零，也不能将模型zigzag图当作全部交替支路已独立测得。TableI所称E2/M1 approximately forbidden属于其crankinglike模型列，非普适守恒禁戒。 | missing-observable-and-model-zero-boundary | direct-original-and-bounded-inference | 5869Fig5paragraph/TableIfootnoteb | true |
+
+## 后续研究笔记（暂定推理）
+
+- [[tsd-octupole-suppression-and-dipole-quenching|三轴超形变（TSD）带中八极激发抑制与偶极矩淬灭微观机制：大长椭K-劈裂对决轻锕系交替宇称转子]]
+- [[a190-sd-wobbling-vs-quasiparticle-mechanisms|A≈190 质量区超形变带摆动声子与准粒子激发鉴别机制]]

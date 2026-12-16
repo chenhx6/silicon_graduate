@@ -20,6 +20,14 @@ companion_pdf_sha256: "d51dd0a3550493d72126da315441dadc96bbf72a6cd7fc5853b515295
 raw_storage_status: archived-local
 archive_required: true
 tags: [linear-polarization, angular-distribution, mixing-ratio]
+journal: "Atomic Data and Nuclear Data Tables"
+volume: "23"
+pages: "349--404"
+authors: ["Takayoshi Aoki", "Kohei Furuno", "Yoshihiro Tagishi", "Susumu Ohya", "Jian-Zhi Ruan"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Aoki 等 1979：线偏振混合系数与角分布的联合反演

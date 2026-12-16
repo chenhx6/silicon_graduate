@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "在束核自旋取向衰减系数（α_2, α_4）、磁子能级分布σ_m/I与角分布内标反演法典"
-aliases: [自旋取向衰减系数, alpha_2, alpha_4, 磁子能级分布, sigma/I, Yamazaki公式, 在束角分布取向, 延伸E2内标反演, 角分布各向异性]
+aliases: ["自旋取向衰减系数", "alpha_2", "alpha_4", "磁子能级分布", "sigma/I attenuation", "Yamazaki公式", "在束角分布取向", "延伸E2内标反演", "角分布各向异性"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -129,3 +129,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py atten -I 6.0 --a2-exp 0.28 -
 - [[directional-angular-correlation-f-coefficients-and-dco-formalism]]：经典的角分布双根模型必须在此处标定的衰减因子 $\alpha_2, \alpha_4$ 下展开；
 - [[vacuum-deorientation-effect-and-perturbed-angular-correlations]]：反冲核飞入真空产生的超精细退取向（$G_k(\tau)$）是在此处初始取向衰减 $\alpha_k$ 之上的二次衰减；
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]：熔合角动量输入量级直接决定了初始自旋 $I$ 与 $\sigma_m$ 的初态边界。
+
+## 相关研究与核验线索
+
+- **纯四极参考线的校准能力**　⁹²Mo 和 ⁶⁶Ge 用已知四极线限制角分布衰减。⁹²Mo 的 244 keV 跃迁在取向标定后仍有两根。 [[huang-2021-mo92-angular-distribution-two-solutions|Z. Huang（2021）]]、[[cleemann-1980-ge66-inbeam-spectroscopy|L. Cleemann（1980）]]

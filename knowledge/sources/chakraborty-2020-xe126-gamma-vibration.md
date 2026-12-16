@@ -17,6 +17,15 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "6304b71f2dc93091fb0229881a2585f5ca6870226e6760f33f58e40c06dd4ce0"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "996"
+pages: "121687"
+authors: ["S. Chakraborty", "H.P. Sharma", "S.S. Tiwary", "C. Majumder", "P. Banerjee", "S. Ganguly", "S. Rai", "Pragati", "Mayank", "S. Kumar", "A. Kumar", "R. Palit", "S.S. Bhattacharjee", "R.P. Singh", "S. Muralithar"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "chakraborty_2020_vibration-revisit"
 ---
 
 # γ-vibration in 126Xe: A revisit

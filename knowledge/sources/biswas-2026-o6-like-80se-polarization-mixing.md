@@ -16,6 +16,15 @@ raw_file: "raw/papers/gpt/query/20261119-pdm-delta-broad/10.1016_j.physletb.2026
 raw_sha256: d37905aa9cf3e51026d9ffe3f4d02b76c8df50bd73af48de74bce0d1f9595cd5
 archive_required: true
 doi: 10.1016/j.physletb.2026.140929
+journal: "Physics Letters B"
+volume: "881"
+pages: "140929"
+authors: ["R. Biswas", "S. Rajbanshi", "Habibur Rahaman", "Saikat Sen", "G. Manna", "R. Palit", "Abhijit Bisoi", "S. Sounda", "Sajad Ali", "F.S. Babra", "R. Banik", "S. Bhattacharya", "S. Bhattacharyya", "P. Dey", "Md. S.R. Laskar", "G. Mukherjee", "S. Nandi", "Apurba Kumar Nayek", "H. Pai", "Rajkumar Santra", "T. Trivedi"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "biswas_2026_emergence-like-collective"
 ---
 
 # Biswas et al. 2026 - O(6)-like structures in 80Se: P-DCO mixing ratios

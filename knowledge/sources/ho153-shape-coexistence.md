@@ -18,6 +18,11 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "49f13eabb82749026ef82abd083a01c9370cd4514f649440086c28d0e77b2e0f"
 raw_storage_status: archived-local
 archive_required: true
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "pramanik_2016_shape-coexistence"
 ---
 
 # Shape coexistence in ¹⁵³Ho

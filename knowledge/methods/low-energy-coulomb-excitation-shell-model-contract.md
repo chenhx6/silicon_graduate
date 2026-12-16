@@ -158,3 +158,8 @@ feeding 和目标厚度一起放进响应合同，不能只根据一张 \(\gamma
 - [[coulomb-excitation-and-kumar-invariants]]
 - [[experimental-uncertainty-propagation-and-double-root-triage]]
 - [[wu-experimental-methods-deadtime-hpge-rdm-contract]]
+
+## 相关研究与核验线索
+
+- **核芯极化与有效电荷**　价中子可通过核芯的质子响应对 E2 矩阵元作贡献。比较不同壳模型计算的跃迁强度时，应同时说明截取的价空间及与之配套的有效电荷。 [[microscopic-core-polarization-and-effective-charges|核芯微观极化率、巨四极共振（GQR）耦合与核子有效电荷（e_p_eff, e_n_eff）动力学]]
+- **多步库仑激发的布居歧义**　¹⁰⁶Cd 的相对 γ 产额在允许两步布居 3⁻ 态后，难以分别确定两种耦合。比较分角度产额时，应说明归一化支路和采用的外部矩阵元。 [[kalaydjieva-2023-cd106-zr100-shape-coexistence-thesis|Desislava Kalaydjieva（2023）]]

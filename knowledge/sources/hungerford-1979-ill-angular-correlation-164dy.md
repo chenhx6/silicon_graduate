@@ -18,6 +18,14 @@ raw_sha256: cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005
 raw_pdf_pages: "633-635"
 archive_required: true
 tags: [164Dy, angular-correlation, mixing-ratio, neutron-capture]
+pages: "634--636"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "hungerford_1979_line-angular-correlation"
 ---
 
 # ILL angular correlation and 164Dy multipole mixing

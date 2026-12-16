@@ -20,6 +20,12 @@ raw_sha256: "eea43efc9326cb2075c417594dc2adffff5d049ee3b22dbcb09ce163a22da8da"
 raw_storage_status: "archived-local"
 archive_required: true
 tags: [archive-learning, publisher-extract, 142–148Ba]
+doi: "10.1016/0375-9474(90)90141-8"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "egido_1990_self-consistent-ground"
 ---
 
 # A self-consistent approach to the ground state and lowest-lying negative-parity state in the barium isotopes

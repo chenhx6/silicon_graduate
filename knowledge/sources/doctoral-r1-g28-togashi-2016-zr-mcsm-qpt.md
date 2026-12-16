@@ -17,7 +17,7 @@ pages: '172502'
 doi: 10.1103/PhysRevLett.117.172502
 arxiv: 1606.09056v2
 canonical_source: https://doi.org/10.1103/PhysRevLett.117.172502
-citation_key: ''
+citation_key: "togashi_2016_quantum-phase-transition"
 raw_file: raw/papers/gpt/query/20261108-foundations-G28/togashi-2016-zr-qpt.pdf
 raw_sha256: f43431ebad67addfbefb521eed14c43f152fe5221ccc0d995d69a3d5aaa7b3e9
 raw_storage_status: fully-archived-local

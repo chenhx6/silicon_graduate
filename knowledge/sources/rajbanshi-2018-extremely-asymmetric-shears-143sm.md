@@ -311,3 +311,8 @@ a=\frac{j_2}{j_1},\quad
 ### P2/P3
 
 完整 15 行表和脚注已视觉回查；期刊/预印本日期分别记录；SI 状态为有限页面内未发现；未匹配 citation key 保空；页面链接仅导航，不扩大新来源精读。元数据/原件哈希复核不赋予论文准入。
+
+## 后续研究笔记（暂定推理）
+
+- [[core-quadrupole-deformation-masking-boundary|核芯四极形变掩盖极限形式化：反磁转动与剪刀B(E2)负斜率特征崩溃的无量纲判据]]
+- [[cdft-time-odd-g-factor-quenching-across-mass-regions|相对论时奇场与有效Dirac质量对磁转动有效g因子淬灭的微观重整化：A≈80至A≈190剪刀带跨区机制]]

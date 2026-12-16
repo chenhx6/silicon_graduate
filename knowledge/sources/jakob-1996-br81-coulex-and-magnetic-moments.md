@@ -2,7 +2,7 @@
 type: "source"
 title: "Spectroscopy of low-lying levels in 81Br and its nuclear-structure interpretation"
 title_original: "Spectroscopy of low-lying levels in 81Br and its nuclear-structure interpretation"
-authors: ["G. Jakob et al."]
+authors: ["G. Jakob", "K.-H. Speidel", "S. Kremeyer", "H. Busch", "U. Grabowy", "A. Gohla", "J. Cub", "J. Gerber", "A.-M. Oros", "K. Heyde", "J. Rikovska"]
 aliases: ["jakob-1996-br81-coulex-and-magnetic-moments"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "2744d0e16e0294876dde094d7f4006543ce314549e5271ebd789ad7544e752d9"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(96)00085-1"
+journal: "Nuclear Physics A"
+volume: "601"
+pages: "117--130"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "jakob_1996_lying-levels-interpretation"
 ---
 
 # Spectroscopy of low-lying levels in 81Br and its nuclear-structure interpretation

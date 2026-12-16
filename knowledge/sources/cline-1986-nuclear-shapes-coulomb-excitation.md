@@ -83,7 +83,7 @@ checkpoint148的primed recall在lookup前冻结，已受HE20/PO20/AY23与147账�
 | CL86-D20-5 | 主轴E20=Qcosδ、E2±2=Qsinδ/√2；二、三、四、五、六阶零耦合项分别涉及Q²、Q³cos3δ、Q⁴、Q⁵cos3δ、Q⁶与Q⁶cos²3δ。中间态展开要求相对符号和模，不能仅用B模。 | original-tensor-definition | direct-original-equations-and-visual | PDF16/p698六行耦合式及6j展开 | true |
 | CL86-D20-6 | 缺失强度影响随不变量阶数/复杂性增强；不同中间spin耦合可给自洽检查，但相关恒等式依赖E2对易性质。作者明确部分模型（例IBM）算符不满足这些恒等式；不同耦合结果不是独立重复实验。 | completeness-and-operator-boundary | direct-original-text | PDF17–18/pp699–700; Fig11/13 caption | true |
 | CL86-D20-7 | 作者区别能量加权与非能量加权强度；所述低能非加权90–95%是强形变情形的综述量级。忽略高频巨共振只有在两模式分离、弱耦合且高频涨落相对小时才合理，不是全部真实空间已穷尽。 | low-high-frequency-separation-assumption | direct-author-limitation | PDF18/p700 | true |
-| CL86-D20-8 | Fig4宽度最后一项实际印[⟨Q³cos3δ⟩/⟨Q³⟩]²，不是HE20 Eq27的分母⟨Q²⟩³；图中cos3δ的centroid行只印未归一的⟨s|Q³cos3δ|s⟩。保留字面/归一歧义，不擅自修为同一公式或据此判定作者代码。 | literal-formula-version-boundary | direct-original-and-enlarged-visual | PDF17/p699 Fig4; enlarged formula crop | true |
+| CL86-D20-8 | Fig4宽度最后一项实际印[⟨Q³cos3δ⟩/⟨Q³⟩]²，不是HE20 Eq27的分母⟨Q²⟩³；图中cos3δ的centroid行只印未归一的$\langle s\mid Q^3\cos 3\delta\mid s\rangle$。保留字面/归一歧义，不擅自修为同一公式或据此判定作者代码。 | literal-formula-version-boundary | direct-original-and-enlarged-visual | PDF17/p699 Fig4; enlarged formula crop | true |
 | CL86-D20-9 | 综述以232Th的Qt近常数而惯量随spin变讨论Coriolis anti-pairing，认为单纯离心伸长解释不合该组数据。Fig5来自多个已引实验与模型，不建立所有核中Qt/惯量唯一因果关系。 | reviewed-example-and-author-interpretation | secondary-experimental-report-plus-model-comparison | PDF19–21/pp701–703 Fig5 | true |
 | CL86-D20-10 | 168Er一组带内矩阵元可被多个模型较好重现，跨带元素更敏感；作者还说γ≈9°附近所比数据对γ-softness相对不敏感。拟合均值/带内模式与刚性宽度是不同问题。 | reviewed-model-discrimination-limit | secondary-review-of-experimental-comparison | PDF23–24/pp705–706 Figs7/8 | true |
 | CL86-D20-11 | 110Pd的近“两声子”0⁺/2⁺/4⁺能量聚组并未固定振动解释；综述所述89个E2矩阵元支持不同变形带/软度。此处只用作能量聚组的反例路径，不把模型标签推广为A≈130通用阈值。 | reviewed-competing-interpretation | secondary-review-and-figures | PDF28–30/pp710–712 Figs12/13 | true |
@@ -159,3 +159,7 @@ PDF1–4/683–686：动机、历史与范围；4–7/686–689：安全距离�
 - PDF 16／印刷698的二至六阶式与中间态展开存在缺项、上下标错位及根号错识。精确系数、相位和比对注所称的 6j 项须看原页。PDF 17／印刷699的图4宽度式提取错行，旧注所记平方项分母 ⟨Q³⟩ 与质心行的归一问题均待目检，引用时保留与后文不同归一约定的区别。
 - 逐式引用前核对 PDF 2 的形变参数式、PDF 4 的安全距离式、PDF 5 的半经典耦合式、PDF 12 的灵敏度式及 PDF 13 的线性展开。PDF 15 首段 ⁷Li 两个静态矩的符号在提取文本中看似相反，精确引用前核印刷行。
 - 补核 PDF 26 图10在带头描述处截断的图注。PDF 9 图2与 PDF 11 图3的束流同位素字符、PDF 19 图5的不完整参考编号、PDF 22 图6的图注与散射角、PDF 28 图12及 PDF 29 图13的带头下标均须按相应页核读。PDF 29 图13的可读图注只列两种质心及 σ(Q²)，若引用 cos 3δ 的宽度描述，应定位同页正文。
+
+## 后续研究笔记（暂定推理）
+
+- [[octupole-cline-invariants-and-dynamic-softness-criterion|多步库仑激发中的 Cline 不变量与八极动态柔软判据]]

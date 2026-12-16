@@ -16,6 +16,12 @@ canonical_source: "S. Rajbanshi, arXiv:1712.00353v1. Archive stamp 30 Nov 2017; 
 raw_file: "raw/papers/gpt/learning-daily/20261029-DAY27-cross-mass-region-transferability/PDFs/Possibility_of_shears_mechanism_due_to_attractive_interaction_in_the_island_of_A_~_140_region.pdf"
 raw_sha256: b16d38a61155e8a3cc402fbd58202d6f20b4dbfb1a185304062b2c486e2a055d
 archive_required: true
+arxiv: "1712.00353v1"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "rajbanshi_2017_possibility-shears-mechanism"
 ---
 
 # Possibility of shears mechanism due to attractive interaction in the island of A ∼ 140 region

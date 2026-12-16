@@ -52,3 +52,9 @@ $$| \Psi_\nu(J M) \rangle = \left\{ \sum_i R_i(J) Q^\dagger_{J M i} + \sum_{\lam
 ## Sources
 
 [[soloviev-stoyanov-1979-quasiparticle-phonon-strength]] 讨论少准粒子强度的碎裂。
+
+## 相关研究与核验线索
+
+- **¹²⁶Te 磁偶极响应**　准粒子–声子计算分别给出基态激发与高能态退激的 M1 强度，比较时要保留各自的初态和宽化条件。 [[ponomarev-et-al-1979-te126-m1-strength|V. Yu. Ponomarev（1979）]]
+- **⁸⁸Sr 双声子指认的反例**　角关联与偏振支持 4.742 MeV 态为正宇称，排除了原先的负宇称双声子解释。模型对该态 M1 强度仍有偏差。 [[kaubler-2000-sr88-two-phonon-candidate|L. Käubler（2000）]]
+- **锡同位素的低能四极皮层振动**　准粒子声子模型通过比较质子与中子的径向跃迁密度，检验阈值附近的四极态是否具有皮层振动特征。第一 2⁺ 态的强度只约束部分低能响应。 [[tsoneva-2011-pqr-skin-nuclei|N. Tsoneva（2011）]]

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "实验数据统计、协方差误差传播、泊松低计数极大似然与双根判据分选"
-aliases: [实验物理统计, 误差传播, 协方差矩阵, 泊松似然, Baker-Cousins, 皮尔悖论, PPP, 双根判据, 多极混合比, 内转换系数分选, 偏振分选]
+aliases: ["实验物理统计", "误差传播", "协方差矩阵", "泊松似然", "Baker-Cousins", "皮尔悖论", "PPP", "双根判据", "多极混合比双根误差传播", "内转换系数分选", "偏振分选"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -149,3 +149,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py stats \
 - [[directional-angular-correlation-f-coefficients-and-dco-formalism]]：经典的角分布双根模型在本文中得到了基于转换电子与偏振证据的完整物理闭环；
 - [[internal-conversion-coefficients-and-bricc-formalism]]：BrIcc 高精度内转换系数直接充当双根判据仲裁的第一准则；
 - [[ado-ratio-and-polarization-joint-multipolarity-analysis]]：将 DCO/ADO 与 Clover 散射偏振测量联合，从第一性原理上消除多极混合比的非物理伪根。
+
+## 相关研究与核验线索
+
+- **氢、氮俘获谱的共同能标**　氢俘获线经反冲修正给出氘结合能，再经质量差为氮谱拟合提供分离能。沿途共用的晶体衍射能标误差须一并传播。 [[kessler-et-al-1979-precise-gamma-ray-energy-standards|E. G. Kessler Jr.（1979）]]、[[greenwood-chrien-1979-h1-energy-neutron-binding|Greenwood 与 Chrien 1979：氢俘获标尺与结合能链]]、[[greenwood-chrien-1979-n14-capture-calibration|Greenwood 与 Chrien 1979：氮俘获的约束能标]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/PhysRevC.
 raw_sha256: "5bd60c0e7dc0971a7ef7228a963857d6937389a3eb604c45015a3d6384a35435"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "63"
+pages: "054605"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "coulier_2001_level-mixing-resonance"
 ---
 
 # β-level mixing resonance: A method to study the spin alignment and spin polarization of projectile fragments

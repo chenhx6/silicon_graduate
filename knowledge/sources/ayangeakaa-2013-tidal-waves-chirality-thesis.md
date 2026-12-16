@@ -21,6 +21,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["102Pd", "133Ce"]
 tags: ["DSAM", "tidal-waves", "chirality", "angular-distribution", "thesis"]
+school: "University of Notre Dame"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 CurateND 第1版题录，第2页博士论文署 Akaa D. Ayangeakaa，圣母大学，2013 年7月。"
+citation_key: "ayangeakaa_2013_exotic-modes-collective"
 ---
 
 # Ayangeakaa 2013：102Pd潮汐波与133Ce多重手征候选

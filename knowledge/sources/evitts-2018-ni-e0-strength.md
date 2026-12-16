@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1016/j.physletb.2018.01.076"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j.physletb.2018.01.076.pdf"
 raw_sha256: "09e0214fc96e74af60aaa2d2fe248abd9e87bde29a08b91710a5da4dddc7c2ab"
 archive_required: true
+authors: ["L.J. Evitts", "A.B. Garnsworthy", "T. Kibédi", "J. Smallcombe", "M.W. Reed", "B.A. Brown", "A.E. Stuchbery", "G.J. Lane", "T.K. Eriksen", "A. Akber", "B. Alshahrani", "M. de Vries", "M.S.M. Gerathy", "J.D. Holt", "B.Q. Lee", "B.P. McCormick", "A.J. Mitchell", "M. Moukaddam", "S. Mukhopadhyay", "N. Palalani", "T. Palazzo", "E.E. Peters", "A.P.D. Ramirez", "S.R. Stroberg", "T. Tornyi", "S.W. Yates"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "evitts_2018_identification-significant-strength"
 ---
 
 # Identification of significant E0 strength in the 2(2)+ to 2(1)+ transitions of 58,60,62Ni

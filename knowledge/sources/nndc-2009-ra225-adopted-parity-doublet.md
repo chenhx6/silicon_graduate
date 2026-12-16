@@ -67,3 +67,13 @@ NNDC `DatasetFetchServlet` 以 `nuc=225Ra&searchType=quick&datasource=ensdf` 返
 
 - [[gaffney-2013-pear-shaped-rn-ra]]：偶偶 $^{224}$Ra 的独立库仑激发；其所引 odd-A 间隔不是本评价的独立复测。
 - [[butler-nazarewicz-1996-intrinsic-reflection-asymmetry]]：反射不对称理论综述，不作为本表数值来源。
+
+## 后续研究笔记（暂定推理）
+
+- [[parity-doublet-cross-source-consistency-boundary|225Ra–225Ac 宇称双重态跨来源一致性边界]]
+- [[parity-doublet-energy-window-boundary|奇 A 宇称伙伴能量窗与带标签边界]]
+- [[actinide-parity-doublet-magnetic-moments-and-spin-polarization|锕系奇-A核宇称双重态的内禀磁矩、自旋极化与单粒子g因子淬灭]]
+- [[actinide-simplex-inversion-and-anti-phase-be1-staggering|非轴对称八极耦合、单纯形反转与B(E1)/B(E2)反相交错：223Th对决225Ra微观RAPRM研究]]
+- [[actinide-to-superheavy-octupole-parity-decoupling-evolution|轻锕系向超重区八极宇称双重态退耦与势垒软化的演化解耦：225Ra对决255Rf与256Rf鞍点反转]]
+- [[octupole-simplex-and-parity-decoupling-oscillations|核八极单纯形量子数（Simplex）与宇称退耦振荡：223,225Ra与143,145Ba微观相消动力学]]
+- [[odd-a-octupole-blocking-parity-doublets|奇 A 核八极阻塞效应与宇称双重态：145Ba 与 225Ra 的系统学辨析]]

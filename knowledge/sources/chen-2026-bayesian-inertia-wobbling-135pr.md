@@ -171,3 +171,7 @@ This would test whether an energy-calibrated interpretation predicts a withheld 
 ## Extracted Pages
 
 This source page is the sole knowledge writeback. No manuscript pages were read or extracted, and no shared nucleus, model or index page was edited. Reusable mathematical cautions and the proposed predictive test are preserved here with explicit inference labels.
+
+## 后续研究笔记（暂定推理）
+
+- [[135pr-bayesian-model-conditioning-boundary|135Pr Bayesian inertia模型与共同响应证据的条件边界]]

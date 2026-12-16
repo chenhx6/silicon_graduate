@@ -22,6 +22,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-stefanescu-a69-crosswalk
 comparison_manifest_sha256: d0c2f14fb15ff6c489f225a4b86de764a3237728a803fee5374f85c88e9d0d3d
 nuclei: ["69Se", "69As"]
 tags: ["EUROBALL", "angular-distribution", "DCO", "alignment", "shape-coexistence", "band-termination", "thesis"]
+school: "Universität zu Köln"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页图像确认署名 Irina Stefania Stefanescu、69As 与 69Se 原题、科隆大学博士学位及 Köln 2004。"
+citation_key: "stefanescu_2004_euroball-spectrometer"
 ---
 
 # Stefanescu 2004：EUROBALL 的 ⁶⁹Se 与 ⁶⁹As

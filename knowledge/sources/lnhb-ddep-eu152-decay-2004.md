@@ -48,3 +48,7 @@ V. R. Vanin、R. M. de Castro、E. Browne，*Table de Radionucléides*，¹⁵²
 ## Competing Interpretations and Limitations
 
 §2.4 的跃迁能及总发射含内转换，§5.2 的光子能量与光子发射概率用于检测模拟。两者的数值口径须分开。表中近等能线可共用一段能门。正式符合强度还要考虑光峰及符合效率、角关联、真符合加和和实际事件筛选。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-background-transfer-20261205|李智焕课程迁移中的随机时间窗、本底缩放和分层留出]]

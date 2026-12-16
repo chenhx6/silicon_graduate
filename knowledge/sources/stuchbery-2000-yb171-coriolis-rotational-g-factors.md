@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [171yb, coulomb-excitation, magnetic-moment]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Nuclear Physics A"
+volume: "669"
+pages: "27--42"
+authors: ["A.E. Stuchbery", "S.S. Anderssen", "H.H. Bolotin"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "stuchbery_2000_magnetic-moments-ground"
 ---
 
 # Magnetic moments in the 1/2⁻[521] ground-state band of ¹⁷¹Yb and Coriolis-induced renormalization of rotational g-factors in odd-A rare-earth nuclei

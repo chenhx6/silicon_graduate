@@ -223,3 +223,8 @@ V(r)=
 - [[book-iaea-reaction-data-handbook]]
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]
 - [[heavy-ion-deflection-functions-and-rainbow-scattering]]
+
+## 相关研究与核验线索
+
+- **俘获振幅的相干叠加**　¹⁷O 光中子谱和快俘获门态计算都涉及振幅干涉，直接相加截面会漏掉交叉项。门态短文与同卷同题邀请报告共用模型思路。 [[holt-et-al-1979-o17-photoneutron-interference|R. J. Holt（1979）]]、[[micklinghoff-castel-1979-fast-capture-doorways|M. Micklinghoff（1979）]]
+- **¹⁴C 反应的 Q 值重建**　课程模拟用相同的生成事件比较不同靶核和质量假设下的 Q 值。将重建谱与输入真值对照，可检查几何接受度和靶门选择造成的迁移。 [[li-zhihuan-carbon14-kinematics-and-response-20261202|李智焕课程碳-14 运动学重放、质量壳与接受度]]

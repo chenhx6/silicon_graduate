@@ -70,3 +70,9 @@ $$R(x) = \frac{P(x | \mu)}{P(x | \hat{\mu}_{\text{phys}})}$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **非负信号的渐近似然比**　Cowan 等的零信号渐近分布含零点概率质量，应用时须核对参数边界。两份同题记录对应同一篇论文的 v3 预印本。 [[cowan-2011-asymptotic-likelihood-formulae|Glen Cowan（2011）]]
+- **弱峰净计数的物理边界**　当信号均值限于非负时，观察计数后再决定报告上限或双侧区间，会改变覆盖率。Feldman–Cousins 构造用同一似然比排序规则处理这两种情形。 [[feldman-cousins-unified-confidence-intervals-with-physical-boundaries|Feldman-Cousins unified confidence intervals with physical boundaries]]
+- **低计数谱峰的参数不确定度**　拟合稀疏能谱时，可用泊松似然同时描述峰和本底。对有相关性的峰面积与本底参数，可比较剖面似然区间和给定先验下的后验分布，并注明各自的统计含义。 [[bonamente-scientific-statistics-and-mcmc-contract|Massimiliano Bonamente 科学实验数据统计、Cash 泊松似然与 MCMC 方法合同]]

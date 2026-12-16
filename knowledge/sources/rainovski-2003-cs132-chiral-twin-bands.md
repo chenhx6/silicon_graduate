@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "4252e4efe0ae841efecb1e39afd868cd1a09a41b803cb5ce0fc9a253ac6fa645"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "68"
+pages: "024318"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "rainovski_2003_candidate-chiral-twin"
 ---
 
 # Candidate chiral twin bands in the odd-odd nucleus ¹³²Cs: Exploring the limits of chirality in the mass A≈130 region

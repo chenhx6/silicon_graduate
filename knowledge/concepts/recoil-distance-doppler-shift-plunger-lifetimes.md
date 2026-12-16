@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "反冲距离多普勒频移（RDDS）柱塞法、皮秒能级寿命与微分衰变曲线法（DDCM）"
-aliases: [RDDS柱塞法, 柱塞装置, 多普勒频移衰变法, 皮秒能级寿命, DDCM, 微分衰变曲线法, 迁移飞行时间, 绝对B(E2), 跃迁四极矩]
+aliases: ["RDDS柱塞法", "柱塞装置", "多普勒频移衰变法", "皮秒能级寿命", "plunger DDCM lifetimes", "微分衰变曲线法", "迁移飞行时间", "绝对B(E2)", "柱塞寿命与跃迁四极矩"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -133,3 +133,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py rdds \
 - [[in-beam-dsam-zbl-stopping-and-lifetime]]：DSAM 针对飞秒（$<1\text{ ps}$）内带高自旋态，而 RDDS 柱塞法针对皮秒（$1 \sim 200\text{ ps}$）低自旋态，共同构建了核寿命全寿命谱段覆盖；
 - [[side-feeding-dynamics-and-doppler-lineshape-deconvolution]]：DDCM 方法在数学原理上克服了传统侧馈送拖尾的虚假寿命拉长风险；
 - [[davydov-filippov-triaxial-rotor-and-wobbling-dynamics]]：证伪伪摆动所必需的 $B(E2)_{\text{out}} / B(E2)_{\text{in}}$ 绝对比值，完全依赖柱塞寿命测量的精确输入。
+
+## 相关研究与核验线索
+
+- **¹¹⁰Cd 晕带的反冲距离测量**　刊文首页说明 NORDBALL 配合柱塞装置得到 20 个晕带态的寿命或限值。逐态区分测量值与限值仍需查原表。 [[piiparinen-1993-110cd-yrast-lifetimes-extract|M. Piiparinen（1993）]]

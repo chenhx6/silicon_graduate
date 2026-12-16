@@ -12,7 +12,7 @@ title_original: "Review of metastable states in heavy nuclei"
 authors: [G. D. Dracoulis, P. M. Walker, F. G. Kondev]
 journal: "Reports on Progress in Physics"
 year: 2016
-citation_key:
+citation_key: "dracoulis_2016_review-metastable-heavy"
 volume: 79
 issue: 7
 pages: "076301"

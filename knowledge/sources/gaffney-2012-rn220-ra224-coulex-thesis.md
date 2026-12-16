@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["220Rn", "224Ra"]
 tags: ["Coulomb-excitation", "octupole", "GOSIA", "thesis"]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Liam Paul Gaffney、220Rn 与 224Ra 题名、利物浦大学博士学位及 2012 年9月。"
+citation_key: "gaffney_2012_octupole-collectivity"
 ---
 
 # Gaffney 2012：²²⁰Rn、²²⁴Ra 的八极集体性

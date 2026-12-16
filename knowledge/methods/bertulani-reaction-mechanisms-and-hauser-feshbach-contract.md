@@ -54,3 +54,9 @@ sources: [book-bertulani-nuclear-reactions, book-lin-heavy-ion-reactions, book-l
 - [[book-lu-nuclear-physics-chinese]]：第 9 章 核反应机制与光学模型.
 - [[compound-nucleus-statistical-decay-and-level-density]]：复合核统计衰变与能级密度参数化.
 - [[excitation-functions-target-integration-and-cross-sections]]：激发函数与截面反演指南.
+
+## 相关研究与核验线索
+
+- **共振产额能确定哪些宽度**　硅的分支求和和锌同位素的共振面积拟合分别说明漏测支路与外部中子宽度对结果的影响。 [[joly-et-al-1979-si28-neutron-resonance-decay|S. Joly（1979）]]、[[tikku-et-al-1979-zn66-zn68-capture|V. K. Tikku（1979）]]
+- **门态与价俘获的检验**　硅的分支产额和氯、铁的强 M1 线曾用于讨论门态。钼的共振谱提供简单价俘获模型失配的反例。 [[nilsson-et-al-1979-si29-capture-doorway|L. Nilsson（1979）]]、[[peker-chrien-1979-anomalous-m1-doorways|L. K. Peker（1979）]]、[[weigmann-et-al-1979-mo100-capture-mechanism|H. Weigmann（1979）]]
+- **铍同位素转移反应的谱因子勘误**　将 ¹²Be(d,p)¹³Be 的转移强度与 Nilsson 模型比较时，应采用勘误表 II 的谱因子，尤其要保留 5/2⁺ 分支的三分之一系数。 [[macchiavelli-2018-erratum-spectroscopic-factors-be|A. O. Macchiavelli（2018）]]

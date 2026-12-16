@@ -9,8 +9,8 @@ review_status: unreviewed
 source_type: book
 reading_depth: read
 title_original: "Basic Ideas and Concepts in Nuclear Physics: An Introductory Approach"
-authors: [Kris L. G. Heyde]
-publisher: "Institute of Physics Publishing (IOP), Bristol and Philadelphia"
+authors: ["K Heyde"]
+publisher: "Institute of Physics Publishing"
 year: 2004
 
 pages: "647"
@@ -24,6 +24,13 @@ reactions: []
 experiments: []
 models: [shell-model, collective-model, ibm, particle-vibration-coupling]
 tags: [nuclear-structure, configuration-mixing, electromagnetic-transitions, nuclear-shapes]
+edition: "3rd"
+isbn: "0-7503-0980-6"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页署 K Heyde，列正副题、第三版和 Institute of Physics Publishing（Bristol、Philadelphia）。第2页列 1999 年第二版、2004 年第三版及 ISBN，第14页第三版序署 Kris Heyde。"
+citation_key: "heyde_2004_basic-ideas-concepts"
 ---
 
 # Kris L. G. Heyde 1999 - Basic Ideas and Concepts in Nuclear Physics: An Introductory Approach

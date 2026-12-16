@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/高丙水.pdf"
 raw_sha256: "b8d42fc4f592fd105ed25be6226cc3916b2468fb3e510ea473600fc7f81906b8"
 raw_storage_status: archived-local
 archive_required: true
+school: "兰州大学"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页扫描图列兰州大学、高丙水、中英文题名及博士学位，2015 年4月提交、5月答辩、6月授予。"
+citation_key: "gao_2015_194au-193os-205tl"
 ---
 
 # ¹⁹⁴Au 和 ¹⁹³Os 的高自旋态研究以及 ²⁰⁵Tl⁸¹⁺ 束缚态 β⁻ 衰变的实验准备

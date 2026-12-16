@@ -134,3 +134,7 @@ S(F_\lambda) \equiv \sum_a (E_a - E_0) B(F_\lambda; 0 \to a) = \frac{\lambda(2\l
 - [[giant-resonances-and-deformation-splitting]]：巨共振唯象模型、形变劈裂与 TRK 求和规则法典。
 - [[strutinsky-shell-correction-and-plateau-condition]]：Strutinsky 壳修正能平滑方法与台阶条件判定。
 - [[coriolis-anti-pairing-and-moment-of-inertia-expansion]]：科里奥利反配对（CAP）与转动惯量非线性膨胀动力学。
+
+## 相关研究与核验线索
+
+- **低能八极强度占比**　比较不同核的低能八极集体性时，先核对 E3 算符和等标量求和规则的归一化，再比较低激发态占能量加权总强度的份额。 [[microscopic-octupole-collective-modes-and-ewsr-sum-rules|Microscopic octupole collective modes, IS-EWSR sum rules and alternating-parity bands]]

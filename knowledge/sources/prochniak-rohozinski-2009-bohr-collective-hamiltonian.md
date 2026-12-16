@@ -18,7 +18,7 @@ doi: 10.1088/0954-3899/36/12/123101
 arxiv: 0911.0366v1
 language: en
 canonical_source: https://doi.org/10.1088/0954-3899/36/12/123101
-citation_key: ""
+citation_key: "prochniak_2009_quadrupole-collective-within"
 raw_file: raw/papers/gpt/query/20261108-r2-bohr-hamiltonian-review/manifest.json
 raw_sha256: 9afdb6573cb302fb18ae0eb3914d0c51afbbbdf5b9984f0400bf784e40b5ca63
 raw_storage_status: archived-local

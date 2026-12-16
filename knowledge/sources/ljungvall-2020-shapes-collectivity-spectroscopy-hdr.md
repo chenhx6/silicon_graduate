@@ -8,7 +8,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: habilitation
 reading_depth: read
-title_original: "Nuclear shapes and collectivity investigated using lifetime measurements and gamma-ray spectroscopy"
+title_original: "Nuclear shapes and collectivity investigated using lifetime measurements and γ-ray spectroscopy"
 authors: ["Joa Ljungvall"]
 year: 2020
 institution: "Universite Paris-Saclay"
@@ -19,6 +19,12 @@ raw_sha256: "82cb9e44f52530a02e9200ce9828618ce385592261d8d403e0ab3fb0be91d587"
 raw_storage_status: archived-local
 archive_required: true
 tags: ["shape-coexistence", "collectivity", "RDDS", "AGATA", "PSA", "HDR"]
+school: "Université Paris Saclay"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页 HAL tel-03862484v1 题录列校名，第2页署 Joa Ljungvall、原题及 2020 年2月28日，第6页作者明确称此稿为 HDR。"
+citation_key: "ljungvall_2020_shapes-collectivity-investigated"
 ---
 
 # Ljungvall 2020：核形状、集体性与 γ 谱学

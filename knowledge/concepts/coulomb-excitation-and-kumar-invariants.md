@@ -87,3 +87,7 @@ $$\cos(3\delta) \equiv \frac{q_3}{(q_2)^{3/2}}$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **库仑激发中的矩阵元相对号**　综述以多步干涉和重取向说明产额为何对矩阵元符号敏感，计算三阶不变量时须沿用一致的相位。 [[rocchini-2021-coulomb-excitation-shell-model|M. Rocchini（2021）]]

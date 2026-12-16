@@ -275,3 +275,10 @@ Saito和[[continuation-g19-dunlop-2016-cd-halflives]]共用GRIFFIN采集，
 不归给DF3/RHB，也不等于测定普适gA。
 NA-14、jj45pna及GT/FF处理不能凭共同壳区就当同一理论实现。
 这些边界决定下一步要预测哪些未拟合分支，而不是只再拟合总半衰期。
+
+## 相关研究与核验线索
+
+- **电子俘获激发的实验条件**　自由电子实验演示了脉冲相位调制，对核激发只提出设想。离子阱和涡旋电子束方案的异能态耗减率仍需实测。 [[vanacore-2018-attosecond-coherent-control-free-electrons|G. M. Vanacore（2018）]]、[[wang-2023-neec-ebit-feasibility|Yumiao Wang（2023）]]、[[wu-2022-isomer-depletion-vortex-electron-beams|Yuanbin Wu（2022）]]
+- **高 K 异能态的阻碍机制**　判断长寿命是否源于 K 禁戒，先检查轴对称近似、初末态的 K 成分和跃迁多极性，再用分支寿命与自旋陷阱、形状陷阱等解释比较。 [[nuclear-isomers-and-k-hindrance-mechanisms|同核异能态微观机制、K-阻碍跃迁与在束谱学时间窗判据]]
+- **²²⁹Th 的能级间隔与核钟稳定性**　早期的异能态能量由两组 γ 双峰间距之差和未分辨分支修正推得。后来的核钟实验分别报告环内频率稳定性和独立晶体间的频差，二者检验的误差来源不同。 [[beck-2007-energy-splitting-th229|B. R. Beck（2007）]]、[[huang-2026-nuclear-clock-synchronized-229th|Beichen Huang（2026）]]
+- **⁹³ᵐMo 减速过程中的电子俘获**　碳靶中的电荷态分布与阻止本领决定离子经过共振区的权重。加入靶中束缚电子的动量分布后，还需重新积分各俘获通道才能比较耗尽概率。 [[wu-2019-mo93m-neec-stopping-theory|Yuanbin Wu（2019）]]、[[rzadkiewicz-2021-mo93m-neec-resonant-transfer|J. Rzadkiewicz（2021）]]

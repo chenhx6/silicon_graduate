@@ -29,7 +29,6 @@
     "created",
     "updated",
     "status",
-    "review_status",
     "tags"
   ],
   "allowed_status": [
@@ -234,7 +233,6 @@
       "Failure Conditions",
       "Falsification or Reverse Tests",
       "Open Questions",
-      "Human Review",
       "Promotion or Rejection History"
     ]
   },

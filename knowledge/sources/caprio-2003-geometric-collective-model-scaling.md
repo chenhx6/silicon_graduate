@@ -24,6 +24,7 @@ nuclei: [102Pd]
 models: [geometric-collective-model, Bohr-Hamiltonian]
 observables: [excitation-energy, B-E2, quadrupole-shape]
 tags: [collective-model, scaling, finite-nuclei, gamma-softness]
+citation_key: "caprio_2003_simplified-application-geometric"
 ---
 
 # Geometric collective model scaling and the \(^{102}\mathrm{Pd}\) test

@@ -8,7 +8,7 @@ status: active
 review_status: unreviewed
 observable_kind: model-independent-shape-observable
 symbol: q2, q3, cos(3\gamma)
-units: q2: e^2*b^2, q3: e^3*b^3, cos(3\gamma): dimensionless
+units: 'q2: e^2*b^2, q3: e^3*b^3, cos(3\gamma): dimensionless'
 tags: [triaxiality, quadrupole-deformation, model-independent, shape-closure]
 ---
 
@@ -48,7 +48,7 @@ $$\cos 3\gamma_{\text{eff}} = \frac{q_3(I)}{[q_2(I)]^{3/2}}$$
 
 Casten 二版 Eqs. (11.6)–(11.7)、(11.16)、(11.20) 区分全闭合的 \(K_4=q_4/q_2^2\) 与 IBA 给出的近似 \((7/10)B(E2;4_1^+\to2_1^+)/B(E2;2_1^+\to0_1^+)\)。即使 \(Q\) 作用于基态后主要产生 \(2_1^+\)，四次矩仍依赖 \(Q\) 再作用于 \(2_1^+\) 时的外连矩阵元。首支跃迁占 \(q_2\) 的份额可用于检查第一步截断，\(K_4\) 还要用相应外连路径或模型对照单独检验。书中的 \(^{152}\mathrm{Sm}\) 对照见 [[book-casten-nuclear-structure-simple-perspective]]，二版 PDF 466–468、印刷 pp.448–450。
 
-[[werner-2000-ibm-quadrupole-invariants]] 的约 10% 为 ECQF 网格中双跃迁 \(K_4\) 的模型误差。[[werner-2005-k3-five-observables]] 的 \(7\%\) 和 \(8\%\) 则衡量有界分母下的三次近似差 \(|\,|K_3^{\rm appr}|-|K_3|\,|/(1+|K_3|)\)。五观测量公式另外使用 \(Q_s(2_1^+)\) 的符号和 \(Q\)-声子相位关系。[[werner-2006-shape-invariant-structural-evolution]] 为逐初态核查 \(q_2\) 截断的例子。更一般的闭合与误差条件见 [[henderson-2020-quadrupole-invariant-convergence]]。
+[[werner-2000-ibm-quadrupole-invariants]] 的约 10% 为 ECQF 网格中双跃迁 \(K_4\) 的模型误差。[[werner-2005-k3-five-observables]] 的 \(7\%\) 和 \(8\%\) 则衡量有界分母下的三次近似差 \(|\,|K_3^{\mathrm{appr}}|-|K_3|\,|/(1+|K_3|)\)。五观测量公式另外使用 \(Q_s(2_1^+)\) 的符号和 \(Q\)-声子相位关系。[[werner-2006-shape-invariant-structural-evolution]] 为逐初态核查 \(q_2\) 截断的例子。更一般的闭合与误差条件见 [[henderson-2020-quadrupole-invariant-convergence]]。
 
 ## Failure Modes and Ambiguities
 
@@ -65,3 +65,8 @@ Casten 二版 Eqs. (11.6)–(11.7)、(11.16)、(11.20) 区分全闭合的 \(K_4=
 - [[cline-1986-nuclear-shapes-coulomb-excitation]]
 - [[henderson-2020-quadrupole-invariant-convergence]]
 - [[quadrupole-invariant-spin-channel-precedents]]
+
+## 相关研究与核验线索
+
+- **氙同位素的两种形状估计**　同一套 ¹²⁸Xe 计算中，集体波函数与 Kumar 不变量给出的三轴角有差别，可据此检查弱 E2 矩阵元的影响。 [[bally-2022-xe128-129-130-multireference-edf|B. Bally（2022）]]
+- **奇质量钡核的四极矩与 E2 通道**　¹³⁷Ba 的 11/2⁻ 静态四极矩已用于定标。检验 15/2⁻ 通道的 E2 强度时，须注意 1568 keV 门下的半衰期属于上游候选 19/2⁻ 态。 [[nndc-ba135-ba137-static-e2-constraints|B. Singh（2026）]]、[[vogt-2017-135xe-137ba-isomers-high-spin|A. Vogt（2017）]]

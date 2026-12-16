@@ -2,7 +2,7 @@
 type: "source"
 title: "Lifetimes of yrast states in ¹¹⁰Cd"
 title_original: "Lifetimes of yrast states in ¹¹⁰Cd"
-authors: ["M. Piiparinen et al."]
+authors: ["M. Piiparinen", "R. Julin", "S. Juutinen", "A. Virtanen", "P. Ahonen", "C. Fahlander", "J. Hattula", "A. Lampinen", "T. Lönnroth", "A. Maj", "S. Mitarai", "D. Müller", "J. Nyberg", "A. Pakkanen", "M. Sugawara", "I. Thorslund", "S. Törmänen"]
 aliases: ["piiparinen-1993-110cd-yrast-lifetimes-extract"]
 created: "2026-11-27"
 updated: "2026-11-27"
@@ -20,6 +20,12 @@ raw_sha256: "63cb839ac03b4d16fe8ee05d75414978df25883013b9ba38c9f843d3c52c9115"
 raw_storage_status: "archived-local"
 archive_required: true
 tags: [archive-learning, publisher-extract, 110Cd]
+doi: "10.1016/0375-9474(93)90052-y"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "piiparinen_1993_lifetimes-yrast"
 ---
 
 # Lifetimes of yrast states in ¹¹⁰Cd

@@ -2,7 +2,7 @@
 type: source
 title: "Reduced γ–γ time walk to below 50 ps using the multiplexed-start and multiplexed-stop fast-timing technique with LaBr₃(Ce) detectors"
 title_original: "Reduced γ–γ time walk to below 50 ps using the multiplexed-start and multiplexed-stop fast-timing technique with LaBr₃(Ce) detectors"
-authors: ["J.-M. Régis et al."]
+authors: ["J.-M. Régis", "N. Saed-Samii", "M. Rudigier", "S. Ansari", "M. Dannhoff", "A. Esmaylzadeh", "C. Fransen", "R.-B. Gerst", "J. Jolie", "V. Karayonchev", "C. Müller-Gatermann", "S. Stegemann"]
 aliases: ["regis 2016 multiplexed fast timing walk"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2016.04.010"
 raw_file: "raw/papers/detectors/detector/LaBr3/2016_Régis et al_Reduced γ–γ time walk to below 50 ps using the multiplexed-start and.pdf"
 raw_sha256: c707441d1b60adc2d5587a204a21a2d06d659a3675010ed9f38db81f765efc1f
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "823"
+pages: "72--82"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "regis_2016_reduced-time-walk"
 ---
 
 # Reduced γ–γ time walk to below 50 ps using the multiplexed-start and multiplexed-stop fast-timing technique with LaBr₃(Ce) detectors

@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "648-650"
 archive_required: true
 tags: ["neutron-resonances", "e1-strength"]
+doi: "10.1007/978-1-4613-2940-4_71"
+pages: "649--651"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "kenny_1979_gamma-rays-kev"
 ---
 
 # Kenny 等 1979：铝-27 共振 E1 宽度与数据依赖

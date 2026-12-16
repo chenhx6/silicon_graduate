@@ -106,3 +106,7 @@ tags: [deformation, collective-motion]
 - 2026-10-15：补136Pr模型γ/替代转轴场景和50-check四极张量必要条件；不认证作者frame或实验共存。
 - 2026-07-01（7 sources）：加入 Ce-Nd 多组态与 signature-splitting 的模型非唯一性。
 - 2026-07-03（8 sources）：加入 `163Lu` 非 A≈130 三轴超形变参照，明确四极矩与转动惯量不能直接确定 γ。
+
+## 相关研究与核验线索
+
+- **¹⁵⁴Tb 的三轴形变解释**　实验分支比可与转动能面和投影壳模型对照，后者采用固定形变，不能据此直接读出形状随自旋的变化。 [[tb154-shape-transition-triaxiality|N. Susshma（2025）]]

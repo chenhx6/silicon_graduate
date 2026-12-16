@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "科里奥利解耦参数a、K=1/2转动带旋称劈裂与Stephens-Simon退耦带动力学"
-aliases: [解耦参数a, decoupling parameter, K=1/2转动带, Stephens-Simon退耦带, 旋称劈裂反转]
+aliases: ["解耦参数a", "Coriolis decoupling parameter for K=1/2", "K=1/2转动带", "Stephens-Simon退耦带", "旋称劈裂反转"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft

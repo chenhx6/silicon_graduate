@@ -1,6 +1,6 @@
 ---
 type: research-note
-title: "三轴八极奇奇核的手征—八极四重态：离散对称性与跃迁选择定则"
+title: "手征—八极四重态的 M1 选择定则与极向流相消检验"
 date: 2026-10-29
 created: 2026-10-29
 updated: 2026-10-29
@@ -9,13 +9,13 @@ review_status: unreviewed
 reasoning_status: provisional
 category: research-notes
 evidence_sources: [frauendorf-2001-spontaneous-symmetry-breaking-rotating-nuclei, butler-nazarewicz-1996-intrinsic-reflection-asymmetry, liu-2016-octupole-correlations-multiple-chiral-doublet-bands-78br, wang-2023-experimental-studies-nuclear-chirality-china, guo-2020-pseudospin-chiral-quartet-131ba, petrache-1996-rotational-bands-134pr, tonev-2006-134pr-lifetime-chiral]
-aliases: [chiral-octupole-quadruplets, chiral octupole quadruplet bands]
+aliases: ["chiral-octupole-polar-current-cancellation", "chiral octupole M1 selection rules"]
 created_from: Day26 chiral-octupole quadruplets symmetry and transition investigation
 promotion_target: chiral-octupole-coexistence
 tags: [mxd, chirality, octupole, m1-transitions, polar-currents, chiral-octupole, quadruplet, odd-odd, 78Br, 134Pr, 131Ba, simplex, signature, E1, M1, E2]
 ---
 
-# 三轴八极奇奇核的手征—八极四重态
+# 手征—八极四重态的 M1 选择定则与极向流相消检验
 
 ## Research Trigger
 
@@ -185,7 +185,7 @@ $$
 于是跨宇称手征翻转的 M1 幅度为
 
 $$
-\widetilde M_{\rm cross}\simeq m_{M1}\delta_{\chi_f,-\chi_i}
+\widetilde M_{\mathrm{cross}}\simeq m_{M1}\delta_{\chi_f,-\chi_i}
 \left[p_i\eta_{\chi_i}(I_i)+p_f\eta_{\chi_f}(I_f)^*\right],
 $$
 
@@ -199,13 +199,13 @@ $$
 故同一初态的跨宇称与同宇称分支比为
 
 $$
-\frac{\Gamma_{\rm cross}}{\Gamma_{\rm same}}
-=\left(\frac{E_{\gamma,\rm cross}}{E_{\gamma,\rm same}}\right)^3
+\frac{\Gamma_{\mathrm{cross}}}{\Gamma_{\mathrm{same}}}
+=\left(\frac{E_{\gamma,\mathrm{cross}}}{E_{\gamma,\mathrm{same}}}\right)^3
 \left|p_i\eta_{\chi_i}(I_i)+p_f\eta_{\chi_f}(I_f)^*\right|^2
 \left[1+O(|\eta|^2)\right].
 $$
 
-因此严格对称极限 $h_P=0$ 给出零，而有限杂质给出二阶小量。工件 `chiral-octupole-m1/chiral_octupole_m1_selection_rules.py` 同时输出 $h_P=0$ 的零检验、$h_P=0.10$ keV 的微小跨宇称网络，以及随 $V_\chi,V_\pi$ 扫描的 $B(M1)_{\rm cross}/B(M1)_{\rm same}$；所有数值参数均为 synthetic。定义 $C_{\rm polar}=1-|m_L+m_R|/(|m_L|+|m_R|)$ 作为极向流相消度量时，$C_{\rm polar}\to1$ 只表示该 toy 的左右流残差趋零，不能替代微观电流密度的自洽计算。
+因此严格对称极限 $h_P=0$ 给出零，而有限杂质给出二阶小量。工件 `chiral-octupole-m1/chiral_octupole_m1_selection_rules.py` 同时输出 $h_P=0$ 的零检验、$h_P=0.10$ keV 的微小跨宇称网络，以及随 $V_\chi,V_\pi$ 扫描的 $B(M1)_{\mathrm{cross}}/B(M1)_{\mathrm{same}}$；所有数值参数均为 synthetic。定义 $C_{\mathrm{polar}}=1-|m_L+m_R|/(|m_L|+|m_R|)$ 作为极向流相消度量时，$C_{\mathrm{polar}}\to1$ 只表示该 toy 的左右流残差趋零，不能替代微观电流密度的自洽计算。
 
 ## Assumptions
 

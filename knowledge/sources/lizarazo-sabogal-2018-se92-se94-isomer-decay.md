@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Lizarazo Sabogal 2018 - Gamma-ray spectroscopy of 92,94Se isomeric decay"
-title_original: "Gamma-ray spectroscopy of 92,94Se isomeric decay"
+title_original: "γ-ray spectroscopy of 92,94Se isomeric decay"
 aliases: []
 created: 2026-11-20
 updated: 2026-11-20
@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["92Se", "94Se"]
 tags: [isomers, gamma-spectroscopy, internal-conversion, half-life, shape-evolution]
+school: "Technische Universität Darmstadt"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Cesar Yesid Lizarazo Sabogal、以 γ 开头的题名及博士学位，第2页列 TU Darmstadt、2018 年2月5日考试及 tuprints 7266。"
+citation_key: "sabogal_2018_ray-isomeric-decay"
 ---
 
 # Lizarazo Sabogal 2018：硒-92、硒-94 的异能态衰变与形状解释

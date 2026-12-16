@@ -2,7 +2,7 @@
 type: "source"
 title: "Core excitation in 92Mo up to high spin"
 title_original: "Core excitation in 92Mo up to high spin"
-authors: ["V. Malik et al."]
+authors: ["Vishal Malik", "R Palit", "P C Srivastava", "P Dey", "Deepak Patel", "Biswajit Das", "D Negi", "U Garg", "R Raut", "Nidhi Goel", "A Kundu", "A Sindhu", "Somnath Nag"]
 aliases: ["malik-2025-mo92-high-spin-core-excitations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "8a65ef94093274ae207de0238f8f3c012839a47f400fe187dfbb5c4a27ef26c6"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1088/1361-6471/ad9343"
+journal: "Journal of Physics G: Nuclear and Particle Physics"
+volume: "52"
+pages: "025101"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "malik_2025_core-excitation"
 ---
 
 # Core excitation in 92Mo up to high spin

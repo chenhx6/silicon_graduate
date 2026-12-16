@@ -19,6 +19,12 @@ archive_required: true
 url: https://hdl.handle.net/10566/16564
 nuclei: ["190Tl"]
 tags: ["190Tl", "DCO", "polarization", "spin-parity", "thesis"]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Tshifhiwa Elmon Madiba、190Tl 题名、西开普大学硕士学位及 2008 年1月。"
+citation_key: "madiba_2008_directional-correlation-oriented"
 ---
 
 # Madiba 2008：190Tl 的 DCO 与线偏振学位论文

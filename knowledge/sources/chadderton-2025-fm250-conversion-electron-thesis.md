@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["250Fm"]
 tags: [conversion-electrons, gamma-spectroscopy, nuclear-isomers, thesis]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Jamie Chadderton、250Fm 题名、利物浦大学博士学位及 2025 年11月。"
+citation_key: "chadderton_2025_conversion-electron-gamma"
 ---
 
 # Chadderton 2025：镄-250 的内转换与低统计组态判别
@@ -55,7 +61,7 @@ PDF 1 的署名为 Jamie Chadderton，University of Liverpool，2025 年 11 月�
 | CHA-8 | Eq. (8.1) 的计数窗对信号响应的依赖用实验及模型共同检查。Fig. 8.8 显示在扫描范围内 M1 窗上边界改变时电子 $R$ 有可见变化，E2 窗下边界的影响较弱。作者还用同一数据比较经验和经缩放的背景，不将这些变体视为独立测量。 | window-and-background-sensitivity | direct-original-pages | PDF 139–148, Figs. 8.8–8.13 |
 | CHA-9 | 用植入能量与飞行时间区分反冲候选，两块像素探测器分别置门，再按同像素衰变关联识别基态或异能态。时间峰两侧用于估计偶然背景。电子谱仍可叠加真符合的高多重性级联与散射连续谱，需要独立的谱形处理。 | experimental-selection-and-background | direct-original-pages | PDF 82–87, 91–95, Figs. 4.1–4.6、4.10–4.12 |
 | CHA-10 | 第 4 章的模拟效率经过实测效率映射。EPIC 的亚壳电子峰允许重叠拟合，但同一跃迁的亚壳比例由 BrIcc 给定。PATRON 对照另采用能级和布居输入，其当前版本不产生原子 X 射线或背景。 | simulation-model-boundary | direct-original-pages | PDF 88–90, 95–100, Eqs. (4.5)–(4.6) |
-| CHA-11 | Fig. 5.2 叠画的是既往半衰期曲线。第 5 章另用双指数时间拟合与 $\lambda_{\rm true}=\lambda_{\rm short}-\lambda_{\rm random}$ 得到本次基态 α 衰变 30.2(10) min 及 $8^-$ 异能态 1.94(5) s，独立列出引用的 30.4(15) min 和 1.92(5) s。 | measured-versus-reference-half-lives | direct-original-pages | PDF 101–109, Eqs. (5.1)–(5.2), Figs. 5.2、5.4、5.6 |
+| CHA-11 | Fig. 5.2 叠画的是既往半衰期曲线。第 5 章另用双指数时间拟合与 $\lambda_{\mathrm{true}}=\lambda_{\mathrm{short}}-\lambda_{\mathrm{random}}$ 得到本次基态 α 衰变 30.2(10) min 及 $8^-$ 异能态 1.94(5) s，独立列出引用的 30.4(15) min 和 1.92(5) s。 | measured-versus-reference-half-lives | direct-original-pages | PDF 101–109, Eqs. (5.1)–(5.2), Figs. 5.2、5.4、5.6 |
 | CHA-12 | 电子效率的绝对归一使用已标定的 γ 效率推估开放源衰变次数，再乘文献的电子发射分支。全电子效率曲线共享这一归一。γ 的 Doppler 校正用按探测环拟得的加权 $\beta=0.0185(4)$，电子因磁输运无法取得逐事件发射角，使用固定角近似。 | shared-calibration-and-response | direct-original-pages | PDF 76–81, Table 3.1, Figs. 3.13–3.15 |
 | CHA-13 | Eq. (1.43) 的非伸展 E2 强度右端印出秩 1 的 Clebsch–Gordan 因子，E2 张量要求秩 2，即 $\langle I K\,2\,0\mid I-1,K\rangle$。Eq. (1.45) 使用绝对值；它和第 9 章的谱比均不给出带符号的混合比。 | printed-formula-boundary | direct-original-pages-and-rank-check | PDF 46–47, Eqs. (1.40)–(1.45) |
 

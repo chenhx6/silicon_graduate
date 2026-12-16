@@ -9,20 +9,24 @@ review_status: unreviewed
 source_type: evaluated-data-review
 reading_depth: read
 title_original: "Development of a Reference Database for Beta-Delayed Neutron Emission"
-authors: [P. Dimitriou, I. Dillmann, B. Singh, et al.]
+authors: ["P. Dimitriou", "I. Dillmann", "B. Singh", "V. Piksaikin", "K.P. Rykaczewski", "J.L. Tain", "A. Algora", "K. Banerjee", "I.N. Borzov", "D. Cano-Ott", "S. Chiba", "M. Fallot", "D. Foligno", "R. Grzywacz", "X. Huang", "T. Marketin", "F. Minato", "G. Mukherjee", "B.C. Rasco", "A. Sonzogni", "M. Verpelli", "A. Egorov", "M. Estienne", "L. Giot", "D. Gremyachkin", "M. Madurga", "E.A. McCutchan", "E. Mendoza", "K.V. Mitrofanov", "M. Narbonne", "P. Romojaro", "A. Sanchez-Caballero", "N.D. Scielzo"]
 journal: Nuclear Data Sheets
 year: 2021
 volume: "173"
 pages: "144–238"
 doi: "10.1016/j.nds.2021.04.006"
 arxiv: "2102.01165v1"
-citation_key:
+citation_key: "dimitriou_2021_development-reference-database"
 canonical_source: "doi:10.1016/j.nds.2021.04.006"
 raw_file: "raw/papers/gpt/query/20261108-r3-g52-beta-delayed-particles/dimitriou-2021-iaea-beta-delayed-neutron-database.pdf"
 raw_sha256: "ca0b475131704e33f6732163ef996467e630fbea88898dba73cc9f66e7f5684f"
 archive_required: true
 nuclei: []
 tags: [doctoral-foundations, beta-delayed-neutron, efficiency, multiplicity, gamma-competition]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # β 强度、粒子通道与探测计数之间的三层关系
@@ -69,3 +73,7 @@ sharp cutoff、统计Hauser–Feshbach及逐态处理有不同输入/适用域�
 - 文中对裂变缓发中子先驱体平均半衰期的实验数据作线性回归。表列五个体系的拟合斜率均为负，其中 ²³⁸U 的回归区间仅为 3.2–5 MeV。（物理第 42 页 V.B.1、表 III。实验比较见第 43–45 页图 25–27。）
 
 - 六组表示用衰变曲线最小二乘拟合各组相对丰度和半衰期，文中列为 12 个自由参数。受约束八组表示在各核素和入射中子能量间采用同一组半衰期。（PDF 75，表 XXXIII 及式 (34) 前后的正文。式 (34) 的指数下标须核对 PDF 75 原图。）
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-rewrite-weak-operator-and-counting-network-audit-20261114|A130重写：弱算符约定、计数网络与衰变微观接口核验]]

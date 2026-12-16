@@ -20,6 +20,10 @@ raw_sha256: 8dc1b32a948f542dee9ed6488a17015dd27b01bd2c8b6bb3ad79c2c6aa688461
 archive_required: true
 models: [core-particle-coupling, particle-rotor-model]
 tags: [pairing, particle-number, cfp, source-consistency, iteration]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # 约束框架不等于固定矩阵的态选择器

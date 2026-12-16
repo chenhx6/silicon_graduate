@@ -43,3 +43,8 @@ Ion losses, unresolved contaminants, frequency drift and incomplete decay branch
 ## Sources
 
 - [[freirefernandez-2024-isolated-two-photon-72ge]]
+
+## 相关研究与核验线索
+
+- **CSRe 双飞行时间质量测量**　丰质子 fp 壳核的等时性质谱用双飞行时间测量限制速度差异，再结合磁刚度和注入刻度确定质量。 [[zhou-2023-fp-shell-mass-measurement-thesis|周旭（2023）]]
+- **储存环测量的运行条件**　HIRFL 的 CSRe 提供等时性飞行时间质谱实例，HIAF 的 SRing 设计涉及次级束储存与冷却。将回旋周期换算为质荷比时，须核对具体环的运行模式和速度展宽。 [[hirfl-csr-cooler-storage-ring|兰州重离子研究装置与冷却储存环（HIRFL-CSR）]]、[[hiaf-high-intensity-heavy-ion-accelerator|惠州强流重离子加速器装置（HIAF）]]

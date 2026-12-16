@@ -112,3 +112,7 @@ Lawrie2020将wobbling用于要求n量子化的谐近似；Chen–Frauendorf2022�
 因此g可在限定模型下补充对粒子/核芯耦合的约束，却不重建三轴取向、进动锥或chirality。[[frauendorf-2014-transverse-wobbling]] F14-D22-R091-1的动态M1含gj−gR、[[timar-2019-transverse-wobbling-105pd]] TI19-D22-R103-3的geff按一条动态δ定标；不能自动把该动态淬火参数当已验证的静态g算符。实际多轨道、pairing/core polarization及g参数误差需另检，不把R≈I−j当量子几何。needs_review: true。
 
 三组分的实验/模型对照见[[grodner-2018-128cs-chiral-g-factor]] GR18-D22-R114-1；该文orientation算符定义的开放问题不能用本文单j控制填补，也不改变其实际g结果。
+
+## 相关研究与核验线索
+
+- **偶偶核两准粒子摆动**　以 ¹³⁰Ba 的两准粒子候选带为例，先确定顺排后的参考带，再检验带间 E2 强度和摆动能随自旋的变化。评价 M1 分量时需要考虑两准粒子组态的磁性贡献。 [[two-quasiparticle-wobbling-in-even-even-triaxial-nuclei|Two-quasiparticle wobbling excitations in even-even triaxial nuclei and transverse frequency evolution]]

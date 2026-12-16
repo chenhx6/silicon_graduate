@@ -2,7 +2,7 @@
 type: "source"
 title: "A Monte Carlo simulation method for polarized gamma-ray nuclear resonance fluorescence"
 title_original: "A Monte Carlo simulation method for polarized gamma-ray nuclear resonance fluorescence"
-authors: ["Zhijun Chi et al."]
+authors: ["Zhijun Chi", "Hongze Zhang", "Jin Lin", "Xuanqi Zhang", "Hao Ding", "Zhi Zhang", "Yingchao Du", "Wenhui Huang", "Chuanxiang Tang"]
 aliases: ["chi-2023-polarized-nrf-simulation"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "dda66b9e59fb07d0d360ae1eac1fe91fc143a958f742a96d444be971c56285cb"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.nima.2023.168666"
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "1056"
+pages: "168666"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "chi_2023_monte-carlo-simulation"
 ---
 
 # A Monte Carlo simulation method for polarized gamma-ray nuclear resonance fluorescence

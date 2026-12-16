@@ -18,6 +18,7 @@ detector_array: 101-detector Gammasphere with Cologne plunger and 93Nb degrader
 data_status: published
 sources: [suzuki-2008-lifetimes-103rh-104rh]
 tags: [fusion-evaporation, inverse-kinematics, rdds, ddcm, gamma-gamma-coincidence, a100]
+reaction_channels: ["11B(96Zr,4n)103Rh", "11B(96Zr,3n)104Rh"]
 ---
 
 # ATLAS Gammasphere-Cologne-Plunger `103,104Rh` Experiment

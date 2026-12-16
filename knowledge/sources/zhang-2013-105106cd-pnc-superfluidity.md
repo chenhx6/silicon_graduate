@@ -78,3 +78,8 @@ Codex self-audit；review_status仍为unreviewed。
 
 - [[antimagnetic-rotation]]
 - [[amr-double-shears-tensor-core-coupling-audit]]
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-pairing-pnc-blocking-and-interaction-evolution|PNC-CSM中的Cd反磁转动配对阻塞与Vπν响应]]
+- [[amr-cd-isotopes-quantum-termination-odda-signature-audit|Cd同位素AMR、量子终止与奇A签名：微观证据与条件推导]]

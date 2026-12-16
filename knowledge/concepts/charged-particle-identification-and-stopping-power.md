@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "带电粒子鉴别（ΔE-E望远镜）、Bethe-Bloch阻止本领与探测器非理想效应冲突消除"
-aliases: [粒子鉴别, Delta_E-E望远镜, Bethe-Bloch公式, 阻止本领, 脉冲高度亏损, PHD, 能散阶跃, Vavilov分布, 朗道分布, 玻尔能散, 粒子探测技术]
+aliases: ["粒子鉴别", "Delta_E-E望远镜", "Bethe-Bloch公式", "阻止本领", "脉冲高度亏损", "PHD", "能散阶跃", "Vavilov分布", "朗道分布", "玻尔能散", "带电粒子鉴别与阻止本领"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -122,11 +122,11 @@ python3 system/scripts/analysis/nuclear_analyzer.py pid -p p -E 30.0 --delta-thi
 ```
 
 ### 计算输出核心物理特征：
-1. **$\alpha$ 粒子望远镜响应**：在 $20\text{ MeV}$ 下，在 $30\text{ \mu m}$ 硅中沉积 $\Delta E = 3.555\text{ MeV}$，剩余 $E_{\text{res}} = 16.434\text{ MeV}$，得到 Goulding PID 标度 $PI = 51.15$（质子仅为 $2.14$），两同位素相差 25 倍，展现出完美的清晰鉴别度；
+1. **$\alpha$ 粒子望远镜响应**：在 $20\text{ MeV}$ 下，在 $30\,\mu\mathrm{m}$ 硅中沉积 $\Delta E = 3.555\text{ MeV}$，剩余 $E_{\text{res}} = 16.434\text{ MeV}$，得到 Goulding PID 标度 $PI = 51.15$（质子仅为 $2.14$），两同位素相差 25 倍，展现出完美的清晰鉴别度；
 2. **PHD 缺陷解析**：总脉冲高度亏损为 $34.2\text{ keV}$（窗口吸收 $11.1\text{ keV}$、核阻止 $16.4\text{ keV}$、等离子体复合 $6.7\text{ keV}$），实测能量表现为 $19.966\text{ MeV}$；
 3. **能散区域裁决**：
-   - $20\text{ MeV} \ \alpha$ 在 $30\text{ \mu m}$ 硅中：$\kappa = 18.24 > 10$，严格处于玻尔高斯能散区，$\sigma_{\text{Bohr}} = 46.7\text{ keV}$；
-   - $30\text{ MeV}$ 质子在 $15\text{ \mu m}$ 硅中：$\kappa = 0.0661 \ll 10$，进入 Vavilov 非对称分布区，成功消除了两本教材在薄层能散问题上的理论矛盾！
+   - $20\text{ MeV} \ \alpha$ 在 $30\,\mu\mathrm{m}$ 硅中：$\kappa = 18.24 > 10$，严格处于玻尔高斯能散区，$\sigma_{\text{Bohr}} = 46.7\text{ keV}$；
+   - $30\text{ MeV}$ 质子在 $15\,\mu\mathrm{m}$ 硅中：$\kappa = 0.0661 \ll 10$，进入 Vavilov 非对称分布区，成功消除了两本教材在薄层能散问题上的理论矛盾！
 
 ---
 

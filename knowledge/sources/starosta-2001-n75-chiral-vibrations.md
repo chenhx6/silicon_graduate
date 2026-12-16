@@ -204,3 +204,7 @@ Next corpus source: Hecht 2003 `140Eu`. Preserve the distinction between Starost
 - 既有理解：Starosta 2001是N=75同中子素手征振动与手征转动岛假说的提出文献。
 - 影响：limits。核定134Pr数据完全依赖Petrache 1996输入，未测定寿命；其将能级近简并等同于手征转动岛的推断，在缺乏跃迁矩阵元下是不充分的，随后被Tonev 2006与Petrache 2006严格否定。
 - 持久化：更新本source页与方法页推断阶梯Case Study 1。
+
+## 后续研究笔记（暂定推理）
+
+- [[discrete-symmetry-current-boundary|离散对称、电流场与实验可观测量的边界]]

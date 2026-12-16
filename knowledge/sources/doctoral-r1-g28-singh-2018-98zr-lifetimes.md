@@ -17,7 +17,7 @@ pages: '192501'
 doi: 10.1103/PhysRevLett.121.192501
 arxiv: 1902.02637v1
 canonical_source: https://doi.org/10.1103/PhysRevLett.121.192501
-citation_key: ''
+citation_key: "singh_2018_coexisting-shapes-through"
 raw_file: raw/papers/gpt/query/20261108-foundations-G28/singh-2018-98zr-coexisting-shapes.pdf
 raw_sha256: 37f2d5ee16f799feb66617787d45d25c4f3e0cb4f0f996689a0576811c5a05e3
 raw_storage_status: fully-archived-local

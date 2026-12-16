@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "wense_2016_direct-detection-clock"
 ---
 
 # Direct detection of the 229Th nuclear clock transition

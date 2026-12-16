@@ -80,3 +80,8 @@ Codex source self-audit；保持`unreviewed`。
 ## Review Status
 
 arXiv全文11页已读；期刊版本与arXiv版本未作为独立实验计数。原始线形输入、协方差和完整Eγ表未从图1逐点重建。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-microscopic-quadrupole-shears-restoring-constant|AMR 两体四极残余作用与四剪刀恢复常数 C_AMR]]
+- [[cross-mass-region-collective-mode-mechanisms-and-breakdown|跨质量区集体运动模式迁移与不适用性边界深化]]

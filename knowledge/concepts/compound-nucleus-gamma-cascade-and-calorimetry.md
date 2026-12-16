@@ -130,3 +130,9 @@ python3 system/scripts/analysis/nuclear_analyzer.py calorim -E 24.0 -I 22.0 -A 1
 
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]：粒子蒸发阶段输出的残核能量正是此处 $\gamma$ 级联的初始入口条件；
 - [[hpge-digital-pulse-processing-pzc-and-ballistic-deficit]]：量能球的高效率多重数门通常用于为主力 HPGe 阵列提供高选择性符合选通信号。
+
+## 相关研究与核验线索
+
+- **低能级联的多极成分**　¹⁵⁰Sm 的布居偏差可检验连续区只取 E1 的近似。两步反应产物谱对低能 γ 强度的约束还依赖统计模型。 [[koeling-1979-statistical-capture-gamma-spectra|T. Koeling（1979）]]、[[thanh-et-al-1979-compound-state-low-energy-gamma|Vo Kim Thanh（1979）]]
+- **从探测器重数到入口态布居**　一次触发的晶体数会受漏检和多光子击中同一晶体的影响。先用阵列响应反演 γ 多重数，再结合总能量与级联带走的角动量，才能估计入口态的激发能和自旋分布。 [[in-beam-array-fold-unfolding-and-entry-state-distribution|In-beam detector array coincidence fold-to-multiplicity unfolding and compound nucleus entry-state spin-energy reconstruction]]
+- **总能量法的脉冲加权**　按探测器响应给脉冲幅度加权，可从级联总能量估算俘获产额。中子注量、自屏蔽和死时间仍需分别处理。 [[macklin-1979-resonance-capture-total-energy-detector|R. L. Macklin（1979）]]

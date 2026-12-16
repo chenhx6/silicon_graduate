@@ -157,3 +157,8 @@ In Fig. 5 on 112501-4, the displacement subtracts the spin-weighted interpolatio
 | L16-D27-R047-3 | 本文主文/图中没有报告旧Day27所称E3跨带观测或交叉双翻转支路<10^-3、99.9%置信的实验上限。该旧上限没有计数、效率、背景和Cov支持，撤回；八条E1及相对B(E1)/B(E2)不提供该排他性认证。 | unsupported-task-claim-withdrawal | direct-source-scope-audit | main text PDF1–5, Figs.1–6; corrected task note | true |
 
 Knowledge Impact and Learning Decision：revises [[chiral-octupole-tac-coupling-and-planar-restoration]] 的quartet确认、角度/势垒认证与虚构上限；与 [[wang-2019-rat-prm-78br-octupole-correlations]] 保留同数据后续模型关系，不增加独立实验次数。
+
+## 后续研究笔记（暂定推理）
+
+- [[chiral-octupole-quadruplet-cross-mass-coupling|奇奇核八极—手征四重能带跨质量区耦合与相消选择定则]]
+- [[mxd-octupole-configuration-interference-and-e1-networks|MχD 与八极软势面中的组态干涉及 E1 网络]]

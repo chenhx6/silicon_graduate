@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "三轴投影壳模型（TPSM）微观多体动力学与角动量投影理论"
-aliases: [三轴投影壳模型, TPSM模型, 3D角动量投影, 带图理论, Band Diagram, 微观摆动计算]
+aliases: ["三轴投影壳模型微观动力学", "TPSM模型", "3D角动量投影", "带图理论", "Band Diagram", "微观摆动计算"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft

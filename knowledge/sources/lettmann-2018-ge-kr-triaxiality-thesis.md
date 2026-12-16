@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["84Ge", "86Ge", "88Ge", "94Kr", "96Kr"]
 tags: [triaxiality, gamma-band, knockout, inelastic-scattering, thesis]
+school: "Technische Universität Darmstadt"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1–2页列 Marc Lettmann、英德双语题名及达姆施塔特工业大学博士论文，2018 年4月16日考试，第2页注明4月27日版。"
+citation_key: "lettmann_2018_neutron-rich-germanium"
 ---
 
 # Lettmann 2018：富中子锗与氪的低位谱学

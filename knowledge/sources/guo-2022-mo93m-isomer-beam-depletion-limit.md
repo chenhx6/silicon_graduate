@@ -26,6 +26,7 @@ reactions: ["12C(86Kr,5n)93mMo"]
 observables: [isomer-depletion-upper-limit, isomer-decay-yields, coincident-gamma-spectra]
 methods: [secondary-isomer-beam-line, ribll-hirfl-csr, implantation-gamma-coincidence, anti-compton-clover-array]
 tags: [mo93m, isomer-beam, ribll, null-limit, neec-refutation-under-beam-foil, experimental-control]
+citation_key: "guo_2022_probing-mmo-isomer"
 ---
 
 # Guo et al. (2022): Probing \(^{93\text{m}}\)Mo Isomer Depletion with an Isomer Beam

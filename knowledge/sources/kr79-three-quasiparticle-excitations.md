@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["R. Schwengner"]
+authors: ["R. Schwengner", "J. Döring", "L. Funke", "G. Winter", "A. Johnson", "W. Nazarewicz"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1990
 doi: "10.1016/0375-9474(90)90091-y"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "f4b8228d6ee0e527fb4d940ff706efddafa86140139d3736e35297e10589eacb"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "509"
+pages: "550--586"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "schwengner_1990_three-quasiparticle-excitations"
 ---
 
 # Three-quasiparticle excitations in ⁷⁹Kr

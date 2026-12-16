@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-user-recheck.json
 nuclei: ["120La", "117Cs", "114I"]
 tags: ["JUROGAM", "MARA", "signature-inversion", "nuclear-isomers", "thesis"]
+school: "Université Paris-Saclay"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 HAL tel-04843994v1，第2页列 Praveen Muralidhar Jodidar、双语题名、巴黎萨克雷大学及 2024 年10月31日博士答辩。"
+citation_key: "jodidar_2024_collectivity-neutron-deficient"
 ---
 
 # Jodidar 2024：¹²⁰La、¹¹⁷Cs 和 ¹¹⁴I 的在束 γ 谱学

@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "peik_2021_clocks-testing-fundamental"
 ---
 
 # Nuclear clocks for testing fundamental physics

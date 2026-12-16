@@ -234,3 +234,7 @@ S被破后不能把其期待值当精确量子数，源模型选择关系也不�
 ## Day24：动态手征与核形状涨落
 
 [[tonev-2006-134pr-lifetime-chiral]] TO06-D24-003/004/005报告134Pr候选两带的带内B(E2)不对称和无明显M1交错。作者据此限制理想静态手征解释，并比较特定TQPTR与包含形状涨落的IBFFM计算；模型中的取向/形状概率不是直接测量。[[tonev-2007-134pr-dynamic-chirality]] TO07-D24-006的进一步解释须连同能隙与crossing失败阅读，不能写为“已彻底证明唯一动力学机制”。不同核的真实EM支持各自保留，见[[chirality-shape-coexistence-companion-matrix]]与[[135nd-chiral-partner-resolved-evidence-map]]；新增综合needs_review:true。
+
+## 相关研究与核验线索
+
+- **手征候选带的联合谱学判据**　同宇称近简并带还可比较顺排、能量交错和带间 E2 衰变。寿命测量能进一步检验两带的绝对跃迁强度是否相近。 [[meng-2009-nuclear-chirality-review|孟杰（2009）]]

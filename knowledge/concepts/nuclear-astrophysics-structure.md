@@ -54,3 +54,7 @@ This map prevents silent transfer of a spectroscopic deformation label into an a
 ## Sources
 
 - [[aprahamian-2005-nuclear-astrophysics-structure]]
+
+## 相关研究与核验线索
+
+- **热光子浴中的异能态有效跃迁率**　计算通过中间能级路径汇总基态和异能态之间的有效跃迁率，实际布居是否热化还取决于反应时间尺度。 [[misch-2021-astromers-effective-rates|G. Wendell Misch（2021）]]

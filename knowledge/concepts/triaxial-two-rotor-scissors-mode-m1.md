@@ -101,3 +101,10 @@ python3 system/scripts/analysis/nuclear_analyzer.py scissm1 --preset 196Pt_gamma
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **剪刀模向低位态的 E2 衰变**　¹⁵⁶Gd 的偏振光子散射还需分支强度与 Alaga 规则选根。2018 年短文中的钆结果复用同一实验。 [[beck-2015-gd156-scissors-quadrupole-strength|T. Beck（2015）]]、[[beck-2018-e2-properties-of-scissors-mode|Tobias Beck（2018）]]
+- **剪刀模的总 M1 强度**　¹⁵²Sm 重新判定离散能级宇称后修订求和，²⁵⁴No 则从反冲门下的统计谱提取强度。两者的能窗与归一方式不同。 [[sm152-scissors-mode-e2-decay|K. E. Ide（2021）]]、[[bello-garrote-2022-no254-scissors-mode|F. L. Bello Garrote（2022）]]
+- **轨道剪刀模的强度积分**　比较重偶偶核的低能 M1 强度时，先把轨道剪刀模与较高能的自旋翻转响应区分开。积分能窗和转动惯量的取法都会影响强度饱和的判断。 [[heyde-2010-magnetic-dipole-elementary-modes|Kris Heyde（2010）]]、[[enders-1999-scissors-mode-saturation|J. Enders（1999）]]
+- **近邻 1⁺ 态与三轴剪刀模劈裂**　中子与质子相对形变模型检验了两个低位 1⁺ 态的间隔。作者发现小三轴形变难以解释所举双峰，需结合核芯的转动能标判断。 [[rohozinski-1988-triaxial-scissors-mode|S. G. Rohozinski（1988）]]

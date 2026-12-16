@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "zhang_2024_thf-thin-films"
 ---
 
 # 229ThF4 thin films for solid-state nuclear clocks

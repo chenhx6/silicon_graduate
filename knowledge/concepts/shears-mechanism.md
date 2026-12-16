@@ -69,3 +69,10 @@ Day23纠正：旧Day21的“跨组态全段单调骤降、6–10倍与固定大�
 - [[garg-2015-135pr-magnetic-rotation]]
 - [[agarwal-2007-137pr-magnetic-rotation-bandcrossing]]
 - [[roy-2011-cd110-systematics-antimagnetic]]
+
+## 相关研究与核验线索
+
+- **吸引型剪刀的计算判据**　作者用 ¹⁴⁵Sm 和 ¹⁴⁶Eu 的既有谱带比较相互作用符号，所算 M1、E2 强度趋势仍需绝对跃迁几率检验。 [[rajbanshi-2017-attractive-shears-a140|S. Rajbanshi（2017）]]
+- **镉和钯的双剪刀判据**　综述以 ¹⁰²Pd 为例保留了普通集体转动与反磁转动混合的可能。¹⁰⁶Cd 多带研究目前只有题录，具体组态与电磁强度尚待正文核对。 [[kumar-2023-amr-review|Sushil Kumar（2023）]]、[[diwanshu-2025-106cd-amr-metadata|metadata record（2025）]]
+- **¹⁰⁷In 剪刀机制的文献范围**　现有题录只表明论文讨论 ¹⁰⁷In 的剪刀机制。区分磁转动与反磁转动还需核对带内跃迁、寿命和角动量构型。 [[negi-2010-107in-shears-metadata|D. Negi（2010）]]
+- **¹⁴³Sm 极不对称剪刀中的核芯转动**　DB III 的多普勒衰减寿命约束电磁跃迁强度，核芯承担的角动量份额则来自模型拟合。这个例子可检验仅按两片剪刀长度之比排除磁转动的做法。 [[rajbanshi-2018-extremely-asymmetric-shears-143sm|S. Rajbanshi（2018）]]

@@ -75,3 +75,7 @@ Ekstrom 1979 的 relevant boundary 不是“某个固定 excitation-energy thres
 该结果限制的是直接迁移alpha_exp的假设，不是原始数据错误或某个模式的裁决。非Gaussian positiveP不能独自修复同定义的失配；实际reference E2/M3、gate/geometry、归一操作或参数层变换尚需闭合。sigma/J=.2的source Gaussian给(.894266,.689096)，不是表列pair的共同拟合；width指数参数与finite-J population RMS也分开。Source原flags/Review状态和其它notation边界均保留。
 
 [[sensharma-2021-wobbling-motion-135pr-187au]] SE21-16/17与[[se21-alignment-calibration-consistency]]的后续scope控制显示：同一真实nuclear alpha不变，混合reference经错误pureE2反演可给违反核正性必要式的apparent alpha。该控制是本任务模型反例，不是源报告的新delta或实际calibration原因；原文negative-ratio配置在声明point条件下仍未闭合两表。此新增段也不属于历史human-reviewed范围。
+
+## 相关研究与核验线索
+
+- **磁子态布居与混合比**　给定磁子态布居的宽度，可分别计算二阶和四阶取向衰减因子。改变宽度后重拟合角分布，能检验混合比的各个候选解对取向假设有多敏感。 [[in-beam-spin-alignment-attenuation-and-substates|在束核自旋取向衰减系数（α_2, α_4）、磁子能级分布σ_m/I与角分布内标反演法典]]、[[in-beam-spin-alignment-and-mixing-ratio-extraction|In-beam reaction spin alignment parameter (sigma/I) calibration and directional distribution multipole mixing ratio (delta) joint extraction]]

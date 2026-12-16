@@ -20,6 +20,7 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["125Sb", "125Te"]
 tags: ["linear-polarization", "Compton-polarimeter", "nuclear-orientation", "mixing-ratio"]
+citation_key: "ohya_1989_compton-polarimeter-constructed"
 ---
 
 # Ohya 等 1989：Si(Li) 散射体与 ¹²⁵Te 的 176 keV 极化

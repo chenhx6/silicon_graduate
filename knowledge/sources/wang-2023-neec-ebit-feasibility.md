@@ -26,6 +26,7 @@ reactions: []
 observables: [neec-resonance-strength, ebit-production-rate, coulomb-excitation-competition]
 methods: [ebit-rate-modeling, dirac-fock-binding-energies, two-beam-energy-resonance-matching]
 tags: [ebit, neec, highly-charged-ions, coulomb-excitation-background, experimental-feasibility, clean-environment]
+citation_key: "wang_2023_feasibility-excitation-electron"
 ---
 
 # Wang et al. (2023): Feasibility study of nuclear excitation by electron capture using an electron beam ion trap

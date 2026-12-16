@@ -2,7 +2,7 @@
 type: source
 title: "Design of a bismuth germanate anti-Compton spectrometer and its use in nuclear spectroscopy"
 title_original: "Design of a bismuth germanate anti-Compton spectrometer and its use in nuclear spectroscopy"
-authors: ["R. M. Lieder et al."]
+authors: ["R.M. Lieder", "H. Jäger", "A. Neskakis", "T. Venkova", "C. Michel"]
 aliases: ["Lieder 1984 BGO anti-Compton"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -16,6 +16,15 @@ canonical_source: "Lieder et al., NIM 220, 363–370 (1984), local North-Holland
 raw_file: "raw/papers/detectors/detector/1984_Lieder et al_Design of a bismuth germanate anti-Compton spectrometer and its use in nuclear.pdf"
 raw_sha256: 554cea2283d6aeae35c379c006e016b785449edbbde8786aac296850ab380c67
 archive_required: true
+doi: "10.1016/0167-5087(84)90297-7"
+journal: "Nuclear Instruments and Methods in Physics Research"
+volume: "220"
+pages: "363--370"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "lieder_1984_design-bismuth-germanate"
 ---
 
 # Design of a bismuth germanate anti-Compton spectrometer and its use in nuclear spectroscopy

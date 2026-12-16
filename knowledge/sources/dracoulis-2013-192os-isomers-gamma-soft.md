@@ -17,7 +17,7 @@ pages: 330–335
 doi: 10.1016/j.physletb.2013.02.026
 language: en
 canonical_source: "https://doi.org/10.1016/j.physletb.2013.02.026"
-citation_key:
+citation_key: "dracoulis_2013_isomers-excitation-modes"
 raw_file: raw/papers/gpt/query/20261107-triaxial-isomer-transfer/dracoulis2013-192os.pdf
 raw_sha256: 1bf0791250429063541d7ebf241c8e82bf15a4b2705477ef79c2425a2e362412
 raw_storage_status: archived-local

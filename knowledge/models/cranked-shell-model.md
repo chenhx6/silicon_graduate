@@ -75,3 +75,8 @@ quasiparticle Routhian、alignment、交叉频率与 signature splitting。
 - 2026-09-20：加入 review-level Routhian/configuration-classification and quantum-mixing boundary。
 - 2026-09-30：加入 `131Xe` Woods–Saxon TRS 的转频依赖与模型输出边界。
 - 2026-09-30：加入 `131Xe` 的 Woods–Saxon/Strutinsky TRS 频率依赖例子，并将能面极小与实验形状测量、固定 TPSM 输入区分。
+
+## 相关研究与核验线索
+
+- **N = 46 同中子素的顺排**　⁸³Rb 和 ⁸⁵Y 的论文摘要以粒子数守恒推转壳模型讨论顺排与双剪刀闭合。与镉、钯区比较时，需核对粒子和空穴分别承担哪些角动量。 [[hao-2026-antimagnetic-83rb-85y|Yi-Chun Hao（2026）]]
+- **¹⁰⁵Cd 与 ¹⁰⁶Cd 的配对和阻塞**　粒子数守恒推转计算比较了有无配对时的转动惯量。两核采用的中子配对强度和形变输入有差异，解释奇偶核差别时须一并考虑。 [[zhang-2013-105106cd-pnc-superfluidity|Zhen-Hua Zhang（2013）]]

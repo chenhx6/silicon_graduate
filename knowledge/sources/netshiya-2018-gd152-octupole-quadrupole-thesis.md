@@ -20,6 +20,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["152Gd"]
 tags: ["AFRODITE", "DCO", "polarization-asymmetry", "octupole", "thesis"]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Adivhaho Andrew Netshiya、152Gd 题名、西开普大学物理学硕士及 2018 年11月19日。"
+citation_key: "netshiya_2018_octupole-quadrupole-structures"
 ---
 
 # Netshiya 2018：¹⁵²Gd 的八极与四极结构

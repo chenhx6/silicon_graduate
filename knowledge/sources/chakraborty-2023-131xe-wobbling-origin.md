@@ -214,3 +214,7 @@ Day30 定向审计确认：Chakraborty 2023 的实验数据源于对 Banik 2020 
 - 881.8 keV 行的偏振栏为空。Fig. 5 的 \(\delta=+0.09(8)\) 是作者所报小解。Fig. 4 中 1055 keV 的旧角分布来自 Ref. [20]，只能作为该跃迁的独立方法约束。
 
 定位：本刊版 PDF 2–4 的 Secs. II–III、Table I、Figs. 4–5。旧表见 [[banik-2020-131xe-multiple-band-structures]]，刊版 PDF 5–6。态与实验的对应关系见 [[131xe-low-spin-partner-crosswalk]]。
+
+## 后续研究笔记（暂定推理）
+
+- [[131xe-day29-research-defense-preview|131Xe 794-keV宇称与882-keV双根：Day29研究设计答辩预习]]

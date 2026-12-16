@@ -114,3 +114,8 @@ beam PID -> target/energy/thickness -> reaction model/version
 - [[charged-particle-identification-and-stopping-power]]
 - [[sn100-region-highspin-spectroscopy-contract]]
 - [[heavy-ion-abrasion-ablation-fragmentation]]
+
+## 相关研究与核验线索
+
+- **⁶²Cr 的竞争形状**　⁶⁴Fe 移去两个质子后，γ 符合、多重数和动量分布约束 ⁶²Cr 的低位能级。不同带的粒子空穴成分与形变则来自壳模型分析。 [[gade-2025-62cr-shape-coexistence|Alexandra Gade（2025）]]
+- **双核子移除中的末态选择**　¹²C 实验用残核鉴别和 γ 标记分解移除截面。用中子质子与双质子移除截面之比检验关联时，须同时考虑末态选择、反应模型和波函数截断。 [[liu-hongna-2015-12c-np-correlations-thesis|刘红娜（2015）]]

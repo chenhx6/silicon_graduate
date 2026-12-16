@@ -41,3 +41,7 @@ An efficiency quoted without its event definition or geometry is not transferabl
 
 - [[go-2024-demonstration-nuclear-gamma-ray-polarimetry-cdte]]
 - [[polarization-sensitivity]]
+
+## 相关研究与核验线索
+
+- **分段锗探测器的事件筛选**　分段触发和散射角门分别改变峰总比与分析度，估计统计精度时还须计入筛选后保留的事件数。 [[lee-2003-segmented-planar-ge-polarimeter|C. S. Lee（2003）]]、[[jones-2026-enhanced-linear-polarization-sensitivity|G. D. Jones（2026）]]

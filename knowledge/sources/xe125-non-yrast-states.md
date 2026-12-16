@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: []
+authors: ["I. Wiedenhöver", "J. Yan", "U. Neuneyer", "R. Wirowski", "P. von Brentano", "A. Gelberg", "N. Yoshida", "T. Otsuka"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1995
 doi: "10.1016/0375-9474(94)00453-t"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "5f67d0d2dad033627a6a422594ab37a1754087633db8a54f5b6d2c3101b0703e"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "582"
+pages: "77--108"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "wiedenhover_1995_non-yrast"
 ---
 
 # Non-yrast states in ¹²⁵Xe

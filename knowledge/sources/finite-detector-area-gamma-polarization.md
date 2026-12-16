@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "b2dbc702a1f8bb59cb19928dcd9bfb7939476b9587086c36e703296f569024c6"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "711"
+pages: "143--149"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "jones_2013_determination-mean-ray"
 ---
 
 # Determination of mean theoretical γ-ray linear polarizations over large area detectors

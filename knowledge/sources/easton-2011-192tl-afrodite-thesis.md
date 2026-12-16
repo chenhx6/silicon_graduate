@@ -20,6 +20,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["192Tl"]
 tags: ["AFRODITE", "gamma-gamma", "chirality", "thesis"]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Jayson Lee Easton、192Tl 题名、西开普大学 Magister Scientiae 及 2011 年12月。"
+citation_key: "easton_2011_bands-gamma-techniques"
 ---
 
 # Easton 2011：¹⁹²Tl 的 AFRODITE 符合谱

@@ -28,6 +28,10 @@ models: []
 observables: []
 methods: []
 tags: [erratum, mixing-ratio, access-boundary, metadata-only]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 一份尚未取得全文的勘误

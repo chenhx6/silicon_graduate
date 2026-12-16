@@ -73,3 +73,10 @@ Crossref 的题名、两位作者和 DOI 与取得的 arXiv:1107.1478v1 首页�
 ## Review Status
 
 Codex source self-audit；新claim保留needs_review，不标为human-reviewed。
+
+## 后续研究笔记（暂定推理）
+
+- [[superheavy-octupole-fission-barrier-lowering-and-halflife|超重核八极不稳定性、第二裂变势垒与自发裂变半衰期调控]]
+- [[superheavy-shape-interplay-fission-and-decay|超重核中四极—十六极—八极（β2, β4, β3）形状协同与裂变势垒演化：252,254No与256,258Rf自发裂变竞争机制]]
+- [[alpha-clustering-vs-meanfield-octupole-sumrules|轻锕系核中α团簇分子模型与平均场反射不对称性的多极求和规则、衰变约化宽度与波函数正交性边界]]
+- [[actinide-octupole-hexadecapole-coupling-fission-barrier|锕系与超重核区 β3–β4 耦合：裂变势垒与宇称双重态的微观重整化]]

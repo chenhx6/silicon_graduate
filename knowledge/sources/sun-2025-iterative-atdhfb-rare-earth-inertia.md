@@ -18,7 +18,7 @@ doi: 10.1016/j.physletb.2025.139685
 arxiv: 2502.07433v3
 language: en
 canonical_source: https://doi.org/10.1016/j.physletb.2025.139685
-citation_key: ""
+citation_key: "sun_2025_moments-inertia-rare"
 raw_file: raw/papers/gpt/query/20261108-r2-g43-new-collective-response/sun2025-atdhfb-moi-v3.pdf
 raw_sha256: 7bf720ee69339743c0f9737f04147584206d0e10f7c7842a1657634fc1c8dc70
 preprint_v1_file: raw/papers/gpt/query/20261108-r2-g43-new-collective-response/sun2025-atdhfb-moi.pdf

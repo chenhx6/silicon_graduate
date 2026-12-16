@@ -16,7 +16,7 @@ volume: 102
 pages: 024313
 doi: 10.1103/PhysRevC.102.024313
 canonical_source: "https://doi.org/10.1103/PhysRevC.102.024313"
-citation_key:
+citation_key: "wang_2020_pseudospin-symmetry-octupole"
 raw_file: raw/papers/gpt/query/20261107-continuation-G21/Wang-2020-PRC-102-024313-131Ba.pdf
 raw_sha256: 5aca0762a20dd6683d2547c9a7c2266d8cbf6b40fb8a01c431a2b4c78aa65247
 raw_storage_status: fully-archived-local

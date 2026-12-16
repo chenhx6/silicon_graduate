@@ -140,3 +140,7 @@ are part of the evidence boundary, not contradictions to be silently averaged.
 - [[casten-nilsson-and-microscopic-collective-vibrations]]
 - [[suhonen-bcs-qrpa-and-transition-crosswalk]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **Casten 术语的中英文对照**　中文译本可核对配对、集体性和科里奥利耦合等译名，公式与适用条件以同一部英文原书为准。 [[book-casten-nuclear-structure-simple-perspective-chinese-translation|Richard F. Casten（1990）]]

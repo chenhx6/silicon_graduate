@@ -49,3 +49,7 @@ Liu 2016 从 Band 1–3 的实验 branches 提取并与 `125Ba`、`224Th` 比较
 ## Evolution Log
 
 - 2026-07-13：建立 `78Br` octupole evidence 用途与 stable-deformation 边界。
+
+## 相关研究与核验线索
+
+- **¹⁶⁵Er 的带间 E1 分支**　同初态分支和跃迁能量给出相对强度，换算绝对 E1 强度还用到系统学四极矩，八极软性属于作者解释。 [[wang-shitao-2009-165er-high-spin-thesis|王世陶（2009）]]

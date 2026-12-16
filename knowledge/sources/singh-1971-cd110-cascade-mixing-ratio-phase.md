@@ -2,7 +2,7 @@
 type: "source"
 title: "Sign of δ, the amplitude mixing ratio of gamma transitions, and beta-gamma-gamma and gamma-gamma-gamma angular-correlation studies"
 title_original: "Sign of δ, the amplitude mixing ratio of gamma transitions, and beta-gamma-gamma and gamma-gamma-gamma angular-correlation studies"
-authors: ["B. P. Singh, H. S. Dahiya and U. S. Pande"]
+authors: ["B. P. Singh", "H. S. Dahiya", "U. S. Pande"]
 aliases: ["singh-1971-cd110-cascade-mixing-ratio-phase"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "d1d0789355b595175409a52167dd6b71f140cc510fe7df1d73b34294c97905b8"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1103/PhysRevC.4.1510"
+journal: "Physical Review C"
+volume: "4"
+pages: "1510--1513"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "singh_1971_sign-amplitude-mixing"
 ---
 
 # Sign of δ, the amplitude mixing ratio of gamma transitions, and beta-gamma-gamma and gamma-gamma-gamma angular-correlation studies

@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Valbuena 2020 - 98Ru beta decay and low-spin collectivity"
-title_original: "Nuclear Structure of 98 Ru Using beta Decay"
+title_original: "Nuclear Structure of 98Ru Using β Decay"
 aliases: []
 created: 2026-11-20
 updated: 2026-11-20
@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261120-ru98-valbuena-published-crosswalk/manifest.json
 nuclei: ["98Rh", "98Ru"]
 tags: [beta-decay, shape-coexistence, two-neutron-transfer, thesis]
+school: "University of Guelph"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Sally Valbuena、圭尔夫大学理学硕士及 2020 年1月，第1–2页题名均使用 98Ru 和 β。"
+citation_key: "valbuena_2020_decay"
 ---
 
 # Valbuena 2020：⁹⁸Ru 的 β 衰变、弱分支与低自旋集体性

@@ -78,3 +78,8 @@ $$n_0 = n_{\text{cross}} - \frac{w[n_{\text{cross}}]}{w[n_{\text{cross}}+1] - w[
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **前置放大器拖尾与基线恢复**　从电荷感应和数字成形过程出发，可检验移动窗反卷积采用的衰减常数。高计数率下还应比较不同脉冲间隔的基线与峰位，判断残余拖尾是否影响能量重建。 [[nakhostin-digital-pulse-processing-and-shaping-contract|Nakhostin 辐射探测器数字信号处理、脉冲成形与时差算法方法合同]]、[[digital-mwd-deconvolution-and-baseline-restoration|Digital moving window deconvolution (MWD) and adaptive baseline restoration (BLR)]]
+- **数字采集的同步与过零定时**　Pixie‑16 的分路脉冲测试可分辨固定延迟、时钟抖动和过零插值误差。评价跨机箱或双探测器的时间分辨率，还需核对测试时实际经过的信号链。 [[doctoral-r1-g32-hennig-2007-pixie16-multi-chassis-sync|W. Hennig（2007）]]、[[doctoral-r1-g32-lipschutz-2016-pixie16-ddas-timing|S. Lipschutz（2016）]]

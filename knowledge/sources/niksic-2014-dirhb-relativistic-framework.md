@@ -2,7 +2,7 @@
 type: "source"
 title: "DIRHB – a relativistic self-consistent mean-field framework for atomic nuclei"
 title_original: "DIRHB – a relativistic self-consistent mean-field framework for atomic nuclei"
-authors: ["T. Nikšić et al."]
+authors: ["T. Nikšić", "N. Paar", "D. Vretenar", "P. Ring"]
 aliases: ["niksic-2014-dirhb-relativistic-framework"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -17,6 +17,16 @@ raw_file: "raw/papers/gpt/query/20261105-model-runtime-audit/dirhb-arxiv-1403.40
 raw_sha256: "1dba19846af702bfe5e1abed57d610cd0ddd20df21a541d4e6aef3cafef67184"
 raw_storage_status: "archived-local"
 archive_required: true
+doi: "10.1016/j.cpc.2014.02.027"
+journal: "Computer Physics Communications"
+volume: "185"
+pages: "1808--1821"
+arxiv: "1403.4039v1"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "niksic_2014_dirhb-relativistic-self"
 ---
 
 # DIRHB – a relativistic self-consistent mean-field framework for atomic nuclei

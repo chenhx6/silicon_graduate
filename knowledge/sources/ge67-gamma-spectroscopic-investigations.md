@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "5f61cedc2269d4083fe8074a4273a4ea04062a621d256420355b1673ad6496a2"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "346"
+pages: "510--522"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "zobel_1980_gamma-spectroscopic-investigations"
 ---
 
 # Gamma-spectroscopic investigations on ⁶⁷Ge

@@ -41,3 +41,11 @@ tags: [in-beam-spectroscopy, fusion-evaporation, gamma-rays, high-spin]
 - [[petrache-2020-137nd-multiple-chiral-bands]]
 - [[ding-2021-131ba-133ce-signature-splitting]]
 - [[chakraborty-2023-131xe-wobbling-origin]]
+
+## 相关研究与核验线索
+
+- **俘获谱的装置记录**　德黑兰项目的单页摘要只说明 Ge(Li) 采谱配置，逐线强度分析还缺刻度表和误差记录。 [[soltanieh-et-al-1979-capture-spectroscopy-program|A. A. Soltanieh（1979）]]
+- **按待测量选择反应**　测定低激发态的 E2 矩阵元可利用库仑激发的角度和多步产额，寻找高自旋带则要评估熔合蒸发的自旋布居与符合选择。两种实验的缺级原因也随之不同。 [[casten-ch10-experimental-design-and-observable-mapping|Casten 第十章：实验技术、反应选择与结构问题映射]]
+- **在束谱学中的误差传递**　沿着反应道选择、多普勒校正、角分布拟合和寿命测量，可以追踪混合比的不同解如何改变跃迁强度。示例计算中的分支须用实际门谱和探测器标定检验。 [[in-beam-experimental-spectroscopy-analysis-pipeline|In-beam experimental nuclear spectroscopy master data analysis pipeline]]
+- **俘获与重离子谱的自旋互补**　慢中子俘获补充低自旋弱级联，重离子反应偏向给定高自旋下的低能态。对照两套谱时须核对各自的布居范围。 [[schult-1979-capture-heavy-ion-complementarity|O. W. B. Schult（1979）]]
+- **照射期间的叠加光子谱**　照射谱同时含俘获、瞬发裂变和裂变产物的光子。区分各项贡献须核对氢俘获参照峰、积分能窗及冷却时间。 [[bendt-jurney-1979-irradiation-gamma-spectra|Philip J. Bendt（1979）]]

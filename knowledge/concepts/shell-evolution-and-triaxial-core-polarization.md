@@ -79,3 +79,8 @@ $$\Delta \epsilon(j_p) = V_{j_p j_n}^m \cdot n_{j_n}$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **⁵⁶Ni 核芯之外的中子轨道**　⁵⁷Ni 的中子门、角度比与偏振约束 3701 keV 态的自旋宇称，单中子轨道性质是进一步的组态解释。 [[ni57-neutron-g9-2-single-particle-state|D. Rudolph（1999）]]
+- **N＝28 壳隙减弱与三轴形变**　⁴²Si 邻区的投影计算把轨道占据变化与 γ 软性联系起来，并提出用带间 E2 强度区分候选形状。 [[suzuki-kimura-2021-n28-triaxiality|Y. Suzuki（2021）]]

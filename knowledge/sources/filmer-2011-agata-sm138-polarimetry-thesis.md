@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["138Sm"]
 tags: ["AGATA", "pulse-shape-analysis", "Compton-polarimetry", "thesis"]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Fay Eleanor Elizabeth Filmer、AGATA 题名、利物浦大学博士学位及 2011 年12月。"
+citation_key: "filmer_2011_methodology-development-agata"
 ---
 
 # Filmer 2011：AGATA 数据重放与 ¹³⁸Sm 康普顿偏振

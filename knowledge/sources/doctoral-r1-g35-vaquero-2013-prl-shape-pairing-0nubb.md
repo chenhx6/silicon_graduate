@@ -19,7 +19,7 @@ arxiv: 1401.0650v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevLett.111.142501
 zotero_item_key: ''
-citation_key: ''
+citation_key: "vaquero_2013_shape-pairing-fluctuations"
 zotero_uri: ''
 library_file: ''
 raw_file: raw/papers/gpt/query/20261108-foundations-G35/vaquero-2013-prl111-142501-shape-pairing.pdf

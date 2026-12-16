@@ -92,3 +92,9 @@ Liu 2016 的 `78Br` ratios/`delta E` 明显不同于 `224Th`，PES 为 [[octupol
 
 2. **$E1$ 非单调相消机制的微观自洽理论归因**：
    实验测得 $^{146}\text{Ba}$ 的内禀电偶极矩 $D_0 \approx 0.015(5)\text{ e fm}$ 较 $^{144}\text{Ba}$（$0.13(2)\text{ e fm}$）暴跌一个数量级以上，而 $B(E3)$ 稳定保持约 $48\text{ W.u.}$。Gogny D1S SCCM 计算确证，偶极矩相消不是八极集体性的消失，而是源于中子数增加时低 $K$ 轨道（$h_{9/2}, f_{7/2}, i_{13/2}$，占据 $0.40, 0.27, 0.20$）对单粒子偶极算符产生的反向内禀抵消，确立了 $E1$ 不能作为八极形变的单调代理量。
+
+## 相关研究与核验线索
+
+- **正负宇称带的八极判据**　可沿自旋追踪正负宇称带的能量位移和带间 E1 强度，再用独立的 E3 矩阵元检验稳定八极形变与八极振动两种解释。 [[octupole-deformation-and-parity-doublet-bands|原子核八极形变、反射不对称性与宇称双重带动力学]]
+- **镭同位素中的八极形变与振动**　作者用 ²²²Ra 和 ²²⁸Ra 的 E3 矩阵元分布分别支持稳定八极形变和八极振动。关于 ²²⁴Ra 和 ²²⁰Rn 的评论转述了另一组库仑激发实验。 [[butler-2020-222-228ra-octupole-evolution|P. A. Butler（2020）]]、[[lister-butterworth-2013-pear-shaped-nuclei|C. J. Lister（2013）]]
+- **Ra、Th 与 Ba 的八极势阱比较**　Ra 与 Th 的八极极小随中子数变化。对 Ba 同位素，BCP1 与 Gogny D1S 给出的极小位置和深度也有差异，跨核比较需注明泛函与约束坐标。 [[nomura-2020-ra-th-gogny-d1m-octupole|K. Nomura（2020）]]、[[robledo-2010-bcp-d1s-octupole-ra-ba|L. M. Robledo（2010）]]

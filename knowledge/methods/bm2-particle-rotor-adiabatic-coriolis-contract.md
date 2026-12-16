@@ -176,3 +176,9 @@ BM-II 印刷 p.198（PDF p.220）说明，图 4-34 中两组轨迹分别对应�
 - [[bm2-asymmetric-rotor-d2-and-transition-contract]]
 - [[bm2-nilsson-deformed-shell-model-and-coriolis-alignment-contract]]：Bohr & Mottelson Vol. II 第 5 章 Nilsson 变形单粒子能级、解耦参数与 Stephens 顺排合同。
 - [[bm2-rotational-intrinsic-coupling-and-mikhailov-contract]]：Bohr & Mottelson Vol. II §4-4 转动与内禀运动耦合合同（\(\Delta K=2\) Mikhailov 展开与 \(\Delta K=1\) Coriolis 耦合）。
+
+## 相关研究与核验线索
+
+- **¹⁰⁹Pd 不同对齐程度的检验**　同一套转子参数对较弱对齐态仍有偏差，可检验由邻近偶偶核借用的惯量和残余耦合假设。 [[smith-et-al-1979-pd109-rotation-aligned-states|G. J. Smith（1979）]]
+- **奇质量核的粒子–转子耦合**　¹⁸³W 的能级与混合比拟合偏好不同参数，¹⁷¹Yb 的基带磁矩可进一步检验科里奥利修正。 [[lampard-1992-w183-particle-rotation-coupling|G. J. Lampard（1992）]]、[[stuchbery-2000-yb171-coriolis-rotational-g-factors|Magnetic moments in the 1/2⁻（521） ground-state band of ¹⁷¹Yb and Coriolis-induced renormalization of rotational g-factors in odd-A rare-earth nuclei]]
+- **单粒子与集体运动的分离**　Bohr 的四极坐标处理说明如何选取内禀主轴。随后与 Mottelson 的工作比较了强弱耦合，并给出用粒子运动和集体运动的时间尺度检验绝热近似的依据。 [[bohr-1952-surface-particle-coupling|Aage Bohr（1952）]]、[[bohr-mottelson-1953-collective-individual-original|Aage Bohr（1953）]]

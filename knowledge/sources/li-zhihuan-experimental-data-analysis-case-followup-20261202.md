@@ -75,3 +75,9 @@ tags: [eurica, hpge, calibration, ppac, dssd, invariant-mass, decay-correlation,
 - 可直接执行的后续验收是用相同事件集比较门变化前后，并保留未通过、双解与无解计数。在有独立参考层、留出 run 或不同时间暴露窗口时，再量化迁移误差。
 
 公开实测波形的后续检验见课程笔记《李智焕实验课液闪脉冲甄别复算与栅极电离室对照》。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-joint-tail-20261208|李智焕 HPGe 课例的孤峰控制与弱峰联合剖面]]
+- [[li-zhihuan-close-peaks-20261207|李智焕 HPGe 近邻峰的线形、产额与单侧上限]]
+- [[li-zhihuan-gain-alignment-20261206|李智焕 HPGe 课例的留出峰、增益漂移与合谱]]

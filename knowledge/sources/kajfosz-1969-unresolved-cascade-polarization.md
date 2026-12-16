@@ -18,6 +18,14 @@ raw_sha256: "873082294c9d2e13f60fe18e31e76566ff9a0d1045b048a194887dbc94fa4ce8"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1007/BF01691812"
+journal: "Czechoslovak Journal of Physics"
+volume: "19"
+pages: "477--481"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "kajfosz_1969_angular-correlation-linear"
 ---
 
 # Angular correlation and linear polarization measurements on unresolved gamma-ray cascades

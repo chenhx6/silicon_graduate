@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Triaxial wobbling motion, tilted precession and nuclear chiral geometry"
-aliases: [triaxial-wobbling-tip-chirality, transverse-wobbling, tilted-precession, nuclear-chirality-geometry]
+aliases: ["triaxial-wobbling-tip-chirality", "transverse wobbling and tilted precession", "tilted-precession", "nuclear-chirality-geometry"]
 created: 2026-11-03
 updated: 2026-11-03
 status: ai-draft

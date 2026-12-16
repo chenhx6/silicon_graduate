@@ -82,3 +82,9 @@ ENSDF 文件采用经典的 80 列 ASCII 纯文本格式组织，每一行代表
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **A 为 192 的评价数据溯源**　¹⁹²Au 衰变的同一混合比在多个栏目重现，核对采用值时须追到原反应或衰变记录，按一个数据来源计。 [[baglin-2012-a192-nuclear-data-sheets|C. M. Baglin（2012）]]
+- **¹³³Cs 采用寿命的来源重合**　160.6 keV 态的评价半衰期已纳入早期快定时结果。与后续测量比较前，可沿评价脚注核对哪些实验已进入加权平均。 [[ensdf-cs133-adopted-2011-fast-timing-lineage|Yu. Khazov（2011）]]
+- **¹¹⁰Cd 高自旋支线的评价分歧**　¹¹⁰Cd 的重离子反应评价保留了 22⁺ 态的 1100 keV 分支，评注同时记录后续实验未在符合门中确认这条线。 [[nndc-2012-cd110-hi-xng|G. Gürdal（2012）]]

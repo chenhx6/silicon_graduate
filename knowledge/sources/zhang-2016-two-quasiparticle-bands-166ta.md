@@ -12,7 +12,7 @@ reading_depth: "read"
 title_original: "Investigation of the two-quasiparticle bands in the doubly-odd nucleus 166Ta using a particle-number conserving cranked shell model"
 year: 2016
 canonical_source: "https://doi.org/10.1007/s11433-016-0088-2"
-citation_key: ""
+citation_key: "zhang_2016_two-quasiparticle-bands"
 raw_file: "raw/papers/gpt/query/20261107-six-region-transfer/arxiv-1606-00573/source/166Ta.tex"
 raw_sha256: "81fb0e20b64b6bfb770636b0c9eef3ae6648103d5c2112d749bcac34f0b09e88"
 tags: ["theory-ingest", "rare-earth-region", "a160", "doubly-odd", "axial-symmetry-boundary"]

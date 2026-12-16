@@ -15,7 +15,7 @@ year: 2022
 pages: 258–285
 doi: 10.3390/physics4010018
 canonical_source: https://doi.org/10.3390/physics4010018
-citation_key: ''
+citation_key: "otsuka_2022_emerging-concepts-shell"
 raw_file: raw/papers/gpt/query/20261108-foundations-otsuka-article/otsuka-2022-physics-emerging-concepts-publisher.pdf
 raw_sha256: 83ddfab8989cdb0a23be1d5ca3e9f689c7e8d728823d0b7c6a21c5aecd3ca0c7
 raw_storage_status: fully-archived-local
@@ -29,6 +29,10 @@ volume: 4
 reprint_file: raw/books/The Nuclear Shell Model 70 Years after Its Advent Achievements and Prospects_Gargano, Gregorio, Lenzi.pdf
 reprint_sha256: 1b2418417419c343d2a35684a7d3dc7136ad0bc340d609eecbd028830b55eec1
 reprint_isbn: 978-3-0365-9505-4
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Otsuka2022综述：从固定单粒子势到占据反馈

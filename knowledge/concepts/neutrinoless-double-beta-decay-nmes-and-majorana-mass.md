@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "无中微子双贝塔衰变（0νββ）核矩阵元（NME）、有效马约拉纳中微子质量与gA淬灭动力学"
-aliases: [无中微子双贝塔衰变, 0nu-beta-beta, 核矩阵元, NME, 马约拉纳质量, gA淬灭, 闭合近似, 76Ge, 136Xe, 倒序质量谱]
+aliases: ["无中微子双贝塔衰变", "0nu-beta-beta", "核矩阵元", "NME", "马约拉纳质量", "无中微子双贝塔衰变中的gA淬灭", "闭合近似", "76Ge", "136Xe", "倒序质量谱"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -131,3 +131,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py dbd --iso 136Xe --t12 2.3e26
 - [[quasiparticle-random-phase-approximation-qrpa-dynamics]]：pnQRPA 中的粒子-粒子相互作用参数 $g_{pp}$ 灵敏度正是此处双贝塔衰变矩阵元计算的核心微观内核；
 - [[gamow-teller-resonance-ikeda-sum-rule-and-ga-quenching]]：Ikeda 求和定则与电荷交换反应对 $g_A$ 介质淬灭的测定，直接决定了此处 $g_A^4$ 寿命标度的理论上限；
 - [[beta-decay-phase-space-log-ft-and-cvc-unitarity]]：单 $\beta$ 衰变相空间积分在此处推广为双轻子相空间因子 $G_{0\nu}$。
+
+## 相关研究与核验线索
+
+- **形变与配对涨落对矩阵元的影响**　生成坐标计算可先比较母子核四极形变分布的重叠，再加入粒子数涨落坐标，检验配对关联如何改变无中微子双贝塔衰变的核矩阵元。 [[doctoral-r1-g35-rodriguez-2010-prl-0nubb-edf|Tomás R. Rodríguez（2010）]]、[[doctoral-r1-g35-vaquero-2013-prl-shape-pairing-0nubb|Nuria López Vaquero（2013）]]

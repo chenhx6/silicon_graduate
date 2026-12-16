@@ -33,6 +33,10 @@ models: [chiral-effective-field-theory, no-core-shell-model, valence-space-imsrg
 observables: [gamow-teller-strength, beta-decay-half-life]
 methods: [ab-initio-chiral-currents, two-body-weak-currents]
 tags: [A130, beta-decay, gamow-teller, quenching, two-body-currents, ab-initio, 100sn]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Gysbers 等 2019：从头算多体关联与弱两体流

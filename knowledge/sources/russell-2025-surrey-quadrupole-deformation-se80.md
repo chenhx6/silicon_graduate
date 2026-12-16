@@ -17,6 +17,13 @@ raw_sha256: "8fbc08d5ca643c18e2809e7e78b2a8b1b59ef509b3015f265788ee4556c0ab07"
 raw_storage_status: archived-local
 archive_required: true
 tags: [80se, coulomb-excitation, mixing-ratio, thesis]
+authors: ["Reuben Russell"]
+school: "University of Surrey"
+doi: "10.15126/thesis.901556"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "清单所列学位论文 PDF 首页面及 Surrey 大学书目记录。"
 ---
 
 # Russell 2025 学位论文中的 ⁸⁰Se 独立库仑激发

@@ -109,3 +109,7 @@ Liu *et al.* show that signature-inversion systematics and spin assignments are 
 Tables I–II 以等旋称分支的同自旋能量平滑性作重指认。固定 ¹²⁸La I₀=5 时，¹²⁶La、¹³⁰La 分别从 4→7、6→9；¹²⁸Cs 依 Cs 锚点有 8、10、12 三支。Fig. 15 图轴按 [E(I)−E(I−1)]/(2I)，§VI.A 的文字印作反号。
 
 重指认依赖既有谱学和自旋锚点。Tajima 模型曾用 ¹²⁴Cs I₀=7 谱拟合，不能为该锚点提供独立支持。
+
+## 后续研究笔记（暂定推理）
+
+- [[triaxial-octupole-signature-inversion-coriolis-boundary|三轴八极势能面上的转动对齐与高自旋旋称反转：微观 Coriolis 竞争机制]]

@@ -18,7 +18,7 @@ doi: 10.1016/j.nuclphysa.2010.11.003
 arxiv: 1006.3694v1
 language: en
 canonical_source: https://doi.org/10.1016/j.nuclphysa.2010.11.003
-citation_key: ""
+citation_key: "sato_2011_shape-mixing-dynamics"
 raw_file: raw/papers/gpt/query/20261108-r2-g38-lqrpa-light/sato-2011-npa849-53.pdf
 raw_sha256: e6ee1f1c96e44b63588c863627bf81f7657ea5984942947ac07edeab802aed41
 raw_storage_status: archived-local

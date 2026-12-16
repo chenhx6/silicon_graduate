@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "wang_2021_exciting-isomeric-state"
 ---
 
 # Exciting the Isomeric 229Th Nuclear State via Laser-Driven Electron Recollision

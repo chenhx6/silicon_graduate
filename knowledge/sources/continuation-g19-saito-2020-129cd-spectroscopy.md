@@ -17,7 +17,7 @@ pages: "024337"
 doi: "10.1103/PhysRevC.102.024337"
 language: en
 canonical_source: "doi:10.1103/PhysRevC.102.024337"
-citation_key:
+citation_key: "saito_2020_decay"
 raw_file: "raw/papers/gpt/query/20261107-continuation-G19/Saito_2020_PRC_102_024337_129Cd_decay.pdf"
 raw_sha256: 817dd7ed60e57341c46697887a37481564c3887b104b7cc9cec9427e1e004399
 archive_required: true

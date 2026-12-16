@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1209/0295-5075/ada854"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1209_0295-5075_ada854.pdf"
 raw_sha256: "10d0e5a31936dc13749600a3a8e7ea5a41e27b21e72550d1b640d0010e595991"
 archive_required: true
+authors: ["A. K. Gupta", "H. P. Sharma", "A. K. Rana", "M. Anser", "Ishika Sharma", "S. S. Tiwary", "S. Chakraborty", "C. Majumder", "Anupriya Sharma", "Anand Pandey", "Anuj", "S. K. Chamoli", "S. Kumar", "Kaushik Katre", "S. Muralithar", "R. P. Singh", "Yashraj", "Indu Bala", "Arunita Mukherjee", "Sutanu Bhattacharya", "T. Trivedi", "Nikhil Mozumdar", "P. Banerjee", "Subodh", "A. Kumar"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "gupta_2025_collective-non"
 ---
 
 # Collective and non-collective states in 136Ce

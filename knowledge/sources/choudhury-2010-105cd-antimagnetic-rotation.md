@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1103/PhysRevC.82.061308"
 raw_file: "raw/papers/PhysRevC.82.061308.pdf"
 raw_sha256: 9a8e4a6b07af381efcd7478ca0a0fcdfad09d13c31b8cd279742407e62e20d80
 archive_required: true
+volume: "82"
+pages: "061308"
+authors: ["Deepika Choudhury", "A. K. Jain", "M. Patial", "N. Gupta", "P. Arumugam", "A. Dhal", "R. K. Sinha", "L. Chaturvedi", "P. K. Joshi", "T. Trivedi", "R. Palit", "S. Kumar", "R. Garg", "S. Mandal", "D. Negi", "G. Mohanto", "S. Muralithar", "R. P. Singh", "N. Madhavan", "R. K. Bhowmik", "S. C. Pancholi"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "choudhury_2010_antimagnetic-rotation-odd"
 ---
 
 # Evidence of antimagnetic rotation in odd-A 105Cd

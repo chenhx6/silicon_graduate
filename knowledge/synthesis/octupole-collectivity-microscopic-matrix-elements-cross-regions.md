@@ -104,3 +104,8 @@ P0: none identified in the registered originals。P1：轨道矩阵元与多体�
 ## Sources
 
 来源与locator已逐行给出；研究队列见[[isomer-six-region-transfer-research]]。
+
+## 相关研究与核验线索
+
+- **¹⁰⁰Ru 交替宇称带的文献来源**　这份早期题录和摘要与后补的交替宇称带全文对应同一篇论文。核查绝对 E1 强度还需另查寿命研究。 [[karmakar-2024-100ru-octupole-access-record|Ayon Jyoti Karmakar（2024）]]
+- **⁹⁸Mo 负宇称带的寿命缺口**　评价表给出首个 3⁻ 态的半衰期。对较高的 5⁻ 和候选 7⁻ 态，原实验列出了分支和混合比，但缺少绝对寿命，因而只能约束相对跃迁强度。 [[continuation-g17-chen-singh-2020-nds-98mo|Jun Chen（2020）]]、[[continuation-g17-thomas-2016-96-98mo-coexistence|T. Thomas（2016）]]

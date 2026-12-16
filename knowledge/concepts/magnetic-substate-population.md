@@ -83,3 +83,7 @@ Diamond 1966 provides an early heavy-ion example: entrance-channel orbital angul
 - [[zobel-1983-energy-projectile-alignment]]
 - [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]
 - [[diamond-1966-nuclear-alignment-heavy-ion-reactions]]
+
+## 相关研究与核验线索
+
+- **初始极化与自旋排列的分离**　β 能级混合共振利用正反磁场下的不对称度，在给定张量约定下分别提取极化和排列贡献。 [[coulier-2001-beta-level-mixing-resonance|N. Coulier（2001）]]

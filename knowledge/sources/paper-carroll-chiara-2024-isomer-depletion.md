@@ -12,7 +12,7 @@ title_original: "Isomer depletion"
 authors: [J. J. Carroll, C. J. Chiara]
 journal: "The European Physical Journal Special Topics"
 year: 2024
-citation_key:
+citation_key: "carroll_2024_isomer-depletion"
 volume: 233
 pages: "1151-1160"
 doi: "10.1140/epjs/s11734-024-01149-8"
@@ -65,7 +65,7 @@ tags: [review, nuclear-isomers, isomer-depletion, neec, neet, photon-induced, en
 
 | ID | 陈述与物理内容 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
-| CC24-1 | 异能态受激耗尽的三能级拓扑与共振强度判据：受激耗尽通过外场跃迁将长寿命异能态 $\vert m \rangle$ 泵浦到邻近的中间共振态（即门道态 $\vert d \rangle$），再经高分支比电磁级联自发退激至基态 $\vert 0 \rangle$；共振积分吸收截面满足 $I_\sigma = \int \sigma(E)dE = \frac{(\pi \lambdabar)^2}{2} g \frac{\Gamma_m \Gamma_0}{\Gamma_{\text{tot}}}$，要求门道态同时具备可观的向上吸收几率（$\Gamma_m$）和向下释放几率（$\Gamma_0$）。 | model-result | direct | pp. 1151–1152, Fig. 1 | false |
+| CC24-1 | 异能态受激耗尽的三能级拓扑与共振强度判据：受激耗尽通过外场跃迁将长寿命异能态 $\vert m \rangle$ 泵浦到邻近的中间共振态（即门道态 $\vert d \rangle$），再经高分支比电磁级联自发退激至基态 $\vert 0 \rangle$；共振积分吸收截面满足 $I_\sigma = \int \sigma(E)dE = \frac{(\pi \bar{\lambda})^2}{2} g \frac{\Gamma_m \Gamma_0}{\Gamma_{\text{tot}}}$，要求门道态同时具备可观的向上吸收几率（$\Gamma_m$）和向下释放几率（$\Gamma_0$）。 | model-result | direct | pp. 1151–1152, Fig. 1 | false |
 | CC24-2 | 光致耗尽的实验证实与 $^{180\text{m}}\text{Ta}$ 标杆：利用轫致辐射光子束，$^{180\text{m}}\text{Ta}$（$9^-, 75\text{ keV}$）成为首个在实验室无可争议证实受激耗尽的核素；实验确定其第一去激发门道态位于约 1.0 MeV，在 2.8 MeV 附近存在主共振峰；$^{108\text{m}}\text{Ag}$（$6^+, 109\text{ keV}, 438\text{ yr}$）通过 1.28 MeV 门道态同样观测到明确的光致耗尽。 | experimental-criterion | direct | pp. 1152–1154, Fig. 2–4 | false |
 | CC24-3 | $^{178\text{m2}}\text{Hf}$ 低能 X 射线耗尽争议的彻底清算：系统梳理了 1999 年 Collins et al. 宣称利用数十 keV 牙科 X 射线机诱发 $^{178\text{m2}}\text{Hf}$ 发生巨截面耗尽的历史；总结了全球多个国家实验室（包括 Argonne、LLNL、LANL、SPring-8）高精度复核的否定结果，确证早期所谓“加速衰变”源于探测器假符合与低底本底伪峰；在 100 keV 以下不存在可连接 16+ 异能态与低自旋基态带的混合门道态。 | experimental-criterion | direct | pp. 1154–1155 | false |
 | CC24-4 | 原子-核强耦合机制分类（NEEC 与 NEET）：利用原子电子云大有效尺寸强化外部核耦合；NEET 要求原子束缚态跃迁能与核能级差高度严格匹配；NEEC（核激发电子俘获）通过连续态自由电子或运动离子捕获靶电子，能量匹配条件可通过电子动能连续调节，因而在动力学上具备更广阔的相空间。 | author-interpretation | direct | pp. 1156–1158, Sec. 4 | false |

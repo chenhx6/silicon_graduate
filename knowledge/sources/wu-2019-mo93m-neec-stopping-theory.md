@@ -26,6 +26,7 @@ reactions: []
 observables: [neec-resonance-strength, partial-capture-probabilities, stopping-power, charge-state-distribution]
 methods: [multiconfigurational-dirac-fock, grasp92, casp-code, lorentz-profile-integration]
 tags: [mo93m, neec, theory-discrepancy, stopping-power, charge-state-evolution, isomer-depletion]
+citation_key: "wu_2019_mmo-isomer-depletion"
 ---
 
 # Wu et al. (2019): \(^{93\text{m}}\)Mo Isomer Depletion via Beam-Based Nuclear Excitation by Electron Capture

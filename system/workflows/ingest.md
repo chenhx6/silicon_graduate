@@ -2,12 +2,12 @@
 type: system-workflow
 graph-excluded: true
 operation: ingest
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # INGEST：来源摄入流程
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 原则：一次精确处理一个来源；原始文件只读；先建证据链，再做物理解读。
 
@@ -29,7 +29,7 @@ updated: 2026-11-05
 
 普通单篇摄入指：一篇目标文献、明确 PDF 路径、明确 BibTeX key、明确摄入策略、明确研究主题、明确 project 关系，且不要求跨文献综合、修改 workflow、解释摄入策略、detailed workflow recap 或 detailed strategy-policy audit。普通单篇摄入不默认读取 detail 教程，但这不表示降低 PDF 阅读深度。
 
-多篇摄入不自动等于复杂摄入。若用户一次给出多篇文献但要求逐篇摄入，Codex 应按“一篇一篇顺序摄入”执行；每篇都必须保持 source note、claim kind、locator、needs_review、project relation 和 Agent self-audit triage 标准，并有自己的 source-level / claim-level 核查重点。不得因为多篇文献在同一提示词中出现，就合并成粗略批处理。只有多篇之间需要跨文献比较、冲突证据判断、project/synthesis 大综合、策略选择不明确，或用户要求 detailed strategy-policy audit 时，才读取 detail 教程。多篇任务达到自然主题阶段时，按短版 strategy 的 `Thematic batch REFLECT` 触发和收尾，不默认等待整个批次结束。
+多篇摄入不自动等于复杂摄入。若用户一次给出多篇文献但要求逐篇摄入，Codex 应按“一篇一篇顺序摄入”执行；每篇都必须保持 source note、claim kind、locator、证据与限制、project relation 和 Agent self-audit triage 标准，并有自己的 source-level / claim-level 核查重点。不得因为多篇文献在同一提示词中出现，就合并成粗略批处理。只有多篇之间需要跨文献比较、冲突证据判断、project/synthesis 大综合、策略选择不明确，或用户要求 detailed strategy-policy audit 时，才读取 detail 教程。多篇任务达到自然主题阶段时，按短版 strategy 的 `Thematic batch REFLECT` 触发和收尾，不默认等待整个批次结束。
 
 开始新文献前检查 HEAD commit message，并在任务涉及未完成 WIP、review continuation 或非串行工作时读取 `system/wip-queue.md`。若 HEAD 是 active `WIP ingest:` 或 `WIP suspend:`，不得在同一分支直接开始下一篇摄入；先按 handoff/queue finalize/amend 当前 WIP，或等待用户明确要求另开分支、分离 pending WIP、放弃 WIP。
 
@@ -41,7 +41,7 @@ updated: 2026-11-05
 - **标准深入阅读模式**：默认模式。重建论文问题、科学动机、方法与设计逻辑、关键证据链、假设、限制及与现有 Wiki 的必要联系，并评估迁移、竞争解释、反向检验、研究问题和认识修正的可能性。
 - **严格全证据核查模式**：用于论文级关键主张、争议裁决或用户明确要求的高强度核查；扩大到完整证据链、关键补充材料、公式/图表/数值与竞争来源的系统复核，但仍受任务范围约束。
 
-用户未指定时采用标准深入阅读模式。摄入请求同时授权与该来源直接相关的 L2：知识固化、关联、质疑、低成本验证和高价值问题记录。若问题需要系统背景、多个竞争解释或可能形成课题，可按 `autonomous-research.md` 自然进入 L3；L4 仍须 safe suspend 后由用户手动启动。三种模式不得与 `metadata-only`、`skimmed`、`read`、`deep-read` 建立一一对应关系。
+用户未指定时采用标准深入阅读模式。摄入请求同时授权与该来源直接相关的 L2：知识固化、关联、质疑、低成本验证和高价值问题记录。若问题需要系统背景、多个竞争解释或可能形成课题，可按 `autonomous-research.md` 自然进入 L3；L4 的启动条件与数据权限按该流程的现行授权执行。三种模式不得与 `metadata-only`、`skimmed`、`read`、`deep-read` 建立一一对应关系。
 
 活跃 L3 中的多来源摄入归入同一 project-level WIP 或通过发布门的 final commit；仍需逐来源建立 source、locator、claim kind 和 triage，但不执行逐篇等待人工审核的阻塞节奏。P0/P1 是内部优先级，不要求用户逐项处理；每个重要问题必须有状态、依据和后续路线。
 
@@ -83,7 +83,7 @@ Staged evidence reading 只是阅读顺序优化，不是降低摄入标准，�
 1. 先读取 title、abstract、introduction、conclusion/summary，建立论文主线。
 2. 再识别 sections、experiment/theory/method/results/discussion 边界，以及 figures、tables、equations、appendix 和 supplemental references。
 3. 对 key claims 相关的 method/results/discussion、figures/tables/equations/captions 深入读取，重点核查 transition、spin/parity、multipolarity、mixing ratio、ADO/DCO、polarization、lifetime、B(E2)/B(M1)、wobbling energy、model parameters、PES、calculated spectra 等高风险内容。
-4. 每条 key claim 回查 locator；locator 不确定且影响核心判断时保留 `needs_review: true`。
+4. Codex 逐条回查关键主张的 locator。定位不明时记录已查范围、对结论的影响和补查路径，隔离无法追溯的关键数值。
 5. token 或执行余量不足时进入 safe suspend，写明已完成读取阶段、未完成 section/figure/table/claim locator 和下一轮继续提示词，不得省略核心读取或把未完成读取伪装成完成。
 
 ## 2.2 标准深入阅读的持续学习闭环
@@ -100,7 +100,7 @@ Staged evidence reading 只是阅读顺序优化，不是降低摄入标准，�
 8. Reverse test 或 falsification route；
 9. 可检验 research-question potential；
 10. 新证据是否要求修正现有认识；
-11. 该内容应留在当次输出、进入受控暂定推理层，还是经审核后晋升到正式知识；
+11. 按证据支持程度选择当次输出、暂定研究推理或正式知识；
 12. Codex self-audit 与后续 promotion decision；人工审核仅在真实发生时记录，不触发任何使用或发布门槛。
 
 ### 2.2.1 伴随观测与反证审计（高风险谱学 claim）
@@ -111,7 +111,7 @@ Staged evidence reading 只是阅读顺序优化，不是降低摄入标准，�
 
 不得为满足模板制造固定数量的迁移案例、反向检验、竞争解释或研究问题。没有可靠依据时，应简要说明为何不生成或不持久化。标准模式不要求穷尽所有关联、全文逐句注释、自动读取全部 supplementary、每篇都更新 project/synthesis/overview、每篇都创建暂定推理页，或自动生成 manuscript-grade 段落；这些高成本动作只在严格模式、用户明确要求或真实证据变化需要时执行。
 
-标准深入阅读还应在 source 页留下简短的 `Knowledge Impact and Learning Decision`：明确既有 Wiki 认识、来源影响（supports / limits / revises / conflicts / no material change）、理由、持久化决定与 review state。该决策必须检查但不要求长篇填写；`no material change` 和 `source-only` 是合法结果。
+标准深入阅读还应在 source 页留下简短的 `Knowledge Impact and Learning Decision`：明确既有 Wiki 认识、来源影响（supports / limits / revises / conflicts / no material change）、理由、持久化决定与尚存的证据缺口。该决策必须检查但不要求长篇填写；`no material change` 和 `source-only` 是合法结果。
 
 ## 3. 核结构信息抽取
 
@@ -153,7 +153,7 @@ A source outside the current main research anchor may still justify lightweight 
 - 模型结果；
 - 我们的推断或综合判断。
 
-无法核实的内容保留 `needs_review: true` 或相应 evidence boundary；由 Codex self-audit 记录核验范围和下一路线，不自动要求用户审核。
+无法核实的内容要写明证据缺口、当前可支持的措辞和下一步。Codex 按直接证据、来源独立性、统计与系统误差、适用条件和竞争解释评定置信度。
 
 来源页中的 scientific motivation、method/design logic、reasoning chain 和 limitations，若为作者明确陈述，应给出 locator 并标为作者内容。若由 Agent 根据原文分析性重建，必须单列为 `Analytical reconstruction` 或 `provisional interpretation`，列出证据、locator、关键推断步骤与不确定性，不得写成 source-grounded fact。重要或存在歧义的分析性重建进入 P0/P1；低复用内容留在当次输出，高复用且值得长期保留的内容按受控暂定研究推理流程处理，先由 Codex self-audit 并明确证据边界。
 
@@ -161,11 +161,11 @@ A source outside the current main research anchor may still justify lightweight 
 
 重要的 Related Knowledge / Project Relation 可使用轻量关系类型：`supports`、`limits`、`conflicts`、`foundational-background`、`methodological-bridge`、`competing-interpretation`、`retrospective-connection`、`not-direct-evidence`。只标注有助于知识判断的主要关系，并附简短具体说明；普通链接无需全部类型化。`retrospective-connection` 不得把后来术语倒灌为早期作者表述，`not-direct-evidence` 明确理论、方法或历史背景不能直接支持具体实验结论。
 
-新建页面默认 `review_status: unreviewed`。页面级用户审核记录与 claim-level `needs_review` 分开维护；Codex self-audit 可以更新 claim evidence 状态，但不得把该动作写成 `human-reviewed`。
+新页面与主张表默认省略[可选历史信息](../schema.md#可选历史信息)。保留旧记录，Codex 自审只更新证据、科学判断和修正记录。
 
 ## 5. 更新领域页面
 
-重用旧 source、nucleus、band、concept、method、project 或 synthesis 页面时，只按本轮实际需要做最小 on-touch migration；不得因为旧格式本身扩大任务范围、批量补历史 ingest mode、创建 research-note、转换 Personal Notes 或统一补 frontmatter。若修改科学 claim、interpretation、review/reasoning state 或知识关系，必须进入 Agent self-audit triage；后续问答或论文写作需要用户裁决时，再进入针对具体 claim 的 Human review；未触及的历史页面保持不变。
+重用旧 source、nucleus、band、concept、method、project 或 synthesis 页面时，只按本轮实际需要做最小 on-touch migration；不得因为旧格式本身扩大任务范围、批量补历史 ingest mode、创建 research-note、转换 Personal Notes 或统一补 frontmatter。修改科学主张、解释、推理状态或知识关系时，按实际风险进入 Agent self-audit triage。后续问答与写作由 Codex 针对具体主张回查证据。
 
 1. 核素信息更新到 `knowledge/nuclei/`。
 2. 具体能带或双重带更新到 `knowledge/bands/`。
@@ -174,7 +174,7 @@ A source outside the current main research anchor may still justify lightweight 
 5. 理论框架更新到 `knowledge/models/`。
 6. 诊断观测量更新到 `knowledge/observables/`。
 7. 实验分析、数据处理或计算方法更新到 `knowledge/methods/`。
-8. 新来源与旧来源发生冲突时，并列写入，不静默覆盖。
+8. 主动查找反证。新旧来源冲突时并列原始证据，核对版本、数据谱系、误差和适用范围，必要时复算。
 9. 只有长期可复用的内容才进入综合页。
 
 ## 6. Codex self-audit gate
@@ -188,7 +188,7 @@ Codex 在 source ingest、L3/L4 和批次综合中自行核对以下内容：
 - `confidence` 是否由证据而非引用数量决定；
 - source lineage、反证、适用条件和失败条件是否完整。
 
-完成上述 self-audit 后，Codex 可以更新对应 claim 的 evidence 状态或 `needs_review`，但不得设置 `human-reviewed` 或写成用户确认。后续问答和论文写作由 Agent 对具体 claim 自主核验，不因审核标注触发用户确认。
+自审发现矛盾时，Codex 主动纠错并同步受影响的主张、置信度和措辞，记录原判断、触发证据与 locator、修正理由、新判断及未决分歧。若现有证据无法区分竞争解释，注明可区分它们的检验。
 
 ## 7. 收尾与 WIP lifecycle
 
@@ -203,7 +203,7 @@ Codex 在 source ingest、L3/L4 和批次综合中自行核对以下内容：
 - 向 `system/log.md` 追加简短 ingest 记录，更新 `system/handoff.md` 的 Active handoff；用户不需要每次手动要求 handoff/log 收尾。
 - 普通摄入结束后由 Agent 完成全文、locator、claim kind、证据层、竞争解释和 P0/P1 self-audit；不存在来源身份、raw/哈希、权限、凭据、危险重叠或 Git 安全 hard P0 且检查通过时，可把 rolling WIP amend 为 final，并按用户已建立的持续 commit/push 授权进入 H3 与非 force push。Agent self-audit 不改变页面级 `human-reviewed` 事件含义，也不写入 Human Review Record/history。
 - 摄入尚未完成、存在技术 hard P0、检查失败或远端异常时，创建/保留本地 WIP ingest commit、不 push，并在 `system/wip-queue.md` 写入或更新 pending entry；科学 partial/stopped 状态在边界清楚时不单独阻止 final/push，overview/QMD 可按规则 deferred。
-- handoff/log 不保存长复盘；Active handoff 记录任务状态、commit/push 状态、未完成事项、P0/P1 审核重点、风险和下一步。
+- handoff/log 不保存长复盘；Active handoff 记录任务状态、commit/push 状态、未完成事项、P0/P1 核验重点、风险和下一步。
 - 执行 `check.md` 中与本次摄入相关的项目。
 - 最终复盘采用 compact final recap：Result status、commit/push、关键文件、Agent self-audit triage、checks、next action。
 - 最终复盘必须按 `system/workflows/ingest-strategies.md` 输出 Agent self-audit triage。所有 P0 都必须逐项可读、可追溯，可分批展示但不得聚合隐藏、降级或遗漏；P1 可分组展示但仍须呈现实际判断、证据、Agent inference 和后续问答/写作核验目的。多篇摄入必须按每篇分别列 P0/P1。
@@ -216,37 +216,19 @@ Codex 在 source ingest、L3/L4 和批次综合中自行核对以下内容：
 2. 运行 `python system/scripts/wiki_lint.py --fail-on error`；
 3. 回查每篇全文与 source-specific triage，确认核心 claim 有可用 locator、事实/作者解释/模型/Agent synthesis 分层明确、竞争解释与反证未被抹平；P0 必须逐项处置，P1 保留为未来证据采用时的复核优先级；
 4. Agent self-audit 通过且不存在技术 hard P0 时，显式暂存本轮摄入相关文件，不使用 `git add .`；若 HEAD 是本任务 rolling WIP，则 amend 为与实际范围相符的 final commit，否则直接创建 final commit；
-5. 不把 Agent self-audit 记为 Human review，不写 `system/review-history.md`，不将 `review_status` 升为 `human-reviewed`；可依据逐 claim 证据核查更新 `needs_review`，但必须在报告中说明依据和边界；
+5. 报告逐项核验依据、修正和限制。Codex 自审不得写入 Human Review Record 或 `system/review-history.md`。
 6. 用户的持续 commit/push 授权在普通 ingest 通过发布门后生效：完成 H3、fresh fetch、remote ancestry、精确 refspec dry-run，再以同一 refspec 非 force push；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布，认证、远端漂移或检查失败立即 safe suspend；
 7. 尚未完成、存在技术 hard P0、检查失败或远端异常时，创建/保留 `WIP ingest: <paper short name> for self-audit`，更新 pending queue，不 push；科学 partial/stopped 状态若已隔离且检查通过，不单独触发 WIP；
-8. 最终复盘列出 final/WIP hash、message、push 状态、关键文件、Agent self-audit 结果、后续用户核验入口与未来 claim 复核重点。
+8. 最终复盘列出 final/WIP hash、message、push 状态、关键文件、Agent self-audit 结果、剩余证据缺口与后续核验路径。
 
 WIP ingest 是长任务、中断、技术 hard P0 或安全暂停下的本地检查点，不表示科学内容已由用户审核。普通 ingest 的 final/push 表示 Agent 已完成摄入 self-audit 和工程检查；页面是否 `human-reviewed`、具体 claim 是否适合论文，分别由真实用户事件和 paper evidence gate 决定。若用户明确禁止本地 WIP，保留工作树 diff，并在 diff 较大时提示可能产生 Codex、Git 或文件监听的持续 CPU 负担。
 
-### 7.2 Review finalization
+### 7.2 用户反馈与历史记录
 
-后续问答或论文写作中的用户审核完成后，若上一轮处于 `WIP ingest:` / source review / `WIP review:` 状态，且用户给出实质性审核意见，并明确表示或根据当前消息与上下文可以无歧义地判断本轮审核已经结束，应识别为 human-review completion event，并在适用时进入 `review-finalization request`。
+用户提出异议或补充依据时，Codex 在授权范围内回查对应原件，核对原文、数值、误差、适用条件和反证。按证据决定修正或保留，并说明理由。无法唯一定位的批注按原意保留，先完成可核实的部分。
 
-不要求固定触发短语；若存在歧义，不得自动写入 `system/review-history.md`。用户明确要求“只修改不 finalization”“只修改，不提交”或“只 commit，不进行其它收尾”时，不进入本地 finalization；“不要更新 overview”或“不要刷新 QMD”只覆盖对应步骤。“不要 push”只表示继续不 push，不取消 review-finalization 或本地 commit。没有这些覆盖要求时，默认进入适用的 finalization，并在发布门通过后自动 push。
+只有真实批注才可加入 Human Review Notes 或 Human Review Record，保留用户的原意、范围和判断强度。用户实质性审核明确结束时，可按轮次追加 `system/review-history.md`，无需固定短语。存在歧义时不推断审核已完成。记录审核范围、用户判断、要求修改、遗留问题、下一步与相关页面。若实际创建或 amend 了相关提交，可附 `review commit message`。保留既有记录，禁止批量回填或清除。
 
-Finalization 包括：
+审核历史、WIP 恢复和发布各有依据。反馈带来的实际修改按第 7 节评估 overview、QMD、Git 检查、Wiki lint 和交接，按 7.1 完成自审与发布。记录审核事件本身不触发刷新、提交或推送。按实际未完成工作判断是否保留 queue，允许与历史记录并存。用户指定提交 message 时原样使用，否则按实际修改拟定并报告。
 
-在执行下列步骤时，将用户实际批注按原意整理进适用 source 的 Human Review Notes，并为本轮真实发生的审核事件追加简短 Human Review Record；不得为未发生的审核预建记录。
-
-1. 只根据审核报告修改明确提到的 source、claim、project 或 `review_status`；
-2. 不自动清除审核报告未提到的 `needs_review`；
-3. 处理用户明确确认范围内的 `needs_review` 状态；
-4. 若仍有 unresolved P0、未核查 locator gaps、审核意见未落实，或 source 仍存在高风险不确定内容，不得强行 finalization，应 safe suspend 或报告阻塞；
-5. 若审核意见已落实且无 unresolved P0，重新评估本 workflow 的 overview 触发条件；只有新证据改变综合判断、关键知识关系或 project/synthesis 证据结构，用户明确要求，或本轮明确判定为必要同步时才更新 `knowledge/overview.md`，否则记录 `overview update deferred` 及理由；
-6. 执行 QMD refresh（`qmd.cmd update`、`qmd.cmd embed -c nuclear-knowledge`、`qmd.cmd status`）；
-7. 重新运行 Git 检查和 Wiki lint；
-8. 重新输出 Human review triage，列明已处理项目、仍保留的 P0/P1 和 paper evidence gate 影响；
-9. 确认 HEAD 是对应的 WIP ingest commit 后，使用 `git commit --amend` 把 WIP 转换为 review/final commit，不新建额外 review commit；
-10. 用户指定本轮提交 message 时原样使用；未指定时由 Codex 根据实际摄入与审核修改推荐直接相关的 message，并在最终报告中说明；
-11. 完成本地 review/final commit 后，在 H3、fresh fetch、remote ancestry 和精确 refspec dry-run 通过时自动 push，并报告 commit hash、检查结果和远端状态；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布；
-12. 为本轮明确结束的人工审核追加 `system/review-history.md` 条目；记录审核范围、用户判断、要求修改、遗留问题、下一步、相关页面，以及 `review commit message`（若本轮实际创建或 amend 了 review commit）；
-13. 在同一个 finalization 流程中刷新 `system/handoff.md` Active handoff，并独立判断 `system/wip-queue.md` 对应 entry 是继续保留、更新还是清除；不得使用简单的 queue-to-history 自动迁移模型；
-14. 向 `system/log.md` 追加短记录；
-15. 最终复盘报告 overview、QMD、commit、push、handoff、queue、review history 和 log 状态。
-
-如果 HEAD 不是对应 WIP，或无法确认 WIP 归属，停止并询问用户，不得擅自 amend。若用户明确“不要更新 overview”“不要刷新 QMD”“不要 push”或“只修改不 finalization”，Review history 仍可记录本轮已明确结束的人工审核，但 queue 是否保留必须独立判断。若 push 状态无法确认，应 safe suspend，并在 handoff/queue 中写明 `push status: uncertain`。Finalization 使用 amend，避免 WIP commit 累积，也避免在 push 后再额外创建 queue/status 修正 commit。
+仅对归属明确的本任务本地 rolling WIP 使用 amend。归属不明、关键证据不可追溯且未隔离、技术 hard P0 或推送状态不明时保留现场，按 `check.md` 处理，必要时 safe suspend。推送状态不明在 handoff/queue 标为 `push status: uncertain`。遵循用户对修改、overview、QMD、本地提交和 push 的明确限制。

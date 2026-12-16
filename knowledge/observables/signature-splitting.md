@@ -60,3 +60,7 @@ tags: [signature, odd-a, triaxiality]
 - 2026-07-01：建立三轴性与 wobbling 判别边界。
 - 2026-07-01：加入原文 S(I) 定义及“非轴性 + 低-j mixing”的多机制约束。
 - 2026-07-02：加入 1983 review 的 signature 历史背景，并明确二手证据边界。
+
+## 相关研究与核验线索
+
+- **奇质量核的旋称劈裂**　对 K = 1/2 带，可用两支旋称序列的能量交错提取退耦参数，再检查邻带的科里奥利混合。若只看见一支序列，参数的大小和符号可能难以确定。 [[coriolis-decoupling-parameter-khalf-and-stephens-simon-bands|科里奥利解耦参数a、K=1/2转动带旋称劈裂与Stephens-Simon退耦带动力学]]、[[decoupling-parameter|解耦参数（a）]]、[[odd-a-coriolis-band-mixing-and-signature-splitting|Odd-A deformed Coriolis band mixing, signature splitting and decoupling parameter]]

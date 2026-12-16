@@ -179,3 +179,7 @@ P0: none identified.
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 | --- | --- | --- | --- | --- | --- |
 | GU20-D21-1 | Guo 2020 在 $^{131}\text{Ba}$ 中建立的 D3–D6 正宇称四带流形具有密集的相互连接跃迁，但其实验测定仅限于能级与相对分支比，**绝对能级寿命 $\tau$ 完全缺失**；在同一自旋下四带能量分散度高达 $359 - 428\text{ keV}$（约为 $^{135}\text{Nd}$ 手征近简并间距的 8 倍），且 D4 与 D5 在 $I=27/2\hbar$ 处发生明显的能序交叉，无法唯一划分为两对双带。将该流形解释为“赝自旋—手征四重带”高度依赖 RAT-PRM 组态投影，未排除准粒子对齐交叉与 Coriolis 混合；试探性引入的 $\beta_3=0.05$ 亦非测得的八极形变量。 | claim-boundary-audit | direct-and-derived | PLB 807, 135572 pp.1-5, Figs.1,4; pseudospin-chiral-131ba-audit-007.json | true |
+
+## 后续研究笔记（暂定推理）
+
+- [[chiral-octupole-quadruplet-discrete-symmetries-and-selection-rules|手征—八极四重态的 D2/单纯形离散对称与电磁跃迁选择定则]]

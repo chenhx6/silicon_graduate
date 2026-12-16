@@ -123,3 +123,7 @@ E2份额由相应`w2/(w1+w2)`得到。95%左右的L/M份额只限此旧输入/�
 ## Reproducibility
 
 [fixed-column/flags脚本](../../system/scripts/day16_ra223_reference_audit.py)实际exit0；[合同](../../outputs/learning-daily/20261018-DAY16-dco-rdco-mixing-ratio-convention-run-01/ra223-official-analysis-contract.json)与[结果](../../outputs/learning-daily/20261018-DAY16-dco-rdco-mixing-ratio-convention-run-01/ra223-official-audit-result.json)固定三文件hash。v1结果/源码snapshot保留，v2仅补能量identity guard；不改物理数据或review状态。执行输出不替本页原子claim/原文locator。
+
+## 后续研究笔记（暂定推理）
+
+- [[odd-a-actinide-parity-doublet-direct-e3-transitions-angular-coupling|奇 A 锕系宇称双重态直接 E3 跃迁的微观角动量耦合]]

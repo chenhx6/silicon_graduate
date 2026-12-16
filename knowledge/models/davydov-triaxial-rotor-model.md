@@ -58,3 +58,6 @@ tags: [gamma-rigidity, triaxiality]
 
 - 2026-07-01：由 1991 判据论文建立。
 
+## 相关研究与核验线索
+
+- **刚性三轴转子与 β 振动**　以固定形变的转子为基准，可用 ¹³⁰Ba 的两个低位 2⁺ 态能量拟合模型，再检验 3⁺ 候选态和首个 4⁺ 态。Davydov–Chaban 模型还允许转动耦合 β 振动，可用于考察离心伸长。 [[triaxial-rigid-rotor-davydov-filipov-model|三轴刚性转子 Davydov-Filipov 模型解析解与跃迁比率推导]]、[[davydov-chaban-non-adiabatic-triaxial-rotor-model|Davydov-Chaban non-adiabatic triaxial rotor model and dynamic beta-stretching]]

@@ -54,3 +54,7 @@ DDEP 的光子强度有实测输入，采用的 ICC 来自理论表与 ENSDF 混
 ## Competing Interpretations and Limitations
 
 会议论文表 1 与归一公式可回算 81 keV 的 K、L 项。M 项回算为 0.01070，表 2 却报 0.107(4)，留存原表冲突。表列 K、L 均低于本轮纯 M1 端点，单凭汇总数据无法把可能的响应、峰拟合、表格或物理模型问题分开。DDEP 说明的空穴近似写作 “frozen orbital (no hole)”，这两个模型名称在 BrIcc 查询中对应不同选项。可比较其数值，尚未取得评估当时的输入和响应记录。定量复算及移植步骤见 [[li-zhihuan-icc-branching-20261203]]。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-velocity-strength-20261204|李智焕课程迁移中的薄靶测速、厚靶线形与绝对强度协方差]]

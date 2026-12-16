@@ -2,7 +2,7 @@
 type: "source"
 title: "New low-lying positive-parity states in 91Ru: systematics of three-neutron-hole g9/2−3 excitations in N=47 even-odd isotones"
 title_original: "New low-lying positive-parity states in 91Ru: systematics of three-neutron-hole g9/2−3 excitations in N=47 even-odd isotones"
-authors: ["Yong Zheng et al."]
+authors: ["Yong Zheng", "Meng Wang", "Min-Liang Liu", "Kai-Long Wang"]
 aliases: ["zheng-2025-ru91-low-lying-positive-parity"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "14757e7be15f62eb67457328eb50a7d5ace34990ee037edc25d4ff6cc611db0f"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1007/s41365-025-01751-y"
+journal: "Nuclear Science and Techniques"
+volume: "36"
+pages: "198"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "zheng_2025_lying-positive-parity"
 ---
 
 # New low-lying positive-parity states in 91Ru: systematics of three-neutron-hole g9/2−3 excitations in N=47 even-odd isotones

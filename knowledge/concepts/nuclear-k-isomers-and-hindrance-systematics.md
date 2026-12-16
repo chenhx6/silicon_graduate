@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核K-同核异能态、每度禁戒约化阻碍度（f_nu）与三轴γ隧穿塌缩动力学"
-aliases: [K-异能态, K-isomer, 禁戒度, 约化阻碍度, f_nu, 阻碍因子, 自旋陷阱, Seniority异能态, 三轴gamma隧穿, Coriolis混合]
+aliases: ["K-异能态", "K-isomer", "禁戒度", "约化阻碍度", "K-isomer f_nu systematics", "阻碍因子", "自旋陷阱", "Seniority异能态", "三轴gamma隧穿", "Coriolis混合"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -120,3 +120,8 @@ $$F_W \sim f_\nu^\nu \implies f_\nu \equiv (F_W)^{1/\nu} = \left( \frac{T_{1/2}^
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **高 K 异能态的组态约束**　¹⁸⁰Re 的学位论文与期刊文共享主要采集。²⁵⁴No 的中间带磁矩约束该带组态，异能态本身仍有竞争解释。 [[el-masri-2004-180re-high-k-thesis|Hasna M. El-Masri（2004）]]、[[herzberg-2006-superheavy-isomers-stepping-stones|R.-D. Herzberg（2006）]]
+- **恒星环境中高低 K 态的热平衡**　¹⁷⁶Lu 的近简并态混合可改变高低 K 态间的联系。¹⁷⁶Lu 和 ¹⁸⁰Ta 的等离子体计算还显示，单条低能跃迁加快时，总体热平衡速率仍可能受另一支路限制。 [[doctoral-r1-g33-gintautas-2009-176lu-thermal-equilibration|V. Gintautas（2009）]]、[[doctoral-r1-g33-gosselin-2010-plasma-isomers-176lu-180ta|G. Gosselin（2010）]]

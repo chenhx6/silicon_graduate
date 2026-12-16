@@ -21,6 +21,11 @@ raw_sha256: "b0712efd113f42aa65dfb3fe92783bf75428097c45b2803cfb69dcde4c22ec97"
 archive_required: true
 nuclei: [72Se]
 tags: [72Se, mixing-ratio, angular-distribution, polarization, alignment]
+authors: ["A. Mukherjee", "S. Bhattacharya", "T. Trivedi", "R. P. Singh", "S. Muralithar", "D. Negi", "R. Palit", "S. Nag", "S. Rajbanshi", "M. Kumar Raju", "S. Kumar", "D. Choudhury", "R. Kumar", "R. K. Bhowmik", "S. C. Pancholi", "A. K. Jain"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Shape coexistence and octupole correlations in 72Se
@@ -76,3 +81,7 @@ Fixed alignment can be calibrated experimentally or assumed; these should remain
 - 014322-7 在联合拟合前由 879.0、1338.5、1536.0 keV 的 E1 参考线定出 \(\sigma/j=0.3\)，随后写明用 ANGCOR 在 \(-50\le\delta\le50\) 改变 \(\delta\) 并极小化 \(\chi^2\)。其取向是定标后固定宽度，文中未列宽度的不确定度。图 7（014322-8）得到 \(\delta=-5(3)\)。
 - Table I 的 \(\Delta=0.058(39)\) 是 454.5 keV 的偏振不对称度。以式 (4)–(5) 的中心参数算得 \(Q=0.33238\)，故 \(\Delta/Q=0.17450\)，与图 7(a) 红点位置相符。这里的数值来自公式和原表联合换算，原文只在图 7(a) 直接展示该 \(P\) 及误差棒。不能从换算中心值补出原始极化误差与角比的协方差。
 - 014322-8 的 \(B(E2;2_2^+\to2_1^+)=108(5)\) W.u. 使用本篇混合比、分支与既有寿命。014322-11 Table III 的八极讨论所用 \(B(E1)\) 也引用既有寿命。将它们保留为依赖不同输入的强度结果，1136.1 keV 的 \(\delta=-0.10(24)\) 仍按原文记录，具体拟合过程未给。
+
+## 后续研究笔记（暂定推理）
+
+- [[pdm-five-nuclide-p-survey-20261118|PDM five-nuclide survey: quantitative P-joint extraction and alignment reporting]]

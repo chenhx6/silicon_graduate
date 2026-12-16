@@ -24,6 +24,11 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "thirolf_2019_thorium-isomer-doorway"
 ---
 
 # The 229-thorium isomer: doorway to the road from the atomic clock to the nuclear clock

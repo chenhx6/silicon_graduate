@@ -16,7 +16,7 @@ volume: 226
 pages: 17-21
 doi: 10.1016/0370-2693(89)90280-3
 canonical_source: "https://doi.org/10.1016/0370-2693(89)90280-3"
-citation_key:
+citation_key: "hamamoto_1989_electric-dipole-transitions"
 raw_file: raw/papers/gpt/query/20261107-continuation-G15/Hamamoto-1989-PLB-226-17.pdf
 raw_sha256: 5b31944f6183f1e66fcd9863d584f7221f52d0cbb18da8d79eaa6d545af30a98
 raw_storage_status: fully-archived-local

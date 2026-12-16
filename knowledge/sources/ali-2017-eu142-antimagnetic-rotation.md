@@ -2,7 +2,7 @@
 type: "source"
 title: "Evidence of the Antimagnetic rotation in an odd-odd nucleus: The case of 142Eu"
 title_original: "Evidence of the Antimagnetic rotation in an odd-odd nucleus: The case of 142Eu"
-authors: ["Sajad Ali et al."]
+authors: ["Sajad Ali", "S. Rajbanshi", "B. Das", "S. Chattopadhyay", "M. Saha Sarkar", "A. Goswami", "R. Raut", "Abhijit Bisoi", "Somnath Nag", "S. Saha", "J. Sethi", "R. Palit", "G. Gangopadhyay", "T. Bhattacharjee", "S. Bhattacharyya", "G. Mukherjee", "A. K. Singh", "T. Trivedi"]
 aliases: ["ali-2017-eu142-antimagnetic-rotation"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "76bcd6d18cb3b3d46d4e7d69d1135168647d3e39a9466f5148aefc3eeb207d42"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1103/PhysRevC.96.021304"
+journal: "Physical Review C"
+volume: "96"
+pages: "021304"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "ali_2017_antimagnetic-rotation-odd"
 ---
 
 # Evidence of the Antimagnetic rotation in an odd-odd nucleus: The case of 142Eu

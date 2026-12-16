@@ -123,3 +123,8 @@ $$P_{\text{WKB}} = \exp\left[ - \frac{2}{\hbar} \int_{R_{\text{in}}}^{R_{\text{o
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **团簇发射的最小作用量路径**　在 ²²⁸Th 的模型比较中，允许碎片动态形变可降低势垒，但穿透概率还随集体惯量改变。预形成因子取一是该计算的假设。 [[denisov-2013-multidimensional-cluster-radioactivity|V. Yu. Denisov（2013）]]
+- **镭、钍团簇衰变的部分半衰期**　用镭同位素的 ¹⁴C 分支和 ²²⁸Th 的 ²⁰O 分支计算部分半衰期时，先将评价表中的百分数换成概率，再用总半衰期除以该概率。 [[nndc-ra-th-cluster-decay-adopted|NNDC ENSDF evaluators（2026）]]

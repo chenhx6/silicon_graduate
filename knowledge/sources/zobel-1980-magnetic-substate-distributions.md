@@ -141,3 +141,7 @@ Crossref、Unpaywall、OpenAlex、OpenAIRE、INSPIRE 和 Elsevier 的 DOI/PII
 ## 2026-11-21 — ⁷²Se stretch-E2 alignment controls
 
 Table 1 (printed p. 226) gives \((\alpha_2,\alpha_4)=(0.619(20),0.316(38))\) and \((0.664(33),0.326(87))\) for the 774.5 and 829.9 keV lines in \(^{72}\mathrm{Se}\). Table 2 identifies the reaction as \(^{58}\mathrm{Ni}+{}^{16}\mathrm{O}\) at 52.5 MeV, and Table 1 cites Ref. 10 for the two rows. Section 3 singles out the 774-keV point as the largest apparent departure from the alignment-yrast curve in their sample and suggests short lifetimes in the path. Figure 5 illustrates how loss from a Gaussian peak fit biases the coefficients when a line broadens. The sample consists of selected stretched electric quadrupoles with usable error analysis. These coefficients cannot calibrate the distinct \(^{50}\mathrm{Cr}+{}^{28}\mathrm{Si}\) measurement of [[mukherjee-2022-shape-coexistence-octupole-72se]].
+
+## 后续研究笔记（暂定推理）
+
+- [[pado-zobel-1980-1983-lineage-audit-20261105|P-ADO benchmark 的 Zobel 1980/1983 source lineage 审计]]

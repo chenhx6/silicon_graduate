@@ -149,3 +149,13 @@ Near-degenerate parity bands, E1 enhancement or a nonzero mean-field β3 can als
 - 综述转引的 ²²⁴Ra 低位转动谱包含正、负宇称两列能级，两列之间有能量位移。²²⁶Th 的交替宇称序列据报道已观测至自旋20。²²⁴Ra 的逐级能量须核对物理第2页图1。（I，物理第2页图1，²²⁴Ra 数据引自 Poynter 等（1989a）。IV.B，物理第22页正文、第23页表I及第25页图17，²²⁶Th 数据引自 Schüler 等（1986）及 Ackermann 等（1993）。）
 
 - 对²²²Th，带配对和粒子数投影的推转Woods–Saxon模型给出八极形变带与中子顺排带的交叉及较强带间相互作用，并预言更高自旋处与反射对称四准粒子带交叉所致的回弯。（第VI节，物理第41页正文及第44页图39图注。曲线、实验点及交叉位置待看物理第44页图39。）
+
+## 后续研究笔记（暂定推理）
+
+- [[actinide-octupole-deformation-and-backbending-damping-mechanism|轻锕系八极形变与高自旋 backbending 阻尼的微观机制]]
+- [[actinide-hyperdeformed-third-minimum-octupole-boundary|锕系超高形变第三势阱与深八极反射不对称：实验边界、WKB劈裂与可复现模型]]
+- [[mxd-multipole-matrix-elements-and-transition-interference|多重手征核中四极-八极多极矩阵元代数重整与跃迁干涉机制]]
+- [[alpha-clustering-to-mean-field-octupole-phase-transition|从表面α团簇向均场八极凝聚的微观相变：212Po对决224Ra/226Th跨区演化机制]]
+- [[pdr-skin-oscillation-and-probe-bifurcation|矮偶极共振（PDR）跨质量区迁移失效与探针选择性分岔：中子皮集体振动向单粒子破缺极限及同位旋标量/等矢量双重态解耦]]
+- [[two-phonon-octupole-anharmonicity-and-damping|两声子八极多重态（0+, 2+, 4+, 6+）非谐性裂距与阻尼机制跨区演化：208Pb近简谐四重态向146Gd碎裂溶解与224Ra八极凝聚相界]]
+- [[octupole-chiral-quadruplet-static-magnetic-moments-and-spin-decoupling|三轴八极手征四重态中静态磁偶极矩张量与 K=1/2 自旋退耦]]

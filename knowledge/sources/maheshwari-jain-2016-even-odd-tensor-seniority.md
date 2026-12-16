@@ -15,7 +15,7 @@ year: 2016
 volume: "753"
 pages: "122–125"
 doi: "10.1016/j.physletb.2015.11.079"
-citation_key:
+citation_key: "maheshwari_2016_odd-tensor-electric"
 canonical_source: "doi:10.1016/j.physletb.2015.11.079"
 raw_file: raw/papers/gpt/query/20261114-single-j-magnetic-exits/maheshwari2016-plb-odd-tensor.pdf
 raw_sha256: "c88f73e26aac50aa434395b6c7458515a706ae9f05520de5f4b7cc195c45c8e0"

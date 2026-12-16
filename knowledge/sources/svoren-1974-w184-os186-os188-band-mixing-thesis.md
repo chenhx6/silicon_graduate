@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Svoren 1974 - Band mixing in 184W and 186,188Os"
-title_original: "Band Mixing in Tungsten-184, Osmium-186, and Osmium-188 and the Nuclear Structure of Tungsten-184"
+title_original: "Band Mixing in 184W, 186Os, and 188Os and the Nuclear Structure of 184W"
 aliases: []
 created: 2026-11-20
 updated: 2026-11-20
@@ -22,6 +22,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-svoren-os188-crosswalk/m
 comparison_manifest_sha256: 958d59c4e1be49fc1d9a1c8a524b79f492b67b8c58698f09e54fb1456d07dc54
 nuclei: ["184W", "186Os", "188Os"]
 tags: ["band-mixing", "gamma-gamma", "conversion-electrons", "decay-spectroscopy"]
+school: "Louisiana State University and Agricultural and Mechanical College"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 LSU 馆藏题录，第4页博士论文题名页列 Michael David Svoren、学校全称、184W、186Os、188Os 及 1974 年12月。"
+citation_key: "svoren_1974_band-mixing"
 ---
 
 # Svoren 1974：¹⁸⁴W、¹⁸⁶Os、¹⁸⁸Os 的低能谱与带混合

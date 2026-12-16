@@ -72,3 +72,7 @@ tags: [reproducibility, reporting, evidence, quality-assurance]
 - [[evidence-driven-research-cycle]]：已有研究循环、证据边界与失败学习方法。
 - [[multipolepdm-20261120-synthetic-validation]]：数值恢复与验证范围的本地来源记录。
 - 本地报告工具、测试和契约属于可检查工程依据，不作为核结构事实来源。
+
+## 相关研究与核验线索
+
+- **PDM 软件包与版本验收**　打包规范说明如何声明图形界面入口和依赖，PDM 0.1.1 的安装与回归记录则给出实际测试范围。区间覆盖率需另查注入结果。 [[pypi-pdm-packaging-20261120|PyPA、PyPI 与 Qt 元数据：PDM 的 Python 包分发依据]]、[[multipolepdm-20261120-v011-validation|multipolePDM 0.1.1：分组响应、角空间统计与注入验证]]

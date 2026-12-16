@@ -19,6 +19,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["106Sn", "108Sn", "106Cd", "104Cd"]
 tags: [RDDS, DDCM, AGATA, VAMOS, seniority, thesis]
+school: "Università degli Studi di Padova"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件第 1 页题名、作者与学校，帕多瓦大学 IRIS 记录 11577/3422786 列答辩日期为 2017 年 12 月 31 日。"
+citation_key: "siciliano_2017_semi-magic-tin"
 ---
 
 # Siciliano 2017：锡-106、锡-108 的 RDDS 寿命与壳模型

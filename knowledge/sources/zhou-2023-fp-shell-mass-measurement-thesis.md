@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/周旭 - 利用磁刚度识别等时�
 raw_sha256: "6e3437fdaf2c7f341a84f0967f838f63b4aec577157a43eedcec699e89d892bf"
 raw_storage_status: "archived-local"
 archive_required: true
+school: "中国科学院大学"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列中国科学院大学、周旭、fp 壳质量测量题名及理学博士，第3页英文题名页确认学校与 2023 年6月。"
+citation_key: "zhou_2023_fp-shell-masses"
 ---
 
 # 利用磁刚度识别等时性质谱术测量 fp 壳丰质子核的质量

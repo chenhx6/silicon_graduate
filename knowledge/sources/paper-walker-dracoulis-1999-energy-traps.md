@@ -12,7 +12,7 @@ title_original: "Energy traps in atomic nuclei"
 authors: [Philip Walker, George Dracoulis]
 journal: "Nature"
 year: 1999
-citation_key:
+citation_key: "walker_1999_energy-traps-atomic"
 volume: 399
 pages: "35-40"
 doi: "10.1038/19911"

@@ -58,3 +58,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py hexwob --preset pure_quadrup
 
 - [[book-bohr-mottelson-nuclear-structure-vol2]]：BM2-9；BM2-1–4给出刚性转子近似及适用域。
 - `system/scripts/analysis/triaxial_hexadecapole_deformation_wobbling_modifier.py`：演示参数化和输出，不是实验来源。
+
+## 相关研究与核验线索
+
+- **十六极形变的散射约束**　稀土核的 α 非弹性散射角分布可约束十六极形变。比较从钐到镱的变号趋势时，需核对耦合道拟合所用的形变参数缩放和符号约定。 [[hendrie-1968-hexadecapole-deformation|D. L. Hendrie（1968）]]

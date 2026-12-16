@@ -185,3 +185,9 @@ P0: none identified.
 ## 2026-10-19 primary follow-up boundary
 
 旧WC23-14与原reviewflags保持；当时Sun2023未摄入是历史scope。现在[[sun-2023-bayesian-dsam-31s]]实际原读2022arxivv2十页并核prior/likelihood/quantile/6390及model扣除边界；2023VoR/SI/actualinput仍未得。这个primary补充不使review成为独立实验，也不把原claim的needs_review清掉。
+
+## 后续研究笔记（暂定推理）
+
+- [[mxd-multiple-chiral-doublets-octupole-coupling-boundary|MχD 与八极关联的微观共存及组态演化机制边界]]
+- [[chiral-octupole-quadruplets-symmetry-and-transition-rules|三轴八极奇奇核的手征—八极四重态：离散对称性与跃迁选择定则]]
+- [[chiral-octupole-m1-selection-rules-and-polar-current-cancellation|手征—八极四重态的 M1 选择定则与极向流相消检验]]

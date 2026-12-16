@@ -122,3 +122,7 @@ Martínez-Pinedo 与 Langanke 的综述将整本《The Nuclear Shell Model 70 Ye
 - [[horoi-double-beta-decay-shell-model-contract]]
 - [[compound-nucleus-gamma-cascade-and-calorimetry]]
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]
+
+## 相关研究与核验线索
+
+- **等待点核的首禁戒衰变**　比较 N = 50、82、126 等待点核的计算半衰期时，可分别考察允许 Gamow–Teller 跃迁和首禁戒跃迁的贡献。后者还涉及随电子能量变化的形状因子。 [[doctoral-r1-g34-zhi-2013-prc-shell-model-half-lives|Q. Zhi（2013）]]

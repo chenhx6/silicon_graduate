@@ -131,3 +131,7 @@ gate、响应和协方差，不能把现有 preset 的输出当作 `133Ce` 新�
 3. 实现 hierarchical/profile likelihood 与 gate/response sensitivity；
 4. 用公开模型/邻核 source 约束竞争解释，保留模型结果与实验事实分层；
 5. 只有核心 claim 通过数据和证据门后，生成投稿版 LaTeX。
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-triaxial-writing-package-audit-20261105|A≈130 三轴论文包审计：旧稿只能作为素材与失败案例]]

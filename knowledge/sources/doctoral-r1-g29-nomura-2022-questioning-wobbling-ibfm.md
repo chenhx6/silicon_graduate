@@ -17,7 +17,7 @@ pages: '024320'
 doi: 10.1103/PhysRevC.105.024320
 arxiv: 2106.15384v3
 canonical_source: https://doi.org/10.1103/PhysRevC.105.024320
-citation_key: ''
+citation_key: "nomura_2022_Questioningwobbling"
 raw_file: raw/papers/gpt/query/20261108-foundations-G29/nomura-2022-questioning-wobbling-ibfm.pdf
 raw_sha256: 127e2f814f743ead8129e84f293ea6a554d83acbd8e50e441e971fa011ee7b06
 raw_storage_status: archived-local

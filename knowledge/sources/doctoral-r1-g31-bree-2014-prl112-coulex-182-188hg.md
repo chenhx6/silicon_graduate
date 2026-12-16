@@ -16,7 +16,7 @@ volume: 112
 pages: 162701
 doi: 10.1103/PhysRevLett.112.162701
 canonical_source: "https://doi.org/10.1103/PhysRevLett.112.162701"
-citation_key: ""
+citation_key: "bree_2014_shape-coexistence-neutron"
 raw_file: raw/papers/gpt/query/20261108-foundations-G31/Bree-2014-PRL-112-162701.pdf
 raw_sha256: c80dd7dc376378fad490adba41dd626fa7963dd334a43e18ec2a47307d1f913b
 raw_storage_status: archived-local

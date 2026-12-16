@@ -126,3 +126,7 @@ Sensharma 2019 的 QTR 给出
 - 2026-08-11：加入 Xiao 2022 `74As` fitted `β2/γ/J`、ratio comparison 和 aplanar/nonideal-neutron geometry。
 - 2026-08-11：加入 Bark 2024 restricted-versus-realistic configuration-space test 与 same-configuration multi-band pairing limitation。
 - 2026-09-30：加入 Budaca & Budaca 2025 harmonic chiral-vibration approximation、critical-spin/anharmonicity 边界与 `137Nd` 的 same-dataset γ fit 迁移限制。
+
+## 相关研究与核验线索
+
+- **粒子与三轴转子的耦合基**　在给定自旋下，可把核芯转动和单粒子自由度写入同一组耦合基，对角化后检查不同投影成分的混合，并与高自旋简谐近似比较。 [[particle-triaxial-rotor-model-ptrm-diagonalization|Particle-triaxial-rotor model (PTRM) diagonalization and microscopic wobbling]]

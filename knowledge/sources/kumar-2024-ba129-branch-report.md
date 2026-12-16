@@ -24,6 +24,11 @@ nuclei: [129ba]
 reactions: [121Sb-12C-p3n]
 observables: [photon-branching-ratio, model-assisted-BM1-BE2]
 tags: [a130, independent-acquisition, intensity, source-dependence, gate]
+booktitle: "Proceedings of the DAE Symposium on Nuclear Physics"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按两页报告首页六人署名和 INSPIRE 2765575 出版登记。"
 ---
 
 # 新采集不等于新的独立混合比测量

@@ -2,12 +2,12 @@
 type: system-workflow
 graph-excluded: true
 operation: ingest-strategies
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # INGEST STRATEGIES：运行时短规则
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 本文件是普通文献摄入默认读取的短规则。详细 workflow 教程、策略说明、长示例、复杂案例和历史说明见 [ingest-strategies-detail.md](ingest-strategies-detail.md)。普通单篇摄入不默认读取 detail；detail 不是 PDF reading depth，不读取 detail 不得降低 PDF 阅读深度。只有用户要求解释策略、修改 workflow、短规则不足以判断、要求 detailed workflow recap / detailed strategy-policy audit，或明确要求查阅详细教程时才读取。
 
@@ -17,7 +17,7 @@ updated: 2026-11-05
 2. 默认保持深度文献读取；优化目标是减少启动、扫描、QMD 和复盘固定开销，不降低 evidence quality。
 3. 每条 key claim 尽量给出 page、section、figure、table、equation、caption、level scheme、spectrum 或具体段落等 locator。
 4. 区分 observed fact、experimental criterion、model result、author interpretation 和 Wiki synthesis。
-5. 需要进一步核验的 claim 保留 `needs_review: true`；Codex self-audit 可在直接来源和 locator 核对后更新对应状态；页面级 `human-reviewed` 只记录真实用户审核。
+5. Codex 独立核查来源依赖、统计与系统误差、适用条件、竞争解释及反证。发现矛盾时回读原件，记录旧判断、触发证据与定位、修正理由、新判断和未决问题。
 6. 不修改 raw PDF、论文、数据、图片或 `raw/zotero/wiki-inbox.bib`；不新增 Skill、automation、脚本或调度器。
 7. 普通摄入不修改 lint 脚本、lint 配置或测试；若认为必须修改，停止并询问用户。
 8. 普通文献摄入默认由 Agent 完成逐 claim self-audit；长任务可保留单一 rolling `WIP ingest:`，完成且无技术 hard P0 时 amend 为 final，并按仓库持续 commit/push 授权自动发布。科学 partial/stopped 和未发生用户审核不阻止发布；用户明确禁止 push、禁止任何本地 commit 或要求先审核时按该覆盖指令执行。
@@ -35,7 +35,7 @@ updated: 2026-11-05
 
 普通单篇摄入指：一篇目标文献、明确 PDF 路径、明确 BibTeX key、明确摄入策略、明确研究主题、明确 project 关系，且不要求跨文献综合、修改 workflow、解释摄入策略、detailed workflow recap 或 detailed strategy-policy audit。不默认读取 detail 教程只表示不读取长 workflow 教程，不表示降低 PDF 阅读深度；PDF 阅读深度由 source note 的 `reading-depth` / evidence-reading 状态决定。
 
-多篇摄入不自动等于复杂摄入。若用户要求逐篇摄入，按顺序一篇一篇完成；每篇都必须有独立 source note、claim kind、locator、needs_review、project relation、source-level / claim-level self-audit 重点和 P0/P1 triage。不得因为多篇在同一提示词出现而合并成粗略批处理。只有多篇之间需要跨文献比较、冲突证据判断、project/synthesis 大综合、策略选择不明确，或用户要求 detailed strategy-policy audit 时，才读取 detail 教程。
+多篇摄入不自动等于复杂摄入。若用户要求逐篇摄入，按顺序一篇一篇完成；每篇都必须有独立 source note、claim kind、locator、证据与限制、project relation、source-level / claim-level self-audit 重点和 P0/P1 triage。不得因为多篇在同一提示词出现而合并成粗略批处理。只有多篇之间需要跨文献比较、冲突证据判断、project/synthesis 大综合、策略选择不明确，或用户要求 detailed strategy-policy audit 时，才读取 detail 教程。
 
 ## Thematic batch REFLECT
 
@@ -60,7 +60,7 @@ Staged evidence reading 是阅读顺序优化，不是降低摄入标准。用�
 1. 建立论文主线：title、abstract、introduction、conclusion/summary，判断研究问题、对象核区、方法、主结论和 topic 关系。
 2. 建立结构地图：识别 sections、experiment/theory/method/results/discussion 边界，以及 figures、tables、equations、appendix、supplemental references。
 3. 深入读取关键证据：围绕 key claims 阅读 method/results/discussion、figures/tables/equations/captions，重点核查 transition、spin/parity、multipolarity、mixing ratio、ADO/DCO、polarization、lifetime、B(E2)/B(M1)、wobbling energy、model parameters、PES、calculated spectra 等高风险内容。
-4. Claim 与 locator 回查：每条 key claim 回查 locator；locator 不确定且影响核心判断时保留 `needs_review: true`。
+4. Codex 回查每条关键主张的 locator。定位不清时说明已核范围、缺口与影响，隔离无法追溯的关键数值。
 5. Project/synthesis 关联：任务要求 project-ingest 时才把证据接入相关 section/evidence matrix/evidence gap；active summary 只作导航，不替代 source locator。
 6. 执行余量不足时 safe suspend，说明已读范围、未读 section/figure/table/locator 和下一轮继续提示词，不得降低核心读取标准。
 
@@ -73,7 +73,7 @@ Staged evidence reading 是阅读顺序优化，不是降低摄入标准。用�
 - `targeted-ingest`：只查用户指定问题、图表、公式或局部章节；必须标明未覆盖范围，不伪装成全文摄入。
 - `project-ingest`：为特定 project 或研究问题摄入；记录 source contribution、supporting/counter/alternative evidence、evidence gaps、data-analysis bridge 和 innovation candidate notes。
 - `daily-ingest`：1-2 篇或小批量；每篇单独判断策略、单独列 P0/P1，不为数量牺牲 locator 或 claim kind。
-- `claim-review-update`：只按用户审核报告修改明确 source/claim/project；页面级审核不自动清除 claim-level `needs_review`。
+- `claim-review-update` 用于回查具体主张。Codex 独立核实原件和反证，按证据修正受影响内容并保留修正依据。用户真实批注另作历史记录。
 - `data-analysis-bridge`：接入用户数据处理结果；分开 user-provided data facts、analysis outputs、possible/competing interpretations、innovation candidates 和 paper-level candidates。
 
 ## Project / synthesis active summary
@@ -90,14 +90,14 @@ Staged evidence reading 是阅读顺序优化，不是降低摄入标准。用�
 
 ## Agent self-audit triage
 
-P0/P1 是 Codex self-audit 的复盘重点，不从 `needs_review` 派生核验权重或任务；但科学风险不能因展示预算被隐藏。后续问答和论文写作由 Agent 按具体证据自主核验，不触发人工审核门。
+P0/P1 是 Codex self-audit 的复盘重点，按证据缺口与对结论的影响排序；但科学风险不能因展示预算被隐藏。后续问答和论文写作由 Agent 按具体证据自主核验，不触发人工审核门。
 
 - `P0`：无总量硬上限。每项必须给出实际判断、文件、section/claim ID、source locator、grounded evidence、Agent inference、为什么重要、后续问答/写作核验目的和不核验风险。可按信息增益分批继续或 safe suspend，但完整 P0 队列必须保留，不得聚合隐藏、降级或删除。
 - `P1`：允许软性展示预算和按文件分组，但每个重要判断仍须显示 evidence、Agent inference 与后续核验目的，不能退化为纯文件名列表。
 - `P2/P3`：按文件或内容类型聚合；低风险 index/overview/handoff/log 与科学 claim 分开。
 - 没有 P0 时写 `P0: none identified`。
 - Source-specific triage 必须持久化到对应 source 页面，不得只保留在聊天或最终报告；页面直接引用本节定义，不复制第二套分级规则。Human Review Notes/Human Review Record 只在用户后续问答或写作批注真实发生后加入。
-- 若 P0 较多，当前轮说明本批范围和后续未审 P0 队列；“精力有限时建议先看”只决定顺序，不改变总清单。
+- 若 P0 较多，当前轮说明本批范围和尚待 Codex 核验的 P0 项。阅读建议只决定顺序，不改变总清单。
 
 ## Compact final recap
 
@@ -105,7 +105,7 @@ P0/P1 是 Codex self-audit 的复盘重点，不从 `needs_review` 派生核验�
 
 1. Result status：completed / partial / safe suspend；commit hash；是否 push；是否存在未提交文件。
 2. Files changed：只列关键文件；index/overview/handoff/log 可聚合说明。
-3. Agent self-audit triage：按完整 P0、可分组 P1、聚合 P2/P3 输出；后续用户核验入口单独说明。
+3. Agent self-audit triage：按完整 P0、可分组 P1、聚合 P2/P3 输出；列明剩余缺口与后续核验路径。
 4. Checks：`git status --short`、`git diff --stat`、`git diff --check`、wiki_lint 结果。
 5. Next action：下一步研究或核验什么；partial 时给继续提示词。
 

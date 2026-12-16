@@ -151,3 +151,7 @@ PDF 88 §4.3 的多体矩阵元经缩并，PDF 207 Table 7.6 与 §7.6.3 的 β 
 - For ⁶He ground-state beta decay to ⁶Li, including configuration mixing increases the calculated Gamow–Teller amplitude from 1.826 to 2.185 and changes log ft from 3.07 to 2.91, close to the quoted experimental value of 2.9.（PDF 252–253, §8.5.2, Eqs. (8.141), (8.145)–(8.146)）
 - BCS 粒子数约束固定的是期望值。真空的粒子数方差含有各轨道占据与未占据概率的乘积，因此满足平均粒子数条件时仍可有粒子数涨落。（PDF 417–418，§13.4.2，式(13.72)、(13.73)、(13.76)）
 - 在书中采用的 ²⁴Mg 截断价空间和有效电荷下，QRPA 将 2₁⁺→0⁺ 基态跃迁的 B(E2) 从 QTDA 的 22.2 提高到 47.0 e² fm⁴。书中将增强归于基态关联引入的 Y 振幅和增大的 X 振幅。（PDF 587–588，§18.4.2，表 18.3，式 (18.90)–(18.91)）
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-rewrite-angular-momentum-appendix-audit-20261113|A130重写：附录A角动量与电磁张量约定审计与代数控制基准]]

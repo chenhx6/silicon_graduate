@@ -124,3 +124,9 @@ Casten 第 2–5 章应作为本 Wiki 的微观基础层：先用分离能、\(E
 - [[interacting-boson-model-symmetries-and-phase-transitions]]：从微观集体性过渡到 IBM/Casten 三角形的代数层。
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]：把壳模型/配对基线接入在束谱学和高自旋分析流程。
 - [[casten-cross-source-microscopic-foundations]]：跨书对账和 A≈130 迁移条件。
+
+## 相关研究与核验线索
+
+- **首个 2⁺ 态的集体性估计**　沿偶偶核同位素链，可用 Grodzins 经验关系从首个 2⁺ 态的能量估计向上激发的 B(E2)，再与寿命或库仑激发结果比较。由此换算形变还依赖集体模型。 [[grodzins-product-rule-and-quadrupole-deformation-inversion|Grodzins product rule, quadrupole deformation beta_2 inversion and superfluid moment of inertia pairing reduction]]
+- **从编额近似到玻色子映射**　Talmi 用中子数为 50 的核检验同编额能级间距，再以质子和中子共同参与的反例说明玻色子映射的局限。 [[talmi-1979-nuclear-models-seniority-and-bosons|Igal Talmi（1979）]]
+- **¹¹²Cd 单中子转移的谱因子**　同一 5⁻ 态的角分布用 ADWA 和 DWBA 分析得到不同的谱因子。比较轨道占据时，反应模型造成的差异要与统计误差分开考虑。 [[jamieson-2014-cd112-neutron-transfer-thesis|Andrew Spencer Jamieson（2014）]]

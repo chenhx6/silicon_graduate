@@ -97,3 +97,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py attneqk --preset far_geometr
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **有限探测面的偏振平均**　探测面上的偏振须按角分布强度加权，普通勒让德项与缔合勒让德项各有相应的几何修正因子。 [[finite-detector-area-gamma-polarization|G. D. Jones（2013）]]

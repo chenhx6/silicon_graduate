@@ -19,7 +19,7 @@ arxiv: nucl-ex/0703021v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevLett.99.042503
 zotero_item_key: null
-citation_key: ''
+citation_key: "starosta_2007_shape-electromagnetic-transition"
 zotero_uri: null
 library_file: null
 raw_file: raw/papers/gpt/query/20261108-foundations-G26/starosta-2007-64ge-rdm-e2.pdf
@@ -32,6 +32,10 @@ observables: [tau, B(E2), Q(2+), R42]
 methods: [recoil-distance-method, intermediate-energy-knockout, Doppler-lineshape-analysis]
 tags: [triaxiality, gamma-softness, a60, 64ge, n-equals-z, rdm-lifetime, doctoral-foundations]
 archive_required: true
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Starosta2007：64Ge寿命及非谐集体解释

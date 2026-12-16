@@ -91,3 +91,8 @@ $$\mathcal{J}_0 \approx 12 \sim 18\text{ }\hbar^2\text{MeV}^{-1}, \quad \mathcal
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **奇质量氪的三准粒子带**　⁷⁹Kr 与 ⁸¹Kr 可比较顺排和跨级 E2 跃迁。⁸¹Kr 的跨级支路只有上限，级联混合推得的强度需另列。 [[kr79-three-quasiparticle-excitations|R. Schwengner（1990）]]、[[kr81-three-quasiparticle-excitations|L. Funke（1986）]]
+- **¹⁸⁸Au 正宇称带的组态重排**　新建的两条转动带及修订的正宇称纲图提供了检验退耦与准粒子顺排的实例。作者对新 20⁺ 态提出四准粒子组态，仍需与相邻态的连接共同检验。 [[fang-2008-high-spin-188au|方永得（2008）]]

@@ -97,3 +97,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py coineff --preset isotropic_u
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **Gammasphere 的高重符合设计**　早期方案用四至五重符合估计弱线可见度，实际效率和峰本比还取决于运行时的阵列配置及级联。 [[lee-1990-gammasphere-array-design|I.-Y. Lee（1990）]]

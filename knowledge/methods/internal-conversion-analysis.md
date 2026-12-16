@@ -168,13 +168,13 @@ A^{-1}\simeq\begin{pmatrix}1470.1759&-9929.5437\\-30.68229&213.98167\end{pmatrix
 
 [[martin-1987-ensdf-mixing-ratio-phase-conventions]] MA87-3/4区分三个对象。定义radiativeq=δgamma²=Tγ(Lprime)/Tγ(L)，purecomponent totalICC为alpha_L/alpha_Lprime，则所有该branch衰变均未被区分时
 
-$$q_{\rm tot}=q\frac{1+\alpha_{L'}}{1+\alpha_L},\qquad U_k^{\rm all}=\frac{U_k(L)+q_{\rm tot}U_k(L')}{1+q_{\rm tot}}.$$
+$$q_{\mathrm{tot}}=q\frac{1+\alpha_{L'}}{1+\alpha_L},\qquad U_k^{\mathrm{all}}=\frac{U_k(L)+q_{\mathrm{tot}}U_k(L')}{1+q_{\mathrm{tot}}}.$$
 
 若额外要求middleγ且对方向全积分、两multipole的探测选择按声明条件相同，权重回q，得到Ugamma；若完全未观测电子/γ，则用qtot。若只选i-shell电子，deltacei=sqrt(alpha_i(Lprime)/alpha_i(L))*deltagamma，还要在观测electron角式使用particleparametersb_k；不能将alphaK替代Eq9的totalalpha。branch、multiplicity、电子/γveto/threshold或方向cut会改变真实条件权重，以上不自动代表实际DAQ。
 
 由两比值直接推得
 
-$$U_k^{\rm all}-U_k^\gamma=\frac{q(c-1)[U_k(L')-U_k(L)]}{(1+q)(1+cq)},\quad c=\frac{1+\alpha_{L'}}{1+\alpha_L}.$$
+$$U_k^{\mathrm{all}}-U_k^\gamma=\frac{q(c-1)[U_k(L')-U_k(L)]}{(1+q)(1+cq)},\quad c=\frac{1+\alpha_{L'}}{1+\alpha_L}.$$
 
 因此alpha相等/均0、δ=0或pureLprime极限给相同传播；middleδ反号始终不变。转换率不同可以产生宇称敏感性，但若radiativeq自由，任意cB>0可用qB=qA*cA/cB得到完全相同所有Uk；**单靠totaltransfer也不唯一确定parity或radiativeδ**，仍需独立radiativemixing/ICC/responsecompanion。
 
@@ -211,3 +211,11 @@ $$U_k^{\rm all}-U_k^\gamma=\frac{q(c-1)[U_k(L')-U_k(L)]}{(1+q)(1+cq)},\quad c=\f
 ### Cm245参考：异常分壳转换不等唯一M2混合
 
 [[nndc-2023-cm245-cf249-polarization-reference]] N245-3–6/12/13区分当前333.37/388.15(E1)/MR空、1977历史无显式号MR评论，以及2015electrondata的anomalousE1conversion解释。L3近pureE1而其它壳约两倍的evaluation说明，不能只将总ICC偏离BrIcc归因于指定highermultipole。当前reportedpartialshell central和为.06474/.05566，BrIccmodeltotal为.0348/.0254，只有diagnostic ratio，不是新totalICC/δ反演/CI。referenceγP还需same核制备/AD/phase与实际response；未得primarybody/Cov不重标SeGAQ。两条同能54.77另有不同parent/MR/ICC，见N245-9，不混合转换参数。
+
+## 相关研究与核验线索
+
+- **低能转换线的分辨与归属**　富集铂靶检验衬底和电子谱仪分辨率，¹⁵⁵Gd 的 γ 谱与电子谱联用则展示如何据此约束多极性。 [[dionisio-et-al-1979-isotope-target-electron-spectroscopy|J. S. Dionisio（1979）]]、[[stoffl-et-al-1979-gd155-thermal-capture|W. Stöffl（1979）]]
+- **E0 跃迁的内对产生阈值**　对两个 0⁺ 态之间的 E0 跃迁，能量超过电子与正电子的静能之和时，内对产生也可参与退激。由内转换电子计数推算总分支时需计入这一通道。 [[internal-pair-creation-and-high-energy-transitions|原子核内电子对产生（IPC）、正负电子角关联与高能E0/E1/M1跃迁动力学]]
+- **分壳转换电子能约束什么**　当 M1 与 E2 的 K 壳转换系数相近时，可改查分辨开的 L 亚壳峰比。两分量强度比仍保留混合振幅的符号歧义。 [[schreckenbach-1979-high-precision-conversion-electron-spectroscopy|K. Schreckenbach（1979）]]
+- **¹²⁹Cd 异能态的转换电子**　电子谱和强度支持作者将异能态跃迁暂定为 E3。进一步提出的 21/2⁺ 自旋宇称还依赖壳模型能序和组态比较。 [[continuation-g19-taprogge-2014-129cd-isomer|J. Taprogge（2014）]]
+- **²²⁹ᵐTh 中和后的内转换电子**　钍离子在微通道板表面中和后，延迟电子的时间分布给出约 7 微秒的半衰期。将它与离子或晶体中的寿命比较时，需核对内转换通道是否开放。 [[von-der-wense-2016-direct-detection-229th|Lars von der Wense（2016）]]、[[seiferle-2017-lifetime-229th-isomer|Benedict Seiferle（2017）]]

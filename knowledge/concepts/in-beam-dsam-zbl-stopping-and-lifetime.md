@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "In-beam Doppler Shift Attenuation Method (DSAM) ZBL universal stopping power and intrinsic level lifetime inversion"
-aliases: [dsam-zbl, dsam-lifetime, zbl-stopping, blaugrund-multiple-scattering, centroid-shift-factor]
+aliases: ["dsam-zbl", "dsam-lifetime", "zbl-stopping", "Blaugrund multiple scattering and ZBL stopping", "centroid-shift-factor"]
 created: 2026-11-04
 updated: 2026-11-04
 status: ai-draft

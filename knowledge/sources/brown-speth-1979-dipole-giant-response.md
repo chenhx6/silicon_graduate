@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "192-202"
 archive_required: true
 tags: ["giant-resonance", "effective-mass", "M1", "208Pb"]
+doi: "10.1007/978-1-4613-2940-4_10"
+pages: "181--191"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "brown_1979_distribution-radiative-strength"
 ---
 
 # Brown 与 Speth 1979：巨共振能标与 M1 强度分布

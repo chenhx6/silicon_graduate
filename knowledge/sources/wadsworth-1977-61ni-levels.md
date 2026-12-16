@@ -163,3 +163,7 @@ Spin/parity assignments depend on compound-nuclear population estimates, Rose–
 
 
 Butler原件续查：[[butler-1973-three-geli-compton-polarimeter]] B73-D17-1–14新核Eq3/4确为a先修count、P=A/Q，旧Wiki非线性额外分母已纠。1973的a1%/Qfit/门/校准源明确，但当前仍没有本文1977实际job确认；不把此引用升级samehardware/response/Σattestation。原WA77-D17-5边界保持。
+
+## 后续研究笔记（暂定推理）
+
+- [[pdm-p-joint-broad-survey-20261119|P-joint E2/M1 mixing-ratio survey: broad-search evidence and boundaries]]

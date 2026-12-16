@@ -2,7 +2,7 @@
 type: source
 title: "The time-walk of analog constant fraction discriminators using very fast scintillator detectors with linear and non-linear energy response"
 title_original: "The time-walk of analog constant fraction discriminators using very fast scintillator detectors with linear and non-linear energy response"
-authors: ["J.-M. Régis et al."]
+authors: ["J.-M. Régis", "M. Rudigier", "J. Jolie", "A. Blazhev", "C. Fransen", "G. Pascovici", "N. Warr"]
 aliases: ["regis 2012 cfd time walk"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2012.04.088"
 raw_file: "raw/papers/detectors/detector/LaBr3/2012_Régis et al_The time-walk of analog constant fraction discriminators using very fast.pdf"
 raw_sha256: 37348aee9aea42a0b2b5dba3bd80977b062e285134f46124ab631346256c9378
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "684"
+pages: "36--45"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "regis_2012_time-walk-analog"
 ---
 
 # The time-walk of analog constant fraction discriminators using very fast scintillator detectors with linear and non-linear energy response

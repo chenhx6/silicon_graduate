@@ -2,7 +2,7 @@
 type: "source"
 title: "Multi-quasiparticle excitations of 91Ru"
 title_original: "Multi-quasiparticle excitations of 91Ru"
-authors: ["Yong Zheng et al."]
+authors: ["Yong Zheng", "G. de France", "Xiao-Hong Zhou", "Shan Huang", "Min-Liang Liu"]
 aliases: ["zheng-2020-ru91-multi-quasiparticle-excitations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "53c3f99acd6f69f7f5ca3e4d18492341f081c3f746e03f77b411feb67ea3ad5e"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1088/1674-1137/44/2/024002"
+journal: "Chinese Physics C"
+volume: "44"
+pages: "024002"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "zheng_2020_multi-quasiparticle-excitations"
 ---
 
 # Multi-quasiparticle excitations of 91Ru

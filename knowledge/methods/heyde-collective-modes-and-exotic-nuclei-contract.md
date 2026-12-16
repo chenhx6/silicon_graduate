@@ -59,3 +59,7 @@ sources: [book-heyde-nuclear-physics-concepts, book-bohr-mottelson-nuclear-struc
 - [[triaxial-two-rotor-scissors-mode-m1]]：三轴双转子剪刀模式 M1 激发与求和规则.
 - [[giant-resonances-and-deformation-splitting]]：巨共振动力学与形变分裂.
 - [[halo-nuclei-borromean-systems-and-breakup-dynamics]]：中子晕核与 Borromean 弱束缚物理.
+
+## 相关研究与核验线索
+
+- **奇质量核中剪刀模强度的碎裂**　比较 Dy 和 Gd 的低能偶极强度时，需计入非弹性分支，并检查奇质量核中哪些谱线的 M1 性质仍靠假定。 [[margraf-1995-odd-a-scissors-mode|J. Margraf（1995）]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "0125c0dfefc8e705280fa5bb01f9d3ee9adcbf0617c7e522af4343c6a40ac561"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "204"
+pages: "561--573"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "gullholmer_1973_nuclei-emphasis"
 ---
 
 # On 1f2p nuclei: Structure of ⁵³Cr with emphasis on high-spin states

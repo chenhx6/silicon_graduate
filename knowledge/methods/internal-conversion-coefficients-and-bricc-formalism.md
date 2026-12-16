@@ -2,7 +2,7 @@
 type: method
 method_type: experimental-analysis-contract
 title: "原子核内转换系数（ICC）、多极性鉴别与 BrIcc 参数化计算指南"
-aliases: [内转换系数, ICC计算指南, BrIcc参数化, 转换电子谱学, 内转换多极性鉴别]
+aliases: ["BrIcc内转换系数计算", "ICC计算指南", "BrIcc参数化", "转换电子谱学", "内转换多极性鉴别"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -72,3 +72,8 @@ $$I_{\text{tot}} = I_\gamma + I_e = I_\gamma \cdot [1 + \alpha_{\text{tot}}(\del
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **⁸⁴Kr 异能态的低能跃迁**　强度平衡估计的总转换系数同时容许 E2 与 M2，作者另用寿命系统学选择 E2。 [[kr84-yrast-spectroscopy|Yrast spectroscopy of the N = 48 nucleus ⁸⁴Kr]]
+- **¹³³Cs 低能支路的归一化**　核对 81 keV 支路时，应区分由基态强度平衡得到的总强度和由光子发射概率、理论内转换系数推算的电子强度，避免把同一输入重复计作独立测量。 [[cs133-icc-branching-direct-inputs-20261203|¹³³Cs 低能内转换与光子强度的评价、实测和理论输入]]

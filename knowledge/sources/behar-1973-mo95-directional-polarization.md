@@ -22,6 +22,11 @@ archive_required: true
 nuclei: [95Tc, 95Mo]
 observables: [directional-correlation, linear-polarization-asymmetry, E2-M1-mixing-ratio]
 tags: [decay-spectroscopy, gamma-gamma-correlation, polarization, mixing-ratio]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "behar_1973_spins-levels-multipole"
 ---
 
 # Directional and polarization correlations in \(^{95}\mathrm{Mo}\)

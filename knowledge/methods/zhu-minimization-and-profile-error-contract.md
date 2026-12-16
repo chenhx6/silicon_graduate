@@ -144,3 +144,7 @@ Poisson likelihood、响应协方差和真实输入数据。
 - [[book-zhu-probability-statistics-in-physics]]
 - [[experimental-uncertainty-propagation-and-double-root-triage]]
 - [[dco-mixing-ratio-double-root-arbitration-and-profile-likelihood]]
+
+## 相关研究与核验线索
+
+- **拟合中心与区间覆盖**　每次模拟都重新拟合中心以核对区间宽度，再对零相关模型的剖面结果积分，估计区间同时覆盖真值并落入同号窗的概率。 [[pado-fitted-center-20261209-source|单点 P–ADO 的拟合中心精度与三核条件响应]]、[[pado-profile-repeat-integral-20261209-source|单点 P–ADO 冻结统一剖面规则的严格精度概率积分]]

@@ -17,7 +17,7 @@ pages: "no. 14"
 doi: ""
 language: en
 canonical_source: https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2020-29/mfm-26-14.pdf
-citation_key: ""
+citation_key: "bohr_1952_coupling-surface-oscillations"
 raw_file: raw/papers/gpt/query/20261108-r3-bohr-1952/originals/bohr-1952-mfm26-14.pdf
 raw_sha256: aa1abb0377c020ecae64eb7735cf5156988682feb7f06617a8957d7d68ad818d
 raw_storage_status: archived-local
@@ -29,6 +29,10 @@ models: [quadrupole-collective-model, particle-surface-coupling, strong-coupling
 observables: [energy-spectrum, quadrupole-moment]
 methods: [collective-coordinate-quantization, angular-momentum-coupling]
 tags: [doctoral-foundations, original-history, quadrupole, symmetry]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按原件题名页、署名、刊名、卷期和印年著录。"
 ---
 
 # 振动、转动与单粒子耦合：先看原作者限定了什么
@@ -108,3 +112,7 @@ P2/P3：DOI与citation key不猜测，扫描全文不进入公开Git。
 ## 2026-11-22 — 40 页原刊扫描覆盖复核
 
 PDF 1–2 扉页及目录、3–6 引言、7–13 经典表面运动、14–22 量子化、22–24 变形势中的粒子、25–39 粒子与表面耦合、40 参考文献。以既有正文实读为底，复核 p.13 无旋流惯量随 \(\beta^2\) 的变化，以及 p.21 的纯四极集体空间限制。p.27–28 的粒子—表面体系需同时变换粒子态和集体坐标。p.39 明确讨论扰动估计的边界。1953 年的扩展论文逐段另审。
+
+## 后续研究笔记（暂定推理）
+
+- [[doctoral-thesis-argument-and-writer-contract-20261108|博士论文设计研究：论证标准、先修关系与 Gemini 写作合同]]

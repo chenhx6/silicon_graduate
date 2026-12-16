@@ -123,3 +123,8 @@ f_{\rm geo}=\frac{C-b_S/N_S}{C-b_L/N_L}=.9690762577.
 - [输入JSON](../../outputs/learning-daily/20261016-DAY15-ado-angular-distribution-geometry-run-01/ado-worksheet-input.json)、[完整结果/矩阵](../../outputs/learning-daily/20261016-DAY15-ado-angular-distribution-geometry-run-01/ado-covariance-worksheet.json)、[敏感性图](../../outputs/learning-daily/20261016-DAY15-ado-angular-distribution-geometry-run-01/ado-covariance-sensitivity.svg)。图为自设L2分析，非来源Fig1/实验复画；本页已保存可复用定义、完整数值输入、推导和边界。
 - [[zheng-2002-ado-coincidence-angular-anisotropy]]：Z02-6（Eq4/5及组效率）、Z02-9（Eq2/joint迁移）、Z02-10（Fig1(a)与正文3.2%的图文边界）。原文百分数不作本页uncertainty输入。
 - [[angular-distribution-coefficient]]：拟合A、核alpha、maximum/reference和detector attenuation的语义应分开；本例没有推断核布居σ/J。
+
+## 相关研究与核验线索
+
+- **813.2 keV 线的相关性检验**　¹³⁵Pr 的计算在近乎完全反相关下给出窄区间。用后角计数独立的泊松模型可检验这种相关性需要怎样的计数归一。 [[pado-pr813-anticorrelation-20261210-source|¹³⁵Pr 813.2 keV 近完全反相关时的原精度条件正例]]、[[pado-pr-counting-correlation-20261211-source|¹³⁵Pr 原角比分选的一阶独立后角方差与相关界]]
+- **783.5 keV 的标定误差传播**　逐点改变标定范围和触发规则，可检验 ⁸⁰Se 单线的精度对响应误差有多敏感。所试范围仍待原实验标定。 [[pado-response-profile-se783-20261209-source|单点 P–ADO 的标定重拟合、保根精度和真符合门检验]]、[[pado-se783-calibration-303-20261210-source|⁸⁰Se 783.5 keV 原 20% 合同的 0.303 标量标定盒]]

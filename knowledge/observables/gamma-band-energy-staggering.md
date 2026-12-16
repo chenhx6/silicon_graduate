@@ -54,3 +54,6 @@ staggering 相位可区分 [[gamma-soft-deformation]] 与 [[gamma-rigid-deformat
 
 - 2026-07-01：建立公式、极限值和使用边界。
 
+## 相关研究与核验线索
+
+- **碲同位素的准 γ 带编排**　比较 ¹²⁴Te 与 ¹¹⁴Te 的能量交错前，先按门谱核对近能峰、级联顺序和暂定多极性。 [[te-quasigamma-bands-spectroscopy|S.S. Tiwary（2019）]]、[[te114-quasigamma-band|Prithwijita Ray（2020）]]

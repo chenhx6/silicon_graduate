@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["182Hg", "186Hg"]
 tags: ["RDDS", "Coulomb-excitation", "E2", "shape-coexistence", "thesis"]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Andrew Petts、缺中子汞同位素题名、利物浦大学博士学位及 2010 年9月。"
+citation_key: "petts_2010_shape-coexistence-collectivity"
 ---
 
 # Petts 2010：¹⁸²Hg 寿命与 ¹⁸²,¹⁸⁶Hg 库仑激发

@@ -26,6 +26,7 @@ reactions: ["180Tam(gamma,gamma')180Tag"]
 observables: [isomer-depletion, k-mixing, e1-resonance-strength, branching-ratio, back-decay]
 methods: [rotational-model, breit-wigner-analysis, alaga-rule-testing]
 tags: [180ta, isomer-depletion, k-isomer, k-mixing, nuclear-astrophysics, intermediate-state, nuclear-battery-context]
+citation_key: "walker_2001_interpretation-excitation-decay"
 ---
 
 # Walker et al. (2001): Interpretation of the excitation and decay of \(^{180}\)Ta\(^m\) through a \(K^\pi = 5^+\) band

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "In-beam reaction spin alignment parameter (sigma/I) calibration and directional distribution multipole mixing ratio (delta) joint extraction"
-aliases: [spin-alignment, alignment-sigma-over-i, mixing-ratio-extraction, in-beam-angular-distribution, substate-gaussian-alignment]
+aliases: ["in-beam spin alignment and mixing ratio", "alignment-sigma-over-i", "mixing-ratio-extraction", "in-beam-angular-distribution", "substate-gaussian-alignment"]
 created: 2026-11-04
 updated: 2026-11-04
 status: ai-draft
@@ -105,3 +105,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py alignmix --preset 128Cs_chir
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **轻核的高斯取向拟合**　⁵³Cr 和同壳区多核实验把角分布拟合与不同束能下的产额、线偏振合用，限制候选自旋及混合比。 [[cr53-fp-shell-high-spin-polarization|W. Gullholmer（1973）]]、[[f7-2-shell-model-high-spin-sc-ti-v-cr|Z. P. Sawa（1973）]]

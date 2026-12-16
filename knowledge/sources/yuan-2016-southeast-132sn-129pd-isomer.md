@@ -17,7 +17,7 @@ pages: 237–242
 doi: 10.1016/j.physletb.2016.09.030
 language: en
 canonical_source: doi:10.1016/j.physletb.2016.09.030
-citation_key:
+citation_key: "yuan_2016_isomerism-south-east"
 raw_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2016_Yuan et al_Isomerism in the “south-east” of 132Sn and a predicted neutron-decaying isomer in 129Pd 1.pdf"
 raw_sha256: cf9c983dc4f88bffc8e2d5041948b0c1e0aabf396a696edd710be3f8c8e1ade1
 archive_required: true

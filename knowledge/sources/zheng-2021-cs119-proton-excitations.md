@@ -22,6 +22,7 @@ archive_required: true
 nuclei: [119Cs]
 observables: [DCO, Rac, polarization-asymmetry, angular-distribution, mixing-ratio]
 tags: [JUROGAM3, MARA, recoil-tagging, rotational-bands]
+citation_key: "zheng_2021_complete-set-proton"
 ---
 
 # \(^{119}\mathrm{Cs}\) spectroscopy and the JUROGAM 3 angle and polarization matrices

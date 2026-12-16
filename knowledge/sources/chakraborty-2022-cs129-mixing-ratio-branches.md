@@ -18,6 +18,14 @@ raw_sha256: "b6e5e402866782742cb8fd519f6e09a5fc74e3e3de6b60560e43e39276247130"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.37398/JSR.2022.660518"
+journal: "Journal of Scientific Research"
+volume: "66"
+pages: "144--148"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "chakraborty_2022_multipole-mixing-ratio"
 ---
 
 # A study on multipole mixing ratio of gamma-transitions from unfavoured to favoured signature partner of the πh11/2 band in 129Cs

@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1016/0029-554X(71)90405-8"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0029-554x_71_90405-8.pdf"
 raw_sha256: "10121d02c46e6b7a56d6d5ef3c2a9535c9f5088a633e0040325b1a50e7e43642"
 archive_required: true
+authors: ["P.W. Green", "B.C. Robertson", "D.M. Sheppard"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "green_1971_linear-polarization-isotropic"
 ---
 
 # Linear polarization measurements on isotropic gamma-ray angular distributions

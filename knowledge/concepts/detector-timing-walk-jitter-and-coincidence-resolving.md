@@ -89,3 +89,7 @@ sources: [book-wu-nuclear-experiment-methods, book-wang-particle-detection, book
 - [[book-wu-nuclear-experiment-methods]]：吴治华《原子核物理实验方法》（第 3 版），原子能出版社 (2005)，第 1、5、10、15 章。
 - [[book-wang-particle-detection]]：汪晓莲等《粒子探测技术》，中国科学技术大学出版社 (2009)，第 4、5、8 章。
 - [[book-nakhostin-signal-processing-detectors]]：Nakhostin《辐射探测器信号处理》，第 4、5、8 章。
+
+## 相关研究与核验线索
+
+- **焦平面反冲的飞行时间修正**　按反冲植入像素逐事件修正 γ 飞行时间，可用标定源与在束级联检验位置依赖的定时偏移。 [[mallaburn-2019-recoil-focal-plane-time-of-flight|M. J. Mallaburn（2019）]]

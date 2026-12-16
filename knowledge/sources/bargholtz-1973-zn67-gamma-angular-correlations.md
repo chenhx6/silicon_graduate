@@ -2,7 +2,7 @@
 type: "source"
 title: "Mixing Ratios in 67Zn Determined by Gamma-Gamma Angular Correlations"
 title_original: "Mixing Ratios in 67Zn Determined by Gamma-Gamma Angular Correlations"
-authors: ["Chr. Bargholtz, L. Eriksson and L. Gidefeldt"]
+authors: ["Chr Bargholtz", "L. Eriksson", "L. Gidefeldt"]
 aliases: ["bargholtz-1973-zn67-gamma-angular-correlations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "3d5fefc2e57358a56eb4775adeaf5247546b55ac5e4922db781d6faae4c958d4"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1007/BF01402159"
+journal: "Zeitschrift für Physik A Hadrons and nuclei"
+volume: "263"
+pages: "89--97"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "bargholtz_1973_mixing-ratios-determined"
 ---
 
 # Mixing Ratios in 67Zn Determined by Gamma-Gamma Angular Correlations

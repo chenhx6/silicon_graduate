@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_b
 raw_sha256: "231e1f031a4098feffa23254a9ddd26a67aaab2c95b2bfed9433a4891e7d1fbe"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Hyperfine Interactions"
+volume: "16"
+pages: "1043--1046"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "marshak_1983_precise-gamma-ray"
 ---
 
 # Precise Gamma-Ray Multipole Mixing Ratios Using Nuclear Orientation

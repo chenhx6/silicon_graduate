@@ -19,6 +19,7 @@ raw_file: "raw/papers/detectors/detector/LaBr3/2019_Mallaburn et al_A time-of-fl
 raw_sha256: "0ed4c0230b6dc3afc6a4889a7f040cdb20b1c93a8cea10104aade5dd49c964e6"
 raw_storage_status: "archived-local"
 archive_required: true
+citation_key: "mallaburn_2019_time-flight-correction"
 ---
 
 # A time-of-flight correction procedure for fast-timing data of recoils with varying implantation positions at a spectrometer focal plane

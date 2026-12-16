@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["A. Gallmann"]
+authors: ["A. Gallmann", "G. Guillaume", "N.E. Davison", "P. Wagner", "G. Franck"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1971
 doi: "10.1016/0375-9474(71)90430-1"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "fc59415ba82ee011eeafcebb9094695a517b5c411645f4966ccec4e2b567776c"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "166"
+pages: "271--284"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "gallmann_1971_polarisation-lineaire-rayonnements"
 ---
 
 # Polarisation linéaire de rayonnements γ émis dans la réaction ⁴⁶Ti(p,p′γ)

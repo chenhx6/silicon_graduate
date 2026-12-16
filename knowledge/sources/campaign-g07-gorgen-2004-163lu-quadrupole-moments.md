@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.69.031301
 arxiv:
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.69.031301
-citation_key:
+citation_key: "gorgen_2004_quadrupole-moments-wobbling"
 zotero_item_key:
 zotero_uri:
 library_file:
@@ -107,3 +107,7 @@ Agent self-audit：20 行与 PDF2/3 两表核对，原 PDF SHA 保持；
 ## Summary
 
 本页记录该原件实际提供的实验/模型信息与读取边界；核心数据/公式沿用上文原表locator，不作为新实验或作者代码复现。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-weak-branch-20261204|李智焕课程迁移中的弱带间分支、强度上限和过渡四极矩]]

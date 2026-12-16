@@ -116,3 +116,11 @@ See [[octupole-sum-rule-static-dynamic-identifiability]] for the closure relatio
 ## 2026-10-29 Day27 continuation cross-link
 
 [[radium-e3-multitransition-rotor-contrast]] evaluates the K=0 rotor prediction for the critical 2+->3- transition in 222Ra and 228Ra against Table I values, maintaining the starred-coupling and covariance boundaries.
+
+## 后续研究笔记（暂定推理）
+
+- [[butler-e1-e3-ledger-boundary|Butler 2020 E1/E2/E3 单位、相位与多跃迁边界]]
+- [[e3-direction-degeneracy-boundary|E3 跃迁方向、初态简并因子与闭合和规则边界]]
+- [[actinide-octupole-backbending-damping-and-delay|八极形变锕系核后弯推迟与科里奥利对解耦阻尼机制]]
+- [[n138-isotonic-octupole-collapse-and-barrier-dissolution|N=138同中子链八极形变猝灭与势垒融化微观机制：从226Ra刚性梨形转子到230U谐振八极振动]]
+- [[octupole-quadrupole-coupling-cross-mass-evolution|跨质量区八极—四极集体运动耦合与电偶极相消演化]]

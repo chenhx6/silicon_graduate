@@ -62,3 +62,7 @@ No polarization or lifetime measurement. Weak transitions give uncertain ADO val
 ## Evolution Log
 
 - 2026-08-11: created from Wang 2013 experiment details.
+
+## 相关研究与核验线索
+
+- **¹⁰⁴Ag 的 ADO 标定与带指认**　学位论文给出 50 MeV ¹¹B 束实验的角组和 ¹⁰⁴Ag 各带指认。复核 A、B 带跃迁时，应使用银核数据对应的 ADO 标定值，避免混用同文的锆核参照值。 [[wang-2014-high-spin-104ag-91-92zr|王志刚（2014）]]

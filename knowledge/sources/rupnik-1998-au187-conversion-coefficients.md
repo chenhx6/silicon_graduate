@@ -19,6 +19,14 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["187Hg", "187Au"]
 tags: [conversion-electrons, decay-spectroscopy, multipole-mixing]
+journal: "Physical Review C"
+volume: "58"
+pages: "771--795"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "rupnik_1998_levels-detailed-shape"
 ---
 
 # ¹⁸⁷Au 的 376.3 和 462.1 keV 内转换系数

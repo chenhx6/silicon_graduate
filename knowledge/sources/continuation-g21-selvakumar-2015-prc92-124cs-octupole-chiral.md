@@ -16,7 +16,7 @@ volume: 92
 pages: 064307
 doi: 10.1103/PhysRevC.92.064307
 canonical_source: "https://doi.org/10.1103/PhysRevC.92.064307"
-citation_key:
+citation_key: "selvakumar_2015_octupole-correlation-chiral"
 raw_file: raw/papers/gpt/query/20261107-continuation-G21/Selvakumar-2015-PRC-92-064307-124Cs.pdf
 raw_sha256: 0b820e626d237a3d42a52c167536b9ee4793464d9ec9a230ab0e9deb15641c77
 raw_storage_status: fully-archived-local

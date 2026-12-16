@@ -55,3 +55,7 @@ Use spontaneous symmetry breaking as a model-to-observable map, not as a direct 
 ## Review Status
 
 New concept page; review pending.
+
+## 相关研究与核验线索
+
+- **旋转核中自发对称性破缺的综述**　这份馆藏副本与 Frauendorf 2001 年综述同源，可查阅旋转核平均场与倾斜轴推转的讨论，引用时按一篇计。 [[book-frauendorf-spontaneous-symmetry-breaking-rotating-nuclei-copy|Stefan Frauendorf（2001）]]

@@ -20,6 +20,7 @@ detector_arrays: [gretina-segmented-hpge-quad-modules]
 data_status: operational-international-flagship
 sources: [atlas-gretina-152dy-ca48-191mev]
 tags: [gretina, greta, gamma-tracking, frib, atlas, lbnl]
+reaction_scope: "facility"
 ---
 
 # 美国伽马射线能量跟踪在束核阵列（GRETINA / GRETA）

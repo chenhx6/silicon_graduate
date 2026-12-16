@@ -20,6 +20,7 @@ detector_arrays: [agata-segmented-hpge-tracking-array]
 data_status: operational-international-flagship
 sources: [akkoyun-2012-agata-instrument-response, crespi-2013-agata-high-energy-doppler-response]
 tags: [agata, gamma-tracking, segmented-hpge, pulse-shape-analysis, relativistic-doppler]
+reaction_scope: "facility"
 ---
 
 # 先进伽马跟踪阵列（Advanced GAmma Tracking Array, AGATA）
@@ -53,3 +54,7 @@ AGATA 是欧洲大型核物理合作组研发的新一代 $4\pi$ 空间立体角
 ## Sources
 
 [[akkoyun-2012-agata-instrument-response]] 给出脉冲形状分析和跟踪响应。多普勒修正的实验条件见 [[crespi-2013-agata-high-energy-doppler-response]]。
+
+## 相关研究与核验线索
+
+- **AGATA 跟踪事件的分析度**　钯核库仑激发产生的偏振 γ 线用于检验前两次相互作用的重建，分析度还用到计算偏振和方位接受度修正。 [[melon-2014-agata-compton-polarimetry|AGATA modules as Compton polarimeters for the measurement of gamma-ray linear polarisation]]

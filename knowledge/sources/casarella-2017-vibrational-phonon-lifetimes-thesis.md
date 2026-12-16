@@ -21,6 +21,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["160Gd", "162Dy"]
 tags: ["DSAM-INS", "GRID", "lifetimes", "gamma-vibration", "multiphonon", "thesis"]
+school: "University of Notre Dame"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 CurateND 第1版题录，第2页列 Clark R. Casarella、题名、圣母大学博士学位及 2017 年4月。"
+citation_key: "casarella_2017_lifetime-feasibility-vibrational"
 ---
 
 # Casarella 2017：变形稀土核振动声子候选与寿命约束

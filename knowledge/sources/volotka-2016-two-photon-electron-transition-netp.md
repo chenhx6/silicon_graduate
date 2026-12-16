@@ -26,6 +26,7 @@ reactions: []
 observables: [two-photon-transition-probability, nuclear-excitation-rate, continuous-energy-sharing]
 methods: [relativistic-qed, dirac-hartree-fock, second-order-perturbation-theory]
 tags: [netp, nuclear-excitation, two-photon, non-resonant-matching, highly-charged-ions, isomeric-control]
+citation_key: "volotka_2016_excitation-two-photon"
 ---
 
 # Volotka et al. (2016): Nuclear Excitation by Two-Photon Electron Transition

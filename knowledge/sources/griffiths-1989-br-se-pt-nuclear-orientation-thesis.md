@@ -23,6 +23,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-griffiths-br-article-cro
 comparison_manifest_sha256: 63d782c3c8cc885800e03cc8af3756c1c7470aca732d803ca32cd4d58e738318
 nuclei: ["72Br", "73Br", "74Br", "75Br", "76Br", "77Br", "77Se", "192Pt"]
 tags: ["nuclear-orientation", "magnetic-moment", "triaxial-particle-rotor", "Compton-polarimetry"]
+school: "University of Oxford"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1–2页题名页和摘要均列 Austyn Glyn Griffiths、牛津大学博士学位及 1989 年 Michaelmas 学期。"
+citation_key: "griffiths_1989_orientation-studies-isotopes"
 ---
 
 # Griffiths 1989：Br 磁矩、Se 取向谱和 ¹⁹²Pt 相位限制

@@ -22,6 +22,7 @@ archive_required: true
 nuclei: [119Ba]
 observables: [DCO, Rac, polarization-asymmetry, angular-distribution, mixing-ratio, half-life]
 tags: [JUROGAM3, MARA, neutron-excitations, mixing-ratio, isomers]
+citation_key: "zheng_2021_neutron-excitations"
 ---
 
 # The \(^{119}\mathrm{Ba}\) angular observables and mixed-transition branches

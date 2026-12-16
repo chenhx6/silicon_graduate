@@ -70,3 +70,7 @@ IBM-1 不区分质子/中子玻色子；几何势能面由相干态映射得到�
 - 2026-07-01：记录 O(6)+三阶项的判据用途。
 - 2026-07-05：加入 RHB→IBM/IBFM 映射以及玻色子数非守恒的配对-三轴耦合扩展。
 - 2026-07-05：链接 Nomura 2022 的 IBM-2 core→IBFM low-spin alternative。
+
+## 相关研究与核验线索
+
+- **¹⁹⁶Pt 的 O(6) 极限检验**　Iachello 给出动力学极限下的能谱与跃迁关系，Casten 用低自旋能级和相对 E2 强度检验。两章援引的铂谱有共同来源。 [[iachello-1979-interacting-boson-model|F. Iachello（1979）]]、[[casten-1979-neutron-capture-model-tests|R. F. Casten（1979）]]

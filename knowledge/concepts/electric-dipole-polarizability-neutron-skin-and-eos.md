@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "核电偶极极化率（alpha_D）、中子皮厚度与状态方程对称能斜率（L）动力学"
-aliases: [电偶极极化率, alpha_D, 中子皮厚度, 状态方程对称能, 对称能斜率L, 质子反冲微观角散射, PREX实验, 中子星半径]
+aliases: ["电偶极极化率", "alpha_D", "电偶极极化率对中子皮厚度的约束", "状态方程对称能", "极化率对对称能斜率的约束", "质子反冲微观角散射", "PREX实验", "电偶极极化率与中子星半径"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -115,3 +115,9 @@ $$L \approx 420.0 \cdot \Delta r_{np}(^{208}\text{Pb})\ [\text{fm}] - 20.0\text{
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **锡与铅的电偶极极化率**　极前角质子散射需分离 E1 和自旋翻转 M1，¹²⁰Sn 的极化率积分还拼接了测量能区以外的光子数据。 [[von-neumann-cosel-2015-sn120-pb208-e1-response|Peter von Neumann-Cosel（2015）]]
+- **中子皮的互补约束**　比较电偶极极化率、弱探针与自旋偶极求和规则。由中子皮外推对称能斜率时需注明所用参数化。 [[dipole-polarizability-neutron-skin-and-nuclear-matter-eos|原子核电偶极极化率、中子皮厚度与核物质状态方程（EoS）]]、[[spin-dipole-resonances-and-neutron-skin|核自旋-偶极巨共振（SDR）、0-、1-、2-多极分解与中子皮厚度求和规则动力学]]、[[rmf-symmetry-energy-slope-and-neutron-star-eos|相对论平均场（RMF）非对称核物质对称能S(ρ)、密度斜率L与中子星物态方程（EOS）动力学]]
+- **铅的低能偶极强度归属**　分离 E1 与 M1 强度时须核对核素。题名提及 ²⁰⁸Pb，正文依据 ²⁰⁶Pb 靶散射初步重判的是 ²⁰⁷Pb 的辐射。 [[horen-harvey-hill-1979-pb-neutron-parity|D. J. Horen（1979）]]

@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Jamieson 2014 - 112Cd single-neutron transfer and negative-parity states"
-title_original: "The nuclear structure of 112Cd studied through the 111Cd(d,p)112Cd single neutron transfer reaction"
+title_original: "The nuclear structure of 112Cd studied through the 111Cd(d⃗,p)112Cd single neutron transfer reaction"
 aliases: []
 created: 2026-11-20
 updated: 2026-11-20
@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261120-jamieson-cd112-crosswalk/manifest.json
 nuclei: ["111Cd", "112Cd"]
 tags: [neutron-transfer, quadrupole-octupole-coupling, DWBA, ADWA, thesis]
+school: "University of Guelph"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Andrew Spencer Jamieson、圭尔夫大学理学硕士及 2014 年1月，第1–2页反应式中 d 上有矢量箭头。"
+citation_key: "jamieson_2014_studied-through-cddp"
 ---
 
 # Jamieson 2014：¹¹²Cd 的单中子转移与负宇称组态

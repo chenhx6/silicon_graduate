@@ -2,7 +2,7 @@
 type: "source"
 title: "Mixing ratios in 59Co determined by gamma-gamma angular correlations"
 title_original: "Mixing ratios in 59Co determined by gamma-gamma angular correlations"
-authors: ["L. Eriksson and L. Gidefeldt"]
+authors: ["L Eriksson", "L Gidefeldt"]
 aliases: ["eriksson-gidefeldt-1973-co59-mixing-ratios"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "9980470c3457e0a87e56d89c635eb0e8d08191d5b219fa94601fe84f7118ac0c"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1088/0031-8949/7/4/005"
+journal: "Physica Scripta"
+volume: "7"
+pages: "169--172"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "eriksson_1973_mixing-ratios-determined"
 ---
 
 # Mixing ratios in 59Co determined by gamma-gamma angular correlations

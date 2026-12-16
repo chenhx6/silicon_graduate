@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261120-tl193-rotational-interpretation/manifest.json
 nuclei: ["192Tl", "193Tl"]
 tags: [chirality, angular-distribution, linear-polarization, band-crossing, thesis]
+school: "Stellenbosch University"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Joram Ndayishimye、193Tl 题名、斯泰伦博斯大学博士学位及 2016 年3月。"
+citation_key: "ndayishimye_2016_multiple-chiral-bands"
 ---
 
 # Ndayishimye 2016：¹⁹²,¹⁹³Tl 的谱带与手征解释

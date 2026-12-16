@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "kraemer_2023_radiative-decay-clock"
 ---
 
 # Observation of the radiative decay of the 229Th nuclear clock isomer
@@ -67,3 +68,7 @@ Decay observed in solid crystals; crystal local field effects (macroscopic n^3 a
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 3 印 708 给小狭缝组合的统计与系统误差：148.71±0.06±0.41 nm，8.338±0.003±0.023 eV。汇总 Fig. 4 实在 PDF 4 印 709。PDF 7 对 MgF₂ 半衰期拟合使用母体半衰期、注入组成和本底。CaF₂ 的 Fig. 5 为 ²³¹Th 占位代理。
+
+## 相关研究与核验线索
+
+- **晶体与薄膜的适用条件**　比较晶体和薄膜中的辐射读出。受激辐射方案另有布居条件，需单独检验。 [[zhang-2024-thf4-thin-films-solid-state-clocks|Chuankun Zhang（2024）]]、[[tkalya-2011-nuclear-gamma-ray-laser|E. V. Tkalya（2011）]]

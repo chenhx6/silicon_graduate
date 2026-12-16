@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "pupeza_2021_extreme-ultraviolet-frequency"
 ---
 
 # Extreme-ultraviolet frequency combs for precision metrology and attosecond science

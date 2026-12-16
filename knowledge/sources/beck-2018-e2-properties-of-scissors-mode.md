@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1051_e
 raw_sha256: "2347a1340d720ed3b418221c37f4201b8461bb80963eb9adbf29babd33457dc3"
 raw_storage_status: archived-local
 archive_required: true
+journal: "EPJ Web of Conferences"
+volume: "178"
+pages: "02022"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "beck_2018_probing-scissors-mode"
 ---
 
 # Probing the E2 properties of the scissors mode with real photons

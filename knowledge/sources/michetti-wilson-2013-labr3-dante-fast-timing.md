@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["60Co", "60Ni", "152Eu", "152Sm"]
 tags: [fast-timing, LaBr3, DANTE, Compton-suppression, thesis]
+school: "University of Guelph"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Julian Michetti-Wilson、LaBr3(Ce) 题名、圭尔夫大学理学硕士及 2013 年5月。"
+citation_key: "michettiwilson_2013_characterization-labr-detectors"
 ---
 
 # Michetti-Wilson 2013：LaBr₃ 快定时与 DANTE 响应

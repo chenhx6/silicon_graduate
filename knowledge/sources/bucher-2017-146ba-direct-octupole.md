@@ -148,3 +148,12 @@ E1低态约束主要来自既有寿命/BR，与本次CoulEx的E3提取须分谱�
 | BU17-D26-005 | 两Ba的E3区间相容且报告中心均舍入为48 W.u.，不证明严格相等，也不单独区分静态局域形状与软八极相关。0+→3−与3−→0+的B相差7倍。 | observable-and-inference-boundary | direct-original-plus-angular-momentum-definition | PDF3; BU16 printed112503-4 | true |
 
 `supports` 占据驱动的E1/E3解耦解释；`limits` 精确相消百分比、实验符号与绝对E1拟合认证；`revises` 用F图相似直接代替transition-kernel求和。方法来源为 [[bernard-2016-144ba-sccm-octupole]]，综合见 [[octupole-mr-amr-evidence-gradient]]。Egido–Robledo1990 Ref35正文与生产核仍待取得；不补写不存在的质子/中子分项数值。
+
+## 后续研究笔记（暂定推理）
+
+- [[egido-robledo-retrieval-boundary|Egido–Robledo 1990 正文获取边界]]
+- [[ba-e1-dipole-cancellation-sensitivity-and-pairing-audit|富中子钡同位素（140-150Ba）电偶极相消点微观占据灵敏度与配对审计]]
+- [[octupole-ewsr-and-giant-resonance-partition|电八极能权求和规则（EWSR）与巨共振强度分配：从双幻核到稀土与锕系的微观系统学]]
+- [[e3-ewsr-transition-density-boundary|E3能量加权和规则、低能/高能八极共振与跃迁密度边界]]
+- [[global-octupole-be3-q3-experimental-benchmark-database|全核图直接电八极跃迁 B(E3) 与 Q3 实验基准数据库]]
+- [[two-phonon-octupole-multiplets-damping-and-coulex-suppression|两声子八极多重态的碎片化阻尼与库仑激发压低机制]]

@@ -16,7 +16,7 @@ volume: 113
 pages: 132502
 doi: 10.1103/PhysRevLett.113.132502
 canonical_source: "doi:10.1103/PhysRevLett.113.132502"
-citation_key:
+citation_key: "simpson_2014_yrast-seniority-isomers"
 raw_file: raw/papers/gpt/query/20261107-round2-sn136-seniority/simpson-2014-yrast-6-seniority-isomers-136-138sn.pdf
 raw_sha256: 4c00e2d46c3a75e48e9809c8dd7c676db36cd14fa60237f5901a460d05bb8415
 archive_required: true

@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["175Au", "174Pt", "175Pt"]
 tags: ["RDDS", "DDCM", "recoil-decay-tagging", "shape-coexistence", "thesis"]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Heidi Watkins、175Au、174Pt 和 175Pt 题名、利物浦大学博士学位及 2011 年。"
+citation_key: "watkins_2011_lifetime-probing-shape"
 ---
 
 # Watkins 2011：¹⁷⁵Au、¹⁷⁴Pt、¹⁷⁵Pt 的反冲标记寿命

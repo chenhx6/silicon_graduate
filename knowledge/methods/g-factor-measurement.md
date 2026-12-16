@@ -51,3 +51,8 @@ This method does not by itself fix a universal Gaussian alignment width for unre
 ## Sources
 
 - [[gray-2020-hyperfine-fields-g-factor-measurements]]
+
+## 相关研究与核验线索
+
+- **瞬态场进动的磁矩标尺**　铱同位素和 ¹⁶⁹Tm 都将角关联与瞬态场测量结合，提取绝对磁矩时须追溯所用参照态和标定值。 [[ir191-ir193-low-excitation-electromagnetic-properties|E. Bezakova（2000）]]、[[robinson-1999-tm169-magnetic-moments|M. P. Robinson（1999）]]
+- **低温取向中的超精细场标定**　溴、碘的磁矩测量说明晶格位点和超精细场如何影响取向分析，样品间迁移标定须核对制备条件。 [[griffiths-1989-br-se-pt-nuclear-orientation-thesis|Austyn Glyn Griffiths（1989）]]、[[i123-i125-nuclear-orientation-magnetic-resonance|E. Schoeters（1979）]]

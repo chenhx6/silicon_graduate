@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Rupnik 1994 - 187Hg decay and the structure of 187Au"
-title_original: "Complete Spectroscopy in the Mercury-187m,g Decay: The Structure of Gold-187"
+title_original: "Complete Spectroscopy in the 187m,gHg Decay: The Structure of 187Au"
 aliases: []
 created: 2026-11-21
 updated: 2026-11-21
@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["187Hg", "187Au"]
 tags: ["decay-spectroscopy", "conversion-electrons", "shape-coexistence", "E0"]
+school: "Louisiana State University and Agricultural and Mechanical College"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 LSU 馆藏题录，第6页博士论文题名页列 Dubravka Rupnik、学校全称、187m,gHg 和 187Au 及 1994 年5月。"
+citation_key: "rupnik_1994_complete-mghg-decay"
 ---
 
 # Rupnik 1994：¹⁸⁷Hg 两母态衰变与 ¹⁸⁷Au 谱学

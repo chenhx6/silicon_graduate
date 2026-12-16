@@ -102,3 +102,8 @@ W. Tawseef 等，*Microscopic investigation of magnetic and antimagnetic rotatio
 - **P0: none identified.** 官方 DOI、arXiv 全文、哈希与元数据已全量交叉对账；未发现任何阻断项。
 - **P1:** 微观波函数混合与半经典几何剪刀角的对应关系在论文中为定性讨论；未提供数字化多组态投影振幅表。
 - **P2/P3:** citation_key 暂空；保持标准 schema 规范。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-pauli-valence-truncation-and-core-extension|反磁转动价空间泡利截断与核芯参与延缓闭合机制]]
+- [[amr-to-mr-topological-bifurcation-and-deformation-selection|反磁转动向磁转动的拓扑分岔与四极形变选择定则：Cd同位素共存反常与跨质量区机制裁决]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "5950a56d1e469ccb763307f7cd90bad4ca2743adc370cf6fcb2e405a24717533"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Data Sheets"
+volume: "113"
+pages: "1871--2111"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "baglin_2012_data-sheets"
 ---
 
 # Nuclear Data Sheets for A = 192

@@ -59,3 +59,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py coexpes --preset 130Ba_triax
 
 - [[book-bohr-mottelson-nuclear-structure-vol2]]：BM2-10、BM2-13及其精确页码。
 - `system/scripts/analysis/cranked_triaxial_shape_coexistence_pes_engine.py`：本地演示实现，不是外部物理证据。
+
+## 相关研究与核验线索
+
+- **推转势能面的形状极小**　¹³⁷Pm 的顺排与交错可同不同频率下的极小值比较，¹⁵³Ho 的长、扁形共存解释还依赖粒子–转子模型的核芯选择。 [[dhal-2012-pm137-shape-evolution|Shape evolution in odd-A ¹³⁷Pm]]、[[ho153-shape-coexistence|Dibyadyuti Pramanik（2016）]]
+- **奇质量金同位素的推转形变演化**　¹⁹⁵Au 的在束谱学给出新的能级和连接。沿金同位素链比较质子 h₁₁/₂ 空穴带时，三轴角和向扁椭形状演化的趋势来自总 Routhian 面计算。 [[wang-2013-high-spin-195au-195pt|王思成（2013）]]

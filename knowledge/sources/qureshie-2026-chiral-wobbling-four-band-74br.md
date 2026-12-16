@@ -84,3 +84,7 @@ PDF1摘要与背景；PDF2 Hamiltonian/参数；PDF3 Figs.1–4；PDF4 Figs.5–
 PDF 3 Fig. 1 的实验面板仅 B1–B3，沿用 Guo 等 2024。B4 来自 TPSM/PTR 计算，且两模型用不同形变输入。PDF 4 Fig. 7 的 B4→B2 预测主要为 E2；B4→B3 的强度份额有交错与多个 >50% 点。
 
 模型的 RMS 角动量分量无相位信息，尚需实验约束第四带与带间线。
+
+## 后续研究笔记（暂定推理）
+
+- [[chiral-wobbling-extreme-spin-phase-space|极端自旋下核手征性与摆动运动的相空间共存与演化解耦：136Nd转动相变与74Br剪刀淬灭机制]]

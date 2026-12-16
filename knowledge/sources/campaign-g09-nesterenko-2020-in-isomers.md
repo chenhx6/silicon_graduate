@@ -17,7 +17,7 @@ pages: 135642
 doi: "10.1016/j.physletb.2020.135642"
 language: en
 canonical_source: "doi:10.1016/j.physletb.2020.135642"
-citation_key:
+citation_key: "nesterenko_2020_penning-trap-techniques"
 raw_file: "raw/papers/gpt/query/20261107-campaign-G09/Nesterenko_2020_PLB_808_135642_128In_130In_isomers.pdf"
 raw_sha256: cc0999c3ef1facb24725ca119e0852c2d1b94df4100fe0c847f20ffec1b31022
 archive_required: true

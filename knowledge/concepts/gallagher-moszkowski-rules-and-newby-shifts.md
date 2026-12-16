@@ -133,3 +133,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py gm \
 - [[chiral-geometry-tilted-axis-cranking-and-aplanarity]]：奇奇核中高 $j$ 质子粒子与中子空穴的相互取向正是手征几何的母体；
 - [[nuclear-k-isomers-and-hindrance-systematics]]：利用 GM 定则预言的高 $K$ 构型（如 $K_+$）往往构成核素图中的长寿命 $K$-同质异能素；
 - [[signature-inversion-and-triaxial-pn-interaction]]：当三轴形变增强时，单核子波函数的 Nilsson 表象与推转角动量对齐发生强非线性纠缠。
+
+## 相关研究与核验线索
+
+- **²³⁸Np 的耦合伙伴**　俘获和转移谱可对照平行、反平行耦合带。讨论 K 为零的带头位移时，还须保留未见零自旋成员的限制。 [[kern-et-al-1979-np238-reaction-spectroscopy|Jean Kern（1979）]]
+- **¹⁶⁶Ta 的两准粒子带与 K 耦合伙伴**　¹⁶⁶Ta 四条带的转动惯量和顺排可检验质子、中子组态。另一种 K 耦合所对应的未观测伙伴带只有推转模型预言。 [[zhang-2016-two-quasiparticle-bands-166ta|Zhen-Hua Zhang（2016）]]

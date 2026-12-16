@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_B
 raw_sha256: "c97319a05703b8b04571cba92c230dda6d74e884bea2492fe2a4aef02621a054"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Lettere al Nuovo Cimento"
+volume: "1"
+pages: "77--80"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "oliva_1971_mixtures-energy-transitions"
 ---
 
 # Evidence for E1-M2 and M1-E2 Mixtures in High-Energy γ-Transitions

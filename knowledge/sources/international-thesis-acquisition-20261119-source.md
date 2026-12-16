@@ -134,3 +134,7 @@ The boundaries below remain in force. Source registration, partial extraction an
 ## Extracted Pages
 
 Final closed ledger and individual title/frontmatter locators below. The archived original, not this summary, is the numerical/quotation authority.
+
+## 后续研究笔记（暂定推理）
+
+- [[nuclear-spectroscopy-literature-learning-framework-20261119|核结构文献深入学习：证据链与迁移框架]]

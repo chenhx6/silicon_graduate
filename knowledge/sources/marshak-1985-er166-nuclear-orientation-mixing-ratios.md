@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_b
 raw_sha256: "8a6ca04786b4f1d2efb95be9804289d27cc2153aceb6c09b5ad5903f9b99ea66"
 raw_storage_status: "archived-local"
 archive_required: true
+journal: "Hyperfine Interactions"
+volume: "22"
+pages: "413--421"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "marshak_1985_gamma-ray-multipole"
 ---
 
 # Marshak 1985 · ¹⁶⁶Er 核取向与混合比

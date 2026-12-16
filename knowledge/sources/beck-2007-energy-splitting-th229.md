@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "beck_2007_energy-splitting-ground"
 ---
 
 # Energy Splitting of the Ground-State Doublet in the Nucleus 229Th

@@ -1,7 +1,7 @@
 ---
 type: research-note
 title: "奇A变形核剪刀模猝灭与剧烈碎裂微观机制：费米面Nilsson轨道泡利阻塞对决3准粒子态密度雪崩"
-aliases: [odd-a-scissors-mode-pauli-blocking-and-fragmentation, odd-A scissors mode quenching, Day27 odd-A scissors]
+aliases: ["odd-a-scissors-mode-pauli-blocking-and-fragmentation", "odd-A scissors mode Pauli blocking and fragmentation", "Day27 odd-A scissors"]
 created: 2026-10-30
 updated: 2026-10-30
 status: ai-draft

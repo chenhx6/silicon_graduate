@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核电偶极极化率、中子皮厚度与核物质状态方程（EoS）"
-aliases: [电偶极极化率, 中子皮厚度, 对称能斜率L, 核物质状态方程, PREX与中子星物理]
+aliases: ["电偶极极化率与中子皮关联", "中子皮厚度", "核物质状态方程与对称能斜率", "核物质状态方程", "PREX与中子星物理"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -84,3 +84,7 @@ $$\Delta R_{np} \equiv \langle r_n^2 \rangle^{1/2} - \langle r_p^2 \rangle^{1/2}
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **从中子皮到对称能斜率**　可在同一组相对论平均场参数下比较偶极极化率、中子皮厚度和对称能斜率 L 的相关性。向中子星密度外推时还需指定高密度状态方程。 [[rmf-symmetry-energy-slope-and-neutron-star-eos|相对论平均场（RMF）非对称核物质对称能S(ρ)、密度斜率L与中子星物态方程（EOS）动力学]]

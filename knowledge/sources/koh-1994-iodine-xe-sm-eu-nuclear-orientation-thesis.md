@@ -23,6 +23,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-koh-iodine-orientation-c
 comparison_manifest_sha256: 03850b8f2bb8f5006b460321e1594298a41e71e16545b128a04811eebaa3cf48
 nuclei: ["133I", "135I", "133Xe", "135Xe", "138Eu", "139Sm", "141Sm", "143Sm"]
 tags: ["nuclear-orientation", "NMR-ON", "mixing-ratio", "triaxial-particle-rotor"]
+school: "University of Oxford"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Young Koh、碘钐铕题名及副题、牛津大学博士学位与 1994 年 Michaelmas 学期。"
+citation_key: "koh_1994_studies-involving-polarised"
 ---
 
 # Koh 1994：碘衰变取向谱与 Sm/Eu 粒子转子计算

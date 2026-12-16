@@ -96,3 +96,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py timefit --preset prompt_cali
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **延迟谱卷积与质心差的对照**　³⁷S 的寿命来自 β–γ 延迟谱卷积，¹⁴³Eu 使用反序门质心差。两次采集各有独立的定时响应。 [[wang-kailong-2017-37s-143eu-lifetimes-thesis|王凯龙（2017）]]

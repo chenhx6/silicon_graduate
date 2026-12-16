@@ -129,3 +129,7 @@ H_{\rm Nil} = \frac{p^2}{2M} + \frac{1}{2}M\left[\omega_\perp^2 (x_1^2 + x_2^2) 
 - [[nilsson-deformed-shell-model-dynamics]]：Nilsson 变形壳模型哈密顿量对角化与单粒子轨道动力学。
 - [[bm2-particle-rotor-adiabatic-coriolis-contract]]：BM-II 附录 4A 轴对称粒子–转子绝热基与非绝热 Coriolis 耦合合同。
 - [[book-casten-nuclear-structure-simple-perspective]]：R. F. Casten, *Nuclear Structure from a Simple Perspective*, Chapter 7 (Nilsson Model) & Chapter 8 (Coriolis Coupling).
+
+## 相关研究与核验线索
+
+- **俘获与转移对同一末态的选择**　比较 ¹⁴⁵Sm 各态的初级 γ 强度与转移强度时，两组数据各有归一方式、能量修正和弱线检出限。 [[warner-davidson-gelletly-1979-sm144-capture-transfer|D. D. Warner（1979）]]

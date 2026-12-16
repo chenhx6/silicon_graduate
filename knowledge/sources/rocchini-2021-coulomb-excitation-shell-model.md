@@ -2,7 +2,7 @@
 type: "source"
 title: "Low-Energy Coulomb Excitation for the Shell Model"
 title_original: "Low-Energy Coulomb Excitation for the Shell Model"
-authors: ["M. Rocchini and M. Zielińska"]
+authors: ["Marco Rocchini", "Magda Zielińska"]
 aliases: ["rocchini-2021-coulomb-excitation-shell-model"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "7d4fe3da0e174791d40620cad3f0f242633f603c4d392fdd319e386b99b50182"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.3390/physics3040078"
+journal: "Physics"
+volume: "3"
+pages: "1237--1253"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "rocchini_2021_energy-coulomb-excitation"
 ---
 
 # Low-Energy Coulomb Excitation for the Shell Model

@@ -186,3 +186,14 @@ All F01 claims were reviewed by the user on 2026-07-13; `needs_review` is cleare
 ## 2026-11-22 — 馆藏版本与证据复核
 
 馆藏刊本 PDF 1–52 对应印刷 463–514。PDF 4（印 466）的运动学与动力学惯量分别使用角动量比值与对频率的导数。PDF 22–23（印 484–485）的手征取向由推转平均场给出，实验室双带仍涉及量子混合、隧穿及恢复对称性。PDF 25–26 将剪刀合拢与横向磁矩相消的情形分开。综述的图例继续沿各自原实验追溯。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-anharmonic-four-blade-vibrations-and-zero-point-fluctuations|AMR 四叶片非简谐角振动与零点量子涨落]]
+- [[finite-range-shears-interaction-and-frequency-quenching|磁转动中有限力程剪刀相互作用与转动频率淬灭机制]]
+- [[mr-amr-to-superdeformation-bifurcation-phase-diagram|高自旋磁转动向超形变转动的拓扑分岔与相图动力学]]
+- [[tac-3d-tilt-angles-and-axis-ratio-evolution|磁转动中微观三维推转空间取向角与轴比演化机制]]
+- [[octupole-chiral-signature-splitting-and-simplex-restoration|八极—手征复合核中旋称劈裂与单纯形恢复的动力学微观相互作用]]
+- [[relativistic-pss-and-drip-line-breakdown|相对论赝自旋对称性（PSS）跨质量区演化与中子滴线破缺机制：Ginocchio条件、表面弥散度膨胀与能级倒转]]
+- [[cranked-qrpa-chiral-octupole-vibrational-phonons|三轴八极变形核中推转准粒子随机相位近似（Cranked QRPA）与手征-八极微振声子谱]]
+- [[mr-quasiparticle-effective-mass-and-rotational-flow-back-reaction|磁转动中微观准粒子有效质量与转动坐标系流场反作用机制]]

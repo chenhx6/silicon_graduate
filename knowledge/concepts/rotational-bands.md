@@ -45,3 +45,8 @@ Frauendorf 2001 uses smooth transition energies, electromagnetic links and gradu
 
 - [[de-voigt-dudek-szymanski-1983-high-spin-phenomena]]
 - [[frauendorf-2001-spontaneous-symmetry-breaking-rotating-nuclei]]
+
+## 相关研究与核验线索
+
+- **低位转动带的编组**　¹⁶⁸Er、¹⁵⁴Eu 和 ²³¹Th 以 γ 线和转换电子等资料排列带成员，具体组态与带间相互作用还需模型检验。 [[davidson-et-al-1979-er168-intrinsic-excitation|W. F. Davidson（1979）]]、[[prokofjev-et-al-1979-eu154-low-lying-levels|P. T. Prokofjev（1979）]]、[[white-et-al-1979-th231-capture-levels|D. H. White（1979）]]
+- **⁶⁹Ga 的准集体转动候选**　三条高自旋正宇称序列含有拉伸 E2 跃迁，可用动力学转动惯量与邻核比较。判定集体性强弱还需这些能级的寿命或绝对跃迁强度。 [[campaign-g04-idoko-2025-69ga-highspin|F. E. Idoko（2025）]]

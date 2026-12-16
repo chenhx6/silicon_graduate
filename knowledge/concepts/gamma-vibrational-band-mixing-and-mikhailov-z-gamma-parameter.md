@@ -54,3 +54,7 @@ PDF173／printed151 与 PDF184／printed162 保留不同耦合贡献及不同内
 
 - [[book-bohr-mottelson-nuclear-structure-vol2]]：BM2-5、BM2-12。
 - [[bm2-rotational-intrinsic-coupling-and-mikhailov-contract]]：参数定义、分支与来源边界。
+
+## 相关研究与核验线索
+
+- **γ 带向基带的混合检验**　¹⁶⁸Er 的亚壳转换线约束多极混合幅值，钨、锇的同母态 E2 分支比则检验带混合参数能否跨支路共用。 [[gelletly-1985-er168-gamma-ground-mixing|M1-E2 mixing ratios of gamma-ground transitions in ¹⁶⁸Er]]、[[svoren-1974-w184-os186-os188-band-mixing-thesis|Michael David Svoren（1974）]]

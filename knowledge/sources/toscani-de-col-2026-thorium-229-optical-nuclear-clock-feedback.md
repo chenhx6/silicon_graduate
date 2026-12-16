@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "col_2026_thorium-optical-clock"
 ---
 
 # A thorium-229 optical nuclear clock with feedback loop

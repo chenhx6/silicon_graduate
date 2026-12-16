@@ -12,7 +12,7 @@ title_original: "100 years of nuclear isomers—then and now"
 authors: [Philip Walker, Zsolt Podolyák]
 journal: "Physica Scripta"
 year: 2020
-citation_key:
+citation_key: "walker_2020_years-isomersthen-now"
 volume: 95
 issue: 4
 pages: "044004"

@@ -22,6 +22,11 @@ archive_required: true
 nuclei: [219Rn, 215Po]
 observables: [alpha-gamma-linear-polarization, directional-correlation, E2-M1-mixing-ratio, internal-conversion]
 tags: [alpha-decay, gamma-polarization, nuclear-orientation, mixing-ratio]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "krien_1970_determination-spins-decay"
 ---
 
 # α–γ polarization and mixed transitions in \(^{215}\mathrm{Po}\)

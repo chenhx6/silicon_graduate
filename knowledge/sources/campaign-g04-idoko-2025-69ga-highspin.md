@@ -12,12 +12,16 @@ reading_depth: deep-read
 title_original: "High-spin spectroscopy and the onset of quasicollective structures in 69Ga"
 year: 2025
 canonical_source: "https://arxiv.org/abs/2510.01423"
-citation_key: ""
+citation_key: "idoko_2025_onset-quasicollective-structures"
 raw_file: "raw/papers/gpt/query/20261107-campaign-G04/idoko-2025-69ga-highspin.pdf"
 raw_sha256: "0435aca5d4bc736de8d9d94a81a2e852808bc940bb6505339bf3b16672f13b4a"
 tags: ["experiment-ingest", "high-spin", "69ga", "quasicollective", "tac-cdft", "shell-model", "a60-a80-transfer"]
 authors: ["F. E. Idoko", "A. D. Ayangeakaa", "N. Sensharma", "C. J. Chiara", "S. Zhu", "E. A. McCutchan", "A. Saracino", "R. V. F. Janssens", "H. M. Albers", "S. Balderrama", "L. Canete", "J. Carroll", "M. P. Carpenter", "P. A. Copp", "D. T. Doherty", "P. Golubev", "D. J. Hartley", "A. B. Hayes", "Y. Hrabar", "H. Jayatissa", "M. Miranda", "C. Muller-Gatermann", "N. N. O'Briant", "M. Siciliano", "F. G. Kondev", "T. M. Kowalewski", "T. Lauritsen", "W. Reviol", "D. Rudolph", "J. Rufino", "D. Seweryniak", "J. R. Vanhoy", "W. B. Walters", "G. L. Wilson"]
 arxiv: "2510.01423"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # Idoko等：69Ga高自旋准集体结构

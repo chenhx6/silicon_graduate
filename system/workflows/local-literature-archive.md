@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: local-literature-archive
-updated: 2026-11-07
+updated: 2026-12-16
 ---
 
 # 智能体本地文献馆藏
@@ -93,8 +93,9 @@ updated: 2026-11-07
 关联，按适用部分修正，保留修正前后差异。归属不明时只记录待核关系。
 
 登记、下载或索引全文不表示阅读，不批量建 source、生成 citation key 或提高
-reading_depth。学习状态以既有 source 为准；`review_status`、`needs_review` 和
-人工审核历史不参与排序或知识使用判断。统计维度允许交叉，文件数不当作文献数，
+reading_depth。学习状态以既有 source 为准。检索、筛选、排序及知识使用均忽略
+`review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核历史。
+统计维度允许交叉，文件数不当作文献数，
 source 关联数不当作已读数。
 
 ## 查询与获取路由

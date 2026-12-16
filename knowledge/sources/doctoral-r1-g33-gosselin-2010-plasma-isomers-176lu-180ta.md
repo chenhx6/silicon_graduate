@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.81.055808
 arxiv: 1005.2151v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.81.055808
-citation_key: ''
+citation_key: "gosselin_2010_modification-transitions-stellar"
 raw_file: raw/papers/gpt/query/20261108-foundations-G33/gosselin-2010-176lu-180ta-plasma-transitions.pdf
 raw_sha256: ee1165a0508ddbab27d648f5a02e47e4ecc6c97ebe0f6ea53efb818b93c932fa
 archive_required: true

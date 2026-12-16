@@ -85,7 +85,7 @@ $$
 =\sum_i p_i\left(\frac{n_i}{A p_i+b}-1\right)=0.
 $$
 
-其导数为 $-\sum_i n_i p_i^2/(A p_i+b)^2\leq0$；若 $A=0$ 的 score 已非正，约束 MLE 为零，否则求唯一内部根。对正本底可用 $A_{\rm upper}=\sum_i n_i/\sum_i p_i$ 括住根，无固定面积扫描上限。若 $b=0$ 且数据有模型支撑，$\hat A=\sum_i n_i/\sum_i p_i$。这些是本任务对固定模板模型的解析推导，不是教材报告的实验结果。
+其导数为 $-\sum_i n_i p_i^2/(A p_i+b)^2\leq0$；若 $A=0$ 的 score 已非正，约束 MLE 为零，否则求唯一内部根。对正本底可用 $A_{\mathrm{upper}}=\sum_i n_i/\sum_i p_i$ 括住根，无固定面积扫描上限。若 $b=0$ 且数据有模型支撑，$\hat A=\sum_i n_i/\sum_i p_i$。这些是本任务对固定模板模型的解析推导，不是教材报告的实验结果。
 
 ## Counter-evidence and Competing Interpretations
 
@@ -97,15 +97,15 @@ $$
 
 这是对零道作修改的 Neyman 型损失，并非标准 $1/n_i$ 在零道处的定义。它对向下涨落给出较大数据权重，会使许多模型的归一化估计偏低；偏差大小和符号仍取决于本底、信号形状、约束与零道处理。Behnke–Moneta Eqs.(2.92–2.93) 的自由总归一化结论不能原样移植到有固定非零本底的净峰面积上。没有通用的固定百分比范围，也不能断言任意低计数拟合都会下偏。
 
-对一次生成的数据，$\hat A-A_{\rm true}$ 是 **single-realization estimation error**。方法偏差是重复实验的
+对一次生成的数据，$\hat A-A_{\mathrm{true}}$ 是 **single-realization estimation error**。方法偏差是重复实验的
 
 $$
-\operatorname{Bias}(\hat A)=E[\hat A]-A_{\rm true}.
+\operatorname{Bias}(\hat A)=E[\hat A]-A_{\mathrm{true}}.
 $$
 
-若另做 $R$ 次模拟，应报告 ensemble 的 $\overline{\hat A}-A_{\rm true}$、Monte Carlo 标准误 $s_{\hat A}/\sqrt R$、RMS error、边界命中率及区间覆盖率，并说明 $R$、生成模型、种子和拟合失败处理；$A_{\rm true}=0$ 时百分比偏差无定义。当前 API 只生成一个 realization，不输出 ensemble bias。
+若另做 $R$ 次模拟，应报告 ensemble 的 $\overline{\hat A}-A_{\mathrm{true}}$、Monte Carlo 标准误 $s_{\hat A}/\sqrt R$、RMS error、边界命中率及区间覆盖率，并说明 $R$、生成模型、种子和拟合失败处理；$A_{\mathrm{true}}=0$ 时百分比偏差无定义。当前 API 只生成一个 realization，不输出 ensemble bias。
 
-MLE 本身也可有边界偏差：单 bin、已知 $b>0$ 时，$\hat A=\max(0,n-b)/p$；在 $A_{\rm true}=0$，$n\sim\operatorname{Pois}(b)$，这个非负估计量以正概率取正值，因此 $E[\hat A]>0$。这是本任务的精确反例，足以否定「正确 Poisson 似然保证所有小样本估计严格无偏」，与 Behnke–Moneta §2.3.2 相容。
+MLE 本身也可有边界偏差：单 bin、已知 $b>0$ 时，$\hat A=\max(0,n-b)/p$；在 $A_{\mathrm{true}}=0$，$n\sim\operatorname{Pois}(b)$，这个非负估计量以正概率取正值，因此 $E[\hat A]>0$。这是本任务的精确反例，足以否定「正确 Poisson 似然保证所有小样本估计严格无偏」，与 Behnke–Moneta §2.3.2 相容。
 
 ## Discriminating Observables
 
@@ -114,7 +114,7 @@ MLE 本身也可有边界偏差：单 bin、已知 $b>0$ 时，$\hat A=\max(0,n-
 $$
 \lambda(A)=\frac{\mathcal L(A,\hat{\hat\eta}(A))}
 {\mathcal L(\hat A,\hat\eta)},\qquad
--2\ln\lambda(A)=C_{\rm prof}(A)-C_{\min}.
+-2\ln\lambda(A)=C_{\mathrm{prof}}(A)-C_{\min}.
 $$
 
 当前模型没有自由 nuisance，所以返回的是固定形状、本底条件下的一维 likelihood-ratio interval，也是无 nuisance 的 profile 特例。上下端点分别解 $\Delta C=1$，若下端点越过物理边界则保留零；不以对称 `+/-` 取代。$\Delta C=1$ 与约 $3.84$ 分别对应**正则大样本单参数**约 68% 与 95% 双侧区间，有限计数或边界处不能直接声明这些覆盖率。给定阈值的似然等高区间也不是自动得到的 Feldman–Cousins 置信带或 95% 单侧上限；后者必须明确统计量、ordering 与覆盖率校准。
@@ -132,8 +132,8 @@ $$
 
 $$
 q_0\ \overset{H_0}{\sim}\ \tfrac12\delta_0+\tfrac12\chi^2_1,\qquad
-p_{0,\rm local}\simeq1-\Phi(\sqrt{q_0}),\quad
-Z_{\rm local,asym}\simeq\sqrt{q_0}\quad(q_0>0).
+p_{0,\mathrm{local}}\simeq1-\Phi(\sqrt{q_0}),\quad
+Z_{\mathrm{local,asym}}\simeq\sqrt{q_0}\quad(q_0>0).
 $$
 
 这不是把边界当作正则内部点套用 Wilks 的完整 $\chi^2_1$ 分布。Cowan **v3 PDF** p.14 Eq.(49)、p.15 Eqs.(51–53) 是所用原式。$q_0=0$ 有概率原子，本实现明示采用包含等号的尾概率 $p=1$ 与「无正向超额」$Z=0$ 约定；此点的 $Z$ 不再按 $\Phi^{-1}(1-p)$ 换算。若沿用 Cowan Eq.(52) 的 $1-F(0)$ 约定会得到 $p=0.5$，两者均不得被误写为正向证据。
@@ -185,3 +185,9 @@ python3 -m unittest discover -s system/tests -p test_poisson_peak_inference.py
 - [[book-bonamente-statistics-scientific-data]]：原件支持 Cash 统计量及稀疏数据的校准边界。
 - [[cowan2011-asymptotic-likelihood-tests]]：本轮留档的作者 PDF，支持非负信号检验及渐近 local significance。
 - [[baker-cousins-1984-histogram-fits]]：历史方法入口，其待审定量练习未作为本页结论依据。
+
+## 相关研究与核验线索
+
+- **弱俘获峰的邻线干扰**　元素含量和能量分辨率会改变特征峰的检出能力。钾、硫近邻线的例子说明何时应改用较弱但分离更好的伴随线。 [[greenwood-1979-capture-gamma-elemental-analysis|R. C. Greenwood（1979）]]、[[jurney-1979-thermal-capture-elemental-analysis|Edward T. Jurney（1979）]]
+- **弱峰搜索中的选窗偏差**　课程用实测旁带构造注入与零信号模拟。若在同一张谱上挑选得分最高的拟合窗，校准误报率时也要重复选窗和选择本底模型的步骤。 [[li-zhihuan-dssd-ambiguity-and-sparse-fits-20261202|李智焕实验课 DSSD 多解传播与少计数拟合选窗]]
+- **侧窗本底与弱峰区间覆盖率**　侧窗计数有限时，每个假定信号率都对应一次本底重新拟合。零计数和负的净峰估计可用来检验物理边界处的区间覆盖率。 [[rolke-lopez-conrad-2005-on-off-coverage|Rolke、López 与 Conrad 的计数剖面似然及覆盖率]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "9e64a676fba0cdc100a917c74b1fe9c471b8fdb924369cdabc4d7e5bd2ae5562"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "683"
+pages: "108--144"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "gorgen_2001_magnetic-rotation"
 ---
 
 # Magnetic rotation in ¹⁹⁷Pb and ¹⁹⁸Pb

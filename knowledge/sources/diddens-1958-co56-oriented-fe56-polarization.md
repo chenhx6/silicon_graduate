@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["56Co", "56Fe", "56Mn"]
 tags: ["linear-polarization", "angular-distribution", "mixing-ratio", "nuclear-orientation"]
+journal: "Nuclear Physics"
+volume: "5"
+pages: "58--88"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "diddens_1958_angular-distribution-linear"
 ---
 
 # Diddens 等 1958：⁵⁶Co 核取向、⁵⁶Fe 线偏振与混合比

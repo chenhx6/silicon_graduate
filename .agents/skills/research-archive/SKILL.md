@@ -97,7 +97,7 @@ independent evidence.
 
 ## Failure handling
 
-- Missing raw file: stop at access/readiness boundary and leave `needs_review: true`.
+- Missing raw file: record the missing evidence and the resulting limit on the claim. Preserve any historical review annotations.
 - Hash mismatch: treat the artifact as a new version; do not silently update the
   source page's hash.
 - URL-only source: it may support a search lead, but it does not satisfy the

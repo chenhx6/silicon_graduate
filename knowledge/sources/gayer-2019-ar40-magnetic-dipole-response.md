@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "844a0b847c15c35d87540e171bca0b51288cd761336d5148774d12876b80a998"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "100"
+pages: "034305"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "gayer_2019_response-benchmark-neutrino"
 ---
 
 # Experimental M1 response of ⁴⁰Ar as a benchmark for neutrino-nucleus scattering calculations

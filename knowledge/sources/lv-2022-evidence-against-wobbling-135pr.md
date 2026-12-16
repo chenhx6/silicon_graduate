@@ -151,7 +151,7 @@ Covered scope: 出版主文 PDF 1–6 及 supplementary material PDF 1–7。视
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
 | LV22P-D18-2 | Table1三条线δ=-.47/-.37/-.31来自本次P/Rac与角分布联合分析；813的.12(.08)是沿这些分支输入得到的派生BE2out/in。它不是独立寿命或绝对矩阵元，且误差/response/branch协方差未在本任务重建。 | reported-result-and-dependence | direct-and-boundary | PDF3 Table1；PDF2–4 methods | true |
-| LV22P-D18-3 | 作者以|δ|<1、M1主导和QTR再现把低带解释为tilted precession并反对原wobbling解释；这是该核/该实验的结构结论。把它推广为所有低自旋wobbling的排除，或把.12与旧.843的7倍差写成无模型条件的实验CI，均超出来源。 | author-interpretation-boundary | direct-and-boundary | PDF1 abstract；PDF3–5 discussion/summary | true |
+| LV22P-D18-3 | 作者以$\lvert\delta\rvert<1$、M1主导和QTR再现把低带解释为tilted precession并反对原wobbling解释；这是该核/该实验的结构结论。把它推广为所有低自旋wobbling的排除，或把.12与旧.843的7倍差写成无模型条件的实验CI，均超出来源。 | author-interpretation-boundary | direct-and-boundary | PDF1 abstract；PDF3–5 discussion/summary | true |
 
 ## Day20 checkpoint041：135Pr对立解释、相对强度与模型文字
 
@@ -201,7 +201,7 @@ Covered scope: 出版主文 PDF 1–6 及 supplementary material PDF 1–7。视
 |---|---|---|---|---|---|
 | L22-D22-001 | 主文的B(E2;747)/B(E2;526)=.7(+.7/−.5)来自同母态band3 17/2−(1477.9keV)，747.3到band1 15/2−、526.2到band2 13/2−，两者均为带间退激。SI Table1的526.2多极性/Rac空白；按E2分母使用是提取前提，不能误记成band3的in-band E2测量。 | transition-and-denominator-identity | direct-original-and-extraction-boundary | main p.3, 747/526 paragraph; SI p.2 Fig.1; SI p.5 Table 1 | true |
 | L22-D22-002 | Fig4(d)将Table1的rE2=.12(.08)、rM1=.4(.3)绑定813.2与726.0同母态退激，SI表分别给6.4(.3)、3.7(.3)光子强度及2203.9keV 21/2−母态。755.1仅有Rac、未测P，不能因Rac接近813而填入实测δ。 | transition-strength-and-missing-data | direct-original | main p.3 Table 1; main p.5 Fig.4(d); SI p.5 Table 1 | true |
-| L22-D22-003 | 联合P-Rac新结果的747.3keV中央P为+.04，仍给|δ|=.47<1；这直接限制仅靠正号选大模解的推断。主文P与SI Ap来自同一次采集和同一Q校正，不是独立偏振证据；完整jointCov未提供。 | joint-observable-and-dependence | direct-original-and-bounded-inference | main p.3 Fig.2(b) and Table 1; SI p.1 Eq.2; SI p.4 error paragraph; SI p.5 Table 1 | true |
+| L22-D22-003 | 联合P-Rac新结果的747.3keV中央P为+.04，仍给$\lvert\delta\rvert=.47<1$；这直接限制仅靠正号选大模解的推断。主文P与SI Ap来自同一次采集和同一Q校正，不是独立偏振证据；完整jointCov未提供。 | joint-observable-and-dependence | direct-original-and-bounded-inference | main p.3 Fig.2(b) and Table 1; SI p.1 Eq.2; SI p.4 error paragraph; SI p.5 Table 1 | true |
 | L22-D22-004 | 作者对旧QTR冻结方向的批评保留为其观点，但F14及Matta原文实际描述完整QTR中的j重定向；未获得旧producer前不能把该批评升格为旧全spin实现已核冻结。Lv本模型也对bands2/5能量过估；“standard”是其输入方案称谓，不是无参数实验认证。 | competing-model-interpretations | cross-source-self-audit | main p.4–5 model discussion; SI p.4 and p.6 calculations; F14-D22-004; M15-D22-003 | true |
 
 ### Knowledge Impact and Learning Decision
@@ -280,3 +280,8 @@ denominator E2 fraction若为未知h，则两derivedB共同含1/h，不能由二
 - 主文 Fig. 2(b,d,f) 与 Table 1（PDF 3）给出 747.3、813.2、450.2 keV 的实测 \(P,R_{\rm ac}\) 和采用的 \(\delta\)。SI Figs. 3–5（PDF 3）及选门段（PDF 4）将其极化谱对应到 450、796、747 keV 门。755.1 keV 的 \(R_{\rm ac}=0.50(6)\) 有实测值，原表的 \(P,\delta\) 留空。
 - SI PDF 4 说明用 \(P,R_{\rm ac}\) 实测中心值拟合取得采用的 \(\delta,\sigma/I\)，再用若干 \(\sigma/I\) 的计算曲线把实测 \(P,R_{\rm ac}\) 的误差传至 \(\delta\) 上下限。作者将所报 \(\delta\) 误差归因于这两个观测量的误差传播。主文和 SI 未列数值化的最佳 \(\sigma/I\)、扫描列表、联合协方差或区间覆盖率。取向工作流可标记为「中心值联解并以多宽度曲线传播观测误差」，报告数值一栏记「未列」。
 - 主文 Fig. 2(a,c,e) 重用早期 ATLAS 角分布以比较两支。Table 1 的当次 \(P,R_{\rm ac}\) 来自独立 JUROGAM II 采集，SI 的 \(A_p\) 是相同偏振计数导出的上游量。
+
+## 后续研究笔记（暂定推理）
+
+- [[135pr-common-response-evidence-contract-20261031|135Pr common-response evidence audit 的最小统计合同]]
+- [[135pr-hypothesis-discrimination-priority-20261101|135Pr 竞争假设的可区分预测与测量优先级]]

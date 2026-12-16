@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/王世陶硕士.pdf"
 raw_sha256: "f58b550b50978fd99722b77823a8868cf3430f4d34519b63aca20941290ace5b"
 raw_storage_status: archived-local
 archive_required: true
+school: "中国科学院研究生院"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列王世陶、165Er 题名、理学硕士及 2009 年5月答辩，学位授予单位明列中国科学院研究生院。"
+citation_key: "wang_2009_165er-high-spin"
 ---
 
 # ¹⁶⁵Er 的高自旋态研究

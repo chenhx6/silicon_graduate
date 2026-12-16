@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.82.064313
 arxiv: 1004.5544v2
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.82.064313
-citation_key: ""
+citation_key: "hinohara_2010_microscopic-description-large"
 raw_file: raw/papers/gpt/query/20261108-r2-g38-lqrpa-light/hinohara-2010-prc82-064313.pdf
 raw_sha256: c34f2ff4025e3ec8050caabae83c396f6621a80b4ff5b4bbf92066dbf9d7ed04
 raw_storage_status: archived-local

@@ -7,7 +7,7 @@ updated: 2026-11-07
 status: active
 review_status: unreviewed
 observable_kind: intrinsic-electromagnetic-moment
-symbol: |D_0|
+symbol: '|D_0|'
 units: e*fm
 tags: [octupole, reflection-asymmetry, e1-transition, parity-doublets]
 ---
@@ -86,3 +86,8 @@ B(E2)=\frac{5}{16\pi}Q_0^2 C_2^2,\quad
 
 三轴/组态混合、不同母态、未定Q0、内转换和混合多极性均可能使直接套用失效。
 分支模方不提供D0符号；相消或振动能破坏D0与静态八极强弱的单调对应。
+
+## 相关研究与核验线索
+
+- **奇质量钡的内禀电偶极矩**　¹⁴³Ba 用 E1 与 E2 分支比和假定的内禀四极矩推算电偶极矩，文中统计误差未涵盖四极矩选择。 [[neutron-rich-odd-ba-gamma-parity-multipolarity|M. A. Jones（1996）]]
+- **内禀偶极矩的符号**　镭同位素的 E1 强度约束内禀偶极矩的大小，过零与变号来自模型计算。估计 ²²⁵Ra 的 Schiff 矩还要考虑算符中不同的径向权重。 [[engel-2003-ra225-selfconsistent-schiff|J. Engel（2003）]]

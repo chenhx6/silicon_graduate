@@ -195,3 +195,7 @@ Smirnova 的文章为 Wiki 补齐了壳模型在“同位旋守恒与破缺”�
 - [[beta-decay-phase-space-log-ft-and-cvc-unitarity]]
 - [[brown-shell-model-dripline-continuum-outposts-contract]]
 - [[utsuno-shell-evolution-force-decomposition-contract]]
+
+## 相关研究与核验线索
+
+- **基态同位旋杂质的计算**　¹⁰⁰Sn 的计算显示，质子和中子轨道是否都自洽求解会改变所得同位旋杂质。文中用于比较的是等矢量巨单极响应。 [[colo-1995-isospin-mixing-gdr|G. Colò（1995）]]

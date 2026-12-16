@@ -26,6 +26,7 @@ reactions: ["7Li(90Zr,p3n)93mMo"]
 observables: [isomer-depletion-probability, triple-gamma-coincidence, doppler-shifted-feeding, resonance-cross-section]
 methods: [inverse-kinematics-fusion-evaporation, digital-gammasphere, beam-foil-stopping, double-gating-background-subtraction]
 tags: [mo93m, neec, isomer-depletion, gammasphere, controversial-observation, nuclear-battery]
+citation_key: "chiara_2018_isomer-depletion-excitation"
 ---
 
 # Chiara et al. (2018): Isomer depletion as experimental evidence of nuclear excitation by electron capture

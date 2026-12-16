@@ -1,7 +1,7 @@
 ---
 type: concept
 title: 静态手征性
-aliases: [static chirality, static chiral rotation]
+aliases: ["static chirality", "static chiral rotation", "静态手征转动"]
 created: 2026-07-13
 updated: 2026-07-13
 status: active
@@ -55,3 +55,7 @@ tags: [chirality, tunneling, symmetry-restoration]
 
 - 2026-07-13：建立有限隧穿与振动-静态演化边界。
 - 2026-08-11: added the 3D-TAC critical-frequency/aplanar-minimum definition and retained the missing-tunnelling boundary.
+
+## 相关研究与核验线索
+
+- **几何与动力学**　非共面角动量给出几何图像，左右手态的隧穿劈裂还取决于势垒与集体惯量。 [[chiral-geometry-tilted-axis-cranking-and-aplanarity|倾斜轴推转（TAC）、3D手征三面体几何与非共面手征体积度规动力学]]、[[chiral-vibrational-tunneling-and-double-well-splitting|手征双重势阱量子隧穿、孪生能带能隙ΔE(I)自旋演化与手征振动向静态转动相变动力学]]

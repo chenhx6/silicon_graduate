@@ -24,6 +24,12 @@ publication_manifest_file: raw/papers/gpt/query/20261120-el-masri-180re-crosswal
 publication_manifest_sha256: edd126ef7fd9a4cc2ee31605d3281f9e457cdf233e81752bde06d3fc22fa1bb9
 nuclei: ["180Re"]
 tags: ["CAESAR", "K-isomer", "conversion-electrons", "DCO", "blocked-BCS", "thesis"]
+school: "University of Surrey"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页校库题录与第4页题名页相符，Hasna M. El-Masri 的萨里大学博士论文署 2004 年5月24日。"
+citation_key: "elmasri_2004_doubly-odd"
 ---
 
 # El-Masri 2004：¹⁸⁰Re 高 \(K\) 带和异能态谱学

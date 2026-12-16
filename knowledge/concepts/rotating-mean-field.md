@@ -64,3 +64,7 @@ Keep the rotating mean field as an intrinsic theory layer and do not promote its
 ## Review Status
 
 Li–Wang 2024 provides a concrete 3D-lattice cranking example: the intrinsic `β20/β30` evolution and semiclassical `B(E2)/B(E3)` mapping are useful model outputs, while parity splitting and laboratory partner bands remain outside the unprojected calculation. Self-audited; review pending.
+
+## 相关研究与核验线索
+
+- **¹⁵²Dy 旋转系中的时间奇平均场**　无配对推转计算通过开关核磁性，比较单粒子顺排、总角动量和转动惯量的变化。 [[afanasjev-ring-2000-time-odd-rotating-frame|A. V. Afanasjev（2000）]]

@@ -19,6 +19,12 @@ raw_sha256: "021a27e70c85dbd1f0717a10f2102b13b84bf7daa7de87a12885db9819fe494e"
 raw_storage_status: archived-local
 archive_required: true
 tags: [statistics, log-concavity, pado]
+volume: "34"
+pages: "335--343"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "清单所列 Prekopa1973.pdf 的第 335 页题名、作者及卷页。"
 ---
 
 # Prékopa 1973 对数凹函数与边缘积分

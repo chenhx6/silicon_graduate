@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.82.034329
 arxiv: 1010.1801v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.82.034329
-citation_key: ""
+citation_key: "afanasjev_2010_time-odd-mean"
 raw_file: raw/papers/gpt/query/20261108-r2-g40-time-odd-rotation/afanasjev-2010-time-odd-cdft-rotating-prc82-034329.pdf
 raw_sha256: 4a15adacc5f8101bdf0eb2370aed191138217f64fde5c142b26e5eb0823e5b51
 raw_storage_status: archived-local

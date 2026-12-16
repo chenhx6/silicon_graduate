@@ -17,6 +17,14 @@ raw_sha256: 73ab3a89da24b1cb376b7c2a837a8e4e60fc90a264e791f7b4993743d24356d6
 raw_storage_status: archived-local
 archive_required: true
 tags: [ra210, alpha-gamma-correlation, alpha-decay, spectral-overlap]
+authors: ["F. P. Heßberger", "S. Hofmann", "D. Ackermann"]
+booktitle: "GSI Annual Report 2000"
+publisher: "GSI"
+pages: "18"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "单页原件署名及 GSI-Report 2001-1 第 18 页。"
 ---
 
 # Heßberger 等 GSI 镭同位素 α–γ 符合与近重合强线

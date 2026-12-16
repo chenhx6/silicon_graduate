@@ -294,3 +294,7 @@ JT74-11另给真正的二次近似失败控制：受限positive-density的3→2 
 ## 伴随偏振的response同样要带reference角色
 
 [[gretina-25na1041-polarization-response-contract]]给真实AD/偏振补充例，**没有把它当R_DCO数据**：25Na1041两δ候选的A0都为正，作者靠adopted response下的幅度偏好0。source-normalization γ、外部Q标定和polarizing γγ reference分别承担不同角色；[[morse-2022-gretina-polarization-sensitivity]]无γγ条件的60Co1332与[[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]的gated1173→1333不能因相近能量就当同reference。[[longfellow-2026-gretina-energy-ordering-polarization]] L26-21的单emitter δnative=−δRB闭合与L26-24的半因子Q转换都要连同spin/EM/分析轴和selection，不直接替代本页其它cascade角色的桥。
+
+## 相关研究与核验线索
+
+- **¹¹⁰Cd 的级联顺序与相位**　同一混合跃迁在级联中所处的位置会影响符号换算。对照学位论文的双混合拟合时，应保留全部分支及发射相位约定。 [[singh-1971-cd110-cascade-mixing-ratio-phase|B. P. Singh（1971）]]、[[ruhter-1977-cd110-ba134-mixing-ratios-thesis|Wayne Delmer Ruhter（1977）]]

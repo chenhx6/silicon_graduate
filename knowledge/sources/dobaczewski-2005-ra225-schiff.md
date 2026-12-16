@@ -72,3 +72,8 @@ Complete author manuscript PDF 1–4, including Eqs. (6)–(7), Figs. 1–2, Tab
 - 55 keV is the parity-doublet input at the precision printed in this paper. 原页 PDF 2 Eqs. (1)–(5), especially Eq. (4); PDF 4 Ref. [17]。
 - Intrinsic Kramers breaking permits spin polarization and affects the spin-sensitive P,T-odd matrix element and calculated nuclear Schiff response. Atomic EDM conversion needs separate atomic structure. 原页 PDF 2 Eqs. (2), (4)–(5); PDF 4 Ref. [24]。
 - Factor 2–3 is the authors’ uncertainty estimate, dominated by effective-interaction uncertainty. Symmetry projection is discussed as an unquantified improvement. 原页 PDF 3 Tables I–II; PDF 4 final discussion。
+
+## 后续研究笔记（暂定推理）
+
+- [[octupole-schiff-moment-and-edm-enhancement|核八极形变Schiff矩与原子电偶极矩（EDM）增强机制：225Ra、225Ac与199Hg跨区微观相消与灵敏度相图]]
+- [[ra225-octupole-schiff-moment-cp-violation-boundary|225Ra 与 223Ra 八极增强 Schiff 矩：T/P（CP）破坏机制与证据边界]]

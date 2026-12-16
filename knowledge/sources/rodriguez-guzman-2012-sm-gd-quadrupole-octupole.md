@@ -65,3 +65,7 @@ PES及极小值深度均为给定EDF与变分约束下的模型输出；既不�
 ## Sources
 
 - arXiv 1209.2518v1; DOI 10.1103/PhysRevC.86.034336。
+
+## 后续研究笔记（暂定推理）
+
+- [[beta2-beta3-octupole-topology-boundary|四极—八极势能面拓扑的适用边界：轨道近简并、配对与八极响应]]

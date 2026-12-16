@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["166Ho", "166Er"]
 tags: ["linear-polarization", "nuclear-orientation", "angular-distribution", "mixing-ratio", "overlapping-peaks"]
+journal: "Physica"
+volume: "25"
+pages: "671--687"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "postma_1959_angular-distribution-linear"
 ---
 
 # Postma 等 1959：¹⁶⁶ᵐHo 取向衰变与 ¹⁶⁶Er 的线偏振

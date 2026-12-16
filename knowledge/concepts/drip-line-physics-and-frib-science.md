@@ -73,3 +73,7 @@ FRIB 科学前沿指出的“弱束缚与形变微观驱动”，与我们重点
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **弱束缚核的壳演化与连续谱**　接近滴线时，连续谱耦合会改变表面核子的分布。N＝32 核区的质量与电荷半径系统学展示了两种观测量对壳闭合的不同约束。 [[ye-2024-physics-exotic-nuclei|Yanlin Ye（2024）]]

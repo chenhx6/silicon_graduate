@@ -16,6 +16,15 @@ canonical_source: "Bally et al., arXiv:2207.13576v1. Local metadata identifies E
 raw_file: "raw/papers/gpt/query/20261106-spin-invariant-precedents/bally2022-xe128-129-130.pdf"
 raw_sha256: dd3eff605e0dc6e90167573ef5e8b3de6cb2746dc49ec5205431e00c50c13af8
 archive_required: true
+doi: "10.1140/epja/s10050-022-00833-4"
+journal: "The European Physical Journal A"
+volume: "58"
+pages: "187"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "bally_2022_through-multi-reference"
 ---
 
 # Structure of 128,129,130Xe through multi-reference energy density functional calculations

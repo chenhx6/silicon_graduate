@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1140_e
 raw_sha256: "7bcfb23b217c9a03bb61a8c1df663540e19a6bbbca10b5339379ef21a683e02b"
 raw_storage_status: archived-local
 archive_required: true
+journal: "The European Physical Journal A"
+volume: "55"
+pages: "163"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "tiwary_2019_quasi-bands-nuclei"
 ---
 
 # Observation of quasi-γ bands in Te nuclei

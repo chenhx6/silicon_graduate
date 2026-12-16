@@ -139,3 +139,7 @@ M\(\chi\)D。
 - [[multiple-chiral-doublets-mchid-multiconfiguration]]
 - [[chiral-geometry-tilted-axis-cranking-and-aplanarity]]
 - [[chen-cdft-prm-wobbling-and-fermi-surface-contract]]
+
+## 相关研究与核验线索
+
+- **¹³²Cs 手征解释的配对依赖**　两带间距和跃迁比交错支持候选指认，但三维倾斜轴推转只在关闭配对后的窄频率区间得到非平面解。 [[rainovski-2003-cs132-chiral-twin-bands|G. Rainovski（2003）]]

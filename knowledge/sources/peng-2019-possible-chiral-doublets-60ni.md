@@ -12,7 +12,7 @@ reading_depth: "read"
 title_original: "Possible chiral doublets in 60Ni"
 year: 2019
 canonical_source: "https://doi.org/10.1016/j.physletb.2019.04.065"
-citation_key: ""
+citation_key: "peng_2019_possible-chiral-doublets"
 raw_file: "raw/papers/gpt/query/20261107-six-region-transfer/arxiv-1904-12100/source/Ni60.tex"
 raw_sha256: "835bbcd55b8d3df189955c5e9cf07933896aa5e98871302f5e77d235f6632360"
 tags: ["theory-ingest", "nuclear-chirality", "light-mass-region", "a60", "60ni", "four-quasiparticle"]
@@ -65,3 +65,7 @@ P0：身份和SHA已核对，模型与实验范围区分。P1：配置/参数依
 原实验引用未另取得完整新原件，不将理论文和其复用数据算作两份独立实验。
 
 归档集合的canonical清单：`raw/papers/gpt/query/20261107-six-region-transfer/archive-v1/manifest.json`；父目录初始获取回执原字节保留。
+
+## 后续研究笔记（暂定推理）
+
+- [[cross-mass-region-triaxial-microscopic-mechanisms-and-predictions|跨质量区机制迁移：旧禁戒与预测的原件纠正]]

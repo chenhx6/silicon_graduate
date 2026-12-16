@@ -1,12 +1,12 @@
 # 低能核结构 Wiki 使用指南
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 这套 Wiki 面向熔合蒸发反应和低能原子核结构研究。Obsidian 是人的浏览、审阅和写作界面；Agent 负责摄入、交叉引用、综合、检查与维护；Markdown 文件是双方共享的长期记忆。
 
-当前系统是 Continuous Research-Learning v2（硅基研究生 V2）：面向低能核结构研究的 Human-in-the-loop research Wiki。普通授权摄入/综合任务运行 L2 闭环，高价值问题可进入 L3；自主研学与 L4 长期授权见自治研究工作流，研究结论仍按数据身份、可复现分析和失败检查校准。ordinary Q&A 保持轻量。A≈130 是当前研究锚点，不是收录边界。详细架构见 [architecture updates](system/architecture-updates/README.md)。Wiki 不是最终权威，不保证文献完整覆盖，不能替代原文阅读和人工科学判断。
+当前系统是 Continuous Research-Learning v2（硅基研究生 V2）：由 Codex 自主核验的低能核结构研究 Wiki。普通授权摄入/综合任务运行 L2 闭环，高价值问题可进入 L3；自主研学与 L4 长期授权见自治研究工作流，研究结论仍按数据身份、可复现分析和失败检查校准。ordinary Q&A 保持轻量。A≈130 是当前研究锚点，不是收录边界。详细架构见 [architecture updates](system/architecture-updates/README.md)。Wiki 的收录范围有限。具体科学判断由 Codex 回读原件并核对反证。
 
-本文件是快速使用指南。需要了解目录层级、证据术语、人工审阅、project、写作准备和可复制提示词时，请查看 [USER_GUIDE_DETAIL.md](USER_GUIDE_DETAIL.md)。
+本文件是快速使用指南。需要了解目录层级、证据术语、自主核验、project、写作准备和可复制提示词时，请查看 [USER_GUIDE_DETAIL.md](USER_GUIDE_DETAIL.md)。
 
 ## Ubuntu 24.04 与 WSL2 部署
 
@@ -77,7 +77,7 @@ Wiki 可在不同操作系统和 AI 工具环境中使用；`.codex/`、`.obsidi
 
 ### 科研自治入口
 
-完整 L0–L4、每周自测、P0/P1 和人工关口只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。常用触发示例：`摄入 <文献>` 默认完成 L0–L2；`开始 L3 研究：<问题>` 启动课题调查。用户已授权后续自主研学与 L4 研究；具体执行依当前任务范围、数据使用授权和证据要求推进。每周自测有实质变化时先建立本地 WIP 和集中 P0/P1 报告，完成实际发布检查后自主发布，不等待人工审核。
+完整 L0–L4、每周自测、P0/P1 和数据权限只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。常用触发示例：`摄入 <文献>` 默认完成 L0–L2；`开始 L3 研究：<问题>` 启动课题调查。用户已授权后续自主研学与 L4 研究；具体执行依当前任务范围、数据使用授权和证据要求推进。每周自测有实质变化时先建立本地 WIP 和集中 P0/P1 报告，完成实际发布检查后自主发布，不等待人工审核。
 
 30 天学习计划已完成，原课程、固定作息和逐日计数要求已归入 [历史约定](system/archives/30-day-learning-20261115.md)，不作为日常启动要求。旧日报、回执、原件和知识页保持可追溯；追溯旧课程时再按需读取。
 
@@ -121,14 +121,13 @@ Dataview 插件程序本体位于 `.obsidian/plugins/`，不进入 Git；启用�
 
 ### Dataview 常用查询
 
-在个人工作台页面中可粘贴：
+可在个人工作台按最近更新时间查看来源与阅读深度。
 
 ````markdown
 ```dataview
-TABLE type, review_status, updated
-FROM "knowledge"
-WHERE review_status = "needs-human-review"
-SORT file.name ASC
+TABLE reading_depth, citation_key, updated
+FROM "knowledge/sources"
+SORT updated DESC
 ```
 ````
 
@@ -181,9 +180,9 @@ Web of Science 已接入检索启动配置：从 `raw/personal/.env` 读取 `WEB
 - 图号、表号、页码等 locator 是否足够；
 - 组态、wobbling、chiral、γ-soft/γ-rigid 是否保留候选或争议状态；
 - Agent 拟合并的概念是否真的物理等价；
-- `needs-human-review` 或 `needs_review` 项的证据边界、后续核验路径和措辞强度。
+- 直接依据是否独立，统计与系统误差、适用条件和反证是否足以改变结论。
 
-页面级 `review_status: human-reviewed` 只表示真实用户看过该页并完成页面层复核。Codex 可以在完成直接来源、locator、claim kind、适用条件和竞争解释的 self-audit 后更新对应 claim 的 `needs_review` 或 confidence 技术记录，但不得把该动作写成用户审核。后续问答或论文写作中的最终措辞由 Agent 按具体 claim 的证据自主判断。
+Codex 对每个主张按[证据政策](system/evidence-policy.md)独立定级。发现矛盾时核对原件、版本、单位和共同输入，必要时复算。修正记录写明原判断、触发证据及位置、理由、新判断和剩余分歧。普通问答直接解释修正，授权写入时同步更新受影响的主张和引用。
 
 ### 本地 WIP 检查点
 
@@ -191,7 +190,7 @@ Web of Science 已接入检索启动配置：从 `raw/personal/.env` 读取 `WEB
 
 普通文献摄入像研究生自行读文献：Codex 逐篇完成全文回查、locator/claim kind、证据分层、竞争解释与 P0/P1 self-audit。长任务可保留一个本地 rolling `WIP ingest:`；完成且没有技术 hard P0 时 amend 为 final，并按仓库的持续 ingest 授权完成 H3、fresh fetch、精确 refspec dry-run 和非 force push。科学 partial/stopped 状态不单独阻止 final/push；页面是否 `human-reviewed`、论文 claim 是否准入分别由真实用户事件和 paper evidence gate 决定。独立 project、synthesis、跨来源研究结论也由 Codex self-audit 后收尾，不主动要求用户审核。
 
-后续用户审核发生时，Codex 根据报告修改明确项目，并使用 `git commit --amend` 把对应 WIP 转为落实本轮审核意见的 review commit / final commit。普通研究由 Codex self-audit 后直接收尾；技术 hard P0、检查失败或远端异常时保留本地 WIP。你已授予持续自主 commit/push：通过 H3、lint、远端 ancestry 和精确 refspec dry-run 后，Codex 默认自动发布。同一分支不累积多个 active WIP。当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布。若确实不希望任何本地 commit，请明确写“禁止本地 WIP commit”。
+反馈涉及科学判断时，Codex 回读对应原件并按证据处理。仅对归属明确的本任务本地 WIP 使用 `git commit --amend`。普通研究由 Codex self-audit 后直接收尾；技术 hard P0、检查失败或远端异常时保留本地 WIP。你已授予持续自主 commit/push：通过 H3、lint、远端 ancestry 和精确 refspec dry-run 后，Codex 默认自动发布。同一分支不累积多个 active WIP。当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布。若确实不希望任何本地 commit，请明确写“禁止本地 WIP commit”。
 
 多篇文献仍逐篇摄入并优先在同一主题 rolling WIP 中连续完成，以减少 nucleus、concept、project、synthesis、index 等共享页重叠；不再逐篇等待人工审核。存在多个 pending WIP 时仍需按文件 overlap 处理：无重叠可独立；同一范围继续并 amend 原 WIP；依赖未 final 内容时记录 dependent WIP；共享文件无法安全隔离时暂缓修改。Codex 会把中断、未隔离 hard P0、未 push checkpoint 或 push 状态 uncertain 的短恢复索引记录到 `system/wip-queue.md`，Active handoff 只保留最近一次活动。
 
@@ -204,20 +203,9 @@ python3 system/scripts/clean_knowledge_eol_dirty.py --dry-run
 
 脚本只清理未暂存且可证明为 LF/CRLF-only 的 tracked `knowledge/**/*.md`；普通行尾空格、Markdown 双空格和 Tab 都视为 substantive 并保留。脚本不触碰 staged 内容、不处理其它目录，并保留 substantive/mixed 状态。exit code `1` 只表示仍需由 Codex 按授权范围、入口 baseline 和 WIP 归属分类；完全属于当前授权任务的 substantive diff 不会因此被无条件阻断。
 
-`system/review-history.md` 只记录后续问答或论文写作中真实结束的人工审核轮次；Agent self-audit 不写入这里。科学研究的 WIP 在 self-audit 和技术发布门通过后可以 final/push，即使尚未发生用户审核；需要论文使用时仍回到具体 claim 的 paper evidence gate。
+`system/review-history.md` 只追溯真实结束的用户审核轮次，保留原意和范围。Codex 自审记录实际证据和修正。审核记录本身不触发 WIP、刷新、提交或推送。用户对工作范围和发布的明确指令优先，详见[反馈与历史记录](system/workflows/ingest.md#72-用户反馈与历史记录)。
 
-审核完成时可以直接写简短结论，例如：
-
-```text
-审核：
-1. ...
-2. ...
-审核完毕，除了以上几点外无问题。
-```
-
-Codex 应自动把这类消息理解为“本轮人工审核已经结束”，记录本轮 Review history，并进入 review-finalization：按审核意见做最小修改，按 workflow 触发条件评估 overview/QMD，完成 review/final commit，并在检查通过后自动 push，再独立判断 queue 是否继续保留。“不要 push”只表示继续不 push，不会取消已经明确结束的人工审核或本地 finalization。你不必使用固定短语；只要整体语义可以无歧义地判断本轮人工审核已经结束即可。如果你不想进行本地 finalization，需要明确写“只修改不 finalization”“只修改，不提交”或“只 commit，不进行其它收尾”；“不要更新 overview”或“不要刷新 QMD”只覆盖对应收尾步骤。
-
-普通问答、跨来源比较、研究讨论和早期草稿默认采用 evidence-calibrated ordinary mode：Codex 会基于当前已有证据给出最佳可支持答案，区分事实、作者解释、模型结果、综合判断和暂时推断。已核实的 Wiki 页面名称和行号链接直接放在它所支持的句子后面，方便立即核对；默认不再在末尾重复列出同一批证据页。一般专业背景不要求每句附链接；知识库未覆盖时仍可补充稳定的一般专业背景，但会说明它不是 Wiki-grounded 或 externally verified evidence。重要但 Wiki 尚无直接证据的判断会在出现位置说明。普通回答不默认展开 citation key、raw PDF、review 状态或长 evidence card；原文核查、论文级审查或 strict paper mode 再补充完整核查信息。Wiki 正文仍保留 Obsidian Wikilink，也不会为了改变打开界面而修改证据页或制造 Git diff。打开证据页可能让 `knowledge/*.md` 显示 modified；Codex 会在每次 commit/push preflight 中区分授权修改与 LF/CRLF-only dirty 状态，后者确认无实质差异后清理，存在实质差异时停止并要求用户确认。用户也应避免使用 `git add .`。论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时才进入严格的 paper evidence mode；普通争议讨论本身不自动触发 strict mode。
+普通问答、跨来源比较、研究讨论和早期草稿默认采用 evidence-calibrated ordinary mode：Codex 会基于当前已有证据给出最佳可支持答案，区分事实、作者解释、模型结果、综合判断和暂时推断。已核实的 Wiki 页面名称和行号链接直接放在它所支持的句子后面，方便立即核对；默认不再在末尾重复列出同一批证据页。一般专业背景不要求每句附链接；知识库未覆盖时仍可补充稳定的一般专业背景，但会说明它不是 Wiki-grounded 或 externally verified evidence。重要但 Wiki 尚无直接证据的判断会在出现位置说明。原文核查、论文级审查或 strict paper mode 按需补充 citation key、原件、精确定位和核查依据。Wiki 正文仍保留 Obsidian Wikilink，也不会为了改变打开界面而修改证据页或制造 Git diff。打开证据页可能让 `knowledge/*.md` 显示 modified；Codex 会在每次 commit/push preflight 中区分授权修改与 LF/CRLF-only dirty 状态，后者确认无实质差异后清理，存在实质差异时停止并要求用户确认。用户也应避免使用 `git add .`。论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时才进入严格的 paper evidence mode；普通争议讨论本身不自动触发 strict mode。
 
 ## 4. Zotero 轻量连接
 
@@ -240,7 +228,7 @@ Better BibTeX 可将 `Wiki Inbox` 自动导出为 BibTeX/Better BibTeX JSON。�
 
 可显式使用 `$wiki-evidence-query` 进行默认只读、区分证据类型并给出处的核结构知识问答。
 
-`knowledge/research-notes/` 保存少量高价值、尚未成熟的“暂定研究推理”。普通问答默认不把它当作正式证据，也不会自动检索或创建；授权 L2、活跃 L3/L4、reflect/project/synthesis 只有在满足持久化门时才使用，并会标明 provisional 状态、回到原始 source 核查。创建 note 或 Codex 自审核不等于人工审核或知识晋升。
+`knowledge/research-notes/` 保存少量高价值、尚未成熟的“暂定研究推理”。普通问答默认不把它当作正式证据，也不会自动检索或创建；授权 L2、活跃 L3/L4、reflect/project/synthesis 只有在满足持久化门时才使用，并会标明 provisional 状态、回到原始 source 核查。Codex 依据原始证据和适用范围决定是否晋升，并记录理由与去向。
 
 查询会使用 `system/vocabulary.md` 和页面 aliases 做中英文双向扩展：“壳模型”与 `shell model` 会归一到同一泛称入口；“开门”或 `gate by x keV` 会在 γ 谱学语境中扩展到 coincidence gating。泛称可能对应 CSM、PSM、TPSM 等多个候选时，回答会列出候选，不会擅自合并。
 
@@ -291,7 +279,7 @@ Agent 应先检索 `knowledge/`，再回到 `knowledge/sources/` 和 `raw/` 核�
 
 - Wiki 可用于找线索、找判据、找文献和组织问题；
 - Wiki 不能替代原文阅读；
-- 未完成 claim-specific verification 的相关内容仍可作为 candidate evidence 主动呈现并参与研究讨论、探索性综合和早期草稿，但必须说明 review/source/locator 状态与核查路径，不能直接写成最终论文结论；
+- 未完成 claim-specific verification 的相关内容仍可作为 candidate evidence 主动呈现并参与研究讨论、探索性综合和早期草稿，但必须说明来源、已核查位置、证据缺口与核查路径，不能直接写成最终论文结论；
 - synthesis 是综合层，不是原始文献；
 - 写论文时必须回到 source、raw、精确 locator 和 citation key；
 - 对存在竞争解释的主题，必须区分观测事实、实验判据、模型结果、作者解释和综合判断。
@@ -329,7 +317,7 @@ Project 可以随具体研究问题、阶段性数据处理结果、证据比较
 聊天不是长期记忆。每次实质任务结束后，Agent 应更新：
 
 - `system/handoff.md`
-- `system/wip-queue.md`（仅当存在 pending WIP、等待审核或未 push checkpoint）
+- `system/wip-queue.md`（仅当存在 pending WIP、实际中断或未 push checkpoint）
 - `system/log.md`
 - `knowledge/index.md`
 - 必要时更新 `knowledge/overview.md` 与 `knowledge/questions.md`
@@ -397,8 +385,7 @@ SUMMARY pages=61 wikilinks=372 hashes=7 errors=0 warnings=0 info=9
 - source PDF 路径与 SHA-256；
 - 核素 A/Z/N、元素 Z；
 - 可解析的 `(beam,xn)` 熔合蒸发反应道守恒；
-- `confidence: high` 是否有人类确认记录；
-- 页面/source 审阅状态、claim 待审和缺失字段统计；
+- 主张的 locator、`claim_kind` 和来源的 `raw_file`、citation key 等字段；
 - `raw/` 工作树变化和知识页是否被 Git 忽略。
 
 需要更严格或机器可读输出时：
@@ -410,7 +397,7 @@ python system/scripts/wiki_lint.py --format json --output outputs/lint-report.js
 
 自动 lint 不判断“某带是否真的属于 wobbling/chiral”这类科学结论，也不会自动合并或改写页面。维护远端为 Gitee，GitHub 镜像不运行本库维护工作流；由于 PDF 不进入公开远端，云端缺少 PDF 时只报告 warning；完整哈希核验应在本机运行。
 
-当前自动 lint 主要证明结构健康，不等于科学内容已全部人工复核。输出中的 `GOVERNANCE` 行会自动统计页面级/source 页 unreviewed、claim-level `needs_review: true`、缺 locator、缺 `claim_kind`、source 缺 `raw_file` 和缺 citation key。`CLAIM_NEEDS_REVIEW` 作为非阻断 info 保留历史标注计数，不生成审阅队列；缺 locator/kind 为 error，缺 citation key 为 warning。
+`GOVERNANCE` 行列出结构缺口。缺 locator 或 `claim_kind` 为 error，缺 citation key 为 warning。旧页面和主张的审核计数仅供追溯，不能据此生成核验队列。Codex 按原始证据评定 `confidence`，包括 `high` 在内的所有等级均可省略确认人和日期。
 
 ## 9. 定时续跑与无人值守任务
 

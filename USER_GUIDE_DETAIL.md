@@ -1,6 +1,6 @@
 # 低能核结构 Wiki 详细使用说明
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 ## 1. Purpose / 文件定位
 
@@ -74,19 +74,21 @@
 | locator | 页码、图号、表号、能级、跃迁或数据位置等精确定位 |
 | citation key | `.bib` 中用于稳定引用文献的键，不得猜测或编造 |
 | `claim_kind` | 主张类型；当前 schema 使用此字段，不另造 `claim_type` |
-| `review_status` | 页面级审阅状态 |
+| `review_status` | 可选的页面历史标注 |
 | `human-reviewed` | 用户已看过页面并完成页面层检查，不代表所有 claim 已确认 |
-| `unreviewed` | 页面尚未完成用户页面级检查 |
-| `needs_review` | claim-level 待审标记；`true` 是历史待审标注，不代表当前证据质量或操作条件 |
+| `unreviewed` | 旧版页面标注，仅说明当时记录的状态 |
+| `needs_review` | 可选的主张历史标注，`true` 和 `false` 均不产生核验任务 |
+| `high_confirmed_by`、`high_confirmed_date` | 可选的历史确认人和日期，`high` 也可省略 |
+| `confidence` | Codex 按证据独立评定的置信度，取 `low`、`medium` 或 `high` |
 | synthesis | 跨来源综合层，不是原始文献 |
 | evidence gap | 当前证据链缺失的来源、观测、定位或验证步骤 |
 | competing interpretation | 对同一现象或数据的竞争性解释 |
 | research-note | “暂定研究推理”；保存有跨任务价值但尚未成熟的假设、迁移边界、反向检验或认识修正候选，不是正式 evidence |
 | `reasoning_status` | 暂定推理的科学成熟度/处置状态；与页面审核状态分离 |
 
-页面级 `review_status` 和 claim-level `needs_review` 是两个独立状态。Lint 通过只说明自动检查未发现阻断性结构问题，不代表科学内容全部复核完成。
+新页和新主张默认省略审核字段，保留已有历史。Codex 按[证据政策](system/evidence-policy.md)决定置信度和措辞。结构 lint 只能发现可机械检查的问题。
 
-Research note 还使用第三个独立状态：`reasoning_status`。新 note 为 `review_status: unreviewed`、`reasoning_status: provisional`；审核只改变人工流程状态，不能自动把推理晋升为正式知识。`promoted`、`rejected`、`superseded`、`withdrawn` 记录科学处置，修订本身写 history。
+新 research note 从 `reasoning_status: provisional` 开始。Codex 核实依据后记录 `promoted`、`rejected`、`superseded` 或 `withdrawn`，修订写入处置历史。
 
 ## 6. How to ask knowledge questions / 如何提问
 
@@ -117,7 +119,7 @@ Codex CLI 在 `/hooks` 中逐条核准新增或更新的项目钩子。`UserProm
 并说明哪些 claim 尚未完成 Codex self-audit、哪些在论文使用时还需 Agent 核对实际证据。
 ```
 
-可显式调用 `$wiki-evidence-query`。该 Skill 默认只读；知识库缺少足够出处时，应明确报告证据边界。普通问答仍可补充稳定的一般专业背景，但不得将其冒充 Wiki 已收录、已审核或已外部核验的证据，也不得用模型记忆虚构论文、数据、locator 或作者结论。
+可显式调用 `$wiki-evidence-query`。该 Skill 默认只读；知识库缺少足够出处时，应明确报告证据边界。普通问答仍可补充稳定的一般专业背景，但不得将其冒充 Wiki 已收录或已外部核验的证据，也不得用模型记忆虚构论文、数据、locator 或作者结论。
 
 ### 回答中的 Wiki 证据链接
 
@@ -167,7 +169,7 @@ Wiki 可在不同操作系统和 AI 工具环境中使用；`.codex/`、`.obsidi
 1. 长任务或中断时，Codex 显式暂存本轮摄入文件，创建/更新单一 rolling `WIP ingest:`；
 2. Codex 逐篇回查全文、locator、claim kind、证据层、竞争解释和 P0/P1；技术 hard P0 的 WIP 不 push，科学 partial/stopped 和未发生用户审核不单独阻止发布；
 3. 摄入完整、检查通过且没有技术 hard P0 时，Codex 使用 `git commit --amend` 把 rolling WIP 转为 final ingest commit，不创建第二个 final commit；
-4. Agent self-audit 不写 Human Review Record/history，不把页面升级为 `human-reviewed`；可依据直接证据更新对应 `needs_review`，但不得把它写成用户审核；
+4. Codex 记录置信度依据、反证和修正，保留真实用户批注。自审不改写人工审核历史。
 5. 用户已经为普通 ingest 建立持续 commit/push 授权；除非当前指令明确要求不 push，Codex 在 H3、fresh fetch、remote ancestry 和精确 refspec dry-run 通过后使用同一 refspec 非 force push；
 6. 认证、远端漂移、检查失败或技术 hard P0 均 safe suspend。后续问答和论文证据采用时，由 Agent 按具体 claim 的直接证据确定最终表述；普通研究继续由 Codex self-audit 完成。
 
@@ -181,23 +183,13 @@ Wiki 可在不同操作系统和 AI 工具环境中使用；`.codex/`、`.obsidi
 
 统一脚本 `system/scripts/clean_knowledge_eol_dirty.py` 只处理 tracked knowledge Markdown 的 LF/CRLF-only worktree dirty state，不忽略普通行尾空格、Markdown 双空格或 Tab。exit code `0` 表示清理流程成功，`1` 表示 substantive/mixed/unsafe 状态仍需按 baseline 和授权范围分类，`2` 表示脚本或 Git 错误并停止写操作。脚本不审批科学修改，也不替代 pending-WIP overlap 判断。
 
-`system/review-history.md` 记录的是已经明确结束的人工审核轮次，不要求任务已经 closed，也不要求已经 push。之后可以说“列出 pending WIP”“继续审核 Sigma-over-I alignment sources”“列出最近完成的 reviews”或“哪些 review 已完成但还没写入论文？”；Codex 应从 queue、handoff、review history 和 Git 状态恢复，而不是把旧 WIP 从 Active handoff 中丢失。
+`system/review-history.md` 仅追溯真实结束的人工审核轮次。可按用户实际意见和范围追加记录，结束语义不明确时保留原始批注。相关提交可记录 `review commit message`，提交 hash 和推送状态见任务回执。普通维护不回填历史。
 
-审核完成后可以用短句触发 finalization，例如：
+Codex 对反馈中的具体疑点独立查证。是否修正取决于证据，是否更新 overview、刷新 QMD 或提交取决于实际变化、任务要求和发布检查。`system/wip-queue.md` 记录待恢复工作，可与审核历史并存。遵守用户明确指定的“不要更新 overview”“不要刷新 QMD”“不要 push”或“只修改不提交”等限制。
 
-```text
-审核：1... 2... 审核完毕，除以上两点外无问题。
-```
+## 8. Codex 如何核验主张
 
-Codex 应自动理解为：本轮人工审核已经结束，可以记录一条 Review history，然后按审核意见做最小修改，处理明确确认范围内的 `needs_review`，更新 overview，刷新 QMD，完成 review/final commit，并在检查通过后自动 push。是否保留 queue entry 需要独立判断；Review history 与 Pending WIP 可以同时存在。
-
-若不想执行其中某项，需要明确写“不要更新 overview”“不要刷新 QMD”“不要 push”或“只修改不 finalization”。如果是否结束本轮审核存在歧义，Codex 不应擅自写入 Review history。
-
-`system/review-history.md` 是 forward-looking 的人工审核轮次索引；普通 framework setup 不会自动回填旧 reviews。它记录 `review commit message`，不记录 commit hash 或 push 状态，也不把 review commit message 解释为 task closure、finalization complete 或 push complete。若用户明确要求历史审计，再单独处理。
-
-## 8. How to review claims / 如何人工审阅
-
-人工审阅至少检查：
+Codex 自主阅读相关原件，逐项检查以下问题。
 
 - 陈述是否忠实于原文；
 - claim kind 是否正确；
@@ -206,32 +198,32 @@ Codex 应自动理解为：本轮人工审核已经结束，可以记录一条 R
 - citation key 是否与来源唯一匹配；
 - 是否遗漏限制条件、反证或竞争解释。
 
-用户查看 source 页只足以更新页面级状态，不自动清除 `needs_review: true`。Codex 完成直接来源、locator、claim kind、适用条件和竞争解释的 self-audit 后，可以更新对应 claim-level 状态；用户确认不作为后续问答或论文写作最终表述的条件。
+同一组实验数据的论文、学位论文和综述共享证据来源。Codex 核对来源依赖、误差、适用条件和独立约束，主动查找反证。发现矛盾时先对齐版本、单位和假设，必要时复算。若分歧仍在，保留各自适用范围和可区分它们的检验。
 
-### 如何根据审核优先级审核 Codex 输出
+### Codex 如何安排核验优先级
 
 文献摄入、project、synthesis、data-analysis-bridge 和 claim-review-update 完成后，Codex 应提供 Agent self-audit triage；论文用途按实际证据风险列 Agent 核验项：
 
 - **P0 优先处置**：影响核心科学结论、关键数值/指认、数据/权限安全或论文级证据门的位置。Codex 可通过自校验、隔离、降级、L3/L4 调查或标记受阻来处置研究型 P0；只有未隔离的 hard P0、正式结论越级或权限/数据风险必须阻止 finalization 与 push。
-- **P1 优先自审**：关键 source claims、evidence matrix、模型假设、跨来源总结、定义和高歧义 aliases。Codex 有时间应优先处理；后续用户问答/写作再决定是否需要用户核验。
+- **P1 优先自审**：关键 source claims、evidence matrix、模型假设、跨来源总结、定义和高歧义 aliases。Codex 按风险安排复查，并在后续问答或写作时核验具体用途。
 - **P2 可抽查**：背景摘要、follow-up sources、evidence gaps 和 planning notes，按文件抽查即可。
 - **P3 快速扫过**：index、overview、handoff/log、普通反链、格式和低风险导航。
 
 P0/P1 是当前关键 claim 或证据项的 Codex self-audit 优先级；不要求用户全面审核整页或整篇文献。论文或后续问答的局部 claim 核验只适用于该 claim 与当前使用语境，不自动改变页面或其它 claims 的 review 状态。
 
-审核时，source 重点核对原文与 locator；project 重点核对证据归类、研究问题和数据桥；synthesis 重点核对跨来源结论是否过强；data-analysis-bridge 重点核对数据事实、分析结果、物理解释和创新点候选是否分层。页面级 `human-reviewed` 与 claim-level `needs_review` 仍然独立，不能因整页通过就自动清除具体 claim 的待审状态。
+Codex 核验时，source 重点核对原文与 locator；project 重点核对证据归类、研究问题和数据桥；synthesis 重点核对跨来源结论是否过强；data-analysis-bridge 重点核对数据事实、分析结果、物理解释和创新点候选是否分层。
 
 核查点很多时，完整 P0 inventory 仍须保留且可分轮 self-audit；“精力有限时建议先看”的 3–5 个位置只是当前阅读顺序，不得隐藏、聚合或降级其它 P0。对每个 P0/P1，self-audit 报告可明确写：
 
 ```text
-<文件 / claim ID>：通过 / 需要修改；
-needs_review：保留 true / 可改为 false；
-修改意见：<如有>。
+<文件 / claim ID / 原件定位>  原判断与触发证据
+<核验依据>  来源依赖、误差、条件、反证和竞争解释
+<核验结果>  保留或修正的理由、新判断及置信度、未决分歧和下一步
 ```
 
 ## 9. How to use projects / 如何使用 project
 
-Agent 新建的 project、decision 和 failure 默认保持 `unreviewed`。`confidentiality` 仅用于描述，不能限制公开 Git 仓库中的可见性；未公开的用户或合作实验数据在获得明确发布授权并建立数据 manifest 边界前，不得写入通常会被跟踪的知识页或输出文件。
+project、decision 和 failure 新页默认省略历史标注。`confidentiality` 仅用于描述，不能限制公开 Git 仓库中的可见性；未公开的用户或合作实验数据在获得明确发布授权并建立数据 manifest 边界前，不得写入通常会被跟踪的知识页或输出文件。
 
 Project 不必等到一个月后或数据处理全部结束才建立。出现以下任一情况即可进入 project 工作流：
 
@@ -246,7 +238,7 @@ Project 可以记录研究问题、连接数据处理结果、汇总 source 与 
 
 在已授权的 ingest、reflect、project 或 synthesis 任务中，如果一项推理具有跨来源/跨任务价值、可检验性、可能改变现有判断，或丢失会造成明显研究损失，Codex 可以创建 research note。它必须把 `Grounded Evidence` 与 `Provisional Reasoning` 分开，并在 Agent self-audit triage 中记录。普通联想、重复摘要和低价值问题不会持久化。
 
-Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、撤回或标记 superseded。只有后续问答或论文写作需要用户裁决时才记录 Human review；正式 project/synthesis/method/concept 吸收时必须回链原始 source，research note 自身始终不替代论文证据。
+Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、撤回或标记 superseded。正式 project/synthesis/method/concept 吸收时必须回链原始 source，research note 自身始终不替代论文证据。
 
 ## 10. How to prepare for writing / 如何为写作准备
 
@@ -258,7 +250,7 @@ Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、�
 - 创新点候选梳理；
 - 引用候选和缺失证据清单。
 
-当前只预留接口，不创建写作 Skill。普通讨论和早期草稿可以先基于现有证据工作，并明确区分直接事实、作者解释、模型结果、跨来源综合和暂时推断；论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时，再执行 `system/paper-evidence-gate.md`，逐项检查 source、locator、claim kind、citation key、人工复核状态、竞争解释及 synthesis 是否被误当成原始来源。普通争议讨论本身不自动进入 strict mode。
+当前只预留接口，不创建写作 Skill。普通讨论和早期草稿可以先基于现有证据工作，并明确区分直接事实、作者解释、模型结果、跨来源综合和暂时推断；论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时，再执行 `system/paper-evidence-gate.md`，逐项检查 source、locator、claim kind、citation key、证据独立性、误差、适用条件、反证、竞争解释及 synthesis 是否被误当成原始来源。普通争议讨论本身不自动进入 strict mode。
 
 ## 11. How to use Skills / 如何使用 Skill
 
@@ -301,9 +293,9 @@ qmd.cmd embed -c nuclear-knowledge
 
 不应被节省的内容包括：关键 claims、locator、图表和公式、数值、transition、observable、model assumption、author interpretation，以及 observed fact / model result / author interpretation / Wiki synthesis 的分层。PDF staged evidence reading 是阅读顺序优化：先建立论文主线和结构地图，再围绕关键证据、图表、表格、公式和 locator 深入读取。若当前模式要求的核心读取未完成，Codex 应 safe suspend，说明已读范围和未完成 section / figure / table / locator，而不是伪装成更高 `reading_depth`。
 
-多篇文献如果用户要求逐篇摄入，应逐篇完成 source、claim、locator、project relation 和 P0/P1 triage；每篇都有自己的 source-level / claim-level 审核重点，不应合并成粗略批处理。
+多篇文献如果用户要求逐篇摄入，应逐篇完成 source、claim、locator、project relation 和 P0/P1 triage；每篇都有自己的 source-level / claim-level 核验重点，不应合并成粗略批处理。
 
-用户主要看最终复盘中的 Result status、commit hash、是否 push、完整 P0（可分批但不隐藏）、可审核 P1、精力有限时建议先看的顺序和检查结果。
+用户主要看最终复盘中的 Result status、commit hash、是否 push、完整 P0（可分批但不隐藏）、可追溯的 P1、建议优先阅读的位置和检查结果。
 
 `knowledge/overview.md` 是阶段性地图，不需要每篇 source 都更新；source、project 和 synthesis 才是主要知识承载。overview deferred 不代表摄入失败。大型 project/synthesis 可维护 `Agent active summary` 作为导航入口，但 active summary 不是 source，不替代 project/synthesis 主体，也不替代原文 locator。
 ## 13. Git and safety / Git 与安全边界
@@ -346,15 +338,15 @@ qmd.cmd embed -c nuclear-knowledge
 
 ```text
 按 ingest workflow 摄入 raw/papers/指定论文.pdf。
-先检查重复和 citation key；完成后列出新增 claim、待审 claim、
+先检查重复和 citation key；完成后列出新增和修正的主张、
 竞争解释和缺失证据。
 ```
 
-### 人工审阅
+### 核实争议主张
 
 ```text
-列出这个 source 页中 needs_review: true 的 claims、locator 和原文依据。
-先生成审阅清单，不要自行改变 review 状态。
+从这页找出最可能改变结论的主张，回查原件及定位、误差和竞争解释。
+说明依据、反证及对原判断的影响，列出修正或保留的理由。
 ```
 
 ### Project 创建
@@ -375,6 +367,6 @@ qmd.cmd embed -c nuclear-knowledge
 
 ```text
 按 paper evidence gate 检查这些拟写入论文的 claims。
-列出 source、locator、claim kind、citation key、审阅状态、
+列出 source、locator、claim kind、citation key、来源依赖、误差和适用条件、
 竞争解释和投稿前仍需补做的检索。
 ```

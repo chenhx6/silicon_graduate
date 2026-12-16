@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核旋称反转动力学、能量交错参量与三轴质中残余相互作用"
-aliases: [旋称反转, 反常旋称劈裂, 能量交错参量S(I), 三轴pn相互作用, Signature Inversion]
+aliases: ["三轴质子中子相互作用与旋称反转", "反常旋称劈裂", "能量交错参量S(I)", "三轴pn相互作用", "signature inversion and triaxial pn interaction"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -95,3 +95,7 @@ $$\Delta E_{pn} = \langle \alpha_u | V_{pn} | \alpha_u \rangle - \langle \alpha_
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **高角动量轨道的旋称反转**　在三轴推转计算中，可随转动频率追踪高角动量轨道两支旋称的能序，并改变费米面位置，检验单粒子机制能否解释反转，再评估质子与中子的残余相互作用。 [[high-j-triaxial-cranking-routhians-and-signature-inversion|High-j single-shell triaxial cranking Routhians, alignment and signature inversion]]

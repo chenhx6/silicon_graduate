@@ -16,7 +16,7 @@ volume: 87
 pages: 025803
 doi: 10.1103/PhysRevC.87.025803
 canonical_source: https://doi.org/10.1103/PhysRevC.87.025803
-citation_key: ''
+citation_key: "zhi_2013_shell-half-lives"
 raw_file: raw/papers/gpt/query/20261108-foundations-G34/Zhi_2013_PRC_87_025803_SM_halflives_first_forbidden.pdf
 raw_sha256: eaedbd4539854e3d1f0e7860ef7ab9c647d4fa44cd8144b4989ba220ec639333
 raw_storage_status: archived-local
@@ -28,6 +28,10 @@ observables: [half-life, beta-delayed-neutron-probability, shape-factor, gamow-t
 methods: [lanczos-diagonalization, sum-rule-pivot, cvc-hypothesis, meson-exchange-enhancement]
 tags: [beta-decay, gamow-teller, first-forbidden, r-process-waiting-point, quenching-factors, shape-factor, shell-model, fulltext-read]
 arxiv: 1301.5225v1
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Zhi et al. 2013：包含首禁戒跃迁的大尺度壳模型r过程等待点核半衰期计算
@@ -98,3 +102,7 @@ Zhi et al. 2013 在大尺度壳模型框架下建立了 Gamow-Teller 与一阶�
 ## 2026-11-22 — 馆藏版本与证据复核
 
 PDF 4–5 的首禁戒算符系数来自所选实验拟合，时样轴矢量算符的幅度系数为 1.266。PDF 9 Table III 的 130Cd 164.29 ms 属该计算设置，对照的是当时采用的 162(7) ms。[[continuation-g19-dunlop-2016-cd-halflives]] 的 126(4) ms 属后续测量，不能倒填旧模型的标定数据。
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-rewrite-wing-derivations-and-network-conventions-20261113|A130两翼算符与开放网络深入推导：准自旋相消、禁戒阻碍度与吸收马尔可夫链]]

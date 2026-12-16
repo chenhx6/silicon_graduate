@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [89y, linear-polarization, mixing-ratio, dsam]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Nuclear Physics A"
+volume: "541"
+pages: "241--265"
+authors: ["L. Funke", "G. Winter", "J. Döring", "L. Käubler", "H. Prade", "R. Schwengner", "E. Will", "Ch. Protochristov", "W. Andrejtscheff", "L.G. Kostova", "P.O. Lipas", "R. Wirowski"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "funke_1992_neutron-core-excitations"
 ---
 
 # Neutron-core excitations in the N = 50 nucleus ⁸⁹Y

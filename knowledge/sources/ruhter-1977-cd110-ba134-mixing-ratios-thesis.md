@@ -18,6 +18,13 @@ raw_sha256: "8a86f840078c39705a31dff44f9c54f8fba5b6d4fc89eb32fa250a49d618b90d"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.2172/5349395"
+institution: "Lawrence Livermore Laboratory"
+report_number: "UCRL-52360"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件第 1–2 页及 OSTI 5349395 确认博士论文的 UCRL-52360 报告版。书目引用实验室报告，授予学校待核。"
+citation_key: "ruhter_1977_development-minicomputer-system"
 ---
 
 # Development of a Minicomputer System for On-Line Processing of Gamma-Gamma Coincidence Events and Measurements of E2/M1 Mixing Ratios in 110Cd and 134Ba

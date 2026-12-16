@@ -17,7 +17,7 @@ pages: "223-227"
 doi: "10.1016/j.physletb.2014.09.047"
 language: en
 canonical_source: "doi:10.1016/j.physletb.2014.09.047"
-citation_key:
+citation_key: "taprogge_2014_identification-millisecond-isomeric"
 raw_file: "raw/papers/gpt/query/20261107-continuation-G19/Taprogge_2014_PLB_738_223_129Cd_isomer.pdf"
 raw_sha256: 4924f40ddbdde659aa364f001e1286bf748227f25a2fa331d685d5fce47b2607
 archive_required: true
@@ -28,6 +28,10 @@ models: [shell-model, cd-bonn, v-low-k]
 observables: [isomer-half-life, level-scheme, internal-conversion-electrons, single-particle-ordering]
 methods: [active-stopper-dsssd, compton-electron-tagging, isomer-delayed-spectroscopy]
 tags: [cadmium-isotopes, isomeric-states, seniority, spin-gap, shell-model-interaction]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Taprogge2014：129Cd电子探测的毫秒异能态

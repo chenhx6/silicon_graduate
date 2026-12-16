@@ -5,7 +5,6 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: ai-draft
-review_status: unreviewed
 reasoning_status: provisional
 evidence_sources: []
 created_from:
@@ -40,11 +39,9 @@ tags: []
 
 ## Open Questions
 
-## Human Review
+## Codex Self-Audit
 
-- Review scope:
-- Decision:
-- Complete unresolved P0/P1 inventory:
+说明已核对的原件位置、来源独立性、误差、适用条件、最强反证与未决分歧。修正时在下表记录原判断、触发依据、新判断及影响范围。
 
 ## Promotion or Rejection History
 

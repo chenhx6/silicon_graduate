@@ -131,3 +131,8 @@ Eqs.(11)–(12) 的横向有效惯量则在摆动模频率处进入色散关系�
 - 2026-10-15：补D4有序path、stencil位置/交错signature与71-check能量练习；不重算Nd均值或赋新γ/轴。
 - 2026-07-03：加入 `163Lu` 的带混合校正和自旋假设依赖案例。
 - 2026-08-11: added the `Delta I=1` Rh finite-difference convention and smooth-theory/oscillatory-data mixing boundary.
+
+## 相关研究与核验线索
+
+- **离心伸长与惯量变化**　用可变转动惯量模型拟合偶偶核基带时，可先估计离心伸长引起的惯量平滑变化，再检查局部偏离是否伴随准粒子顺排或带交叉。 [[mariscotti-variable-moment-of-inertia-and-centrifugal-stretching|Mariscotti variable moment of inertia (VMI) model and dynamic centrifugal stretching]]
+- **¹⁰⁴Pd 的动力学转动惯量峰**　用表 1 的 B(E2) 与 J⁽²⁾/B(E2) 逐点相乘，可见自旋 20 附近的惯量峰。高自旋端比值增大还受到 E2 强度下降的影响。 [[rather-2014-104pd-antimagnetic-arxiv-full|N. Rather（2014）]]

@@ -2,7 +2,7 @@
 type: "source"
 title: "Magnetic-moment and lifetime measurements of Coulomb-excited levels in 79Br"
 title_original: "Magnetic-moment and lifetime measurements of Coulomb-excited levels in 79Br"
-authors: ["K.-H. Speidel et al."]
+authors: ["K.-H. Speidel", "G. Jakob", "J. Cub", "S. Kremeyer", "H. Busch", "U. Grabowy", "J. Gerber", "J. Rikovska", "K. Heyde"]
 aliases: ["speidel-1994-br79-moments-and-lifetimes"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "e05f2634a38cfac536809b83216a0f9684fa08538fccb2323ae4a1015260ad77"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(94)90981-4"
+journal: "Nuclear Physics A"
+volume: "578"
+pages: "300--316"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "speidel_1994_magnetic-moment-lifetime"
 ---
 
 # Magnetic-moment and lifetime measurements of Coulomb-excited levels in 79Br

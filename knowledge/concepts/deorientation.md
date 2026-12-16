@@ -73,3 +73,8 @@ Deorientation is a necessary background concept for P-ADO `sigma/I` uncertainty,
 [[unobserved-feeding-alignment-sign]]以[[cejnar-1996-spin-deorientation-alpha-2n-gamma]]新C96-D16-1/2核带符号U：一般abs(U)≤1，但低spin/大j/rank4可为负；signedΩ与幅度不能同作非负flow。完整未观测且Ji/Jf≥5/2、L1/2时，rank2保号有八个正多项式证书；方向门、实际出域粒子/外场仍需单独传播。
 
 原Fig1两模型链的PM/高rank与Gaussian双宽度重放不提供新的实验σ；也不把B2/U2/μ2/u2四种归一互换。完全未观测totalICC权重与光子/壳电子条件的原边界继续保留。
+
+## 相关研究与核验线索
+
+- **定向衰变中的级联退取向**　碘和铽的定向衰变展示未观测馈入如何影响角分布系数。¹⁶⁰Tb 衰变中，比较部分同母态支路可消去共同退取向因子。 [[koh-1994-iodine-xe-sm-eu-nuclear-orientation-thesis|Young Koh（1994）]]、[[tb160-oriented-nuclei-mixing-ratios|R A Fox（1974）]]
+- **未观测级联的退取向**　若布居态与发射态之间隔着未观测的跃迁，可按每一步的自旋和多极性计算各阶退取向系数，逐级传递初态的统计张量。 [[unobserved-cascade-deorientation-coefficients-uk|Unobserved cascade deorientation coefficients U_k and attenuated directional correlations]]

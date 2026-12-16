@@ -93,3 +93,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py foldmult --preset low_multip
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **NORDBALL 的折叠数选择**　内层闪烁体提供总能量和折叠数，外层锗阵列记录高分辨符合。不同设计图的探头数须各按对应方案使用。 [[herskind-1985-nordball-array|B. Herskind（1985）]]

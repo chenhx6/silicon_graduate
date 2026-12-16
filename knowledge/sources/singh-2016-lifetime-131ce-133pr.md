@@ -175,7 +175,7 @@ For `133Pr`, a marginal `Q_t` decrease is likewise compatible with nearly consta
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
-| SI16-D18-1 | 对Table 1四个有限点（15/2−、27/2−、31/2−、35/2−）进行加权线性回归，斜率为 $-0.0302 \pm 0.0472$ eb/$\hbar$，显著性仅为 $-0.64\sigma$（远低于 $1\sigma$）；常数 $Q_t$ 模型（加权均值 $2.58 \pm 0.10$ eb）给出 $\chi^2/	ext{dof} = 0.89$，三个单侧限值亦完全相容。侧馈处理在自旋序列中发生性质变化：低自旋用恒定时延 $	au_	ext{SF} = 0.73	ext{--}1.0$ ps，高自旋用集体转动级联 $Q_	ext{SF} = 5.01	ext{--}5.79$ eb。目视 $Q_t$ 下降可能主要源于侧馈拟合参数的切换而非内禀形变减小。 | task-regression-and-feeding-audit | derived-and-boundary | PDF p.5 Table 1；新singh16-131ce-result-015 | true |
+| SI16-D18-1 | 对Table 1四个有限点（15/2−、27/2−、31/2−、35/2−）进行加权线性回归，斜率为 $-0.0302 \pm 0.0472$ eb/$\hbar$，显著性仅为 $-0.64\sigma$（远低于 $1\sigma$）；常数 $Q_t$ 模型（加权均值 $2.58 \pm 0.10$ eb）给出 $\chi^2/\text{dof} = 0.89$，三个单侧限值亦完全相容。侧馈处理在自旋序列中发生性质变化：低自旋用恒定时延 $\tau_\text{SF} = 0.73\text{--}1.0$ ps，高自旋用集体转动级联 $Q_\text{SF} = 5.01\text{--}5.79$ eb。目视 $Q_t$ 下降可能主要源于侧馈拟合参数的切换而非内禀形变减小。 | task-regression-and-feeding-audit | derived-and-boundary | PDF p.5 Table 1；新singh16-131ce-result-015 | true |
 
 新[分析合同](../../outputs/learning-daily/20261020-DAY18-dsam-lifetime-transition-strength-run-01/singh16-131ce-contract-015.json)及[实际结果](../../outputs/learning-daily/20261020-DAY18-dsam-lifetime-transition-strength-run-01/singh16-131ce-result-015.json)4项检查全过，为形变演化结论提供了侧馈模型反证。
 
@@ -285,3 +285,7 @@ checkpoint032：SI16-D20-F10的009脚本认证尚待逐式重审；原表/原文
 ### Day24 checkpoint005 Agent self-audit triage
 
 P0: none identified（新增范围）。P1：worker原读/leader抽核支持Table1行身份、限值方向、Ref32依赖和clock区分；jointCov/各limit likelihood及actualproducer不补造。旧均场/Qt/趋势认证未由本次提取恢复，人审状态不变。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-dsam-20261204|李智焕课程迁移中的 DSAM 多角线形、污染峰与时间尺度]]

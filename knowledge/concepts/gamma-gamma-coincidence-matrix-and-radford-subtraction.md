@@ -129,3 +129,9 @@ python3 system/scripts/analysis/nuclear_analyzer.py gslice -G 350.0 -W 12.0 --js
 - [[in-beam-level-scheme-loop-residuals-and-intensity-balancing]]：此处提取的真符合峰面积 $A_{\text{coinc}}$ 直接充当能级进出流强平衡守恒检验的原始输入；
 - [[hpge-digital-pulse-processing-pzc-and-ballistic-deficit]]：高质量的数字脉冲梯形滤波确保光电峰不发生弹道拖尾，是实现高信噪比 2D 矩阵切片的前提；
 - [[side-feeding-dynamics-and-doppler-lineshape-deconvolution]]：在符合矩阵中设置顶门（Top-gate）切片，是彻底排除慢侧馈送延迟的物理黄金方案。
+
+## 相关研究与核验线索
+
+- **二维符合矩阵的连续本底**　可对同一矩阵分别用 Radford 扣除和二维 SNIP 估计连续本底，再在相同能门下比较弱峰面积及强峰附近的残差，检查削峰过程是否侵蚀真实符合峰。 [[in-beam-2d-snip-matrix-background-estimation|In-beam 2D sensitive nonlinear iterative peak-clipping (SNIP) coincidence matrix adaptive continuous Compton background estimation]]
+- **康普顿边造成的符合假峰**　¹⁵²Sm 的 244 keV 门靠近 ¹⁵²Gd 一条强线的康普顿边。若峰门和本底门跨过该边缘，扣除后的残差会造成两条来自不同子核的 γ 线彼此符合的假象。 [[baker-1972-sm152-gd152-coincidences|Baker 等 1972 的 ¹⁵²Sm 与 ¹⁵²Gd 符合及康普顿边假峰]]
+- **多反应道中的符合连续本底**　Radford 用峰投影与连续投影的交叉项构造二维本底，再用 E2 隆起区的门谱修正混合反应道带来的局部差异。 [[radford-1995-in-beam-coincidence-background|Radford 1995 在束 HPGe 多重符合连续本底与反应道修正]]

@@ -18,7 +18,7 @@ doi: "10.1103/PhysRevLett.28.249"
 arxiv: ""
 language: en
 canonical_source: "https://doi.org/10.1103/PhysRevLett.28.249"
-citation_key: ""
+citation_key: "kumar_1972_intrinsic-quadrupole-moments"
 raw_file: "raw/papers/gpt/query/20261108-foundations-parent-kumar/manifest.json"
 raw_sha256: "b801b36f7ed4c4e8aecc484dffed85a879b8f69116f67541a0a4e2112bf0f85f"
 archive_required: true

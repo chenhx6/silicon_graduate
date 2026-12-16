@@ -19,7 +19,7 @@ arxiv: 1008.5260v2
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevLett.105.252503
 zotero_item_key: ''
-citation_key: ''
+citation_key: "rodriguez_2010_energy-density-functional"
 zotero_uri: ''
 library_file: ''
 raw_file: raw/papers/gpt/query/20261108-foundations-G35/rodriguez-2010-prl105-252503-0nubb.pdf

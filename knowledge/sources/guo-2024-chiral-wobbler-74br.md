@@ -214,3 +214,8 @@ For paper use, recheck any quoted Table-I number against the stated gate, uncert
 PDF 2 与 PDF 5 Summary 将三带主要组态列为 πg₉/₂⊗νg₉/₂。2024 Frauendorf 评论 PDF 3 的 h₁₁/₂ 粒空穴例写在讨论 ⁷⁴Br 处，组态引用应回到实验原文。SI Table I 同页按 383 keV 归一列 ADO、P、δ 和派生强度。
 
 评论、SI、两个期刊分发副本和 PRM 对照共用同一实验链；既有逐线核对继续作为使用寿命和多极性的约束。
+
+## 后续研究笔记（暂定推理）
+
+- [[signature-inversion-cross-mass-scaling-and-coriolis-crossover|奇奇核签名反转自旋跨区跃迁与科里奥利退耦标度律：A≈80/130到A≈160的残余相互作用V_pn与核芯惯量协同机制]]
+- [[chiral-wobbling-composite-modes-vs-signature-inversion|奇奇核手征—摆动复合模式与签名倒转的微观鉴别判据]]

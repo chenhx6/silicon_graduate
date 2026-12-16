@@ -5,7 +5,6 @@ title:
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: ai-draft
-review_status: unreviewed
 output_kind:
 scope:
 sources: []

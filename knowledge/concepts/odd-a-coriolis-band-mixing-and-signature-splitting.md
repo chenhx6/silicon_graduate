@@ -111,3 +111,7 @@ $$S(I) = \frac{E(I) - E(I-1)}{2I}$$
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **奇核带头的科里奥利混合**　²⁴⁹Cm 和 ¹⁹³Os 借俘获与转移谱限定组态，带头拟合调节了混合矩阵元。锇的资料与同卷 Nilsson 态碎裂研究有关联。 [[hoff-et-al-1979-cm249-capture-levels|R. W. Hoff（1979）]]、[[warner-et-al-1979-os193-level-structure|D. D. Warner（1979）]]

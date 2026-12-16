@@ -126,3 +126,7 @@ $$CL = \text{erf}\left( \sqrt{\frac{\Delta\chi^2}{2}} \right) \times 100\%$$
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **¹²⁹Cs 的角分布与方向关联双根**　对旧数据固定取向宽度重拟合后，部分跃迁在方向关联比曲线上仍有两个交点，须保留两支解及取向假设。 [[chakraborty-2022-cs129-mixing-ratio-branches|S. Chakraborty（2022）]]

@@ -194,3 +194,11 @@ raw event counts、detector response 和真实 feeding model 尚未提供。
 3. freeze the EPJA claim-to-source map, AI declaration and Data Availability
    Statement after author metadata and a permanent archive are supplied;
 4. run a final manuscript self-audit before any paper-level user review.
+
+## 相关研究与核验线索
+
+- **P–ADO 稿件的投稿材料**　2026 年 11 月 5 日留存的 EPJ A 指南用于核对稿件格式、作者信息和数据代码声明，物理结论另据实验与计算核验。 [[epja-submission-guidelines-20261105|EPJ A Editorial Office（2026）]]
+
+## 后续研究笔记（暂定推理）
+
+- [[journal-route-and-template-audit-20261105|EPJA、PRC、PLB 投稿路线与模板审计]]

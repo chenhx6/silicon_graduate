@@ -120,3 +120,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py nilsson -N 4 -e 0.25 -A 130 
 - [[collective-quadrupole-pes-and-gamma-softness]]：微观 Nilsson 单粒子能级求和与液滴势相结合，正是 Strutinsky 构造 5D 四极势能面（PES）的核心输入；
 - [[chiral-geometry-tilted-axis-cranking-and-aplanarity]]：手征三面体中短轴与长轴质子-中子矢量的微观来源完全由 Nilsson 轨道 $\Omega$ 决定；
 - [[gallagher-moszkowski-rules-and-newby-shifts]]：GM 规则中的 $\Omega [N n_z \Lambda]$ 渐近量子数即为此处解析推导的 Nilsson 表象。
+
+## 相关研究与核验线索
+
+- **奇质子阻塞与形变极小值**　改变修正振子势参数或阻塞轨道，会改变扁形和长形极小值的能差。表中的参数组合属于同一模型计算。 [[de-wieclawik-et-al-1979-odd-proton-deformation|W. De Wieclawik（1979）]]

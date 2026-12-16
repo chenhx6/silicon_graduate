@@ -77,3 +77,7 @@ Gamow-Teller（GT）跃迁是允许 β 衰变中的自旋-同位旋算符跃迁�
 ## Day21 checkpoint124：条件证据与量词纠正
 
 [[lubos-2016-100sn-neighboring-nuclei-decay-spectroscopy]] LB16-D21-R99-1/2/3区分库存、端点谱样本与子核成分；24个子核谱成分不能改成24个母核GT终态，也不能无原表把它们全部叫γ级联。[[nndc-2026-logft-calculator-input-contract]] LOGFT26-4/5只验证当前程序声明通道及部分半衰期，不重放历史job。Super GT不等无淬灭；新增基态/1+终态归属与介子交换流解释没有在120独立核实，不沿用。
+
+## 相关研究与核验线索
+
+- **碳十四的跃迁振幅相消**　碳十四的长寿命提供了检验 GT 强度的例子。即使壳模型能再现能级，相互作用改变组态振幅的相对符号和大小，仍会显著影响相消后的跃迁强度。 [[shell-model-14c-gamow-teller-cancellation-contract|Talmi：(^{14}mathrm C) 长寿命的壳模型 GT 相消合同]]

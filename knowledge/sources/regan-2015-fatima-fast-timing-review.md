@@ -18,6 +18,14 @@ raw_sha256: "97a6bdc88823bc7c5ab254cd6f28fad3c9ae18c52bed09aca89afa2097082a7b"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.radphyschem.2015.01.029"
+journal: "Radiation Physics and Chemistry"
+volume: "116"
+pages: "38--42"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "regan_2015_precision-measurement-sub"
 ---
 
 # Precision measurement of sub-nanosecond lifetimes of excited nuclear states using fast-timing coincidences with LaBr₃(Ce) detectors

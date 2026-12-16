@@ -2,7 +2,7 @@
 type: "source"
 title: "E2/M1 Multipole Mixing Ratios of Gamma Transitions in the Quasi-Spherical Nucleus 132Xe"
 title_original: "E2/M1 Multipole Mixing Ratios of Gamma Transitions in the Quasi-Spherical Nucleus 132Xe"
-authors: ["K. S. Krane and R. M. Steffen"]
+authors: ["K. S. Krane", "R. M. Steffen"]
 aliases: ["krane-steffen-1971-xe132-mixing-ratios-report"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,13 @@ raw_sha256: "e94492791f5768b066e0cb2a3c845b9a51293baa47aee89c8aa663d3061629a2"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.2172/4737573"
+institution: "Purdue University, Department of Physics"
+report_number: "COO-1746-56"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "报告首页署名、单位与报告号，对照 OSTI 4737573 及 Crossref DOI。"
+citation_key: "krane_1971_multipole-mixing-ratios"
 ---
 
 # E2/M1 Multipole Mixing Ratios of Gamma Transitions in the Quasi-Spherical Nucleus 132Xe

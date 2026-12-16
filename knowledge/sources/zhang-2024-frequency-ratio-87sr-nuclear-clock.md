@@ -26,6 +26,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "zhang_2024_frequency-ratio-mth"
 ---
 
 # Frequency ratio of the 229mTh nuclear isomeric transition and the 87Sr atomic clock
@@ -63,3 +64,7 @@ tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
 - [[nuclear-clock-isomer-learning-and-transfer-20261107]]
 
 Canonical集合清单：`raw/papers/gpt/query/20261107-nuclear-clock/archive-v1/manifest.json`；父目录的初始获取回执原字节保留。
+
+## 相关研究与核验线索
+
+- **从频率梳到时钟反馈**　频率梳综述提供光源和频率传递的技术背景。闭环时钟工作可用于对照频率比测量与反馈运行的稳定度判据。 [[pupeza-2021-euv-frequency-combs|Ioachim Pupeza（2021）]]、[[toscani-de-col-2026-thorium-229-optical-nuclear-clock-feedback|L. Toscani De Col（2026）]]

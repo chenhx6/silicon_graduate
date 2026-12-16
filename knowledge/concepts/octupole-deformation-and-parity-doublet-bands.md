@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核八极形变、反射不对称性与宇称双重带动力学"
-aliases: [八极形变, 梨形核, 宇称双重带, 内禀电偶极矩D0, 反射不对称性, Octupole Deformation]
+aliases: ["八极形变与宇称双重带", "梨形核", "宇称双重带", "内禀电偶极矩D0", "反射不对称性", "octupole deformation and parity doublets"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -94,3 +94,8 @@ $$|D_0| = \sqrt{ \frac{5}{16} \frac{B(E1)/B(E2)}{Q_t^2} } \cdot \frac{C_{I 0 2 0
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **钡同位素的负宇称集体态**　现存节选介绍了用 Gogny 集体哈密顿量恢复宇称的计算，摘要只概述能隙和 E1、E3 强度，逐核数值仍需正文。 [[egido-robledo-1990-barium-negative-parity-extract|J. L. Egido（1990）]]
+- **²²⁵Ra 与 ²²⁵Ac 的低能宇称伙伴**　按带归属和相同自旋配对后，²²⁵Ra 的宇称劈裂随自旋而变。²²⁵Ac 有多组同自旋能级，比较 E1 强度前须先确定各支的初末态。 [[nndc-2009-ra225-adopted-parity-doublet|A. K. Jain（2009）]]、[[nndc-2022-ac225-adopted-parity-doublet|Balraj Singh（2022）]]

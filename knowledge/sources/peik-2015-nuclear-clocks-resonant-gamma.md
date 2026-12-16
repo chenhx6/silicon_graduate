@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "peik_2015_clocks-resonant-excitation"
 ---
 
 # Nuclear clocks based on resonant excitation of γ-transitions

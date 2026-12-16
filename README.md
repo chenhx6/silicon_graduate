@@ -1,6 +1,6 @@
 # 低能核结构研究 Wiki
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 本 Wiki 是面向个人科研工作的可追溯知识库，用于积累文献事实、竞争性物理解读、研究决策和失败经验，并支持 Obsidian 浏览、AI 辅助整理与科研写作。
 
@@ -10,7 +10,7 @@ Wiki 可在不同操作系统和 AI 工具环境中使用。Docker、Obsidian、
 
 当前系统是 **Continuous Research-Learning v2（硅基研究生 V2）**：面向低能核结构研究、由 Codex self-audit 驱动的可追溯 research Wiki。它支持 traceable evidence、L1/L2 学习、课题调查型 L3 和可复现的数据研究型 L4。自主研学与 L4 的长期授权由自治研究工作流维护；正式论文措辞仍回到证据门，ordinary Q&A 保持轻量。
 
-A≈130 是当前研究锚点，不是 Wiki 的收录边界。v2 的设计决策与 `131Ce` pilot 见 [Continuous Research-Learning v2 architecture record](system/architecture-updates/2026-07-l3-autonomy-l4-foundation.md)；完整 L0–L4 状态机只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。Wiki 仍不是最终权威，也不保证文献完整覆盖；论文级结论由 Agent 自主核验，须回到 `knowledge/sources/`、`raw/` 原文、精确 locator 和Agent 直接证据核验，并遵循 [system/paper-evidence-gate.md](system/paper-evidence-gate.md)。
+A≈130 是当前研究锚点，不是 Wiki 的收录边界。v2 的设计决策与 `131Ce` pilot 见 [Continuous Research-Learning v2 architecture record](system/architecture-updates/2026-07-l3-autonomy-l4-foundation.md)；完整 L0–L4 状态机只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。Wiki 仍不是最终权威，也不保证文献完整覆盖；论文级结论由 Agent 自主核验，须回到 `knowledge/sources/`、`raw/` 原文、精确 locator 和 Codex 的直接证据核验，并遵循 [system/paper-evidence-gate.md](system/paper-evidence-gate.md)。
 
 显式课题探索可使用 `$brainstorm $wiki-research <问题>`：把想法展开为竞争假设、查新边界、最小区分检验和失败约束，接入现有自主研究流程。方法见 [证据驱动研究循环](knowledge/methods/evidence-driven-research-cycle.md)，验收见 [采用回执](outputs/plans/20261127-research-capability-adoption/acceptance.md)。
 
@@ -54,15 +54,16 @@ A≈130 是当前研究锚点，不是 Wiki 的收录边界。v2 的设计决策
 | 跨来源综合与反向检验 | [system/workflows/reflect.md](system/workflows/reflect.md) |
 | 原文定位、按缺口补读与筛选反馈 | [system/workflows/literature-learning.md](system/workflows/literature-learning.md) |
 | Agent 开发、日志检索与回归验收 | [system/workflows/agent-engineering.md](system/workflows/agent-engineering.md) |
-| L0–L4 科研自治、每周自测与人工关口 | [system/workflows/autonomous-research.md](system/workflows/autonomous-research.md) |
+| L0–L4 科研自治、每周自测与数据授权 | [system/workflows/autonomous-research.md](system/workflows/autonomous-research.md) |
 | Agent 能力采用、hook 与 farmer 恢复 | [system/agent-capability-adoption.md](system/agent-capability-adoption.md) |
 | 用 `$wiki-evolution` 从 GitHub 学习 Agent 技能与 hook | [system/agent-capability-upgrade.md](system/agent-capability-upgrade.md) |
 | 自动检查 | [system/workflows/lint.md](system/workflows/lint.md) |
 | 字段、页面类型和命名规则 | [system/schema.md](system/schema.md) |
 | 术语和禁止混并的概念 | [system/vocabulary.md](system/vocabulary.md) |
 | Zotero 连接方式 | [system/zotero-integration.md](system/zotero-integration.md) |
+| 置信度依据与矛盾修正 | [system/evidence-policy.md](system/evidence-policy.md) |
 | 论文级证据门 | [system/paper-evidence-gate.md](system/paper-evidence-gate.md) |
-| 完整人工检查 | [check.md](check.md) |
+| 系统核查清单 | [check.md](check.md) |
 
 ## 学术手稿与期刊投稿包 (Scientific Manuscripts & Writing)
 
@@ -92,7 +93,7 @@ Zotero Wiki Inbox
 → PDF 放入 raw/papers
 → Agent 摄入
 → Codex self-audit 与证据回链
-→ 用户在后续问答或写作时定向审阅
+→ Codex 对照独立证据与反证，核实冲突并记录修正
 → synthesis 跨来源综合
 → knowledge 固化可复用知识；outputs 形成文章、报告、计划或汇报
 → lint

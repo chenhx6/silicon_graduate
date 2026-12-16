@@ -87,6 +87,23 @@ class CitationTest(unittest.TestCase):
         self.assertFalse(report['written'])
         self.assertNotIn('secret', json.dumps(report))
 
+    def test_distinct_proceedings_chapters_and_verified_technical_title(self):
+        for index in (1, 2):
+            self.source(str(index), title=f'Chapter {index}', source_type='conference-proceedings-chapter',
+                        booktitle='Conference volume', doi=f'10.1234/volume_{index}')
+        self.source('spectrum', authors=['A. Author', 'et al.'], title='Internal conversion in nuclei')
+        self.source('private', title='Internal conversion in private files', doi='10.1234/redacted')
+        self.source('incomplete', source_type='conference-proceedings-chapter', doi='10.1234/no-volume')
+        report = self.update()
+        self.assertEqual(report['summary'], {'add': 3, 'unsafe-field': 1, 'missing-booktitle': 1})
+        entries = list(bib.parse_bib(self.path.read_text()))
+        chapters = [fields for _, kind, fields, _ in entries if kind == 'inproceedings']
+        self.assertEqual([f['booktitle'] for f in chapters], ['Conference volume'] * 2)
+        self.assertEqual(set.union(*(manager.identifiers(f) for f in chapters)),
+                         {'doi:10.1234/volume_1', 'doi:10.1234/volume_2'})
+        self.assertIn('A. Author and others', self.path.read_text())
+        self.assertFalse(self.update()['written'])
+
     def test_legacy_and_conflicts(self):
         prior = '@book{legacy, title={{Old\n{nested}}}, year=1999}\n@article(other,doi="10.1234/test_1")\n'
         self.path.write_text(prior)
@@ -100,6 +117,23 @@ class CitationTest(unittest.TestCase):
         self.assertEqual(report['conflicts'], ['bad', 'legacy'])
         self.assertTrue(self.path.read_text().startswith(prior))
         self.assertFalse(self.update()['written'])
+
+    def test_inline_citations_resolve_only_in_their_own_manuscript(self):
+        manuscripts = self.root / 'manuscripts'
+        section = manuscripts / 'section'
+        section.mkdir(parents=True)
+        (manuscripts / 'main.tex').write_text(
+            r'\input{section/result}\input{refs.tex}\cite{shared,notDefined}')
+        (section / 'result.tex').write_text(r'\cite{included}\input{../refs.tex}')
+        (manuscripts / 'refs.tex').write_text(
+            '\\bibitem[Example]{included}\n\\bibitem{shared}\n% \\bibitem{notDefined}\n')
+        (manuscripts / 'other.tex').write_text(
+            r'\newcommand{\sourcecite}[1]{\hyperref[bib-#1]{#1}}'
+            r'\sourcecite{manual}\label{bib-manual}\cite{shared}')
+        result = self.update()
+        self.assertEqual(result['cited_in_local_bib'], ['included', 'manual'])
+        self.assertEqual(result['cited_unresolved_after'], ['notDefined', 'shared'])
+        self.assertFalse(result['written'])
 
     def test_catalog_and_published_version(self):
         catalog = self.root / 'catalog.json'

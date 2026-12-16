@@ -67,3 +67,7 @@ Bender 等比较七套 Skyrme–Hartree–Fock 参数组与四套 RMF 参数组�
 - PDF pp. 9–11，Fig. 4 为 ²⁹⁸114 单粒子谱，Figs. 5–8 为 Z=120 的 δ₂p 与费米面附近质子谱，Fig. 9 为 ²⁹²120 单粒子谱。
 - PDF pp. 11–14，Figs. 10–12 为 ²⁹²120 及邻区密度、径向自旋轨道场与积分核，Fig. 13 为 N=172 同中子素的 SkI3 中子谱，Figs. 14–15 为 Z=126 的 δ₂p 与 ³¹⁰126 单粒子谱，Fig. 16 为按 2ℓ+1 归一的劈裂。
 - PDF pp. 15–20，§VI 总结与 Appendix A，含 Skyrme 泛函、RMF 拉氏量、零程 BCS 配对 Table IV、folded-Yukawa 对照及参考文献。
+
+## 后续研究笔记（暂定推理）
+
+- [[superheavy-magic-numbers-and-spin-orbit-quenching|超重稳定岛幻数不可迁移性与自旋—轨道劈裂淬灭微观机制：库仑中心凹陷诱发的Z=114对决Z=120模型分歧]]

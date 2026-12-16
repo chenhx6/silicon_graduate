@@ -226,3 +226,7 @@ The synthesis is medium confidence as a bounded writing-support framework becaus
 - [[gray-2020-hyperfine-fields-g-factor-measurements]]
 - [[lauritsen-2025-gamma-angular-formalism-tracking-arrays]]
 - Project: [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]
+
+## 相关研究与核验线索
+
+- **角组权重与混合比反演**　合并探测器时应先按权重累加强度。用平均角替代整个角组会改变响应，网格加密只能检验这项选择下的数值收敛。 [[pdm-20261120-error-geometry-grid-study|PDM：不对称误差、探测器组权重与网格对照研究]]

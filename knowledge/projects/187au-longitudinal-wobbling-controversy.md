@@ -446,3 +446,8 @@ B槽只改configuration mapping时，应先声明是同intrinsicconfiguration的
 | Pt2+ g-reference | .27(3)相对192Pt2+ .30(1)，1996St12TF/IMPAC | actualoddAu g/operator未由它直接定标，原primary未读 |
 
 声明WU定义下的中央单位换算分别约.59287/1.19426e²b²，是字段对账而非新实验、重拟合或CI。归档日期、评价日期、采集日期分开；两Pt快照同一record不重复计票。该结果不补fullresponse或改变固定H/EM的B槽定义，也不取消既有支持链。新增needs_review:true。
+
+## 相关研究与核验线索
+
+- **¹⁸⁷Au 的门前取向假设**　各向同性假设给出角比界，允许有限取向与旁馈则能构造多组相容解。两项计算沿用相同的偏振和角比读数。 [[pado-au-opening-bound-20261210-source|¹⁸⁷Au 各向同性真门的开角界与原 P–ADO 相容性]]、[[pado-au-finite-gates-20261210-source|¹⁸⁷Au 有限上游取向的真门响应、同高斯边缘和配对权]]
+- **376 keV 线的重复测量精度**　在名义单光子响应下，固定两项误差的边缘分布并允许相关性改变，可以计算重复测量达到指定精度的概率上界。 [[pado-au376-minimax-repeat-20261210-source|¹⁸⁷Au 376 keV 原误差下的连续最不利重复精度界]]

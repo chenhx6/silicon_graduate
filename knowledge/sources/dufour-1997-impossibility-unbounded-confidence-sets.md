@@ -18,6 +18,14 @@ raw_sha256: "0e85ced6a231a7878a94a0361117fa7601bb513f41a8efcc0c911a8549aac07b"
 raw_storage_status: archived-local
 archive_required: true
 tags: [confidence-set, identifiability, nuisance-parameter]
+journal: "Econometrica"
+volume: "65"
+pages: "1365"
+authors: ["Jean-Marie Dufour"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Dufour 1997 对无界参数的置信集合限制

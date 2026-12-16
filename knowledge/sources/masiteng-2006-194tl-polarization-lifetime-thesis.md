@@ -19,6 +19,12 @@ raw_sha256: 174210079e5c0bf43d4d9f97e9d9a0ef86e75febf658765026a508ed87fb8e07
 archive_required: true
 url: https://hdl.handle.net/10566/16595
 tags: [194Tl, thesis, polarization, lifetime, AFRODITE]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页扫描图确认题名核素为 194Tl，署 Lukisi Paulus Masiteng，西开普大学硕士论文，2006 年11月。"
+citation_key: "masiteng_2006_linear-polarization-lifetime"
 ---
 
 # Masiteng 2006: 194Tl polarization and lifetime thesis

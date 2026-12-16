@@ -16,7 +16,7 @@ volume: ''
 pages: ''
 doi: ''
 canonical_source: https://arxiv.org/abs/nucl-th/0107051
-citation_key: ''
+citation_key: "oi_2001_wobbling-motion-coupled"
 raw_file: raw/papers/gpt/query/20261108-foundations-G37/oi-2001-wobbling-gamma-coupling-nucl-th-0107051.pdf
 raw_sha256: fb12d13ffbd5af43b2519f4ee9605c47e6ecf8578837ca46e80095f410db9214
 raw_storage_status: archived-local
@@ -28,6 +28,10 @@ observables: [rotational-energy, gamma-deformation, tilt-angle, wobbling-phonon-
 methods: [tac-hfb, steepest-descent, angular-momentum-constraint, 1d-schematic-quantization]
 tags: [wobbling-mode, gamma-vibration, shape-orientation-coupling, separatrix, 164hf, tac-hfb, high-spin, doctoral-foundations]
 arxiv: nucl-th/0107051v2
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # Oi与Walker2001：形状弛豫与取向势的早期微观探索

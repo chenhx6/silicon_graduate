@@ -2,7 +2,7 @@
 type: "source"
 title: "Linear polarization and γ–γ directional correlation measurements in 106Pd"
 title_original: "Linear polarization and γ–γ directional correlation measurements in 106Pd"
-authors: ["P. Weigt et al."]
+authors: ["P. Weigt", "P. Herzog", "B. Richter", "H. Hübel", "H. Toschinski", "J. Fechner"]
 aliases: ["weigt-1968-pd106-linear-polarization-directional-correlation"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "3e686ec112d98e5965d3726c431f4349070907d29e4f790b70c20da9bc1946d5"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(68)90578-2"
+journal: "Nuclear Physics A"
+volume: "122"
+pages: "577--590"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "weigt_1968_linear-polarization-directional"
 ---
 
 # Linear polarization and γ–γ directional correlation measurements in 106Pd

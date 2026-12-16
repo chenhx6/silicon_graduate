@@ -2,7 +2,7 @@
 type: "source"
 title: "Directional correlation and multipole mixing of the gamma transitions in 102Ru"
 title_original: "Directional correlation and multipole mixing of the gamma transitions in 102Ru"
-authors: ["B. Singh and H. W. Taylor"]
+authors: ["B. Singh", "H.W. Taylor"]
 aliases: ["singh-taylor-1970-ru102-directional-multipole-mixing"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "47ba36f4f847ad8dbf51605eeb042895b414fb227e563806da5833da7bc0119e"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(70)90079-5"
+journal: "Nuclear Physics A"
+volume: "155"
+pages: "70--88"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "singh_1970_directional-correlation-multipole"
 ---
 
 # Directional correlation and multipole mixing of the gamma transitions in 102Ru

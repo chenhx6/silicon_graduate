@@ -142,3 +142,10 @@ python3 system/scripts/analysis/nuclear_analyzer.py beta \
 
 - [[gamow-teller-resonance-ikeda-sum-rule-and-ga-quenching]]：允许 Gamow-Teller 衰变在核介质中的淬灭效应与超允许纯 Fermi 跃迁的不受淬灭形成鲜明对比；
 - [[quasiparticle-random-phase-approximation-qrpa-dynamics]]：pnQRPA 正是计算开壳层复杂核 $\beta$ 衰变及无中微子双贝塔（$0\nu\beta\beta$）半衰期的标准多体理论框架。
+
+## 相关研究与核验线索
+
+- **β 谱端点与相空间因子**　用 Kurie 图估计允许 β 谱的端点后，可计算相空间因子。若样品中有母子核连续衰变，还需按测量时间窗分解各核的活度。 [[lu-nuclear-physics-core-theories-and-decay-contract|卢希庭核物理基础理论、衰变动力学与截面共振方法合同]]
+- **超冷中子的保存寿命**　ILL 磁环中测得的中子数衰减同时受 β 衰变和装置损失影响，提取自由中子寿命须先约束额外损失。 [[ageron-et-al-1979-ill-ultracold-neutron-results|P. Ageron（1979）]]
+- **β 布居对母态自旋的约束**　¹⁹²Re 的低自旋末态布居和 log ft 支持暂定的 0⁻ 基态指认。估计基态分支时需计入未观测馈入的可能性，轴不对称解释另依赖平均场计算。 [[campaign-g08-watanabe-2021-192re|H. Watanabe（2021）]]
+- **¹⁷⁶Lu 异能态的一级禁戒 β 衰变**　2006 年评价中，¹⁷⁶Lu 的 1⁻ 异能态主要馈入 ¹⁷⁶Hf 的 0⁺ 和 2⁺ 态。两支均改变宇称且自旋差为一，按选择定则属于一级禁戒非唯一跃迁。 [[nndc-176lu-isomer-beta-2006-snapshot-20261113|M. S. Basunia（2006）]]

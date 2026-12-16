@@ -23,6 +23,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-morse-70as-74rb-crosswal
 comparison_manifest_sha256: 71443d87f66615f90be9a830cb4b1be9943c6a6474f461251591cf600af2e6be
 nuclei: ["70As", "74Rb", "74Kr"]
 tags: ["SeGA", "GRETINA", "TRIPLEX", "lineshape", "lifetime", "thesis"]
+school: "Michigan State University"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Christopher Scott Morse、完整题名、密歇根州立大学物理学博士及 2015 年。"
+citation_key: "morse_2015_proton-rich-intermediate"
 ---
 
 # Morse 2015：⁷⁰As 符合谱形和 ⁷⁴Rb 三箔寿命

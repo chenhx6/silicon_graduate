@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["F. Seiffert"]
+authors: ["F. Seiffert", "R. Schwengner", "G. Winter", "L. Funke", "W. Lieberz", "R. Reinhardt", "K. P. Schmittgen", "D. Weil", "R. Wrzal", "K. O. Zell", "P. von Brentano"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1991
 doi: "10.1007/bf01303825"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_B
 raw_sha256: "9732be3e70b465726cec37deaafadbbf834ffba6c7c88818ba67e4a903f14978"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Zeitschrift für Physik A Hadrons and Nuclei"
+volume: "340"
+pages: "141--153"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "seiffert_1991_band-structures"
 ---
 
 # Band structures in ⁷³Se

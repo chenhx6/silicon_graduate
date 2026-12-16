@@ -2,7 +2,7 @@
 type: source
 title: "Germanium-gated γ–γ fast timing of excited states in fission fragments using the EXILL&FATIMA spectrometer"
 title_original: "Germanium-gated γ–γ fast timing of excited states in fission fragments using the EXILL&FATIMA spectrometer"
-authors: ["J.-M. Régis", "G. S. Simpson et al."]
+authors: ["J.-M. Régis", "G.S. Simpson", "A. Blanc", "G. de France", "M. Jentschel", "U. Köster", "P. Mutti", "V. Paziy", "N. Saed-Samii", "T. Soldner", "C.A. Ur", "W. Urban", "A.M. Bruce", "F. Drouet", "L.M. Fraile", "S. Ilieva", "J. Jolie", "W. Korten", "T. Kröll", "S. Lalkovski", "H. Mach", "N. Mărginean", "G. Pascovici", "Zs. Podolyak", "P.H. Regan", "O.J. Roberts", "J.F. Smith", "C. Townsley", "A. Vancraeyenest", "N. Warr"]
 aliases: ["regis 2014 exill fatima ge gated fast timing"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2014.06.004"
 raw_file: "raw/papers/detectors/detector/LaBr3/2014_Régis et al_Germanium-gated γ–γ fast timing of excited states in fission fragments using.pdf"
 raw_sha256: 87c4b89b97cc8e8bab39942067a4d44a24525a16ee5ff8e54c02b62569be99e0
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "763"
+pages: "210--220"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "regis_2014_germanium-gated-fast"
 ---
 
 # Germanium-gated γ–γ fast timing of excited states in fission fragments using the EXILL&FATIMA spectrometer

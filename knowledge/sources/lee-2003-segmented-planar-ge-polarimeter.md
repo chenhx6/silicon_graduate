@@ -2,7 +2,7 @@
 type: "source"
 title: "Characteristics of a Planar-type Segmented Germanium Detector on Gamma-ray Detection, Linear Polarization and Position Information"
 title_original: "Characteristics of a Planar-type Segmented Germanium Detector on Gamma-ray Detection, Linear Polarization and Position Information"
-authors: ["C. S. Lee et al."]
+authors: ["C.S. Lee", "J.H. Lee", "J.Y. Moon", "Y.K. Kwon", "Y. Gono"]
 aliases: ["lee-2003-segmented-planar-ge-polarimeter"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "7732a1e59bd6251af9969da16c761d5da94e236f08e8135ab31a6456b5024485"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0375-9474(03)00840-6"
+journal: "Nuclear Physics A"
+volume: "718"
+pages: "550--552"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "lee_2003_characteristics-planar-type"
 ---
 
 # Characteristics of a Planar-type Segmented Germanium Detector on Gamma-ray Detection, Linear Polarization and Position Information

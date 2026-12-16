@@ -2,7 +2,7 @@
 type: source
 title: "The generalized centroid difference method for picosecond sensitive determination of lifetimes of nuclear excited states using large fast-timing arrays"
 title_original: "The generalized centroid difference method for picosecond sensitive determination of lifetimes of nuclear excited states using large fast-timing arrays"
-authors: ["J.-M. Régis et al."]
+authors: ["J.-M. Régis", "H. Mach", "G.S. Simpson", "J. Jolie", "G. Pascovici", "N. Saed-Samii", "N. Warr", "A. Bruce", "J. Degenkolb", "L.M. Fraile", "C. Fransen", "D.G. Ghita", "S. Kisyov", "U. Koester", "A. Korgul", "S. Lalkovski", "N. Mărginean", "P. Mutti", "B. Olaizola", "Z. Podolyak", "P.H. Regan", "O.J. Roberts", "M. Rudigier", "L. Stroe", "W. Urban", "D. Wilmsen"]
 aliases: ["regis 2013 generalized centroid difference arrays"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2013.05.126"
 raw_file: "raw/papers/detectors/detector/LaBr3/2013_Régis et al_The generalized centroid difference method for picosecond sensitive.pdf"
 raw_sha256: ea09964e919a9b41a7a57683bd684a6cc743170f2d1b8c6b021d6970b0305cfe
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "726"
+pages: "191--202"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "regis_2013_generalized-centroid-difference"
 ---
 
 # The generalized centroid difference method for picosecond sensitive determination of lifetimes of nuclear excited states using large fast-timing arrays

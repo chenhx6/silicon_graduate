@@ -18,7 +18,7 @@ doi: 10.1103/f2zp-rb6f
 arxiv:
 language: en
 canonical_source: https://doi.org/10.1103/f2zp-rb6f
-citation_key:
+citation_key: "chen_2026_effects-triaxial-softness"
 zotero_item_key:
 zotero_uri:
 library_file:

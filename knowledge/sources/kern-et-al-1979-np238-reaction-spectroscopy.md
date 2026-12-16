@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: conference-proceedings-chapter
 reading_depth: read
-authors: ["Jean Kern", "V. A. Ionescu", "R. F. Casten", "W. R. Kane"]
+authors: ["Jean Kern", "V. A. Ionescu", "R. F. Casten", "W. R. Kane", "I. Ahmad", "J. Erskine", "A. M. Friedman", "K. Katori"]
 year: 1979
 canonical_source: "Neutron Capture Gamma-Ray Spectroscopy, contributed paper, printed pp. 652–654"
 raw_file: "raw/books/gpt/query/20261119-polarization-delta-collection/RobotNetdisk_2026-11-19_4bdbafaa8be4df9822774187f5bd5a00.pdf"
@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "651-653"
 archive_required: true
 tags: ["transfer-reactions", "rotational-bands"]
+doi: "10.1007/978-1-4613-2940-4_72"
+pages: "652--654"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "kern_1979_levels-reaction"
 ---
 
 # Kern 等 1979：Np-238 的转移谱、俘获谱与组态

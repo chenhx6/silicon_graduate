@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/孟令杰 - 基于 CSRm Ni19+双电子
 raw_sha256: "ac77200b7d87f6da42e14043bb85a449a4e591fec3c4ef1fdef18d581d74b084"
 raw_storage_status: "archived-local"
 archive_required: true
+school: "中国科学院研究生院"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列中国科学院研究生院、孟令杰、CSRm Ni19+ 题名及理学博士，第2页英文题名页确认学校与 2012 年6月。"
+citation_key: "meng_2012_csrm"
 ---
 
 # 基于 CSRm Ni19+ 双电子复合过程的实验研究

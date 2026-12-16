@@ -16,7 +16,7 @@ volume: 947
 pages: 203-233
 doi: 10.1016/j.nuclphysa.2015.12.010
 canonical_source: "https://doi.org/10.1016/j.nuclphysa.2015.12.010"
-citation_key: ""
+citation_key: "thomas_2016_shape-coexistence-mixed"
 raw_file: "raw/papers/gpt/query/20261107-continuation-G17/thomas-2016-96-98mo-coexistence.xml"
 raw_sha256: "f948e4ffd6292f3b4c807d2ae90ab410c0b4502dab73e35027cc55335a144a0d"
 archive_required: true

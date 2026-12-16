@@ -20,6 +20,7 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["122Te", "114Cd", "140Ce"]
 tags: ["gamma-gamma-correlation", "linear-polarization", "mixing-ratio", "covariance"]
+citation_key: "coleman_1958_angular-direction-polarization"
 ---
 
 # Coleman 1958：混合跃迁的角关联与线偏振参数曲线

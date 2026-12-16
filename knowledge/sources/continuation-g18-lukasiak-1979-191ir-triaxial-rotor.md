@@ -16,7 +16,7 @@ volume: 313
 pages: 191–208
 doi: 10.1016/0375-9474(79)90575-x
 canonical_source: "https://doi.org/10.1016/0375-9474(79)90575-x"
-citation_key:
+citation_key: "ukasiak_1979_levels-excited-reactions"
 raw_file: raw/papers/gpt/query/20261107-continuation-G18/lukasiak1979-191ir-triaxial-rotor-fulltext.xml
 raw_sha256: d463a5c5d4a94fbf296b86f1ee29c692cd730066352ecca45e9d26fd93c77063
 raw_storage_status: archived-local

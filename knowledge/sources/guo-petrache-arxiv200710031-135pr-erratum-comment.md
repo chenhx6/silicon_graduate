@@ -20,6 +20,11 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: [135pr]
 tags: [polarization, calibration, mixing-ratio, erratum]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "guo_2020_comment-erratum-negative"
 ---
 
 # Guo and Petrache — Comment on the 135Pr polarization erratum

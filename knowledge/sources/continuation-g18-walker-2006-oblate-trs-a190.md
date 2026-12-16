@@ -16,7 +16,7 @@ volume: 635
 pages: 286–289
 doi: 10.1016/j.physletb.2006.03.025
 canonical_source: "https://doi.org/10.1016/j.physletb.2006.03.025"
-citation_key:
+citation_key: "walker_2006_prediction-possible-oblate"
 raw_file: raw/papers/gpt/query/20261107-continuation-G18/walker2006-oblate-trs-fulltext.xml
 raw_sha256: af766edfdfdd36069f38b2e41f70af2f7f518e0ded0f4abab13672880552ae23
 raw_storage_status: archived-local

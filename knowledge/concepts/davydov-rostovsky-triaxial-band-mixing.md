@@ -64,3 +64,7 @@ R_{42}=0.05(1+14a_2)^2
 
 - [[book-bohr-mottelson-nuclear-structure-vol2]]：BM2-5、BM2-12和所列原页。
 - [[bm2-rotational-intrinsic-coupling-and-mikhailov-contract]]：统一的参数映射及限制。
+
+## 相关研究与核验线索
+
+- **γ 带弱混合的双分支**　用纯 E2 分支的约化强度比反演 Mikhailov 参数时，平方关系可能留下两根。可用另一条分支检验弱混合近似，并核对强度参数与波函数混合系数的定义。 [[gamma-vibrational-band-mixing-and-mikhailov-z-gamma-parameter|Gamma-vibrational band mixing, Mikhailov z_gamma parameter and Alaga rule corrections]]

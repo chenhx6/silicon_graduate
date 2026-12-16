@@ -18,6 +18,14 @@ raw_sha256: "219a0f06295104f23cd52403ada467a0f4a8f58c8f3b4f66365ce15820b58320"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1143/JPSJ.50.1432"
+journal: "Journal of the Physical Society of Japan"
+volume: "50"
+pages: "1432--1439"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "yamada_1981_mixing-ratios-gamma"
 ---
 
 # E2/M1 Mixing Ratios for Gamma Transitions in 151Sm

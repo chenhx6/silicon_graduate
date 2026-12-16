@@ -5,7 +5,6 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
-review_status: unreviewed
 project_stage:
 # Descriptive metadata only; it does not restrict Git visibility or access.
 confidentiality:

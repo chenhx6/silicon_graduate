@@ -105,3 +105,9 @@ $$\Delta E_D = E_{\gamma 0} \beta \sin\theta_d \cdot \Delta\theta_d$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **中子束通量与计数预算**　估计束流计数率时可对照过滤束的通量监测与超冷中子的产生率测量。后者的储存密度只是计入损失后的预测值。 [[golub-et-al-1979-superthermal-ultracold-neutrons|R. Golub（1979）]]、[[stecher-rasmussen-ratynski-1979-filtered-neutrons|F. Stecher-Rasmussen（1979）]]
+- **从反应 Q 值到束流能量**　确定靶核和弹核后，先把实验室束流能量换算到质心系，再结合反应 Q 值估计复合核激发能，以比较不同蒸发道的能量窗口。 [[lu-nuclear-reaction-kinematics-optical-model|卢希庭第九章：核反应运动学、反应机制与光学模型的实验接口]]
+- **脉冲束的统计量与分辨率**　中子源的历史比较说明，估算机时要用样品位置的平均通量和可用能谱，评估共振分辨率还要考虑脉宽。 [[bartholomew-1979-high-intensity-neutron-sources|G. A. Bartholomew（1979）]]

@@ -127,3 +127,7 @@ $$\omega \gamma \equiv \frac{2 J_r + 1}{(2 J_1 + 1)(2 J_2 + 1)} \frac{\Gamma_{\t
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **低能质子俘获的相对归一**　测量 ⁶Li 的质子俘获截面时，实验以同一靶上的质子诱发 α 反应作参照。检查低能天体物理 S 因子的趋势，还需核对参考截面和 γ 探测效率。 [[chen-size-2014-6li-pgamma-7be|陈思泽（2014）]]

@@ -19,6 +19,14 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["187Hg", "187Au"]
 tags: ["decay-spectroscopy", "conversion-electrons", "shape-coexistence", "triaxial-rotor"]
+journal: "Nuclear Physics A"
+volume: "295"
+pages: "424--444"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "bourgeois_1978_etude-par-spectroscopie"
 ---
 
 # Bourgeois 等 1978：¹⁸⁷Au 早期在线衰变谱与内转换

@@ -115,3 +115,7 @@ Berggren 基底 -> 束缚态/共振态/散射连续谱
 - [[drip-line-physics-and-frib-science]]
 - [[halo-nuclei-borromean-systems-and-breakup-dynamics]]
 - [[heavy-ion-abrasion-ablation-fragmentation]]
+
+## 相关研究与核验线索
+
+- **晕核的软偶极响应**　低分离能下，低轨道角动量价中子的波函数可延伸到核芯以外。把低能 E1 强度同碎片动量分布和反应截面联合比较，有助于区分晕结构、核芯激发与非共振破裂的贡献。 [[heyde-giant-resonance-halo-dripline-bridge|Heyde 选段桥接：巨共振、连续谱、晕核与滴线实验接口]]

@@ -17,7 +17,7 @@ pages: 121101
 doi: 10.1103/PhysRevLett.116.121101
 language: en
 canonical_source: doi:10.1103/PhysRevLett.116.121101
-citation_key:
+citation_key: "martin_2016_impact-mass-uncertainties"
 raw_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2016_Martin et al_Impact of Nuclear Mass Uncertainties on the r Process.pdf"
 raw_sha256: bcc1be2537c180ae5197cad0574b85402e34112e6c1ec6dd9625a7000123605b
 alternate_version_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2016_Martin et al_Impact of Nuclear Mass Uncertainties on the r Process 1.pdf"

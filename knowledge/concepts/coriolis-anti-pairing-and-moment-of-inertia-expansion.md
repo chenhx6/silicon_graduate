@@ -74,3 +74,7 @@ python3 system/scripts/analysis/coriolis_anti_pairing_gap_quenching_moi_engine.p
 - [[book-bohr-mottelson-nuclear-structure-vol2]]，BM2-11：仅支持上述试探性配对解释及归属撤回。
 - 本库 CAP engine：条件模型定义与解析极限；不是独立文献证据。
 - [[coriolis-antipairing-and-superdeformed-alignment-transitions]]：Day27 指定交叉示意的独立边界。
+
+## 相关研究与核验线索
+
+- **推转场中的配对减弱与粒子数守恒**　数投影与精确解的比较可检验弱配对时出现的突变。固定粒子数计算以关联能定义配对隙，比较转动和阻塞效应时要统一间隙定义。 [[sheikh-2002-number-projection-pairing-comparison|J.A. Sheikh（2002）]]、[[wu-2011-pairing-rotation-blocking-pnc|X. Wu（2011）]]

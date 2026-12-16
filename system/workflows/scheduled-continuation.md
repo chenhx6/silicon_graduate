@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: scheduled-continuation
-updated: 2026-11-15
+updated: 2026-12-16
 ---
 
 # SCHEDULED CONTINUATION：定时续跑流程
@@ -142,7 +142,7 @@ runtime environment or debugging the supervisor itself.
 ## Wiki weekly self-test and bounded research expansion
 
 The weekly automation checks evidence quality, internal consistency, P0/P1
-risks and human-review boundaries. Classify each run before opening detailed
+risks and competing explanations. Classify each run before opening detailed
 evidence as `weekly-learning`, `continuation-audit`, or `maintenance`. Only
 `weekly-learning` counts toward the learning cadence; a locator repair, status
 reconciliation or repeated verification is a `continuation-audit` unless it
@@ -151,14 +151,15 @@ produces new decision-relevant information.
 For `weekly-learning`, build a Wiki-local read-only candidate pool before
 selecting papers or writing pages. Candidates must pass the hard importance
 gate and span coverage dimensions such as nucleus/mass region, physical
-mechanism, method/observable, evidence type and human-review risk. Use two
+mechanism, method/observable, evidence type and source independence. Use two
 slots: a continuity slot for a hard P0/P1, new independent evidence or a
 decision-changing unresolved issue, and a novelty slot that must use a
 non-overlapping coverage area whenever any eligible candidate exists. If no
 eligible novelty candidate exists, emit a verified receipt instead of filling
-the slot with low-value work. Pending review does not suppress read-only
-global scouting or non-overlapping novelty work; it only blocks overlapping
-writes.
+the slot with low-value work. Ignore review history when selecting, ranking,
+verifying or publishing work. Resolve actual file overlaps before writing.
+Recheck conflicting claims against the originals and record the prior judgment,
+new evidence, revised conclusion and remaining uncertainty.
 
 Reconstruct coverage from the latest eight repository-local
 `weekly-learning` reports, never from Codex host memory/global/sandbox state.
@@ -178,8 +179,8 @@ number of papers is not capped, but each download must belong to a deduplicated,
 finite, directly relevant batch; stop when evidence saturates, information
 gain falls, time/validation margin is low, or user access is required. Other
 important findings go in the report's `Deferred important issues` section with
-pages, evidence gaps, a suggested L3/L4 route and whether the next run or the
-user should continue them. Every substantive report contains a `Selection
+pages, evidence gaps, a suggested L3/L4 route and any missing data or
+permissions needed for the next run. Every substantive report contains a `Selection
 audit` listing the run type, cadence status, candidates/coverage, slot
 decisions, source fingerprints and overlap, cooldown exceptions, deferred
 reasons, new knowledge and belief revision. Only a task that has actually
@@ -197,14 +198,15 @@ Download supplementary information only when a key datum or method is there.
 If full text needs login, CAPTCHA or user access, record the DOI, route and
 handoff instead of looping or treating HTML as PDF.
 
-L4 is a readiness audit, not an automatic experiment. Check existing Wiki
+Follow the data permissions and L4 criteria in [autonomous research](autonomous-research.md).
+For a readiness audit, check existing Wiki
 literature/data, level schemes, ADO, linear-polarization information, analyses
 and authoritative public data such as NNDC; report the sources, reproducibility,
 missing observables/locators and `ready`, `partial` or `not-ready` in
 `outputs/l4/<issue>-<date>/report.md`. `partial` or `not-ready` ends only that
 issue's expansion; it does not stop the weekly run or disable the automation.
-The task never force-pushes. It may perform a normal push only when the current
-task explicitly authorizes publication and H3/repository checks pass. With no
+Apply the standing publication authorization and current task restrictions in
+`AGENTS.md`. A non-force push requires H3 and repository checks to pass. With no
 substantive change it emits only a verified run receipt and creates no empty
 commit.
 

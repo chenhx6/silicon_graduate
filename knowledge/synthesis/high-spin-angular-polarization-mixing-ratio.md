@@ -247,3 +247,7 @@ p(a,G)=\operatorname{Tr}(E_GK_a\rho K_a^\dagger).
 ## Day22 checkpoint110：225.8keV设计不能由P正号直接裁模式
 
 [[lv-2019-chirality-135nd-reexamined]] LV19-D22-R110-1–3与[[taras-1971-phase-defined-polarization-formulas]] T71-D22-R110-1撤回继承的16.3/45.3h和positiveP排他认证：δ/率/响应未实测，纯P简单加权遗漏相干项与角强度分母，663selectedcounts的“两均值分离”也不等“正号3σ”。[[day21-135nd-same-input-falsification-design]]已收缩为共母态/校准/Θ/功效输入清单，仍provisional。不同数组合、Q值、背景和门接受须在具体实验中验证；不以源页校准设计冒充实测结果或新的beamtime承诺。needs_review: true。
+
+## 相关研究与核验线索
+
+- **稀土核连续谱的多极分解**　去除离散线后，分能窗的平均偏振与角分布仍容许多种成分组合，估算 M1 份额还依赖取向假设。 [[trautmann-1982-rare-earth-continuum-polarization|W. Trautmann（1982）]]

@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "605-607"
 archive_required: true
 tags: ["gamma-spectroscopy", "sample-matrix"]
+doi: "10.1007/978-1-4613-2940-4_56"
+pages: "606--608"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "duffey_1979_equipment-designs-neutron"
 ---
 
 # Duffey 与 Wiggins 1979：俘获 γ 分析的本底与自吸收

@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261120-kalaydjieva-experiment-crosswalk/manifest.json
 nuclei: ["106Cd", "100Zr"]
 tags: [shape-coexistence, coulomb-excitation, angular-correlation, mixing-ratio, thesis]
+school: "Université Paris-Saclay"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第2页列 Desislava Kalaydjieva、双语题名、巴黎萨克雷大学及 2023 年10月20日博士答辩，第1页为 HAL tel-04472302v1。"
+citation_key: "kalaydjieva_2023_shape-coexistence-nuclei"
 ---
 
 # Kalaydjieva 2023：¹⁰⁶Cd 库仑激发与 ¹⁰⁰Zr β 衰变谱学

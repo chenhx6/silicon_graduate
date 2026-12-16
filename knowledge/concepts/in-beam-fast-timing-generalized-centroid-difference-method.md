@@ -110,3 +110,9 @@ $$B(M1) [\text{W.u.}] = \frac{T(M1)}{3.15 \times 10^{13} E_\gamma^3 [\text{MeV}^
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **质心差的瞬发响应标定**　镜像时间谱给出寿命位移，低能级联的复测则显示相邻探头散射和标定漂移如何改变校正后的质心差。 [[regis-2010-mirror-symmetric-centroid-difference|J.-M. Régis（2010）]]、[[regis-2020-xray-fast-timing-deviations|J.-M. Régis（2020）]]
+- **锗门选谱与 FATIMA 定时**　EXILL 与 FATIMA 联合运行用锗门选级联，并剔除有散射串扰的相邻探测器对。综述复用了这次运行的结果。 [[regis-2014-exill-fatima-ge-gated-fast-timing|J.-M. Régis（2014）]]、[[regan-2015-fatima-fast-timing-review|P. H. Regan（2015）]]
+- **探测器阵列的广义质心差**　同一对探头的正、反向时间谱共用一个平移量。汇总各对谱后，用阵列的瞬发响应差修正质心差，提取平均寿命。 [[regis-2013-generalized-centroid-difference-arrays|J.-M. Régis（2013）]]

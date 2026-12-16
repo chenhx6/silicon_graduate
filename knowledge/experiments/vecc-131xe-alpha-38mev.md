@@ -78,3 +78,6 @@ Pixie-16 250 MHz、12 bit 数字 DAQ，记录带时间戳的 singles/coincidence
 
 - 2026-07-01：由 2023 论文实验章节建立。
 
+## 后续研究笔记（暂定推理）
+
+- [[131xe-day30-source-lineage-and-readiness-audit|131Xe INGA 实验谱系与 L3/L4 准备度定向审计]]

@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Radich 2015 - 124Xe weak E2 branches and 124Cs isomer decay"
-title_original: "Nuclear Structure of 124 Xe Studied with beta+/EC-Decay"
+title_original: "Nuclear Structure of 124Xe Studied with β⁺/EC-Decay"
 aliases: []
 created: 2026-11-20
 updated: 2026-11-20
@@ -22,6 +22,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-radich-124xe-cs-crosswal
 comparison_manifest_sha256: 57136c330dd232aa55ec9ac9aaf4884188182493f0904bcb8e9cb4232774de8f
 nuclei: ["124Xe", "124Cs"]
 tags: ["beta-decay", "gamma-gamma", "PACES", "internal-conversion", "collectivity", "isomer", "thesis"]
+school: "University of Guelph"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Allison Jane Radich、圭尔夫大学理学硕士及 2015 年9月，第1–2页题名均使用 124Xe 和 β⁺/EC-Decay。"
+citation_key: "radich_2015_studied-decay"
 ---
 
 # Radich 2015：¹²⁴Xe 弱 E2 支路与 ¹²⁴Cs 异能态

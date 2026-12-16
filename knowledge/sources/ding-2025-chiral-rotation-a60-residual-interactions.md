@@ -16,7 +16,7 @@ volume: 49
 pages: 074101
 doi: 10.1088/1674-1137/adc3fd
 canonical_source: "doi:10.1088/1674-1137/adc3fd"
-citation_key:
+citation_key: "ding_2025_exploring-chiral-rotation"
 raw_file: "raw/papers/Exploring chiral rotation in A ≈ 60 nuclei  Role of residual interactions.pdf"
 raw_sha256: 5264bd9192b988021d2ee21f2861bce80f2f7ac04ba26f04ea3f0e8125be599e
 archive_required: true

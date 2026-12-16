@@ -146,3 +146,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py evap -Zp 8 -Ap 18 -Zt 48 -At
 - [[gilbert-cameron-composite-level-density-and-shell-damping]]：蒸发残核能级密度的精确描述是截面预测精度的基石；
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]：熔合蒸发残核的质心系反冲速度 $\beta = v/c$ 决定了在束 $\gamma$ 探测的多普勒展宽校正；
 - [[fission-barriers-strutinsky-and-superheavy-dynamics]]：超重核合成中的极端竞争（极低存活几率），本质是蒸发级联中 $\Gamma_n / \Gamma_f \ll 10^{-2}$ 的极端情形。
+
+## 相关研究与核验线索
+
+- **蒸发道与 γ 退激的竞争**　在 Hauser–Feshbach 计算中，各开放道的透射系数和可达末态密度共同决定分支。可用中子共振间距约束能级密度，再考察 γ 强度函数对辐射宽度的影响。 [[bertulani-reaction-mechanisms-and-hauser-feshbach-contract|Bertulani-Danielewicz 复合核统计理论与直接反应方法合同]]、[[iaea-ripl-level-density-and-gamma-strength-contract|IAEA RIPL-2 能级密度、Ignatyuk 壳阻尼与伽马强度函数方法合同]]
+- **先发 γ 后发粒子的竞争道**　⁴⁰K 的一步质子道较强，快符合搜索仍未见明确的两步 γ–质子信号。比较两种产额须核对能窗和本底。 [[asghar-emsallem-1979-two-step-thermal-capture-search|M. Asghar（1979）]]

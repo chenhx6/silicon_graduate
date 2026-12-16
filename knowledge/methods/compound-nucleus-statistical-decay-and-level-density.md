@@ -81,3 +81,8 @@ $$\langle E_{\text{kin}}^n \rangle \approx 2 T = 2 \sqrt{\frac{E^*}{a}} \approx 
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **总辐射宽度与统计平均**　分宽度抽样展示开放通道如何改变总宽度方差，¹⁶⁹Tm 截面评价则标出从分辨共振转向统计平均的能区。 [[rohr-1979-statistical-total-radiative-width|G. Rohr（1979）]]、[[simon-et-al-1979-tm169-capture-evaluation|G. Simon（1979）]]
+- **辐射宽度的涨落与入口相关**　3s 区两篇采用同一套宽度分解。镧、镨的中子宽度与辐射宽度未见显著相关，辐射宽度本身仍有明显散布。 [[allen-musgrove-1979-3s-capture-mechanism-i|Allen and Musgrove 1979 - Capture mechanism in the 3s region I]]、[[allen-musgrove-1979-3s-capture-mechanisms-ii|Allen and Musgrove 1979 - Capture mechanisms in the 3s region II]]、[[allen-musgrove-1979-lanthanum-praseodymium-capture|Allen and Musgrove 1979 - Nonstatistical capture in 139La and 141Pr]]

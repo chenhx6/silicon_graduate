@@ -13,13 +13,17 @@ authors: [J. Kvasil, R. G. Nazmitdinov]
 year: 2006
 arxiv: "nucl-th/0611059v1"
 doi:
-citation_key:
+citation_key: "kvasil_2006_wobbling-excitations"
 canonical_source: "arxiv:nucl-th/0611059v1"
 raw_file: "raw/papers/gpt/query/20261108-r3-g45-quantum-labels/kvasil-nazmitdinov-2006-wobbling-dy156-yb162.pdf"
 raw_sha256: "dee4d852c401c5d522b10655d26a477925f9e8da7b06c09190e66243f3fa2405"
 archive_required: true
 nuclei: [156dy, 162yb]
 tags: [doctoral-foundations, crpa, wobbling, gamma-vibration, pairing]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # 推转 RPA 中的模式连续变化与实现条件

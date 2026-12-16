@@ -2,7 +2,7 @@
 type: "source"
 title: "Multipole mixing ratios in the decay of 133Ba from triple-γ directional correlation measurements"
 title_original: "Multipole mixing ratios in the decay of 133Ba from triple-γ directional correlation measurements"
-authors: ["V. R. Potnis, G. P. Agin and B. P. Singh"]
+authors: ["V.R. Potnis", "G.P. Agin", "B.P. Singh"]
 aliases: ["potnis-1985-ba133-triple-directional-correlations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "53a214d5912adce2991750e7f8c3bfdb759c379e2fc279513f8e7eb933825fbf"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(85)90543-3"
+journal: "Nuclear Physics A"
+volume: "436"
+pages: "93--107"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "potnis_1985_multipole-mixing-ratios"
 ---
 
 # Multipole mixing ratios in the decay of 133Ba from triple-γ directional correlation measurements

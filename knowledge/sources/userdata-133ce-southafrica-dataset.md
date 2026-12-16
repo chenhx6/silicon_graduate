@@ -91,3 +91,8 @@ systematics claim.
 
 This page records a Codex self-audit of user-supplied data and remains
 `unreviewed`; it does not set `human-reviewed`.
+
+## 后续研究笔记（暂定推理）
+
+- [[full-library-residual-state-audit-20261105|全库残余模型状态与 A≈130 研究候选审计]]
+- [[133ce-southafrica-l4-data-contract-20261101|133Ce South Africa user-data L4 contract]]

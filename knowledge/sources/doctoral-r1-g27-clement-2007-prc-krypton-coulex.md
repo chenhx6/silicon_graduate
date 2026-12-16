@@ -19,7 +19,7 @@ arxiv: ''
 language: en
 canonical_source: 'HAL Id: in2p3-00141102; DOI: 10.1103/PhysRevC.75.054313'
 zotero_item_key: ''
-citation_key: ''
+citation_key: "clement_2007_shape-coexistence-neutron"
 zotero_uri: ''
 library_file: ''
 raw_file: raw/papers/gpt/query/20261108-foundations-G27/clement-2007-74kr-76kr-coulex-prc.pdf
@@ -32,6 +32,10 @@ observables: [Reduced transition probabilities B(E2), Transitional E2 matrix ele
 methods: [Multistep safe-energy Coulomb excitation, Reorientation effect, GOSIA chi-square minimization, Doppler reconstruction with annular segmented silicon detector, Recoil-distance Doppler-shift lifetime integration]
 tags: [shape-coexistence, A80, 74Kr, 76Kr, Coulomb-excitation, GOSIA, quadrupole-invariants, reorientation-effect]
 archive_required: true
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Clément2007：74,76Kr带符号E2网络

@@ -17,7 +17,7 @@ pages: 137896
 doi: 10.1016/j.physletb.2023.137896
 arxiv: "2201.02114"
 canonical_source: "https://doi.org/10.1016/j.physletb.2023.137896"
-citation_key: ""
+citation_key: "rong_2023_anatomy-octupole-correlations"
 raw_file: raw/papers/gpt/query/20261107-campaign-G05/arxiv-2201.02114.pdf
 raw_sha256: 8efe9c1878d87afa98726c9af2441381bc8afd5b7cc6718bb27f0eda394ba685
 raw_storage_status: fully-archived-local

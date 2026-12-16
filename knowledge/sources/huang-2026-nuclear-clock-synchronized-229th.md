@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "huang_2026_clock-synchronized"
 ---
 
 # A nuclear clock synchronized to 229Th

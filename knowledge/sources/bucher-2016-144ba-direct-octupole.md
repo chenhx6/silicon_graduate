@@ -132,3 +132,12 @@ On 112503-3, the two particle-angle intervals are \(30^\circ\)–\(40^\circ\) an
 
 `supports` 直接电磁八极集体性；`limits` 精确静态形状与区间相交的过强解释；关联 [[bernard-2016-144ba-sccm-octupole]] 与 [[octupole-mr-amr-evidence-gradient]]。打印值的舍入/一阶误差传播练习不冒称重新测量或新CI。
 详见微观相消与势能面分析专页：[[ba-microscopic-octupole-dipole-cancellation]]。
+
+## 后续研究笔记（暂定推理）
+
+- [[ba-isotopes-two-phonon-octupole-anharmonicity-and-coulex-suppression|140–150Ba 双声子八极多重态的非简谐分裂、Pauli/4p–4h 淬灭与库仑激发抑制]]
+- [[actinide-alternating-parity-quadrupole-octupole-prm|锕系偶偶核交替宇称能带的四极—八极粒子—转子模型]]
+- [[cns-high-spin-octupole-phase-transitions-in-neutron-rich-ba|宏观-微观 CNS 框架下富中子钡核高自旋八极相变与离心退耦]]
+- [[octupole-gdr-splitting-and-low-energy-e1-ewsr-boundary|静态八极形变中的 IVGDR 多重劈裂与低能 E1 能量加权求和规则边界]]
+- [[e3-multipole-transition-ledger-boundary|跨核 E3 多跃迁账本与和规则边界]]
+- [[octupole-cluster-dipole-dynamics-conditional-equivalence|八极集体坐标与 α 团簇相对运动：偶极相消和可证伪边界]]

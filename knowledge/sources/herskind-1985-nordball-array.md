@@ -16,6 +16,15 @@ canonical_source: "B. Herskind, Nuclear Physics A 447, 395c–412c. Article head
 raw_file: "raw/papers/detectors/Array/1986_Herskind_The NORDBALL — A multidetector system for the study of nuclear structure.pdf"
 raw_sha256: 07967703bd292950bc9ff18a2436e5f6aff41053689aaf406ef8556f56dec77f
 archive_required: true
+doi: "10.1016/0375-9474(86)90619-6"
+journal: "Nuclear Physics A"
+volume: "447"
+pages: "395c--412c"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "卷 447 首页印作 1985 年 395c–412c。Crossref 将同文列为 1986 年，保留原卷印年并注明差异。"
+citation_key: "herskind_1985_nordball-multidetector-system"
 ---
 
 # The NORDBALL — A multidetector system for the study of nuclear structure

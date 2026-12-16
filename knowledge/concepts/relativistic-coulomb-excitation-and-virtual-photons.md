@@ -128,3 +128,7 @@ $$\frac{d\sigma}{d\Omega_{\text{lab}}}(\theta_{\text{lab}}) = \frac{d\sigma}{d\O
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **³²Mg 库仑激发中的核力贡献**　从 ³²Mg 的 2₁⁺ 态布居截面提取向上 B(E2) 时，需计入铅靶与碳靶上核激发贡献的差异，以及前向接受度和光学势的不确定性。 [[motobayashi-1995-32mg-deformation|T. Motobayashi（1995）]]

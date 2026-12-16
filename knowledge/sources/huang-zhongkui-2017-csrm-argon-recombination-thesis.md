@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/黄忠魁 - 基于重离子冷却储�
 raw_sha256: "f92381fe0c0d8bc4da17e9cf9a28b7170635ae6d84f1729d6b3b3a461bb23ee5"
 raw_storage_status: archived-local
 archive_required: true
+school: "中国科学院大学"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列中国科学院大学、黄忠魁、中文题名及理学博士，第2页英文题名页确认学校和 2017 年5月。"
+citation_key: "huang_2017_csrm"
 ---
 
 # 基于重离子冷却储存环 CSRm 开展的类锂、类铍氩离子双电子复合实验研究

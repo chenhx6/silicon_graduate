@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "342-357"
 archive_required: true
 tags: ["muonic-atoms", "hyperfine-structure", "quadrupole-moment", "nuclear-polarization"]
+doi: "10.1007/978-1-4613-2940-4_18"
+pages: "337--352"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "kern_1979_exotic-atoms"
 ---
 
 # Kern 1979：奇异原子谱与核结构约束

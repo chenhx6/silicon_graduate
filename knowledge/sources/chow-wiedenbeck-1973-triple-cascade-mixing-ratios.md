@@ -2,7 +2,7 @@
 type: "source"
 title: "Determination of mixing ratios from the gamma-gamma directional correlations in a triple cascade"
 title_original: "Determination of mixing ratios from the gamma-gamma directional correlations in a triple cascade"
-authors: ["G. Y. Chow and M. L. Wiedenbeck"]
+authors: ["G.Y. Chow", "M.L. Wiedenbeck"]
 aliases: ["chow-wiedenbeck-1973-triple-cascade-mixing-ratios"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "2c3a208bf679b53c8fd263b45f42a150935e2e4234c9ad9c4098418c4638f9cd"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0029-554X(73)90582-X"
+journal: "Nuclear Instruments and Methods"
+volume: "109"
+pages: "597--599"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "chow_1973_determination-mixing-ratios"
 ---
 
 # Determination of mixing ratios from the gamma-gamma directional correlations in a triple cascade

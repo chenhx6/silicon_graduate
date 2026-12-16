@@ -2,7 +2,7 @@
 type: "source"
 title: "Maximally aligned states in the proton drip line nucleus 106Sb"
 title_original: "Maximally aligned states in the proton drip line nucleus 106Sb"
-authors: ["D. Sohler et al."]
+authors: ["D. Sohler", "M. Palacz", "Zs. Dombrádi", "M. Hjorth-Jensen", "C. Fahlander", "L.-O. Norlin", "J. Nyberg", "T. Bäck", "K. Lagergren", "D. Rudolph", "A. Algora", "C. Andreoiu", "G. de Angelis", "A. Atac", "D. Bazzacco", "J. Cederkäll", "B. Cederwall", "B. Fant", "E. Farnea", "A. Gadea", "M. Górska", "H. Grawe", "N. Hashimito-Saitoh", "A. Johnson", "A. Kerek", "W. Klamra", "J. Kownacki", "S.M. Lenzi", "A. Likar", "M. Lipoglavšek", "M. Moszyński", "D.R. Napoli", "C. Rossi-Alvarez", "H.A. Roth", "T. Saitoh", "D. Seweryniak", "Ö. Skeppstedt", "J. Timár", "M. Weiszflog", "M. Wolińska"]
 aliases: ["sohler-2005-sb106-maximal-alignment"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "c701c5df8fbcb8ad3f53678f9f5ab2f2e316849d1f4aebafca592d1999c767de"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.nuclphysa.2005.02.153"
+journal: "Nuclear Physics A"
+volume: "753"
+pages: "251--262"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "sohler_2005_maximally-aligned-proton"
 ---
 
 # Maximally aligned states in the proton drip line nucleus 106Sb

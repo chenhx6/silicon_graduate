@@ -211,3 +211,7 @@ The local public OA PDF was fetched from arXiv via Unpaywall; the manifest for t
 | ZH03-D24P-001 | 原Fig2中BandA与BandB及648、591等打印标签应按原版本保留；外部cutoff2008的135Nd export另把590与591条目绑定不同end-level/spin。不能仅按一keV近邻便判原文错误、无差别合并两条线，或认定某条就是MU07 Fig2/3 marker所用component。原2003反应采集、2007 DSAM和adopted export的采集/assignment/派生层次须分开，取得原notes/branch inputs前保持候选crosswalk。 | historical-versus-evaluation-identity-boundary | original-figure-plus-external-readiness | arXivnucl-ex/0302029v2 PDF4 Fig.2 and caption; MU07-D24P-001 | true |
 
 外部导出的实际字段/clock/单位及边界见[[mukhopadhyay-2007-135nd-chiral-vibration-static]] MU07-D24P-001–003。不把API当第三次独立γ采集，也不以导出half_life替换2007的平均寿命定义。
+
+## 后续研究笔记（暂定推理）
+
+- [[135nd-134pr-transition-identity-ledger-20261031|135Nd/134Pr 伙伴带逐线身份与绝对电磁量 ledger]]

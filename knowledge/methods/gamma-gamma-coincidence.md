@@ -101,3 +101,11 @@ LG20-12保留in-beam低peak/background及共同alignment的限制。[[tracking-a
 [[senyigit-2014-agata-neutron-rejection]] SY14-4/6/7提供methodcounterexamples：γTOFgate并不确定targetisotope；detector/environmentγ可残留。gate组合须记录accept/reject、AND/OR、signed/absoluteangle、strict/equality边界、units、reference样本和executedversion。preprintbodyORgood与conclusion反向OR条件不是逻辑互补；未确认actualpredicate，不把文献summary转成生产代码。
 
 不同stage的rejectpercent也不可相加：Table4的1040peak57%再28%中心值对应1−.43×.72≈69.04%overallreduction。这是source-tablearithmetic与背景设计，不是本方法对任意γγgate的efficiency。见[[doppler-correction]]、sourceSY14-5/8，保留jointcount/normalizationcovariance缺口。
+
+## 相关研究与核验线索
+
+- **⁸⁰Se 的伴随门与符合矩阵**　同批 ⁸²Kr 资料和分选程序可帮助追查矩阵来源，角比和康普顿偏振是否接受同环伴随仍须逐线核实。 [[pado-se-acquisition-20261209-source|⁸⁰Se 783.5 和 671.8 keV 原门与采集档案线索]]、[[pado-se-sort-provenance-20261213-source|Se 783.5 keV 原符合矩阵、排序程序及偏振刻度的来源核验]]
+- **LaBr₃ 晶体的内禀本底**　用 Clover 符合门区分 ¹³⁸La 的两条衰变支路和其他内禀放射性成分，可核对定时谱中来自晶体自身的峰。 [[cheng-2020-labr3-intrinsic-activity-coincidence|H. Cheng（2020）]]
+- **门谱中的重叠峰**　若两条能量相近的跃迁在同一门谱中重叠，可用不同级联成员分别设门，结合峰形拟合和相互符合关系，检验各分量的强度及归属。 [[in-beam-gated-matrix-multiplet-deconvolution|In-beam gamma-gamma gated coincidence matrix background-subtracted multiplet deconvolution and peak area covariance]]
+- **锆的过滤束与热俘获对照**　两档过滤束下未见 ⁹⁰Zr 靶的俘获线，热俘获实验却借低能符合门和级联能量和辨认出 ⁹¹Zr 的初级跃迁。 [[kenny-stelts-chrien-1979-zr-filtered-capture|M. J. Kenny（1979）]]、[[lone-bartholomew-1979-zr90-thermal-capture|M. A. Lone（1979）]]
+- **¹⁵²Eu 两个子核的重叠线**　先从评价纲图区分通往 ¹⁵²Sm 和 ¹⁵²Gd 的级联，再比较不同能门下约 444 keV 的两个分量。弱线定量还须校正另一分量通过间接级联漏入的计数。 [[lnhb-ddep-eu152-decay-2004|LNHB DDEP ¹⁵²Eu 的两个子核分支与光子能量]]、[[kulp-2007-eu152-coincidences|Kulp 等 2007 ¹⁵²Eu 衰变的弱 γ 级联与双线分离]]

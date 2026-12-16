@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "af48c3dfd17c367e03f8a5663f7b2faa8c882321088583c568a5dc80428f79b2"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "619"
+pages: "177--201"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "paul_1997_detailed-normally-deformed"
 ---
 
 # Detailed spectroscopy of the normally deformed states in 132Ce

@@ -69,3 +69,7 @@ WOB-METH-075-1的全图谱率和排他判决撤回。所有本轮推断保持nee
 [[odegard-2001-evidence-wobbling-163lu]] OD01-D22-R122-1提供具体反例：低能交替连接未给有意义upper limit，不能补成实验零。[[jensen-2002-second-phonon-wobbling-163lu]] JE02-D22-R122-1的rM1上限.012则属于选大δ后的比较；仍不能把共享输入派生量算作独立选根证据。原模型支持与实验限制同时保留。
 
 继承225.8keV方案的16.3/45.3h和P正号排他认证，已按[[lv-2019-chirality-135nd-reexamined]] LV19-D22-R110-3撤回。[[miller-2007-sega-polarization]] MI07-D22-R115-1提供的是任务matched-null计数模型的条件推导，不能填补实际Q、shared response、背景和selected rate；增加统计量也不替代这些输入。needs_review: true。
+
+## 相关研究与核验线索
+
+- **低自旋摆动的混合比歧义**　当角分布同时容许 E2 占优和 M1 占优的解时，可用线偏振检验两支，再比较各解给出的带间与带内强度比，评估旋称伙伴带解释。 [[chirality-and-wobbling-experimental-criteria-and-falsification|手征双重带与摆动运动的实验判据、争议证伪与裁判法典]]

@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["M. A. Jones"]
+authors: ["M.A. Jones", "W. Urban", "J.L. Durell", "M. Leddy", "W.R. Phillips", "A.G. Smith", "B.J. Varley", "I. Ahmad", "L.R. Morss", "M. Bentaleb", "E. Lubkiewicz", "N. Schulz"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1996
 doi: "10.1016/0375-9474(96)00194-7"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "1f727cf1ceae44ad79ea7d1d156dc5cb89513d1e1c637c9f83bd79b7c9f460dd"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "605"
+pages: "133--159"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "jones_1996_parities-multipolarities-gamma"
 ---
 
 # Parities and multipolarities of gamma rays in neutron-rich odd-mass Ba nuclei

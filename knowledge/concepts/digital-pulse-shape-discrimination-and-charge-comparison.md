@@ -108,3 +108,8 @@ At low electron-equivalent energies ($E_{ee} \le 100\text{ keVee}$), Poisson flu
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **中子与 γ 射线的脉冲形状差异**　有机闪烁体中，反冲质子与电子激发的慢发光成分占比不同。尾部电荷占总电荷的比例因此可用于粒子鉴别，积分窗要随闪烁体的衰减时间选取。 [[pulse-shape-discrimination-and-scintillation-decay|闪烁体脉冲形状鉴别（PSD）、双成分荧光衰变动力学与优值因子（FOM）]]
+- **液闪中子与 γ 射线的分离**　用 BC501A 实测波形比较不同的尾部积分窗时，可固定电荷区间和事件样本，再检查双峰拟合范围对峰宽与分离优值的影响。 [[li-zhihuan-liquid-scintillator-psd-and-gic-20261202|李智焕实验课液闪脉冲甄别复算与栅极电离室对照]]

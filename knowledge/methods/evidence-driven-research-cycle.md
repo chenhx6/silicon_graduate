@@ -38,6 +38,7 @@ L0–L4、问题状态和授权由 `system/workflows/autonomous-research.md` 维
 
 ## Scientific Verification Boundary
 
+- 沿[[source-provenance-coverage-map|来源覆盖记录]]追查早期收录路径。判定独立性时，再核对原始实验、数据版本、方法和共同输入。原文、勘误、复算与研究笔记可能共用同一份数据。
 - 同次实验的论文、学位论文和综述必须保留共同谱系；不同模型或审查角色不增加实验独立性。
 - “未看到信号”用于反驳时，先检查统计、效率、背景、gate、阈值、binning 和分辨率。有限灵敏度的空结果应限制结论。
 - 固定输入、单位、相位、几何、代码和评测规则；修改评测器后重新建立基线。反复用于选择的数据已参与开发，不能继续称为未见确认材料。
@@ -128,3 +129,7 @@ python3 system/scripts/wiki_research_cycle.py --root . knowledge/methods/evidenc
 - [[multipolepdm-20261120-synthetic-validation]]：内部恢复、独立代数比较及数值域边界。
 - [[a130-single-point-paper-133ce-response-aware-identifiability]]：竞争模式、共同响应和最小可识别性检查的既有研究合同。
 - 外部工作流的固定来源与许可属于治理 provenance，见 `system/agent-capability-sources/research-cycle-20261127.json`，不作核物理证据。
+
+## 相关研究与核验线索
+
+- **PDM 三种响应的文献检验范围**　PDM 的六核文献对照中，仅有一个核提供 PDCO 数据。同一跃迁更换角组或自旋假设可检验反演的敏感性，独立样本数仍按原测量计算。 [[multipolepdm-20261120-empirical-validation|multipolePDM 六核文献观测量与声明模型比较]]

@@ -21,6 +21,7 @@ raw_sha256: "5a7c8af47e870e6ba44f04450e81cab04555731d9c50673b03c17bace68b68c9"
 archive_required: true
 nuclei: [132xe, 152gd, 152sm, 133cs]
 tags: [angular-correlation, polarization, mixing-ratio, clover, exill]
+citation_key: "urban_2023_directional-polarization-correlations"
 ---
 
 # Urban et al. 2023 — Directional-polarization correlations using EXILL
@@ -60,3 +61,7 @@ These examples use relative photon directions and conditional polarization from 
 - [[davies-hamilton-1967-ta181-482kev-mixing-ratio]] — historical polarization and angular correlation branch analysis.
 - [[kramer-flecken-1989-use-dco-ratios]] — oriented ensemble with a different angular observable.
 - [[starosta-1999-pdco-experimental-test]] — in-beam clover calibration and conditional polarization gates.
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-polarization-controls-20261205|李智焕课程迁移中的低计数偏振、效率零点和同能污染]]

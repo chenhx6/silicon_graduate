@@ -26,6 +26,7 @@ reactions: []
 observables: [neec-rt-cross-section, depletion-function, l-shell-enhancement, total-depletion-probability]
 methods: [impulse-approximation, target-electron-compton-profile, dirac-fock-icc-scaling, casp-stopping]
 tags: [mo93m, neec-rt, compton-profile, resonant-transfer-excitation, l-shell-restoration, theory-gap]
+citation_key: "rzadkiewicz_2021_mmo-isomer-depletion"
 ---
 
 # Rzadkiewicz et al. (2021): Novel Approach to \(^{93\text{m}}\)Mo Isomer Depletion: Nuclear Excitation by Electron Capture in Resonant Transfer Process

@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1103/PhysRevC.71.054309"
 raw_file: "raw/papers/Highest spin discrete levels in 131,132Ce spin generation near the mesoscopic limit.pdf"
 raw_sha256: 54e6e76e60b66439fe1ed72115ad9a1a99febc66bbbd9355dcb7c37419909337
 archive_required: true
+volume: "71"
+pages: "054309"
+authors: ["E. S. Paul", "P. T. W. Choy", "C. Andreoiu", "A. J. Boston", "A. O. Evans", "C. Fox", "S. Gros", "P. J. Nolan", "G. Rainovski", "J. A. Sampson", "H. C. Scraggs", "A. Walker", "D. E. Appelbe", "D. T. Joss", "J. Simpson", "J. Gizon", "A. Astier", "N. Buforn", "A. Prévost", "N. Redon", "O. Stézowski", "B. M. Nyakó", "D. Sohler", "J. Timár", "L. Zolnai", "D. Bazzacco", "S. Lunardi", "C. M. Petrache", "P. Bednarczyk", "D. Curien", "N. Kintz", "I. Ragnarsson"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "paul_2005_highest-discrete-levels"
 ---
 
 # Highest spin discrete levels in 131,132Ce: Spin generation near the mesoscopic limit

@@ -155,3 +155,7 @@ j \left[ g_l - \frac{g_s - g_l}{2l+1} \right], & j = l - 1/2
 - [[microscopic-electromagnetic-transition-matrix-elements]]：微观核物理代数与电磁跃迁矩阵元推导全指南（Suhonen 与 Rose 相位约定）。
 - [[electromagnetic-transition-rates-weisskopf-and-alaga-rules]]：原子核电磁跃迁几率、Weisskopf 单粒子估计与形变核 Alaga 分支规则法典。
 - [[book-hamilton-electromagnetic-interaction]]：W. D. Hamilton, *The Electromagnetic Interaction in Nuclear Spectroscopy*, North-Holland (1975), Chapters 1–2.
+
+## 相关研究与核验线索
+
+- **初级偶极支路的多极性**　铝共振的 E1 支路和 ²⁰⁷Pb 的强 M1 线都要结合入口与末态的自旋宇称判断，单条强线只约束相应分支。 [[kenny-mccullagh-chrien-1979-al27-5p9kev-resonance|M. J. Kenny（1979）]]、[[mizumoto-et-al-1979-pb207-enhanced-m1|M. Mizumoto（1979）]]

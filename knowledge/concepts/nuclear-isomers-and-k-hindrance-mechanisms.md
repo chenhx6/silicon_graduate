@@ -89,3 +89,10 @@ $$f_\nu = (F_W)^{1/\nu} = \left( \frac{T_{1/2}^{\text{exp}}}{T_{1/2}^{\text{sp}}
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **²³⁶U 异能态的退激分支**　电子谱补出了 γ 谱未见的低能线。687 keV 跃迁还需同时考虑 M2 和转换异常的 E1 两种解释。 [[clark-et-al-1979-u236-isomer-spectroscopy|D. D. Clark（1979）]]
+- **低能核异能态的读出**　查阅 ²²⁹Th 的布居、辐射衰变和内转换读出时，需同时核对离子电荷态与电子环境。 [[beeks-2021-thorium-229-isomer-nuclear-clock|Kjeld Beeks（2021）]]、[[kraemer-2023-radiative-decay-229th-isomer|Sandro Kraemer（2023）]]、[[yamaguchi-2024-laser-spectroscopy-th229-triply-charged|Atsushi Yamaguchi（2024）]]
+- **电子诱发异能态耗散的两种机制**　电子俘获模型要指定离子空穴和共振条件，非弹性电子散射模型的初末电子均在连续谱。将激发截面换算成净耗散率还需中间态绕过异能态的分支。 [[gargiulo-2022-neec-excited-ions|Simone Gargiulo（2022）]]、[[li-2026-isomer-depletion-neies|Ziwen Li（2026）]]
+- **¹³⁰Sn 微秒异能态的退激路径**　2001 年评价将 2434.79 keV 异能态暂定为 10⁺，并列出通往候选 8⁺ 态的 96.54 keV E2 跃迁。估算部分衰变率还要计入内转换。 [[nndc-130sn-adopted-2001-snapshot-20261113|Balraj Singh（2001）]]

@@ -22,6 +22,7 @@ raw_file: raw/papers/gpt/query/20261106-spin-invariant-precedents/werner2005-fiv
 raw_sha256: d059ed38ef6b2dc2f3c1364ba040727d5d3ba38cc3243b66000da1610d2e8b6f
 archive_required: true
 tags: [quadrupole-invariants, triaxiality, q-phonon]
+citation_key: "werner_2005_triaxiality-determination-cubic"
 ---
 
 # Werner、Scholl 与 von Brentano（2005）的五观测量 \(K_3\)

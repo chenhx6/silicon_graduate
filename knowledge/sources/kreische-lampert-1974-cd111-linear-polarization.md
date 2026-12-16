@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["111In", "111Cd"]
 tags: ["linear-polarization", "gamma-gamma-correlation", "mixing-ratio", "polarimeter"]
+journal: "Zeitschrift für Physik"
+volume: "266"
+pages: "51--53"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "kreische_1974_messung-der-linearpolarisation"
 ---
 
 # Kreische 与 Lampert 1974：¹¹¹Cd 的 245 keV 极化和 171 keV 混合比符号

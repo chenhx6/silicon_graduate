@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_B
 raw_sha256: "511a715b486588a3c40fd4d389e9158a36a709a1e0b7dfff179a1ef89a981642"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Zeitschrift für Physik A Hadrons and nuclei"
+volume: "233"
+pages: "154--159"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "eichler_1970_beitrag-zur-kernspektroskopie"
 ---
 
 # Beitrag zur Kernspektroskopie an ³⁶Cl, ⁹⁰Y und ⁴⁰K durch Messung der Polarisation von γ-Strahlung nach Neutroneneinfang

@@ -72,3 +72,7 @@ soft PES 不是 static [[octupole-deformation]]；模型 softness 也需实验 o
 ## Day21 checkpoint124：条件证据与量词纠正
 
 [[bucher-2016-144ba-direct-octupole]] BU16-1/2的E3测量不独立给真实β3波函数或统一零点能。[[xiao-2022-chirality-octupole-correlations-74as]] XA22-15的相对比/位移支持关联解释，不能证明全部600–700keV情况均为单声子软振动。
+
+## 相关研究与核验线索
+
+- **钐同位素的四极与八极耦合**　从 ¹⁴⁶Sm 到 ¹⁵⁰Sm，Gogny 计算的八极极小由零移至有限形变。两种泛函给出的能量增益不同，可用来检验浅势阱对相互作用的敏感性。 [[rodriguez-guzman-2012-sm-gd-quadrupole-octupole|R. Rodríguez-Guzmán（2012）]]

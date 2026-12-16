@@ -65,3 +65,7 @@ CSM、PES、QTR 使用的 γ 参数化、符号和可调量不同。QTR 的最�
 
 - 2026-07-01（2 direct + 1 contextual sources）：建立 S(I) 非单变量解释框架。
 - 2026-07-02（human review）：用户完成机制综合审阅，未发现大的问题；定量机制占比仍不升级为 high。
+
+## 相关研究与核验线索
+
+- **奇质量铂的旋称分支**　¹⁸⁵Pt 的级联次序修订和 ¹⁸⁷Pt 的顺排、旋称交错可用来检验带成员对应，形状解释还依赖轨道与核芯选择。 [[li-guangshun-2012-pt185-pt190-thesis|李广顺（2012）]]、[[pt187-band-structures-shape-coexistence|D. Hojman（2012）]]

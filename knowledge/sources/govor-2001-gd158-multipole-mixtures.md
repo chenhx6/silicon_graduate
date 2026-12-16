@@ -17,6 +17,15 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/1.1389552
 raw_sha256: "9c2df0f886e3ff18fb9577aa2a80234292016f4e61ff363702479811effc9ee5"
 raw_storage_status: archived-local
 archive_required: true
+doi: "10.1134/1.1389552"
+journal: "Physics of Atomic Nuclei"
+volume: "64"
+pages: "1254--1268"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "govor_2001_multipole-mixtures-gamma"
 ---
 
 # Multipole Mixtures in Gamma Transitions in ¹⁵⁸Gd from the (n, n′γ) Reaction

@@ -110,3 +110,7 @@ Small energy differences, configuration mixing, K mixing, decay-path availabilit
 | WD01-D27-R046-3 | Sec.3.3保留Coriolis、γ隧穿、态密度机制；对174Hf/176W/182Os低阻退例，正文说明原则上引入基态带高K混合也可不依赖γ隧穿，并指出当时缺同时处理不同机制的一致理论。不能把低fν或自设窄平台称为排他性γ隧穿证明。 | competing-explanations-and-author-limitation | direct-review | PDF17–18/printed99–100, Sec.3.3 discussion around Fig.9 | true |
 
 Knowledge Impact and Learning Decision：revises [[k-isomer-triaxial-tunneling-and-hindrance-collapse]] 旧E2/ν6归一和寿命塌缩认证；supports逐支乘性、转换和部分γ半衰期合同。新读 [[smith-2003-hf178-isomer-gamma-decay]] 补2003年直接M4/E5弱γ谱学；E3/fν66沿用既有信息，不能与综述重复计独立测量。
+
+## 后续研究笔记（暂定推理）
+
+- [[actinide-isomers-k-mixing-and-octupole-selection-rules|轻锕系同质异能态、内禀八极形变与 K-混合选择定则]]

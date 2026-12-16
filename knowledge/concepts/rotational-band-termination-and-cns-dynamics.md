@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核高自旋能带光滑终止（Band Termination）、CNS微观动力学与价角动量耗尽法典"
-aliases: [能带终止, 能带光滑终止, Band Termination, 旋转Nilsson-Strutinsky, CNS模型, 过渡四极矩塌缩, 价角动量耗尽]
+aliases: ["能带终止", "能带光滑终止", "CNS band termination", "旋转Nilsson-Strutinsky", "CNS模型", "过渡四极矩塌缩", "价角动量耗尽"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -118,3 +118,7 @@ $$E_{\text{diff}}(I) = E(I) - \frac{\hbar^2}{2\mathcal{J}_{\text{RR}}} I(I+1), \
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **高自旋带终止的实验与计算**　¹⁰⁰Pd 的两套独立布居和 ⁶⁹Se、⁶⁹As 的粒子门谱约束高自旋带序，带终止组态来自各自的推转计算。 [[pd100-high-spin-structure|G.E. Perez（2001）]]、[[stefanescu-2004-a69-euroball-thesis|Irina Stefania Stefanescu（2004）]]

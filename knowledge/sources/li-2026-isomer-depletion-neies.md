@@ -16,7 +16,7 @@ volume: "113"
 pages: "044329"
 doi: "10.1103/slrl-9yfr"
 arxiv: "2605.05783v1"
-citation_key:
+citation_key: "li_2026_isomer-depletion-excitation"
 canonical_source: "doi:10.1103/slrl-9yfr"
 raw_file: "raw/papers/gpt/query/20261108-r3-g55-neec-evidence/li-2026-isomer-depletion-inelastic-electron-scattering-93mmo.pdf"
 raw_sha256: "a9f26f8ae3e621e0f8c65688ec54f018044777306165c554d71ffb9a59ef4924"

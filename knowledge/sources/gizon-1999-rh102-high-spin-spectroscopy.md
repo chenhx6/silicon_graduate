@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [102rh, dco, linear-polarization, high-spin]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Nuclear Physics A"
+volume: "658"
+pages: "97--128"
+authors: ["J. Gizon", "A. Gizon", "J. Timár", "Gh. Căta-Danil", "B.M. Nyakó", "L. Zolnai", "A.J. Boston", "D.T. Joss", "E.S. Paul", "A.T. Semple", "N.J. O'Brien", "C.M. Parry", "D. Bucurescu", "S. Brant", "V. Paar"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "gizon_1999_lying-levels-band"
 ---
 
 # Low-lying levels and high-spin band structures in ¹⁰²Rh

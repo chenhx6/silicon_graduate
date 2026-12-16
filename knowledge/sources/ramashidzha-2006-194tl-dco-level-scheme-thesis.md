@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["194Tl"]
 tags: [DCO, AFRODITE, level-scheme, signature-inversion, thesis]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Tshifhiwa Marius Ramashidzha、194Tl 能谱题名、西开普大学硕士学位及 2006 年1月。"
+citation_key: "ramashidzha_2006_gamma-doubly-odd"
 ---
 
 # Ramashidzha 2006：铊-194 的门控 DCO 与能级纲图

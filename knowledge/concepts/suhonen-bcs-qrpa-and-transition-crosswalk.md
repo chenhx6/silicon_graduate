@@ -137,3 +137,7 @@ A_{pn,p'n'}=(E_p+E_n)\delta_{pp'}\delta_{nn'}
 - [[lawrie-tip-wobbling-discrimination]]
 - [[casten-cross-source-microscopic-foundations]]
 - [[casten-shell-model-pairing-and-collectivity-foundations]]
+
+## 相关研究与核验线索
+
+- **四个角动量的重耦合**　把两个核子的轨道与自旋角动量从 jj 耦合改写为 LS 耦合时，9j 符号给出重耦合系数。比较带符号的矩阵元前须统一角动量排列和相位约定。 [[wigner-racah-algebra-and-9j-recoupling|Wigner-Racah角动量代数、9j符号严格代数求解与L-S到j-j重耦合系数法典]]

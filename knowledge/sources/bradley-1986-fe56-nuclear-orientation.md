@@ -17,6 +17,15 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/D_I_Bradl
 raw_sha256: "7ee434be450be187ace3f20f1c529ef58439f45963fa622bf848d7b69e8b9096"
 raw_storage_status: archived-local
 archive_required: true
+doi: "10.1088/0305-4616/12/2/010"
+journal: "Journal of Physics G: Nuclear Physics"
+volume: "12"
+pages: "115--128"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "bradley_1986_level-spins-transition"
 ---
 
 # Level spins and transition multipolarities in 56Fe studied by nuclear orientation of 56Co

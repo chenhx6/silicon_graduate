@@ -142,3 +142,10 @@ Wu 的公式提供实验流程骨架；现代分析还需要数字波形、Geant
 - [[reconciliation-of-detector-dead-time-and-pulse-pileup]]
 - [[in-beam-coincidence-matrix-and-level-scheme-construction]]
 - [[dsam-doppler-shift-attenuation-and-picosecond-lifetime-inversion]]
+
+## 相关研究与核验线索
+
+- **快中子照射下的计数与损伤**　在线和模拟井孔俘获谱分别考察响应、本底和器件损伤，探测器寿命估计依赖通量与介质条件。 [[lukander-uusitalo-1979-online-capture-analysis|T. Lukander（1979）]]、[[mikesell-senftle-macy-1979-borehole-gamma-counting|J. L. Mikesell（1979）]]
+- **特征峰刻度对样品几何的依赖**　元素参照谱和体内俘获谱可用来检查样品基体、几何及邻线干扰如何影响光峰计数与刻度曲线的适用范围。 [[pecequilo-suarez-1979-historical-capture-spectra|B. R. S. Pecequilo（1979）]]、[[vartsky-ellis-cohn-1979-historical-in-vivo-spectroscopy|D. Vartsky（1979）]]
+- **BGO 反符合门宽的选择**　优化康普顿抑制时，可在固定测量时长下比较各门宽保留的全能峰和连续本底计数。随机否决也会损失真峰事件，峰总比改善时仍需核对净峰面积的统计误差。 [[bgo-veto-response-and-counting-objective|BGO 反符合门：时间接受度、随机否决与计数目标的条件化计算]]
+- **全能峰效率与真符合相加**　近距离测量中，同一级联的光子可能使原峰损失计数并产生和峰。校正此效应后，用同一效率曲线计算多个分支强度时还需传播拟合参数的协方差。 [[hpge-photopeak-efficiency-calibration-and-covariance-propagation|HPGe and Clover detector photopeak efficiency curve weighted least squares calibration and rigorous covariance error propagation]]、[[in-beam-true-coincidence-summing-tcs-correction|In-beam true coincidence summing (TCS) corrections and close-geometry efficiency calibration]]

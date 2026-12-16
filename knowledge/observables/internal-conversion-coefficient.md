@@ -67,3 +67,7 @@ ICC 可帮助区分 multipolarity、支持 spin/parity assignment，并为 `delt
 
 - [[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]]
 - [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]]
+
+## 相关研究与核验线索
+
+- **电荷态与转换阈值**　近阈跃迁的可用电子壳层随离子电荷态改变，对照转换系数前须核对电子占据与束缚能。 [[vanassche-et-al-1979-ion-electron-conversion|P. R. M. Van Assche（1979）]]

@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "sikorsky_2020_measurement-isomer-energy"
 ---
 
 # Measurement of the 229Th Isomer Energy with a Magnetic Microcalorimeter
@@ -59,3 +60,7 @@ maXs-30 MMC 测得 ²³³U α 衰变后的 0–60 keV γ 谱。文中从同一�
 
 - [[sikorsky-2020-th229-isomer-energy-mmc]]
 - [[nuclear-clock-isomer-learning-and-transfer-20261107]]
+
+## 相关研究与核验线索
+
+- **能量差的反演**　比较两组 γ 双峰间距与微量热计的测量，逐一核对未分辨分支对异能态能量的影响。 [[beck-2007-energy-splitting-th229|B. R. Beck（2007）]]

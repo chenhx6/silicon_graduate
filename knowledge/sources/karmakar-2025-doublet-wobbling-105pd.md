@@ -62,3 +62,7 @@ Band 4→2 两条线的大小解来自 DCO 曲线。作者以大解导致异常�
 ## Extracted Pages
 
 PDF 1–4 核对文献身份、装置、门和 Table I；PDF 5–7 核对 Fig. 5、Table II、TPSM 输入；PDF 8–12 核对带对应、模型分解和结论；PDF 12–14 核对附录、未见支路估计及引文。
+
+## 后续研究笔记（暂定推理）
+
+- [[pd105-doublet-wobbling-vs-two-phonon-inapplicability|105Pd双重横向摆动对决两声子假说：三轴投影壳模型微观机制与多声子不可迁移性]]

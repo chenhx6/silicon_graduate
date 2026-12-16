@@ -12,7 +12,7 @@ reading_depth: "read"
 title_original: "High-Spin Doublet Band Structures in odd-odd 194-200Tl isotopes"
 year: 2020
 canonical_source: "https://doi.org/10.1140/epja/s10050-020-00206-9"
-citation_key: ""
+citation_key: "jehangir_2020_doublet-band-structures"
 raw_file: "raw/papers/gpt/query/20261107-six-region-transfer/arxiv-2007-12347/source/194_200Tl_v21.tex"
 raw_sha256: "8b1cb723cdd74da061061156e81cf4627051c6696f4d22edabbd5e8b27cdbf14"
 tags: ["theory-ingest", "nuclear-chirality", "a190", "thallium-isotopes", "four-quasiparticle"]

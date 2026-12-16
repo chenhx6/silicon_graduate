@@ -81,3 +81,11 @@ Gogny D1S、轴对称/时间反演/simplex、有限HO空间与有限GCM坐标、
 ## Review Status
 
 Codex source self-audit；所有新 claim 保留 needs_review，不标为 human-reviewed。
+
+## 后续研究笔记（暂定推理）
+
+- [[octupole-gcm-collective-mass-and-level-crossing-divergence|八极形变下微观集体惯量张量、避免交叉与绝热路径重整]]
+- [[parity-projection-gcm-sign-and-small-norm-boundary|宇称投影核代数、零范数极限与 GCM：144Ba 的可证范围]]
+- [[ba-e1-e3-model-boundary-046|144Ba/146Ba E1-E3 evidence chain and SCCM model boundary audit]]
+- [[e3-cross-source-consistency-boundary|Day26 E3 跨来源一致性与剩余边界]]
+- [[ba-e1-e3-sccm-orbital-occupancy-and-static-shape-audit|144,146Ba：SCCM 中子轨道占据、电偶极相消与 E3 静态形状边界审计]]

@@ -299,3 +299,9 @@ Gemini Tiered/high承担主要阅读、正文迁移与续写、工程清理、�
 [[a130-rewrite-joint-predictions-and-discriminating-program-20261113]]；
 环境机制及评价归一的复核见
 [[a130-rewrite-environment-formation-observability-20261113]]。
+
+## 相关研究与核验线索
+
+- **核结构图表的数值复核**　核对教材中的跃迁支路和级联概率时，可将内转换修正、归一化分母、输入版本和图表位置逐一对应，再从同一组输入复算正文数值。 [[report-production-and-verifiable-qa|科研报告的可执行契约、交付核验与定向返工]]
+- **同核异能态的受激耗尽路径**　比较光子、粒子和电子俘获诱发的耗尽时，需同时考察门道态的激发布居和绕过原异能态的退激分支。 [[paper-carroll-chiara-2024-isomer-depletion|J. J. Carroll（2024）]]
+- **²²⁹Th 核钟的灵敏度与紫外光源**　核跃迁对精细结构常数变化的灵敏度依赖核模型和超精细谱输入。用高次谐波频梳寻找共振时，还要追踪梳齿间隔与频率偏移。 [[peik-2021-nuclear-clocks-testing-fundamental-physics|Ekkehard Peik（2021）]]、[[pupeza-2021-euv-frequency-combs|Ioachim Pupeza（2021）]]

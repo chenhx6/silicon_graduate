@@ -89,3 +89,9 @@ Ragnarsson, Nilsson and Sheline provide the historical shell-correction backbone
 ## Extracted Pages
 
 - Concept: [[shell-effects-and-deformation]]。
+
+## 后续研究笔记（暂定推理）
+
+- [[pseudo-su3-breakdown-and-oblate-prolate-coexistence|伪SU(3)四极集体性在质子滴线核中的突发性破缺与扁椭—长椭形状共存：68Se对决76Sr/80Zr微观机制]]
+- [[np-pairing-competition-and-fermi-mismatch-quenching|同位旋标量（T=0）与同位旋矢量（T=1）中子—质子配对竞争与跨区猝灭：Sarma-Clogston费米面失配崩塌、Wigner能与92Pd自旋对齐相界]]
+- [[nuclear-incompressibility-tin-softness-and-qpvc|核物质不可压缩系数跨质量区迁移失效与'锡核偏软'之谜：准粒子—振动耦合（QPVC）动态自能与对称不可压缩系数K_tau微观解析]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_b
 raw_sha256: "bc333adcd675b32f35e186cd23841838249f4792d97e889733e5c8ea003d7b30"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Zeitschrift für Physik A Atoms and Nuclei"
+volume: "273"
+pages: "43--45"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "becker_1975_gamma-directional"
 ---
 
 # Gamma-Gamma Directional Correlation Measurements in ¹⁹²Os

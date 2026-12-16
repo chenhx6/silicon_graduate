@@ -104,3 +104,8 @@ $$a_j^\dagger = u_j c_j^\dagger - v_j \tilde{c}_j$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **常配对解的相位边界**　在球形有限空间内，可用粒子数、占据概率与准粒子能量检验 BCS 解。计算相干跃迁振幅还需要轨道相位，单凭配对隙的大小无法恢复这些符号。 [[bcs-constant-pairing-solver-and-phase-conventions|有限模型空间常配对 BCS 求解器与相位约定审计]]
+- **⁵⁰Cr 的轨道与自旋 M1 干涉**　⁵⁰Cr 的 3.628 MeV 态有实测总 M1 强度。壳模型和准粒子随机相位近似预言轨道与自旋振幅相长，分量大小取决于波函数。 [[pai-2016-cr50-orbital-spin-transition-currents|H. Pai（2016）]]

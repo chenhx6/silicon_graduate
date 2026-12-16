@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "9b6e974a2b58c8a4a4f6860dca7e7bab32f6c40029322d2e6a909f4f7168f1e7"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "669"
+pages: "241--265"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "bezakova_2000_electromagnetic-excitation-supersymmetry"
 ---
 
 # Electromagnetic properties of low-excitation states in ¹⁹¹Ir and ¹⁹³Ir and supersymmetry schemes

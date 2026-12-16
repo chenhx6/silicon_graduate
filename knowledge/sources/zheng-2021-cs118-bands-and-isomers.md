@@ -22,6 +22,7 @@ archive_required: true
 nuclei: [118Cs]
 observables: [DCO, Rac, polarization-asymmetry, E2-M1-mixing-ratio, half-life]
 tags: [JUROGAM3, MARA, isomers, proton-rich, mixing-ratio]
+citation_key: "zheng_2021_rich-band-multiple"
 ---
 
 # The \(^{118}\mathrm{Cs}\) bands and delayed branches

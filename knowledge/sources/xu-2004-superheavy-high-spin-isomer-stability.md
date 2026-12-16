@@ -17,7 +17,7 @@ pages: 252501
 doi: 10.1103/PhysRevLett.92.252501
 language: en
 canonical_source: doi:10.1103/PhysRevLett.92.252501
-citation_key:
+citation_key: "xu_2004_enhanced-stability-superheavy"
 raw_file: "raw/papers/isomer/isomer_application/superheavy_nuclei/2004_Xu et al_Enhanced Stability of Superheavy Nuclei Due to High-Spin Isomerism.pdf"
 raw_sha256: 9e6cdfecc0bdf71547cc8eddc7d69489fab8e0361d63ad87bd64a2aea39a413c
 archive_required: true

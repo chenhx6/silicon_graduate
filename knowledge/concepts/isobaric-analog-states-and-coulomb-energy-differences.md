@@ -118,3 +118,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py ias -Z 24 -A 49 --demo-ced -
 - [[high-spin-band-crossing-and-alignment-mechanisms]]：经典 Harris 标架对齐角动量 $i_x$ 与此处 CED 库仑跳跃共同构成了回弯机制判决的双重印证；
 - [[beta-decay-phase-space-log-ft-and-cvc-unitarity]]：超允许 $0^+ \to 0^+$ $\beta$ 衰变本质上就是发生在 IAS 之间的纯 Fermi 跃迁；
 - [[wigner-supermultiplet-su4-and-mass-cusp]]：同位旋多重态能量正是从 Wigner 超多重态微观对称性中衍生而来。
+
+## 相关研究与核验线索
+
+- **同位旋类似态的公共门态检验**　粒子和 γ 角分布联合限制反应道振幅的相对符号。改用约化宽度计算相关性时，会丢失符号信息。 [[mitchell-dittrich-bilpuch-1979-common-doorway-phase|G. E. Mitchell（1979）]]

@@ -16,7 +16,7 @@ volume: 709
 pages: 59–64
 doi: 10.1016/j.physletb.2012.02.008
 canonical_source: "https://doi.org/10.1016/j.physletb.2012.02.008"
-citation_key:
+citation_key: "dracoulis_2012_long-lived-three"
 raw_file: raw/papers/gpt/query/20261107-campaign-G08/dracoulis-2012-191193ir-triaxial-isomers.pdf
 raw_sha256: d066b744ad61c5d624896e51c00aaaf265714bce3f57f306b230d143156b46fc
 raw_storage_status: original-archived-local

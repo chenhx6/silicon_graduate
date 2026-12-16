@@ -362,3 +362,7 @@ Bpair只能保存δ²，P/AD干涉的sign/branch信息另检验；这项信息�
 [[sensharma-2026-evolution-chirality-transverse-wobbling-135pr]] HW20-D23-001/002与FM13-D23-001–004核实际Howard方法段及其emcee primary。Howard的Aλ是EWSR份额，不是AD A2/A4；其一般χ²公式仍不提供本核的counts/Cov/取向/归一。原emcee文特别区分谷内相关时间和跨谷迁移，不能由附近采样或简单步数恢复全局分支权重。
 
 这限定了如何解释支持方的MCMC，却不把固定σ/I=.2的大根优势取消，也不给小根预设等权。真正可复核的下一输入是共同目标/先验/原链与独立holdout，而非引用方法论文次数。人工AR1/双区间例仅说明信息不足，未对实际Pr/Au链赋ESS或δCI。新增needs_review:true。
+
+## 相关研究与核验线索
+
+- **¹³⁵Pr 三条连接线的分环权重**　从刊图筛选相容的分环权重后，再固定响应检验精度。中心解较集中的谱线在原误差下仍可容许远处分支。 [[pado-pr-ring-polytope-20261210-source|¹³⁵Pr 三条原谱线的分环曝光多面体与混合比精度]]、[[pado-pr-known-response-precision-20261210-source|¹³⁵Pr 三条单点在相同已知分环响应下的原精度界]]

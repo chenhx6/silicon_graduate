@@ -3,13 +3,13 @@ type: synthesis
 title: "JCNP 协变密度泛函微观势能面与跨质量区三轴刚软性演化专题"
 aliases: [JCNP势能面研究, CDFT三轴刚软性, jcnp-cdft-pes-triaxial-softness]
 created: 2026-11-07
-updated: 2026-12-16
+updated: 2026-12-17
 status: active
 review_status: unreviewed
-scope: csdft-potential-energy-surfaces-and-triaxial-rigidity-softness
-confidence: medium
+scope: cdft-potential-energy-surfaces-and-triaxial-rigidity-softness
+confidence: low
 previous_confidence: high
-sources: [ding-2012-phd-thesis-127-128i-high-spin, qiang-2019-high-spin-130-131ba-87zr, che-2007-high-spin-108-112ru-134-135ba]
+sources: [nuclearmap-jcnp-pc-pk1, zamfir-casten-1991-gamma-softness-triaxiality, poves-2020-limits-assigning-nuclear-shape, frauendorf-2024-wobbling-review, ding-2012-phd-thesis-127-128i-high-spin, qiang-2019-high-spin-130-131ba-87zr, che-2007-high-spin-108-112ru-134-135ba]
 tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 ---
 
@@ -17,77 +17,59 @@ tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 
 ## Question and Scope
 
-在低能原子核结构中，原子核内禀基态与低激发态的宏观几何形状，本质上由微观单核子波函数在自洽平均场中的重组所决定。中国核物理联合中心 JCNP 核图网（Joint Center for Nuclear Physics Nuclear Map, \url{http://nuclearmap.jcnp.org/}）基于多维度约束协变密度泛函理论（Multidimensionally-Constrained Covariant Density Functional Theory, MDC-CDFT），系统计算了全核素图上数千种核素在内禀四极形变平面 $(\beta_2, \gamma)$ 与八极形变坐标 $(\beta_3)$ 上的高精度二维/三维微观势能面（Potential Energy Surfaces, PES）。
-
-在 MDC-CDFT 框架下，相对论 Kohn-Sham 能量密度泛函包含核子 Dirac 旋量、标量介子 $\sigma$、矢量介子 $\omega$、同位旋矢量介子 $\rho$ 以及光子场的自洽耦合：
-\begin{equation}
-    E_{\text{CDFT}}[\rho] = \int d^3r \, \mathcal{E}(\vec{r})
-\end{equation}
-通过引入拉格朗日乘子约束外加四极与八极多极约束算符：
-\begin{equation}
-    E_{\text{constr}} = E_{\text{CDFT}} + \frac{1}{2} C_{20} (\langle \hat{Q}_{20} \rangle - q_{20})^2 + \frac{1}{2} C_{22} (\langle \hat{Q}_{22} \rangle - q_{22})^2 + \frac{1}{2} C_{30} (\langle \hat{Q}_{30} \rangle - q_{30})^2
-\end{equation}
-自洽求解约束 Dirac-Hartree-Bogoliubov 方程，精确绘制出能量沿形变网格曲面的等高线演化图。
-
----
-
-## Synthesis
-
-通过对 JCNP 核图网数据库在全核素图上的扫描比对，六大典型三轴演化核区在内禀形变平面上的势能拓扑展现出深刻的物理演化分立：
-
-### (1) $A \approx 60$ 质量区（$^{66}\text{Ge}, ^{68}\text{Se}$）
-- **势能面特征**：极度强烈的多形状共存（Multi-Shape Coexistence）。势能面上同时存在长椭球极小（$\beta_2 \approx 0.25, \gamma \approx 0^\circ$）与扁椭球极小（$\beta_2 \approx 0.30, \gamma \approx 60^\circ$），两极小之间的三轴鞍点势垒极低（$\Delta V \le 300\text{ keV}$）；
-- **微观物理**：零点振动能量（$\sim 1.0\text{ MeV}$）远大于势垒高度，原子核在动力学上在长-扁-三轴形状之间剧烈穿透振动，基态表现为大振幅形状涨落，无法维系任何刚性三轴集体激发。
-
-### (2) $A \approx 80$ 质量区（$^{76,78}\text{Kr}, ^{78,80}\text{Sr}$）
-- **势能面特征**：具有较为明确的三轴极小点（$\beta_2 \approx 0.38, \gamma \approx 22^\circ$），向扁椭方向的势垒高度约为 $0.8 \sim 1.2\text{ MeV}$；
-- **微观物理**：中子与质子同时填充高 $j$ $1g_{9/2}$ 轨道，强烈的相干四极极化克服了对力阻碍，确立了相对稳定的静态三轴形变；同时在八极约束方向 $\beta_3$ 势能极其平缓，为手征对称性与空间反射对称性的联立破缺奠定了天然几何平台。
-
-### (3) $A \approx 100$ 质量区（$^{104,106}\text{Ru}, ^{106,108}\text{Pd}$）
-- **势能面特征**：经典的 $\gamma$ 平坦河谷（$O(6)$ 伽马不稳定核）。在固定 $\beta_2 \approx 0.22$ 处，能量从 $\gamma = 0^\circ$ 扫描至 $\gamma = 60^\circ$，势能总起伏不足 $150\text{ keV}$；
-- **微观物理**：体系完全不具备任何定义分立转动主轴的势能刚性，属于教科书级的 Wilets-Jean 软核；在这一核区寻找横向摆动运动在原理上是不可能的，因为任何表观上的能量交错本质上都是 $\gamma$ 振动激发。
-
-### (4) $A \approx 130$ 质量区（$^{130,132}\text{Ba}, ^{132,134}\text{Ce}, ^{134,136}\text{Nd}$）
-- **势能面特征**：浅三轴势能谷。能量极小位于 $\beta_2 \approx 0.20 \sim 0.25, \gamma \approx 20^\circ \sim 25^\circ$，但沿 $\gamma$ 方向的限制势垒仅为 $300 \sim 500\text{ keV}$；
-- **微观物理**：介于刚性与软核之间的关键“临界过渡区”。单个外加准粒子（如奇核中的 $\pi h_{11/2}$）带入的内禀极化能量足以驱动势阱极小发生 $5^\circ \sim 10^\circ$ 的漂移；这深刻解释了为什么 A~130 区横向摆动运动与准粒子倾斜进动（TiP）产生高度纠缠。
-
-### (5) $A \approx 160$ 质量区（$^{168}\text{Er}$ vs. $^{163,165}\text{Lu}$ 第二势阱）
-- **势能面特征**：双势阱绝缘结构。在基态正常形变区为极其陡峭的纯轴对称长椭球（$\gamma = 0^\circ, \beta_2 \approx 0.30$）；而在超形变第二势阱中，涌现出深达 $1.5 \sim 2.0\text{ MeV}$ 的孤立三轴超形变（TSD）极小（$\beta_2 \approx 0.38, \gamma \approx 20^\circ$）；
-- **微观物理**：高势垒完全锁死了三轴椭球的内禀形状，使核芯真正具备了抗拒大振幅涨落的刚体惯量，成为全核素图上唯一测得纯净多声子谐振子摆动运动的黄金标准。
-
-### (6) $A \approx 190$ 质量区（$^{192,194}\text{Pt}, ^{196}\text{Hg}$）
-- **势能面特征**：偏向扁椭侧的三轴浅势阱（$\beta_2 \approx 0.15, \gamma \approx 40^\circ \sim 50^\circ$）；
-- **微观物理**：费米面接近中子与质子壳层顶端，空穴型准粒子驱动原子核偏向扁椭球，诱发独特的扁椭三轴手征转动。
-
----
+JCNP 核图给出的平衡形变，能在多大程度上约束六个质量区的 $\gamma$ 刚软性？2026-11-01 的 NuclearMap 快照可以逐核核对一批偶偶核的平均场形变字段，另有 $^{132,134}\mathrm{Ce}$ 的两张势能图。**六区势垒大小及刚软性排序的置信度为低**。确定极小点后，还需知道离开极小点的能量代价，以及指定量子态在这一势阱中的展宽。
 
 ## Evidence Matrix
 
-下表汇集原稿的模型读数。六个核区的数值缺少逐核曲面版本和网格坐标，引用时应沿具体核素重查。
+下表按 [[nuclearmap-jcnp-pc-pk1]] 所存 `nuclearmap-obs.js` 的 `RHB(Z,N)` 函数逐行核对。数对按核素顺序列出 `obs[0]` 和 `obs[1]`，沿用来源页 NMAP-2、3 对 $(\beta,\gamma)$ 的解释，角度单位为度。行号指这份快照。各行共享同一计算框架，不能据此估计泛函间的系统误差。
 
-| 质量区 | 代表同位素 | JCNP 势能极小 $(\beta_2, \gamma)$ | 沿 $\gamma$ 势垒高度 $\Delta V_\gamma$ | 刚软性归属 | 对应集体激发表现形式 |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **$A \approx 60$** | $^{66}\text{Ge}$ | $(0.26, 28^\circ)$ | $< 250\text{ keV}$ | 极度软核 / 形状共存 | 低位 $0_2^+$ 态、$E0$ 强跃迁 |
-| **$A \approx 80$** | $^{78}\text{Kr}$ | $(0.36, 21^\circ)$ | $\sim 900\text{ keV}$ | 中度刚性三轴 | 手征双重带、八极-手征联立破缺 |
-| **$A \approx 100$** | $^{104}\text{Ru}$ | $(0.23, 27^\circ)$ | $< 150\text{ keV}$ | 极限 $\gamma$-不稳定软核 | 多手征双重带 M$\chi$D、无摆动 |
-| **$A \approx 130$** | $^{132}\text{Ce}$ | $(0.22, 23^\circ)$ | $\sim 400\text{ keV}$ | $\gamma$-软性过渡核 | TW 与 TiP 激烈争鸣、手征双重带 |
-| **$A \approx 160$** | $^{163}\text{Lu}$ (TSD) | $(0.39, 19^\circ)$ | $> 1500\text{ keV}$ | 刚性三轴超形变金标准 | 多声子谐振摆动带（$n_w=1, 2$） |
-| **$A \approx 190$** | $^{194}\text{Pt}$ | $(0.16, 45^\circ)$ | $\sim 300\text{ keV}$ | 扁椭三轴软核 | 扁椭手征带、低自旋进动 |
+| 质量区 | 核素与脚本行号 | 快照中的数对 | 对原判断的约束 |
+| --- | --- | --- | --- |
+| $A\approx60$ | $^{66}\mathrm{Ge}$ 第 267 行，$^{68}\mathrm{Se}$ 第 296 行 | $(0.25,60)$，$(0.26,60)$ | 两项都落在扁椭轴端。第二个极小和通往它的鞍点仍需二维网格定位。 |
+| $A\approx80$ | $^{76,78}\mathrm{Kr}$ 第 331–332 行，$^{78,80}\mathrm{Sr}$ 第 365–366 行 | 四项均为 $(0.00,0)$ | 在所报精度下 $\beta=0$，此时 $\gamma$ 无法区分形状。旧稿的共同三轴极小缺乏支持。 |
+| $A\approx100$ | $^{104,106}\mathrm{Ru}$ 第 486–487 行，$^{106,108}\mathrm{Pd}$ 第 524–525 行 | Ru 为 $(0.26,24)$、$(0.27,28)$，Pd 为 $(0.18,0)$、$(0.17,0)$ | 同一区域内极小位置已有差异。四个点均缺沿 $\gamma$ 路径的能量起伏。 |
+| $A\approx130$ | $^{130,132}\mathrm{Ba}$ 第 726–727 行，$^{132,134}\mathrm{Ce}$ 第 763–764 行，$^{134,136}\mathrm{Nd}$ 第 810–811 行 | Ba 为 $(0.19,12)$、$(0.16,0)$，Ce 为 $(0.22,17)$、$(0.17,0)$，Nd 为 $(0.24,21)$、$(0.20,21)$ | $N=76$ 时 Ba、Ce 的轴端解与 Nd 的非轴解并存。第 755–803 行的 Ce 分支缺 $N=75$ 条目。 |
+| $A\approx160$ | $^{168}\mathrm{Er}$ 第 1026 行，脚本第 1070、1126 行分别进入 $Z=70,72$ 分支 | Er 为 $(0.36,0)$，无 $Z=71$ 分支 | $^{163,165}\mathrm{Lu}$ 的高自旋三轴超形变带需要各自转频和组态下的计算。Er 基态不能约束 Lu 的第二势阱。 |
+| $A\approx190$ | $^{192,194}\mathrm{Pt}$ 第 1299–1300 行，$^{196}\mathrm{Hg}$ 第 1350 行 | $(0.16,39)$，$(0.15,39)$，$(0.12,60)$ | 扁椭侧的非轴位置和轴端位置都出现。手征性还需指定能带的角动量几何和跃迁证据。 |
 
-本专题研究直接为博士学位论文第 1 章与第 2 章关于势能面微观演化的论述提供了完整、权威的第一性数据支撑。
+## Synthesis
+
+**铈同位素的平衡形变。** 在同一清单的 `132Ce_Z058N074_pes.png` 和 `134Ce_Z058N076_pes.png` 中，红星分别位于非轴区和 $\gamma=0^\circ$ 边界，与脚本第 763、764 行相符。两图的色标均为 0–10 MeV。图像与脚本是同一计算的两种呈现。星标和色阶足以区分两核极小的位置，却缺少复算鞍点高度和插值误差所需的逐点能量。用两个偶偶邻核约束 $^{133}\mathrm{Ce}$ 时，奇中子阻塞、配对和转动频率都可能改变极小位置。
+
+**低自旋偶偶核的谱学检验。** 取同一条 $\gamma$ 带中自旋为 $J$ 的能级激发能 $E(J_\gamma^+)$，以 $2_1^+$ 态的激发能归一化。[[zamfir-casten-1991-gamma-softness-triaxiality]] 刊页 267 式 (2) 及下文给出
+
+$$
+S(4,3,2)=\frac{E(4_\gamma^+)-2E(3_\gamma^+)+E(2_\gamma^+)}{E(2_1^+)}.
+$$
+
+Wilets–Jean 极限给出 $-2$，$\gamma=30^\circ$ 的 Davydov 刚性转子给出 $+1.67$。刊页 268 图 2 显示，弱的 $\gamma$ 依赖就能显著改变交错量，因此中间值仍可对应软势。应用时需核对带归属、相邻态混合及带内外 $E2$ 矩阵元。相关判据见 [[gamma-soft-vs-gamma-rigid-diagnostics]] 和 [[gamma-soft-deformation-evidence-map]]。
 
 ## Counter-evidence
 
-静态极小值与集体波函数的展宽可以并存。形状赋值的限制见 [[poves-2020-limits-assigning-nuclear-shape]]。
+- **有效角接近 $30^\circ$ 仍可有明显涨落。** [[poves-2020-limits-assigning-nuclear-shape]] 的 arXiv:1906.07542v2 第 3 页表 I、第 4 页第 VI 节给出 $^{76}\mathrm{Ge}$ 的有效角 $28^\circ$ 和 $18^\circ$–$36^\circ$ 的范围。后者由组态相互作用壳模型的质量四极不变量及 $\cos(3\gamma)$ 涨落映射而来，描述该模型态的展宽。$18^\circ$ 是全宽，不能当作实验标准误差或换算成邻核的势垒。
+- **偶偶核芯的软性不足以排除奇核摆动。** [[frauendorf-2024-wobbling-review]] 的 arXiv:2405.02747v1 第 24–25 页图 44、45 及相邻讨论中，作者用相同参数的三轴投影壳模型同时解释 $^{134}\mathrm{Ce}$ 的偶自旋下移和 $^{135}\mathrm{Pr}$ 的横向摆动特征。另两种软芯耦合计算给出不同的摆动能趋势。这一模型分歧限制了跨核推论，具体带的判别仍依赖带间 $E2/M1$ 分量与竞争组态。
 
 ## Model Dependence
 
-判读依赖能量泛函、配对参数和势能面所用的约束坐标。比较方法见 [[collective-quadrupole-pes-and-gamma-softness]]。
+快照 `nuclearmap-theory.html` 第 143–147 行说明，PC-PK1 三轴相对论 Hartree–Bogoliubov（RHB）计算采用有限程可分离配对力，约束质量四极矩得到 $E_{\mathrm{RHB}}(\beta,\gamma)$。第 150–160 行给出五维集体哈密顿量。集体势从总能面扣除零点运动能，振动质量采用推转近似，转动惯量采用 Inglis–Belyaev 公式。局域化程度取决于集体势和动能两部分。仅有这一路径的四极约束也无法判定八极方向的软度。曲面术语见 [[collective-quadrupole-pes-and-gamma-softness]]。
+
+以同一能量面 $V$ 上的极小点 $m$ 和连接两个势阱的鞍点 $s$ 为例，势垒取 $\Delta V=V(s)-V(m)$。固定 $\beta$ 的截线起伏、沿 $V_{\min}(\gamma)=\min_\beta V(\beta,\gamma)$ 的能量起伏 和通往另一势阱的鞍点高度可能不同。若只见单谷，宜给出指定路径、角区间和能量变化，另报极小附近的曲率及角度单位。
+
+## Confidence Notes
+
+- **高**，限于所存脚本的逐行读数、两幅 Ce 图的星标位置及原文明确给出的模型定义。表中数位只反映文件精度。
+- **中**，限于把这两种 Ce 平衡形变作为相邻偶偶核芯的候选输入。输入来自单一泛函，尚缺配对变化和奇粒子极化的定量比较。
+- **低**，对应页首 `confidence` 所指的六区三轴刚软性演化。各区缺少可比的逐核原始能量网格、指定路径的势垒和相同核态的动力学约束，跨区排序及据此判定手征、摆动的论断均缺依据。
 
 ## Limitations and Missing Evidence
 
-现有学位论文只覆盖部分核素。跨区数表还缺少相同计算条件下的原始曲面和逐点定位，故整页采用中等置信度。
+逐核重判时需能从同版网格追溯能量零点、约束坐标、组态、转频及零点修正。先检验网格加密与配对变化能否改变极小或鞍点，再比较同一核态的集体概率分布、交错量和带内外 $E2$。若宽分布与窄分布在数据误差内同样可行，保留两解。只有在这些变化下仍能区分的核态，才有依据参与跨区比较。
 
 ## Sources
 
-[[ding-2012-phd-thesis-127-128i-high-spin]]、[[qiang-2019-high-spin-130-131ba-87zr]] 和 [[che-2007-high-spin-108-112ru-134-135ba]] 供核对相应核区的实验与解释。
+- [[nuclearmap-jcnp-pc-pk1]] 的 NMAP-1 至 NMAP-6 对应 `raw/figures/gpt/learning-daily/20261101-day29-133ce-nuclearmap-pes/manifest.json` 所列四件原件。表中其余核素由本页回读同一脚本补列。
+- [[ding-2012-phd-thesis-127-128i-high-spin]] 印刷页 63–65 表 5.2、图 5.7 给出 $^{127}\mathrm{I}$ 的组态限定势能面。[[che-2007-high-spin-108-112ru-134-135ba]] 印刷页 95 用总 Routhian 面（TRS）计算解释 $^{108,112}\mathrm{Ru}$ 的形变。[[qiang-2019-high-spin-130-131ba-87zr]] 印刷页 75 讨论 $^{130,131}\mathrm{Ba}$ 的高自旋组态。这三篇论文提供不同核态和计算条件的对照，均不足以补齐 JCNP 六区网格。
+
+## Evolution Log
+
+2026-12-17，Codex 复核。旧稿曾把六区数表作为确定的形变和势垒系统学，修订前页级判断为中。$^{132}\mathrm{Ce}$ 旧列的 $23^\circ$ 与快照第 763 行的 $17^\circ$ 冲突，约 400 keV 的旧势垒缺少鞍点坐标和能量记录。现用逐核字段取代原数表，六区排序改判为低。

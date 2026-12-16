@@ -1354,3 +1354,7 @@ True lateβ为.09；正确的有限history mean模型恢复它，但使用了已
 96/128 geometry mean/mode差<2×10⁻13keV、已知vertex反演、static/far-detector与fourmomentum/frameinverse检查通过；这组dependent应用不作为新的独立证据。若直接把correctedenergy称作母系restenergy，必须匹配该母核发射瞬间的vector；选用exit/residue等另一个reference也可用于history分析，但forwardmodel必须预测相同observable。
 
 实际packet因而还需first-IP/vertex/coordinate关系、位移可忽略的精度依据，及reference粒子/状态/epoch和gamma-recoil/material treatment。固定角度、无photonkick或无限长control的数学极限，各自只验证相应条件；source pipeline是否已处理这些效应仍unknown。
+
+## 相关研究与核验线索
+
+- **多普勒校正后的残余峰宽**　按探测角分别比较峰心和峰宽，可检验反冲速度分散与 γ 射线发射角不确定度各自造成的展宽，并与探测器的本征分辨率对照。 [[in-beam-relativistic-doppler-broadening-and-array-resolution|In-beam relativistic Doppler broadening, finite opening angle and array resolution]]

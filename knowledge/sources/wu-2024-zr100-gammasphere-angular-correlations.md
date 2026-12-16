@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261120-zr100-wu-fulltext-crosswalk/manifest.json
 nuclei: ["100Zr", "100Y"]
 tags: [Gammasphere, angular-correlation, mixing-ratio, shape-coexistence]
+journal: "Physical Review C"
+volume: "109"
+pages: "024314"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "wu_2024_determination-spins-parities"
 ---
 
 # Wu 等 2024：¹⁰⁰Zr Gammasphere 角关联与组态比较

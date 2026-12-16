@@ -195,3 +195,8 @@ not pooled with 129Ba.
 - [[angular-distribution]]
 
 The physical-model route is maintained separately in [[ba129-model-input-and-holdout-contract]], using transfer strengths and lifetimes without expanding this angular-consistency draft into an omnibus paper.
+
+## 相关研究与核验线索
+
+- **¹²⁹Ba 的独立分支资料**　锑靶与碳束的 INGA 数据可补充分支约束。图中零混合近似与转动模型估计共用强度输入，只算一组观测。 [[kumar-2024-ba129-branch-report|S. Kumar（2024）]]
+- **¹²⁹Ba 寿命资料的可用范围**　Stuch 学位论文目录可定位寿命汇总和 ¹²⁹Ba 的讨论页。核对原表的符合门和误差前，目录无法提供独立的绝对强度约束。 [[stuch-2000-ba-lifetime-access-audit|O. Stuch（2000）]]

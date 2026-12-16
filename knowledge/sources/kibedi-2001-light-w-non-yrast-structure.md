@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "3f772a70af76f48fb0c4b33b7ea8a1fcc1ed90811e6edad9555700832a953d18"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "688"
+pages: "669--715"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "kibedi_2001_non-yrast-light"
 ---
 
 # Low-spin non-yrast states in light tungsten isotopes and the evolution of shape coexistence

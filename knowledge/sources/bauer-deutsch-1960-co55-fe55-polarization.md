@@ -22,6 +22,11 @@ archive_required: true
 nuclei: [55Co, 55Fe, 58Co]
 observables: [angular-distribution-anisotropy, linear-polarization-asymmetry, E2-M1-mixing-ratio, magnetic-moment]
 tags: [low-temperature-nuclear-orientation, gamma-polarization, mixing-ratio]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "bauer_1960_polarization"
 ---
 
 # Low-temperature orientation and the 935 keV \(^{55}\mathrm{Fe}\) mixing ratio

@@ -130,3 +130,7 @@ Decision: supports angular-momentum-projected configuration mixing as an odd-neu
 ## 2026-11-22 — 馆藏版本与关键页复核
 
 PDF 4 式 (1) 扩充三准中子及三准中子加两准质子组态。PDF 7 Fig. 7 对照 129Xe 和 131Xe 的计算与既有能级。131Xe yrare 的旋称结果按模型预言登记。
+
+## 后续研究笔记（暂定推理）
+
+- [[131xe-low-spin-parity-and-mixing-ratio-disambiguation-20261104|131Xe 低自旋能带节点、宇称修订与 RDCO 混合比双根破简并分析]]

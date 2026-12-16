@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "787-789"
 archive_required: true
 tags: ["collective-models"]
+doi: "10.1007/978-1-4613-2940-4_117"
+pages: "788--790"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "vieu_1979_vibrational-versus-rotational"
 ---
 
 # 1979：金-193 的振动与转动竞争

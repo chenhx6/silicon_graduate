@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [mixing-ratio, polarized-beam, angular-asymmetry]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest-user-downloads-20261119.json"
+journal: "Physical Review C"
+volume: "15"
+pages: "829--830"
+authors: ["H. T. King", "M. Hass", "R. Kaita", "A. B. Robbins"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "king_1977_multipole-mixing-ratios"
 ---
 
 # Multipole mixing ratios from polarized-beam gamma-ray singles measurements

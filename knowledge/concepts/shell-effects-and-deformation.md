@@ -42,3 +42,7 @@ Keep shell-correction minima as model-layer hypotheses until connected to indepe
 
 - [[ragnarsson-nilsson-sheline-1978-shell-structure]]
 - [[aberg-flocard-nazarewicz-1990-mean-field-shapes]]
+
+## 相关研究与核验线索
+
+- **超重核壳隙的模型依赖**　比较不同自洽平均场对超重核的预言时，可追踪轨道占据如何改变中心密度、自旋轨道劈裂和球形壳隙，检验不同相互作用给出的闭壳位置。 [[bender-1999-superheavy-magic-numbers|M. Bender（1999）]]

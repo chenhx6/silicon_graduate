@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.69.064317
 arxiv: nucl-th/0309082
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.69.064317
-citation_key:
+citation_key: "matsuzaki_2004_instability-wobbling-motion"
 zotero_item_key:
 zotero_uri:
 library_file:

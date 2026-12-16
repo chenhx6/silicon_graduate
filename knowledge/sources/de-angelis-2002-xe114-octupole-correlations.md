@@ -2,7 +2,7 @@
 type: "source"
 title: "Coherent proton–neutron contribution to octupole correlations in the neutron-deficient 114Xe nucleus"
 title_original: "Coherent proton–neutron contribution to octupole correlations in the neutron-deficient 114Xe nucleus"
-authors: ["G. de Angelis et al."]
+authors: ["G. de Angelis", "A. Gadea", "E. Farnea", "R. Isocrate", "P. Petkov", "N. Marginean", "D.R. Napoli", "A. Dewald", "M. Bellato", "A. Bracco", "F. Camera", "D. Curien", "M. De Poli", "E. Fioretto", "A. Fitzler", "S. Kasemann", "N. Kintz", "T. Klug", "S. Lenzi", "S. Lunardi", "R. Menegazzo", "P. Pavan", "J.L. Pedroza", "V. Pucknell", "C. Ring", "J. Sampson", "R. Wyss"]
 aliases: ["de-angelis-2002-xe114-octupole-correlations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "1376e51551470b01fa7a4917d13348b4d25b725d91d6d4a1195ab5f14b7511a1"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0370-2693(02)01728-8"
+journal: "Physics Letters B"
+volume: "535"
+pages: "93--102"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "angelis_2002_coherent-protonneutron-contribution"
 ---
 
 # Coherent proton–neutron contribution to octupole correlations in the neutron-deficient 114Xe nucleus

@@ -17,7 +17,7 @@ pages: "049901"
 doi: 10.1103/PhysRevC.69.049901
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.69.049901
-citation_key: ""
+citation_key: "matsuzaki_2004_publishers-note-moments"
 raw_file: raw/papers/gpt/query/20261108-r2-g42-inertia-observables/matsuzaki-2004-publishers-note-prc69-049901.pdf
 raw_sha256: 2e9aa063e27705640031ceba1fbca35d1b3353c20c478737904e38f07a9ad561
 raw_storage_status: archived-local
@@ -29,6 +29,10 @@ models: []
 observables: []
 methods: []
 tags: [source-version, publisher-note, wobbling]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 只修正排印，不改变物理公式

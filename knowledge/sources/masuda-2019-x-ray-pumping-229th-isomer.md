@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "masuda_2019_ray-pumping-clock"
 ---
 
 # X-ray pumping of the 229Th nuclear clock isomer
@@ -62,3 +63,7 @@ Pumps the isomer indirectly through 29.19 keV intermediate state; does not direc
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 2–4 Figs. 2–5 给 29,189.93±0.07 eV 和 82.2±4.0 ps，跨带宽度 1.70±0.40 neV 按延迟与 prompt 计数及接受度换算。PDF 7 Eq. (15) 段的约 2.5×10⁴ s⁻¹ 是 29 keV 激发态产生率估计，异能态分支报 0.58±0.08。
+
+## 相关研究与核验线索
+
+- **证据的来源**　Burke 的评论比较泵浦与内转换读出，引用其中的测量结果时应追溯到各自的实验。 [[burke-2019-one-tick-closer-nuclear-clock|Jason T. Burke（2019）]]

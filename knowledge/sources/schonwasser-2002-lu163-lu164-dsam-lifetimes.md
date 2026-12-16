@@ -23,6 +23,7 @@ archive_manifest_sha256: eac16e7cf84d81b04889167fb899465fb61d37b0f842078e3a2ad06
 archive_required: true
 nuclei: [163lu, 164lu, 163yb]
 tags: [dsam, side-feeding, quadrupole-moment, superdeformation]
+citation_key: "schonwaer_2002_lifetimes-triaxial-superdeformed"
 ---
 
 # Schönwaßer 等（2002）的镥同位素寿命

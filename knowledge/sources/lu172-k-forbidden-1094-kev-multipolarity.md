@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["H. Blumberg"]
+authors: ["H. Blumberg", "K.-H. Speidel", "H. Schlenz", "P. Weight", "H. Hübel", "P. Göttel", "H.-F. Wagner", "E. Bodenstedt"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1967
 doi: "10.1016/0375-9474(67)90737-3"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "6e17504d00949309805ad0bdd0ed0d95ad08afb91729ed2ee79d04f3ea593a84"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "90"
+pages: "65--82"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "blumberg_1967_multipolarity-forbidden-kev"
 ---
 
 # The multipolarity of the K-forbidden 1094 keV γ-transition in the decay of ¹⁷²Lu

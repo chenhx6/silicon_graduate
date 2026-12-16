@@ -110,3 +110,7 @@ $$\hbar\omega_- = E_{\text{g.s.}}(A-2) - E_{\text{g.s.}}(A) - 2\lambda_F$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **两中子转移与巨配对振动**　碳同位素的宽峰角分布与反应计算支持 L = 0 转移占优。¹¹Be 候选态的角分布只覆盖有限角域，巨配对振动的解释仍需更宽角域检验。 [[cavallaro-2019-giant-pairing-vibration|M. Cavallaro（2019）]]

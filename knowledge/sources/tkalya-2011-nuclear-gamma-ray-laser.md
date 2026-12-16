@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "tkalya_2011_proposal-gamma-ray"
 ---
 
 # Proposal for a Nuclear Gamma-Ray Laser of Optical Range

@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "658-660"
 archive_required: true
 tags: ["statistical-cascade", "interacting-boson-model"]
+doi: "10.1007/978-1-4613-2940-4_74"
+pages: "659--661"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "koeling_1979_calculation-neutron-capture"
 ---
 
 # Koeling 1979：统计俘获级联的多极截断

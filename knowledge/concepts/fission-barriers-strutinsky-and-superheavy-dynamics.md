@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "双峰裂变势垒、Strutinsky壳修正动力学与超重核合成存活几率"
-aliases: [双峰裂变势垒, 裂变异构体, Strutinsky壳修正, 裂变性参数, 超重核合成, 存活几率, 准裂变]
+aliases: ["双峰裂变势垒的壳修正", "裂变异构体", "裂变势垒的Strutinsky壳修正", "裂变性参数", "超重核合成", "存活几率", "准裂变"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -137,3 +137,7 @@ $$\sigma_{\text{ER}}(E_{\text{c.m.}}) = \sum_{J=0}^{J_{\text{max}}} \sigma_{\tex
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **高 K 组态对超重核裂变的阻碍**　固定多准粒子组态的势能面可给出较高的裂变势垒。将其换算为稳定性增益时，需考虑裂变路径上发生组态变化的可能性。 [[xu-2004-superheavy-high-spin-isomer-stability|F. R. Xu（2004）]]

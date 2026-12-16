@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_s
 raw_sha256: "af90377efe934ff989686b014857b018d2dbe27a4865a8a1fa81594e3ddbc466"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Brazilian Journal of Physics"
+volume: "47"
+pages: "406--410"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "chakraborty_2017_two-neutron-alignment"
 ---
 
 # Two-Neutron Alignment in 127Xe

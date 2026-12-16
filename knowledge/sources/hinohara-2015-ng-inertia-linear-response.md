@@ -2,7 +2,7 @@
 type: source
 title: "Collective inertia of Nambu–Goldstone mode from linear response theory"
 aliases: [hinohara-2015-ng-inertia-linear-response]
-title_original: "Collective inertia of Nambu–Goldstone mode from linear response theory"
+title_original: "Collective inertia of the Nambu-Goldstone mode from linear response theory"
 created: 2026-11-27
 updated: 2026-11-27
 status: ai-draft
@@ -17,6 +17,17 @@ raw_sha256: "fedcecbf8bdc7981ee4c3073ed2cc6aba384f34bc414edba4185053e0eb3c0bf"
 raw_storage_status: archived-local
 tags: [finite-amplitude-method, qrpa, pairing-inertia]
 archive_required: true
+doi: "10.1103/PhysRevC.92.034321"
+journal: "Physical Review C"
+volume: "92"
+pages: "034321"
+arxiv: "1507.00045v1"
+preprint_title: "Collective inertia of Nambu–Goldstone mode from linear response theory"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "预印本 arXiv:1507.00045v1 与刊版 PRC 92, 034321 为同一工作。书目采用刊版题名，本页按预印本定位。"
+citation_key: "hinohara_2015_collective-inertia-nambu"
 ---
 
 # Collective inertia of Nambu–Goldstone mode from linear response theory

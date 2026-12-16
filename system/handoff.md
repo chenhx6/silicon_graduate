@@ -1,7 +1,15 @@
 ---
 graph-excluded: true
-updated: 2026-12-16
+updated: 2026-12-17
 ---
+
+## 2026-12-17 — 来源关联、书目与自主证据判断
+
+`main` 上的「补全科研知识关联与引用键，按证据独立评定置信度」以[证据政策](evidence-policy.md)为准。历史审核字段全部可选。两篇综合页按主张记录证据、反证与修正条件，分别见 [JCNP 势能面](../knowledge/synthesis/jcnp-cdft-potential-energy-surfaces-and-triaxial-softness.md)和[赝自旋与手征耦合](../knowledge/synthesis/pseudospin-symmetry-origin-and-chiral-coupling.md)。
+
+原 551 个孤立页已补入链，另查出 13 个仅有自链的来源。关联复核以领域页为起点，跳过全库索引和历史来源登记表，研究笔记只作终点。48 个歧义名称已各有唯一入口。原 509 个空键含 13 个 YAML 空值，补齐 488 个，自动书目共 1,038 条。余下 21 页包括材料集合、计算、访问记录与附属文件，引用时追溯具体作品。书目核对材料见本机 `raw/papers/gpt/query/20261217-wiki-bibliography/manifest.json`。
+
+A130 模板的 `Biblio/ref.bib` 第 295 行起有一段缺条目头的旧书目，涉及 *The Nuclear Many-Body Problem*。该文件属于独立写作任务。原有 A130 和 `pado-mean-20261216` 在研文件由各自任务维护。
 
 ## 2026-12-16 — Wiki 部署与研究基线
 
@@ -3596,17 +3604,17 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **磁转动微观准粒子有效质量与转动坐标系流场反作用机制**（`mr-quasiparticle-effective-mass-and-rotational-flow-back-reaction.md`，工件 `mr-effective-mass-flow/`）：
-   - 揭示单粒子态密度 $g(\\epsilon_F) \\propto m^*$ 诱发剪刀刚度显式反比于介质有效质量 $C_{\\text{shears}} \\propto 1/m^*$；
-   - 证明在相对论有效质量 $m^*/m = 0.65$ 下，剪刀恢复刚度较裸质量硬化达 $53.8%$（$1.45 \\to 2.23\\text{ MeV}$），大幅推迟了低转动频率下的过早闭合，同时非惯性逆流 $\\delta\\vec{j}(\\vec{r})$ 对消部分对齐自旋，自洽重现了实验测定的动力学转动惯量；
+   - 揭示单粒子态密度 $g(\epsilon_F) \propto m^*$ 诱发剪刀刚度显式反比于介质有效质量 $C_{\text{shears}} \propto 1/m^*$；
+   - 证明在相对论有效质量 $m^*/m = 0.65$ 下，剪刀恢复刚度较裸质量硬化达 $53.8\%$（$1.45 \to 2.23\text{ MeV}$），大幅推迟了低转动频率下的过早闭合，同时非惯性逆流 $\delta\vec{j}(\vec{r})$ 对消部分对齐自旋，自洽重现了实验测定的动力学转动惯量；
 2. **手征-八极复合四重态中磁偶极跃迁选择定则与极向流相消微观机制**（`chiral-octupole-m1-selection-rules-and-polar-current-cancellation.md`，工件 `chiral-octupole-m1/`）：
    - 严格证明磁偶极矢量算符的宇称内禀反演性质使其在无外加宇称杂质下（$h_P = 0$）跨宇称本征矩阵元严格为零，极向流在横向磁矩积分中发生空间相消；
    - 只有当存在非绝热交叉杂质时才产生二阶小的跨宇称分支，确立了手征-八极四重带间 $M1$ 的禁戒与选择定则；
-3. **反磁转动四叶片剪刀临界闭合角速度 $\\omega_c$ 的全核区同位素定标律与壳效应调制**（`amr-shears-critical-frequency-isotopic-scaling-and-shell-modulation.md`，工件 `amr-scaling-laws/`）：
-   - 在 26 个候选核素上系统推演临界闭合角速度微观定标公式 $\\hbar\\omega_c = 3V_{\\pi\\nu}/(2j_p) \\propto A^{-1/3} [1 - \\kappa ((N-Z)/A)^2]$；
+3. **反磁转动四叶片剪刀临界闭合角速度 $\omega_c$ 的全核区同位素定标律与壳效应调制**（`amr-shears-critical-frequency-isotopic-scaling-and-shell-modulation.md`，工件 `amr-scaling-laws/`）：
+   - 在 26 个候选核素上系统推演临界闭合角速度微观定标公式 $\hbar\omega_c = 3V_{\pi\nu}/(2j_p) \propto A^{-1/3} [1 - \kappa ((N-Z)/A)^2]$；
    - 量化中子费米面穿行对有效准粒子角动量的调制，从微观有效相互作用角度阐明 AMR 现象为何严格集中于中子数 $N=56 - 66$ 的狭窄窗口；
 4. **锕系奇-A 核宇称双重态中直接电八极跃迁 $B(E3)$ 的微观角动量几何耦合**（`odd-a-actinide-parity-doublet-direct-e3-transitions-angular-coupling.md`，工件 `actinide-direct-e3/`）：
    - 严格推导单准粒子耦合于反射不对称核芯时的直接电八极跃迁矩阵元；
-   - 证明 $K=1/2$ 态特有的八极退耦干涉项 $p_{\\text{oct}}$ 诱发 $\\Delta I = +3$ 跃迁与 $\\Delta I = -3$ 跃迁之间显著的代数交错不对称，澄清直接带间高自旋 $B(E3)$ 的强耦合几何极限。
+   - 证明 $K=1/2$ 态特有的八极退耦干涉项 $p_{\text{oct}}$ 诱发 $\Delta I = +3$ 跃迁与 $\Delta I = -3$ 跃迁之间显著的代数交错不对称，澄清直接带间高自旋 $B(E3)$ 的强耦合几何极限。
 
 全量检查全绿（wiki_lint 0 error/352 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3616,17 +3624,17 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **磁转动与反磁转动中微观配对涨落对剪刀回复常数的绝热屏蔽效应**（`shears-pairing-fluctuation-screening-and-stiffness-evolution.md`，工件 `shears-pairing-screening/`）：
-   - 推导单极超流配对凝聚对粒子-空穴四极排斥常数的介电屏蔽公式 $V_{\\pi\\nu}^{\\text{eff}} = V_{\\pi\\nu}^{(0)} [1 - \\xi \\Delta^2/(\\Delta_0^2 + \\bar{\\epsilon}^2)]$；
-   - 证明低频下剪刀刚度被有效软化约 $25% - 30%$（$C_{\\text{eff}} \approx 1.35\\text{ MeV}$ 对比裸刚度 $1.85\\text{ MeV}$），而随着 Coriolis 反配对塌缩（$\\Delta \\to 0$），屏蔽消失驱动剪刀势能自发硬化，重现中自旋区 $J^{(2)}$ 突跃峰；
+   - 推导单极超流配对凝聚对粒子-空穴四极排斥常数的介电屏蔽公式 $V_{\pi\nu}^{\text{eff}} = V_{\pi\nu}^{(0)} [1 - \xi \Delta^2/(\Delta_0^2 + \bar{\epsilon}^2)]$；
+   - 证明低频下剪刀刚度被有效软化约 $25\% - 30\%$（$C_{\text{eff}} \approx 1.35\text{ MeV}$ 对比裸刚度 $1.85\text{ MeV}$），而随着 Coriolis 反配对塌缩（$\Delta \to 0$），屏蔽消失驱动剪刀势能自发硬化，重现中自旋区 $J^{(2)}$ 突跃峰；
 2. **三轴八极变形核中推转准粒子随机相位近似（Cranked QRPA）与手征-八极微振声子谱**（`cranked-qrpa-chiral-octupole-vibrational-phonons.md`，工件 `qrpa-chiral-octupole/`）：
-   - 构建 $4\\times 4$ 耦合 C-QRPA 辛矩阵本征方程；
-   - 重现手征摆动声子（离心软化）与八极偶极振动声子在临界推转频率 $\\omega_{\\text{cross}} \approx 0.235\\text{ MeV}/\\hbar$ 处的避免能级交叉（能隙约 $0.14\\text{ MeV}$），揭示带间磁偶极 $B(M1)$ 与电偶极/八极 $B(E1), B(E3)$ 跃迁几率的动力学模式互换；
+   - 构建 $4\times 4$ 耦合 C-QRPA 辛矩阵本征方程；
+   - 重现手征摆动声子（离心软化）与八极偶极振动声子在临界推转频率 $\omega_{\text{cross}} \approx 0.235\text{ MeV}/\hbar$ 处的避免能级交叉（能隙约 $0.14\text{ MeV}$），揭示带间磁偶极 $B(M1)$ 与电偶极/八极 $B(E1), B(E3)$ 跃迁几率的动力学模式互换；
 3. **奇-A 变形核内禀八极形变对原子 Schiff 矩的微观微扰求和规则**（`odd-a-actinide-octupole-schiff-moment-perturbation-sum-rules.md`，工件 `actinide-schiff-sumrules/`）：
    - 基于中性原子 Schiff 屏蔽定理推导有限核尺寸核 Schiff 矩微观算符；
-   - 证明内禀电荷偏心矩阵元 $S_{\\text{intr}} \\sim \\frac{3}{20\\pi} Z e R_0^3 \\beta_2 \\beta_3$ 与微小宇称双重态能隙（$^{225}\\text{Ra}$ 为 $55.16\\text{ keV}$）协同带来等标量通道高达 11384 倍的巨幅原子 EDM 放大，解析判定奇中子锕系、奇质子锕系与球形核的联合测量相消盲区超平面；
+   - 证明内禀电荷偏心矩阵元 $S_{\text{intr}} \sim \frac{3}{20\pi} Z e R_0^3 \beta_2 \beta_3$ 与微小宇称双重态能隙（$^{225}\text{Ra}$ 为 $55.16\text{ keV}$）协同带来等标量通道高达 11384 倍的巨幅原子 EDM 放大，解析判定奇中子锕系、奇质子锕系与球形核的联合测量相消盲区超平面；
 4. **反磁转动能带中电四极 Cline 旋转不变量重构与有效三轴核芯演化**（`amr-cline-quadrupole-invariants-and-triaxial-core-evolution.md`，工件 `amr-cline-invariants/`）：
-   - 通过完全 $E2$ 矩阵元网络重构模型无关的零阶纯量不变量 $q_2^2$ 与二阶三轴不变量 $q_2^3 \\cos(3\\delta)$；
-   - 证明 $^{110}\\text{Cd}$ 与 $^{104}\\text{Pd}$ 全带保持 $q_2 \approx 0.32 - 0.35\\ e\\text{b}$ 刚性形变平台（四极方差 $\\sigma(q_2) \approx 0.17\\ e\\text{b}$），实测带内 $B(E2)$ 衰减仅为辐射通道几何选择定则退化，其有效三轴不对称度从带头 $\\delta \approx 24^\\circ$ 弛豫至带顶 $\\delta \\to 30^\\circ$ 的 $\\gamma$-软平衡中心。
+   - 通过完全 $E2$ 矩阵元网络重构模型无关的零阶纯量不变量 $q_2^2$ 与二阶三轴不变量 $q_2^3 \cos(3\delta)$；
+   - 证明 $^{110}\text{Cd}$ 与 $^{104}\text{Pd}$ 全带保持 $q_2 \approx 0.32 - 0.35\,e\text{b}$ 刚性形变平台（四极方差 $\sigma(q_2) \approx 0.17\,e\text{b}$），实测带内 $B(E2)$ 衰减仅为辐射通道几何选择定则退化，其有效三轴不对称度从带头 $\delta \approx 24^\circ$ 弛豫至带顶 $\delta \to 30^\circ$ 的 $\gamma$-软平衡中心。
 
 全量检查全绿（wiki_lint 0 error/349 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3636,17 +3644,17 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **磁转动剪刀机制中角动量量子色散修正与精确投影重整机制**（`shears-angular-momentum-projection-and-fluctuation-corrections.md`，工件 `shears-amp-fluctuations/`）：
-   - 推导剪刀开角中间态横向 Casimir 角动量色散 $\\Delta J_\\perp^2(\\theta) \\sim 9 - 11\\ \\hbar^2$；
-   - 证明由 Wigner-Eckart 投影因子 $f_{\\text{proj}}(I) = 1 - \\Delta J_\\perp^2 / (2I^2)$ 带来的天然量子折减使带头 $B(M1)$ 降低约 $28.1%$，微观澄清了过去半经典推转普遍系统性高估实验 $M1$ 跃迁率的物理本质；
+   - 推导剪刀开角中间态横向 Casimir 角动量色散 $\Delta J_\perp^2(\theta) \sim 9 - 11\,\hbar^2$；
+   - 证明由 Wigner-Eckart 投影因子 $f_{\text{proj}}(I) = 1 - \Delta J_\perp^2 / (2I^2)$ 带来的天然量子折减使带头 $B(M1)$ 降低约 $28.1\%$，微观澄清了过去半经典推转普遍系统性高估实验 $M1$ 跃迁率的物理本质；
 2. **奇奇变形核四重双重态中的单纯形-旋称耦合与八极退耦常数**（`odd-odd-octupole-simplex-signature-coupling-and-decoupling.md`，工件 `odd-odd-simplex/`）：
    - 构建奇奇核双准粒子-八极转子哈密顿量，数值验证对易范数严格为零；
-   - 澄清球形标号下 $\\pi h_{9/2}-\\pi f_{7/2}$ 系同宇称轨道，严格以真实 $\\Delta l = \\Delta j = 3$ 轨道对（$\\pi f_{7/2}-\\pi i_{13/2}$，$\\nu g_{9/2}-\\nu j_{15/2}$）驱动反射不对称杂化，导出宇称依赖退耦常数 $a_p / a_n$ 诱发的四重能级交错与极强增强 $E1$ 跃迁网络；
+   - 澄清球形标号下 $\pi h_{9/2}-\pi f_{7/2}$ 系同宇称轨道，严格以真实 $\Delta l = \Delta j = 3$ 轨道对（$\pi f_{7/2}-\pi i_{13/2}$，$\nu g_{9/2}-\nu j_{15/2}$）驱动反射不对称杂化，导出宇称依赖退耦常数 $a_p / a_n$ 诱发的四重能级交错与极强增强 $E1$ 跃迁网络；
 3. **反磁转动四叶片中质子-质子库仑排斥力对剪刀闭合势能面的微观重整**（`amr-coulomb-repulsion-proton-blades-and-closing-asymmetry.md`，工件 `amr-coulomb-blades/`）：
-   - 将双质子空穴局域直接库仑相互作用 $V_{\\text{Coul}}(\\theta_p)$ 引入推转 Routhian；
-   - 证明在带终止处中子叶片完全对齐（$\\theta_n \\to 0^\\circ$），而质子叶片受库仑排斥阻碍在极小处必须保持非零残余开角（$\\theta_{p,\\text{min}} \approx 11.75^\\circ$），产生非对称四极跃迁张量 $\\Delta T_{22}$，从第一性原理阐明 AMR 实验 $B(E2)$ 平台维持在 $0.06\\ e^2\\text{b}^2$ 的物理机制；
+   - 将双质子空穴局域直接库仑相互作用 $V_{\text{Coul}}(\theta_p)$ 引入推转 Routhian；
+   - 证明在带终止处中子叶片完全对齐（$\theta_n \to 0^\circ$），而质子叶片受库仑排斥阻碍在极小处必须保持非零残余开角（$\theta_{p,\text{min}} \approx 11.75^\circ$），产生非对称四极跃迁张量 $\Delta T_{22}$，从第一性原理阐明 AMR 实验 $B(E2)$ 平台维持在 $0.06\,e^2\text{b}^2$ 的物理机制；
 4. **宏观-微观 CNS 框架下富中子钡核高自旋八极相变与离心退耦**（`cns-high-spin-octupole-phase-transitions-in-neutron-rich-ba.md`，工件 `cns-ba-octupole/`）：
-   - 在 337,500 网格点上求解 $(\\beta_2, \\gamma, \\beta_3, I)$ 极小化路径；
-   - 揭示低自旋区离心稳定化（$\\beta_3$ 外移至 $I=10\\hbar$）向高自旋（$I \\ge 12\\hbar$）侵入轨道对强行对准驱动八极相干破缺（octupole quenching）的相变动力学，重现 $^{144,146}\\text{Ba}$ 交错位移 $S(I)$ 重新发散的演化趋势。
+   - 在 337,500 网格点上求解 $(\beta_2, \gamma, \beta_3, I)$ 极小化路径；
+   - 揭示低自旋区离心稳定化（$\beta_3$ 外移至 $I=10\hbar$）向高自旋（$I \ge 12\hbar$）侵入轨道对强行对准驱动八极相干破缺（octupole quenching）的相变动力学，重现 $^{144,146}\text{Ba}$ 交错位移 $S(I)$ 重新发散的演化趋势。
 
 全量检查全绿（wiki_lint 0 error/346 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3656,13 +3664,13 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **多重手征核中四极-八极多极矩阵元代数重整与跃迁相消干涉机制**（`mxd-multipole-matrix-elements-and-transition-interference.md`，工件 `mxd-multipole-interference/`）：
-   - 在手征四重态空间求解 $E1, M1, E2, E3$ 完全代数矩阵元；证明交叉隧穿 $t_{\\chi\\pi}$ 打破了平庸对称通道，使得向其中一条负宇称伙伴带的 $E1$ 跃迁发生近乎完全相消（$B(E1; 0 \\to 3) \\approx 0$），产生大于两个数量级的巨大分支比失衡（$B(E1)_{0\\to 2}/B(E1)_{0\\to 3} \\gg 10^2$），确立手征-八极复合激发的跃迁干涉判据；
+   - 在手征四重态空间求解 $E1, M1, E2, E3$ 完全代数矩阵元；证明交叉隧穿 $t_{\chi\pi}$ 打破了平庸对称通道，使得向其中一条负宇称伙伴带的 $E1$ 跃迁发生近乎完全相消（$B(E1; 0 \to 3) \approx 0$），产生大于两个数量级的巨大分支比失衡（$B(E1)_{0\to 2}/B(E1)_{0\to 3} \gg 10^2$），确立手征-八极复合激发的跃迁干涉判据；
 2. **八极-手征复合核中旋称劈裂与单纯形恢复的动力学微观相互作用**（`octupole-chiral-signature-splitting-and-simplex-restoration.md`，工件 `octupole-chiral-simplex/`）：
-   - 分析旋称 $R_x(\\pi)$ 与单纯形 $S = P R_x^{-1}(\\pi)$ 的对易拓扑；数值验证对易范数严格为零，模拟 Coriolis 项对相反宇称带施加的反相位双重交错调制，确立强离心转动加深八极双阱势垒、驱动单纯形能隙向零指数收敛的恢复机制；
+   - 分析旋称 $R_x(\pi)$ 与单纯形 $S = P R_x^{-1}(\pi)$ 的对易拓扑；数值验证对易范数严格为零，模拟 Coriolis 项对相反宇称带施加的反相位双重交错调制，确立强离心转动加深八极双阱势垒、驱动单纯形能隙向零指数收敛的恢复机制；
 3. **反磁转动中微观核芯四极形变驱动与四叶片闭合力矩的非谐振耦合**（`amr-core-quadrupole-drive-and-shears-torque.md`，工件 `amr-core-drive/`）：
-   - 自洽求解四叶片剪刀回复力矩 $\\tau_{\\text{shears}}$ 与核芯四极驱动力 $F_{\\text{quad}}$ 动态平衡；证明核芯在离心拉伸下从 $\\beta_2 = 0.1133 \\to 0.1534$，通过转动惯量增长分担角动量预算，对剪刀施加正的阻滞力矩（retarding torque），阻碍了四叶片的瞬间闭合并维持 $B(E2)$ 平台（$0.1354 \\to 0.0660\\ e^2\\text{b}^2$）；
+   - 自洽求解四叶片剪刀回复力矩 $\tau_{\text{shears}}$ 与核芯四极驱动力 $F_{\text{quad}}$ 动态平衡；证明核芯在离心拉伸下从 $\beta_2 = 0.1133 \to 0.1534$，通过转动惯量增长分担角动量预算，对剪刀施加正的阻滞力矩（retarding torque），阻碍了四叶片的瞬间闭合并维持 $B(E2)$ 平台（$0.1354 \to 0.0660\,e^2\text{b}^2$）；
 4. **锕系奇-A核宇称双重态的内禀磁矩、自旋极化与单粒子 g 因子淬灭**（`actinide-parity-doublet-magnetic-moments-and-spin-polarization.md`，工件 `actinide-magnetic-moments/`）：
-   - 提取 $^{225}\\text{Ra}$ 实验基态磁矩 $\\mu = -0.7338(15)\\ \\mu_N$ 与 $^{223}\\text{Ra}$ 汇编值；在 Nilsson-八极耦合模型下推导正负宇称单粒子态八极轨道杂化引起的内禀 $g_K^+ / g_K^-$ 分岔与 $K=1/2$ 退耦项 $b_0$ 宇称反转，量化介质自旋极化导致有效自旋回旋比 $g_s^{\\text{eff}} / g_s^{\\text{free}} \approx 0.65 - 0.75$ 的淬灭机制。
+   - 提取 $^{225}\text{Ra}$ 实验基态磁矩 $\mu = -0.7338(15)\,\mu_N$ 与 $^{223}\text{Ra}$ 汇编值；在 Nilsson-八极耦合模型下推导正负宇称单粒子态八极轨道杂化引起的内禀 $g_K^+ / g_K^-$ 分岔与 $K=1/2$ 退耦项 $b_0$ 宇称反转，量化介质自旋极化导致有效自旋回旋比 $g_s^{\text{eff}} / g_s^{\text{free}} \approx 0.65 - 0.75$ 的淬灭机制。
 
 全量检查全绿（wiki_lint 0 error/343 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3672,14 +3680,14 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **磁转动有限力程剪刀相互作用与转动频率淬灭机制**（`finite-range-shears-interaction-and-frequency-quenching.md`，工件 `finite-range-shears/`）：
-   - 以 $^{198}\\text{Bi}$ 为基准比较零力程接触相互作用与高斯有限力程（$\\mu = 0.8, 1.2, 1.6\\text{ fm}$）；
-   - 证明有限力程空间交叠在小角度区产生势能软化与导数饱和，在 $\\omega = 0.26\\text{ MeV}$ 处接触模型已闭合（$\\theta = 0^\\circ$），而 Gogny 1.2 fm 模型仍保持 $\\theta = 22.8^\\circ$（$B(M1) = 0.636\\ \\mu_N^2$），自然解释了实验磁转动能带在带终止前的转动频率淬灭与能级密集压缩现象；
+   - 以 $^{198}\text{Bi}$ 为基准比较零力程接触相互作用与高斯有限力程（$\mu = 0.8, 1.2, 1.6\text{ fm}$）；
+   - 证明有限力程空间交叠在小角度区产生势能软化与导数饱和，在 $\omega = 0.26\text{ MeV}$ 处接触模型已闭合（$\theta = 0^\circ$），而 Gogny 1.2 fm 模型仍保持 $\theta = 22.8^\circ$（$B(M1) = 0.636\,\mu_N^2$），自然解释了实验磁转动能带在带终止前的转动频率淬灭与能级密集压缩现象；
 2. **八极形变下微观集体惯量张量、避免交叉与绝热路径重整**（`octupole-gcm-collective-mass-and-level-crossing-divergence.md`，工件 `octupole-mass-tensor/`）：
-   - 在二维形变空间 $(q_2, q_3)$ 求解微观 Inglis-Belyaev 动能张量；证明当费米面穿过 $\\Delta l = \\Delta j = 3$ 轨道避免交叉点时，小能隙导致未重整质量发散，而动态配对相干与有限频率重整化消除了伪奇异性并保持动力学惯量张量正定，重现轻锕系与稀土核大振幅八极振动周期；
+   - 在二维形变空间 $(q_2, q_3)$ 求解微观 Inglis-Belyaev 动能张量；证明当费米面穿过 $\Delta l = \Delta j = 3$ 轨道避免交叉点时，小能隙导致未重整质量发散，而动态配对相干与有限频率重整化消除了伪奇异性并保持动力学惯量张量正定，重现轻锕系与稀土核大振幅八极振动周期；
 3. **相对论推转模型（CRMF）中反磁转动时间奇场与自旋-轨道相互作用劈裂**（`amr-relativistic-time-odd-fields-and-spin-orbit-splitting.md`，工件 `amr-time-odd-fields/`）：
-   - 在协变密度泛函框架下自洽求解反磁四叶片微观流；证明虽然总磁偶极矩严格为零（$\\mu_\\perp \\sim 10^{-16}$），但局域狄拉克流产生的空间矢量场使有效四叶片剪刀刚度增强约 $17% - 20%$，对 $^{106-110}\\text{Cd}$ 的动力学转动惯量 $J^{(2)}$ 平台提供约 $12% - 14%$ 的时间奇场自洽贡献；
+   - 在协变密度泛函框架下自洽求解反磁四叶片微观流；证明虽然总磁偶极矩严格为零（$\mu_\perp \sim 10^{-16}$），但局域狄拉克流产生的空间矢量场使有效四叶片剪刀刚度增强约 $17\% - 20\%$，对 $^{106-110}\text{Cd}$ 的动力学转动惯量 $J^{(2)}$ 平台提供约 $12\% - 14\%$ 的时间奇场自洽贡献；
 4. **轻锕系核同质异能态、K-混合打破与内禀八极选择定则**（`actinide-isomers-k-mixing-and-octupole-selection-rules.md`，工件 `actinide-isomers-octupole/`）：
-   - 严格区分轴对称 $\\beta_3 Y_{30}$（保持 $K$ 守恒）与三轴/Coriolis/八极振动耦合诱发的 $K$-混合；建立单粒子波函数展开与跃迁矩阵元模型，量化八极杂质成分如何开辟旁路跃迁将高-$K$ 同质异能态的 $K$-禁戒阻尼因子降低数个数量级，对账 $^{229}\\text{Th}$ 极低能异构态（$8.36\\text{ eV}$）与 $^{225}\\text{Ra}$ 宇称双重态跃迁实验事实。
+   - 严格区分轴对称 $\beta_3 Y_{30}$（保持 $K$ 守恒）与三轴/Coriolis/八极振动耦合诱发的 $K$-混合；建立单粒子波函数展开与跃迁矩阵元模型，量化八极杂质成分如何开辟旁路跃迁将高-$K$ 同质异能态的 $K$-禁戒阻尼因子降低数个数量级，对账 $^{229}\text{Th}$ 极低能异构态（$8.36\text{ eV}$）与 $^{225}\text{Ra}$ 宇称双重态跃迁实验事实。
 
 全量检查全绿（wiki_lint 0 error/340 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3689,13 +3697,13 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **磁转动三维推转自洽倾斜角、方位角锁定稳定性与核芯三轴轴比演化微观机制**（`tac-3d-tilt-angles-and-axis-ratio-evolution.md`，工件 `tac-3d-tilt-angles/`）：
-   - 在三维内禀系自洽求解转动角速度矢量 $\\vec{\\omega}$ 空间取向；证明在全转动频率区间方位恢复曲率恒正（$K_\\phi \approx 1.3 - 5.1\\text{ MeV}$），将方位角严格锁定在 $\\phi_{\\text{rot}} \\equiv 0$ 的共面极小谷中，证实纯剪刀磁转动对三维手征涨落的拓扑免疫性，同时量化核芯三轴形变微商（$|\\gamma| < 1^\\circ$）；
+   - 在三维内禀系自洽求解转动角速度矢量 $\vec{\omega}$ 空间取向；证明在全转动频率区间方位恢复曲率恒正（$K_\phi \approx 1.3 - 5.1\text{ MeV}$），将方位角严格锁定在 $\phi_{\text{rot}} \equiv 0$ 的共面极小谷中，证实纯剪刀磁转动对三维手征涨落的拓扑免疫性，同时量化核芯三轴形变微商（$|\gamma| < 1^\circ$）；
 2. **八极玻色子凝聚、代数模型（sdf-IBM）与微观对称自发破缺相变**（`octupole-boson-condensation-and-sdf-ibm-mapping.md`，工件 `sdf-ibm-octupole/`）：
-   - 建立涵盖单极（s）、四极（d）与八极（f）的 $sdf$-IBM 代数模型与相干玻色子凝聚态；推导有限玻色子数 $N$ 对二体作用的修正因子 $(N-1)/N$（$^{144}\\text{Ba}, ^{146}\\text{Ba}, ^{148}\\text{Ce}$ 对应 $0.833, 0.857, 0.875$），重现 $\\kappa_3$ 驱动下从球形向 $\\pm \\beta_3$ 八极极小自发分岔的相变规律；
+   - 建立涵盖单极（s）、四极（d）与八极（f）的 $sdf$-IBM 代数模型与相干玻色子凝聚态；推导有限玻色子数 $N$ 对二体作用的修正因子 $(N-1)/N$（$^{144}\text{Ba}, ^{146}\text{Ba}, ^{148}\text{Ce}$ 对应 $0.833, 0.857, 0.875$），重现 $\kappa_3$ 驱动下从球形向 $\pm \beta_3$ 八极极小自发分岔的相变规律；
 3. **反磁转动高自旋区配对相变塌缩与动力学转动惯量突跃机制**（`amr-pairing-phase-transition-and-j2-anomaly.md`，工件 `amr-pairing-collapse/`）：
-   - 在自洽推转 BCS 框架下求解单极超流配对能隙 $\\Delta(\\omega)$ 演化；数值重现 $^{110}\\text{Cd}$ 在 $\\hbar\\omega \approx 0.52\\text{ MeV}$ 处由四准粒子解对与配对塌缩共同驱动的动力学转动惯量尖峰（$J^{(2)} \approx 70.83\\ \\hbar^2/\\text{MeV}$，无配对基线仅 $55.98$），澄清核心惯量从 $19.5 \\to 45\\ \\hbar^2/\\text{MeV}$ 的跃升机制；
+   - 在自洽推转 BCS 框架下求解单极超流配对能隙 $\Delta(\omega)$ 演化；数值重现 $^{110}\text{Cd}$ 在 $\hbar\omega \approx 0.52\text{ MeV}$ 处由四准粒子解对与配对塌缩共同驱动的动力学转动惯量尖峰（$J^{(2)} \approx 70.83\,\hbar^2/\text{MeV}$，无配对基线仅 $55.98$），澄清核心惯量从 $19.5 \to 45\,\hbar^2/\text{MeV}$ 的跃升机制；
 4. **锕系超高形变第三势阱与深八极反射不对称极小**（`actinide-hyperdeformed-third-minimum-octupole-boundary.md`，工件 `hyperdeformed-actinides/`）：
-   - 对账 $^{232}\\text{U}, ^{232}\\text{Th}$ 裂变共振实验边界；在宏观微观多维势能面上证实轴比 3:1 超高形变第三势阱（$\\beta_2 \approx 0.92$）自发凹陷形成深八极极小（$\\beta_3 \approx 0.32 - 0.44$），推导由极深八极反演势垒驱动的宇称双重态绝热简并（WKB 能隙 $\\Delta E_{\\text{parity}} < 1\\text{ keV}$），确立极低能量劈裂的静态梨形分子态图像。
+   - 对账 $^{232}\text{U}, ^{232}\text{Th}$ 裂变共振实验边界；在宏观微观多维势能面上证实轴比 3:1 超高形变第三势阱（$\beta_2 \approx 0.92$）自发凹陷形成深八极极小（$\beta_3 \approx 0.32 - 0.44$），推导由极深八极反演势垒驱动的宇称双重态绝热简并（WKB 能隙 $\Delta E_{\text{parity}} < 1\text{ keV}$），确立极低能量劈裂的静态梨形分子态图像。
 
 全量检查全绿（wiki_lint 0 error/336 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3705,15 +3713,15 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **高自旋磁转动向超形变转动的拓扑分岔与双阱相图动力学**（`mr-amr-to-superdeformation-bifurcation-phase-diagram.md`，工件 `mr-amr-to-sd-bifurcation/`）：
-   - 建立双阱四极势能面（Well 1 弱长椭 $\\beta_2 \approx 0.12$，Well 2 超形变 $\\beta_2 \approx 0.56$）极小化相图模型；
-   - 重现 $^{194}\\text{Pb}$ 在自旋 $I \\le 28\\hbar$ 由剪刀机制支配、而在 $I_{\\text{bifurc}} \approx 30\\hbar$ 处由巨转动惯量（$J_{\\text{SD}} \approx 91\\ \\hbar^2/\\text{MeV}$）驱动超形变带成为 yrast 基相的反转规律，给出 $B(E2)$ 跃增 37 倍（$0.05 \\to 1.85\\ e^2\\text{b}^2$）与 WKB 穿透动力学；
+   - 建立双阱四极势能面（Well 1 弱长椭 $\beta_2 \approx 0.12$，Well 2 超形变 $\beta_2 \approx 0.56$）极小化相图模型；
+   - 重现 $^{194}\text{Pb}$ 在自旋 $I \le 28\hbar$ 由剪刀机制支配、而在 $I_{\text{bifurc}} \approx 30\hbar$ 处由巨转动惯量（$J_{\text{SD}} \approx 91\,\hbar^2/\text{MeV}$）驱动超形变带成为 yrast 基相的反转规律，给出 $B(E2)$ 跃增 37 倍（$0.05 \to 1.85\,e^2\text{b}^2$）与 WKB 穿透动力学；
 2. **反射不对称手征三轴核中 Berry 相位与拓扑量子几何态**（`octupole-chiral-berry-phase-and-topological-gap.md`，工件 `chiral-berry-phase/`）：
-   - 在手征四重态空间（$|L,+\\rangle, |R,+\\rangle, |L,-\\rangle, |R,-\\rangle$）推导非阿贝尔 Berry 联络与曲率张量，数值计算 1053 个网格点与 240 闭合回路，提取 Wilson 拓扑几何相位积累（约 $-0.0327\\text{ rad}$），形式化 Berry 曲率在能级交错位移 $S(I)$ 与带间 $E1/M1$ 分支中的规范不变拓扑印记；
+   - 在手征四重态空间（$|L,+\rangle, |R,+\rangle, |L,-\rangle, |R,-\rangle$）推导非阿贝尔 Berry 联络与曲率张量，数值计算 1053 个网格点与 240 闭合回路，提取 Wilson 拓扑几何相位积累（约 $-0.0327\text{ rad}$），形式化 Berry 曲率在能级交错位移 $S(I)$ 与带间 $E1/M1$ 分支中的规范不变拓扑印记；
 3. **相对论推转平均场（CRMF）中磁转动空间狄拉克流场与核芯反向旋转**（`crmf-dirac-currents-and-core-counter-rotation.md`，工件 `crmf-dirac-currents/`）：
-   - 揭示磁转动的微观本质为价准粒子空间狄拉克流 $\\vec{j}_D(\\vec{r})$ 形成的非对称涡旋电流环；
-   - 证明矢量相互作用自洽诱发弱极化核芯核子反向流动（counter-rotating currents），微观导出有效 $g$ 因子相对论猝灭比 $g_{\\text{eff}} / g_{\\text{free}} \approx 0.70 - 0.85$，解释铅区与稀土区实验 $B(M1)$ 弱于自由单粒子极限的物理根源；
+   - 揭示磁转动的微观本质为价准粒子空间狄拉克流 $\vec{j}_D(\vec{r})$ 形成的非对称涡旋电流环；
+   - 证明矢量相互作用自洽诱发弱极化核芯核子反向流动（counter-rotating currents），微观导出有效 $g$ 因子相对论猝灭比 $g_{\text{eff}} / g_{\text{free}} \approx 0.70 - 0.85$，解释铅区与稀土区实验 $B(M1)$ 弱于自由单粒子极限的物理根源；
 4. **奇-A 稀土与锕系核八极带中的单粒子转移谱因子与核芯极化**（`odd-a-octupole-spectroscopic-factors-and-core-polarization.md`，工件 `odd-a-spectroscopic-factors/`）：
-   - 推导单核子转移反应布居宇称双重态各能级的微观谱因子 $S(I^\\pi, j)$；
+   - 推导单核子转移反应布居宇称双重态各能级的微观谱因子 $S(I^\pi, j)$；
    - 计算 208 条逐态转移记录与 26 条中子数演化曲线，严格证明反射不对称平均场中单粒子宇称混合打破了正负宇称伙伴态的转移截面对称性，量化奇准粒子对核芯四极-八极振动的非简谐阻尼。
 
 全量检查全绿（wiki_lint 0 error/332 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
@@ -3724,16 +3732,16 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键物理机制与实验数据闭环：
 1. **奇奇核磁转动能带中多体张量力与角动量重整化机制**（`tensor-force-renormalization-odd-odd-magnetic-rotation.md`，工件 `tensor-force-mr/`）：
-   - 推导两体张量力在粒子-空穴对准基底下的有效展开 $\\Delta V_T \\sim C_4 \\cos^4\\theta$；
-   - 在 $^{198}\\text{Bi}$（$\\pi h_{9/2} \\otimes \\nu i_{13/2}^{-1}$）中证实自旋-轨道异性伴随态产生张量软化（$C_4 < 0$），导致高自旋剪刀加速闭合，微观解释实验测定 $B(M1)$ 衰减超出纯 $\\sin^2\\theta$ 拟合线的非简谐曲率偏差；
-2. **反磁转动四剪刀闭合临界频率 $\\omega_c$ 与朗道阻尼机制**（`amr-critical-frequency-and-landau-damping.md`，工件 `amr-critical-frequency/`）：
-   - 严格推导最小剪刀模型临界闭合角速度 $\\hbar\\omega_c = 3V_{\\pi\\nu}/(2j_\\pi)$ 与闭合总自旋 $I_c = j_\\nu + 2j_\\pi + \\mathcal{J}_{\\text{core}}\\omega_c$；
-   - 计算表明两声子剪刀集体振动在逼近临界点时与准粒子连续谱共振耦合，朗道展宽 $\\Gamma_{\\text{damping}}$ 显著上升至约 $0.0185\\text{ MeV}$，微观解释带终止处能级发散与寿命猝灭；
+   - 推导两体张量力在粒子-空穴对准基底下的有效展开 $\Delta V_T \sim C_4 \cos^4\theta$；
+   - 在 $^{198}\text{Bi}$（$\pi h_{9/2} \otimes \nu i_{13/2}^{-1}$）中证实自旋-轨道异性伴随态产生张量软化（$C_4 < 0$），导致高自旋剪刀加速闭合，微观解释实验测定 $B(M1)$ 衰减超出纯 $\sin^2\theta$ 拟合线的非简谐曲率偏差；
+2. **反磁转动四剪刀闭合临界频率 $\omega_c$ 与朗道阻尼机制**（`amr-critical-frequency-and-landau-damping.md`，工件 `amr-critical-frequency/`）：
+   - 严格推导最小剪刀模型临界闭合角速度 $\hbar\omega_c = 3V_{\pi\nu}/(2j_\pi)$ 与闭合总自旋 $I_c = j_\nu + 2j_\pi + \mathcal{J}_{\text{core}}\omega_c$；
+   - 计算表明两声子剪刀集体振动在逼近临界点时与准粒子连续谱共振耦合，朗道展宽 $\Gamma_{\text{damping}}$ 显著上升至约 $0.0185\text{ MeV}$，微观解释带终止处能级发散与寿命猝灭；
 3. **电巨偶极共振（IVGDR）在八极核中的多重劈裂与低能 E1 EWSR 求和规则**（`octupole-gdr-splitting-and-low-energy-e1-ewsr-boundary.md`，工件 `octupole-gdr-e1/`）：
-   - 严格推导基于 Thouless 定理与质心修正的内禀电偶极矩 $D_0 = e \\frac{NZ}{A} (\\langle z_p \\rangle - \\langle z_n \\rangle)$；
-   - 核算 $^{146}\\text{Ba}$ TRK 求和规则总额度 $S_{\\text{TRK}} = 615.19\\text{ MeV}\\cdot e^2\\text{fm}^2$，证明实测低能 $1^-$ 跃迁仅消耗 $8.49 \\times 10^{-9}$ 的微量份额（对账 $|D_0| \approx 0.00456\\ e\\cdot\\text{fm}$），从微观上阐明尽管局域低能 $E1$ 显现增强，但其绝对强度依然被巨共振高能尾部相消干涉压制的物理图像；
+   - 严格推导基于 Thouless 定理与质心修正的内禀电偶极矩 $D_0 = e \frac{NZ}{A} (\langle z_p \rangle - \langle z_n \rangle)$；
+   - 核算 $^{146}\text{Ba}$ TRK 求和规则总额度 $S_{\text{TRK}} = 615.19\text{ MeV}\cdot e^2\text{fm}^2$，证明实测低能 $1^-$ 跃迁仅消耗 $8.49 \times 10^{-9}$ 的微量份额（对账 $|D_0| \approx 0.00456\,e\cdot\text{fm}$），从微观上阐明尽管局域低能 $E1$ 显现增强，但其绝对强度依然被巨共振高能尾部相消干涉压制的物理图像；
 4. **锕系偶偶核交替宇称能带的四极-八极粒子-转子模型**（`actinide-alternating-parity-quadrupole-octupole-prm.md`，工件 `actinide-parity-prm/`）：
-   - 建立涵盖单纯形守恒（$s=+1$）的四极-八极转子哈密顿量，重现 $^{224}\\text{Ra}$（从约 $161\\text{ keV} \\to 6\\times 10^{-5}\\text{ keV}$）与 $^{226}\\text{Th}$（从约 $185\\text{ keV} \\to 0.03\\text{ keV}$）正负宇称交错位移 $\\Delta E(I)$ 随转动离心稳定化向零指数收敛的物理图像，完成 $B(E1)/B(E2)$ 实验分支反演与 $D_0$ 系统学对账。
+   - 建立涵盖单纯形守恒（$s=+1$）的四极-八极转子哈密顿量，重现 $^{224}\text{Ra}$（从约 $161\text{ keV} \to 6\times 10^{-5}\text{ keV}$）与 $^{226}\text{Th}$（从约 $185\text{ keV} \to 0.03\text{ keV}$）正负宇称交错位移 $\Delta E(I)$ 随转动离心稳定化向零指数收敛的物理图像，完成 $B(E1)/B(E2)$ 实验分支反演与 $D_0$ 系统学对账。
 
 全量检查全绿（wiki_lint 0 error/329 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -3743,18 +3751,18 @@ canonical方法为 [[evidence-driven-research-cycle]]；验收见 [采用目录]
 
 本阶段由主代理与三路子代理协同研学取得关键理论微观机制突破与跨质量区拓扑边界闭环：
 1. **反磁转动四叶片量子推转与核芯自洽极小化模型**（`amr-quantum-four-blade-microscopic-cranking-and-core-polarization.md`，工件 `amr-quantum-four-blade/`）：
-   - 自洽求解四叶片剪刀角 $(\\theta_\\pi, \\theta_\\nu)$ 与核芯四极形变 $\\beta_2$ 随推转频率的极小化演化；
-   - 证明 $\\mathcal{R}_y(\\pi)\\mathcal{T}$ 严格相消使横向 $\\vec{\\mu}_\\perp \\equiv 0 \\implies B(M1) \\equiv 0$；
-   - 揭示剪刀闭合（$\\sin^4\\theta \\to 0$）后由核芯离心极化维持残余 $B(E2)_{\\text{plateau}} \approx 0.06-0.09\\ e^2\\text{b}^2$，重现 $^{110}\\text{Cd}$ 实测 $B(E2) = 0.14(1) \\to 0.06(2)\\ e^2\\text{b}^2$ 与 $J^{(2)}/B(E2) \\sim 245-619\\ \\hbar^2\\text{MeV}^{-1}(e^2\\text{b}^2)^{-1}$ 巨比值平台；
+   - 自洽求解四叶片剪刀角 $(\theta_\pi, \theta_\nu)$ 与核芯四极形变 $\beta_2$ 随推转频率的极小化演化；
+   - 证明 $\mathcal{R}_y(\pi)\mathcal{T}$ 严格相消使横向 $\vec{\mu}_\perp \equiv 0 \implies B(M1) \equiv 0$；
+   - 揭示剪刀闭合（$\sin^4\theta \to 0$）后由核芯离心极化维持残余 $B(E2)_{\text{plateau}} \approx 0.06-0.09\,e^2\text{b}^2$，重现 $^{110}\text{Cd}$ 实测 $B(E2) = 0.14(1) \to 0.06(2)\,e^2\text{b}^2$ 与 $J^{(2)}/B(E2) \sim 245-619\,\hbar^2\text{MeV}^{-1}(e^2\text{b}^2)^{-1}$ 巨比值平台；
 2. **三轴八极势能面上转动对齐与高自旋旋称反转微观 Coriolis 竞争机制**（`triaxial-octupole-signature-inversion-coriolis-boundary.md`，工件 `triaxial-octupole-inversion/`）：
    - 建立包含三轴三阶多极耦合项的粒子-转子模型（PRM），推导非对角 Coriolis 耦合与正负宇称单粒子混合；
    - 数值验证能量一致性与厄米性，确立参考/弱八极参数下反转临界自旋 $I_c = 19/2$，而在强八极耦合下漂移至 $I_c = 21/2$ 的演化规律；
-3. **$\\alpha$ 团簇分子态与平均场八极形变的算符等价与拓扑边界**（`alpha-clustering-vs-meanfield-octupole-boundary.md`，工件 `alpha-clustering-octupole/`）：
+3. **$\alpha$ 团簇分子态与平均场八极形变的算符等价与拓扑边界**（`alpha-clustering-vs-meanfield-octupole-boundary.md`，工件 `alpha-clustering-octupole/`）：
    - 严格推导 Brink 结团波函数与内禀反射不对称平均场波函数的投影重叠核与 Wildermuth 极限定理；
-   - 量化轻核（$^{16}\\text{O}, ^{20}\\text{Ne}$）以点团簇拓扑分离为主，而重锕系（$^{212}\\text{Po}, ^{224}\\text{Ra}$）由于库仑斥力与泡利阻塞转变为平均场八极软集体的质量区拓扑转变边界；
-4. **超重核区（$Z \\sim 114-126, N \\sim 184$）八极形变对多重裂变势垒与自发裂变半衰期灵敏度机制**（`superheavy-octupole-fission-barrier-and-halflife.md`，工件 `superheavy-octupole-fission/`）：
-   - 深入分析 $Z=120$ 质子对（$2f_{5/2}-1i_{11/2}$）与 $N=184$ 中子对（$2g_{9/2}-1j_{15/2}$）的 $\\Delta l = \\Delta j = 3$ 强耦合；
-   - 推导八极形变降低外裂变鞍点（$1-3\\text{ MeV}$）并开辟质量不对称裂变谷的微观机制；在一维有效 WKB 模型中量化外鞍降低 $1.0\\text{ MeV}$ 对自发裂变半衰期 $T_{\\text{SF}}$ 带来约 4.5 个数量级的剧烈压低效应。
+   - 量化轻核（$^{16}\text{O}, ^{20}\text{Ne}$）以点团簇拓扑分离为主，而重锕系（$^{212}\text{Po}, ^{224}\text{Ra}$）由于库仑斥力与泡利阻塞转变为平均场八极软集体的质量区拓扑转变边界；
+4. **超重核区（$Z \sim 114-126, N \sim 184$）八极形变对多重裂变势垒与自发裂变半衰期灵敏度机制**（`superheavy-octupole-fission-barrier-and-halflife.md`，工件 `superheavy-octupole-fission/`）：
+   - 深入分析 $Z=120$ 质子对（$2f_{5/2}-1i_{11/2}$）与 $N=184$ 中子对（$2g_{9/2}-1j_{15/2}$）的 $\Delta l = \Delta j = 3$ 强耦合；
+   - 推导八极形变降低外裂变鞍点（$1-3\text{ MeV}$）并开辟质量不对称裂变谷的微观机制；在一维有效 WKB 模型中量化外鞍降低 $1.0\text{ MeV}$ 对自发裂变半衰期 $T_{\text{SF}}$ 带来约 4.5 个数量级的剧烈压低效应。
 
 全量检查全绿（wiki_lint 0 error/325 warnings，wiki_boundary_check ok: true，git diff --check clean）。继续在研，等待 15:00–16:00 正式收束。
 
@@ -6905,8 +6913,8 @@ Farmer PID42019进程已实查存活，未ensure/start新进程。原run/session
 - **主题**：转动惯量微分动力学、刚体亏损弥散表面模型与超形变双重正交认证
 - **核心成果**：
   1. 运行独立审计程序 `system/scripts/day20_moments_of_inertia_harris_quenched_audit.py`，产出 `moments-of-inertia-harris-quenched-result-025.json`，5 项物理检验全绿；
-  2. 严格证明转动惯量微积分恒等式 $\mathcal{J}^{(2)} = \mathcal{J}^{(1)} + \omega \frac{d\mathcal{J}^{(1)}}{d\omega}$，解析正常转动带由于配对反转引起的离心伸长参数（$\mathcal{J}_2 \sim 80\text{--}100\text{ \hbar^4/MeV^3}$）与带交叉奇异性；
-  3. 证实高自旋高度形变带中 $\frac{d\mathcal{J}^{(1)}}{d\omega} \approx 0$，极度平坦平台 $^{131}\text{Ce}$（$45.98\text{ \hbar^2/MeV}$，波动 $2.07\%$）与 $^{134}\text{Nd}$（$47.62\text{ \hbar^2/MeV}$，波动 $1.90\%$）收敛于刚体基准的 $87.8\%$；
+  2. 严格证明转动惯量微积分恒等式 $\mathcal{J}^{(2)} = \mathcal{J}^{(1)} + \omega \frac{d\mathcal{J}^{(1)}}{d\omega}$，解析正常转动带由于配对反转引起的离心伸长参数（$\mathcal{J}_2 \sim 80\text{--}100\,\hbar^4/\mathrm{MeV}^3$）与带交叉奇异性；
+  3. 证实高自旋高度形变带中 $\frac{d\mathcal{J}^{(1)}}{d\omega} \approx 0$，极度平坦平台 $^{131}\text{Ce}$（$45.98\,\hbar^2/\mathrm{MeV}$，波动 $2.07\%$）与 $^{134}\text{Nd}$（$47.62\,\hbar^2/\mathrm{MeV}$，波动 $1.90\%$）收敛于刚体基准的 $87.8\%$；
   4. 建立刚体亏损率弥散表面模型：$12.2\%$ 的刚体亏损由核表面弥散层（$-2.1\%$）与四极粒子-空穴长程剩余相互作用（$-10.1\%$）完全解释，排除了残余超流配对；
   5. 确立超形变双重正交认证准则矩阵（电磁四极矩跃升 $Q_0 \ge 6.5\text{ eb}$ + 动态转动惯量平坦度 $\delta \mathcal{J}^{(2)}/\mathcal{J}^{(2)} \le 3.0\%$）；
   6. 沉淀至 `knowledge/observables/transition-quadrupole-moment.md`、`knowledge/synthesis/high-spin-lifetime-strength-deformation.md` 及源页 `alwaleedi-2013-band-structures-131ce.md`，映射 `AW13-D20-1`；
@@ -7571,7 +7579,7 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 
 - 当前 session: `01a18a94-8371-7562-8c3c-5961e7e2225c`；run: `2026-10-29-day-27-01`；status: `in_progress`；Goal active。硬截止保持 **2026-10-30 15:00+08:00**（剩余约 15 分钟），15:00 前持续进行深度研学，不作提前日结。
 - 完成 Brink-Axel 假说跨质量区迁移失效与低能 $M1$ 上弯微观动力学模型（`day27_brink_axel_breakdown_and_m1_upbend_study.py`，工件 `continuation-studies/brink-axel-breakdown/brink_axel_breakdown_results.json`）：
-  1. 揭示激发态剪刀式多准粒子重耦合诱导的 $M1$ 指数上弯机制：结合 Schwengner, Frauendorf, Larsen 2013（PRL 111, 232504）理论原件与奥斯陆实验，在开壳轻中核（$^{56}\text{Fe}, ^{94}\text{Mo}$）中，高激发态（$E_x > 2\Delta$）破对准粒子产生横向磁偶极矩 $\betaoldsymbol{\mu}_\perp$，态间微小重定向在 $E_\gamma < 2\text{ MeV}$ 发射指数发散的低能 $M1$ 辐射；而在时间反演守恒的基态（$E_i = 0$）中 $\betaoldsymbol{\mu}_\perp \equiv 0$，低能吸收强度趋近于零，导致偏离因子 $\eta_{\text{BA}} = f_{\text{ex}} / f_{\text{gs}}$ 在 $E_\gamma = 0.8\text{ MeV}$ 处飙升至数千倍，证明 Brink-Axel 假说在开壳核低能端彻底失效；
+  1. 揭示激发态剪刀式多准粒子重耦合诱导的 $M1$ 指数上弯机制：结合 Schwengner, Frauendorf, Larsen 2013（PRL 111, 232504）理论原件与奥斯陆实验，在开壳轻中核（$^{56}\text{Fe}, ^{94}\text{Mo}$）中，高激发态（$E_x > 2\Delta$）破对准粒子产生横向磁偶极矩 $\boldsymbol{\mu}_\perp$，态间微小重定向在 $E_\gamma < 2\text{ MeV}$ 发射指数发散的低能 $M1$ 辐射；而在时间反演守恒的基态（$E_i = 0$）中 $\boldsymbol{\mu}_\perp \equiv 0$，低能吸收强度趋近于零，导致偏离因子 $\eta_{\text{BA}} = f_{\text{ex}} / f_{\text{gs}}$ 在 $E_\gamma = 0.8\text{ MeV}$ 处飙升至数千倍，证明 Brink-Axel 假说在开壳核低能端彻底失效；
   2. 阐明重双幻核（$^{208}\text{Pb}$）中 Brink-Axel 假说的完美复原：$^{208}\text{Pb}$ 的 $4.0\text{ MeV}$ 巨壳隙阻断了激发态破对剪刀重耦合，在全能区（$0.5 - 5.0\text{ MeV}$）内激发态与基态强度函数严格重合在 $108\%$ 以内（偏离度 $<10\%$），确立了态密度与闭壳能隙对统计辐射函数跨区迁移的硬物理边界。
 - 新增学术来源与长期研究笔记：
   - 摄入一手理论原件 `knowledge/sources/schwengner-2013-m1-upbend-brink-axel.md`；
@@ -8348,12 +8356,12 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 
 - Built unified spin-isospin excitation and Gamow-Teller resonance dynamics knowledge base (`knowledge/concepts/gamow-teller-resonance-ikeda-sum-rule-and-ga-quenching.md`):
   - Formulated model-independent Ikeda sum rule $S_-(GT) - S_+(GT) = 3(N - Z)$ from commutator algebra of isospin ladder operators $[t_-, t_+] = -2 t_z$.
-  - Deconstructed micro-mechanisms of effective axial-vector weak coupling constant quenching ($g_A^{\\text{eff}} \approx 0.95\\text{--}1.05$): $\\Delta(1232)$-hole mixing pushing strength to 300 MeV and two-body meson-exchange currents (2BC) from chiral EFT.
-  - Linked to $A \approx 130$ neutrinoless double beta decay ($^{130}\\text{Te}$, $^{136}\\text{Xe}$), demonstrating fourth-power sensitivity $[T_{1/2}^{0\\nu}]^{-1} \\propto (g_A^{\\text{eff}})^4$.
+  - Deconstructed micro-mechanisms of effective axial-vector weak coupling constant quenching ($g_A^{\text{eff}} \approx 0.95\text{--}1.05$): $\Delta(1232)$-hole mixing pushing strength to 300 MeV and two-body meson-exchange currents (2BC) from chiral EFT.
+  - Linked to $A \approx 130$ neutrinoless double beta decay ($^{130}\text{Te}$, $^{136}\text{Xe}$), demonstrating fourth-power sensitivity $[T_{1/2}^{0\nu}]^{-1} \propto (g_A^{\text{eff}})^4$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/gamow_teller_ikeda_quenching_calculator.py`:
   - `calculate_ikeda_sum_rule`: theoretical limit evaluation;
-  - `evaluate_ga_quenching`: net strength recovery fraction, quenching factor $q$, effective $g_A$, and $0\\nu\\beta\\beta$ half-life prolongation factor $\\sim 1/q^4$;
-  - `convert_cross_section_to_b_gt`: forward-angle (0 deg) charge-exchange cross section conversion via unit cross section $\\hat{\\sigma}$.
+  - `evaluate_ga_quenching`: net strength recovery fraction, quenching factor $q$, effective $g_A$, and $0\nu\beta\beta$ half-life prolongation factor $\sim 1/q^4$;
+  - `convert_cross_section_to_b_gt`: forward-angle (0 deg) charge-exchange cross section conversion via unit cross section $\hat{\sigma}$.
 - Unified CLI integration: added `gt` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to 25 scientific analysis modules, all passing 100%.
 - Verified via `wiki_boundary_check.py` and `git diff --check`.
@@ -8380,10 +8388,10 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Double-humped fission barriers, Strutinsky shell correction and superheavy synthesis 2026-11-02T03:30:00+08:00
 
 - Integrated nuclear fission dynamics, Strutinsky macroscopic-microscopic model, and superheavy element synthesis from Bohr-Mottelson Vol. II, Bertulani Ch. 5, Greiner, Lin Chengjian, and Lu Xiting Ch. 9 (`knowledge/concepts/fission-barriers-strutinsky-and-superheavy-dynamics.md`):
-  - Liquid drop model (LDM) fissility parameter $x = (Z^2/A) / (Z^2/A)_{\\text{crit}}$, demonstrating that for $x \\ge 1$ ($Z \\ge 104$), macroscopic liquid-drop barriers vanish entirely ($B_f^{\\text{LDM}} = 0$) and superheavy stability is sustained exclusively by negative ground-state shell corrections ($\\Delta E_{\\text{shell}} \\sim -5\\text{--}-8\\text{ MeV}$).
-  - Double-humped fission barrier structure: ground-state well, inner triaxial saddle $V_A$, superdeformed second well ($\\beta_2 \\sim 0.6$, shape/fission isomer discovered by Polikanov 1962), and outer mass-asymmetric saddle $V_B$ dictating asymmetric fragment division in actinides.
-  - Quantum penetration & statistical competition: Hill-Wheeler transmission coefficient $T(E)$ across parabolic barrier; Vandenbosch-Huizenga $\\Gamma_n / \\Gamma_f$ branching ratio incorporating thermal damping of shell corrections $B_f(E^*) = B_f^{\\text{LDM}} + (B_f^{\\text{nominal}} - B_f^{\\text{LDM}}) \\exp(-E^* / E_D)$ ($E_D \approx 18.5\\text{ MeV}$).
-  - Three-step superheavy element synthesis cross section model: $\\sigma_{\\text{ER}} = \\sigma_{\\text{cap}} \\cdot P_{\\text{CN}} \\cdot P_{\\text{surv}}$, evaluating cold fusion ($1n$, $^{208}\\text{Pb}$ target) vs hot fusion ($3n\\text{--}4n$, $^{48}\\text{Ca}$ beam) cross-section scaling.
+  - Liquid drop model (LDM) fissility parameter $x = (Z^2/A) / (Z^2/A)_{\text{crit}}$, demonstrating that for $x \ge 1$ ($Z \ge 104$), macroscopic liquid-drop barriers vanish entirely ($B_f^{\text{LDM}} = 0$) and superheavy stability is sustained exclusively by negative ground-state shell corrections ($\Delta E_{\text{shell}} \sim -5\text{--}-8\text{ MeV}$).
+  - Double-humped fission barrier structure: ground-state well, inner triaxial saddle $V_A$, superdeformed second well ($\beta_2 \sim 0.6$, shape/fission isomer discovered by Polikanov 1962), and outer mass-asymmetric saddle $V_B$ dictating asymmetric fragment division in actinides.
+  - Quantum penetration & statistical competition: Hill-Wheeler transmission coefficient $T(E)$ across parabolic barrier; Vandenbosch-Huizenga $\Gamma_n / \Gamma_f$ branching ratio incorporating thermal damping of shell corrections $B_f(E^*) = B_f^{\text{LDM}} + (B_f^{\text{nominal}} - B_f^{\text{LDM}}) \exp(-E^* / E_D)$ ($E_D \approx 18.5\text{ MeV}$).
+  - Three-step superheavy element synthesis cross section model: $\sigma_{\text{ER}} = \sigma_{\text{cap}} \cdot P_{\text{CN}} \cdot P_{\text{surv}}$, evaluating cold fusion ($1n$, $^{208}\text{Pb}$ target) vs hot fusion ($3n\text{--}4n$, $^{48}\text{Ca}$ beam) cross-section scaling.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/fission_barrier_superheavy_calculator.py`:
   - `calculate_liquid_drop_fissility`: macroscopic fissility $x$ and LDM barrier;
   - `calculate_hill_wheeler_penetration`: quantum barrier penetration probability;
@@ -8396,14 +8404,14 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Oslo method NLD and gSF extraction protocol with Lie group invariance 2026-11-02T04:00:00+08:00
 
 - Built comprehensive nuclear level density and gamma-ray strength function extraction knowledge base (`knowledge/concepts/oslo-method-level-density-and-gamma-strength-function.md`):
-  - Brink-Axel hypothesis: decoupling of decay probability into final-state level density and dipole transmission coefficient $P(E_x, E_\\gamma) \\propto \\rho(E_x - E_\\gamma) \\cdot \\mathcal{T}(E_\\gamma)$.
-  - Proved the continuous 3-parameter Lie group transformation invariance $\\tilde{\\rho}(E_f) = A \\exp(\\alpha E_f) \\rho(E_f)$, $\\tilde{\\mathcal{T}}(E_\\gamma) = B \\exp(\\alpha E_\\gamma) \\mathcal{T}(E_\\gamma)$ which leaves the normalized primary matrix identical to machine precision.
-  - Formulated the Oslo normalization protocol: low-energy discrete levels anchor ($N_{\\text{disc}}$), high-energy $s$-wave neutron resonance spacing anchor ($D_0$) giving $\\rho(S_n)$, and average radiation width $\\langle \\Gamma_{\\gamma 0} \\rangle$ fixing the absolute scale of $\\gamma\\text{SF}$.
-  - Deconstructed the micro-mechanism of the Low-Energy Enhancement (LEE / Upbend) as $E_\\gamma \\to 0$, driven by $M1$ quasiparticle shears transitions and its orders-of-magnitude impact on astrophysical $(n, \\gamma)$ $r$-process rates.
+  - Brink-Axel hypothesis: decoupling of decay probability into final-state level density and dipole transmission coefficient $P(E_x, E_\gamma) \propto \rho(E_x - E_\gamma) \cdot \mathcal{T}(E_\gamma)$.
+  - Proved the continuous 3-parameter Lie group transformation invariance $\tilde{\rho}(E_f) = A \exp(\alpha E_f) \rho(E_f)$, $\tilde{\mathcal{T}}(E_\gamma) = B \exp(\alpha E_\gamma) \mathcal{T}(E_\gamma)$ which leaves the normalized primary matrix identical to machine precision.
+  - Formulated the Oslo normalization protocol: low-energy discrete levels anchor ($N_{\text{disc}}$), high-energy $s$-wave neutron resonance spacing anchor ($D_0$) giving $\rho(S_n)$, and average radiation width $\langle \Gamma_{\gamma 0} \rangle$ fixing the absolute scale of $\gamma\text{SF}$.
+  - Deconstructed the micro-mechanism of the Low-Energy Enhancement (LEE / Upbend) as $E_\gamma \to 0$, driven by $M1$ quasiparticle shears transitions and its orders-of-magnitude impact on astrophysical $(n, \gamma)$ $r$-process rates.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/oslo_method_nld_gsf_analyzer.py`:
-  - `calculate_rho_at_sn`: level density at $S_n$ from resonance spacing $D_0$ and spin cutoff $\\sigma(S_n)$;
+  - `calculate_rho_at_sn`: level density at $S_n$ from resonance spacing $D_0$ and spin cutoff $\sigma(S_n)$;
   - `verify_oslo_lie_transformation_invariance`: machine-precision verification of Lie group invariance;
-  - `calibrate_oslo_nld_and_gsf`: simultaneous determination of $A, \\alpha, B$ from external anchors;
+  - `calibrate_oslo_nld_and_gsf`: simultaneous determination of $A, \alpha, B$ from external anchors;
   - `diagnose_low_energy_enhancement`: automated quantitative diagnosis of the low-energy upbend slope and enhancement factor.
 - Unified CLI integration: added `oslo` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to 28 scientific analysis modules, all passing 100%.
@@ -8412,18 +8420,18 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Rotational band termination, CNS dynamics and Qt collapse 2026-11-02T04:30:00+08:00
 
 - Built comprehensive rotational band termination and Cranked Nilsson-Strutinsky (CNS) alignment framework (`knowledge/concepts/rotational-band-termination-and-cns-dynamics.md`):
-  - Microscopic mechanism: continuous phase transition from collective prolate rotation ($\\gamma = 0^\\circ$) across triaxial shapes to a non-collective oblate state ($\\gamma = 60^\\circ$) where valence angular momentum is completely aligned along the symmetry axis.
-  - Algebraic valence-space spin exhaustion: $I_{\\text{term}} = \\sum m_j^{\\text{max}}$, deriving exact boundary for valence-space spin capacity.
+  - Microscopic mechanism: continuous phase transition from collective prolate rotation ($\gamma = 0^\circ$) across triaxial shapes to a non-collective oblate state ($\gamma = 60^\circ$) where valence angular momentum is completely aligned along the symmetry axis.
+  - Algebraic valence-space spin exhaustion: $I_{\text{term}} = \sum m_j^{\text{max}}$, deriving exact boundary for valence-space spin capacity.
   - Formulated the three rigid experimental criteria for smooth band termination:
-    1. Transition quadrupole moment catastrophe collapse: $Q_t(I) = Q_0 \\frac{\\cos(\\gamma(I) + 30^\\circ)}{\\cos 30^\\circ} \\to 0$ as $\\gamma \\to 60^\\circ$ (verified via DSAM in $^{109}\\text{Sb}$ with $>85\\%$ drop);
-    2. Steep plunge of dynamic moment of inertia $\\mathcal{J}^{(2)}$ towards zero or negative values;
-    3. Distinct sharp downward cusp in the rigid-rotor subtracted energy trajectory $E - E_{\\text{RR}}$.
+    1. Transition quadrupole moment catastrophe collapse: $Q_t(I) = Q_0 \frac{\cos(\gamma(I) + 30^\circ)}{\cos 30^\circ} \to 0$ as $\gamma \to 60^\circ$ (verified via DSAM in $^{109}\text{Sb}$ with $>85\%$ drop);
+    2. Steep plunge of dynamic moment of inertia $\mathcal{J}^{(2)}$ towards zero or negative values;
+    3. Distinct sharp downward cusp in the rigid-rotor subtracted energy trajectory $E - E_{\text{RR}}$.
   - Linked band termination as the physical upper spin boundary for triaxial chirality and wobbling in $A \approx 130$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/band_termination_cns_calculator.py`:
   - `calculate_valence_maximum_spin`: algebraic summation of highest single-particle magnetic quantum numbers;
   - `model_transition_quadrupole_collapse`: continuous $Q_t(I)$ and $B(E2)$ collapse along triaxial path;
-  - `calculate_rigid_rotor_subtraction`: downward cusp localization in $E - E_{\\text{RR}}$;
-  - `calculate_dynamic_moment_of_inertia_j2`: $\\mathcal{J}^{(2)}$ derivative extraction;
+  - `calculate_rigid_rotor_subtraction`: downward cusp localization in $E - E_{\text{RR}}$;
+  - `calculate_dynamic_moment_of_inertia_j2`: $\mathcal{J}^{(2)}$ derivative extraction;
   - `diagnose_smooth_band_termination`: multi-criteria quantitative scoring.
 - Unified CLI integration: added `term` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to 29 scientific analysis modules, all passing 100%.
@@ -8432,17 +8440,17 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### TDPAD hyperfine precession, g-factor and three-vector chiral geometry 2026-11-02T05:00:00+08:00
 
 - Integrated time-differential perturbed angular distribution (TDPAD), magnetic dipole/electric quadrupole moments, and three-vector chiral geometry framework (`knowledge/concepts/tdpad-hyperfine-precession-and-gfactor-dynamics.md`):
-  - Microscopic mechanism: nuclear spin alignment in fusion-evaporation, Larmor precession in external magnetic field $\\omega_L = -g \\mu_N B / \\hbar$, and double Larmor frequency modulation theorem ($\\omega_{\\text{prec}} = 2\\omega_L$, period $T_{\\text{prec}} = \\pi / \\omega_L$).
-  - Four orthogonal time domains: population decay lifetime $\\tau_{\\text{pop}}$, spin relaxation time $\\tau_{\\text{relax}}$, precession period $T_{\\text{prec}}$, and detector prompt response window $\\text{FWHM}_{\\text{PRF}}$.
-  - Time-differential anisotropy modulation ratio $R(t) \\approx \\frac{3 A_2 B_2}{4 + A_2 B_2} \\sin(2\\omega_L t) e^{-t / \\tau_{\\text{relax}}}$, cancelling population decay.
-  - Generalized three-vector $g$-factor additivity formula $\\vec{I} = \\vec{j}_p + \\vec{j}_n + \\vec{j}_R$, $g(I) = \\sum g_k \\frac{\\vec{j}_k \\cdot \\vec{I}}{I(I+1)}$, used by Grodner 2018 ($^{128}\\text{Cs}$, $g = +0.59(1)$) to confirm coplanar geometry at the bandhead and establish the dynamic chiral rotation threshold at $I \\ge 13\\hbar$.
-  - Electric quadrupole interaction (QI) in polycrystalline hosts, calculating $\\nu_Q$ and inverting $|Q_s|$ (e.g. $^{129,131}\\text{Ce}$ $9/2^-$ isomers, Ionescu-Bujor 1998).
+  - Microscopic mechanism: nuclear spin alignment in fusion-evaporation, Larmor precession in external magnetic field $\omega_L = -g \mu_N B / \hbar$, and double Larmor frequency modulation theorem ($\omega_{\text{prec}} = 2\omega_L$, period $T_{\text{prec}} = \pi / \omega_L$).
+  - Four orthogonal time domains: population decay lifetime $\tau_{\text{pop}}$, spin relaxation time $\tau_{\text{relax}}$, precession period $T_{\text{prec}}$, and detector prompt response window $\text{FWHM}_{\text{PRF}}$.
+  - Time-differential anisotropy modulation ratio $R(t) \approx \frac{3 A_2 B_2}{4 + A_2 B_2} \sin(2\omega_L t) e^{-t / \tau_{\text{relax}}}$, cancelling population decay.
+  - Generalized three-vector $g$-factor additivity formula $\vec{I} = \vec{j}_p + \vec{j}_n + \vec{j}_R$, $g(I) = \sum g_k \frac{\vec{j}_k \cdot \vec{I}}{I(I+1)}$, used by Grodner 2018 ($^{128}\text{Cs}$, $g = +0.59(1)$) to confirm coplanar geometry at the bandhead and establish the dynamic chiral rotation threshold at $I \ge 13\hbar$.
+  - Electric quadrupole interaction (QI) in polycrystalline hosts, calculating $\nu_Q$ and inverting $|Q_s|$ (e.g. $^{129,131}\text{Ce}$ $9/2^-$ isomers, Ionescu-Bujor 1998).
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/tdpad_hyperfine_precession_calculator.py`:
-  - `calculate_larmor_frequency`: Larmor frequency $\\omega_L$, modulation period $T_{\\text{mod}}$, and cyclic frequency $\\nu_L$;
+  - `calculate_larmor_frequency`: Larmor frequency $\omega_L$, modulation period $T_{\text{mod}}$, and cyclic frequency $\nu_L$;
   - `invert_g_factor_from_period`: exact inversion of $|g|$ from measured period and field;
   - `generate_tdpad_r_of_t`: time-differential ratio $R(t)$ synthesis with relaxation damping;
   - `calculate_three_vector_chiral_gfactor`: planar vs aplanar three-vector $g$-factor calculator;
-  - `calculate_electric_quadrupole_frequency`: $\\nu_Q$ and $|Q_s|$ conversion in non-cubic hosts.
+  - `calculate_electric_quadrupole_frequency`: $\nu_Q$ and $|Q_s|$ conversion in non-cubic hosts.
 - Unified CLI integration: added `tdpad` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to **a milestone of 30 scientific analysis modules**, all passing 100%.
 - Verified via `wiki_boundary_check.py` and `git diff --check`.
@@ -8451,9 +8459,9 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 
 - Integrated two-neutron separation energy systematics, odd-even staggering (OES) pairing gaps, and shell-closure diagnostics (`knowledge/concepts/two-neutron-separation-energy-pairing-gaps-and-shell-closures.md`):
   - First-order and second-order mass differences: $S_{2n}(N, Z) = B(N, Z) - B(N-2, Z)$ filtering odd-even fluctuations to map Fermi surface evolution.
-  - Three-point and five-point pairing gap formalisms: derived $\\Delta^{(3)}$ and curvature-corrected $\\Delta^{(5)} = \\frac{(-1)^N}{8} [M(N+2) - 4M(N+1) + 6M(N) - 4M(N-1) + M(N-2)]$, removing linear and quadratic mass-surface curvature to quantify pure BCS quasi-particle pairing energy.
-  - Shell-closure cliff criterion: $\\delta_{2n}(N_{\\text{magic}}) = S_{2n}(N_{\\text{magic}}) - S_{2n}(N_{\\text{magic}} + 2)$, diagnosing giant $3\\text{--}5\\text{ MeV}$ shell gaps at $N=20, 28, 50, 82, 126$ and shell quenching near the drip line.
-  - Shape phase transition anomaly: anomalous flattening or inversion of $S_{2n}$ curves at transitional boundaries (e.g. $N=88 \\to 90$ in Sm/Nd) caused by the sudden onset of quadrupole collective deformation energy $\\Delta E_{\\text{def}} = \\frac{1}{2} C \\beta_2^2$.
+  - Three-point and five-point pairing gap formalisms: derived $\Delta^{(3)}$ and curvature-corrected $\Delta^{(5)} = \frac{(-1)^N}{8} [M(N+2) - 4M(N+1) + 6M(N) - 4M(N-1) + M(N-2)]$, removing linear and quadratic mass-surface curvature to quantify pure BCS quasi-particle pairing energy.
+  - Shell-closure cliff criterion: $\delta_{2n}(N_{\text{magic}}) = S_{2n}(N_{\text{magic}}) - S_{2n}(N_{\text{magic}} + 2)$, diagnosing giant $3\text{--}5\text{ MeV}$ shell gaps at $N=20, 28, 50, 82, 126$ and shell quenching near the drip line.
+  - Shape phase transition anomaly: anomalous flattening or inversion of $S_{2n}$ curves at transitional boundaries (e.g. $N=88 \to 90$ in Sm/Nd) caused by the sudden onset of quadrupole collective deformation energy $\Delta E_{\text{def}} = \frac{1}{2} C \beta_2^2$.
   - Decoupling of ground-state static pairing gap from high-spin Coriolis anti-pairing (CAP) band-crossing frequencies in $A \approx 130$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/pairing_gap_separation_energy_calculator.py`:
   - `calculate_s2n_series`: $S_{2n}$ series computation from binding energies or AME mass excesses;
@@ -8461,7 +8469,7 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
   - `calculate_pairing_gap_5point`: 5-point curvature-corrected pairing gap;
   - `detect_shell_closure_drop`: automated shell gap detection and magic number verification;
   - `detect_shape_transition_anomaly`: slope flattening and phase transition detection;
-  - `compare_empirical_bcs_gap`: global empirical BCS scaling comparisons ($12/\\sqrt{A}$ and $4.8/A^{1/3}$).
+  - `compare_empirical_bcs_gap`: global empirical BCS scaling comparisons ($12/\sqrt{A}$ and $4.8/A^{1/3}$).
 - Unified CLI integration: added `pair` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to **31 scientific analysis modules**, all passing 100%.
 - Verified via `wiki_boundary_check.py` and `git diff --check`.
@@ -8469,14 +8477,14 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### ISGMR breathing mode, nuclear incompressibility and EOS dynamics 2026-11-02T06:00:00+08:00
 
 - Integrated isoscalar giant monopole resonance (ISGMR), nuclear incompressibility, and Equation of State (EOS) framework (`knowledge/concepts/giant-monopole-resonance-incompressibility-and-eos.md`):
-  - Breathing mode collective dynamics: constrained sum rule energy ratio $E_{\\text{ISGMR}} = \\sqrt{\\frac{\\hbar^2 K_A}{m \\langle r^2 \\rangle}}$ exhausting $90\\%\\text{--}100\\%$ of $E0$ EWSR.
-  - Leptodermous expansion of finite nuclear incompressibility: $K_A = K_{\\text{vol}} + K_{\\text{surf}} A^{-1/3} + K_\\tau ((N-Z)/A)^2 + K_{\\text{coul}} Z^2 / A^{4/3}$, yielding the nuclear matter benchmark $K_\\infty = 240 \\pm 20\\text{ MeV}$ and isospin asymmetry stiffness $K_\\tau \\approx -550\\text{ MeV}$.
-  - Microscopic resolution of deformation-induced monopole-quadrupole mixing ($L=0 \\otimes L=2, K=0$): two-state mixing in prolate nuclei ($^{154}\\text{Sm}$) producing two-component ISGMR splitting ($E_1 \approx 11.45\\text{ MeV}$ with $36\\%$ EWSR, $E_2 \approx 15.15\\text{ MeV}$ with $62\\%$ EWSR), refuting spherical incompressibility extraction in deformed regimes.
-  - Microscopic resolution of the "Why is Tin so soft?" puzzle: Quasiparticle-Vibration Coupling (QPVC) with low-energy surface phonons ($2_1^+, 3_1^-$) introducing negative dynamic self-energy $\\text{Re}\\Sigma < 0$, pushing resonance centroids downward by $0.8\\text{--}1.0\\text{ MeV}$ in $^{112-124}\\text{Sn}$.
+  - Breathing mode collective dynamics: constrained sum rule energy ratio $E_{\text{ISGMR}} = \sqrt{\frac{\hbar^2 K_A}{m \langle r^2 \rangle}}$ exhausting $90\%\text{--}100\%$ of $E0$ EWSR.
+  - Leptodermous expansion of finite nuclear incompressibility: $K_A = K_{\text{vol}} + K_{\text{surf}} A^{-1/3} + K_\tau ((N-Z)/A)^2 + K_{\text{coul}} Z^2 / A^{4/3}$, yielding the nuclear matter benchmark $K_\infty = 240 \pm 20\text{ MeV}$ and isospin asymmetry stiffness $K_\tau \approx -550\text{ MeV}$.
+  - Microscopic resolution of deformation-induced monopole-quadrupole mixing ($L=0 \otimes L=2, K=0$): two-state mixing in prolate nuclei ($^{154}\text{Sm}$) producing two-component ISGMR splitting ($E_1 \approx 11.45\text{ MeV}$ with $36\%$ EWSR, $E_2 \approx 15.15\text{ MeV}$ with $62\%$ EWSR), refuting spherical incompressibility extraction in deformed regimes.
+  - Microscopic resolution of the "Why is Tin so soft?" puzzle: Quasiparticle-Vibration Coupling (QPVC) with low-energy surface phonons ($2_1^+, 3_1^-$) introducing negative dynamic self-energy $\text{Re}\Sigma < 0$, pushing resonance centroids downward by $0.8\text{--}1.0\text{ MeV}$ in $^{112-124}\text{Sn}$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/isgmr_breathing_mode_incompressibility_calculator.py`:
   - `calculate_ka_from_isgmr_energy`: inverting $K_A$ from resonance centroid and RMS radius;
   - `leptodermous_expansion_ka`: theoretical $K_A$ evaluation via four-parameter expansion;
-  - `model_deformation_splitting_two_state`: two-state $E0 \\otimes E2$ mixing eigenvalues and EWSR shares;
+  - `model_deformation_splitting_two_state`: two-state $E0 \otimes E2$ mixing eigenvalues and EWSR shares;
   - `calculate_qpvc_self_energy_shift`: QPVC dynamic self-energy downward shift;
   - `diagnose_incompressibility_status`: EOS stiffness validation against empirical bounds.
 - Unified CLI integration: added `isgmr` command to `system/scripts/analysis/nuclear_analyzer.py`.
@@ -8486,17 +8494,17 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Relativistic Coulomb excitation, virtual photon method and Lorentz boost 2026-11-02T06:30:00+08:00
 
 - Integrated intermediate-to-relativistic Coulomb excitation, virtual photon spectrum, and in-beam Lorentz boost framework (`knowledge/concepts/relativistic-coulomb-excitation-and-virtual-photons.md`):
-  - Straight-line trajectories and safe grazing impact parameter $b_{\\text{min}} = R_P + R_T + d_{\\text{safe}}$ ($d \\approx 2.5\\text{ fm}$), defining the safe forward scattering angle limit $\\theta_{\\text{safe}} \\le 1^\\circ\\text{--}3^\\circ$ to eliminate nuclear force contributions.
-  - Winther-Alder virtual photon theory: adiabaticity parameter $\\xi_0 = \\frac{E_x b_{\\text{min}}}{\\hbar \\gamma \\beta c}$, modified Bessel function expansions of $N_{E1}(E_x)$ and $N_{E2}(E_x)$, and direct uncoupled inversion of $B(E2; 0_1^+ \\to 2_1^+)$ from measured in-beam cross sections $\\sigma_{E2}$ (benchmarked on $^{32}\\text{Mg} + {}^{208}\\text{Pb}$ at $49.2\\text{ MeV/u}$, $\\sigma_{E2} \\approx 60.4\\text{ mb}$).
-  - Full relativistic in-beam $\\gamma$-ray kinematics:
-    1. Doppler energy shift $E_{\\text{lab}} = E_0 \\frac{\\sqrt{1 - \\beta^2}}{1 - \\beta \\cos\\theta_{\\text{lab}}}$;
-    2. Relativistic aberration $\\cos\\theta^* = \\frac{\\cos\\theta_{\\text{lab}} - \\beta}{1 - \\beta \\cos\\theta_{\\text{lab}}}$;
-    3. Solid-angle Jacobian factor $J(\\theta_{\\text{lab}}, \\beta) = \\frac{1 - \\beta^2}{(1 - \\beta \\cos\\theta_{\\text{lab}})^2}$ capturing forward headlight compression;
-    4. Laboratory angular distribution $W_{\\text{lab}}(\\theta_{\\text{lab}}) = W_{\\text{cm}}(\\theta^*) \\cdot J(\\theta_{\\text{lab}}, \\beta)$.
+  - Straight-line trajectories and safe grazing impact parameter $b_{\text{min}} = R_P + R_T + d_{\text{safe}}$ ($d \approx 2.5\text{ fm}$), defining the safe forward scattering angle limit $\theta_{\text{safe}} \le 1^\circ\text{--}3^\circ$ to eliminate nuclear force contributions.
+  - Winther-Alder virtual photon theory: adiabaticity parameter $\xi_0 = \frac{E_x b_{\text{min}}}{\hbar \gamma \beta c}$, modified Bessel function expansions of $N_{E1}(E_x)$ and $N_{E2}(E_x)$, and direct uncoupled inversion of $B(E2; 0_1^+ \to 2_1^+)$ from measured in-beam cross sections $\sigma_{E2}$ (benchmarked on $^{32}\text{Mg} + {}^{208}\text{Pb}$ at $49.2\text{ MeV/u}$, $\sigma_{E2} \approx 60.4\text{ mb}$).
+  - Full relativistic in-beam $\gamma$-ray kinematics:
+    1. Doppler energy shift $E_{\text{lab}} = E_0 \frac{\sqrt{1 - \beta^2}}{1 - \beta \cos\theta_{\text{lab}}}$;
+    2. Relativistic aberration $\cos\theta^* = \frac{\cos\theta_{\text{lab}} - \beta}{1 - \beta \cos\theta_{\text{lab}}}$;
+    3. Solid-angle Jacobian factor $J(\theta_{\text{lab}}, \beta) = \frac{1 - \beta^2}{(1 - \beta \cos\theta_{\text{lab}})^2}$ capturing forward headlight compression;
+    4. Laboratory angular distribution $W_{\text{lab}}(\theta_{\text{lab}}) = W_{\text{cm}}(\theta^*) \cdot J(\theta_{\text{lab}}, \beta)$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/relativistic_coulex_virtual_photon_calculator.py`:
-  - `calculate_relativistic_coulex_kinematics`: relativistic kinematics $\\beta, \\gamma, b_{\\text{min}}, \\theta_{\\text{safe}}$;
+  - `calculate_relativistic_coulex_kinematics`: relativistic kinematics $\beta, \gamma, b_{\text{min}}, \theta_{\text{safe}}$;
   - `calculate_virtual_photon_numbers`: $N_{E1}$ and $N_{E2}$ numbers;
-  - `calculate_relativistic_e2_coulex_cross_section`: $\\sigma_{E2}$ forward prediction;
+  - `calculate_relativistic_e2_coulex_cross_section`: $\sigma_{E2}$ forward prediction;
   - `invert_b_e2_from_coulex_cross_section`: exact round-trip inversion of $B(E2)$;
   - `transform_gamma_angular_distribution_lorentz`: full angle aberration, Doppler and Jacobian transformation.
 - Unified CLI integration: added `relcoulex` command to `system/scripts/analysis/nuclear_analyzer.py`.
@@ -8506,13 +8514,13 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Electromagnetic transition rates, Weisskopf units and Alaga branching rules 2026-11-02T07:00:00+08:00
 
 - Integrated single-particle Weisskopf estimates, level lifetime conversions, Alaga branching rules, and in-band cascade $B(M1)/B(E2)$ ratios (`knowledge/concepts/electromagnetic-transition-rates-weisskopf-and-alaga-rules.md`):
-  - Weisskopf single-particle reduced transition probability benchmarks: $B_{\\text{sp}}(E1) = 0.06446 A^{2/3}\\ e^2\\text{fm}^2$, $B_{\\text{sp}}(E2) = 0.05940 A^{4/3}\\ e^2\\text{fm}^4$, $B_{\\text{sp}}(M1) = 1.7905\\ \\mu_N^2$, establishing the quantitative metric for collective enhancement ($B(E2) \\sim 100\\text{--}1000\\text{ W.u.}$).
-  - Excited level lifetime to $B(E2)$ and intrinsic quadrupole moment $Q_0$ conversion with internal conversion electron correction $\\alpha_{\\text{icc}}$.
-  - Axial rotor Alaga branching rule: $B(\\lambda; I_i K \\to I_{f1} K) / B(\\lambda; I_i K \\to I_{f2} K) = \\langle I_i K \\lambda 0 | I_{f1} K \\rangle^2 / \\langle I_i K \\lambda 0 | I_{f2} K \\rangle^2$, establishing the benchmark ratio $B(E2; 4^+ \\to 2^+) / B(E2; 2^+ \\to 0^+) = 10/7 \approx 1.4286$ for $K=0$ ground-state bands.
-  - In-band cascade branching ratio inversion: $\\frac{B(M1; I \\to I-1)}{B(E2; I \\to I-2)} = 0.697 \\frac{E_{\\gamma 2}^5}{E_{\\gamma 1}^3} \\frac{I_{\\gamma 1}}{I_{\\gamma 2}} \\frac{1}{1 + \\delta^2}$, and extraction of the intrinsic structure parameter $|g_K - g_R| / Q_0 = \\sqrt{\\frac{5}{12} \\frac{I^2-1}{K^2} \\frac{B(M1)}{B(E2)}}$.
+  - Weisskopf single-particle reduced transition probability benchmarks: $B_{\text{sp}}(E1) = 0.06446 A^{2/3}\,e^2\text{fm}^2$, $B_{\text{sp}}(E2) = 0.05940 A^{4/3}\,e^2\text{fm}^4$, $B_{\text{sp}}(M1) = 1.7905\,\mu_N^2$, establishing the quantitative metric for collective enhancement ($B(E2) \sim 100\text{--}1000\text{ W.u.}$).
+  - Excited level lifetime to $B(E2)$ and intrinsic quadrupole moment $Q_0$ conversion with internal conversion electron correction $\alpha_{\text{icc}}$.
+  - Axial rotor Alaga branching rule: $B(\lambda; I_i K \to I_{f1} K) / B(\lambda; I_i K \to I_{f2} K) = \langle I_i K \lambda 0 | I_{f1} K \rangle^2 / \langle I_i K \lambda 0 | I_{f2} K \rangle^2$, establishing the benchmark ratio $B(E2; 4^+ \to 2^+) / B(E2; 2^+ \to 0^+) = 10/7 \approx 1.4286$ for $K=0$ ground-state bands.
+  - In-band cascade branching ratio inversion: $\frac{B(M1; I \to I-1)}{B(E2; I \to I-2)} = 0.697 \frac{E_{\gamma 2}^5}{E_{\gamma 1}^3} \frac{I_{\gamma 1}}{I_{\gamma 2}} \frac{1}{1 + \delta^2}$, and extraction of the intrinsic structure parameter $|g_K - g_R| / Q_0 = \sqrt{\frac{5}{12} \frac{I^2-1}{K^2} \frac{B(M1)}{B(E2)}}$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/electromagnetic_transition_alaga_calculator.py`:
   - `calculate_weisskopf_unit`: single-particle estimates for $E1, E2, E3, M1, M2$;
-  - `convert_lifetime_to_b_e2`: lifetime to $B(E2)$ ($e^2\\text{b}^2$ and W.u.) and $Q_0$;
+  - `convert_lifetime_to_b_e2`: lifetime to $B(E2)$ ($e^2\text{b}^2$ and W.u.) and $Q_0$;
   - `calculate_alaga_ratio_e2`: Clebsch-Gordan Alaga ratio for axial rotors;
   - `calculate_bm1_over_be2`: $B(M1)/B(E2)$ and $|g_K - g_R| / Q_0$ extraction.
 - Unified CLI integration: added `alaga` command to `system/scripts/analysis/nuclear_analyzer.py`.
@@ -8522,14 +8530,14 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Two-nucleon transfer reactions, pairing vibrations and nuclear Josephson effect 2026-11-02T07:30:00+08:00
 
 - Integrated two-nucleon transfer reactions, pairing vibrations, and nuclear Josephson supercurrent dynamics (`knowledge/concepts/two-nucleon-transfer-pairing-vibrations-and-josephson-dynamics.md`):
-  - Microscopic mechanism: $J^\\pi = 0^+, T=1$ Cooper-pair direct transfer probe of gauge-space symmetry breaking, deriving the massive BCS coherent enhancement factor $\\sigma_{\\text{coh}} / \\sigma_{\\text{incoh}} \\sim 15\\text{--}50\\times$ driven by constructive in-phase sum of active orbital amplitudes $\\sum_j \\sqrt{j+1/2} u_j v_j$.
-  - Bès-Broglia pairing vibrational field theory in closed-shell nuclei: pair addition phonon $\\hbar\\omega_+$ and pair removal phonon $\\hbar\\omega_-$, predicting the combined $(1, 1)$ double-phonon $0^+$ collective state at $E_x \\approx 4.99\\text{ MeV}$ in $^{208}\\text{Pb}$ (experimentally verified at $4.87\\text{ MeV}$).
-  - Kinematic $Q$-matching in heavy-ion transfer $(^{18}\\text{O}, {}^{16}\text{O})$ vs $(p, t)$, explaining the experimental discovery of the Giant Pairing Vibration (GPV) at $E_x \\approx 20\\text{ MeV}$ in $^{14}\\text{C}$ by Cavallaro et al. (MAGNEX 2019).
-  - Nuclear Josephson effect: macroscopic tunneling of Cooper pairs across heavy superfluid nuclei ($^{120}\\text{Sn} + {}^{112}\\text{Sn}$), generating an exponential enhancement of multi-pair transfer probabilities.
+  - Microscopic mechanism: $J^\pi = 0^+, T=1$ Cooper-pair direct transfer probe of gauge-space symmetry breaking, deriving the massive BCS coherent enhancement factor $\sigma_{\text{coh}} / \sigma_{\text{incoh}} \sim 15\text{--}50\times$ driven by constructive in-phase sum of active orbital amplitudes $\sum_j \sqrt{j+1/2} u_j v_j$.
+  - Bès-Broglia pairing vibrational field theory in closed-shell nuclei: pair addition phonon $\hbar\omega_+$ and pair removal phonon $\hbar\omega_-$, predicting the combined $(1, 1)$ double-phonon $0^+$ collective state at $E_x \approx 4.99\text{ MeV}$ in $^{208}\text{Pb}$ (experimentally verified at $4.87\text{ MeV}$).
+  - Kinematic $Q$-matching in heavy-ion transfer $(^{18}\text{O}, {}^{16}\text{O})$ vs $(p, t)$, explaining the experimental discovery of the Giant Pairing Vibration (GPV) at $E_x \approx 20\text{ MeV}$ in $^{14}\text{C}$ by Cavallaro et al. (MAGNEX 2019).
+  - Nuclear Josephson effect: macroscopic tunneling of Cooper pairs across heavy superfluid nuclei ($^{120}\text{Sn} + {}^{112}\text{Sn}$), generating an exponential enhancement of multi-pair transfer probabilities.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/two_nucleon_transfer_pairing_vibration_calculator.py`:
   - `calculate_bcs_transfer_enhancement`: coherent amplitude and enhancement factor over incoherent baseline;
   - `calculate_pairing_vibration_energies`: pair addition, removal, and double-phonon $E_x(1, 1)$ spectrum;
-  - `evaluate_kinematic_q_matching`: optimal $Q_{\\text{opt}}$ and mismatch $\\Delta Q$;
+  - `evaluate_kinematic_q_matching`: optimal $Q_{\text{opt}}$ and mismatch $\Delta Q$;
   - `calculate_josephson_transfer_probability`: multi-pair tunneling enhancement diagnostics.
 - Unified CLI integration: added `pairvib` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to **a landmark 35 scientific analysis modules**, all passing 100%.
@@ -8538,12 +8546,12 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### Multi-nucleon transfer, deep inelastic collisions and N=126 factory 2026-11-02T08:00:00+08:00
 
 - Integrated multi-nucleon transfer (MNT), deep inelastic collisions (DIC), and neutron-rich heavy element synthesis dynamics (`knowledge/concepts/multi-nucleon-transfer-and-deep-inelastic-collisions.md`):
-  - Physical mechanism: heavy-ion dissipative collisions near the barrier ($E_{\\text{lab}} \\sim 5.5\\text{--}7.5\\text{ MeV/u}$) bypassing fusion-evaporation limits to access the third $r$-process peak ($N=126$ below lead).
-  - Wilczynski plot topology: correlation between scattering angle $\\theta_{\\text{c.m.}}$ and total kinetic energy loss (TKEL), distinguishing quasi-elastic grazing from deep inelastic orbiting down to the exit Coulomb barrier $V_{\\text{exit}}$.
-  - Driving potential on the dinuclear potential energy surface (PES): $V_{\\text{dr}}(Z, N) = \\sum B_i + V_{\\text{Coul}} - \\sum B_0$, driving fast charge equilibration ($\\tau_{N/Z} \\sim 10^{-22}\\text{ s}$) towards $(N/Z)_{\\text{sys}}$ followed by mass asymmetry diffusion $\\sigma_A^2 \\propto \\text{TKEL}$.
-  - Primary fragment thermal excitation sharing $E_1^* = \\text{TKEL} \\times A_1 / A_{\\text{tot}}$ and post-collision neutron evaporation $\\langle x_n \\rangle \\approx E^* / (B_n + 2T)$, benchmarking the golden reaction $^{136}\\text{Xe} + {}^{208}\\text{Pb}$ for producing $^{202}\\text{Os}$ and $^{200}\\text{W}$ with millibarn-to-microbarn cross sections.
+  - Physical mechanism: heavy-ion dissipative collisions near the barrier ($E_{\text{lab}} \sim 5.5\text{--}7.5\text{ MeV/u}$) bypassing fusion-evaporation limits to access the third $r$-process peak ($N=126$ below lead).
+  - Wilczynski plot topology: correlation between scattering angle $\theta_{\text{c.m.}}$ and total kinetic energy loss (TKEL), distinguishing quasi-elastic grazing from deep inelastic orbiting down to the exit Coulomb barrier $V_{\text{exit}}$.
+  - Driving potential on the dinuclear potential energy surface (PES): $V_{\text{dr}}(Z, N) = \sum B_i + V_{\text{Coul}} - \sum B_0$, driving fast charge equilibration ($\tau_{N/Z} \sim 10^{-22}\text{ s}$) towards $(N/Z)_{\text{sys}}$ followed by mass asymmetry diffusion $\sigma_A^2 \propto \text{TKEL}$.
+  - Primary fragment thermal excitation sharing $E_1^* = \text{TKEL} \times A_1 / A_{\text{tot}}$ and post-collision neutron evaporation $\langle x_n \rangle \approx E^* / (B_n + 2T)$, benchmarking the golden reaction $^{136}\text{Xe} + {}^{208}\text{Pb}$ for producing $^{202}\text{Os}$ and $^{200}\text{W}$ with millibarn-to-microbarn cross sections.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/multi_nucleon_transfer_dic_calculator.py`:
-  - `calculate_wilczynski_energy_loss_and_orbiting`: entrance/exit Coulomb barriers, grazing angular momentum $L_{\\text{graz}}$, and $\\text{TKEL}_{\\text{max}}$;
+  - `calculate_wilczynski_energy_loss_and_orbiting`: entrance/exit Coulomb barriers, grazing angular momentum $L_{\text{graz}}$, and $\text{TKEL}_{\text{max}}$;
   - `calculate_charge_equilibration`: fast $N/Z$ equilibration point;
   - `calculate_driving_potential`: dinuclear driving potential on the PES;
   - `calculate_fragment_thermal_excitation_and_evaporation`: thermal partition and neutron evaporation count;
@@ -8555,15 +8563,15 @@ Expanded API 未订阅，仅 Starter API (`wos-starter/v1`) 可用。已更新 `
 ### RMF theory, spin-orbit coupling and pseudospin symmetry 2026-11-02T08:30:00+08:00
 
 - Integrated Relativistic Mean Field (RMF) theory, Covariant Density Functional Theory (CDFT), Dirac spin-orbit coupling, and Pseudospin Symmetry (PSS) dynamics (`knowledge/concepts/relativistic-mean-field-spin-orbit-and-pseudospin.md`):
-  - Origin of nuclear spin-orbit coupling: scalar potential $S(r) \\approx -400\\text{ MeV}$ and vector potential $V(r) \\approx +350\\text{ MeV}$ cancellation yielding shallow central binding $V_{\\text{cent}} = V+S \\approx -50\\text{ MeV}$ while their sum $V-S \\approx +750\\text{ MeV}$ generates an enormous radial gradient $\\frac{1}{2M^2 r}\\frac{d(V-S)}{dr} \\vec{l}\\cdot\\vec{s}$, naturally explaining the strong nuclear spin-orbit splitting without free phenomenological parameters.
-  - Ginocchio relativistic pseudospin symmetry: quasi-degeneracy of single-particle pairs $(n, l, j=l+1/2)$ and $(n-1, l+2, j=l+3/2)$ sharing pseudo-orbital $\\tilde{l} = l+1$ and $\\tilde{s}=1/2$, proven to be exact when $\\frac{d}{dr}[V(r)+S(r)] = 0$.
-  - Quantified the PSS quality ratio $Q_{\\text{PSS}} = \\Delta E_{\\text{PSS}} / \\Delta E_{SO} \\ll 0.15$ in heavy nuclei ($^{208}\\text{Pb}$ $2d_{5/2} - 1g_{7/2}$ split of $0.33\\text{ MeV}$ vs $3.33\\text{ MeV}$ spin-orbit split).
-  - Linked to $A \approx 130$ pseudospin-chiral quartet bands (e.g. $^{131}\\text{Ba}$ D3-D6, Guo 2020), where dual spontaneous breaking of chiral and pseudospin symmetries produces an intra-band four-fold manifold with average dispersion $< 450\\text{ keV}$.
+  - Origin of nuclear spin-orbit coupling: scalar potential $S(r) \approx -400\text{ MeV}$ and vector potential $V(r) \approx +350\text{ MeV}$ cancellation yielding shallow central binding $V_{\text{cent}} = V+S \approx -50\text{ MeV}$ while their sum $V-S \approx +750\text{ MeV}$ generates an enormous radial gradient $\frac{1}{2M^2 r}\frac{d(V-S)}{dr} \vec{l}\cdot\vec{s}$, naturally explaining the strong nuclear spin-orbit splitting without free phenomenological parameters.
+  - Ginocchio relativistic pseudospin symmetry: quasi-degeneracy of single-particle pairs $(n, l, j=l+1/2)$ and $(n-1, l+2, j=l+3/2)$ sharing pseudo-orbital $\tilde{l} = l+1$ and $\tilde{s}=1/2$, proven to be exact when $\frac{d}{dr}[V(r)+S(r)] = 0$.
+  - Quantified the PSS quality ratio $Q_{\text{PSS}} = \Delta E_{\text{PSS}} / \Delta E_{SO} \ll 0.15$ in heavy nuclei ($^{208}\text{Pb}$ $2d_{5/2} - 1g_{7/2}$ split of $0.33\text{ MeV}$ vs $3.33\text{ MeV}$ spin-orbit split).
+  - Linked to $A \approx 130$ pseudospin-chiral quartet bands (e.g. $^{131}\text{Ba}$ D3-D6, Guo 2020), where dual spontaneous breaking of chiral and pseudospin symmetries produces an intra-band four-fold manifold with average dispersion $< 450\text{ keV}$.
 - Implemented production-grade scientific analysis module: `system/scripts/analysis/rmf_spin_orbit_pseudospin_calculator.py`:
   - `calculate_rmf_potentials`: Woods-Saxon RMF potentials and central/spin-orbit depth;
-  - `estimate_spin_orbit_splitting`: single-particle spin-orbit energy gap $\\Delta E_{SO}$;
-  - `map_pseudospin_partner`: mapping single-particle states to pseudo-orbitals $\\tilde{l}$;
-  - `evaluate_pseudospin_symmetry_quality`: quantitative PSS quality ratio $Q_{\\text{PSS}}$;
+  - `estimate_spin_orbit_splitting`: single-particle spin-orbit energy gap $\Delta E_{SO}$;
+  - `map_pseudospin_partner`: mapping single-particle states to pseudo-orbitals $\tilde{l}$;
+  - `evaluate_pseudospin_symmetry_quality`: quantitative PSS quality ratio $Q_{\text{PSS}}$;
   - `diagnose_pseudospin_chiral_quartet_manifold`: four-band dispersion analyzer.
 - Unified CLI integration: added `rmf` command to `system/scripts/analysis/nuclear_analyzer.py`.
 - Regression suite: expanded `test_analysis_suite.py` to **a landmark 37 scientific analysis modules**, all passing 100%.

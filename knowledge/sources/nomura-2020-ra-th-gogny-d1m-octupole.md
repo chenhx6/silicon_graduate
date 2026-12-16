@@ -69,3 +69,8 @@ Fig. 10 的实验点来自 [[butler-2020-222-228ra-octupole-evolution]]（222Ra�
 ## Sources
 
 - arXiv 2008.08870v2; DOI 10.1103/PhysRevC.102.064326。
+
+## 后续研究笔记（暂定推理）
+
+- [[actinide-hexadecapole-octupole-coupling-and-tunneling-splitting|锕系十六极—八极非线性耦合与隧穿宇称劈裂]]
+- [[alpha-clustering-vs-meanfield-octupole-boundary|α 团簇分子态与平均场八极形变：微观等价、投影重叠与拓扑边界]]

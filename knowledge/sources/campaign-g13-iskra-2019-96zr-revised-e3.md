@@ -16,7 +16,7 @@ volume: 788
 pages: 396–400
 doi: "10.1016/j.physletb.2018.10.069"
 canonical_source: "https://doi.org/10.1016/j.physletb.2018.10.069"
-citation_key: ""
+citation_key: "iskra_2019_revised-transition-rate"
 raw_file: raw/papers/gpt/query/20261107-campaign-G13/iskra-2019-96zr-revised-e3.pdf
 raw_sha256: 59c772991a381100f31f1edca6aefc72bef0c95cd8ef2cb2ea7bf37f9e429cca
 archive_required: true

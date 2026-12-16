@@ -65,3 +65,9 @@ PES及极小值深度均为给定EDF与变分约束下的模型输出；既不�
 ## Sources
 
 - arXiv 1003.4311v1; DOI 10.1103/PhysRevC.81.034315。
+
+## 后续研究笔记（暂定推理）
+
+- [[superheavy-octupole-fission-barrier-and-halflife|超重核区八极形变对裂变势垒、同质异能态与自发裂变半衰期的微观机制]]
+- [[parity-projection-overlap-kernels-and-tunneling|微观空间宇称投影、重叠算符核与八极双阱隧穿动力学]]
+- [[octupole-centrifugal-stabilization-and-energy-displacement|离心力驱动八极形变稳定化与高自旋交错能级位移]]

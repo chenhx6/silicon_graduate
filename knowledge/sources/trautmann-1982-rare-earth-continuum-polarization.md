@@ -2,7 +2,7 @@
 type: "source"
 title: "Measurement of the linear polarization of continuum gamma rays from (32S, xn) reactions to prolate and oblate rare-earth nuclei"
 title_original: "Measurement of the linear polarization of continuum gamma rays from (32S, xn) reactions to prolate and oblate rare-earth nuclei"
-authors: ["W. Trautmann et al."]
+authors: ["W. Trautmann", "J.F. Sharpey-Schafer", "H.R. Andrews", "B. Haas", "O. Häusser", "P. Taras", "D. Ward"]
 aliases: ["trautmann-1982-rare-earth-continuum-polarization"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "ae2a1cd69d9b6995dd79a80aacf362152db987ee722cabbff3a32c3e00b77f4d"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(82)90387-6"
+journal: "Nuclear Physics A"
+volume: "378"
+pages: "141--158"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "trautmann_1982_measurement-linear-polarization"
 ---
 
 # Measurement of the linear polarization of continuum gamma rays from (32S, xn) reactions to prolate and oblate rare-earth nuclei

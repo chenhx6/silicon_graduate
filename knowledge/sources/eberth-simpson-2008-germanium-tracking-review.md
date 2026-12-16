@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.ppnp.2007.09.001"
 raw_file: "raw/papers/detectors/detector/2008_Eberth_Simpson_From Ge(Li) detectors to gamma-ray tracking arrays–50 years of gamma.pdf"
 raw_sha256: c9ae7bbeb9b527d3adebb044882432f51c8d87fcd14a01239ed62ec30f33d626
 archive_required: true
+journal: "Progress in Particle and Nuclear Physics"
+volume: "60"
+pages: "283--337"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "eberth_2008_geli-detectors-gamma"
 ---
 
 # From Ge(Li) detectors to gamma-ray tracking arrays – 50 years of gamma spectroscopy with germanium detectors

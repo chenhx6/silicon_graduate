@@ -62,3 +62,7 @@ PRC 69, 034315 (2004), DOI `10.1103/PhysRevC.69.034315`.
 
 - PDF9 Table II：三核的 GMR 力矩、EWSR 与早期结果比较。
 - PDF11 Table VI、PDF12 Fig. 13：`154Sm` 拟合、误差及形变计算比较。
+
+## 后续研究笔记（暂定推理）
+
+- [[isgmr-deformation-splitting-and-incompressibility-inapplicability|巨单极共振（ISGMR）形变劈裂与核不可压缩系数提取模型不适用性：长椭核L=0与L=2 K=0强混合机制]]

@@ -2,7 +2,7 @@
 type: source
 title: "The TIGRESS Integrated Plunger ancillary systems for electromagnetic transition rate studies at TRIUMF"
 title_original: "The TIGRESS Integrated Plunger ancillary systems for electromagnetic transition rate studies at TRIUMF"
-authors: ["P. Voss et al."]
+authors: ["P. Voss", "R. Henderson", "C. Andreoiu", "R. Ashley", "R.A.E. Austin", "G.C. Ball", "P.C. Bender", "A. Bey", "A. Cheeseman", "A. Chester", "D.S. Cross", "T.E. Drake", "A.B. Garnsworthy", "G. Hackman", "R. Holland", "S. Ketelhut", "P. Kowalski", "R. Krücken", "A.T. Laffoley", "K.G. Leach", "D. Miller", "W.J. Mills", "M. Moukaddam", "C.J. Pearson", "J. Pore", "E.T. Rand", "M.M. Rajabali", "U. Rizwan", "J. Shoults", "K. Starosta", "C.E. Svensson", "E. Tardiff", "C. Unsworth", "K. Van Wieren", "Z.-M. Wang", "J. Williams"]
 aliases: ["Voss 2014 TIGRESS Integrated Plunger"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2014.02.006"
 raw_file: "raw/papers/detectors/Array/2014_Voss et al_The TIGRESS Integrated Plunger ancillary systems for electromagnetic transition.pdf"
 raw_sha256: c2623ac09d3ab4d925c32453e71de303844d390810dacc9e79b9cfb958f1afcb
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "746"
+pages: "87--97"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "voss_2014_tigress-integrated-plunger"
 ---
 
 # The TIGRESS Integrated Plunger ancillary systems for electromagnetic transition rate studies at TRIUMF

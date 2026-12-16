@@ -118,3 +118,7 @@ PRC 65, 014607 (2001), DOI `10.1103/PhysRevC.65.014607`.
 |---|---|---|---|---|---|
 | ZAG01-R1-1 | E*=25MeV的254No 2n剩余自旋明显窄于计算capture分波，存活概率不能无条件提出求和 | model-versus-cited-experiment | direct-original | PDF9 Fig6 | false |
 | ZAG01-R1-2 | Fig10用不同势垒/集体增强及形成假设比较4n单点；近对称裂变也可含QF，不能单点唯一反演势垒 | model-comparison-and-limitation | direct-original | PDF11 Fig10及正文 | false |
+
+## 后续研究笔记（暂定推理）
+
+- [[superheavy-barrier-inversion-and-multi-chance-fission|超重核裂变势垒反转（B_f < S_n）与多次裂变雪崩微观机制：传统统计蒸发模型跨区外推的百万倍高估破除]]

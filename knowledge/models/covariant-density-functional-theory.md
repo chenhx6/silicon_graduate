@@ -84,3 +84,8 @@ Lv et al. 2025 provide a PC-PK1 TAC-CDFT example for 136Pr using a ten-shell bas
 - 2026-08-11: added the Peng-Chen 2022 PC-PK1 3D-TAC isotope-chain example and pairing/side-band limits.
 - 2026-08-11: added Guo 2022's PK1 constrained-RMF Tl-isotope screening and separated static minima from rotational chirality.
 - 2026-09-20: added Li–Wang 2024 PC-PK1 3D-lattice cranking CDFT and its pairing/parity-projection boundary.
+
+## 相关研究与核验线索
+
+- **静态相对论平均场的实现**　DIRHB 按球形、轴对称和三轴对称实现偶偶核的静态计算，研究旋转组态还需另加推转约束。 [[niksic-2014-dirhb-relativistic-framework|T. Nikšić（2014）]]
+- **时间奇场与带交叉**　在 ¹⁹⁴Pb 的同一未配对超形变组态下，比较保留和关闭磁矢量势的计算，可以分辨核磁性对交叉频率的影响。两种计算都保留了推转项。 [[afanasjev-abusara-2010-time-odd-rotating-systems|A. V. Afanasjev（2010）]]

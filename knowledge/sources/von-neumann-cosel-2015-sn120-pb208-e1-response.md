@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1051_e
 raw_sha256: "241b445075dcd74c8cbecbf1346c13f89de6d3b59dd1eed115311d0c9966b4d1"
 raw_storage_status: archived-local
 archive_required: true
+journal: "EPJ Web of Conferences"
+volume: "93"
+pages: "01029"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "neumanncosel_2015_complete-electric-dipole"
 ---
 
 # Complete Electric Dipole Response in ¹²⁰Sn and ²⁰⁸Pb and Implications for Neutron Skin and Symmetry Energy

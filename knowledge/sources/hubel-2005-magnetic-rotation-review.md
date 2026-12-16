@@ -112,7 +112,7 @@ Hübel's review consolidates the detector, lifetime, static-moment and TAC evide
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 | --- | --- | --- | --- | --- | --- |
-| HU05-D19-1 | 对 Hübel 2005 综述中反磁转动（AMR）的微观物理机制与实验判据进行系统学审计：(1) 双剪刀微观几何与对称性：两对质子空穴叶片（如 $^{106}\text{Cd}$ 的 $g_{9/2}^{-2}$）相对中子核芯角动量矢量对称闭合，其横向磁矩严格反平行相消（$\mu_\perp \equiv 0 \implies B(M1) \equiv 0$），维持了关于转轴的 $\mathcal{R}_z(\pi)$ 反演对称性，表现为纯 $\Delta I = 2$ 电四极级联；(2) $\sin^4\theta$ 四极塌缩：电四极跃迁强度遵循 $B(E2) \propto \sin^4\theta = (1 - \cos^2\theta)^2$ 规律，在 $^{106}\text{Cd}$ 中随着自旋从 $16^+$ 闭合至 $22^+$，剪刀角由 $77.2^\circ$ 收缩至 $27.3^\circ$，$B(E2)$ 发生高达 $20.54$ 倍（$95.1\%$）的深幅塌缩（从 $0.407\text{ e}^2\text{b}^2$ 降至 $0.0198\text{ e}^2\text{b}^2$），并在终止态 $24^+$ 严格归零；(3) 惯量与强度比值发散：由于微观有效四极矩随叶片闭合急剧减小而动态转动惯量保持有限，特征比值 $\mathcal{J}^{(2)} / B(E2)$ 从 $16^+$ 态的 $54.1\text{ \hbar}^2\text{MeV}^{-1}(e\text{b})^{-2}$ 暴增至 $22^+$ 态的 $1110\text{ \hbar}^2\text{MeV}^{-1}(e\text{b})^{-2}$（激增 $20.5$ 倍），完美满足并实证了 Hübel 提出的 AMR 判据门限（$>100$）；(4) 五支柱 MR 与 AMR 区分协议：确立了从对称性、净磁矩、跃迁多极序列、跃迁率演化与特征比值五个维度彻底解耦磁转动与反磁转动的理论判决体系。 | task-amr-review-audit | derived-and-boundary | PDF pp.30-32 55-57 Figs.28-30; hubel05-amr-cd106-result-062.json | true |
+| HU05-D19-1 | 对 Hübel 2005 综述中反磁转动（AMR）的微观物理机制与实验判据进行系统学审计：(1) 双剪刀微观几何与对称性：两对质子空穴叶片（如 $^{106}\text{Cd}$ 的 $g_{9/2}^{-2}$）相对中子核芯角动量矢量对称闭合，其横向磁矩严格反平行相消（$\mu_\perp \equiv 0 \implies B(M1) \equiv 0$），维持了关于转轴的 $\mathcal{R}_z(\pi)$ 反演对称性，表现为纯 $\Delta I = 2$ 电四极级联；(2) $\sin^4\theta$ 四极塌缩：电四极跃迁强度遵循 $B(E2) \propto \sin^4\theta = (1 - \cos^2\theta)^2$ 规律，在 $^{106}\text{Cd}$ 中随着自旋从 $16^+$ 闭合至 $22^+$，剪刀角由 $77.2^\circ$ 收缩至 $27.3^\circ$，$B(E2)$ 发生高达 $20.54$ 倍（$95.1\%$）的深幅塌缩（从 $0.407\text{ e}^2\text{b}^2$ 降至 $0.0198\text{ e}^2\text{b}^2$），并在终止态 $24^+$ 严格归零；(3) 惯量与强度比值发散：由于微观有效四极矩随叶片闭合急剧减小而动态转动惯量保持有限，特征比值 $\mathcal{J}^{(2)} / B(E2)$ 从 $16^+$ 态的 $54.1\,\hbar^2\text{MeV}^{-1}(e\text{b})^{-2}$ 暴增至 $22^+$ 态的 $1110\,\hbar^2\text{MeV}^{-1}(e\text{b})^{-2}$（激增 $20.5$ 倍），完美满足并实证了 Hübel 提出的 AMR 判据门限（$>100$）；(4) 五支柱 MR 与 AMR 区分协议：确立了从对称性、净磁矩、跃迁多极序列、跃迁率演化与特征比值五个维度彻底解耦磁转动与反磁转动的理论判决体系。 | task-amr-review-audit | derived-and-boundary | PDF pp.30-32 55-57 Figs.28-30; hubel05-amr-cd106-result-062.json | true |
 
 ## Day21周考推断阶梯审计：反磁转动（AMR）双剪刀机制与B(E2)塌缩证据门边界
 
@@ -120,7 +120,7 @@ Hübel's review consolidates the detector, lifetime, static-moment and TAC evide
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 | --- | --- | --- | --- | --- | --- |
-| HU05-D21-1 | Hübel 2005 综述确立反磁转动（AMR）双剪刀机制推断阶梯边界：微观上两对叶片关于转轴对称闭合导致横向磁矩严格相消（$\mu_\perp \equiv 0 \implies B(M1) \equiv 0$），表现为纯 $\Delta I = 2$ 电四极级联；四极强度遵循 $B(E2) \propto \sin^4	heta$，在 $^{106}	ext{Cd}$ 中自旋由 $16^+$ 闭合至 $22^+$ 时剪刀角由 $70.5^\circ$ 收缩至 $33.6^\circ$，$B(E2)$ 发生高达 $20.56$ 倍（$95.1\%$）的剧烈单调暴跌（由 $0.407$ 跌至 $0.0198\ e^2	ext{b}^2$），特征比值 $\mathcal{J}^{(2)}/B(E2)$ 由 $54.1$ 激增至 $1111.1\ \hbar^2	ext{MeV}^{-1}(e	ext{b})^{-2}$，彻底突破并实证了 AMR 判据门限（$>100$）。推断阶梯确立：严禁仅凭规则 $\Delta I = 2$ 能级序列断言常规集体转动，判定反磁转动必须依赖绝对寿命提取 $B(E2) \propto \sin^4	heta$ 单调暴跌轨迹。 | claim-boundary-audit | direct-and-derived | PDF pp.55-57 Fig.30; antimagnetic-rotation-audit-012.json | true |
+| HU05-D21-1 | Hübel 2005 综述确立反磁转动（AMR）双剪刀机制推断阶梯边界：微观上两对叶片关于转轴对称闭合导致横向磁矩严格相消（$\mu_\perp \equiv 0 \implies B(M1) \equiv 0$），表现为纯 $\Delta I = 2$ 电四极级联；四极强度遵循 $B(E2) \propto \sin^4\theta$，在 $^{106}\text{Cd}$ 中自旋由 $16^+$ 闭合至 $22^+$ 时剪刀角由 $70.5^\circ$ 收缩至 $33.6^\circ$，$B(E2)$ 发生高达 $20.56$ 倍（$95.1\%$）的剧烈单调暴跌（由 $0.407$ 跌至 $0.0198\ e^2\text{b}^2$），特征比值 $\mathcal{J}^{(2)}/B(E2)$ 由 $54.1$ 激增至 $1111.1\ \hbar^2\text{MeV}^{-1}(e\text{b})^{-2}$，彻底突破并实证了 AMR 判据门限（$>100$）。推断阶梯确立：严禁仅凭规则 $\Delta I = 2$ 能级序列断言常规集体转动，判定反磁转动必须依赖绝对寿命提取 $B(E2) \propto \sin^4\theta$ 单调暴跌轨迹。 | claim-boundary-audit | direct-and-derived | PDF pp.55-57 Fig.30; antimagnetic-rotation-audit-012.json | true |
 
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
@@ -148,3 +148,10 @@ Hübel's review consolidates the detector, lifetime, static-moment and TAC evide
 - 将跃迁强度综述句限定到相应核素与观测量。物理第27页图23–24为 Pb 的 B(M1)，第28页图25–26为 ⁸⁴Rb 的 B(M1) 和 B(E2)，第31页图28为 ¹¹⁰Cd 的自旋及 B(M1)，第32页图29为 ¹⁴²Gd 的 B(M1)。¹⁰⁶Cd 另见第32页图30。¹⁹³Pb 的四极测量著录为 |Qₛ|，扁形归入模型解释。图31–34实际分布在物理第34–37页，图36–37位于第40页。
 - 将约2.3 MeV著录为物理第62–63页所述有效相互作用能标，约400–600 keV为按质子–中子对数折算的量。式(23)的归一化比值无量纲。第58页正文称图50为 ¹⁹⁸,¹⁹⁹Pb，第59页图注写 ¹⁹⁷,¹⁹⁸Pb，引用具体核素前核第59页图内标记。
 - 精确转录前核查排版和内部歧异。物理第44页式(1)–(2)的撇号及期望值记号有乱码，第45页式(8)后有关 ΔI=1 的 ϑ=90° 字样疑失不等号，第49页明确叙述所讨论剪刀带的倾角远离 90°。具体组态以物理第48页图42图注的 ABC 和第55页表1所列带1的 ABCE11 为对照，保留第48页正文的 ABCD 与第53页终止段 ABE11 的异文待核。第68页文献[55]的提取文章号 0664314 也待核原页。
+
+## 后续研究笔记（暂定推理）
+
+- [[sd-mr-dual-well-coexistence-pb190-boundary|A≈190 铅区 SD/MR 共存与微观多阱形变拓扑边界]]
+- [[mr-bandhead-spin-i0-quantum-shears-boundary|磁转动带头自旋 I0：P2相互作用、有限j修正与核芯退耦边界]]
+- [[quantum-shears-racah-algebra-and-transition-rates|量子剪刀模型的 Racah 重耦合与有限自旋 M1 跃迁]]
+- [[mr-high-spin-core-crossing-and-oblate-termination|高自旋磁转动核芯交叉与扁椭终止系统学：A≈140与A≈190质量区多准粒子竞争机制]]

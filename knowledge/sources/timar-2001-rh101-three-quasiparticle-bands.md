@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "6560ebd10ef2ce3742eb5cba696e7343b43739ae0347db8b183b50e2c89102e4"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "696"
+pages: "241--271"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "timar_2001_three-quasiparticle-rotational"
 ---
 
 # Three-quasiparticle rotational bands in ¹⁰¹Rh: IBFBPM description and signature inversion of the πg₉/₂ orbital

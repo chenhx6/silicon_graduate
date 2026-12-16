@@ -16,7 +16,7 @@ volume: 1066
 pages: 123265
 doi: 10.1016/j.nuclphysa.2025.123265
 canonical_source: "https://doi.org/10.1016/j.nuclphysa.2025.123265"
-citation_key:
+citation_key: "karmakar_2026_possible-candidate-octupole"
 raw_file: "raw/papers/⁹⁸Mo A possible candidate for octupole collectivity in A ≈ 100 region.pdf"
 raw_sha256: 958364569a5a07aa7dee2fc8d44a150b1fa876b9cb5a8e3636bb6a4a84f970b1
 raw_storage_status: original-archived-local

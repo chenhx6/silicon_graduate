@@ -97,3 +97,9 @@ $$\rho^2(E0; 0_2^+ \to 0_1^+) = \sin^2(2\theta) \cdot \left( \frac{3 Z}{4\pi} \r
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **电单极跃迁与形状混合**　¹⁷²W 的纯 E0 支路只见于电子谱。镍同位素的强度分析还须考虑态混合、半径差和非负物理边界。 [[evitts-2018-ni-e0-strength|Identification of significant E0 strength in the 2(2)+ to 2(1)+ transitions of 58,60,62Ni]]、[[kibedi-2001-light-w-non-yrast-structure|T. Kibédi（2001）]]
+- **弱分支对形状混合的约束**　⁶⁸Ni 和 ⁹⁸Zr 的低位 2⁺ 态都可向不同的 0⁺ 态退激。结合寿命、分支比和跃迁能量比较各支 B(E2)，可检验两态混合解释。 [[doctoral-r1-g26-crider-2016-68ni-shape-coexistence|B. P. Crider（2016）]]、[[doctoral-r1-g28-singh-2018-98zr-lifetimes|Purnima Singh（2018）]]
+- **¹⁸⁷Pb 的延迟跃迁与形状共存**　308 keV 延迟跃迁给出异能态半衰期，其上方转动带与邻核的相似性支持长椭形状指认。三种形状共存的解释还依赖其他谱学资料和势能面计算。 [[zhang-2022-shape-coexistence-187pb-188bi-188po|张文强（2022）]]

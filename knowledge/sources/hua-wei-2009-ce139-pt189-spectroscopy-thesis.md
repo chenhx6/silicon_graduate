@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/滑伟.pdf"
 raw_sha256: "f297d91d1048fd1378573bb46b42c61d14ff8975663f1aa172bc0e08944dabab"
 raw_storage_status: "archived-local"
 archive_required: true
+school: "中国科学院研究生院"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列滑伟、139Ce 与 189Pt 题名、理学博士及 2009 年5月答辩，学位授予单位明列中国科学院研究生院。"
+citation_key: "hua_2009_139ce-189pt"
 ---
 
 # 球形核 139Ce 和过渡区核 189Pt 高自旋态能级结构研究

@@ -70,3 +70,7 @@ Side feeding 是 alignment uncertainty 的必要检查项；本页不提供通�
 ## Sources
 
 - [[draper-1970-gaussian-substate-side-feeding]]
+
+## 相关研究与核验线索
+
+- **侧馈激发函数与能级指认**　⁷³Se 从效率修正后的进出峰面积差估计侧馈，¹²⁵Xe 联合两个反应道的侧馈激发函数和角度信息筛选自旋。 [[band-structures-se73-spectroscopy|F. Seiffert（1991）]]、[[xe125-non-yrast-states|Non-yrast states in ¹²⁵Xe]]

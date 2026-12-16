@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/李广顺.pdf"
 raw_sha256: "f7f439e011575f6dbabd0d7787093e368137921421cb7ac4f43ee3e33d3f1f05"
 raw_storage_status: "archived-local"
 archive_required: true
+school: "中国科学院研究生院"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页校名为中国科学院研究生院，列李广顺、185Pt 与 190Pt 题名及理学博士，第2页英文题名页确认学校与 2012 年6月。"
+citation_key: "li_2012_185pt-190pt"
 ---
 
 # 奇 A 核 185Pt 和偶偶核 190Pt 的高自旋态能级结构研究

@@ -2,7 +2,7 @@
 type: source
 title: "The Clover: a new generation of composite Ge detectors"
 title_original: "The Clover: a new generation of composite Ge detectors"
-authors: ["G. Duchêne et al."]
+authors: ["G. Duchêne", "F.A. Beck", "P.J. Twin", "G. de France", "D. Curien", "L. Han", "C.W. Beausang", "M.A. Bentley", "P.J. Nolan", "J. Simpson"]
 aliases: ["Duchêne 1999 Clover"]
 tags: [gamma-spectroscopy, archive-learning]
 created: 2026-11-27
@@ -16,6 +16,15 @@ canonical_source: "Duchêne et al., NIM A 432, 90–110 (1999), publisher PDF wi
 raw_file: "raw/papers/detectors/detector/1999_Duchêne et al_The Clover.pdf"
 raw_sha256: 129dd406376c8f27b4ab5b11e8d09707893cd00e6f8f492bdc143a63b69fcd81
 archive_required: true
+doi: "10.1016/s0168-9002(99)00277-6"
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "432"
+pages: "90--110"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "duchene_1999_clover-generation-composite"
 ---
 
 # The Clover: a new generation of composite Ge detectors

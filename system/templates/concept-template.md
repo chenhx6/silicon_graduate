@@ -5,11 +5,8 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: ai-draft
-review_status: unreviewed
 concept_type:
-confidence: low
-high_confirmed_by:
-high_confirmed_date:
+confidence:
 tags: []
 ---
 
@@ -29,9 +26,11 @@ tags: []
 
 ## Our Current Position
 
-明确标记为个人判断，不与文献事实混合。
+区分文献事实与 Codex 的判断。依据直接证据、独立性、误差、适用条件和反证填写 `confidence`（`low`、`medium` 或 `high`），说明哪些观测能区分竞争解释。
 
 ## Sources
 
 ## Evolution Log
+
+记录日期、原判断、触发证据与定位、修正理由、新判断和剩余不确定性。
 

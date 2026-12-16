@@ -68,3 +68,10 @@ The ground-state and low-band Jπ labels are often tentative (parentheses), and 
 
 - NNDC ENSDF `225089001,225AC`, official response archived under the raw path above.
 - Original source keys cited by evaluation include 1973Ag01 and 1985Is03; full papers not reread in this task.
+
+## 后续研究笔记（暂定推理）
+
+- [[ac225-ra225-th220-226-parity-doublet-coriolis-boundary|锕系奇 A 核与偶偶钍核的八极宇称伙伴：K=3/2 解耦边界、Coriolis 劈裂与 E1 证据]]
+- [[parity-doublet-e1-unit-boundary|225Ra–225Ac E1 强度单位、约化矩阵元与 CG 边界]]
+- [[parity-doublet-pairing-boundary|225Ra–225Ac 奇 A 宇称双重态配对边界]]
+- [[ac225-parity-doublet-evidence-audit|225Ac 奇 A 宇称伙伴：评价能级、E1 与阻塞推断边界]]

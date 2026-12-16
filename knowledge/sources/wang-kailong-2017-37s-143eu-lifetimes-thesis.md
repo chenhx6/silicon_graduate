@@ -17,6 +17,12 @@ raw_file: "raw/theses/degree-dissertation/王凯龙.pdf"
 raw_sha256: "40d2f25e02a988d964506b2713fd8c1e85c5768f132f92781cb278d150b70925"
 raw_storage_status: archived-local
 archive_required: true
+school: "中国科学院大学"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页图像列中国科学院大学、王凯龙、37S 与 143Eu 题名及理学博士，第3页英文题名页确认学校及 2017 年5月。"
+citation_key: "wang_2017_37s-143eu-lifetimes"
 ---
 
 # ³⁷S 和 ¹⁴³Eu 低激发态寿命的实验研究

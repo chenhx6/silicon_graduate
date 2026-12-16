@@ -48,3 +48,7 @@ Comparing `Q` across detectors without matching energy and cuts can confuse sens
 - [[jones-2002-calibration-compton-polarimeters]]
 - [[go-2024-demonstration-nuclear-gamma-ray-polarimetry-cdte]]
 - [[longfellow-2026-gretina-energy-ordering-polarization]]
+
+## 相关研究与核验线索
+
+- **低能门限与偏振灵敏度**　⁴⁶Ti 的已知跃迁可核对分析度符号，¹²⁵Te 的硅散射体研究则比较低能门限对偏振计性能的影响。 [[ti46-linear-polarization-proton-scattering|A. Gallmann（1971）]]、[[ohya-1989-sili-polarimeter-te125|S. Ohya（1989）]]

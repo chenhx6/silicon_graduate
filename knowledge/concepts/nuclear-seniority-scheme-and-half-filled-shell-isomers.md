@@ -75,3 +75,9 @@ In this wiki, seniority scheme energy multiplets, fractional parentage $B(E2)$ s
 - [[book-jain-nuclear-isomers]]: A. K. Jain, B. Maheshwari, A. Goel, *Nuclear Isomers: A Primer*, Springer (2021), Ch. 3 & Ch. 5.
 - [[book-heyde-nuclear-physics-concepts]]: K. L. G. Heyde, *Basic Ideas and Concepts in Nuclear Physics*, Ch. 8 (The Nuclear Shell Model).
 - Racah, G., *Theory of Complex Spectra. III*, Phys. Rev. 63, 367 (1943).
+
+## 相关研究与核验线索
+
+- **钯同位素的异能态与 E2 相消**　¹²⁸Pd 的异能态与弱 E2 退激可检验同壳层相消。¹²⁹Pd 可能发射中子的异能态来自 jj46 壳模型预言。 [[watanabe-2013-128pd-126pd-isomers-n82|H. Watanabe（2013）]]、[[yuan-2016-southeast-132sn-129pd-isomer|Cenxi Yuan（2016）]]
+- **N = 50 同中子素的资历数守恒**　用寿命和分支比提取 B(E2) 后，可沿同中子素链检验单 j 壳的填充规律。⁹⁴Ru 和 ⁹⁵Rh 的偏离还需比较资历数混合与壳外轨道贡献。 [[ley-2025-n50-seniority-lifetime-thesis|Mario Ley（2025）]]
+- **丰中子锡的半满壳 E2 相消检验**　¹³⁶Sn 的 6⁺→4⁺ 强度偏离单轨道半满壳的相消预期。结合 ¹³⁸Sn 的延迟级联，可检验多轨道计算中调整中子相互作用的效果。 [[simpson-2014-136sn-138sn-seniority-isomers|G. S. Simpson（2014）]]、[[maheshwari-2015-sn-isomers-effective-interaction|Bhoomika Maheshwari（2015）]]

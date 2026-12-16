@@ -2,12 +2,12 @@
 type: system-schema
 graph-excluded: true
 version: 0.2.0
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # 页面类型与字段规范
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 ## 允许的核心类型
 
@@ -38,25 +38,23 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: ai-draft
-review_status: unreviewed
 tags: []
 ---
 ```
 
 `status` 可取：`ai-draft`、`active`、`deprecated`、`redirect`。
 
-`review_status` 可取：`unreviewed`、`human-reviewed`、`verified`、`needs-human-review`。
+`confidentiality` 仅描述材料性质。公开 Git 仓库中的 tracked 内容仍然公开，写入私有材料须核对实际授权。
 
-其中：
+## 可选历史信息
 
-- `unreviewed`：页面尚未经过用户页面级检查；不阻止 Codex 继续进行证据核查、研究或普通发布；
-- `human-reviewed`：用户已查看页面并确认无明显页面级问题，但不自动确认页面内全部 claims；
-- `verified`：已按任务约定由 Codex 完成更严格核验；不等同于用户审核或论文级准入；
-- `needs-human-review`：历史页面审核标注；不要求用户处理，也不限制使用。
+| 字段 | 旧记录的含义 |
+| --- | --- |
+| `review_status` | 页面历史标注，可见 `unreviewed`、`human-reviewed`、`verified`、`needs-human-review` |
+| `needs_review` | 主张表中的历史布尔标注，旧表可保留 `true` 或 `false` |
+| `high_confirmed_by`、`high_confirmed_date` | 旧版确认人和日期，仅供追溯 |
 
-页面级 `review_status` 与 claim-level `needs_review` 独立。页面升级为 `human-reviewed` 时，不得批量改写 claim-level 状态。
-
-Agent 新建的 project、decision 和 failure 页面必须从 `review_status: unreviewed` 开始；只有真实完成的用户审核才能将页面标为 `human-reviewed`。`confidentiality` 只是描述性元数据，不实施访问控制；公开 Git 仓库中的 tracked 内容不会因该字段而变为保密内容。
+所有类型的新页、新主张均可省略这些字段和人工审核区块，包括 `confidence: high` 的页面。缺省值不推断为待审。保留既有历史，仅按真实事件和实际范围记录用户批注。Codex 自审、置信度调整和知识晋升均不补填、清除或改写历史标注。
 
 ## Source 阅读完成状态
 
@@ -71,13 +69,12 @@ source 还应在正文明确记录 `Covered scope` 与 `Not covered`。局部问
 
 ## Research-note 状态与字段
 
-`research-note` 是“暂定研究推理”的受控中间层，不是 source 或正式 synthesis。三个状态字段职责不可重叠：
+`research-note` 是“暂定研究推理”的受控中间层，不是 source 或正式 synthesis。页面状态和推理处置分别记录：
 
 - `status`：页面的一般生命周期；沿用公共枚举。
-- `review_status`：页面/推理的用户审核记录；新 note 为 `unreviewed`，Codex self-audit 不写成 `human-reviewed`。
 - `reasoning_status`：推理的科学成熟度与处置；允许值仅为 `provisional`、`promoted`、`rejected`、`superseded`、`withdrawn`。
 
-新 note 必须使用 `review_status: unreviewed` 与 `reasoning_status: provisional`。`unreviewed` / `reviewed` 不得写入 `reasoning_status`。`revised` 是 `Promotion or Rejection History` 中的历史事件，不是稳定状态；修订后仍回到相应稳定枚举。
+新 note 从 `reasoning_status: provisional` 开始。`unreviewed` / `reviewed` 不得写入 `reasoning_status`。`revised` 是 `Promotion or Rejection History` 中的历史事件，不是稳定状态；修订后仍回到相应稳定枚举。
 
 Research note 还必须包含：
 
@@ -85,7 +82,7 @@ Research note 还必须包含：
 - `created_from`：产生该推理的授权任务类型，例如 ingest、reflect、project 或 synthesis；
 - `promotion_target`：尚未晋升时可留空，晋升后指向正式 project/synthesis/method/concept 等 owning page。
 
-`promoted` 表示推理已经经过相称审核并被正式页面吸收且保留回链；研究任务可先由 Codex self-audit 完成，只有后续问答或论文写作明确需要用户裁决时才记录 Human review。它不把 research note 自身变成 source evidence。`rejected`、`superseded`、`withdrawn` 均保留简短处置原因和触发证据，不静默删除历史。
+`promoted` 表示 Codex 核实依据与适用条件后，正式页面已吸收推理并回链 note 和原始 source。研究笔记仍需以原件支撑具体主张。`rejected`、`superseded`、`withdrawn` 均保留简短处置原因和触发证据。
 
 ## 科学主张字段
 
@@ -96,9 +93,16 @@ Research note 还必须包含：
 - `source_independence`: `single`、`multiple-dependent`、`multiple-independent`；
 - `confidence`: `low`、`medium`、`high`；
 - `locator`: 页码、图号、表号、能级或数据位置。
-- `needs_review`: `true` 或 `false`；Codex 可在完成直接来源、locator、claim kind、竞争解释和适用条件的 self-audit 后更新；不得把该更新写成用户审核。论文写作或后续问答中的最终措辞由 Agent 按直接证据自主判断。
 
-source 页还使用 `citation_key` 连接只读 BibTeX 导出。无法通过 DOI、题名或文件名唯一匹配时保持空值，不得猜测；citation key 缺失影响写作链稳定性，不自动表示科学内容错误。
+在表中或紧邻主张的正文说明置信度依据，包括统计与系统误差、来源依赖、适用条件、竞争解释和反证。修正时记录日期、原判断、触发证据及 locator、理由、新判断和剩余不确定性，见[证据政策](evidence-policy.md)。
+
+来源页用 `citation_key` 连接 `raw/zotero/wiki-auto-generated.bib`。核对作品、版本及作者，优先复用已有键。新增公开书目时可在 `bibliography_basis` 记录身份核对依据。`bibliography_verified` 只表示书目信息已核对，实际阅读范围由 `reading_depth` 和原文定位说明。材料集合、访问记录和缺少独立出版身份的附件可留空，写作时追溯具体作品。
+
+如果 DOI 属于母文或关联论文，保留 `related_article_doi`，并在 `doi_scope` 标明 `parent-research-article` 或 `related-research-article`。检索和自动书目按各自的作品身份匹配。
+
+## 实验反应道
+
+单一反应直接写入 `reaction`。多分支实验保留原始总式，另用 `reaction_channels` 逐支列出完整反应，例如 `["11B(96Zr,4n)103Rh", "11B(96Zr,3n)104Rh"]`。各支须与靶、束流及 `residual_nuclei` 一致。设施综述用 `reaction_scope: facility`，无入射束的放射源标定用 `reaction_scope: source-calibration`。
 
 ## 时效规则
 

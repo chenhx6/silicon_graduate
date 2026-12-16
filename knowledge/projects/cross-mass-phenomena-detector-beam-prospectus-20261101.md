@@ -432,3 +432,7 @@ statistical sensitivity remain to be calculated.
 This project is a Codex-generated L3 prospectus and remains `unreviewed`. It deliberately
 contains bold hypotheses and design inferences; source facts, model interpretations and
 future experiment predictions are kept in separate rows.
+
+## 相关研究与核验线索
+
+- **从束流径迹到硅探测器配对**　用 PPAC 外推斜靶顶点时，漏层和对齐会改变位置误差。课程缺少与双面硅条探测器逐事件对应的径迹，顶点约束对跨层配对的改善来自模拟。 [[li-zhihuan-ppac-tracking-and-vertex-20261202|李智焕课程 PPAC 定时门、缺层径迹与斜靶顶点]]、[[li-zhihuan-ppac-dssd-pairing-20261203|李智焕课程 PPAC 顶点协方差与 DSSD 跨层配对]]

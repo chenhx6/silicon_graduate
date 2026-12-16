@@ -128,3 +128,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py rainbow \
 - [[linear-momentum-transfer-and-incomplete-fusion]]：掠射角附近的擦边碰撞是不完全熔合（ICF）和破裂反应（Breakup）的主产区；
 - [[multi-nucleon-transfer-and-deep-inelastic-collisions]]：多核子转移反应截面的角分布峰位严格定域在 Blair 掠射角 $\theta_{1/4}$ 处；
 - [[charged-particle-identification-and-stopping-power]]：在掠射角处测量的反应产物依赖 $\Delta E - E$ 望远镜进行单同位素鉴别。
+
+## 相关研究与核验线索
+
+- **弹性散射损失的通量**　光学势的虚部描述弹性道的通量损失，McIntyre 参数化则从掠射分波附近的吸收变化入手。按分波求和得到的总反应截面还包括熔合以外的通道。 [[optical-model-potential-and-reaction-cross-section|Nuclear optical model potential (OMP), S-matrix transmission and reaction cross sections]]、[[heavy-ion-mcintyre-s-matrix-and-reaction-cross-section|Heavy-ion strong absorption McIntyre S-matrix parameterization, transmission coefficients and total reaction cross section inversion]]
+- **核彩虹的角分布**　半经典偏转函数的极值给出彩虹角。极值两侧的轨道发生干涉，在实测角分布中可寻找对应的艾里极小，并检查吸收对其可见度的影响。 [[heavy-ion-optical-rainbow-scattering-and-airy-structure|Heavy-ion optical model nuclear rainbow scattering, semiclassical deflection singularity and Airy structure]]

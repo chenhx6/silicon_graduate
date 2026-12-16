@@ -83,3 +83,7 @@ Nomura 等人基于相对论密度泛函与 $sdf$-IBFM 模型，分析富中子�
 ## Review Status
 
 Codex source self-audit；所有新 claim 保持 needs_review: true。
+
+## 后续研究笔记（暂定推理）
+
+- [[octupole-boson-condensation-and-sdf-ibm-mapping|八极玻色子凝聚、sdf-IBM 代数映射与反射不对称相变]]

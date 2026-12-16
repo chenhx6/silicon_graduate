@@ -55,3 +55,7 @@ sources: [book-iaea-reaction-data-handbook, book-bertulani-nuclear-reactions, bo
 - [[gilbert-cameron-composite-level-density-and-shell-damping]]：Gilbert-Cameron 能级密度与壳阻尼.
 - [[oslo-method-level-density-and-gamma-strength-function]]：奥斯陆方法能级密度与强度函数.
 - [[giant-resonances-and-deformation-splitting]]：巨共振动力学与形变分裂.
+
+## 相关研究与核验线索
+
+- **强度函数的归一条件**　中质量核俘获截面约束强度函数与能级密度的积分。跨反应比较还需检查光中子、光散射和俘获数据的归一模型。 [[gardner-gardner-1979-medium-mass-strength-functions|D. G. Gardner（1979）]]、[[mccullagh-chrien-1979-photon-strength-survey|C. M. McCullagh（1979）]]

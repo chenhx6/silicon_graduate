@@ -13,22 +13,26 @@ authors: ["Jun Chen", "Balraj Singh"]
 journal: Nuclear Data Sheets
 year: 2020
 volume: 164
-pages: 1-364
+pages: "1--477"
 doi: 10.1016/j.nds.2020.01.001
 canonical_source: "https://doi.org/10.1016/j.nds.2020.01.001"
-citation_key: ""
+citation_key: "chen_2020_data-sheets"
 raw_file: "raw/papers/gpt/query/20261107-continuation-G17/nds-2020-chen-singh-98mo-adopted.pdf"
 raw_sha256: "f98dc0ebd7a111083492fd25710268093d37c40bc45b33b1507704428d8c9bf6"
 archive_required: true
 nuclei: ["98mo", "98nb", "98zr"]
 tags: ["nuclear-data-evaluation", "ensdf", "adopted-levels", "lifetimes", "98mo"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "Crossref 记录给出全卷 1–477 页。原件是 98Mo 的 ENSDF 评价摘录，首页列 Chen、Singh 和 NDS 164, 1 (2020)。"
 ---
 
 # Chen & Singh 2020：98Mo 评价能级寿命与跃迁几率全量核查
 
 ## Bibliographic Record
 
-Jun Chen, Balraj Singh, *Nuclear Data Sheets for A=98*, Nuclear Data Sheets **164** (2020) 1–364. DOI: 10.1016/j.nds.2020.01.001.
+Jun Chen, Balraj Singh, *Nuclear Data Sheets for A=98*, Nuclear Data Sheets **164** (2020) 1–477. DOI: 10.1016/j.nds.2020.01.001.
 文献截止日期为 2020-02-15，含 2021-05-06 修改批注（主要涉及 787.4 keV $2^+ \to 734.8\text{ keV } 0^+$ 的 $B(E2)$ 修正及 2002Zi06 库仑激发分析）。
 底本为直接从 NNDC ENSDF 服务器下载的官方 Adopted Levels and Gammas 出版 PDF（51 物理页，661,175 字节，SHA-256: `f98dc0ebd7a111083492fd25710268093d37c40bc45b33b1507704428d8c9bf6`），归档于 `raw/papers/gpt/query/20261107-continuation-G17/`。
 

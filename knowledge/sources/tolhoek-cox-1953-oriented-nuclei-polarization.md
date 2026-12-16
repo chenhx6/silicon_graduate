@@ -2,7 +2,7 @@
 type: "source"
 title: "Angular distribution and polarization of gamma radiation emitted by oriented nuclei"
 title_original: "Angular distribution and polarization of gamma radiation emitted by oriented nuclei"
-authors: ["H. A. Tolhoek and J. A. M. Cox"]
+authors: ["H.A. Tolhoek", "J.A.M. Cox"]
 aliases: ["tolhoek-cox-1953-oriented-nuclei-polarization"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "a488b87752e81456ac9e689c47b848caaacae8b5e01edac853f6c8964a65d184"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0031-8914(53)80010-8"
+journal: "Physica"
+volume: "19"
+pages: "101--119"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "tolhoek_1953_angular-distribution-polarization"
 ---
 
 # Angular distribution and polarization of gamma radiation emitted by oriented nuclei

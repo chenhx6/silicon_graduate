@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261107-continuation-G17/wisniewski-2018-fipps-
 raw_sha256: "b06ee81b988e9e81b7223c35698a07c26cca473cad744ab020d9dd7a8f744459"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Acta Physica Polonica B"
+volume: "49"
+pages: "547"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "wisniewski_2018_evolution-collectivity-fipps"
 ---
 
 # Evolution of γ Collectivity — (n, γ) Spectroscopy of ⁹⁸Mo with FIPPS

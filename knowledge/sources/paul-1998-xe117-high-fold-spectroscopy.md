@@ -2,7 +2,7 @@
 type: "source"
 title: "High-fold γ-ray spectroscopy of 117Xe"
 title_original: "High-fold γ-ray spectroscopy of 117Xe"
-authors: ["E. S. Paul et al."]
+authors: ["E.S. Paul", "H.C. Scraggs", "A.J. Boston", "D.B. Fossan", "K. Hauschild", "I.M. Hibbert", "P.J. Nolan", "H. Schnare", "J.M. Sears", "I. Thorslund", "R. Wadsworth", "A.N. Wilson", "J.N. Wilson"]
 aliases: ["paul-1998-xe117-high-fold-spectroscopy"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "db6359060104cd18de6e4e0664400b3fc49473d5ab5520230048cfd2846e65e7"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0375-9474(98)00587-9"
+journal: "Nuclear Physics A"
+volume: "644"
+pages: "3--28"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "paul_1998_fold-ray"
 ---
 
 # High-fold γ-ray spectroscopy of 117Xe

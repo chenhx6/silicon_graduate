@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Odd-odd triaxial nuclei chiral minimum energy path (MEP) and instanton quantum tunneling action solver"
-aliases: [chiral-mep, instanton-tunneling, chiral-tunneling-splitting, large-amplitude-chiral-motion, odd-odd-chiral-tunneling]
+aliases: ["chiral-mep", "instanton-tunneling", "instanton chiral tunneling splitting", "large-amplitude-chiral-motion", "odd-odd-chiral-tunneling"]
 created: 2026-11-04
 updated: 2026-11-04
 status: ai-draft

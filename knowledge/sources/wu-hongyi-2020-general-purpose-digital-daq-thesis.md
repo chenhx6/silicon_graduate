@@ -190,3 +190,7 @@ R3补读：G49定向研学；总控核PDF53–56、104–109、127–128，
 ## Non-source Notes and Follow-up
 
 本页未修改 raw、BibTeX、index、overview 或共享方法页。视觉抽查：正文 PDF p.48（Pixie-16 系统图）和 p.1 题名页可读；PDF 页数由 `pdfinfo` 核对为 143。2021 年数字化论文应标记为 related/dependent source，不能计为独立性能验证。
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-rewrite-digital-implementation-reference-20261113|A130数字实现参考：统一记号、数据头与证据入口]]

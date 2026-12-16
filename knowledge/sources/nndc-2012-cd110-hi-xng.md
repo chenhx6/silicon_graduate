@@ -74,3 +74,8 @@ Band labels, multipolarities and source assignments are evaluation fields based 
 ## Review Status
 
 Codex source self-audit; not `human-reviewed`.
+
+## 后续研究笔记（暂定推理）
+
+- [[cd110-relative-strength-boundary-047|110Cd HI,XNG相对强度与Roy Table 1的证据边界]]
+- [[cd110-branch-normalization-boundary|110Cd 分支归一化与 Roy B(E2) 中心值边界]]

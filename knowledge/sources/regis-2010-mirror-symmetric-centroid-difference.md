@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1016/j.nima.2010.07.047"
 raw_file: "raw/papers/detectors/detector/LaBr3/2010_Régis et al_The mirror symmetric centroid difference method for picosecond lifetime.pdf"
 raw_sha256: 5011b3a78bf2b041126a602c536f3acfe5730cfae3cb2ddabc1049be85d41204
 archive_required: true
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "622"
+pages: "83--92"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "regis_2010_mirror-symmetric-centroid"
 ---
 
 # The mirror symmetric centroid difference method for picosecond lifetime measurements via γ–γ coincidences using very fast LaBr₃(Ce) scintillator detectors

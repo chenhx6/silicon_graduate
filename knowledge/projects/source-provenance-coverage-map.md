@@ -17,7 +17,7 @@ This page is a deliberate graph-owner registry for source pages that were previo
 
 ## Registry rule
 
-A source is listed here when no domain page currently links to it. The hub is an intentional inbound edge so source discoverability is not confused with scientific relevance. Domain ownership can later be refined without changing source identity or review status.
+This list preserves the original coverage audit. Follow the current links from the relevant nucleus, experiment, method or model to see how a source is used. Assess independence by checking the underlying experiment or calculation.
 
 ## Research Question
 
@@ -106,4 +106,4 @@ When a source gains a justified nucleus, band, method, experiment or project own
 
 - These links resolve graph discoverability; they do not clear claim-level `needs_review` or page-level `review_status`.
 - Sources with no unique Zotero citation key remain explicitly tracked in the citation-key audit; no key is guessed here.
-- The three unresolved reaction strings (`xn`, `xnyp`, `xnyalpha`) remain channel-underdetermined and are not treated as balanced reactions.
+- The original audit recorded three inclusive reaction labels. The experiment pages now list the measured branches separately for [[atlas-gammasphere-rdds-103rh-104rh-zr96-330mev|103,104Rh]], [[lnl-gasp-ii-plunger-pd110-si28-125mev|the 125 MeV plunger run]] and [[lnl-gasp-isis-pd110-si28-132mev|the 132 MeV run]].

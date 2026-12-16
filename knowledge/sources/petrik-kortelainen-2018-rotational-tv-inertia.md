@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.97.034321
 arxiv: 1709.08534v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.97.034321
-citation_key: ""
+citation_key: "petrik_2018_thouless-valatin-rotational"
 raw_file: raw/papers/gpt/query/20261108-r2-g39-fam-ng/petrik-2018-thouless-valatin-rotational-inertia-fam.pdf
 raw_sha256: 6036ed6c1ccaae0800ce1632ecae0a51e4424613ab93d272f10dab5d5d61bb74
 raw_storage_status: archived-local
@@ -30,6 +30,10 @@ models: [skm-star, hfb, fam-qrpa]
 observables: [rotational-inertia, induced-current]
 methods: [finite-amplitude-method, zero-frequency-response]
 tags: [doctoral-foundations, thouless-valatin, pairing, linear-response]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 时间反演不变的静态态，也需要时间奇的动态响应

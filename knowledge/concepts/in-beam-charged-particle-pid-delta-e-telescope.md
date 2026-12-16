@@ -97,3 +97,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py pidtele --preset gas_silicon
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **三层硅望远镜的粒子鉴别**　把停在第二层和进入第三层的粒子分别处理，再逐道检查两支能谱之和。比较不同能损鉴别方法时，应对两者使用相同的穿透条件。 [[li-zhihuan-three-layer-silicon-pid-20261202|李智焕实验课三层硅望远镜的分支粒子鉴别与能损验收]]

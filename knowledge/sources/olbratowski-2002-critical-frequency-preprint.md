@@ -66,15 +66,19 @@ Crossref及作者机构网页把这一早期稿关联到*Phys. Rev. Lett.* **93*
 
 对给定源模型，约束Routhian导数为
 
-$$\omega_s={s_s\over\mu-\mathcal J_s},\qquad
-\omega_l={s_l\over\mu-\mathcal J_l},\qquad
-\omega_m(\mu-\mathcal J_m)=0.$$
+$$
+\omega_s=\frac{s_s}{\mu-\mathcal{J}_s},\qquad
+\omega_l=\frac{s_l}{\mu-\mathcal{J}_l},\qquad
+\omega_m(\mu-\mathcal{J}_m)=0.
+$$
 
 这里I=μω，μ的单位是ℏ²/MeV；stationarity先保证共线，不能把所有planar根也强定μ=𝒥_m或正平行。于是aplanar分支取μ=𝒥_m，
 
-$$\omega_c=\sqrt{\left({s_s\over\mathcal J_m-\mathcal J_s}\right)^2+
-\left({s_l\over\mathcal J_m-\mathcal J_l}\right)^2},\qquad
-\omega_m=\pm\sqrt{\omega^2-\omega_c^2}.$$
+$$
+\omega_c=\sqrt{\left(\frac{s_s}{\mathcal{J}_m-\mathcal{J}_s}\right)^2+
+\left(\frac{s_l}{\mathcal{J}_m-\mathcal{J}_l}\right)^2},\qquad
+\omega_m=\pm\sqrt{\omega^2-\omega_c^2}.
+$$
 
 源单位为s用ℏ、𝒥用ℏ²/MeV，ω用MeV/ℏ。代入s_s=5.43、s_l=5.00、三𝒥=8.5/31/20得到ℏω_s=.241333、ℏω_l=.454545、ℏω_c=.514639MeV。atℏω=.50此模型无real m分量；at.60模型有ℏω_m≈.308459MeV、|I|=18.6ℏ。它不是实际HF解/误差或实验spin映射。
 
@@ -82,7 +86,9 @@ $$\omega_c=\sqrt{\left({s_s\over\mathcal J_m-\mathcal J_s}\right)^2+
 
 Fig6绘制的是扣除刚体参考后的E−I²/(2𝒥_m)，不是Routhian E−ω·I。把上述aplanar分支代入E=½Σ𝒥_kω_k²及I=𝒥_mω，得到
 
-$$E-{I^2\over2\mathcal J_m}=-{1\over2}\left[{s_s^2\over\mathcal J_m-\mathcal J_s}+{s_l^2\over\mathcal J_m-\mathcal J_l}\right]\simeq-1.791584\;\mathrm{MeV}.$$
+$$
+E-\frac{I^2}{2\mathcal{J}_m}=-\frac{1}{2}\left[\frac{s_s^2}{\mathcal{J}_m-\mathcal{J}_s}+\frac{s_l^2}{\mathcal{J}_m-\mathcal{J}_l}\right]\simeq-1.791584\;\mathrm{MeV}.
+$$
 
 这解释源图经典水平线的量身份；在不同核或量子谱中不能直接沿用该常数。独立review以给定ω的Routhian和给定I的Hamiltonian两条约束变分路线核局部曲率，25项有界控制通过；这是本源声明模型的代数/局部检验，不认证实际HF收敛、RPA零模或实验spin。
 
@@ -107,3 +113,8 @@ P0: none identified（版本/字面歧义已隔离）。P1：Eq7/参数/替代�
 ## Archive Recovery History
 
 2026-10-28：从 `tmp/day24-critical-tac-007/arxiv-0211075v1.response` 恢复同一 PDF 字节流至 `raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/olbratowski-2002-critical-frequency-arxiv-v1.pdf`。复制前目标路径不存在；归档副本 `%PDF-1.4`、4 页、252547 bytes，SHA-256 `3cc0000405bb8360d0b7112fbd6d6a3811546091dee182da2b44be071c8bbffb`，与实际读本逐字节一致。此恢复只改变存储身份，不改变 source 的版本、locator、review flags 或 2004 VoR 未读边界。
+
+## 后续研究笔记（暂定推理）
+
+- [[n75-3d-tac-source-contrast-day26|N=75 的 3D-TAC 来源对读：Starosta 2001 与 Olbratowski 2002 v1]]
+- [[tac-frequency-unit-boundary|132La 3D-TAC 临界频率的单位与参数敏感性边界]]

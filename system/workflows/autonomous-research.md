@@ -2,12 +2,12 @@
 type: system-workflow
 graph-excluded: true
 operation: autonomous-research
-updated: 2026-11-27
+updated: 2026-12-16
 ---
 
 # Autonomous Research：L0-L4 科研自治
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 本文件是 Wiki 科研自治等级、升级条件、问题状态、每周自测和用户数据关口的唯一 canonical owner。其它治理文件只做路由。Docker 的运行权限不表示科学自治等级；L0–L4 仍按本文件和用户授权推进。
 
@@ -25,7 +25,7 @@ updated: 2026-11-27
 
 所有 L0–L4 研究单元遵守 [`system/path-contract.md`](../path-contract.md)：source、project、evidence map、research prospectus、问题修订和可复用研究结论写入 `knowledge/`；`outputs/` 只保存研究报告、审计、readiness、run receipt、调度状态和 `outputs/plans/` 计划书。报告里的 durable knowledge delta 必须能回链到 canonical `knowledge/` 页面；报告不能成为唯一知识副本。
 
-## Codex self-audit 与后续用户裁决
+## Codex 自主判断与纠错
 
 Codex 默认自主完成普通摄入、locator 复核、低风险纠错、关联固化、L3/L4 研究和候选问题记录。Codex self-audit 必须检查直接来源、locator、claim kind、证据层级、竞争解释、source lineage、适用条件和失败条件，并把判断写入对应报告或 source/project 页面。
 
@@ -33,7 +33,7 @@ Codex 默认自主完成普通摄入、locator 复核、低风险纠错、关联
 - `human-reviewed` 只记录真实用户审核事件，Codex self-audit 不伪装成该事件；
 - 权限、ACL、项目配置、用户 raw、不可逆操作和外部状态变化仍按各自安全边界处理。
 
-Codex self-audit 可以依据直接证据更新 `needs_review` 和 confidence 的技术记录，但必须保留证据边界，不能设置 `human-reviewed`。论文写作或后续问答中的最终措辞由 Agent 按直接证据自主判断。
+Codex 自主阅读原件，检查独立约束、统计与系统误差、适用范围和反证。与旧结论冲突时核对版本、约定与共享数据，必要时复算。按结果更新置信度及问答或论文措辞，记录旧判断、触发证据与 locator、理由、新判断和未决问题。历史标注不随自审改写。
 
 ## L2 默认研究学习闭环
 
@@ -71,7 +71,7 @@ L2 内可以围绕一个直接相邻问题继续求证，不新增 L2.5：
 
 ## 问题严重度与状态
 
-P0/P1 表示重要程度，不自动等于等待用户逐项处理。每个重要问题记录受影响 claim、状态、验证依据、隔离措施和下一步。
+P0/P1 按实际证据缺口、科学风险和影响范围安排 Codex 核验。每个重要问题记录受影响 claim、状态、验证依据、隔离措施和下一步。
 
 允许状态：
 
@@ -86,7 +86,7 @@ P0/P1 表示重要程度，不自动等于等待用户逐项处理。每个重�
 - `safe-suspended`
 - `formal-review-required`（历史值，仅保留记录；不产生人工审核门槛）
 
-来源身份/哈希无法确认、关键数值或 locator 无法追溯、数据安全/权限/Git/raw 异常、用户数据可能被破坏属于技术 hard P0，必须阻止 finalization/push。科学措辞越级、争议、partial/stopped 研究状态和未触发的用户审核由 Codex self-audit 降级、隔离并记录，不单独阻止发布。
+来源身份/哈希无法确认、关键数值或 locator 无法追溯、数据安全/权限/Git/raw 异常、用户数据可能被破坏属于技术 hard P0，必须阻止 finalization/push。Codex 纠正超出证据的措辞，记录争议、适用边界和 partial/stopped 的原因。已隔离的科学缺口可随成果发布。
 
 ## L3：课题调查与假设研究
 
@@ -96,7 +96,7 @@ P0/P1 表示重要程度，不自动等于等待用户逐项处理。每个重�
 - `自动选择一个 L3 pilot`；
 - 授权摄入或每周自测发现高价值问题，并满足下述升级条件。
 
-状态为 `active-L3`、`safe-suspended`、`awaiting-milestone-review`、`completed` 或 `abandoned`。`awaiting-milestone-review` 只在后续问答/写作需要用户裁决时使用；普通研究完成 self-audit 后即可进入 `completed`。状态绑定具体研究问题，不扩散到无关任务。
+当前状态为 `active-L3`、`safe-suspended`、`completed` 或 `abandoned`，绑定具体研究问题。旧值 `awaiting-milestone-review` 仅供追溯。恢复时按实际证据、未完成动作与授权继续，完成自审后即可进入 `completed`。
 
 ### L3 升级条件
 
@@ -159,7 +159,7 @@ L4 执行前核对数据真实存在、身份、路径、单位、误差与使�
 - `continuation-audit`：续跑既有 P0/P1、来源谱系或 locator 审计，只在产生新的决策相关信息时占用温故槽，不计为新知轮次；
 - `maintenance`：状态对账、低风险格式或普通元数据维护，不计入周测，也不得借此升级 L3/L4。
 
-重要问题必须至少满足一个硬条件（关键事实/解释存在实质来源冲突、缺失原始证据可能改变结论或 human-review、分析不可复现且影响推断、同位素/同中子素比较可区分竞争解释，或新高质量证据可能显著限制现有结论）。措辞、格式、别名和低影响元数据不得升级为 L3/L4。
+重要问题必须至少满足一个硬条件（关键事实/解释存在实质来源冲突、缺失原始证据可能改变结论或置信度、分析不可复现且影响推断、同位素/同中子素比较可区分竞争解释，或新高质量证据可能显著限制现有结论）。措辞、格式、别名和低影响元数据不得升级为 L3/L4。
 
 ### 全局选题与双槽位
 
@@ -192,7 +192,7 @@ L4 对公开数值或可靠模拟可以在具备数据身份、参数、代码�
 
 周测 automation 只产生经过 Codex self-audit 的结果；通过 H3 和仓库发布检查后，按持续授权进行正常非 force push；存在技术 hard P0、检查失败或远端异常时保留本地 WIP。科学 partial/stopped 和未触发的用户审核不单独阻止发布。无实质变化时只输出可核验回执，不制造空提交。
 
-### 审核报告与 checkpoint
+### 自审报告与 checkpoint
 
 每次完成都在任务中形成报告；有实质修改时同时创建 `outputs/self-tests/YYYY-MM-DD-<topic>.md`，依次包含 `Selection audit`、范围、P0、P1、低风险摘要/链接、验证与研究摘要、L3/L4 状态、文件/Git/检查状态。`Selection audit` 必须记录运行类型及是否计入周测、候选覆盖类别、两个槽位的选择结果、核心来源指纹及近期重叠、冷却例外/deferred 原因、本轮新增知识和 belief-revision 结果。
 
@@ -204,7 +204,7 @@ L4 对公开数值或可靠模拟可以在具备数据身份、参数、代码�
 
 WIP 创建或 amend 成功后，即使不准备 push，也必须按 `check.md` H3 完成 post-commit reconciliation：用实际 branch + subject（subject 取自 HEAD）核对报告、Active handoff 和 WIP queue，把提交前的 `planned` / `expected checkpoint` 未来时态改为实际本地 WIP 状态；需要修正时 amend 同一个 WIP 一次并重跑 H3。WIP 自身不得在其包含的文件中记录自己的精确 hash；最终 hash 只在任务回执中报告。
 
-若后续发生用户审核，按用户意见进行定向 review-finalization；普通 Codex self-audit 完成后即可将 WIP amend 为 `Finalize weekly self-test YYYY-MM-DD: <topic>`，并在远端无漂移且 H3/发布检查通过时自动 fast-forward main 并 push。未完成技术 hard P0 时保留本地；科学 partial/stopped 不影响已校准结果发布。论文级最终措辞仍须通过 paper evidence gate。
+Codex 对后续反馈中的科学主张回查原件，按证据决定修正范围。完成 self-audit 后即可将 WIP amend 为 `Finalize weekly self-test YYYY-MM-DD: <topic>`，并在远端无漂移且 H3/发布检查通过时自动 fast-forward main 并 push。未完成技术 hard P0 时保留本地；科学 partial/stopped 不影响已校准结果发布。论文级最终措辞仍须通过 paper evidence gate。
 
 ## 共同停止条件
 

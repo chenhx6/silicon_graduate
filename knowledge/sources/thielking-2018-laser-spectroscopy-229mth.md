@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "thielking_2018_laser-spectroscopic-characterization"
 ---
 
 # Laser spectroscopic characterization of the nuclear-clock isomer 229mTh

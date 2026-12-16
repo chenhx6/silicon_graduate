@@ -114,3 +114,9 @@ $$I_{\text{tot}} = I_\gamma \cdot (1 + \alpha_{\text{tot}})$$
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
 - [[nuclear-experiment-methods-and-data-analysis-courses-20261201]] — EURICA 教学例覆盖事件组装、定时修正和 addback，可对照峰旁能量窗、随机时间窗及 Radware 基本式的适用条件。
+
+## 相关研究与核验线索
+
+- **瞬发门、延迟门和随机符合**　按束流时间结构选择瞬发窗与延迟窗，另用按有效窗宽归一的旁带估计随机符合。若旁带仍含异能态衰变尾部，扣除时会损失真实延迟事件。 [[in-beam-prompt-delayed-time-gating-and-random-subtraction|In-beam detector array coincidence prompt-delayed time gating, accidental background difference subtraction and isomer isolation]]
+- **跨设备符合的有效曝光**　配对不同设备的时间戳前，要检查时钟清零、停束和采集间断。缩放瞬发窗与随机窗的计数时，还需核对两套设备同时有效的时段。 [[li-zhihuan-multistream-timing-and-coincidence-20261202|李智焕实验课多设备时钟、符合窗与有效曝光]]
+- **裂变碎片中铌同位素的谱线归属**　¹⁰⁷Nb 可用质量数、电荷数选门与三重 γ 符合互证。¹⁰⁴Nb 的 157.0 和 185.5 keV 线则借助互补 La 碎片的符合关系和相对产额定位。 [[wang-enhong-2015-neutron-rich-fission-fragments|Enhong Wang（2015）]]、[[wang-jianguo-2010-high-spin-103-104nb-140pm|王建国（2010）]]

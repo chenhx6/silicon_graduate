@@ -231,3 +231,8 @@ Christoph B. Hinke，*Spectroscopy of the doubly magic nucleus 100Sn and its dec
 ## 2026-11-22 — GSI 学位论文原页复核
 
 实际 107 页。PDF 69（印 59）Table 5.1 是 MLH 中计算的母、子、孙与本底事件分解。PDF 72（印 62）Table 5.2 是 100In γ 峰事件及按两种多极性假定作转换修正后的绝对强度。PDF 87（印 77）用 1.16(20) s 半衰期和单通道假定下的 3.29(20) MeV β 端点导出 \(B_{\rm GT}=9.1^{+4.8}_{-2.3}\)。附录 A.1（PDF 95–99）给有限相关窗的多代衰变似然，A.2（PDF 100–101）分列 SIMBA 植入硅和 β 吸收硅规格。
+
+## 后续研究笔记（暂定推理）
+
+- [[gt-ga-quenching-and-double-beta-inapplicability|Gamow-Teller（GT）巨共振、有效轴矢量耦合常数g_A介质淬灭与双贝塔衰变不适用性边界：质量数标度q(A)、2p-2h张量极化与0nu beta beta动量解耦]]
+- [[100sn-decay-response-closure-experiment-20261101|100Sn B(GT) 联合响应闭合实验：endpoint、branching 与 isomer 的同一事件合同]]

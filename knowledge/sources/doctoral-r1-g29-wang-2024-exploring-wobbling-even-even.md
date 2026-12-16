@@ -16,7 +16,7 @@ volume: 859
 pages: '139131'
 doi: 10.1016/j.physletb.2024.139131
 canonical_source: https://doi.org/10.1016/j.physletb.2024.139131
-citation_key: ''
+citation_key: "wang_2024_exploring-wobbling-motion"
 raw_file: raw/papers/gpt/query/20261108-foundations-G29/wang-2024-exploring-wobbling-even-even.pdf
 raw_sha256: 77d21f7239346ea03ef356309c877d96add3aa4d6ec485696b4e5117b5f57b21
 raw_storage_status: archived-local

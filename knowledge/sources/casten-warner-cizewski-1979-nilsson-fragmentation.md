@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "572-574"
 archive_required: true
 tags: ["nilsson-model", "transfer-reactions"]
+doi: "10.1007/978-1-4613-2940-4_45"
+pages: "573--575"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "casten_1979_systematics-fragmentation-nilsson"
 ---
 
 # Casten 等 1979：A≈190 区 Nilsson 强度碎裂的求和口径

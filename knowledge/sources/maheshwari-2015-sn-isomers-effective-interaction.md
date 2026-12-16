@@ -17,7 +17,7 @@ pages: 024321
 doi: 10.1103/PhysRevC.91.024321
 arxiv: 1502.02859v1
 canonical_source: "doi:10.1103/PhysRevC.91.024321"
-citation_key:
+citation_key: "maheshwari_2015_isomers-neutron-rich"
 raw_file: raw/papers/gpt/query/20261107-round2-sn136-seniority/maheshwari-2015-6-isomers-sn-effective-interaction.pdf
 raw_sha256: 9265e5f2542c1959831a17597d7cbfceccbc2a06a5bf58fd2ccd2ded5b4f6049
 archive_required: true

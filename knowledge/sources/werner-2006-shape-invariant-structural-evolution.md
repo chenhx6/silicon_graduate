@@ -23,6 +23,11 @@ raw_sha256: 2c1d669b4bc962edf03e778f57ac339b882393041a3e4f6f59688675960cad9a
 archive_required: true
 nuclei: [152gd, 154gd]
 tags: [quadrupole-invariants, phase-transition, excited-zero-plus-states]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按原件题名页、署名、刊名、卷期和印年著录。"
+citation_key: "werner_2006_structural-evolution-shape"
 ---
 
 # Werner 等（2006）的四极不变量与 Gd 结构演化

@@ -16,6 +16,12 @@ raw_file: "raw/papers/gpt/query/20261119-pdm-delta-broad/arxiv-2012.00343v2.pdf"
 raw_sha256: ca58922d6ef36dc13c024e54fa1bc8e2d5244c9f8d2f4665b9e6bfea5ab52874
 archive_required: true
 arxiv: 2012.00343v2
+authors: ["S. Guo", "C. M. Petrache"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "guo_2020_comment-multiple-transverse"
 ---
 
 # Guo and Petrache - Comment on the 183Au polarization uncertainties

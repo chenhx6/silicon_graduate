@@ -871,3 +871,11 @@ source中心R314=.91/R255=.92给a314≈−.09871365/a255≈−.08726689，均为
 实际E2 admixture可有rank4与干涉，energy-dependentfinitegeometry与fADO也会改关系。真正下一步是取得两branch的matchedgate/父态feeding、δ/响应与jointCov，保留原角测量的联合信息；没有这些输入时只用本节作必要合同检查，不裁决sourceJ6或新J7。
 
 [23-check程序](../../system/scripts/day14_128i_common_parent_angular.py)、[前提输入](../../outputs/learning-daily/20261014-DAY14-week-two-spectrum-to-level-scheme-exam-run-02/128i-common-parent-angular-input.json)和[审计](../../outputs/learning-daily/20261014-DAY14-week-two-spectrum-to-level-scheme-exam-run-02/128i-common-parent-angular-audit.json)保存逐Mi有理系数、source/helperhash、中心与两种chosen正布居例。Decision: **supports** 共有parent的conditional联合角判据；**limits** kinematic候选自动当datafit、中心sign不满足自动当实验排除或samelevel当samegatepopulation。Formal14 21/24、completed14/partial15不变。
+
+## 相关研究与核验线索
+
+- **俘获谱的同位素归属**　氧样品借助参照谱辨认残余氢线，钆样品结合照射时间和能量组合区分相邻同位素的级联。 [[lone-inglis-1979-o18-thermal-capture|M. A. Lone（1979）]]、[[spits-et-al-1979-gd153-isotope-assignments|A. M. J. Spits（1979）]]
+- **评价能级与实测跃迁的对应**　把门谱中的跃迁同 ENSDF 或 XUNDL 对照时，先核对母能级、末态与 γ 能量，再保留原记录中自旋宇称、多极性和暂定指认的限定符。 [[ensdf-format-semantics-and-level-scheme-crosswalk|国际核结构与衰变数据网 ENSDF 格式语义与能级纲图自动对账指南]]
+- **¹⁹⁶Au 光中子群的能级归属**　同一实验用多条入射线复查中子群能差。部分峰可能含多个态，图与正文对两组近邻能级的对应也有出入。 [[berant-birenbaum-moreh-1979-au196-photoneutron-levels|Z. Berant（1979）]]
+- **镭同位素近重合的 α 强线**　²⁰⁹Ra 和 ²¹⁰Ra 的强 α 线在早期报告中能量重合。可用通向 ²⁰⁶Rn 激发态的弱 α–γ 符合核对归属，并区分评价版本中的 α 能量与衰变 Q 值。 [[ensdf-ra210-alpha-2025-and-2014|²¹⁰Ra 的 ENSDF α 能量与半衰期评价版本]]、[[hessberger-gsi-ra-alpha-gamma-fine-structure|Heßberger 等 GSI 镭同位素 α–γ 符合与近重合强线]]
+- **⁹⁸Ru 弱级联与自旋指认**　⁹⁸Rh 衰变的符合门支持 ⁹⁸Ru 中 403 和 419 keV 弱线的归属，部分 4⁺ 态的自旋另有双中子转移反应角分布约束。 [[valbuena-2020-ru98-beta-decay-thesis|Sally Valbuena（2020）]]

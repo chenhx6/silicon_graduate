@@ -67,7 +67,7 @@ $$
 
 $$
 \frac{dm_P}{dn}=e^{-x}(1-x),\quad
-n_{\rm crit}=\frac{1}{\tau_P},\quad
+n_{\mathrm{crit}}=\frac{1}{\tau_P},\quad
 m_{\max}=\frac{1}{e\tau_P}\quad(\tau_P>0).
 $$
 
@@ -96,7 +96,7 @@ $$
 
 $$
 q=ne^{-n\tau_P},\qquad
-m_{\rm approx}=\frac{q}{1+q\tau_N}.
+m_{\mathrm{approx}}=\frac{q}{1+q\tau_N}.
 $$
 
 推导分两步：首先对原始泊松流应用理想可扩展模型得到均值 $q$；**再假设**第二级入口是速率为 $q$ 的泊松流，于是第二级接受周期平均为 $\tau_N+1/q$。第二步是重新泊松化（Poissonization）近似，真实第一级输出的到达间隔受到筛选，已经不是泊松过程。对非泊松 renewal 输入，忙期结束后的平均剩余等待时间一般不等于 $1/q$，只知道均值 $q$ 不足以求出第二级损失。
@@ -106,7 +106,7 @@ $$
 此近似在 $\tau_P=0$ 或 $\tau_N=0$ 的退化情况下分别还原单级公式。其自身低率展开为
 
 $$
-m_{\rm approx}=n[1-n(\tau_P+\tau_N)+O((n(\tau_P+\tau_N))^2)] .
+m_{\mathrm{approx}}=n[1-n(\tau_P+\tau_N)+O((n(\tau_P+\tau_N))^2)] .
 $$
 
 这是**近似代入式**的展开，不能据此声称真实串联的有效死时间总是两级之和；忙窗口可能重叠。实际链路需要明确先后顺序、窗口是否并行、拒绝时是否重触发、时间戳定义、幅度依赖与缓冲行为，再用相应的更新过程或事件模拟验证。当前模块没有实现这些链路的精确解，`hybrid.live_time_fraction` 仅为近似输入接受率，不能直接当作设备实测 wall-clock live time。
@@ -118,8 +118,8 @@ $$
 若一个事件要求前方 $T_-$、后方 $T_+$ 均无其它输入脉冲，且输入为平稳泊松流，则
 
 $$
-P_{\rm isolated}=e^{-n(T_-+T_+)},\qquad
-R_{\rm isolated}=nP_{\rm isolated}.
+P_{\mathrm{isolated}}=e^{-n(T_-+T_+)},\qquad
+R_{\mathrm{isolated}}=nP_{\mathrm{isolated}}.
 $$
 
 计算器仅采用 **$T_-+T_+=2T_p$** 的假定，故返回 $1-e^{-2nT_p}$ 和 $ne^{-2nT_p}$。这是泊松窗口规则下的结果；$2T_p$ 不自动等于所有成形器的拒绝窗口，更没有普适的 $T_w=2.5T_p$ 定律。译本 PDF/印刷 p.217 对有效整形处理时间使用其具体定义的 $T_w+T_p$，也说明窗口须按逻辑确定。
@@ -128,7 +128,7 @@ $$
 
 ### 弹道亏损与电荷丢失
 
-弹道亏损（ballistic deficit）是有限电荷收集时间的脉冲通过特定滤波器后，峰高相对理想瞬时电荷输入减小；响应依赖收集电流波形与滤波器，而不是只依赖一个通用时间比。依据译本 PDF/印刷 p.176、式 (4.9)，本页撤回旧版无滤波器条件的 $\Delta V/V\approx(t_{\rm drift}/\tau_s)^2/6$。
+弹道亏损（ballistic deficit）是有限电荷收集时间的脉冲通过特定滤波器后，峰高相对理想瞬时电荷输入减小；响应依赖收集电流波形与滤波器，而不是只依赖一个通用时间比。依据译本 PDF/印刷 p.176、式 (4.9)，本页撤回旧版无滤波器条件的 $\Delta V/V\approx(t_{\mathrm{drift}}/\tau_s)^2/6$。
 
 Shockley–Ramo 定理把漂移电荷、速度及加权场联系起来；电流符号还取决于读出电极/电流方向约定。它不是漂移时间或弹道亏损数值系数的替代计算。完整电荷收集、正确极零补偿、适当采样点等理想条件下，足够长的梯形平顶可使测量对收集时间涨落不敏感。译本 PDF/印刷 p.193 同时说明平顶长度会影响噪声，实际传递函数也有非理想因素。
 
@@ -161,7 +161,7 @@ python3 system/scripts/analysis/detector_deadtime_pileup_correction_calculator.p
 python3 -m unittest discover -s system/tests -p test_detector_deadtime_models.py -v
 ```
 
-在该理想算例中（**计算输出，不是实测**），非麻痹输出约 23076.9 cps，麻痹输出约 22224.5 cps；假定 $2T_p=8\,\mu{\rm s}$ 时孤立概率约 0.786628、孤立输入率约 23598.8 cps。$m=22000$ cps、$\tau_P=10\,\mu{\rm s}$ 的两根约为 29569.2 cps 与 238211.8 cps，相差约 8.06 倍。这些数字只验证给定模型计算，不验证某台仪器的真实响应。
+在该理想算例中（**计算输出，不是实测**），非麻痹输出约 23076.9 cps，麻痹输出约 22224.5 cps；假定 $2T_p=8\,\mu\mathrm{s}$ 时孤立概率约 0.786628、孤立输入率约 23598.8 cps。$m=22000$ cps、$\tau_P=10\,\mu\mathrm{s}$ 的两根约为 29569.2 cps 与 238211.8 cps，相差约 8.06 倍。这些数字只验证给定模型计算，不验证某台仪器的真实响应。
 
 实现验证包括：
 
@@ -196,3 +196,7 @@ python3 -m unittest discover -s system/tests -p test_detector_deadtime_models.py
 ## Evolution Log
 
 - 2026-11-02: 修正麻痹/非麻痹名称对应，撤回未经证实的作者对立，核验选页原件，明确级联公式的重新泊松化近似性质，并修正 HPGe 空穴漂移方向。
+
+## 相关研究与核验线索
+
+- **用脉冲发生器测量活时间**　比较已知注入脉冲数与谱中记录的脉冲数，可估计注入点之后的记录损失。把校正用于真实事件前，需检查脉冲是否经过相同的触发、堆积拒绝和采集逻辑。 [[in-beam-pulser-injection-live-time-calibration|In-beam high-rate pulser injection live-time calibration, cascaded pileup-ADC dead-time compensation and compound error propagation]]

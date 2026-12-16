@@ -13,7 +13,7 @@ title_original: "Nuclear Dynamics with Hadronic and Photonic Probes: A Comprehen
 year: 2026
 canonical_source: "https://doi.org/10.17615/1vm0-8v43"
 doi: "10.17615/1vm0-8v43"
-citation_key: ""
+citation_key: "saracino_2026_dynamics-hadronic-photonic"
 raw_file: "raw/theses/gpt/learning-daily/20261107-campaign-G12/datacite-10.17615-1vm0-8v43.json"
 raw_sha256: "757ab015e4188398720e717e98ee0f0d9f1c0a108263b13a53bcab16f244f60b"
 authors: ["Antonella Saracino"]
@@ -21,6 +21,11 @@ tags: ["phd-thesis", "unc-chapel-hill", "64cu", "102ru", "nrf", "scissors-mode",
 nuclei: ["64cu", "102ru"]
 experiments: []
 models: []
+school: "University of North Carolina at Chapel Hill"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "仅核书目。DataCite DOI 题录及同一学位论文的 ProQuest 预览摘要支持题名、署名、学校与年份。正文尚未取得。"
 ---
 
 # Saracino2026博士论文：取得题录，正文尚未取得

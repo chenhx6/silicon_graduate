@@ -168,3 +168,12 @@ REX-ISOLDE 束、硅探测器与 MINIBALL 提供粒子–γ 符合产额。GOSIA
 - 将 GA13-D21-1 的 224Ra 与 220Rn 的 ΔE(I) 数列及排他性判定改为第4页对文献 [7] 能级系统学的定性援引。将 Rn 的 Q₃ 随自旋衰减改为本文报告的与常值相容。图4形状示意保留模型限定。
 - GA13-D19-1 中的 2.15σ、Alaga 比值在 0.1% 内符合，以及两处历史审计所写的 ZQ₂Q₃ 增强 1.72 倍，均无原文验证。矩阵元比可追到表1的 315(6) 与 199(3)，显著性与吻合精度需另行计算并说明误差假定。第4页援引的是奇质量 Ra 的约 50 keV 量级，比较号待核该页，225Ra 的 55 keV 不能按此件著录。第1页的 100–1,000 倍是文献讨论的理论灵敏度量级。
 - PDF 第1页的 3B、第2页的 γ 和宇称乱码、第3页表1的限号与指数及图3根号式、第5页的束流电荷态字符均需查对应原页。当前可保留清晰段落与可辨表项，破损公式及不清楚的符号不据文本补写。
+
+## 后续研究笔记（暂定推理）
+
+- [[odd-a-octupole-spectroscopic-factors-and-core-polarization|奇-A 八极带中的单粒子转移谱因子与核芯极化]]
+- [[odd-odd-octupole-simplex-signature-coupling-and-decoupling|奇奇变形核八极四重态中的单纯形—旋称耦合与退耦常数]]
+- [[droplet-model-macroscopic-dipole-and-isospin-cancellation|液滴模型中子皮厚度与同位旋非对称性对宏观电偶极矩的跨区调控]]
+- [[octupole-transition-density-vibrational-vs-pear-rotor|E3跃迁电荷密度分布与多声子/转子拓扑裁决：微观RPA 208Pb对决永久梨形转子224Ra]]
+- [[cross-mass-octupole-collectivity-evidence-ladder-20261104|跨质量区八极集体性四级证据阶梯与微观反射不对称性综合]]
+- [[odd-a-actinide-octupole-schiff-moment-perturbation-sum-rules|奇-A 变形核内禀八极形变对原子 Schiff 矩的微观微扰求和规则]]

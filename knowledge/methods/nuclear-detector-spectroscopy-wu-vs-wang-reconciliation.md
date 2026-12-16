@@ -76,3 +76,9 @@ tags: [hpge-detectors, radiation-detectors, detector-physics, wu-vs-wang, in-bea
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **气体探测器的定位与增益**　在多丝正比室和漂移室中，电子漂移与丝附近的雪崩倍增分别影响位置重建和信号幅度。比较径迹探测器时需分别评估漂移时间标定与增益变化。 [[mwpc-drift-chamber-electrostatic-field-and-avalanche|MWPC and drift chamber electrostatic fields, Townsend avalanche and space-time calibration]]
+- **晶体谱仪的分辨率与天然线宽**　弯晶和平晶谱仪的比较区分了峰宽与峰位精度。锕系元素的 K 系 X 射线分析用邻近 γ 线标定仪器展宽，再提取天然线宽。 [[kane-1979-neutron-capture-instruments|W. R. Kane（1979）]]、[[barreau-et-al-1979-actinide-x-ray-precision|G. Barreau（1979）]]
+- **位置分辨与探测效率的参考样本**　课程用排除待测层的径迹外推估计 PPAC 效率，还在硅条探测器中保留多种相容配对。比较两类探测器时，应说明参考样本如何选取以及多解事件如何计数。 [[experimental-nuclear-data-analysis-course-first-pass-20261202|核物理实验数据处理课程六章逐课核读]]

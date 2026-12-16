@@ -118,3 +118,10 @@ Day25末节列的744/907/1042/1180 keV、0.11(3)/0.10(2)/0.09(2)/0.07(3) e²b²�
 对[[roy-2011-cd110-systematics-antimagnetic]]打印Eqs.1、3–5的固定参数计算，16→24时R/I为18.27%→26.21%，而增量ΔR/ΔI为42.10%，二者不能混称。此literal实现的24态B(E2)=0.01280 e²b²，原Table1为0.06(2)，故不认证已完整复现Fig.4；bandhead与spin映射仍需确认。sin⁴θ在90°→15°固定幅度下降222.85倍，不是20倍，也不是已测核态角轨迹。
 
 [[zhang-2019-104pd-pnc-antimagnetic-rotation]] PDF p4 Fig.3、pp5–7说明104Pd正常对齐贡献增加仍可伴随E2快速下降；其固定ε2=0.18计算失败后，作者拟合随频率减小的形变路径。故核芯/normal-alignment贡献、Qeff和形变相干幅度是不同输入，不能从110Cd缓降解释推出全部Cd/Pd的普适平台。新内容为Codex self-audit，保持`needs_review: true`，不提升人审或恢复历史013认证。
+
+## 相关研究与核验线索
+
+- **反磁转动候选带的寿命检验**　¹⁴²Eu 和 ¹⁰⁵Cd 都可用寿命检验带内 E2 强度随自旋的变化，双剪刀闭合与核芯转动的份额依赖模型。 [[ali-2017-eu142-antimagnetic-rotation|Sajad Ali（2017）]]、[[choudhury-2010-105cd-antimagnetic-rotation|Evidence of antimagnetic rotation in odd-A 105Cd]]
+- **钌和钼的反磁转动候选**　¹⁰⁰Ru、¹⁰¹Ru 和 ⁹⁷Mo、⁹⁹Mo 的题录将反磁转动列为可能解释。逐带检验双剪刀闭合还缺少这些条目的寿命和 B(E2) 数据。 [[chauhan-2024-101ru-amr-metadata|Pooja Chauhan（2024）]]、[[chauhan-2025-100ru-amr-metadata|Pooja Chauhan（2025）]]、[[joshi-2026-97-99mo-amr-metadata|Renu Joshi（2026）]]
+- **钯同位素反磁转动的题录范围**　高自旋谱学题录涉及 ¹⁰⁷Pd 和 ¹⁰⁸Pd，反磁转动系统学题录覆盖质量数 103、105、107、109 的奇质量钯核。两项题录都不足以判定 ¹⁰⁸Pd 的带组态。 [[pohl-1996-107108pd-highspin-metadata|metadata record（1996）]]、[[qiao-2025-pd-systematic-amr-metadata|metadata record（2025）]]
+- **¹⁰⁵Cd 的奇中子阻塞与双剪刀构型**　忽略配对的倾斜轴推转计算中，阻塞 h₁₁/₂ 奇中子仍允许对称双剪刀构型。相关评论仅核实了题录，具体异议须回到正文判断。 [[zhao-2012-105cd-cdft-antimagnetic|P. W. Zhao（2012）]]、[[roy-2013-105cd-amr-comment-metadata|Santosh Roy（2013）]]

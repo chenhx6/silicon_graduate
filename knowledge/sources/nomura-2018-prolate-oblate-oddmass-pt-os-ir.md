@@ -2,7 +2,7 @@
 type: "source"
 title: "Prolate-to-oblate shape phase transitions in neutron-rich odd-mass nuclei"
 title_original: "Prolate-to-oblate shape phase transitions in neutron-rich odd-mass nuclei"
-authors: ["K. Nomura et al."]
+authors: ["K. Nomura", "R. Rodríguez-Guzmán", "L. M. Robledo"]
 aliases: ["nomura-2018-prolate-oblate-oddmass-pt-os-ir"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "75e21d1b36729770d29c605e22429db45f21a9adc76a5ee8a4cb6b7da770e6da"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1103/PhysRevC.97.064314"
+journal: "Physical Review C"
+volume: "97"
+pages: "064314"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "nomura_2018_prolate-oblate-shape"
 ---
 
 # Prolate-to-oblate shape phase transitions in neutron-rich odd-mass nuclei

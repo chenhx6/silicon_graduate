@@ -18,6 +18,11 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "6a3a3dcffe4b3c3045391316f379c5c900df71e68869f3b56a67bd0aaba4f445"
 raw_storage_status: archived-local
 archive_required: true
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "ray_2020_quasi-band"
 ---
 
 # Quasi-γ band in 114Te

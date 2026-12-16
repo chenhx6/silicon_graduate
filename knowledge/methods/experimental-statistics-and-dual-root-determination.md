@@ -84,3 +84,9 @@ $$\sigma_Y^2 = \sum_{i=1}^m \sum_{j=1}^m \frac{\partial f}{\partial X_i} \frac{\
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **同一观测对应异号混合比**　O09 注入算例分别改变连续误差模型与泊松共享计数，检验有竞争根时判定符号和达到指定精度的限制。 [[pado-o09-forbidden-root-20261210-source|原 P–ADO O09 的窗外精确根与重复精度上界]]、[[pado-poisson-overlap-alias-20261209-source|P–ADO 反号同点的共享泊松计数界]]
+- **混合比分支跨越无穷远**　¹⁶⁶Er 的定向核拟合给出跨无穷的区间。Dufour 定理说明在局部不可辨识及共同支持等条件下，统一覆盖为何可能要求无界集合。 [[dufour-1997-impossibility-unbounded-confidence-sets|Some Impossibility Theorems in Econometrics with Applications to Structural and Dynamic Models]]、[[marshak-1985-er166-nuclear-orientation-mixing-ratios|H. Marshak（1985）]]
+- **自旋假设下仍保留的多解**　⁶⁷Zn 的方向关联和 ⁴¹Ca 的角分布联合偏振拟合都给出竞争分支，比较拟合优劣前应固定所用自旋宇称。 [[bargholtz-1973-zn67-gamma-angular-correlations|Chr. Bargholtz（1973）]]、[[ca41-angular-distribution-linear-polarization|C J Lister（1980）]]

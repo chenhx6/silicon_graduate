@@ -59,6 +59,12 @@ def doi_id(value):
                    str(value).strip(), flags=re.I).lower().rstrip(".,;")
     return value if re.fullmatch(r"10\.\d+/[^\s]+", value) else ""
 
+def source_doi(meta):
+    """A review attachment or an access record can name another work's DOI."""
+    if meta.get("doi_scope") in ("parent-research-article", "related-research-article"):
+        return ""
+    return doi_id(meta.get("doi", ""))
+
 
 def arxiv_id(value):
     value = re.sub(r"^(?:arxiv:|https?://arxiv\.org/(?:abs|pdf)/)", "",
@@ -491,7 +497,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                 warnings.append({"source": relative, "kind": "source-parse", "errors": errors})
             src = {"path": relative, "title": str(meta.get("title_original") or meta.get("title") or page.stem),
                    "authors": meta.get("authors", []), "year": str(meta.get("year", "")),
-                   "doi": doi_id(meta.get("doi", "")), "arxiv": arxiv_id(meta.get("arxiv", "")),
+                   "doi": source_doi(meta), "arxiv": arxiv_id(meta.get("arxiv", "")),
                    "citation_key": meta.get("citation_key", ""), "reading_depth": meta.get("reading_depth", ""),
                    "source_type": str(meta.get("source_type", "")),
                    "journal": str(meta.get("journal", "")), "aliases": meta.get("aliases", []),

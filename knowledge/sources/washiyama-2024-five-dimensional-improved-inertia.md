@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.109.L051301
 arxiv: 2403.00214v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.109.L051301
-citation_key: ""
+citation_key: "washiyama_2024_five-dimensional-collective"
 raw_file: raw/papers/gpt/query/20261108-r2-g43-new-collective-response/washiyama2024-5dch-lqrpa.pdf
 raw_sha256: effef84db32ee4729b4400598af831895ad42fbb460eb431159fe53d0a182dc7
 raw_storage_status: archived-local

@@ -22,6 +22,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-cubiss-at-au-crosswalk/m
 comparison_manifest_sha256: 0c7c346870ae85228c46cf4c3ab36f9765d6adee3f16ec4f812334e27c4f4ebf
 nuclei: ["178Au", "174Ir", "195At", "197At", "199At", "217At", "218At", "219At"]
 tags: ["ISOLDE", "RILIS", "decay-tagging", "hyperfine-structure", "charge-radii", "octupole", "thesis"]
+school: "University of York"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 James Gerald Cubiss、At 与 178Au 题名、约克大学博士学位及 2017 年5月。"
+citation_key: "cubiss_2017_source-laser-isotopes"
 ---
 
 # Cubiss 2017：At 激光谱和 ¹⁷⁸Au 异能态选择性衰变

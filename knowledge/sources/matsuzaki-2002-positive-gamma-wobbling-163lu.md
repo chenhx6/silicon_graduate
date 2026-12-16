@@ -22,6 +22,11 @@ raw_sha256: 49bcf5e774dfe3777529965ad02076dec5456af8623df1bac546c1b78dc5f2e1
 archive_required: true
 nuclei: [163lu, 147gd]
 tags: [random-phase-approximation, wobbling, effective-inertia, alignment]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "matsuzaki_2002_wobbling-motion-atomic"
 ---
 
 # Matsuzaki 等（2002）的正 \(\gamma\) 摆动响应

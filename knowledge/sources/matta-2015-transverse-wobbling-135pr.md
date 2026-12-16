@@ -229,3 +229,7 @@ Supports/limits：保留作者的支持或反对解释，并将逐线测量、�
 - 路径 `raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_physrevlett.114.082501.pdf`
 - SHA-256 `97ceb912c6ae2c185a2a8ac1d3066f24588af146a8307c9d52bc596db330fa80`
 - 实读 通读物理第1至6页的提取文本，包括正文、式（1）、表 I、图1至图5的图注与提取标签、作者脚注和文献 [1] 至 [26]。五幅图的图注均可读，原图待核。未提供 Matta 的既有同版覆盖记录，建议以本回执登记预印本 v1 的全文文字覆盖。
+
+## 后续研究笔记（暂定推理）
+
+- [[post-30-day-paper-figure-and-data-contracts|30天后核结构论文的图表与数据合同]]

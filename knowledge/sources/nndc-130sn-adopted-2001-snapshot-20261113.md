@@ -14,7 +14,7 @@ journal: Nuclear Data Sheets
 year: 2001
 volume: "93"
 pages: "33–242"
-doi: "10.1006/ndsh.2001.0011"
+doi: "10.1006/ndsh.2001.0012"
 canonical_source: "B. Singh, Nuclear Data Sheets 93, 33 (2001); NNDC NuDat 3 online snapshot cutoff 11-May-2001"
 citation_key: singh-2001-nds-130sn-adopted
 raw_file: raw/papers/gpt/query/20261113-A130-seniority-check/nudat3-130sn-adopted.html
@@ -31,6 +31,10 @@ models: [spherical-shell-model, seniority-isomers]
 observables: [level-energy, half-life, gamma-energy, transition-multipolarity, b-e2, conversion-coefficient]
 methods: [evaluated-nuclear-structure-data]
 tags: [A130, 130sn, isomers, seniority, b-e2, half-life, nndc, evaluated-data]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "NNDC 参考记录 130049013 和 Crossref 均列 B. Singh，Nuclear Data Sheets 93 (2001) 33–242。原件是 130Sn 评价快照。"
 ---
 
 # NNDC 130Sn 采用能级与衰变数据（2001年评价快照）
@@ -38,7 +42,7 @@ tags: [A130, 130sn, isomers, seniority, b-e2, half-life, nndc, evaluated-data]
 ## Bibliographic Record
 
 - **数据来源**：美国布鲁克海文国家实验室国家核数据中心（NNDC）NuDat 3 数据库在线抓取快照。
-- **评价依据与发表信息**：Balraj Singh, *Nuclear Data Sheets for A = 130*, Nuclear Data Sheets 93, 33–242 (2001), DOI: 10.1006/ndsh.2001.0011。
+- **评价依据与发表信息**：Balraj Singh, *Nuclear Data Sheets for A = 130*, Nuclear Data Sheets 93, 33–242 (2001), DOI: 10.1006/ndsh.2001.0012。
 - **文献截断日期（Cutoff Date）**：2001 年 5 月 11 日。
 - **本地归档文件**：`raw/papers/gpt/query/20261113-A130-seniority-check/nudat3-130sn-adopted.html`（36,108 字节，SHA-256: `5ebd6fc678cdd6af703981f7e3fba424fb5bb5ae3f2fad6a6efacc4c9404932c`）。
 - **时间界限声明**：本记录创建于 2026 年 11 月 13 日，反映 2026 年从 NNDC 镜像获得的 2001 年基线评价数据；严禁将获取时间误称为“2026 年新实验”或“最新已验证评价数据”。

@@ -95,3 +95,7 @@ In the author version, Table VI (PDF p.8) predicts \(B(E3;15/2_4^-\!\to9/2_1^+)=
 - [[gaffney-2013-pear-shaped-rn-ra]]
 - [[nomura-2017-odd-mass-gamma-soft-shape-transitions]]
 - [[shape-observable-matrix]]
+
+## 后续研究笔记（暂定推理）
+
+- [[odd-a-octupole-coriolis-inversion-and-parity-decoupling-oscillations|奇 A 八极反射不对称诱发的科里奥利反转与宇称退耦振荡]]

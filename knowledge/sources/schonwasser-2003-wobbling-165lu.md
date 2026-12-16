@@ -161,3 +161,9 @@ Keep TSD2 and TSD3 evidence strength separate in later synthesis.
 | SC03-D18-1 | **superseded**：旧关于“证据完全受制于先验假设”的断言降格，由SC03-D18-2/3分层记录作者报告的DCO大解与类比选择依据。 | task-correction | superseded-interpretation | 本段D18-2/3；旧lu-ta-wobbling-lineage-result-027 | true |
 | SC03-D18-2 | 本文Table 1报告TSD2到TSD1连接线DCO分析采纳的大解给出E2份额约92.3%，对应B(E2_out)/B(E2_in)约为0.16-0.22；正文说明因未测线偏振，DCO小解（E2份额2.8%，对应33倍B(E2)塌缩）是依据与163Lu同位素性质的类比而排除的。 | source-result-and-method | direct | PDF pp.3-4 Table 1；Sec. 3 | true |
 | SC03-D18-3 | PRM计算支持TSD2为n_w=1横向摆动态，TSD3到TSD1连接线统计量不足以提取DCO比；作者据此提出A=165区存在稳定三轴形变与一/二声子摆动激发的结构解释。 | author-interpretation-boundary | direct-and-boundary | PDF pp.14-16 Figs. 5-6；Sec. 4 | true |
+
+## 后续研究笔记（暂定推理）
+
+- [[tsd-wobbling-vs-core-termination-microscopic-competition|三轴超形变（TSD）摆动激发与核芯非集体带终止的相空间竞争：163-167Lu与169Tm微观演化机制]]
+- [[tsd-wobbling-stability-and-damping-mechanisms|三轴超形变（TSD）能带与摆动声子稳定性演化机制：163-167Lu与169Tm微观淬灭相界]]
+- [[schonwasser-2003-tsd-wobbling-165lu|165Lu 三轴超形变带的摆动指认与八极关联证据边界（Schönwaßer 等，2003）]]

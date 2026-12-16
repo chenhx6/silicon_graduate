@@ -86,3 +86,7 @@ a(d)在d→∞趋A2，若其端点概率密度非零，Jacobian给p(d)∼C/d³�
 
 - [[rezynkina-2017-graphical-extraction-multipole-mixing-ratios]] RZ17-8–12，printed97 Table1/Eqs7–15、printed98 Eq17/Fig3。
 - [[internal-conversion-analysis]]与[[multipole-mixing-ratio]]：相同shell/δ²/选择响应合同，不把概率推导替成实验事实。
+
+## 相关研究与核验线索
+
+- **⁷³As 的内转换反演**　总转换系数按混合比平方加权两个纯多极端点，因此只限制混合幅值，符号需另找干涉观测。 [[jassem-2013-as73-internal-conversion-mixing|F. A. A. Jassem（2013）]]

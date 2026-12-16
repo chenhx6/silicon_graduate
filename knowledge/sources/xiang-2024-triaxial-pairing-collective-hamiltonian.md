@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.109.044319
 arxiv: 2312.01791v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.109.044319
-citation_key: ""
+citation_key: "xiang_2024_coupling-shape-pairing"
 raw_file: raw/papers/gpt/query/20261108-r2-g41-pairing-shape/xiang-2023-collective-hamiltonian-triaxial-pairing-128xe-arxiv2312.01791v1.pdf
 raw_sha256: bc2c7be79c87445bcd14c105971f8c3020cbc2744e9a44575bd77741c8b2a5ba
 raw_storage_status: archived-local
@@ -30,6 +30,10 @@ models: [triaxial-pairing-collective-hamiltonian, pc-pk1, atdhfb-cranking]
 observables: [excitation-energy, be2, rho2-e0]
 methods: [constrained-cdft, collective-quantization, zero-point-energy]
 tags: [doctoral-foundations, pairing-vibration, triaxiality, gamma-softness]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 配对与形状共同运动，并不等于只有一个“配对修正”

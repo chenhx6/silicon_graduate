@@ -2,7 +2,7 @@
 type: "source"
 title: "Detailed study of magnetic rotation in 196Pb"
 title_original: "Detailed study of magnetic rotation in 196Pb"
-authors: ["A. K. Singh et al."]
+authors: ["A.K. Singh", "N. Nenoff", "D. Roßbach", "A. Görgen", "S. Chmel", "F. Azaiez", "A. Astier", "D. Bazzacco", "M. Belleguic", "S. Bouneau", "C. Bourgeois", "N. Buforn", "B. Cederwall", "I. Deloncle", "J. Domscheit", "F. Hannachi", "K. Hauschild", "H. Hübel", "A. Korichi", "W. Korten", "T. Kröll", "Y. LeCoz", "A. Lopez-Martens", "R. Lucas", "S. Lunardi", "H.J. Maier", "E. Mergel", "M. Meyer", "C.M. Petrache", "N. Redon", "P. Reiter", "C. Rossi-Alvarez", "G. Schönwaßer", "O. Stezowski", "P.G. Thirolf", "A.N. Wilson"]
 aliases: ["singh-2002-pb196-magnetic-rotation"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "8c947453473ecd46acb7c10428e00eb987c3e9fa36167d402ba15ad501c4d494"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0375-9474(02)00966-1"
+journal: "Nuclear Physics A"
+volume: "707"
+pages: "3--31"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "singh_2002_detailed-magnetic-rotation"
 ---
 
 # Detailed study of magnetic rotation in 196Pb

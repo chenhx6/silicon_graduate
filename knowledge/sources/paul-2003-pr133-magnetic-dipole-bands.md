@@ -17,6 +17,15 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "69bc480573064a409d9f91f443d3ae79eaddcd549f653a5ec594608747bef66c"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "727"
+pages: "207--219"
+authors: ["E.S. Paul", "S.A. Forbes", "J. Gizon", "K. Hauschild", "I.M. Hibbert", "D.T. Joss", "P.J. Nolan", "B.M. Nyakó", "A.T. Semple", "R. Wadsworth", "L. Walker", "J.N. Wilson", "L. Zolnai"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "paul_2003_magnetic-dipole-bands"
 ---
 
 # Magnetic dipole bands in 133Pr

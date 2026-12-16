@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "seiferle_2019_energy-clock-transition"
 ---
 
 # Energy of the 229Th nuclear clock transition

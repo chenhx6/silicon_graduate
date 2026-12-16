@@ -24,6 +24,7 @@ nuclei: ["45sc"]
 observables: []
 methods: []
 tags: ["45sc", "isomer", "nuclear-clock", "xfel"]
+citation_key: "shvydko_2023_resonant-ray-excitation"
 ---
 
 # Resonant X-ray excitation of the nuclear clock isomer 45Sc

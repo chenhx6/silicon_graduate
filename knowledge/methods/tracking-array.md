@@ -1,7 +1,7 @@
 ---
 type: method
 title: "γ-ray tracking array analysis"
-aliases: [tracking array, gamma-ray tracking array, γ-ray tracking array, GRETINA, AGATA, tracking-array response function]
+aliases: ["tracking array", "gamma-ray tracking array", "γ-ray tracking array", "GRETINA tracking principle", "AGATA tracking principle", "tracking-array response function"]
 created: 2026-07-09
 updated: 2026-10-14
 status: ai-draft
@@ -159,3 +159,7 @@ Lightparticle/重离子信息能改善Doppler（AS21-8），addedmaterial/trigge
 ZL19-6 TableI 2754keV的resolution从.22%至.16%，适用其source/replay配置，σ/FWHM未explicit给出，不能用作所有beamangles的Gaussianσ。环境2754.007(11)keVMgline做energyanchor仍需origin标签，不能作为Eu-sourcebranch求efficiency。
 
 ZL19和CO19互引同dataset、同calibration/velocity与后续simulation，补充的是不同checks，不能多计experiment。Actualrawtrace/config/parameters、percrystalcore/segment/basis及Σ仍是L4packet缺口。
+
+## 相关研究与核验线索
+
+- **分段锗阵列的方向重建**　AGATA 和 GRETINA 都利用晶体分段信息重建 γ 射线的相互作用位置。比较连续角关联或多普勒校正效果时，需采用各次实验实际安装的模块和角度覆盖。 [[agata-advanced-gamma-tracking-array|先进伽马跟踪阵列（AGATA）]]、[[gretina-gamma-ray-energy-tracking-in-beam-nuclear-array|美国伽马射线能量跟踪在束核阵列（GRETINA）]]

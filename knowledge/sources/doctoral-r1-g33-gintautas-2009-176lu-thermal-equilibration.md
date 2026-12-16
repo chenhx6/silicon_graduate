@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.80.015806
 arxiv: 0804.0223v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.80.015806
-citation_key: ''
+citation_key: "gintautas_2009_thermal-equilibration-mixing"
 raw_file: raw/papers/gpt/query/20261108-foundations-G33/gintautas-2009-176lu-thermal-equilibration.pdf
 raw_sha256: abb6c1656b00e5db22c1c4ea19f54dbdc3b9557d7a8665945a7c0400492770d8
 archive_required: true

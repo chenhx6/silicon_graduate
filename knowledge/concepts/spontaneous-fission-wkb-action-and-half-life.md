@@ -109,3 +109,7 @@ For a ground state with zero-point vibration energy $E_0 \approx 0.80\text{ MeV}
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **团簇放射性的非对称裂变路径**　Gogny 平均场计算用八极矩和颈部约束追踪锕系核的极不对称裂变路径。估算 WKB 作用量需要沿整条路径计算势能和惯性。 [[warda-2011-actinide-cluster-radioactivity-gogny|M. Warda（2011）]]

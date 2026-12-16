@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "手征双重势阱量子隧穿、孪生能带能隙ΔE(I)自旋演化与手征振动向静态转动相变动力学"
-aliases: [手征双阱势, 量子隧穿劈裂, 双重带能隙, Delta_E(I), 手征振动, 静态手征转动, 哥氏平面重整, WKB隧穿, 非共面相变]
+aliases: ["手征双阱势", "量子隧穿劈裂", "双重带能隙", "Delta_E(I)", "手征振动与双阱隧穿", "静态手征极限的隧穿劈裂", "哥氏平面重整", "WKB隧穿", "非共面相变", "chiral-tunneling-splitting"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -123,3 +123,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py chvibe -I 16.0 --scan --json
 - [[chiral-geometry-tilted-axis-cranking-and-aplanarity]]：3D TAC 计算得出的手征体积度规 $\mathcal{V}_{\text{chiral}}$ 与此处 1D 双阱平衡角 $\phi_0$ 构成了微观与集体相空间的严格对应；
 - [[davydov-filippov-triaxial-rotor-and-wobbling-dynamics]]：手征双带能隙随自旋下降与横向摆动（TW）能量随自旋下降，在微观上均来源于核子在三轴势场中的离轴定域取向；
 - [[signature-inversion-and-triaxial-pn-interaction]]：手征振动与签名反转（Signature Inversion）在低自旋区相互交织，必须通过 $B(M1)$ 跃迁检验进行严格辨识。
+
+## 相关研究与核验线索
+
+- **求解劈裂的两种近似**　四次双阱的直接对角化可检验半经典隧穿估计的适用区间。比较时需统一坐标、势能和惯量。 [[chiral-quartic-double-well-schrodinger-diagonalization|Chiral collective motion quartic double-well potential 1D Schrödinger equation diagonalization, tunneling splitting and wavefunctions]]、[[odd-odd-chiral-mep-instanton-tunneling|Odd-odd triaxial nuclei chiral minimum energy path (MEP) and instanton quantum tunneling action solver]]

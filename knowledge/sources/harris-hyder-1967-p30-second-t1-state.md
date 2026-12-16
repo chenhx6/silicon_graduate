@@ -2,7 +2,7 @@
 type: "source"
 title: "Second 0+, T=1 level in 30P"
 title_original: "Second 0+, T=1 level in 30P"
-authors: ["G. I. Harris and A. K. Hyder Jr."]
+authors: ["G.I. Harris", "A.K. Hyder"]
 aliases: ["harris-hyder-1967-p30-second-t1-state"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "d17075d6b7516ee42bf65ee3f1080d7df7669e3ccf6ff4ff59db0bf1085dbfe9"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0370-2693(67)90040-8"
+journal: "Physics Letters B"
+volume: "25"
+pages: "210--212"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "harris_1967_second-level"
 ---
 
 # Second 0+, T=1 level in 30P

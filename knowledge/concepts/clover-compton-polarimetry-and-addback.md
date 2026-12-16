@@ -131,3 +131,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py clover \
 - [[directional-angular-correlation-f-coefficients-and-dco-formalism]]：角分布系数 $a_2, a_4$ 只能确定跃迁多极阶数（偶极 vs 四极），必须与此处测得的偏振度 $P$ 联合才能彻底锁定电/磁属性与宇称；
 - [[hpge-digital-pulse-processing-pzc-and-ballistic-deficit]]：Clover 各叶片输出的数字化能量与定时是实施亚微秒跨晶体 Add-Back 积分的电子学基础；
 - [[experimental-uncertainty-propagation-and-double-root-triage]]：偏振度测量是解决多极混合比 $\delta(E2/M1)$ 双实数解退化歧义的最终仲裁法则。
+
+## 相关研究与核验线索
+
+- **Clover 晶间加和的效率**　实测与模拟分别给出峰总比和加和因子，校准时须按单晶直接读出或晶间加和选择对应效率。 [[duchene-1999-clover-composite-ge|G. Duchêne（1999）]]

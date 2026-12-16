@@ -19,6 +19,14 @@ raw_file: "raw/papers/gpt/learning-daily/20261102-poisson-audit/cowan-et-al-1007
 raw_sha256: "618783cfea3355b83423609bde70a4b085762353ffc4386cda2621de295df6dd"
 raw_storage_status: archived-local
 archive_required: true
+journal: "The European Physical Journal C"
+volume: "71"
+pages: "1554"
+citation_key: "cowan_2011_asymptotic-formulae-likelihood"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Asymptotic formulae for likelihood-based tests of new physics

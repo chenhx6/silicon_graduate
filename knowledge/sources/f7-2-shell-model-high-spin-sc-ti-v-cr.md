@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "e5ae858dfb51ab3f53d0c9a09d57bbf4ce8780bfb554c9eda602e81af9363fe0"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "205"
+pages: "257--291"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "sawa_1973_nuclei-spherical-shell"
 ---
 
 # On 1f₇/₂ nuclei: Spherical shell-model states of high angular momentum in ⁴⁵Sc, ⁴⁵˒⁴⁷Ti, ⁴⁹V and ⁴⁹˒⁵¹Cr

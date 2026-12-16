@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.92.034321
 arxiv: 1507.00045v1
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.92.034321
-citation_key: ""
+citation_key: "hinohara_2015_collective-inertia-nambu"
 raw_file: raw/papers/gpt/query/20261108-r2-t05-response-definitions/aps-publication.pdf
 raw_sha256: 764d644a2349235027e15c320d78f15fcd7d8fd264ebe6412fd2b80e1a625f86
 preprint_file: raw/papers/gpt/query/20261108-r2-g39-fam-ng/hinohara-2015-collective-inertia-ng-fam.pdf
@@ -156,3 +156,7 @@ P2/P3：没有用户逐项审核事件；citation key 不猜测；原件不进�
 - 路径 `raw/papers/gpt/query/20261108-r2-t05-response-definitions/aps-publication.pdf`
 - SHA-256 `764d644a2349235027e15c320d78f15fcd7d8fd264ebe6412fd2b80e1a625f86`
 - 实读 通读 PDF 第 1–13 页所给文本，覆盖 §§I–VIII、式 (1)–(82) 的正文脉络、表 I、图 1–6 图注、致谢和参考文献 [1]–[73]。关键定义与数值已按页定位。排版字符、曲线和完整推导未逐项核验。
+
+## 相关研究与核验线索
+
+- **预印本中的推导**　同一工作的预印本读书记录保留表 I 和交叉响应的定位。两版共享推导，证据计数合并。 [[hinohara-2015-ng-inertia-linear-response|Nobuo Hinohara（2015）]]

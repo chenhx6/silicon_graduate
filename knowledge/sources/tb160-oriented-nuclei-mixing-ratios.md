@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1088_0
 raw_sha256: "7358a629714563469c02e3b532b6a44095f0bda2ff78607ada0bcfb294971637"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Journal of Physics A: Mathematical, Nuclear and General"
+volume: "7"
+pages: "1716--1725"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "fox_1974_multipole-mixing-ratios"
 ---
 
 # Multipole mixing ratios of gamma rays emitted in the decay of polarized 160Tb

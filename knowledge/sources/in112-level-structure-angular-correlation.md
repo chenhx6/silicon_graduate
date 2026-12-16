@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "22fd6a5cc1ff69987ba317bec94fb11648d18ecd6d3b78f9819b35dd3470d65a"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "398"
+pages: "493--511"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "kohno_1983_level-doubly-odd"
 ---
 
 # Level structure of the doubly odd nucleus ¹¹²In from the (p, nγ) reaction

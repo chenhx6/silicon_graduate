@@ -94,3 +94,9 @@ MχD 是逐对建立并跨对比较的解释框架，不是由带数量直接定
 - 2026-08-11：加入 Wang 2020 distinct-/same-configuration taxonomy 与 ideal-PRM linking rules；保留 census/provenance 和 fixed-model 边界。
 - 2026-08-11：加入 Guo 2022 `192-200Tl` constrained-RMF screening；把多极小值预测、已观察带与逐对 MχD 证据分层，并保存 `199,200Tl` null controls。
 - 2026-08-11：加入 Bark 2024 `193,194Tl` same-configuration multiple-band ambiguity；明确相近 absolute strengths 也不自动唯一配对。
+
+## 相关研究与核验线索
+
+- **¹²⁶Cs 的多重手征双带候选**　新带来自同一套 NORDBALL 数据的重分析。方向比约束跃迁阶数，四带共有主组态的判断来自投影壳模型。 [[gao-2024-126cs-multiple-chiral-doublets|Evidence for possible multiple chiral doublet bands with identical configuration in the odd-odd nucleus 126Cs]]
+- **多重手征带的组态追踪**　铯同位素的组态固定计算展示了如何跨越能级交叉追踪同一组态。对多准粒子候选带，仍要逐对核实组态和电磁跃迁，才能区分同组态与不同组态的手征双带。 [[multi-quasiparticle-multiple-chiral-doublets-mchid-and-aplanarity|Multi-quasiparticle multiple chiral doublets (MchiD) and aplanar angular momentum geometry]]、[[li-chen-cs-chiral-evolution-and-mchid-contract|Li & Chen：铯同位素手征对称性演化、3DTAC-CDFT 临界频率与 MχD 能面合同]]
+- **偶偶核的相干态与准粒子耦合**　在偶偶核的多准粒子候选带中，广义相干态模型可将两准粒子与质子、中子集体自由度耦合，检验三者形成非平面几何的条件。每对候选带的组态仍需分别核对。 [[raduta-gcsm-chiral-and-triaxial-rotor-contract|A. A. Raduta 广义相干态模型（GCSM）三轴转子与偶偶核手征对称性方法合同]]

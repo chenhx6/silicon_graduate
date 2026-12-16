@@ -19,7 +19,7 @@ arxiv: null
 language: en
 canonical_source: https://doi.org/10.1016/j.physletb.2016.10.020
 zotero_item_key: null
-citation_key: ''
+citation_key: "crider_2016_shape-coexistence-lifetime"
 zotero_uri: null
 library_file: null
 raw_file: raw/papers/gpt/query/20261108-foundations-G26/crider-2016-68ni-shape-coexistence.pdf

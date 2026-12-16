@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1140_e
 raw_sha256: "d2dd4273bcef860611e7874d4ae007a3bfdf76b4ac9a0badf5a24582cf54a450"
 raw_storage_status: archived-local
 archive_required: true
+journal: "The European Physical Journal A"
+volume: "48"
+pages: "83"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "hojman_2012_band-structures-shape"
 ---
 
 # Band structures and shape coexistence in 187Pt

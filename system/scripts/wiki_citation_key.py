@@ -94,6 +94,7 @@ _CHINESE_SURNAME_PINYIN = {
     "于": "yu", "叶": "ye", "程": "cheng", "贺": "he", "柳": "liu",
     "龚": "gong", "石": "shi", "夏": "xia", "方": "fang", "车": "che",
     "强": "qiang", "穆": "mu", "闫": "yan", "岳": "yue", "卢": "lu",
+    "滑": "hua",
     "吕": "lv", "谢": "xie", "苏": "su", "严": "yan", "邹": "zou",
     "汪": "wang", "邵": "shao", "江": "jiang", "孟": "meng",
     "华": "hua", "同": "tong", "雷": "lei", "鞠": "ju",
@@ -113,8 +114,9 @@ def _extract_first_author_surname(authors) -> str:
     if not first:
         return "unknown"
 
-    # Handle "et al." or trailing info
+    # Suffixes do not identify the first author.
     first = re.sub(r',?\s*et\s+al\.?.*', '', first, flags=re.IGNORECASE)
+    first = re.sub(r',?\s+(?:Jr\.?|Sr\.?|II|III|IV)$', '', first)
 
     # Chinese name: try first character
     if any('\u4e00' <= c <= '\u9fff' for c in first):
@@ -272,6 +274,20 @@ _BIBTEX_TYPE_MAP = {
     "journal-article-experiment-and-model": "article",
     "journal-article-theory": "article",
     "journal-article-theory-and-method": "article",
+    "journal-paper": "article",
+    "journal-review": "article",
+    "statistics-journal-article": "article",
+    "preprint-and-journal-article": "article",
+    "theory-method": "article",
+    "experiment-and-formalism": "article",
+    "evaluated-data-review": "article",
+    "tutorial-review": "article",
+    "publisher-note": "article",
+    "erratum": "article",
+    "preprint-theory": "misc",
+    "theory-preprint": "misc",
+    "technical-report": "techreport",
+    "habilitation": "phdthesis",
     "experiment-article": "article",
     "experimental-paper": "article",
     "experimental-paper-with-model-comparison": "article",
@@ -289,9 +305,16 @@ _BIBTEX_TYPE_MAP = {
     "phd-thesis-experiment": "phdthesis",
     "phd-thesis-experiment-and-model": "phdthesis",
     "masters-thesis": "mastersthesis",
+    "masters-thesis-experiment": "mastersthesis",
+    "masters-thesis-experiment-and-method": "mastersthesis",
     "book": "book",
     "book-chapter": "incollection",
+    "laboratory-report": "incollection",
     "conference-proceedings": "inproceedings",
+    "conference-proceedings-chapter": "inproceedings",
+    "conference-paper": "inproceedings",
+    "conference-experiment-model-report": "inproceedings",
+    "thesis-summary": "inproceedings",
     "evaluated-nuclear-data": "misc",
     "evaluated-nuclear-data-object": "misc",
     "software-code": "misc",
@@ -397,6 +420,7 @@ def candidate(meta, catalog):
     elif source_type in ('preprint', 'dataset', 'evaluated-data', 'formal-data'):
         kind = 'misc'
     if (not kind or source_type.startswith(('software', 'bibliographic')) or
+            meta.get('doi_scope') in ('parent-research-article', 'related-research-article') or
             re.search(r'private|internal|unpublished|draft|local|project', source_type) or
             any(meta.get(k) for k in ('private', 'internal', 'confidential', 'unpublished', 'is_private', 'draft')) or
             any(meta.get(k, True) is not True for k in ('public', 'allow_public', 'public_export', 'public_allowed', 'export_allowed')) or
@@ -406,7 +430,7 @@ def candidate(meta, catalog):
     authors = meta.get('authors') or meta.get('author')
     if isinstance(authors, list) and all(isinstance(a, str) and scalar(a) for a in authors):
         authors = _format_authors_bibtex(authors)
-    author = re.sub(r',?\s+et al\.?$', ' and others', scalar(authors), flags=re.I)
+    author = re.sub(r',?\s+(?:and\s+)?et al\.?$', ' and others', scalar(authors), flags=re.I)
     fields = {'author': author, 'title': scalar(meta.get('title_original')) or scalar(meta.get('title')),
               'year': scalar(meta.get('year'))}
     if not author or not title_id(fields) or not re.fullmatch(r'[12]\d{3}', fields['year']):
@@ -434,17 +458,36 @@ def candidate(meta, catalog):
             return 'invalid-arxiv', None
         fields['archiveprefix'] = 'arXiv'
     if kind.endswith('thesis'):
-        fields.setdefault('school', scalar(meta.get('institution')))
+        if not fields.get('school') and scalar(meta.get('report_number')) and verified_public(meta):
+            # Some theses were released as numbered reports by a different institution.
+            kind = 'techreport'
+        else:
+            fields.setdefault('school', scalar(meta.get('institution')))
+            if source_type == 'habilitation':
+                fields['type'] = 'Habilitation à diriger des recherches'
+    if kind == 'book' and scalar(meta.get('edition')):
+        fields['edition'] = scalar(meta['edition'])
+    if kind == 'techreport':
+        fields['institution'] = scalar(meta.get('institution'))
+        if number := scalar(meta.get('report_number')):
+            fields['number'] = number
+    if source_type == 'evaluated-nuclear-data' and fields.get('journal'):
+        kind = 'article'
     required = {'book': 'publisher', 'phdthesis': 'school', 'mastersthesis': 'school',
-                'incollection': 'booktitle', 'inproceedings': 'booktitle', 'article': 'journal'}
+                'incollection': 'booktitle', 'inproceedings': 'booktitle', 'article': 'journal',
+                'techreport': 'institution'}
     if kind in required and not fields.get(required[kind]):
         if kind == 'article' and arxiv and 'doi' not in fields:
             kind = 'misc'
         else:
             return 'missing-' + required[kind], None
-    if any(UNSAFE.search(value) for value in fields.values()):
-        return 'unsafe-field', None
     explicit = verified_public(meta)
+    for name, value in fields.items():
+        if name == 'title' and explicit:
+            # A spectroscopy term in an identified public work, not a visibility flag.
+            value = re.sub(r'\binternal conversion\b', '', value, flags=re.I)
+        if UNSAFE.search(value):
+            return 'unsafe-field', None
     archived = (not catalog and kind == 'article' and 'doi' in fields and meta.get('archive_required') is True
                 and scalar(meta.get('raw_file')) and re.fullmatch('[a-fA-F0-9]{64}', scalar(meta.get('raw_sha256')))
                 and scalar(meta.get('title_original')) and meta.get('identity_verified', True) is True

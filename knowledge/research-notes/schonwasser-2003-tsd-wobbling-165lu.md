@@ -1,6 +1,6 @@
 ---
 type: research-note
-title: "Schönwaßer et al. 2003 - One- and two-phonon wobbling excitations in triaxial 165Lu"
+title: "165Lu 三轴超形变带的摆动指认与八极关联证据边界（Schönwaßer 等，2003）"
 aliases: [Schonwasser 2003 165Lu TSD wobbling, TSD wobbling and octupole absence 165Lu, SCH03]
 created: 2026-10-30
 updated: 2026-10-30
@@ -32,7 +32,7 @@ methods: [gamma-gamma-coincidence, directional-correlation-DCO, triaxial-superde
 tags: [triaxial-superdeformation, wobbling, octupole-suppression, 165Lu, Gammasphere, Day27]
 ---
 
-# One- and two-phonon wobbling excitations in triaxial `165Lu`
+# 165Lu 三轴超形变带的摆动指认与八极关联证据边界（Schönwaßer 等，2003）
 
 ## Research Trigger
 

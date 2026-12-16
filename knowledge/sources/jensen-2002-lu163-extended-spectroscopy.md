@@ -23,6 +23,7 @@ archive_manifest_sha256: eac16e7cf84d81b04889167fb899465fb61d37b0f842078e3a2ad06
 archive_required: true
 nuclei: [163lu]
 tags: [wobbling, linear-polarization, angular-distribution, branching-ratios]
+citation_key: "jensen_2002_wobbling-phonon-excitations"
 ---
 
 # Jensen 等（2002）在 \(^{163}\mathrm{Lu}\) 的完整谱学报告
@@ -55,3 +56,7 @@ Table 1 的 \(P\) 直接沿用原文计数差比。与其它装置的绝对偏�
 ## Extracted Pages
 
 PDF 1–5 为动机与方法，6–16 为谱学结果和正常形变态，17–26 为 TSD 比较、模型和总结，27–42 为附录和书目。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-event-resampling-20261205|李智焕课程迁移中的多门复用、三重符合与事件自举]]

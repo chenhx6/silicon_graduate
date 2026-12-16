@@ -17,6 +17,12 @@ raw_file: "raw/papers/gpt/query/20261106-spin-invariant-precedents/qureshie2026-
 raw_sha256: "797e43ca912f008d0f94a96dd2fefa21a65f7d64052e72f82659646534caa8b4"
 raw_storage_status: "archived-local"
 archive_required: true
+arxiv: "2604.10972v1"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "qureshie_2026_microscopic-matrix-elements"
 ---
 
 # Microscopic investigation of E2 matrix elements in atomic nuclei – II

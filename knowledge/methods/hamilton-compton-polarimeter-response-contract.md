@@ -113,3 +113,7 @@ EXOGAM、Gammasphere、AGATA 或 GRETINA 的完整响应模型。当前 Clover �
 - [[clover-compton-polarimetry-and-addback]]
 - [[gamma-ray-linear-polarization]]
 - [[gamma-ray-linear-polarization-in-nuclear-spectroscopy]]
+
+## 相关研究与核验线索
+
+- **偏振计构型与分析度标定**　同批 ¹⁴²Gd 数据可比较 Clover 与 CLUSTER 的散射平面定义。定向源测试还分别给出分析度和符合效率的标定方法。 [[droste-2006-euroball-cluster-polarimetry|Polarisation sensitivity of the CLUSTER detector used in EUROBALL array]]、[[rikovska-1985-oriented-nuclei-seven-page-scan|J. Rikovska（1985）]]

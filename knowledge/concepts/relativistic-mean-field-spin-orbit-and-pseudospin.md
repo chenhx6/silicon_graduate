@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "相对论平均场（RMF）、协变自旋-轨道耦合与狄拉克赝自旋对称性（PSS）动力学"
-aliases: [相对论平均场, RMF, 协变密度泛函, CDFT, 自旋轨道耦合起源, 赝自旋对称性, PSS, Ginocchio条件, 赝自旋手征四重带]
+aliases: ["相对论平均场", "RMF", "协变密度泛函", "CDFT spin-orbit and pseudospin", "自旋轨道耦合起源", "赝自旋对称性", "PSS", "Ginocchio条件", "赝自旋手征四重带"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -61,7 +61,7 @@ $$\frac{d}{dr} [V(r) + S(r)] = 0 \quad \text{或} \quad V(r) + S(r) = C$$
 ### 赝自旋对称性破缺、壳演化与滴线反转
 
 1. **势垒边界破缺（Surface Breaking）**：
-   在原子核表面，$V(r)$ 与 $S(r)$ 逐渐趋于零，使得 $d(V+S)/dr$ 在核表层不可避免地出现非零峰值，导致真实单粒子态产生数百 keV 的细微赝自旋劈裂（$\\Delta E_{\text{PSS}} = E(\tilde{l} - 1/2) - E(\tilde{l} + 1/2) \sim 200 \sim 500\text{ keV}$）；
+   在原子核表面，$V(r)$ 与 $S(r)$ 逐渐趋于零，使得 $d(V+S)/dr$ 在核表层不可避免地出现非零峰值，导致真实单粒子态产生数百 keV 的细微赝自旋劈裂（$\Delta E_{\text{PSS}} = E(\tilde{l} - 1/2) - E(\tilde{l} + 1/2) \sim 200 \sim 500\text{ keV}$）；
 2. **滴线区空间弥散与赝自旋恢复**：
    在中子滴线区，由于核表面极度弥散（中子晕或中子皮），势能梯度 $d(V+S)/dr$ 较稳定核大幅减小，**理论预言在弱束缚滴线核区，赝自旋对称性将发生显著的恢复，能级简并度反而大幅提高**；
 3. **形变核中的渐近量子数**：

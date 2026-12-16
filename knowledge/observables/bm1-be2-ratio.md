@@ -117,3 +117,7 @@ E用MeV，B商用μN²/(e²b²)。SIradiationprefactors给kE2=1.225186722e13 s�
 对sourcequotedmarginals作独立、一阶控制，`d lnR=dId/Id−dIc/Ic−3dEd/Ed+5dEc/Ec`。共同intensitynormalizer的梯度严格抵消；共同energygain却留下2倍相对变化。真实error需用完整jointΣ和component/response nuisance传播，不能用每列error替代Cov。小crossover强度的倒数尤其非线性；弱分母的线性±σ不是完整confidence region，也不从未知原counts补Gaussian/Poisson似然。
 
 [[lv-2025-136pr-tac-covariant-density-functional]] LV25-31的D4八对给直接应用：[[level-scheme-reconstruction]]相应小节保存同parent/blankM/quotederror与71checks。示例只说明何时可从同parentγ强度求conditionalcomponent商；尚未取得逐线δ/纯度/实际response/Σ，没有给新绝对强度、实验显著性或mode裁决。
+
+## 相关研究与核验线索
+
+- **从退激分支约束磁矩**　在轴对称强耦合近似下，可用分支比和混合比提取 B(M1)/B(E2)，再结合四极矩约束内禀与集体 g 因子之差。对 K = 1/2 带还要检查磁退耦项。 [[bm2-deformed-band-m1-e2-and-gk-gr-contract|Bohr & Mottelson Vol. II：形变核带内 M1/E2 跃迁、磁退耦参数 b 与 g 因子差的绝对值 反演合同]]

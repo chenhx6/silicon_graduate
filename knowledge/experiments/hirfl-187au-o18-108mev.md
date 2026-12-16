@@ -66,3 +66,7 @@ Guo 2022 为重新检验 `187Au` reported low-spin wobbling bands 获得的独�
 ## Evolution Log
 
 - 2026-07-04：由 Guo 2022 建立，记录 `R_ac + P` 联合测量与 detector geometry。
+
+## 相关研究与核验线索
+
+- **¹⁸⁷Au 两条线的原始门谱**　376 keV 用七门合谱，462 keV 的中心值和误差涉及 313 keV 翼窗及合谱。逐门净峰和曝光权仍待核实。 [[pado-au-gate-provenance-20261210-source|¹⁸⁷Au 原七门、313 keV 翼窗和公开档案核验]]

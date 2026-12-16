@@ -59,3 +59,7 @@ Ionescu 1981 在 `167Tm` 个案中显式把总 population 分为 Gaussian side f
 
 - [[ionescu-1981-improved-angular-distribution-analysis-particle-xn]]
 - [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]
+
+## 相关研究与核验线索
+
+- **强初级线对级联的影响**　¹¹⁶Sn 能级表标出未见初级馈入的能级。跨共振比较次级线强度时，先查级联是否接在强初级线之后。 [[carlton-raman-jurney-1979-sn116-thermal-capture|R. F. Carlton（1979）]]、[[khitrov-et-al-1979-capture-population-fluctuations|V. A. Khitrov（1979）]]

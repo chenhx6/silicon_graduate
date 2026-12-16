@@ -126,3 +126,8 @@ $$S_-(GT) - S_+(GT) = \sum_m B(GT_-; 0_{\text{g.s.}}^+ \to 1_m^+) - \sum_m B(GT_
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **零频响应与集体惯量**　有限振幅法用已知生成元的零频响应求南部–戈德斯通模惯量，有限基底中的伪能量需另行检查。 [[hinohara-2015-ng-inertia-linear-response|Nobuo Hinohara（2015）]]
+- **单声子强度的碎裂**　若准粒子随机相位近似把强度集中在一个声子态，而实验出现多个相邻峰，可在准粒子声子模型中逐步加入多声子组态，比较强度在各峰间的分配。 [[quasiparticle-phonon-model|准粒子-声子模型（QPM）]]

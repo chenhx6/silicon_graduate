@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [172pt, octupole-collectivity, gamma-spectroscopy]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "The European Physical Journal A"
+volume: "56"
+pages: "65"
+authors: ["A. Ertoprak", "B. Cederwall", "C. Qi", "Ö. Aktas", "M. Doncel", "B. Hadinia", "R. Liotta", "M. Sandzelius", "C. Scholey", "K. Andgren", "T. Bäck", "H. Badran", "T. Braunroth", "T. Calverley", "D. M. Cox", "D. M. Cullen", "Y. D. Fang", "E. Ganioğlu", "M. Giles", "M. B. Gomez Hornillos", "T. Grahn", "P. T. Greenlees", "J. Hilton", "D. Hodge", "E. Ideguchi", "U. Jakobsson", "A. Johnson", "P. M. Jones", "R. Julin", "S. Juutinen", "S. Ketelhut", "A. Khaplanov", "M. Kumar Raju", "M. Leino", "H. Li", "H. Liu", "S. Matta", "V. Modamio", "B. S. Nara Singh", "M. Niikura", "M. Nyman", "I. Özgür", "R. D. Page", "J. Pakarinen", "P. Papadakis", "J. Partanen", "E. S. Paul", "C. M. Petrache", "P. Peura", "P. Rahkila", "P. Ruotsalainen", "J. Sarén", "J. Sorri", "S. Stolze", "P. Subramaniam", "M. J. Taylor", "J. Uusitalo", "J. J. Valiente-Dobón", "R. Wyss"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "ertoprak_2020_octupole-collectivity"
 ---
 
 # Evidence for octupole collectivity in ¹⁷²Pt

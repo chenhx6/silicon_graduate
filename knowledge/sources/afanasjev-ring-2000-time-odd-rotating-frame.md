@@ -18,6 +18,15 @@ raw_file: "raw/papers/gpt/query/20261108-r2-g40-time-odd-rotation/afanasjev-2000
 raw_sha256: "9fa65fa9186184ead61febff3d63f0ce5cd2be4445d72aa4aa7fb2e2464c525d"
 raw_storage_status: archived-local
 archive_required: true
+doi: "10.1103/physrevc.62.031302"
+journal: "Physical Review C"
+volume: "62"
+pages: "031302"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "afanasjev_2000_time-odd-mean"
 ---
 
 # Time-odd mean fields in the rotating frame: microscopic nature of nuclear magnetism.

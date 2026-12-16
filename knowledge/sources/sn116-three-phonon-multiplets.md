@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["Prithwijita Ray"]
+authors: ["Prithwijita Ray", "H. Pai", "Sajad Ali", "A. Mukherjee", "S. Rajbanshi", "S. Chakraborty", "Soumik Bhattacharya", "R. Banik", "S. Nandi", "S. Bhattacharyya", "G. Mukherjee", "C. Bhattacharya", "G. Gangopadhyay", "S. Samanta", "S. Das", "S. Chatterjee", "R. Raut", "S.S. Ghugre", "P.C. Srivastava", "S. Jehangir", "Bharti Bhoy", "N. Rather", "G.H. Bhat", "J.A. Sheikh", "A. Goswami"]
 tags: [nuclear-structure, local-literature-archive]
 year: 2022
 doi: "10.1016/j.nuclphysa.2021.122375"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "f02819340267493da3a2786b9d7cf4ecd2d8bcaef0dc7db97603da7a3a1ac6a4"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "1018"
+pages: "122375"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "ray_2022_three-phonon-multiplets"
 ---
 
 # Three-phonon multiplets in ¹¹⁶Sn

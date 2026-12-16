@@ -21,6 +21,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["109Ru", "109Tc", "109Pd"]
 tags: ["fast-timing", "ATD", "LaBr3", "triaxiality", "CQPC", "thesis"]
+school: "University of Notre Dame"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 CurateND 第1版题录，第2页列 Mallory K. Smith、109Ru 与 109Tc 题名、圣母大学博士学位及 2017 年1月。"
+citation_key: "smith_2017_chasing-triaxiality-probing"
 ---
 
 # Smith 2017：109Ru、109Tc快定时与三轴解释的边界

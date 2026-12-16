@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["91Nb", "92Mo", "93Tc", "94Ru", "95Rh", "95Ru"]
 tags: [seniority, fast-timing, transition-strength, shell-model, thesis]
+school: "Universität zu Köln"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Mario Ley、N = 50 题名、科隆大学博士学位及 2025 年接收。"
+citation_key: "ley_2025_seniority-conservation-isotones"
 ---
 
 # Ley 2025：N=50 同中子素的寿命与 seniority

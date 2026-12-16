@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["181Hf", "181Ta"]
 tags: ["gamma-gamma-correlation", "linear-polarization", "mixing-ratio", "hyperfine-attenuation"]
+journal: "Nuclear Physics A"
+volume: "96"
+pages: "65--80"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "davies_1967_linear-polarization-kev"
 ---
 
 # Davies 与 Hamilton 1967：¹⁸¹Ta 482 keV 混合比

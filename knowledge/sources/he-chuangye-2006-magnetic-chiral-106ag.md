@@ -75,3 +75,9 @@ tags: [a100, magnetic-rotation, nuclear-chirality, signature-inversion, phd-thes
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 49–55 为 HI-13 的 ¹⁰⁰Mo(¹¹B,5n) 采集、激发函数、DCO 门和矩阵；图 4.3 的实际采集能量取 60 MeV。PDF 89 明写未测正宇称带 1 寿命。PDF 105–108 的带 3/4 近简并与分支强度用于手征候选解释，但 513、677 keV 线受污染，带内/带间 B(M1) 比未给。Rather 2014 本地 PDF 3–5、11 另以 ⁹⁶Zr(¹⁴N,4n) 做独立 DSAM，测的是负宇称双带。
+
+## 后续研究笔记（暂定推理）
+
+- [[chiral-amr-four-blade-3dtac-topological-bifurcation|奇奇核 Chiral-AMR 四叶片 3D-TAC 非共面拓扑分岔]]
+- [[mr-to-chiral-topology-odd-odd-106ag-134pr-198bi|奇奇核中平面剪刀到非共面手征：106Ag、134Pr与198Bi的证据边界]]
+- [[mr-amr-to-chiral-topological-transition-mechanisms|MR/AMR 到非平面手征转动的拓扑转变微观机制]]

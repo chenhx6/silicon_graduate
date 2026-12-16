@@ -88,3 +88,7 @@ ratio、寿命、组态和模型波函数在共同响应下同时相容时，才
 - [[nilsson-deformed-shell-model-dynamics]]：Wiki 的 Nilsson 计算和高自旋组态入口。
 - [[quasiparticle-random-phase-approximation-qrpa-dynamics]]：QRPA 扩展和微观响应边界。
 - [[low-spin-wobbling-gamma-soft-deformation-and-alternative-interpretations]]：wobbling 与 \(\gamma\)-soft/signature 竞争解释。
+
+## 相关研究与核验线索
+
+- **¹¹⁶Sn 的多声子候选态**　同次采集的 ¹¹⁵Sn 谱线校验方向关联比，¹¹⁶Sn 的多极性与分支可用于检验三声子多重态的解释。 [[sn116-three-phonon-multiplets|Prithwijita Ray（2022）]]

@@ -90,3 +90,7 @@ r_A^{\mathsf T}\Sigma_A^{-1}r_A
 对 a_k=β_k/β0，delta-method梯度含 `∂a_k/∂β0=−a_k/β0` 和 `∂a_k/∂β_k=1/β0`。共同整体scale在归一后一阶取消，不同角度、不同run、β0的cross covariance仍须保留。若c(δ)也不固定，还要对 `(α,δ)` 或其它joint nuisance传播；仅用固定D不会包含δ或acceptance系统误差。局部线性传播也不保证弱β0、非Gaussian likelihood或离散spin假设的区间覆盖。
 
 复算脚本：[day14_angular_coefficient_conventions.py](../../system/scripts/day14_angular_coefficient_conventions.py)。17项检查覆盖独立CG系数、Cov/逆变换、联合距离不变、ratio Jacobian、scale/归一cross项、全域语义反例与chosen c误差控制。全部自设ρ、β covariance、comparison和c-error仅为L2练习，不补作者GF矩阵、193Bi response或新σ/I。此为Day14中的Day15无学分知识预习；正式周考21/24保持，源页继承人审范围不扩。
+
+## 相关研究与核验线索
+
+- **轴向与赤道计数的一致性**　固定取向、退取向和几何修正后，改变混合比可画出两个方向计数的共同轨迹，用于检查系统偏差。 [[marshak-1983-mixing-ratios-nuclear-orientation|H. Marshak（1983）]]

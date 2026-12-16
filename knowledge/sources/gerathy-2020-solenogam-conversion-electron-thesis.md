@@ -20,6 +20,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["184Pt", "190Pt", "145Sm"]
 tags: [conversion-electrons, E0, angular-correlation, nuclear-isomers, thesis]
+school: "The Australian National University"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Matthew Stephen Michael Gerathy、Solenogam 题名、博士学位、学校全称及 2020 年6月。"
+citation_key: "gerathy_2020_investigating-through-ray"
 ---
 
 # Gerathy 2020：Solenogam 的内转换测量及同核异能态
@@ -85,8 +91,8 @@ Solenogam 用 γ 与内转换电子的单谱和符合谱确定分壳转换系数
   在束 P–γ 角分布拟合的 $\sigma/I$。
 - $^{145}$Sm 的已置位支路在 5029 keV 以上约缺少 40% 的总通量
   （PDF 120–121，Fig. 8.7）。作者把未置位谱线列为可能贡献。
-  30 keV 线的 $\alpha_{\rm tot}<3.2$ 是强度平衡约束。Table 7.2 的
-  61(3) 光子相对强度使用 E1 的理论 $\alpha_{\rm tot}=1.27(10)$ 回推，
+  30 keV 线的 $\alpha_{\mathrm{tot}}<3.2$ 是强度平衡约束。Table 7.2 的
+  61(3) 光子相对强度使用 E1 的理论 $\alpha_{\mathrm{tot}}=1.27(10)$ 回推，
   只能视为与 E1 假设相联系的采用值（PDF 90、107）。
 - 第 8 章的跨核比较保留参照核数据。变形芯激发的解释借用了 $^{147}$Gd
   的四极矩和 $g$ 因子以及强 E2 跨越支路的上限。对 $^{143}$Nd 4076 keV

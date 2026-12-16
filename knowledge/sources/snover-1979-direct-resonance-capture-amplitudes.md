@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "325-341"
 archive_required: true
 tags: ["radiative-capture", "interference", "angular-distribution", "identifiability"]
+doi: "10.1007/978-1-4613-2940-4_17"
+pages: "319--335"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "snover_1979_direct-resonance-capture"
 ---
 
 # Snover 1979：辐射俘获的振幅解与多极分截面

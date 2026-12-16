@@ -136,3 +136,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py hpge \
 - [[digital-pulse-processing-algorithms-nuclear-detectors]]：经典的梯形滤波在本文中得到了基于载流子漂移时间与极零相消的完备硬件物理支撑；
 - [[poisson-maximum-likelihood-and-gamma-peak-fitting-bias]]：未校准弹道亏损与 PZC 产生的低能拖尾，正是高斯峰拟合中需要引入 Erfc 阶跃拖尾函数的直接物理根源；
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]：在束实验流强上限往往受限于 HPGe 探测器的这套死时间与堆积边界。
+
+## 相关研究与核验线索
+
+- **电荷收集与弹道亏损**　同轴锗晶体中，相互作用位置会改变载流子的漂移路径和感应电流。若成形时间相对电荷收集时间过短，同能事件也可能出现不同的峰高。 [[hpge-coaxial-electric-field-shockley-ramo-and-ballistic-deficit|HPGe coaxial detector electric field, Shockley-Ramo pulse formation and ballistic deficit]]

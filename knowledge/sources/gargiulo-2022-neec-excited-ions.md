@@ -26,6 +26,7 @@ reactions: []
 observables: [resonance-strength-boost, k-shell-capture-channels, recoupling-coefficient-lambda]
 methods: [flexible-atomic-code-fac, feshbach-projection-operator, recoupling-angular-momentum-algebra, xatom-code]
 tags: [neec-exi, excited-ions, ground-state-assumption-violation, k-shell-screening, 73ge, 93mo]
+citation_key: "gargiulo_2022_excitation-electron-capture"
 ---
 
 # Gargiulo et al. (2022): Nuclear Excitation by Electron Capture in Excited Ions

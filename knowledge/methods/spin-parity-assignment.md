@@ -114,3 +114,13 @@ RB67-19的计算区间证书还给同五idealoutputs的另一正布居/不同fra
 ## Complete Photon State Is Not a Direction-Local Observation
 
 [[rose-brink-1967-phase-defined-angular-distributions]] RB67-28区分normalized pointwise方向/偏振等价与完整formal photonstate等价。原U pair的fractions不同，不能宣称任意photonmeasurement均同；idealrankeffect又没有被实现为普通detector。Same-source origin/radial/coherence、final-spin trace、环境和测量channel须列明。Photon-onlydistance不能直接换入oldjointκ；这些theorycontrols不是实际多极、spin或parity观测，仍需真实setup/response与独立输入。
+
+## 相关研究与核验线索
+
+- **共振入口与低能态自旋**　¹⁹²Ir 的分组峰强比和 ¹⁰⁸Ag 的选择性馈入都利用入口自旋筛选末态，近邻共振与参照线会影响指认。 [[coceva-giacobbe-1979-ir192-resonance-capture|C. Coceva（1979）]]、[[orr-kane-smith-1979-ag108-resonance-structure|G. B. Orr（1979）]]
+- **¹⁰¹Rh 的三准粒子带带头**　带 4 与带 5 分别由 E2 和 E1 退激约束带头，带 2 自旋宇称仍属暂定，带终止论文沿用同一实验。 [[timar-2001-rh101-three-quasiparticle-bands|J. Timár（2001）]]
+- **质子俘获后的竞争自旋**　³⁰P 和 ¹⁸F 的角度与偏振信息仍容许多种自旋方案，作者进一步比较各方案要求的跃迁强度。 [[harris-hyder-1967-p30-second-t1-state|G. I. Harris（1967）]]、[[rolfs-1973-f18-low-spin-capture-states|Nuclear structure of ¹⁸F (II). Low-spin (2s, 1d)² states]]
+- **共振自旋的中子与 γ 联合判据**　²⁰⁷Pb 和 ⁴⁹Ti 都结合中子与 γ 角分布检验共振自旋宇称。同一反应中的两种观测彼此关联。 [[birenbaum-berant-moreh-1979-pb207-photoexcitation|Y. Birenbaum（1979）]]、[[moreh-1979-photon-scattering-neutron-capture-gamma-rays|R. Moreh（1979）]]
+- **¹⁹⁸Au 的纯偶极假设**　作者联合初级 γ 圆偏振和角分布筛选末态自旋，允许各条线的入口份额变化，并假设跃迁为纯偶极。 [[ligthart-postma-1979-au198-circular-polarization-spin|H. J. Ligthart（1979）]]
+- **¹⁰³Pd 的自旋宇称指认**　相对激发函数、角分布和转换电子分别约束布居与多极性。784 keV 态另有半衰期测量，其他能级的暂定指认仍须按各自证据判断。 [[dietrich-1974-excited-states-103pd|W. Dietrich（1974）]]
+- **自旋宇称指认依据的历版比较**　1970 年的汇编给出内转换和角关联等判据，2010 年版补入高自旋在束谱学条件。用规则转动序列推断自旋时，仍需可靠的参考态和跃迁多极性。 [[summary-bases-spin-parity-assignments-1970|Nuclear Data Sheets 1970 - Summary of bases for spin and parity assignments (1970)]]、[[summary-bases-spin-parity-assignments|Summary of Bases for Spin and Parity Assignments (2010 compilation)]]

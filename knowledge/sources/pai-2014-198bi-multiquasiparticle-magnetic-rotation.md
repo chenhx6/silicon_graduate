@@ -76,3 +76,8 @@ PDF pp.2–3 的 Eq. (2) 和 Fig. 1 定义积分不对称度 \(\Delta_{\mathrm{I
 
 - `supports` [[magnetic-rotation]]：确立了 A≈190 奇奇核中多准粒子磁转动带交叉（6-qp $\to$ 8-qp 与 4-qp $\to$ 6-qp）的微观图像与剪刀相互作用常数 $V_2 \approx 865\text{ keV}$。
 - `limits` [[nuclear-chirality]]。本篇为 B1、B2 提供磁转动候选的光谱和模型比较。B2 的 \(\gamma=16.4^\circ\) 来自 Hybrid-TAC 的构型计算。旧注的 \(\hbar\omega_{\rm crit}>0.82\) MeV 缺少本文定位，移出由该论文支持的物理判断。
+
+## 后续研究笔记（暂定推理）
+
+- [[quantum-shears-bandhead-racah-algebra-and-finite-j-corrections|量子剪刀Racah代数、有限j修正与磁转动带头自旋I0的微观形成：198Bi与106Ag/134Pr对比]]
+- [[chiral-to-magnetic-rotation-topological-bifurcation|奇奇核从平面磁转动向非平面手征转动的拓扑相变：106Ag、134Pr与198Bi的分岔动力学]]

@@ -16,7 +16,7 @@ volume: 136
 pages: 252501
 doi: 10.1103/rcb1-gntj
 canonical_source: "doi:10.1103/rcb1-gntj"
-citation_key:
+citation_key: "saracino_2026_energy-dipole-strength"
 raw_file: raw/papers/Low-Energy Dipole Strength Distribution in ¹⁰²Ru Coexistence of Scissors and Octupole Resonances.pdf
 raw_sha256: 4bc6bb6c613b121bae9def9d9bedf37e9c02db89eca265c4c16d5dd9ecf43a89
 highlight_file: raw/papers/gpt/query/20261107-round2-ru102-dipole/verified-official/author-highlight.html

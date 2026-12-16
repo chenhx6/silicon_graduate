@@ -18,6 +18,7 @@ detector_array: GASP with 40 Compton-suppressed HPGe and 80-element BGO inner ba
 data_status: published
 sources: [petrache-1998-highly-deformed-lifetimes-131ce-nd]
 tags: [fusion-evaporation, gasp, isis, dsam, charged-particle-tagging, a130]
+reaction_channels: ["110Pd(28Si,4n)134Nd", "110Pd(28Si,3n)135Nd", "110Pd(28Si,alpha3n)131Ce"]
 ---
 
 # LNL GASP+ISIS `110Pd(28Si,xnyα)` 132 MeV 实验
@@ -66,3 +67,7 @@ Stopping powers 与 unresolved feeding 是作者明确列出的 DSAM 系统限�
 ## Evolution Log
 
 - 2026-08-11：由 Petrache 1998 建立 shared GASP+ISIS DSAM experiment entry。
+
+## 相关研究与核验线索
+
+- **GASP 内球与锗阵列的分工**　装置论文说明 BGO 内球如何选择重数和总能量，锗探测器负责能谱，具体通道的标记还要查该次实验的 ISIS 条件。 [[alvarez-1993-gasp-array|C. Rossi Alvarez（1993）]]

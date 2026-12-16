@@ -17,6 +17,16 @@ raw_sha256: "cdddc432fa38809a9c6f6084ca1bc4c8add0d7ffd5c6c2e4f090575a4e437633"
 raw_storage_status: archived-local
 tags: [astromers, isomer-thermalization, effective-rates]
 archive_required: true
+doi: "10.3847/1538-4365/abc41d"
+journal: "The Astrophysical Journal Supplement Series"
+volume: "252"
+pages: "2"
+arxiv: "2010.15238v2"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "卷 252 第 2 篇按期刊卷年 2021 著录，Crossref 在线年为 2020。实读件为 arXiv:2010.15238v2。"
+citation_key: "misch_2021_astromers-isomers-astrophysics"
 ---
 
 # Astromers: Nuclear Isomers in Astrophysics

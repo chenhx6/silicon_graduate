@@ -23,6 +23,7 @@ archive_required: true
 models: [interacting-boson-model, geometric-collective-model]
 observables: [excitation-energy, two-neutron-separation-energy, B-E2]
 tags: [finite-nuclei, shape-evolution, phase-transition, even-even-nuclei]
+citation_key: "casten_1999_phase-transitions-finite"
 ---
 
 # Spectroscopic correlations across the spherical-to-deformed transition region

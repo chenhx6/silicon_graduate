@@ -355,3 +355,7 @@ chirality左右手由time reversal关联、两带同宇称；勿写为paritydoub
 [[grodner-2018-128cs-chiral-g-factor]] GR18-D22-R119-1保存了通常独立lab自旋的精确平方三重积恒等式（ħ=1）。与平均pairdot的Gram行列式相比，实际⟨χ²⟩包含pairdot的方差、对称三乘积，以及非对易量子修正；只知道三个平均内积和自旋Casimir不足以替换这些高阶量。当前三个chosen态的独立Cartesian矩阵核验误差≤1.9e−12，不能由此认定原论文实际算法或核态波函数。
 
 signedχ是奇于时间反演的量，RMS不带左右手符号；它们与Gram代理所保留的信息不同。原任务同M复packet仅为信息边界例，不能当实际时间反演双态、核本征态或实测chirality。GR18实验g与模型曲线的证据层继续分别保留，needs_review: true。
+
+## 相关研究与核验线索
+
+- **两对手征带之间的摆动检验**　理想粒子转子模型预言，同一对伙伴带内的连接多为 M1，两对之间的部分支路则有较大 E2 混合。逐条测量混合比可检验作者提出的核芯摆动解释。 [[jia-2022-possible-wobbling-multiple-chiral-doublets|H. Jia（2022）]]

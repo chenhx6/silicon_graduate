@@ -114,3 +114,8 @@ $$\xi_2^{A, A'} = \frac{F_2}{F_1} \xi_1^{A, A'} + \left( K_2 - \frac{F_2}{F_1} K
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **砹同位素的激光频移**　衰变门选择核态，超精细谱给出频移。换算均方电荷半径差还要用原子质量位移和场位移因子。 [[cubiss-2017-at-laser-spectroscopy-au178-decay-thesis|James Gerald Cubiss（2017）]]
+- **缪原子谱对核电荷分布的约束**　内层缪子轨道对核内电荷分布敏感。由超精细结构提取核矩时，须核对有限尺寸、场梯度和核极化修正。 [[kern-1979-exotic-atoms-nuclear-structure|Jean Kern（1979）]]

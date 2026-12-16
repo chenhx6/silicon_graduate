@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["18F"]
 tags: ["linear-polarization", "angular-distribution", "parity", "mixing-ratio"]
+journal: "Zeitschrift für Physik A Hadrons and nuclei"
+volume: "249"
+pages: "312--320"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "rolfs_1972_parity-kev-state"
 ---
 
 # Rolfs 1972：¹⁸F 3134 keV 态的宇称

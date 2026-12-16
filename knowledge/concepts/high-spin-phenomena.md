@@ -42,3 +42,8 @@ tags: [high-spin, collective-motion, noncollective-motion]
 ## Sources
 
 - [[de-voigt-dudek-szymanski-1983-high-spin-phenomena]]
+
+## 相关研究与核验线索
+
+- **从单粒子轨道到高自旋回弯**　从 Nilsson 轨道和配对出发，可将断对顺排与转动惯量随自旋变化的描述相比较。对具体能带的回弯归因还需检查组态和跃迁强度。 [[lu-ch08-shell-collective-highspin-bridge|卢希庭第八章：壳模型、集体形变与高自旋观测量桥接]]
+- **镉和钯的高自旋能带比较**　¹¹⁰Cd 的刊文首页报告最低能带延伸至 28⁺，侧带未见跨越跃迁，节录中缺少检出限。¹⁰⁹Cd、¹¹¹Cd 和 ¹⁰⁷Pd 的题录仅能定位邻核研究。 [[juutinen-1994-110cd-gamma-spectroscopy-extract|S. Juutinen（1994）]]、[[juutinen-1994-109111cd-107pd-highspin-metadata|metadata record（1994）]]

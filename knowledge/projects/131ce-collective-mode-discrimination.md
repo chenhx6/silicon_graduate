@@ -53,7 +53,7 @@ tags: [l3, a130, collective-modes, evidence-map, candidate-l4, n73-isotones]
 | 证据 | 支持 | 限制/反证 | 独立性与权重 |
 |---|---|---|---|
 | `131Ce` Bands 1–7 的 coincidence、angular ratios、crossings、alignments 与 Table 5.3 组态图 | signature/configuration coupling；spin-dependent core response | `B(M1)/B(E2)` 采用 `δ=0`；无 lifetime/absolute B(E2)/polarization；Table 5.1 Band 2 parity 有 probable typo/source conflict；Table 5.3 对 Band 5 两个低自旋 signature 分量都给出高自旋 `e⊗AEFG` | 目标核直接来源，当前最高权重；[[alwaleedi-2013-band-structures-131ce]] AW13-1–13；2026-08-11 用户审核要求按原表使用，不作 `f⊗AEFG` 重映射 |
-| **`131Ce` electromagnetic-manifest audit (2026-09-27)** | AW13-9 `δ=0` branching-derived ratio；SI16-1 与 LI04-1/LI04-3 的 yrast/parity-specific lifetimes；PE98-7 独立 HD `Q0` | 直接数据、派生比值、模型解释和缺失 companion 已分栏；有限 `Q_t` 只能约束 E2 集体性/芯响应 | 未发现同一 Bands 1–7 manifest 的 measured `δ`、偏振、partner-resolved absolute `B(E2)/B(M1)` 或完整 interband matrix；Gizon 1977 因全文/locator 缺失不纳入 | 2013、2016、2004、1998 是不同实验谱系但覆盖不同带/方法；不能按论文数合并为 partner evidence；[[alwaleedi-2013-band-structures-131ce]]、[[singh-2016-lifetime-131ce-133pr]]、[[li-2004-lifetimes-131ce]]、[[petrache-1998-highly-deformed-lifetimes-131ce-nd]] |
+| **`131Ce` electromagnetic-manifest audit (2026-09-27)** | AW13-9 `δ=0` branching-derived ratio；SI16-1 与 LI04-1/LI04-3 的 yrast/parity-specific lifetimes；PE98-7 独立 HD `Q0` | 直接数据、派生比值、模型解释和缺失 companion 已分栏；有限 `Q_t` 只能约束 E2 集体性/芯响应。未发现同一 Bands 1–7 manifest 的 measured `δ`、偏振、partner-resolved absolute `B(E2)/B(M1)` 或完整 interband matrix；Gizon 1977 因全文/locator 缺失不纳入 | 2013、2016、2004、1998 是不同实验谱系但覆盖不同带/方法；不能按论文数合并为 partner evidence；[[alwaleedi-2013-band-structures-131ce]]、[[singh-2016-lifetime-131ce-133pr]]、[[li-2004-lifetimes-131ce]]、[[petrache-1998-highly-deformed-lifetimes-131ce-nd]] |
 | `131Ce` 负宇称 yrast/Band-1-like 序列的 RDDS/DSAM 寿命与 `Q_t` | normal-deformed E2 集体性与芯响应的正交约束；不独立证明 γ-softness | 四个有限点的加权斜率 `−0.030±0.047 eb/ℏ`，不足以建立显著下降；Li 2004 的 limits/effective points 不进入同权 finite-point trend；γ-soft/具体 γ 仍来自 TRS 和作者解释 | [[singh-2016-lifetime-131ce-133pr]] 与 [[li-2004-lifetimes-131ce]] 是独立实验；Singh 表内转载的 Li 行不重复计权；不以简单加权平均裁决两者 |
 | `131Ce` 独立 HD band 的 `Q0=7.3(4) eb` | 同核存在强形变序列，提升多极小/shape-coexistence 可行性 | 与 normal-deformed `Q_t` 的几何和 band identity 不同，不能直接合并或认作共存伙伴 | 独立来源；[[petrache-1998-highly-deformed-lifetimes-131ce-nd]] |
 | `133Ce` 两组候选伙伴带的同宇称 links、S(I)、relative `B(M1)/B(E2)` 与 RMF+TPRM | chirality 和不同三轴极小/shape coexistence 的作者解释 | 无 lifetime；TPRM 有 moment-of-inertia 调整和 Coriolis attenuation；模型未完全再现 staggering | 同一数据集的实验+模型链，不是独立多源确认；[[ayangeakaa-2013-evidence-multiple-chiral-doublet-bands-133ce]] A13-3–13 |
@@ -342,3 +342,7 @@ The formal Day7 report initially over-read the Table 4.4 “Band 4” grouping a
 2. **NuclearMap 偶偶核芯三轴演化对账（$^{131}\text{Ce}$ vs $^{133}\text{Ce}$）**：
    - NuclearMap PC-PK1 RHB 势能面计算表明：$^{130}\text{Ce}$（$N=72$）为轴对称长椭（$\beta=0.25, \gamma=0^\circ$），而 $^{132}\text{Ce}$（$N=74$）突变出稳定的三轴平衡极小（$\beta=0.22, \gamma=17^\circ$）。
    - $^{131}\text{Ce}$（$N=73$）恰好卡在由轴对称向三轴平衡态过渡的突变点，而 $^{133}\text{Ce}$（$N=75$）位于三轴向软化轴对称过渡点。两者构成关于 $N=74$ 三轴中心对称分布的一对“双生核”，为系统检验奇中子费米面移动（从 $h_{11/2}$ 低 $\Omega$ 向中 $\Omega$ 演化）对三轴核芯稳定性的极化效应提供了无可替代的实验平台。
+
+## 相关研究与核验线索
+
+- **铈与钕的偶偶核芯参照**　可用 ¹³²Ce 和 ¹³⁴Nd 的形变计算比较邻近核芯的三轴响应。判定 ¹³¹Ce 的侧带机制仍需本核的组态、带间跃迁和寿命约束。 [[ce-nd-triaxial-collective-evolution-and-chiral-prospectus|铈-钕同位素链三轴集体演化、微观机制对账与手征/摆动前沿研究展望]]

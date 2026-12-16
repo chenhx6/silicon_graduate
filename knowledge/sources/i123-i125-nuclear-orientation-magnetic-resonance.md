@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "a018ec0f9f94341104923113f3f5853eed94889ef72c32ea13dc790723510788"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "323"
+pages: "1--12"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "schoeters_1979_polarization-magnetic-resonance"
 ---
 
 # Nuclear polarization and nuclear magnetic resonance of ¹²³I and ¹²⁵I

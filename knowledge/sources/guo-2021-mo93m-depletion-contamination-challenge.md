@@ -26,6 +26,7 @@ reactions: ["90Zr(alpha,n)93Mo", "90Zr+12C", "7Li+90Zr"]
 observables: [chance-coincidence-rate, background-k-ratio, contamination-peak-intensities]
 methods: [pace4-fusion-cross-section-calculation, coincidence-background-reanalysis, spectral-overlay-audit]
 tags: [mo93m, neec-critique, contamination, chance-coincidences, background-subtraction-flaw, matters-arising]
+citation_key: "guo_2021_possible-overestimation-isomer"
 ---
 
 # Guo et al. (2021): Possible overestimation of isomer depletion due to contamination (plus Chiara et al. Reply)

@@ -20,6 +20,7 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["35Cl"]
 tags: ["linear-polarization", "Compton-polarimetry", "unresolved-lines", "mixing-ratio"]
+citation_key: "taras_1970_linear-polarization-unresolved"
 ---
 
 # Taras 与 Matas 1970：未分辨 γ 线的线偏振

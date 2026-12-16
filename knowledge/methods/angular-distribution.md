@@ -666,3 +666,11 @@ D66后网格域检查在[[199tl-three-ad-reference-feasibility]]中找到被5°�
 数值控制用原表17/2→15/2的五位系数、人工ρ2=−.02/ρ4=.02：δa=−1.4与δb=−.5640849有相同A2=−.0199138；固定取向时A4=.00651713/.00237576而不同。第二组ρ4=.05486356则使两套全部角分布一致，最小布居均大于.05，六项正性/归一/张量与多项式控制通过。这不是拟合Matta、Lv或SH26，也不证明Gaussian取向族内的两谷等深，不含偏振测量或χ²置信度。
 
 撤回旧“任意负δ都正P”“只有偏振可选根”“固定σ精度/相关阈值即认证”的Day22追加；135Pr实测逐线P/δ回到[[lv-2022-evidence-against-wobbling-135pr]] L22-D22-R095-1，A与P需a/Q和同一线身份。needs_review: true。
+
+## 相关研究与核验线索
+
+- **铈俘获角分布的干涉项**　直接半直接模型通过改变 E1、M1 和 E2 振幅比较前后不对称，图中曲线只给出角分布的模型预期。 [[saporetti-guidotti-1979-ce140-collective-m1-angular-distribution|F. Saporetti（1979）]]
+- **同母态纯 E2 支路对取向的约束**　镁同位素的极化束左右产额差与 ¹⁵⁵Gd 的库仑激发分析都借助同母态纯 E2 支路，联合拟合混合线与取向。 [[king-1977-polarized-beam-mg-mixing-ratios|Multipole mixing ratios from polarized-beam gamma-ray singles measurements]]、[[stuchbery-1998-gd155-coulex-octupole|A. E. Stuchbery（1998）]]
+- **有限立体角的各向异性衰减**　锗晶体在有限角度范围内接收光子，角分布的二阶和四阶项受到不同程度的平均。拟合混合比时，应把几何衰减与核态本身的取向衰减分别计入。 [[hpge-solid-angle-geometric-attenuation-qk|HPGe and Clover detector finite solid-angle geometric attenuation factors Q_2 and Q_4 numerical integration]]
+- **俘获角分布能确定多少振幅**　中子和极化质子俘获算例都显示，角系数对相对相位敏感，但允许更多部分波或多极成分时仍可能留下多解。 [[bergqvist-potokar-1979-fast-neutron-capture-gamma-rays|I. Bergqvist（1979）]]、[[snover-1979-direct-resonance-capture-amplitudes|K. A. Snover（1979）]]
+- **电子俘获诱发核激发的角分布**　在高电荷态离子的计算中，核激发后的 E2 辐射与辐射复合本底具有不同的角分布，可据此比较各观测角的信号与本底。 [[palffy-2006-neec-thesis|Adriana Gagyi-Pálffy（2006）]]

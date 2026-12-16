@@ -1,7 +1,7 @@
 ---
 type: research-note
 title: "低能 M1 强度上弯：壳模型证据与迁移条件"
-aliases: [brink-axel-breakdown-and-low-energy-m1-upbend, Brink-Axel breakdown M1 upbend, Day27 Brink-Axel]
+aliases: ["brink-axel-breakdown-and-low-energy-m1-upbend", "M1 upbend and Brink-Axel research notes", "Day27 Brink-Axel"]
 created: 2026-10-30
 updated: 2026-11-22
 status: ai-draft

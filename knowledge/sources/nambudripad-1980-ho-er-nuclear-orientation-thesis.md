@@ -23,6 +23,12 @@ comparison_manifest_file: raw/papers/gpt/query/20261120-nambudripad-orientation-
 comparison_manifest_sha256: cb5678cb1aba7cc61c8bacc014f8d5475ec8cde3dcef5407a3e716cdb2d8381b
 nuclei: ["166Ho", "166Er"]
 tags: ["nuclear-orientation", "mixing-ratio", "band-mixing", "thesis"]
+school: "University of Oxford"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Narayanan Nambudripad、原题、牛津大学博士学位及 1980 年10月。"
+citation_key: "nambudripad_1980_some-applications-orientation"
 ---
 
 # Nambudripad 1980：¹⁶⁶ᵐHo 核取向与 ¹⁶⁶Er 混合比

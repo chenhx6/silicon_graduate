@@ -135,3 +135,7 @@ $$\frac{B(M1; I \to I-1)}{B(E2; I \to I-2)} = \frac{12}{5} \frac{(g_K - g_R)^2}{
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **钡核 E2 强度的方向与单位**　偶偶钡核的 0⁺→2⁺ 激发强度换成反向退激强度要除以五。换用其他自旋对时，需按初末态简并度重算，并核对所用 Weisskopf 单位的方向。 [[nndc-ba128-136-core-e2-calibration|Zoltan Elekes（2026）]]、[[nndc-e2-weisskopf-direction-and-lifetime-ratio|National Nuclear Data Center（2026）]]

@@ -24,6 +24,12 @@ evaluations_manifest_file: raw/papers/gpt/query/20261120-degraaf-xe-rdds-crosswa
 evaluations_manifest_sha256: 14ac55dc7e2080a2069731af0db09b868124bc77699a2daa17a162c7adfd4e0d
 nuclei: ["114Xe", "116Xe", "112Te", "114Te"]
 tags: ["RDDS", "lifetime", "feeding", "quadrupole-collectivity", "octupole", "thesis"]
+school: "University of Toronto"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页扫描图可辨 114,116Xe、James H. DeGraaf、多伦多大学博士学位及 1997 年版权署年。"
+citation_key: "degraaf_1997_studies-highly-neutron"
 ---
 
 # DeGraaf 1997：¹¹⁴,¹¹⁶Xe 的反冲距离寿命

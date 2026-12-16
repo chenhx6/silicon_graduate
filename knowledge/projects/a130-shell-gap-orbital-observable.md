@@ -175,3 +175,8 @@ This is a Codex self-audit durable learning asset created from the Day 2 source 
 1. 选择一个 A≈130 目标核，补充 modern mean-field/cranked model 与实验 observable 的一一对应。
 2. 将本页与 `131Ce/133Ce` project 的竞争模式矩阵连接，记录 shell-effect 解释可被什么结果推翻。
 3. 不把历史 closure arithmetic 当作目标核的定量 shell gap。
+
+## 相关研究与核验线索
+
+- **¹³²Sn 核芯的单质子空穴参照**　¹³¹In 的两条衰变布居路径都可追到同一条退激线，单空穴轨道指认还以双闭壳核芯为参照。 [[taprogge-2014-sn132-proton-hole-n82|J. Taprogge（2014）]]
+- **轨道占据与核芯极化**　比较铈、镨、钕的高自旋组态时，可先追踪质子占据变化对中子有效单粒子能的影响，再用四极跃迁检验核芯极化和三轴形变的假设。 [[shell-evolution-and-triaxial-core-polarization|微观壳演化、单极漂移与三轴核芯极化动力学]]

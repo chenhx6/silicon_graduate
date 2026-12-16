@@ -20,6 +20,7 @@ detector_arrays: [hfrs-high-resolution-fragment-separator, in-beam-gamma-hyper-a
 data_status: next-generation-construction-baseline
 sources: []
 tags: [hiaf, next-generation, high-intensity, rib, rare-isotopes, superheavy]
+reaction_scope: "facility"
 ---
 
 # 惠州强流重离子加速器装置（High Intensity Heavy-ion Accelerator Facility, HIAF）

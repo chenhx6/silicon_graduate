@@ -63,3 +63,8 @@ Holt 的光中子例进一步表明，单角度极化可能含 E1–M1 或 E1–
 ## Evolution Log
 
 2026-11-02：撤回旧“实测输出”“精确测得 κ=0.25”“三轴双峰通用公式”“反演误差<0.001”与生产级认证。保留程序和可复算演示，科学校准待完成。
+
+## 相关研究与核验线索
+
+- **氘核光致解离与多极干涉**　Chrien 介绍了报告人，Goldhaber 回忆了早期氘核光致解离实验。Firk 的综述说明光中子极化对 E1 与 M1 干涉的灵敏度。 [[chrien-1979-introduction-goldhaber|R. E. Chrien（1979）]]、[[goldhaber-1979-cavendish-reminiscences|Maurice Goldhaber（1979）]]、[[firk-1979-np-capture-deuteron-photodisintegration|F. W. K. Firk（1979）]]
+- **低温巨偶极共振的热展宽**　²⁰¹Tl 和 ⁶³Cu 的高能 γ 谱给出不同温度下的共振宽度。作者用偶极振动诱发的形变与热涨落竞争解释低温区的变化。 [[pandit-2012-gdr-thermal-width-critical-behavior|D. Pandit（2012）]]

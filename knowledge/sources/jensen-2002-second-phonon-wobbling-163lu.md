@@ -245,3 +245,7 @@ Supports/limits：保留作者的支持或反对解释，并将逐线测量、�
 | ID | Statement | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
 | JE02-D22-R122-1 | 采用476大根后，作者报rM1=.006(+.006/−.004)，并将模型rM1=.026与称为experimental upper limit的.012比较，单位均μN²/(e²b²)；同文小根给.083(.024)。因此该.012属于既定大根解释下的比较，不能独立反过来选δ或被改写为绝对B(M1)上限。本文未提供可供本任务重报新σ排除度的完整likelihood。 | source-chosen-branch-and-statistical-boundary | direct-original-and-bounded-inference | 142503-3large-rootrM1paragraph;142503-4M1comparisonandsmall-rootparagraphs | true |
+
+## 后续研究笔记（暂定推理）
+
+- [[wobbling-dual-root-degeneracy-and-polarization-disambiguation|角分布双解简并与偏振反转判据：187Au纵向摆动对决签名伙伴带的方法学检验]]

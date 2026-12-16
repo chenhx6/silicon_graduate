@@ -233,7 +233,7 @@ DDCM 原始方法由 Dewald 1989（Z. Phys. A 334, 163, DOI `10.1007/bf01294217`
 
 1. **跃迁比值交错机制的物理歧义**：在核手征性研究中，带内分支比 $B(M1; I \to I-1) / B(E2; I \to I-2)$ 随自旋的奇偶交错常被作为三维手征几何的选择定则判据。但单纯的强度比值无法判定交错是源于 $M1$ 分子的单粒子磁跃迁增强，还是源于 $E2$ 分母的集体四极跃迁抑制。
 2. **绝对寿命测量驱动源解耦**：Suzuki 2008 在 $^{104}\text{Rh}$ 中首次测得这批态的绝对寿命（$\tau = 1.25\text{--}0.71\text{ ps}$），从而绝对分离了两个多极成分：
-   - 测得 $B(M1)$ 随自旋严格单调递减（从 $9^-$ 的 $2.30\text{ \mu}_N^2$ 骤降至 $13^-$ 的 $0.42\text{ \mu}_N^2$，所有一阶差分 $\Delta B(M1) \le 0$），不存在任何奇偶交错；
+   - 测得 $B(M1)$ 随自旋严格单调递减（从 $9^-$ 的 $2.30\,\mu_N^2$ 骤降至 $13^-$ 的 $0.42\,\mu_N^2$，所有一阶差分 $\Delta B(M1) \le 0$），不存在任何奇偶交错；
    - 测得 $B(E2)$ 呈现显著的交替起伏（$0.063 \to 0.093 \to 0.039 \to 0.067\text{ e}^2\text{b}^2$，差分严格在正负间翻转）；
    - 这在实验上定论性地证明：$B(M1)/B(E2)$ 比值的奇偶交错完全是由分母 $B(E2)$ 的集体核芯形变涨落所主导，推翻了仅凭比值交错断言 $M1$ 手征选择定则的简单模型叙述。
 3. **实验数据的不完整性边界**：该测量仅覆盖了每核双重带中的单一候选带（$^{103}\text{Rh}$ Band 3 与 $^{104}\text{Rh}$ Band 1），其伙伴带寿命未获测量。由于缺乏双带间绝对电磁性质收敛的对照数据，该实验构成了手征强度的重要基准控制，但不能单独裁决手征双重带的建立。
@@ -660,3 +660,10 @@ P1 * L_tau2 = G_sigma * L_tau1。
 原113两pair例中，alignment使ΔC从14变50ps，差36ps；这不是已测寿命偏差。对称目标w=(.8,.2)的PRD为−8ps，误借等权校准PRD10ps给τ偏−9ps。不同权重也可能给同一标量PRD（例如所有pair PRD恰为10ps），匹配权重是稳健保证，非每个具体数值巧合的必要条件。计数池与等权均值作为一般线性算子等价要求等pair计数；某些相同centroid输入也可能偶然相等。
 
 113的1200次MC只抽Gaussian，不含指数寿命涨落，仅检该噪声模型的方差比1.009。若按同样tau20ps、每role每pair150事件抽Gaussian加指数等待，完整支持下每branch方差应加τ²，ΔC方差由113.333变116ps²；未做本轮新MC或有限样本CI。day19_gcd_weight_contract114.py用有理数、基向量平移、比例权重、固定平移反例和完整响应扣除核验这些条件。原113结果JSON保字节；原events/sorter/权重/校准Cov缺失时只写readiness，不判断FATIMA违约。
+
+## 相关研究与核验线索
+
+- **柱塞几何与速度分量**　TIGRESS 柱塞装置给出靶距和粒子探测器坐标，⁷⁴Rb 的 TRIPLEX 测量则在一个距离设置下借助两段速度分量约束寿命。 [[voss-2014-tigress-integrated-plunger|P. Voss（2014）]]、[[morse-2015-as70-rb74-lifetime-thesis|Christopher Scott Morse（2015）]]
+- **逐距离检验微分衰变曲线**　对可分辨的馈入跃迁设门，在各靶距提取移频峰和未移频峰的面积及衰变曲线斜率。若所得寿命随靶距系统变化，应复查未观测馈入和峰分解。 [[in-beam-rdds-differential-decay-curve-lifetime-inversion|In-beam recoil distance Doppler-shift (RDDS) differential decay curve method (DDCM) picosecond lifetime inversion and transition collectivity B(E2)]]
+- **直接馈入门下的衰变曲线**　对紧邻馈入跃迁的移频分量设门后，应使用同一级联的符合强度构造微分衰变曲线。单谱公式里的累计退激数与瞬时布居有不同含义。 [[dewald-2012-ddcm-recoil-distance|A. Dewald（2012）]]
+- **¹⁷⁸Os 的反冲距离寿命与 X(5) 检验**　¹⁷⁸Os 基态带的寿命给出了检验 X(5) 预言的 E2 强度，第一激发带仍缺同类寿命约束。 [[moeller-2005-156dy-178os-rdds-thesis|Oliver Möller（2005）]]

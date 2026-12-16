@@ -225,3 +225,7 @@ Knowledge Impact and Learning Decision：limits把6个ring当成6个任意独立
 ## 2026-11-21 — Deorientation in the fitted lifetime set
 
 On 014301-7 and -8 the authors apply the measured distance-dependent deorientation correction to the \(2_1^+\) lifetime and obtain \(8.36(29)\) ps. For the \(4_1^+\) and \(2_2^+\) fits they see no effect within errors, use rings 1 and 6 to separate the close decays, and report \(2.31(16)\) and \(1.7(2)\) ps. Table II uses previously reported branching and mixing ratios for the \(2_2^+\) strengths. The correction pertains to electronic hyperfine coupling during recoil and does not pick a universal entrance-channel \(\sigma/I\).
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-rdds-20261204|李智焕课程迁移中的反冲距离、同门峰与微分衰变曲线]]

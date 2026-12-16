@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "d8e960cd95aa1f7dc881bafc13d119f2095d89697120f3dc4764570fb9197aa7"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physics Letters B"
+volume: "877"
+pages: "140454"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "pal_2026_transverse-wobbling-motion"
 ---
 
 # Experimental evidence of transverse wobbling motion in 185Au: Revealing a transition from transverse to longitudinal wobbling in Au isotopes

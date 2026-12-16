@@ -67,3 +67,7 @@ The concept reinforces decay-tagging, isomer and configuration audits: measured 
    开角小角峰化不构成直接双质子发射的充分证据；必须结合两质子能量平称分配谱与三体连续谱模型，严格排除中间态宽共振两步顺序发射。
 3. **谱因子势阱几何敏感度：**
    提取单粒子谱因子必须明确核半径参数敏感度包络，严禁脱离散射相移检验宣称绝对占据数。
+
+## 相关研究与核验线索
+
+- **带电粒子发射的势垒阻碍**　质子分离能为负只说明发射道开放。比较质子、α 粒子和重团簇的寿命时，还要分别考虑库仑势垒、带走的轨道角动量和团簇预形成概率。 [[drip-line-proton-and-cluster-radioactivity|质子滴线单/双质子放射性、三体连续谱与锕系团簇放射性动力学]]、[[alpha-decay-gamow-wkb-and-viola-seaborg-systematics|Alpha decay Gamow quantum tunneling, centrifugal barrier and Viola-Seaborg systematics]]

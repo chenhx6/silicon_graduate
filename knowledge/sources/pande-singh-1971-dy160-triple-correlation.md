@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1139/p71-255"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/pande-singh-2011-sign-of-δ-the-amplitude-mixing-ratio-of-gamma-transitions-and-gamma-gamma-gamma-angular-correlation.pdf"
 raw_sha256: "0a57c79e6fd2d341d0d6da4b7ddf0ead4403ea7fe4491aaca69592c860dc1ef0"
 archive_required: true
+authors: ["U. S. Pande", "B. P. Singh"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "pande_1971_sign-amplitude-mixing"
 ---
 
 # Sign of δ, the Amplitude Mixing Ratio of Gamma Transitions, and Gamma–Gamma–Gamma Angular Correlation Studies in 160Dy

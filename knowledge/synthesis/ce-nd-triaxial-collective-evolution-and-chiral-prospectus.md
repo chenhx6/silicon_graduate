@@ -87,3 +87,7 @@ tags: [131ce, 133ce, 135nd, 136nd, 135pr, triaxiality, chiral-doublet-bands, wob
 ## Sources
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
+
+## 相关研究与核验线索
+
+- **铈同位素的带系与组态**　¹³²Ce 的常形变带和 ¹³⁶Ce 的两条高自旋带提供跃迁对照，后者的质子、中子组态区分还借助外引磁矩资料。 [[paul-1997-ce132-normal-deformed-spectroscopy|E.S. Paul（1997）]]、[[gupta-2025-ce136-collective-noncollective-states|Collective and non-collective states in 136Ce]]

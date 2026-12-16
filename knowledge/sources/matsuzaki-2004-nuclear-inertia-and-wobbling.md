@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevC.69.034325
 arxiv: nucl-th/0310052v2
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevC.69.034325
-citation_key: ""
+citation_key: "matsuzaki_2004_moments-inertia-wobbling"
 raw_file: raw/papers/gpt/query/20261108-r2-g42-inertia-observables/matsuzaki-2004-nuclear-moments-of-inertia-prc69-034306.pdf
 raw_sha256: 9ea9fb2c8b9e73b0352a219ace7efc6182d6b5471b38d32cb96bc539e4aa6bf7
 raw_storage_status: archived-local

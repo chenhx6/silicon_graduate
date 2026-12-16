@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "273-291"
 archive_required: true
 tags: ["neutron-capture", "statistics", "valence-capture", "doorway-state"]
+doi: "10.1007/978-1-4613-2940-4_14"
+pages: "265--283"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "mughabghab_1979_nonstatistical-effects-neutron"
 ---
 
 # Mughabghab 与 Chrien 1979：中子俘获的非统计证据

@@ -2,7 +2,7 @@
 type: "source"
 title: "Spectroscopy of 155Gd following Coulomb excitation: Signature-independent M1 properties and evidence for octupole correlations"
 title_original: "Spectroscopy of 155Gd following Coulomb excitation: Signature-independent M1 properties and evidence for octupole correlations"
-authors: ["A. E. Stuchbery, G. J. Lampard and H. H. Bolotin"]
+authors: ["A.E. Stuchbery", "G.J. Lampard", "H.H. Bolotin"]
 aliases: ["stuchbery-1998-gd155-coulex-octupole"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "caba510d38c584d5d7b5c3e8ea5de1927da2dcbf3acbc8d684547b5790dc1eae"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/S0375-9474(98)00540-5"
+journal: "Nuclear Physics A"
+volume: "642"
+pages: "361--386"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "stuchbery_1998_following-coulomb-excitation"
 ---
 
 # Spectroscopy of 155Gd following Coulomb excitation: Signature-independent M1 properties and evidence for octupole correlations

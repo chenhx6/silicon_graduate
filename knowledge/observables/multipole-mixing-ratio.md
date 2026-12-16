@@ -455,3 +455,12 @@ ICC-based `delta` extraction 也可能带来明显非对称误差；当 experime
 固定状态/E2的条件敏感性若将整个M1算符（boson与fermion一起）乘η，δ→δ/η、rM1→η²rM1、rE2不动。以1034δ校准η≈.3552会让IBFM三个δ接近Timár值，但保留原rE2差异，故只拟合一个比值不证明整个矩阵元向量。该假设不是作者的新IBFM计算，不给实际modelerror或统计显著性。
 
 原实验数值也须逐项回链：NomuraTableII的105Pd994rM1误差±.057与TimárTableI的±.016不一致。先锁定数据版本、带匹配、算符和校准角色，再比较额外观测，不把二手表或近能量拟合当最终裁决。needs_review: true。
+
+## 相关研究与核验线索
+
+- **混合角统计量的换算**　比较文献混合比时，须区分给混合角的统计量取正切和直接在混合比密度上求统计量。两组图使用同一批反演结果。 [[pdm-literature-tan-comparison-20261126-source|PDM文献对比：角统计量经tan转换的delta表示]]
+- **¹⁵¹Sm 的强度比与振幅分支**　俘获资料列出 E2/M1 强度比，衰变角关联仍容许两支混合振幅。讨论振动带头时需交代选根依据。 [[vandenput-1979-sm151-low-energy-structure|G. Vandenput（1979）]]、[[yamada-1981-sm151-mixing-ratios|Shigeru Yamada（1981）]]
+- **圆偏振对混合比的约束**　磁化铁透射测量跟踪中子自旋反转后的计数差。²⁸Al 的摘要与正文写法有异，³⁶Cl 的大幅值分支由模型筛除。 [[eichler-1969-capture-circular-polarization|Messung der zirkularen Polarisation von γ-Strahlung nach Einfang polarisierter thermischer Neutronen in Kernen]]、[[eichler-djadali-1970-cl36-y90-k40-polarization|J. Eichler（1970）]]
+- **⁶⁰Ni 初级线的竞争解释**　⁵⁹Ni 热俘获后的 8200.8 keV 支路既可讨论 E2 成分，也须检验俘获入口中不同自旋的布居。 [[raman-jurney-1979-ni59-thermal-capture|S. Raman（1979）]]
+- **圆偏振反演中的入口自旋**　²⁸Al 的角分布与圆偏振取自不同靶极化条件。⁴⁶Sc 的混合比还受入口自旋份额影响，与既往角关联采用的条件有冲突。 [[delheij-girgin-1979-al28-circular-polarization-mixing|P. P. J. Delheij（1979）]]、[[kopecky-1979-sc46-circular-polarization-mixing|J. Kopecky（1979）]]
+- **多极混合比综述的勘误范围**　Lange、Kumar 和 Hamilton 的综述另有勘误。现有题录能确定勘误身份，具体改动尚不清楚，引用混合比相位公式时仍须核对原式。 [[lange-1982-multipole-admixtures-erratum|J. Lange（1982）]]

@@ -16,6 +16,15 @@ canonical_source: "I.-Y. Lee, Nuclear Physics A 520, 641c–655c (1990), local p
 raw_file: "raw/papers/detectors/Array/1990_Lee_The GAMMASPHERE.pdf"
 raw_sha256: 479ffd68fa6a40c7215a4b12a785de77fae7d9d701b29f5a1121b4171441cbc8
 archive_required: true
+doi: "10.1016/0375-9474(90)91181-p"
+journal: "Nuclear Physics A"
+volume: "520"
+pages: "641c--655c"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "lee_1990_gammasphere"
 ---
 
 # The GAMMASPHERE

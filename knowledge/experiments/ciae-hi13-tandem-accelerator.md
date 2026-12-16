@@ -20,6 +20,7 @@ detector_arrays: [ciae-bgo-hpge-in-beam-array, plunger-rdds-array]
 data_status: operational-facility-baseline
 sources: [ciae-hi13-104ag-b11-50mev, ciae-hi13-131ce-f19-95mev]
 tags: [ciae, hi-13, tandem, in-beam-spectroscopy, precision-beam]
+reaction_scope: "facility"
 ---
 
 # 中国原子能科学研究院 HI-13 串列加速器（CIAE HI-13 Tandem）
@@ -46,3 +47,7 @@ tags: [ciae, hi-13, tandem, in-beam-spectroscopy, precision-beam]
 ## Sources
 
 [[ciae-hi13-104ag-b11-50mev]] 与 [[ciae-hi13-131ce-f19-95mev]] 各自列出反应道和来源。
+
+## 相关研究与核验线索
+
+- **HI-13 采集与异地补充谱**　¹⁹⁴Au 和 ¹⁹³Os 共享一次 HI-13 采集，后者另有 Legnaro 资料。另一篇论文的 ¹³⁹Ce 与 ¹⁸⁹Pt 分别来自 HI-13 与 JAEA。 [[gao-bingshui-2015-au194-os193-tl205-thesis|高丙水（2015）]]、[[hua-wei-2009-ce139-pt189-spectroscopy-thesis|滑伟（2009）]]

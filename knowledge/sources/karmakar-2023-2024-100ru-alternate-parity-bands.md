@@ -8,22 +8,27 @@ status: active
 review_status: unreviewed
 source_type: journal-article
 reading_depth: deep-read
-title_original: "Rotation of pear-shaped 100Ru nucleus (arXiv:2306.07670v1) / Possibility of stable octupole deformation in 100Ru (PRC 109, 054312)"
+title_original: "Possibility of stable octupole deformation in 100Ru"
 authors: ["A. Karmakar", "P. Datta", "Soumik Bhattacharya", "Shabir Dar", "S. Bhattacharyya", "G. Mukherjee", "H. Pai", "S. Basu", "S. Nandi", "S. S. Nayak", "Sneha Das", "R. Raut", "S. S. Ghugre", "Sajad Ali", "R. Banik", "W. Shaikh", "S. Chattopadhyay"]
 journal: Physical Review C
 year: 2024
 volume: 109
-pages: 054312
+pages: "054312"
 doi: 10.1103/PhysRevC.109.054312
 arxiv: "2306.07670"
 canonical_source: "https://doi.org/10.1103/PhysRevC.109.054312"
-citation_key: ""
+citation_key: "karmakar_2024_possibility-stable-octupole"
 raw_file: raw/papers/gpt/query/20261107-a100-octupole-lifetimes/arxiv-2306.07670v1.pdf
 raw_sha256: 100429e395e521e28039fb46170aabc5d481c623c43537f7ced7642f1e14a60c
 raw_storage_status: fully-archived-local
 archive_required: true
 nuclei: ["100ru"]
 tags: ["in-beam-gamma-spectroscopy", "alternate-parity-bands", "interleaved-e1", "octupole-correlations", "a100"]
+preprint_title: "Rotation of pear-shaped 100Ru nucleus"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "出版题名和文章号来自 PRC 109, 054312 的 DOI 记录。实读原件为异题 arXiv:2306.07670v1，刊版正文仍须另核。"
 ---
 
 # 100Ru交替宇称带在束谱学：七条交错E1跃迁、相对B(E1)/B(E2)与版本题名演化

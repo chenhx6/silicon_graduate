@@ -20,6 +20,14 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["192Ir", "192Pt", "194Ir", "194Pt"]
 tags: ["linear-polarization", "nuclear-orientation", "mixing-ratio"]
+journal: "Hyperfine Interactions"
+volume: "15"
+pages: "41--42"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "rikovska_1983_gamma-ray-linear"
 ---
 
 # Rikovska 等 1983：Ir/Fe 低温取向和 ¹⁹²Pt 线偏振

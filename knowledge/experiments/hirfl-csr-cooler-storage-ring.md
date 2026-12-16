@@ -20,6 +20,7 @@ detector_arrays: [in-beam-gamma-array, csI-scintillator-wall, etf-external-targe
 data_status: operational-facility-baseline
 sources: [ding-2012-phd-thesis-127-128i-high-spin, qiang-2019-high-spin-130-131ba-87zr]
 tags: [imp, hirfl, csr, heavy-ion-accelerator, in-beam-spectroscopy, mass-spectrometry]
+reaction_scope: "facility"
 ---
 
 # 兰州重离子研究装置与冷却储存环（HIRFL-CSR）
@@ -55,3 +56,7 @@ tags: [imp, hirfl, csr, heavy-ion-accelerator, in-beam-spectroscopy, mass-spectr
 ## Sources
 
 [[ding-2012-phd-thesis-127-128i-high-spin]]、[[qiang-2019-high-spin-130-131ba-87zr]]。装置案例之间的束流和探测器条件需逐项核实。
+
+## 相关研究与核验线索
+
+- **CSRm 的电子–离子复合谱**　氩离子和镍离子的合并束实验分别展示共振能标与复合速率归一，调机束数据须与目标离子谱分开。 [[huang-zhongkui-2017-csrm-argon-recombination-thesis|黄忠魁（2017）]]、[[meng-2012-csrm-dielectronic-recombination-thesis|孟令杰（2012）]]

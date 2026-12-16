@@ -113,3 +113,8 @@ Use the symmetry labels explicitly: PAC preserves a signature-like operation; pl
 - 2026-07-13：加入 Meng 2010 的 total-angular-momentum、tunneling 与 RPA 边界。
 - 2026-08-11: added Peng-Chen 2022 Rh critical-frequency systematics and the configuration-fixed/no-pairing/mean-field boundary.
 - 2026-09-20: added Frauendorf 2018 review bridge across TAC, wobbling, chirality, magnetic rotation and termination.
+
+## 相关研究与核验线索
+
+- **平面转动何时失稳**　三维倾斜轴推转可沿方位角追踪能量极小值。若平面解失稳并分出一对对称的非平面解，还需另行量子化，才能讨论左右手态的隧穿劈裂。 [[3d-tilted-axis-cranking|三维倾斜轴推转模型（3D-TAC）]]、[[three-dimensional-tac-chiral-orientation-energy-surface|Three-dimensional tilted axis cranking (TAC) chiral orientation energy surface and bifurcation]]、[[three-dimensional-tac-chiral-pitchfork-bifurcation|Three-dimensional tilted axis cranking (3D-TAC) chiral pitchfork bifurcation, aplanar orientation energy surface and tunneling barrier]]
+- **倾斜角与形变的自洽调整**　多准粒子带的定态解要求角速度与角动量期望值平行。沿倾角改变时再放开 γ 形变，可检查冻结形变近似在哪些振幅下影响摆动谱。 [[doctoral-r1-g30-frauendorf-2000-npa-tilted-axis-cranking|S. Frauendorf（2000）]]、[[doctoral-r1-g37-oi-2001-wobbling-gamma-coupling|Makito Oi（2001）]]

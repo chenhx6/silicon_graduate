@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1016/j.nima.2020.164869"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j.nima.2020.164869.pdf"
 raw_sha256: "0eaf47648b1cd7eaff64f96bf30a204c0c1658f715a6247140fef06ee9c019fe"
 archive_required: true
+authors: ["G.D. Jones"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "jones_2021_reaction-planes-polarization"
 ---
 
 # Reaction planes, polarization planes and scattering planes in γ-ray linear polarization events

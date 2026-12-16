@@ -109,3 +109,12 @@ Codex source self-audit; all new claims retain `needs_review: true`.
 [[nndc-2012-cd110-adopted-lifetimes-branches]] NC110-1–4保留同一2011Ro01实验谱系的评价字段。评价半衰期0.250、0.159、0.118、0.15、0.19ps除以ln2，分别约为0.3607、0.2294、0.1702、0.2164、0.2741ps，与本Table1平均寿命对应；因此当前7%–11%的B中心差异不是半衰期/平均寿命混用。五条E2的评价内转换约6.3–9.7×10^(−4)，也不足以独自解释该差别。
 
 22+在评价中另有1100keV RI=37(11)支线，而评价明确记载本实验未在符合门确认它。不能把评价保留的该支线插入本Table1后宣称复现或更正。023对打印B误差与τ传播误差的独立合成只作条件尺度；两者同源且协方差未知，不构成正式显著性检验。归一成因仍待原作者逐门和换算输入。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-critical-frequency-and-landau-damping|反磁转动四剪刀闭合临界频率、朗道阻尼与两声子剪刀动力学]]
+- [[amr-relativistic-time-odd-fields-and-spin-orbit-splitting|CRMF反磁转动中的相对论时间奇场与自旋—轨道劈裂]]
+- [[mr-amr-cross-source-consistency-boundary|MR/AMR 跨来源一致性与定位边界审计]]
+- [[amr-cline-quadrupole-invariants-and-triaxial-core-evolution|反磁转动能带中电四极 Cline 旋转不变量重构与有效三轴核芯演化]]
+- [[amr-coulomb-repulsion-proton-blades-and-closing-asymmetry|反磁转动四叶片中质子-质子库仑排斥与剪刀闭合非对称性]]
+- [[shears-pairing-fluctuation-screening-and-stiffness-evolution|磁转动与反磁转动中微观配对涨落对剪刀回复常数的绝热屏蔽效应]]

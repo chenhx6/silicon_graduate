@@ -48,3 +48,7 @@ alignment 是连接实验系统学与 cranking 类模型的诊断量，不作为
 - [[de-voigt-dudek-szymanski-1983-high-spin-phenomena]]
 - [[frauendorf-2001-spontaneous-symmetry-breaking-rotating-nuclei]]
 - [[stephens-1975-coriolis-rotation-alignment]]
+
+## 相关研究与核验线索
+
+- **¹⁴¹Gd 入侵轨道带的顺排扰动**　¹⁴¹Gd 的中子 i₁₃/₂ 入侵带可对照顺排曲线、动力学转动惯量和推转计算，检验带交叉对组态指认的影响。 [[mullins-1993-141gd-perturbed-alignments|S. M. Mullins（1993）]]

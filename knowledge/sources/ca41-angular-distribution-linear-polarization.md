@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1088_0
 raw_sha256: "e462ff6c94da08ac827d9b3cd015a2e2c40a3339a9ffadff287b4c19a8813d0b"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Journal of Physics G: Nuclear Physics"
+volume: "6"
+pages: "619--635"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "lister_1980_angular-distribution-linear"
 ---
 
 # Angular distribution and linear polarisation measurements of gamma rays in 41Ca

@@ -17,6 +17,14 @@ raw_sha256: f0e33c2feb18f8f726578474b8a2032182495f1fb86fb7e64903ae07e7cb89f9
 raw_storage_status: archived-local
 archive_required: true
 tags: [radware, gamma-gamma, coincidence, continuum, nuclear-spectroscopy]
+authors: ["D. C. Radford"]
+journal: "Nuclear Instruments and Methods in Physics Research Section A"
+volume: "361"
+pages: "306--316"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "期刊原文第 306 页题名、署名、卷年与页码。"
 ---
 
 # Radford 1995 在束 HPGe 多重符合连续本底与反应道修正

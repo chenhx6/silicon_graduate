@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "425dc0e1aa465e0f65ea4e4355dc81983fc2f7c565245f1dbd3c6e4d5a2643b3"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Instruments and Methods"
+volume: "105"
+pages: "445--451"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "turcotte_1972_gamma-ray-linear"
 ---
 
 # Analysis of gamma-ray linear polarization spectra obtained with a NaI Compton polarimeter

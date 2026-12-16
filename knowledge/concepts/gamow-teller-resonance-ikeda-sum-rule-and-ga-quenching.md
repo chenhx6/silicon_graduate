@@ -136,3 +136,7 @@ $$\frac{d\sigma}{d\Omega}(q=0, \omega=0) = \hat{\sigma}_{GT} \cdot B(GT)$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **电荷交换的强度积分窗**　用 Ikeda 和规则检验 GT 强度时应核对两个电荷交换方向的积分范围。有限能窗内缺失的强度还可能分散在复杂组态中，仅凭缺额难以确定 Δ 共振的贡献。 [[charge-exchange-gt-quenching-and-delta-isobars|电荷交换Gamow-Teller巨共振Ikeda求和规则淬灭、Δ(1232)异质态与2p-2h张量力解卷积法典]]

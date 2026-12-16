@@ -296,7 +296,7 @@ a=\frac{\langle\mathbf I\cdot\mathbf j\rangle}{I(I+1)}
 
 $$\boldsymbol\mu=g_R\mathbf I+(g_j-g_R)\mathbf j.$$
 
-总I生成元不连接不同I，也不改变同I空间的正交multiplicity态；它对对角静态磁矩仍有贡献。因此跨I的M1可以因子化为未知 $S_M=\sqrt{3/(4\pi)}(g_j-g_R)\mu_N$ 乘 $j_{\rm lab}$，对角静态量则仍用完整的g公式。单j投影、常数gj/gR和core磁矩近似必须明示，不能把另一核素的effectiveg默放进来；gj=gR时跃迁磁算符消失，也不能由非零j矩阵元保证实际M1必非零。
+总I生成元不连接不同I，也不改变同I空间的正交multiplicity态；它对对角静态磁矩仍有贡献。因此跨I的M1可以因子化为未知 $S_M=\sqrt{3/(4\pi)}(g_j-g_R)\mu_N$ 乘 $j_{\mathrm{lab}}$，对角静态量则仍用完整的g公式。单j投影、常数gj/gR和core磁矩近似必须明示，不能把另一核素的effectiveg默放进来；gj=gR时跃迁磁算符消失，也不能由非零j矩阵元保证实际M1必非零。
 
 本任务用ST18 Eq7的lab耦合态逐m/MR求rank1矩阵元，保持R/KR，再用已核U变换；没有从body-j RMS猜测跃迁强度。源码`system/scripts/day23_prm_particle_m1.py`强制冻结009和010输入以及显式C处方。每处方32项控制通过：freeR0解析极限、两个labM提取、triangle、Hermitian reverse/详细平衡、完整j closure、j+R生成元和对角Casimir。最大closure误差3.6e−14ℏ²、生成元误差2.8e−14、对角a与009独立body-Casimir差≤4.5e−16；009能谱和010 E2差0。**closure仅对particle-j，不是完整磁矩，也不是γ分支总和**。这里的有限PRM允许内禀j动力学变化，不能称又算了一次冻结j；F14的冻结j非零M1论证独立保留。
 
@@ -807,3 +807,7 @@ Pt g2+=.27(3)另有相对192Pt .30(1)的TF参考链，适合作为进一步opera
 ## Day23：响应版本与M1算符自由度的联合边界
 
 [[ding-2021-131ba-133ce-signature-splitting]] D21-D23-064-1/2把8vs13clovers、β4/ε4等版本分开；[[wakudyanaye-2022-triaxiality-rotational-bands-133ce]] WK22-32的整体M1 η只在固定H/态/E2下变δ/rM1而保持rE2，其模型mixed yield也变，实验counts不变。它不是单改gs、不是任意g解，也不是B槽纯configuration映射。[[ragnarsson-semmes-1988-particle-rotor-moments]] RS88-17/18补一体BCS奇偶与约化B归一的条件控制，未代读1978正文。实际共同response/Cov及producer仍缺，不创造CI/τ/机时。
+
+## 相关研究与核验线索
+
+- **奇中子钯、镉核的剪刀组态混合**　投影壳模型计算显示，带交叉后多个质子和中子组态可以同时贡献。辨别磁转动与反磁转动时，需结合组态成分和跃迁强度随自旋的变化。 [[tawseef-2026-microscopic-mr-amr-pd-cd|W. Tawseef（2026）]]

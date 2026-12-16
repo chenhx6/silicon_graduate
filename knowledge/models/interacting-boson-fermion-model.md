@@ -72,3 +72,7 @@ EDF/HFB 或 RHB 给出的 PES、球形单粒子能和占据率；IBM-2 芯参数
 ## Evolution Log
 
 - 2026-07-05：基于 Nomura 2022 建立独立 IBFM model 页，记录其 low-spin wobbling alternative interpretation 的模型结构与边界。
+
+## 相关研究与核验线索
+
+- **从偶偶核芯映射到奇质量核**　两项计算都从 Gogny 核芯能面构造玻色子模型输入，再考察奇核子的耦合，比较谱形和有效形变时须核对拟合参数。 [[nomura-2017-gogny-ibfm-odd-mass-gamma-soft|K. Nomura（2017）]]、[[nomura-2018-prolate-oblate-oddmass-pt-os-ir|K. Nomura（2018）]]

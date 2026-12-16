@@ -19,6 +19,14 @@ raw_sha256: "399af8f2a8ff4103239563350ea343311efd9e83ad8aa175fdd5826f87cc8783"
 raw_storage_status: archived-local
 archive_required: true
 tags: [statistics, confidence-set, hypothesis-testing, precision]
+journal: "The Annals of Statistics"
+volume: "34"
+pages: "229--253"
+authors: ["James Robins", "Aad van der Vaart"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Adaptive nonparametric confidence sets

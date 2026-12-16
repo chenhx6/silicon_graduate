@@ -114,3 +114,7 @@ $$H = \begin{pmatrix} E_0 & V_{\text{coup}} \\ V_{\text{coup}} & E_2(K=0) \end{p
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **巨单极共振对对称能的响应**　改变相对论平均场的等矢参数时，²⁰⁸Pb 的巨单极质心比 ⁹⁰Zr 更敏感。两核的对照有助于辨别对称能对不可压缩系数提取的影响。 [[piekarewicz-2004-soft-monopole-mode|J. Piekarewicz（2004）]]

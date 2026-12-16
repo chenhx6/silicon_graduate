@@ -86,3 +86,11 @@ tags: [giant-resonances, ivgdr, isgqr, scissors-mode, pdr, deformation-splitting
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **呼吸模与核物质不可压缩性**　费米气体模型给出均匀核物质的参照。用等标量巨单极共振的能量约束核物质不可压缩系数，还需处理有限核的表面、库仑和中子过剩效应。 [[bm1-symmetries-fermi-gas-and-nuclear-matter-contract|Bohr-Mottelson 第一卷：空间时间对称性、费米气体与核物质微观方法合同]]、[[giant-monopole-resonance-incompressibility-and-eos|等标量巨单极共振（ISGMR）、核物质不可压缩系数与状态方程（EOS）动力学]]
+- **巨偶极响应中的同位旋分支**　解释光吸收谱的多峰结构时，应先核对形变劈裂与同位旋选择定则。在同位旋守恒近似下，从总同位旋为零的基态出发，等矢量电偶极算符只通向总同位旋为一的末态。 [[isovector-giant-resonance-isospin-splitting-and-lane-potential|巨共振同位旋分支：几何系数与动力学强度分开]]
+- **共用背景产生的偶极谱干涉**　双模式计算显示，改变背景振幅的相关性就能改变 E1 峰形。仅凭非对称线形难以认定新的集体模式。 [[barz-csernai-1979-e1-background-coupling|H. W. Barz（1979）]]
+- **快俘获中的巨四极响应**　⁴⁰Ca 靶上通往 ⁴¹Ca 基态的角分布与激发函数共同检验 E2 贡献，判断依赖直接与半直接俘获的振幅模型。 [[roberson-et-al-1979-ca40-fast-capture-e2|N. R. Roberson（1979）]]
+- **¹⁵⁴Sm 的单极与四极响应耦合**　散射截面的多极分解给出 ¹⁵⁴Sm 的 E0 和 E2 强度分布。将 E0 双峰拟合与四极响应并列，可检验形变耦合对低能分量的解释。 [[youngblood-2004-isgmr-deformation-splitting|D. H. Youngblood（2004）]]

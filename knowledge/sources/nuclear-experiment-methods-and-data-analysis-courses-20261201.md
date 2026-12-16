@@ -81,3 +81,12 @@ Radford 1995（NIM A 361, 306–316）式 (3) 是全局平均近似。多反应�
 进阶 5.2 在同一混合源矩阵比较约 (80,80) keV 和 (80,121) keV 结构。前者用 Ba-133 的 79.6、81.0 keV 已知级联检查近能量符合，后者作为不同核素交叉结构检查残余本底。160.6 keV 附近可能同时有直接跃迁和上述两条低能线的和峰，要看 addback 前后与级联门的变化。随机窗归一需验证有效时间接受度，峰旁窗需检查局部代表性。全局扣除后交叉结构减弱，仍须用独立的时间窗检查偶然符合。定位 `advanced-5.2.html`「用 Ba-133 检查符合关系」「关于偶然符合」。
 
 迁移检查是本轮的推断。对称矩阵的正反门共享符合对，门条件变化用于查门污染和归属稳定性。弱线应结合时间对照、能量闭合和其他可能的级联路径。迁移到角关联与线偏振时，先记录门、有效角组、效率、时间接受度、原始计数及协方差，再讨论多极性或混合比。方法入口见 [[in-beam-coincidence-matrix-and-level-scheme-construction]]、[[event-mixing-statistics]]、[[pdco-pdm-response-contract-20261118]]。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-changepoint-20261205|李智焕课程迁移中的运行变点、曝光与短块寿命拟合]]
+- [[li-zhihuan-decay-block-holdout-20261205|李智焕课程植入–衰变半衰期的整块留出]]
+- [[li-zhihuan-double-alpha-controls-20261205|李智焕课程双 α 链的错像素、反向时间和同能长寿命本底]]
+- [[li-zhihuan-drift-response-20261206|李智焕课程迁移中的缓漂、短脉冲与重标定周期]]
+- [[li-zhihuan-reimplant-competition-20261205|李智焕课程同像素重植入的候选归属与半衰期]]
+- [[li-zhihuan-spatial-ownership-20261205|李智焕 ²¹⁰Ra 课例的 DSSD 邻位迁移与植入竞争]]

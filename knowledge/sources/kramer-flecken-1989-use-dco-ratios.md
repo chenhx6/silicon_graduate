@@ -170,3 +170,7 @@ KF89-19只解决文献身份，网页入口[DOI](https://doi.org/10.1016/0375-94
 ## 2026-11-21 — Geometry and retained roots
 
 Printed pp. 333–339 were reconciled with the seven-page publisher file. On p. 334, Table 1 assumes the physical second transition is gated, \((90^\circ,38^\circ,18^\circ)\) geometry, and \(\sigma/I=0.3\). The same multipole orders can give different ratios for different spin paths. Fig. 3 shows that increasing the width can flatten the angular ratio toward unity. For the 921-keV line, two distinct gated observations still allow the small and very large candidate branches. The subsequent intensity comparison supplies additional selection information. The method paper's nominal width and gate convention are part of the observation model.
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-ado-dco-angle-groups-20261203|李智焕课程迁移练习中的 ADO、DCO 角组与共同事例]]

@@ -136,3 +136,9 @@ particle-j算符为标准秩1球张量。两者在本time-reversed-hole规范中
   历史129Ba参数与电磁符合边界；本实现不冒称该原程序的精确重放。
 - [[bucurescu-1998-129ba-neutron-pickup-ibfm]]：pp.652–659，转移算符、
   多轨道空间及与γ谱的观测互补性。
+
+## 相关研究与核验线索
+
+- **奇核与相邻偶核的粒子数约束**　Klein 的数守恒形式分别定义通向两侧偶核的添加和移除振幅。复算预印本第一版附录的迭代式时可逐步检查范数，原式给出的缩放与归一条件有出入。 [[klein-2000-v1-number-conserving-foundations|Abraham Klein（2000）]]
+- **偶偶钡核芯与加中子强度**　¹²⁸Ba、¹³⁰Ba 的低位能谱可检验恒定转动惯量近似。¹³⁰Ba(d,p)¹³¹Ba 评价缺少明确的 ℓ=5 强度，因而对 h₁₁/₂ 占据的约束有限。 [[nndc-ba128-ba130-core-ba131-transfer|NNDC ENSDF（2026）]]
+- **芯与粒子耦合中的物理解筛选**　含两个偶偶核芯的激发态计算中，仅凭总能量的正负难以区分物理解。可对照从 BCS 极限追踪解的做法，检查正能子空间截断的适用条件。 [[protopapas-klein-1997-core-particle-approximation|Pavlos Protopapas（1997）]]

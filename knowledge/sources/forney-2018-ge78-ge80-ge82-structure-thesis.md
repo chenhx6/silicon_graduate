@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["78Ge", "80Ge", "82Ge"]
 tags: ["Gammasphere", "deep-inelastic", "angular-correlation", "triaxiality", "thesis"]
+school: "University of Maryland, College Park"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页摘要和第3页题名页列 Anne Marie Forney、78,80Ge 题名及 2018 年，第3页载博士学位与完整校名。"
+citation_key: "forney_2018_studies-adjacent-nuclei"
 ---
 
 # Forney 2018：⁷⁸Ge 的 \(\kappa\) 序列及相邻 Ge 核

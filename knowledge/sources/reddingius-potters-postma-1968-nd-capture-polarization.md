@@ -20,6 +20,7 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["143Nd", "144Nd", "145Nd", "146Nd"]
 tags: ["neutron-capture", "linear-polarization", "mixing-ratio", "nuclear-alignment"]
+citation_key: "reddingius_1968_gamma-ray-spectra"
 ---
 
 # Reddingius、Potters 与 Postma 1968：Nd 俘获后的各向异性与线偏振

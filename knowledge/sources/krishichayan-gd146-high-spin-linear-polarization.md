@@ -17,6 +17,12 @@ raw_file: "raw/papers/gpt/query/20261119-pdm-delta-broad/10.48550_arxiv.1308.011
 raw_sha256: "f411592377032b060b99406864f67e2b5118b7c52e95f987a80da832d1333a99"
 raw_storage_status: "archived-local"
 archive_required: true
+arxiv: "1308.0119"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
+citation_key: "krishichayan_2013_linear-polarization"
 ---
 
 # Linear Polarization Measurements for High-Spin States in 146Gd

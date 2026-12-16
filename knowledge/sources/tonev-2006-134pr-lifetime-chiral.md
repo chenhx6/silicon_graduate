@@ -108,3 +108,7 @@ Clover环作为Compton偏振计，结合DCO确认ΔI=1以M1为主（E2极小）�
 
 
 Day24 self-link: [[tonev-2006-134pr-lifetime-chiral]]
+
+## 后续研究笔记（暂定推理）
+
+- [[chiral-symmetry-recovery-and-planar-restoration|奇奇核高自旋手征对称性恢复与平面转动恢复机制：106Ag与134Pr的3D-TAC相空间微观解析]]

@@ -82,3 +82,7 @@ Meng 2010 还列出 `gamma` vibration、many-particle correlations、pseudospin 
 ## Day21 checkpoint124：条件证据与量词纠正
 
 [[mukhopadhyay-2007-135nd-chiral-vibration-static]] MU07-D21-R43-1/4与[[petrache-2006-near-degenerate-chiral-misinterpretation]] PE06-D21-R45-1/4分别约束总寿命/强度和条件解混合。不可由平方根B比直接给真实内禀Q；选择定则/偏振不是普适充要门。[[qi-2009-135nd-particle-rotor-chirality]] QI09-D21-R53-5仅说明RMS非负不确定带符号几何；[[almehed-2011-chiral-vibrations-a135]] AL11-D21-R51-2/7的运动学展开不等实际声子误差。
+
+## 相关研究与核验线索
+
+- **手征伙伴带的磁性检验**　两条带能量接近时，可逐自旋比较伙伴态的 g 因子，并检查两带的 M1 强度是否出现奇偶交错。预期的相等关系和交错相位都依赖组态与模型对称性。 [[chiral-doublet-m1-staggering-and-selection-rules|Nuclear chiral doublet electromagnetic selection rules, in-phase B(M1) staggering and inter-band M1 transition suppression]]、[[chiral-doublet-magnetic-moment-g-factor-equality|Chiral doublet magnetic moment g-factor equality theorem and spurious band arbitration]]

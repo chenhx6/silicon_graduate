@@ -2,7 +2,7 @@
 type: "source"
 title: "Single Particle Configurations of the Excited States of 203Po"
 title_original: "Single Particle Configurations of the Excited States of 203Po"
-authors: ["S. Chatterjee et al."]
+authors: ["S. Chatterjee", "B. Mondal", "A. Ghosh", "D. Arora", "S. Das", "S. Samanta", "R. Raut", "S. S. Ghugre", "P. C. Srivastava", "A. K. Sinha", "U. Garg", "H. K. Singh", "Neelam", "K. Rojeeta Devi", "A. Sharma", "S. S. Bhattacharjee", "R. Garg", "I. Bala", "R. P. Singh", "S. Muralithar"]
 aliases: ["chatterjee-2022-po203-single-particle-configurations"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "2441695db0f92c6419c1331dee8756a5b10e0d513d487c8a6c56911d28d657f7"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1103/PhysRevC.106.044329"
+journal: "Physical Review C"
+volume: "106"
+pages: "044329"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "chatterjee_2022_single-particle-configurations"
 ---
 
 # Single Particle Configurations of the Excited States of 203Po

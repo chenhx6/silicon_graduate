@@ -17,7 +17,7 @@ pages: 1000-1004
 doi: 10.1016/j.nimb.2007.04.181
 arxiv: nucl-ex/0701016
 canonical_source: https://doi.org/10.1016/j.nimb.2007.04.181
-citation_key: ''
+citation_key: "hennig_2007_clock-trigger-synchronization"
 raw_file: raw/papers/gpt/query/20261108-foundations-G32/hennig-2007-pixie16-clock-trigger-sync.pdf
 raw_sha256: e077cdcfd462610a80467024aac3446a562e2e4eaffbc813578a0b9bb86e0449
 raw_storage_status: fully-archived-local

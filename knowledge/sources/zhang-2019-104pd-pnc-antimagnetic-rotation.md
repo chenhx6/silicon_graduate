@@ -82,3 +82,7 @@ PNC-CSM支持104Pd随频率变化的配对、占据重排与双剪刀图像，�
 ## Review Status
 
 Codex source self-audit；全部新claims保持`needs_review: true`与`review_status: unreviewed`。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-double-shears-core-coupling-and-b-e2-plateau|110Cd 与 104Pd 反磁转动：双剪刀、核芯耦合与 B(E2) 平台]]

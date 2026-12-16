@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [circular-polarization, neutron-capture, mixing-ratio]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Zeitschrift für Physik A Hadrons and nuclei"
+volume: "219"
+pages: "114--123"
+authors: ["J. Eichler"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "eichler_1969_messung-der-zirkularen"
 ---
 
 # Messung der zirkularen Polarisation von γ-Strahlung nach Einfang polarisierter thermischer Neutronen in Kernen

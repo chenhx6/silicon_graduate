@@ -1,6 +1,6 @@
 ---
 type: method
-title: "A≈100、\(^{100}\mathrm{Sn}\) 邻域：壳模型与高自旋实验合同"
+title: 'A≈100、\(^{100}\mathrm{Sn}\) 邻域：壳模型与高自旋实验合同'
 aliases: [Gorska 100Sn shell-model spectroscopy, g9/2 high-spin region]
 method_type: "high-spin-shell-model-experimental-interface"
 created: 2026-11-03
@@ -91,3 +91,8 @@ RDDS、DSAM、多核子转移和低能库仑激发的 feeding 处理是同一证
 - [[low-energy-coulomb-excitation-shell-model-contract]]
 - [[n40-island-nucleon-removal-shell-model-contract]]
 - [[recoil-distance-doppler-shift-plunger-lifetimes]]
+
+## 相关研究与核验线索
+
+- **中子数 50 附近的核芯激发**　⁸⁹Y 和 ⁹²Mo 的高自旋谱与寿命可检验仅含价质子的描述，⁹²Mo 的能级谱和寿命来自不同运行。 [[funke-1992-y89-neutron-core-excitations|Neutron-core excitations in the N = 50 nucleus ⁸⁹Y]]、[[malik-2025-mo92-high-spin-core-excitations|V. Malik（2025）]]
+- **¹⁰⁶Sb 的最大顺排候选态**　粒子门仍有其他通道串入，须用特征谱线确定归属，再与壳模型给出的最大顺排组态比较。 [[sohler-2005-sb106-maximal-alignment|D. Sohler（2005）]]

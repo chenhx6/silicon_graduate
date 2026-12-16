@@ -57,3 +57,7 @@ JUROGAM II 包含 24 个 EUROGAM clover 与 15 个 EUROGAM phase-one Compton-sup
 ## Evolution Log
 
 - 2026-07-03：由 Lv 2022 建立独立 angular-correlation/polarization 数据集页。
+
+## 相关研究与核验线索
+
+- **¹³⁵Pr 的运行记录与角度定义**　公开提案可追查采集线索，JUROGAM 3 的几何和软件只供对照。JUROGAM II 的逐环权重仍需原运行记录。 [[pado-pr-au-acquisition-20261209-source|¹³⁵Pr 与 ¹⁸⁷Au 单点分析的采集谱系、名义端口与公开档案边界]]、[[pr813-external-geometry-20261211-source|JUROGAM/SAGE 公开几何对 Pr 813.2 原角响应的可转用范围]]

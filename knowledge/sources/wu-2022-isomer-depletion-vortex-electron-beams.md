@@ -26,6 +26,7 @@ reactions: []
 observables: [neec-cross-section-enhancement, orbital-angular-momentum-matching, subshell-selective-recombination]
 methods: [bessel-beam-electron-wavefunctions, dirac-equation-with-oam, multipole-expansion-matching]
 tags: [electron-vortex-beam, orbital-angular-momentum, neec, mo93m, isomer-depletion, quantum-wavefunction-control]
+citation_key: "wu_2022_dynamical-control-isomer"
 ---
 
 # Wu et al. (2022): Dynamical Control of Nuclear Isomer Depletion via Electron Vortex Beams

@@ -99,3 +99,8 @@ theta90数据在每行刻意相同，45°增加了不同direction的约束；但
 本日取得[[martin-1987-ensdf-mixing-ratio-phase-conventions]]完整九页章。MA87-5的原p5Eq14在其未改SteffenEqs1–5下明确elasticexcitation/deexcitation δ1=−δ2；这给ALPACA README所述ENSDF原立场直接locator。MA87-2又保留RBabsorption wording与KS70initialleftemission的文字差别，不由左右态标签代替实际process或完整式变换。
 
 [[alpaca-2023-v105-angular-correlation-code]] AC23-4/5把此前仅blobread推进到固定C++实际执行，同时保留Pythonwrapper缺rotation symbol；独立程序与同formalism的trace相容不认证RU09actualproducer，2022reviewfootnote2/2023corrigendumbody仍未得。此处补的是两个新验证层，不把旧未读文献或旧实验claim转为完成/错误。
+
+## 相关研究与核验线索
+
+- **偏振光子散射的模拟与多解**　理想接受度模拟给出调制预期，¹¹B 和 ⁴⁰Ca 的实测级联说明还需角度比、次级支路或强度约束才能筛选候选解。 [[chi-2023-polarized-nrf-simulation|Zhijun Chi（2023）]]、[[b11-ca40-polarized-nuclear-resonance-fluorescence|D. Gribble（2022）]]
+- **⁴⁰Ar 的磁偶极强度范围**　部分能级的偏振不对称度仍容许不同宇称，报告总 M1 强度时须分清已解析线的求和与漏检分支的模型估计。 [[gayer-2019-ar40-magnetic-dipole-response|U. Gayer（2019）]]

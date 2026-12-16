@@ -49,3 +49,8 @@ Different sign conventions, background or response errors, and mixed-transition 
 - [[go-2024-demonstration-nuclear-gamma-ray-polarimetry-cdte]]
 - [[longfellow-2026-gretina-energy-ordering-polarization]]
 - [[linear-polarization-asymmetry]]
+
+## 相关研究与核验线索
+
+- **ELIADE 的在束不对称度**　¹³⁰La 的康普顿不对称度来自本次测量，表中角比来自前作，示例灵敏度只用于估算纯多极预期。 [[capponi-2021-eliade-la130-inbeam|First in-beam experiment with the ELIADE detectors: a spectroscopic study of 130La]]
+- **自旋反转与仪器不对称**　极化中子俘获和宇称破坏搜寻都须校准分析器并检查本底。透射计数差、γ 圆偏振和方向不对称各有定义。 [[abrahams-1979-polarized-neutron-beams|K. Abrahams（1979）]]、[[benkoula-et-al-1979-parity-violation-searches|H. Benkoula（1979）]]

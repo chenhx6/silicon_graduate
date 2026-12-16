@@ -16,7 +16,7 @@ volume: 677
 pages: 115-170
 doi: 10.1016/S0375-9474(00)00308-0
 canonical_source: https://doi.org/10.1016/S0375-9474(00)00308-0
-citation_key: ''
+citation_key: "frauendorf_2000_description-multi-quasiparticle"
 raw_file: raw/papers/gpt/query/20261108-foundations-G30/frauendorf-2000-npa677-tilted-axis-cranking.pdf
 raw_sha256: c7487e240ab561d9fafa089ce449a864fe892efbdc880845bf2355eeb848c135
 raw_storage_status: archived-local

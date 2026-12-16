@@ -2,7 +2,7 @@
 type: "source"
 title: "Experimental observation of the M1 scissors mode in 254No"
 title_original: "Experimental observation of the M1 scissors mode in 254No"
-authors: ["F. L. Bello Garrote et al."]
+authors: ["F.L. Bello Garrote", "A. Lopez-Martens", "A.C. Larsen", "I. Deloncle", "S. Péru", "F. Zeiser", "P.T. Greenlees", "B.V. Kheswa", "K. Auranen", "D.L. Bleuel", "D.M. Cox", "L. Crespo Campo", "F. Giacoppo", "A. Görgen", "T. Grahn", "M. Guttormsen", "T.W. Hagen", "L. Harkness-Brennan", "K. Hauschild", "G. Henning", "R.-D. Herzberg", "R. Julin", "S. Juutinen", "T.A. Laplace", "M. Leino", "J.E. Midtbø", "V. Modamio", "J. Pakarinen", "P. Papadakis", "J. Partanen", "T. Renstrøm", "K. Rezynkina", "M. Sandzelius", "J. Sarén", "C. Scholey", "S. Siem", "J. Sorri", "S. Stolze", "J. Uusitalo"]
 aliases: ["bello-garrote-2022-no254-scissors-mode"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "fe1e89f0dc6d0b8ed280c372416faa8caea6c9ac7b6ce23743020f3e28e7679c"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.physletb.2022.137479"
+journal: "Physics Letters B"
+volume: "834"
+pages: "137479"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "garrote_2022_scissors-mode"
 ---
 
 # Experimental observation of the M1 scissors mode in 254No

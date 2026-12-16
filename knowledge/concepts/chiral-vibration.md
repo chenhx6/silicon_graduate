@@ -66,3 +66,7 @@ Peng and Chen 2022 treats `102Rh` as a planar mean-field case through `0.75 MeV`
 - 2026-08-11: added Luo 2009 even-even planar-TAC/RPA example and large-amplitude breakdown boundary.
 - 2026-08-11: added Musangu 2021 TPSM candidates, unobserved connecting-E2 discriminator and axis-reordering boundary.
 - 2026-08-11: added the `102Rh` planar/no-static result while preserving the uncalculated-vibration caveat.
+
+## 相关研究与核验线索
+
+- **从取向双阱到伙伴带劈裂**　沿极小能量路径量子化时，可用四次双阱的最低两级作参照，考察势垒和集体质量各自如何改变劈裂。冻结准粒子顺排是这类半经典计算的一项近似。 [[chiral-quartic-double-well-schrodinger-diagonalization|Chiral collective motion quartic double-well potential 1D Schrödinger equation diagonalization, tunneling splitting and wavefunctions]]、[[budaca-spin-dynamics-semiclassical-wobbling-chiral-contract|Budaca：基于准粒子对齐三轴核自旋动力学与半经典相空间量化合同]]

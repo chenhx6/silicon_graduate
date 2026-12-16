@@ -21,6 +21,12 @@ raw_storage_status: "archived-local"
 archive_required: true
 nuclei: ["24Mg", "30Mg", "32Mg", "40Mg", "164Er", "152Dy", "163Lu", "128Cs", "104Rh"]
 tags: ["HFB", "angular-momentum-projection", "GCM", "multi-cranked", "wobbling", "chirality", "thesis"]
+school: "Kyushu University"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页九州大学馆藏记录列嶋田充宏、2015 年及博士（理学），第2页列英文原题、Mitsuhiro Shimada 和研究生院。"
+citation_key: "shimada_2015_microscopic-various-rotational"
 ---
 
 # Shimada 2015 - 角动量投影方法与高自旋转动谱微观研究

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_S
 raw_sha256: "765d154439469a39663e07c13e749d3c38a2bbb925b8272d0dd2ae8bfa6f5387"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "686"
+pages: "41--63"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "perez_2001_100pd-high-spin"
 ---
 
 # Structure of high-spin states in 100Pd

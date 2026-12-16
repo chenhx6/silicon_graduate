@@ -73,3 +73,7 @@ In this wiki, in-beam relativistic Doppler shifts, finite opening angle broadeni
 - [[book-wu-nuclear-experiment-methods]]: 吴治华, 《原子核物理实验方法（第三版）》, 原子能出版社 (2005), 第15章 核寿命的测量 §15.2, 印刷 pp. 421–445 / PDF pp. 429–453.
 - [[book-wang-particle-detection]]: 汪晓莲, 李澄, 绍明, 陈宏芳, 《粒子探测技术》, 中国科学技术大学出版社 (2009), 第5章 半导体探测器.
 - Nolan, P. J., Sharpey-Schafer, J. F., *The measurement of the lifetimes of excited nuclear states using the Doppler shift attenuation method*, Rep. Prog. Phys. 42, 1 (1979).
+
+## 相关研究与核验线索
+
+- **热运动引起的多普勒展宽**　¹⁵N 共振散射用温度及介质变化检验谱线重叠。这里的展宽来自物质中的核运动，与在束反冲角展宽机制不同。 [[shahal-moreh-1979-n15-vibrational-energy-scattering|O. Shahal（1979）]]

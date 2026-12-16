@@ -17,7 +17,7 @@ pages: 1-6
 doi: 10.1016/j.nima.2016.01.050
 arxiv: 1601.04579v2
 canonical_source: https://doi.org/10.1016/j.nima.2016.01.050
-citation_key: ''
+citation_key: "lipschutz_2016_digital-data-acquisition"
 raw_file: raw/papers/gpt/query/20261108-foundations-G32/lipschutz-2016-lenda-ddas-timing.pdf
 raw_sha256: 466c421c59f5c964b14de545f315c74c1d614a60b78192eb72efe427f75740cc
 raw_storage_status: fully-archived-local
@@ -78,3 +78,7 @@ P1：完整数据和联合误差未取得；与吴论文是方法比较，不是
 ## 2026-11-22 — 六页 LENDA 作者稿复核
 
 arXiv 侧标 1601.04579v2，2016-01-19。PDF 2–3 的 CFD 和插值参数对应 250 MSPS 这一实现。PDF 3–4 Eq. (5) 和 Fig. 4 的约 400 ps 是双棒测试按相同、独立两棒响应换算的单棒高光输出端计时。PDF 5–6 的光输出定标、阈值及 S800 同步覆盖其它测量条件，性能比较须写清读出、能量范围和所用分辨定义。
+
+## 后续研究笔记（暂定推理）
+
+- [[a130-rewrite-digital-appendix-consistency-20261113|A130重写：数字算法附录一致性与硬件实现边界]]

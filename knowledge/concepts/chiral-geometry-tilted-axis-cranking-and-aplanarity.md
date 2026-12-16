@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "倾斜轴推转（TAC）、3D手征三面体几何与非共面手征体积度规动力学"
-aliases: [倾斜轴推转, TAC, 手征三面体几何, 手征体积度规, 非共面性, 手征振动, 静态手征转动, 手征双重带, 角动量重整]
+aliases: ["倾斜轴推转手征几何", "aplanar TAC geometry", "手征三面体几何", "手征体积度规", "非共面性", "非共面手征振动几何", "静态手征三面体几何", "手征双重带的三维几何", "角动量重整"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -136,3 +136,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py chiral \
 - [[davydov-filippov-triaxial-rotor-and-wobbling-dynamics]]：手征双重带（三主轴皆有分量）与摆动运动（围绕单主轴进动）共同构成三轴核的两大奇迹；
 - [[tdpad-hyperfine-precession-and-gfactor-dynamics]]：TDPAD 三矢量磁矩测量可直接通过 $g$ 因子检验手征矢量的三维取向；
 - [[triaxial-projected-shell-model-microscopic-dynamics]]：微观 TPSM 能直接从多准粒子基底中投影出手征双重带的波函数对称性。
+
+## 相关研究与核验线索
+
+- **核芯反冲和配对对取向的影响**　在奇奇核中检验非平面转动时，可先固定粒子与空穴的取向，再允许核芯反冲和配对场随转动调整，比较平面解失稳的位置如何移动。 [[odd-odd-3d-tac-recoil-torque-and-chiral-orientation|Odd-odd triaxial nuclei 3D tilted axis cranking (3D-TAC) residual proton-neutron recoil torque, aplanar orientation and chiral barrier renormalization]]、[[self-consistent-3d-tac-with-pairing-and-chiral-restoration|Self-consistent 3D TAC with pairing gap equation and chiral restoration]]

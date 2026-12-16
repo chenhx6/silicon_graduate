@@ -124,3 +124,7 @@ p25明确保留17₂→15₁ E2和16₂→15₁ M1的失配，并指出能隙过
 - [[chirality-shape-coexistence-companion-matrix]]：逐核/逐pair竞争解释与缺项降级。
 - [[tonev-2006-134pr-lifetime-chiral]]：同一实验短报，非第二次独立采集。
 - [[petrache-2006-near-degenerate-chiral-misinterpretation]]：不同branch引用和两带混合假设，独立性不按书目计票。
+
+## 后续研究笔记（暂定推理）
+
+- [[partner-em-interval-loso-audit|伙伴带 B(E2) 的协方差无关逐自旋留出审计]]

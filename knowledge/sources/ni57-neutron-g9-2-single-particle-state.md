@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["D. Rudolph"]
+authors: ["D. Rudolph", "D. Weisshaar", "F. Cristancho", "J. Eberth", "C. Fahlander", "O. Iordanov", "S. Skoda", "Ch. Teich", "O. Thelen", "H.G. Thomas"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1999
 doi: "10.1007/s100500050358"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_s
 raw_sha256: "e89829ed5f06acf2b861f41af406f60cc32d110039d2439ed73e9f88195240b5"
 raw_storage_status: archived-local
 archive_required: true
+journal: "The European Physical Journal A"
+volume: "6"
+pages: "377--380"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "rudolph_1999_kev-neutron-single"
 ---
 
 # The 3701 keV neutron g9/2 single-particle state in ⁵⁷Ni

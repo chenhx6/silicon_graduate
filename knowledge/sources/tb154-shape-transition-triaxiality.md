@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["N. Susshma"]
+authors: ["N. Susshma", "R. Gowrishankar", "S. Deepa", "K. Vijay Sai", "S. Chatterjee", "A. Sharma", "S.S. Ghugre", "Shabir Dar", "S. Das", "S. Basu", "S. Nandi", "S. Bhattacharya", "S.S. Nayak", "G. Mukherjee", "S. Bhattacharyya", "R.P. Singh", "G.H. Bhat", "J.A. Sheikh", "S. Jehangir", "R. Raut"]
 tags: [nuclear-structure, local-literature-archive]
 year: 2025
 doi: "10.1016/j.nuclphysa.2025.123019"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_j
 raw_sha256: "ffba3e3cc5ba6efc339928d3ce5e83dc75196942e3b5ab2606db2e08116a7ecd"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "1055"
+pages: "123019"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "susshma_2025_shape-transition-development"
 ---
 
 # Shape transition and development of triaxiality in ¹⁵⁴Tb

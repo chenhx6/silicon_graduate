@@ -16,7 +16,7 @@ volume: ''
 pages: ''
 doi: ''
 canonical_source: https://arxiv.org/abs/2503.09204
-citation_key: ''
+citation_key: "bhat_2025_microscopic-wobbling-motion"
 raw_file: raw/papers/gpt/query/20261108-foundations-G37/bhat-2025-microscopic-wobbling-even-even-arxiv-2503-09204.pdf
 raw_sha256: 128364b1a10add81dfcfcb1daa0e631778b3cbfb5c53bd4c9b45385fe019bc79
 raw_storage_status: archived-local
@@ -28,6 +28,10 @@ observables: [rotational-energy, b(e2), b(m1), mixing-ratio, alignment-ix, wobbl
 methods: [3d-amp, multi-quasiparticle-diagonalization, band-crossing-analysis, k-projection]
 tags: [even-even-wobbling, tpsm, gamma-band, quasiparticle-alignment, 112ru, longitudinal-wobbling, k-distribution, doctoral-foundations]
 arxiv: 2503.09204v1
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # Bhat等2025：准粒子顺排与偶偶核摆动解释

@@ -18,11 +18,11 @@ from urllib.parse import unquote, urlsplit
 if __package__:
     from . import local_literature_archive as archive
     from .literature_learning import terms
-    from .wiki_lint import parse_frontmatter_text, wikilinks
+    from .wiki_lint import markdown_table_cells, parse_frontmatter_text, wikilinks
 else:
     import local_literature_archive as archive
     from literature_learning import terms
-    from wiki_lint import parse_frontmatter_text, wikilinks
+    from wiki_lint import markdown_table_cells, parse_frontmatter_text, wikilinks
 
 INDEX = archive.HOME / 'knowledge.sqlite'
 SKIP = {'knowledge/index.md', 'knowledge/overview.md'}
@@ -60,6 +60,44 @@ def _terms(text):
     return [t for t in terms(text) if len(t) > 1]
 
 
+REVIEW_FIELDS = {'review_status', 'needs_review', 'high_confirmed_by', 'high_confirmed_date'}
+REVIEW_SECTION = re.compile(r'^(#{1,6})\s+(?:human review(?: record| history| notes)?|review outcome|'
+                            r'needs review|人工审[核阅](?:记录|历史)?)\s*$', re.I)
+REVIEW_MARK = re.compile(r'`?(?:(?:review_status|needs_review)\s*[:=]\s*'
+                         r'(?:true|false|unreviewed|human-reviewed|needs-human-review|verified)'
+                         r'|human-reviewed|needs-human-review|unreviewed)\b`?', re.I)
+
+
+def evidence_text(body):
+    """Keep evidence and its line numbers, excluding structured review history."""
+    lines = body.splitlines()
+    history_level = 0
+    columns = set()
+    for index, line in enumerate(lines):
+        if line.startswith('#'):
+            if history_level and len(line) - len(line.lstrip('#')) <= history_level:
+                history_level = 0
+            if heading := REVIEW_SECTION.match(line):
+                history_level = history_level or len(heading[1])
+        if history_level:
+            lines[index] = ''
+            continue
+        # Triage and mixed evidence sections can also contain scientific objections.
+        # Strip their status markers, while keeping the objections searchable.
+        if not line.lstrip().startswith('|'):
+            columns.clear()
+        elif columns or any(field in line for field in REVIEW_FIELDS):
+            cells = markdown_table_cells(line)
+            if cells:
+                headers = {i for i, cell in enumerate(cells) if cell.strip('`') in REVIEW_FIELDS}
+                if headers:
+                    columns = headers
+                if columns:
+                    line = '| ' + ' | '.join(c for i, c in enumerate(cells) if i not in columns) + ' |'
+        lines[index] = REVIEW_MARK.sub('', line)
+    return '\n'.join(lines)
+
+
 def _entry(root, path, signature):
     source = root / path
     if source.is_symlink() or not source.resolve().is_relative_to(root / 'knowledge'):
@@ -79,6 +117,10 @@ def _entry(root, path, signature):
         except yaml.YAMLError:
             pass
     note = 'research-notes' in path.parts or meta.get('type') == 'research-note'
+    body = evidence_text(body)
+    aliases = meta.get('aliases') or []
+    names = [meta.get('title'), *(aliases if isinstance(aliases, list) else [aliases])]
+    identities = {value.strip().casefold() for value in names if isinstance(value, str) and value.strip()}
     title = ' '.join([path.stem, *(str(meta.get(k) or '') for k in FIELDS)])
     links = [name.split('|')[0].split('#')[0].removesuffix('.md') for name in wikilinks(body)]
     if isinstance(meta.get('evidence_sources'), list):
@@ -86,10 +128,10 @@ def _entry(root, path, signature):
     key = str(meta.get('citation_key') or '')
     if key.lower() in {'null', '~'}:
         key = ''
-    return (path.as_posix(), signature, path.stem, note, archive.doi_id(meta.get('doi', '')),
+    return (path.as_posix(), signature, path.stem, note, archive.source_doi(meta),
             archive.arxiv_id(meta.get('arxiv', '')), key, str(meta.get('raw_file') or ''),
             json.dumps(list(dict.fromkeys(str(k) for k in links))),
-            ' '.join(_terms(title)), ' '.join(_terms(body)))
+            ' '.join(_terms(title)), ' '.join(_terms(body)), identities)
 
 
 def update_index(root):
@@ -105,6 +147,11 @@ def update_index(root):
             db.execute(f'CREATE INDEX IF NOT EXISTS pages_{field} ON pages({field})')
         db.execute('CREATE VIRTUAL TABLE IF NOT EXISTS passages USING fts5(title, body)')
         db.execute('BEGIN IMMEDIATE')
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='page_names'").fetchone():
+            db.execute('CREATE TABLE page_names(name TEXT, path TEXT, PRIMARY KEY(name, path))')
+            db.execute('CREATE INDEX names_by_path ON page_names(path)')
+            # Rebuild old caches once, with aliases and without review terms.
+            db.execute("UPDATE pages SET signature=''")
         previous = {name: (row, sig) for row, name, sig in db.execute('SELECT rowid,path,signature FROM pages')}
         paths = sorted(path for path in _files(root) if path.as_posix() not in SKIP)
         with ThreadPoolExecutor(max_workers=24) as pool:
@@ -114,12 +161,15 @@ def update_index(root):
             remove = (previous.keys() - {p.as_posix() for p in paths})
             for name in remove.union(p.as_posix() for p, _ in changed):
                 if name in previous:
+                    db.execute('DELETE FROM page_names WHERE path=?', (name,))
                     db.execute('DELETE FROM passages WHERE rowid=?', (previous[name][0],))
                     db.execute('DELETE FROM pages WHERE path=?', (name,))
             for entry in pool.map(lambda item: _entry(root, *item), changed):
                 if entry:
                     row = db.execute('INSERT INTO pages VALUES (?,?,?,?,?,?,?,?,?)', entry[:9]).lastrowid
-                    db.execute('INSERT INTO passages(rowid,title,body) VALUES (?,?,?)', (row, *entry[9:]))
+                    db.execute('INSERT INTO passages(rowid,title,body) VALUES (?,?,?)', (row, *entry[9:11]))
+                    db.executemany('INSERT INTO page_names VALUES (?,?)',
+                                   [(key, entry[0]) for key in entry[11]])
         return {'changed': len(changed), 'removed': len(remove), 'pages': db.execute('SELECT count(*) FROM pages').fetchone()[0]}
 
 
@@ -223,12 +273,17 @@ def _rank(db, query, expanded, mode, extra):
     if mode in {'qa', 'research'} and ranked:
         # Long projects are penalized by BM25. Recover the project that owns
         # the high-ranking source(s), then surface evidence cited by that project.
-        top = {Path(name).stem: rank for rank, name in enumerate(ranked[:8])}
+        primary = ranked[:12]
+        top = {Path(name).stem: rank for rank, name in enumerate(primary)}
+        first = Path(primary[0]).stem
         projects = []
         for name, links in db.execute("SELECT path,links FROM pages WHERE path GLOB 'knowledge/projects/*'" + allowed):
             linked = set(json.loads(links))
-            support = sum(1 / (2 + top[k]) for k in top.keys() & linked)
-            if support or name in ranked[:12]:
+            matches = top.keys() & linked
+            # A single incidental citation can otherwise displace direct evidence
+            # with a project, its example and an unrelated counterexample.
+            if name in primary or first in matches or len(matches) >= 2:
+                support = sum(1 / (2 + top[k]) for k in matches)
                 projects.append((support + 5 * scores.get(name, 0), name, linked))
         if projects:
             _, project, links = max(projects)
@@ -267,7 +322,8 @@ def _excerpt(root, row, keywords, reasons):
     lines = path.read_text(encoding='utf-8-sig').splitlines()
     start = lines.index('---', 1) + 1 if lines[:1] == ['---'] and '---' in lines[1:] else 0
     candidates = []
-    for i, line in enumerate(lines[start:], start):
+    body_lines = evidence_text('\n'.join(lines[start:])).splitlines()
+    for i, line in enumerate(body_lines, start):
         if not line.strip():
             continue
         score = len(keywords.intersection(_terms(line)))
@@ -277,8 +333,8 @@ def _excerpt(root, row, keywords, reasons):
         candidates.append((score, -i))
     _, neg = max(candidates, default=(0, 0))
     number = -neg
-    excerpt = lines[number] if lines else ''
-    corrections = [link for line in lines if re.search('勘误|erratum|corrigendum|correction', line, re.I)
+    excerpt = body_lines[number - start] if candidates else ''
+    corrections = [link for line in body_lines if re.search('勘误|erratum|corrigendum|correction', line, re.I)
                    for link in wikilinks(line)]
     links = list(dict.fromkeys(corrections + json.loads(row['links'])))
     return {'path': name, 'line': number + 1, 'excerpt': excerpt[:320], 'match_basis': reasons,
@@ -321,6 +377,12 @@ def discover(root, query='', doi='', arxiv='', path='', mode='qa', *, cached=Fal
                 if qmd or semantic:
                     extra, freshness['qmd'] = _qmd(root, query, semantic)
                 match = _rank(db, query, expansion, mode, extra)
+                if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='page_names'").fetchone():
+                    exact = [row[0] for row in db.execute(
+                        'SELECT path FROM page_names JOIN pages USING(path) WHERE name=?' + allowed +
+                        ' ORDER BY note,path', (query.strip().casefold(),))]
+                    match = [(name, ['exact-name']) for name in exact] + [
+                        pair for pair in match if pair[0] not in exact]
         keywords = set(_terms(query))
         with ThreadPoolExecutor(max_workers=5) as pool:
             candidates = []
@@ -352,7 +414,8 @@ def _bib_keys(root, parse_bib):
     identities = {}
     for key, _, fields, _ in parse_bib(bib.read_text(encoding='utf-8-sig')):
         keys.add(key)
-        for identifier in (archive.doi_id(fields.get('doi', '')), archive.arxiv_id(fields.get('eprint', ''))):
+        doi = fields.get('doi', '').replace(r'\_', '_')
+        for identifier in (archive.doi_id(doi), archive.arxiv_id(fields.get('eprint', ''))):
             if identifier:
                 identities.setdefault(identifier, key)
     return identities, keys
@@ -408,7 +471,7 @@ def _manifest(root, work, expected):
 
 
 def _work(root, source, meta, bib, reason, *, verify=True):
-    doi = archive.doi_id(meta.get('doi', ''))
+    doi = archive.source_doi(meta)
     arxiv = archive.arxiv_id(meta.get('arxiv', ''))
     identities, keys = bib
     key = str(meta.get('citation_key') or '').strip()

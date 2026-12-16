@@ -17,7 +17,7 @@ pages: 072502
 doi: 10.1103/PhysRevLett.132.072502
 language: en
 canonical_source: doi:10.1103/PhysRevLett.132.072502
-citation_key:
+citation_key: "yang_2024_discovery-isotopes-revealing"
 raw_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2024_Yang et al_Discovery of New Isotopes Os 160 and W 156  Revealing Enhanced Stability of the N = 82 Shell Closur.pdf"
 raw_sha256: 24ab061dba50a348576d83e69a41fa9af465192e96c54dac8a524f187b4d5328
 archive_required: true

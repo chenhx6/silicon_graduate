@@ -91,3 +91,9 @@ An explicitly illustrative check uses $g(t)=1-\exp(-t/t_r)$ and gives $t_z=t_r\l
 - [[book-wu-nuclear-experiment-methods]]: 吴治华, 《原子核物理实验方法（第三版）》, 原子能出版社 (2005), 第9章 时间测量与定时方法 §9.3, 印刷 pp. 235–256 / PDF pp. 243–264.
 - [[book-wang-particle-detection]]: 汪晓莲, 李澄, 绍明, 陈宏芳, 《粒子探测技术》, 中国科学技术大学出版社 (2009), 第8章 电子学定时与脉冲成形, 印刷 pp. 310–335.
 - Gedcke, D. A., McDonald, W. J., *A constant fraction of pulse height trigger for optimum time resolution*, Nucl. Instrum. Methods 58, 253 (1968).
+
+## 相关研究与核验线索
+
+- **恒比定时的残余游走**　双探头测试比较光电倍增管和成形延时，多路复用阵列再用瞬发响应差检验各能区的残余游走。 [[regis-2012-cfd-time-walk|J.-M. Régis（2012）]]、[[regis-2016-multiplexed-fast-timing-walk|J.-M. Régis（2016）]]
+- **过零定时的走动与抖动**　按脉冲幅度检查双极信号过零时刻的系统漂移，再用过零处的斜率和噪声估计随机抖动，可判断哪种效应限制了符合时间分辨率。 [[detector-timing-walk-jitter-and-coincidence-resolving|辐射探测器时间响应：定时走动、时间晃动、符合分辨时间与教材理论比对]]、[[hpge-tfa-bipolar-crossover-walk-and-jitter|HPGe Timing Filter Amplifier (TFA) bipolar crossover timing walk and electronic jitter optimization]]
+- **LaBr₃ 快定时的通道标定**　DANTE 的标准源测试中，较窄的瞬发峰仍伴随通道间的响应差异。¹⁵²Sm 半衰期拟合显示了峰形失配对寿命提取的影响。 [[michetti-wilson-2013-labr3-dante-fast-timing|Julian Michetti-Wilson（2013）]]

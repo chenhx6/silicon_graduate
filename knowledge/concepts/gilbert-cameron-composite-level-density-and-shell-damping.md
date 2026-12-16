@@ -158,3 +158,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py density -Z 82 -A 208 -E 10.0
 - [[oslo-method-level-density-and-gamma-strength-function]]：Oslo 方法正是利用 $D_0$ 将未归一化的斜率参数变换为物理能级密度；
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]]：化合物核蒸发宽度 $\Gamma_n, \Gamma_p, \Gamma_\alpha$ 完全正比于子核的能级密度；
 - [[fission-barriers-strutinsky-and-superheavy-dynamics]]：超重核存活几率中的 $\Gamma_n / \Gamma_f$ 竞争，本质是裂变鞍点过渡态能级密度与中子蒸发残核能级密度的比值。
+
+## 相关研究与核验线索
+
+- **两步俘获谱与 α 分宽度**　两章共用透射系数。中间态密度影响连续谱形和涨落，从离散峰推算约化宽度还沿用前章的拟合。 [[aldea-seyfarth-1979-neutron-capture-alpha-spectra|Aldea and Seyfarth 1979 - Alpha spectra after thermal neutron capture]]、[[aldea-seyfarth-1979-thermal-capture-partial-alpha-widths|Aldea and Seyfarth 1979 - Partial alpha widths of capture states]]

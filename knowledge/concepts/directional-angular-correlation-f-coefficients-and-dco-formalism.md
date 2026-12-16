@@ -95,3 +95,7 @@ $$\Delta = B^2 - 4AC$$
 ## Evolution Log
 
 - 2026-11-02：建立本概念专论。实现任意半整数与整数自旋下 Yamazaki $F$ 系数零依赖纯 Python 求解，严格对齐 Hamilton 专著表格，确立在束 DCO 与角分布双根解析反演规范。
+
+## 相关研究与核验线索
+
+- **纯 E2 参照与角关联本底**　⁵⁹Co 可用理论上消失的四阶项检查散射和堆积，¹³²Xe 的纯 E2 门附近还需处理未分辨邻峰与偶然符合。 [[eriksson-gidefeldt-1973-co59-mixing-ratios|L. Eriksson（1973）]]、[[krane-steffen-1971-xe132-mixing-ratios-report|K. S. Krane（1971）]]

@@ -425,3 +425,9 @@ EC/β+分开输出、EC份额在两个端点不同。网页只输出已舍入log
 ### 5. 库仑激发四极求和规则截断偏差（76Ge）
 - 四体闭环四阶矩与高阶弥散度在有限态截断下收敛极慢，有限态截断人为切除高能涨落导致四阶矩接近二阶矩平方，系统性制造方差趋零假象；
 - 严禁将截断不变量方差趋零（σ→0）直接作为核形状刚性的排他实证，必须结合准γ带交错参数S(4)与微观势垒开展联合判定。
+
+## 相关研究与核验线索
+
+- **光核谱的信号归属与归一**　Wolf 的两篇短文分别追踪谱峰的时间行为和参照谱差分，可检查归属与本底扣除如何影响派生比值。 [[wolf-1979-historical-photonuclear-line-assignment|1979：历史光核谱的谱峰归属与归一条件]]、[[wolf-1979-historical-photonuclear-signal-normalization|1979：历史光核谱的相对归一和本底]]
+- **A≈130 综合稿撤回实例**　这篇已撤回的稿件把示例计算、作者解释和私有工作表中的推导量写成了实验结论。稿中关于手征和摆动的排他性判断已撤回，复核时须逐项追溯原始测量和模型假设。 [[triaxial-collective-excitations-a130-manuscript|WITHDRAWN legacy draft: Triaxial Collective Excitations across the A≈130 Region]]
+- **²⁰⁸Pb 俘获模型的共同数据**　两章共用分俘获数据，分别检验等矢量光学势和快俘获振幅。弹性散射角分布为势参数提供了额外约束。 [[chakrabarty-gupta-kailas-1979-pb208-isovector-potential|D. R. Chakrabarty（1979）]]、[[dietrich-kerman-1979-pb208-capture-models|F. S. Dietrich（1979）]]

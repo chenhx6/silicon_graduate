@@ -69,3 +69,7 @@ FRDM 2012 在四维形变空间 $(\epsilon_2, \epsilon_4, \epsilon_6, \gamma)$ �
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **全局质量模型中的非轴形变能**　FRLDM 计算可逐核比较允许非轴形变后的能量降低与质量残差，再用 γ 带能谱检验预测的核区分布。 [[moller-2006-global-axial-asymmetry|Peter Möller（2006）]]

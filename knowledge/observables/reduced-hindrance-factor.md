@@ -70,3 +70,8 @@ fν的相对误差、谱线混叠及未观测分支必须传播；本页不宣�
 
 - [[hayes-2005-k-conservation-178hf]]，结论PDF pp.279–281。
 - [[dracoulis-2013-192os-isomers-gamma-soft]]，印刷p.331、Table1。
+
+## 相关研究与核验线索
+
+- **¹⁷²Lu 禁戒支路的多极分量**　计算 1094 keV 跃迁各分量的阻碍度前，须用角关联与偏振约束 E2 和 M1 份额，并核查邻近级联混入。 [[lu172-k-forbidden-1094-kev-multipolarity|H. Blumberg（1967）]]
+- **⁹⁴Se 的折合阻碍因子**　⁹⁴Se 的延迟谱给出异能态半衰期，论文中参照寿命的文字值与公式代入值相差两个数量级。比较折合阻碍因子前，须核实参照量、单位和 K 指认。 [[lizarazo-sabogal-2018-se92-se94-isomer-decay|Cesar Yesid Lizarazo Sabogal（2018）]]

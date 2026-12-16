@@ -21,6 +21,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["163Tm", "163Lu", "110Cd", "110Ru", "102Pd"]
 tags: ["TAC", "TSD", "wobbling", "tidal-waves", "particle-hole", "thesis"]
+school: "University of Notre Dame"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 CurateND 第1版题录，第2页列 Yingqiong Gu、完整题名、圣母大学博士学位及 2007 年7月。"
+citation_key: "gu_2007_triaxial-strong-deformation"
 ---
 
 # Gu 2007：TSD、竞争激发与核潮汐波

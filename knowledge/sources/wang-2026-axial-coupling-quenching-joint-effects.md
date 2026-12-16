@@ -29,6 +29,10 @@ models: [skyrme-energy-density-functional, rpa-plus-pvc, chiral-two-body-current
 observables: [gamow-teller-strength, b-gt]
 methods: [particle-vibration-coupling, chiral-effective-field-theory]
 tags: [A130, beta-decay, gamow-teller, quenching, two-body-currents, pvc, 100sn, 132sn]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按本地预印本首页题名、作者及馆藏 arXiv 标识著录。"
 ---
 
 # Wang 等 2026：手征两体流与粒子-振动耦合
@@ -55,7 +59,7 @@ Wang 等（2026，arXiv 预印本）在双闭壳核 $^{56}\mathrm{Ni}$、$^{100}
 
 | ID | 声明与物理内容 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
-| WANG-1 | 作者按式 (5) 定义 $q=\sqrt{\sum B_{\rm GT}^{1,3,4}/\sum B_{\rm GT}^{1}}$，上标对应原式 (3) 所保留的项。同表PVC行的中心数分别给出约0.80、0.77、0.73；不能不说明分母就等同于总Ikeda差和或任意模型的淬灭常数。 | model-result-and-definition | direct-original-parent-check | PDF p.4 Table I、式 (3)、(5)及表下解释；本轮未重算全部矩阵元 | false |
+| WANG-1 | 作者按式 (5) 定义 $q=\sqrt{\sum B_{\mathrm{GT}}^{1,3,4}/\sum B_{\mathrm{GT}}^{1}}$，上标对应原式 (3) 所保留的项。同表PVC行的中心数分别给出约0.80、0.77、0.73；不能不说明分母就等同于总Ikeda差和或任意模型的淬灭常数。 | model-result-and-definition | direct-original-parent-check | PDF p.4 Table I、式 (3)、(5)及表下解释；本轮未重算全部矩阵元 | false |
 | WANG-2 | 对文中所考察设置，动量依赖项贡献很小，介子交换项贡献较大，短程项影响小于主要TBC贡献；具体结论与LEC、泛函选择绑定。 | model-result | direct-original-parent-check | PDF p.5 Table II、Fig.4及结论段 | false |
 | WANG-3 | arXiv记录的v1提交日期为2026-05-20；所存PDF首页内部日期为2026-05-21。当前未核实期刊发表，二者均不应改写成已核的2026年11月出版日期。 | version-and-access-boundary | direct-metadata-and-original | 归档arXiv记录citation_date；PDF p.1日期 | false |
 | WANG-4 | Table I 的纯RPA在 $^{56}\mathrm{Ni}$、$^{132}\mathrm{Sn}$ 的所用 $Q_\beta$ 窗口内给零GT强度，PVC设置给非零值；本文案例不能被概括为“增加关联只会压低低能强度”。 | model-comparison | direct-original-parent-check | PDF p.4 Table I及式 (5) 后段 | false |

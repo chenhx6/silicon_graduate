@@ -687,3 +687,11 @@ An in-beam precedent for avoiding a prescribed Gaussian width is Aoki et al. (19
 - [[angular-distribution]]
 - [[angular-distribution-coefficient]]
 - [[multipole-mixing-ratio]]
+
+## 相关研究与核验线索
+
+- **⁸⁰Se 单线的拟合中心与精度窗**　两次计算沿用 783.5 keV 的名义响应，逐次拟合中心，检验收窄精度窗后区间覆盖率和保留全部精确根的要求能否兼顾。 [[pado-se783-fitted-center-20261209-source|⁸⁰Se 783.5 keV 原单点的逐次拟合中心精度]]、[[pado-se783-fourteen-five-20261209-source|⁸⁰Se 783.5 keV 原输入的 14.5% 逐次幅值精度]]
+- **偏振与角比的误差依赖**　固定边缘分布时，最优输运对偶可用于限制最坏触发概率。已知高斯相关系数的复算采用了更强的假设。 [[beiglbock-schachermayer-2008-borel-transport-duality|Mathias Beiglböck（2008）]]、[[pado-known-correlation-precision-20261209-source|单点 P–ADO 的已知相关精度界及同门响应反例]]
+- **消去取向后的多解检验**　同一组注入和实测线的连续复算追踪反号解、纯 E2 极限与门响应变化，部分谱线达到精度要求，整组仍有反例。 [[pado-gate-and-inverse-synthesis-20261210-source|单点 P–ADO 续研：代数分支、Au 真门与定量精度]]、[[pado-continuation-20261211-source|单点 P–ADO：取向曲线校准、中等相关正例与有限弱取向双解]]、[[pado-suite-response-update-20261210-source|P–ADO 原全套精度矩阵的七条谱线响应续证]]
+- **单点反演报告的条件修订**　历版报告和稿件沿用同一批算例，先后说明镨的反相关条件、硒的清洁门假设和多种候选门合并后的置信范围。 [[pado-current-delivery-20261210-source|单点 P–ADO 最新整合报告、中文期刊稿与逐例验收]]、[[pado-report-evidence-20261211-source|单点 P–ADO 的中文报告与稿件：条件精度和原实验限制]]、[[pado-npr-clean-gate-revision-20261212-source|单点 P–ADO 中文期刊稿的清洁门精度修订]]、[[pado-se-gate-delivery-20261213-source|单点 P–ADO 上游门、响应合并与中文交付]]
+- **混合比多解与区间覆盖**　确定性注入展示了大混合比附近的多支解和积分边界效应。检验区间覆盖率还需要重复抽取带有测量误差的观测值。 [[pdm-deterministic-report-revision-20261124-source|PDM 确定性报告修订的冻结输入、响应快照与诊断证据]]

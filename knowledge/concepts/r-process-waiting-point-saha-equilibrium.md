@@ -122,3 +122,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py rflow -Z 48 --T9 1.5 --nn 1e
 - [[two-neutron-separation-energy-pairing-gaps-and-shell-closures]]：两中子分离能系统学中 $N=82$ 壳层能隙断崖正是此处 $r$-过程发生等待点滞留的微观根源；
 - [[beta-decay-phase-space-log-ft-and-cvc-unitarity]]：等待点核素累积后的总出水通量严格由其弱相互作用 $\beta$ 衰变半衰期所控制；
 - [[thermonuclear-reaction-rates-gamow-peak-and-astrophysical-s-factor]]：带电粒子天体热核反应率（Gamow 峰）与此处纯中性中子俘获相空间形成了宇宙核合成的两大互补拼图。
+
+## 相关研究与核验线索
+
+- **质量关联对快中子俘获丰度的影响**　六种质量泛函的计算保留邻核结合能之间的关联，可检验分离能变化如何传到等待点和丰度峰。 [[martin-2016-mass-uncertainties-r-process|D. Martin（2016）]]
+- **β 缓发中子与丰中子核的衰变路径**　β 衰变后发射的中子数会改变子核质量数。参考数据库和课程引用的研究说明如何在联合拟合中处理漏检与偶然符合，尤其是双中子事件落入单中子门的情形。 [[dimitriou-2021-beta-delayed-neutron-reference-database|P. Dimitriou（2021）]]、[[experimental-data-analysis-independent-method-papers-20261202|实验数据处理课程的原论文方法对照]]

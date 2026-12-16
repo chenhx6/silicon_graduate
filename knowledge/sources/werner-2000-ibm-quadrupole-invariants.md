@@ -22,6 +22,7 @@ raw_file: raw/papers/gpt/query/20261106-spin-invariant-precedents/werner2000-nuc
 raw_sha256: 504ec7794d11678069e5d90f243edd2b9e0ddd629ec505004740e1fdf82b31d1
 archive_required: true
 tags: [quadrupole-invariants, interacting-boson-model, shape-fluctuations]
+citation_key: "werner_2000_quadrupole-shape-invariants"
 ---
 
 # Werner 等（2000）的 IBM 四极不变量

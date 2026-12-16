@@ -103,3 +103,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py effcov --preset broadband_co
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **大样品的自吸收与介质本底**　俘获谱中样品尺寸、含水量和容器会同时改变峰面积与背景，迁移效率刻度前须复查几何和自吸收。 [[duffey-wiggins-1979-capture-gamma-instrumentation|Dick Duffey（1979）]]、[[sohrabpour-et-al-1979-large-sample-capture-analysis|M. Sohrabpour（1979）]]

@@ -128,3 +128,7 @@ PDF 188 Fig. 6.12 的 γ 不稳定模型保留 β 振动量子和 Λ 的允许 I
 - IBA2 conserves proton and neutron boson numbers separately under Uπ(6) × Uν(6). The proton and neutron angular momenta need not be conserved separately, so unequal gyromagnetic factors allow nonzero lowest-order magnetic dipole transitions. The Majorana term raises mixed-symmetry states and annihilates the proton–neutron symmetric sector.（PDF 213–214, Eqs. (6.329), (6.332)–(6.337)）
 - For a Slater determinant with occupied-space projector ρ, Hartree–Fock stationarity sets both mixed occupied–empty blocks of h to zero, equivalently [ρ,h] = 0. The mean field includes the direct density potential and exchange, and orbital occupations determine the field iteratively.（PDF 242–243, Eqs. (7.68)–(7.71) and the self-consistency discussion. PDF 247–248, Eqs. (7.91)–(7.95).）
 - Axial symmetry lets the deformed-oscillator calculation use separate blocks of fixed j_z = μ + s, with time reversal pairing opposite projections. The truncation must be checked as deformation changes. The separate two-level exercise shows what an allowed coupling can do within a symmetry sector. A constant coupling of magnitude d opens a minimum gap of 2d, gives equal weights at the former crossing and exchanges the lower branch's dominant configuration across it.（PDF 274–278, Exercise 7.6 and Table 7.2. PDF 278–279, Exercise 7.7 and Figs. 7.9–7.10.）
+
+## 后续研究笔记（暂定推理）
+
+- [[fixed-shape-particle-rotor-quadrupole-proxy-control|固定形状未配对粒子—转子：四极受限 proxy 的独立模型反例]]

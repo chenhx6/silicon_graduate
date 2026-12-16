@@ -17,7 +17,7 @@ pages: "062801(R)"
 doi: "10.1103/PhysRevC.93.062801"
 language: en
 canonical_source: "doi:10.1103/PhysRevC.93.062801"
-citation_key:
+citation_key: "dunlop_2016_half-lives-neutron"
 raw_file: "raw/papers/gpt/query/20261107-continuation-G19/Dunlop_2016_PRC_93_062801_128-130Cd_halflives.pdf"
 raw_sha256: cee8422b6079264ff7e541a0bc8d6882798d54a4a2861d4388200cf74ca4405c
 archive_required: true
@@ -28,6 +28,10 @@ models: [df3-cqrpa, rhb-rqrpa, shell-model]
 observables: [beta-decay-half-life, r-process-waiting-point, gamow-teller-quenching]
 methods: [beta-delayed-gamma-timing, hpge-clover-spectrometry, isomer-separation]
 tags: [cadmium-isotopes, isomer-half-lives, r-process-waiting-point, gt-quenching, 129cd, 130cd, griffin-spectrometer]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Dunlop2016：GRIFFIN测定128-130Cd半衰期与GT淬灭因子标定

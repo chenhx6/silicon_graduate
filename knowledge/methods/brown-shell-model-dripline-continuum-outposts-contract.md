@@ -273,3 +273,7 @@ Brown 文章把已有的 Otsuka/Utsuno 壳演化与 Gamow Shell Model 连接成�
 - [[halo-nuclei-borromean-systems-and-breakup-dynamics]]
 - [[drip-line-physics-and-frib-science]]
 - [[sn100-region-highspin-spectroscopy-contract]]
+
+## 相关研究与核验线索
+
+- **稀有同位素束与壳演化**　用 FRIB 等装置的稀有同位素束检验壳隙变化，可比较单核子敲出后的末态布居与 γ 谱。由截面提取谱因子时还要评估反应模型对吸收的处理。 [[frib-exotic-nuclei-and-experimental-capabilities-contract|FRIB 稀有同位素前沿实验物理动机与大科学装置能力方法合同]]

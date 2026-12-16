@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [137pm, shape-evolution, gamma-spectroscopy]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "The European Physical Journal A"
+volume: "48"
+pages: "28"
+authors: ["A. Dhal", "R. K. Sinha", "D. Negi", "T. Trivedi", "M. K. Raju", "D. Choudhury", "G. Mohanto", "S. Kumar", "J. Gehlot", "R. Kumar", "S. Nath", "S. S. Ghugre", "R. P. Singh", "J. J. Das", "S. Muralithar", "N. Madhavan", "J. B. Gupta", "A. K. Sinha", "A. K. Jain", "I. M. Govil", "R. K. Bhowmik", "S. C. Pancholi", "L. Chaturvedi"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "dhal_2012_shape-evolution-odd"
 ---
 
 # Shape evolution in odd-A ¹³⁷Pm

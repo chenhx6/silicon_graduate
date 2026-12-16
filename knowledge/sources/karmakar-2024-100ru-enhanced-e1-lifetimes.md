@@ -17,7 +17,7 @@ pages: L051302
 doi: 10.1103/PhysRevC.110.L051302
 arxiv: "2411.10976"
 canonical_source: "https://doi.org/10.1103/PhysRevC.110.L051302"
-citation_key: ""
+citation_key: "karmakar_2024_measurement-enhanced-electric"
 raw_file: raw/papers/gpt/query/20261107-a100-octupole-lifetimes/arxiv-2411.10976v1.pdf
 raw_sha256: 3370f77e28fa053f1ab2829588602a4fe9d6cb1ea5ccdf6350d82bd52624e8d5
 raw_storage_status: fully-archived-local
@@ -42,7 +42,7 @@ A. Karmakar et al., *Measurement of enhanced electric dipole transition strength
 2. 角度设置张力：记录正文中的 $40^\circ, 90^\circ, 125^\circ$ 与 Fig. 1 图注中 $40^\circ, 90^\circ, 157^\circ$ 的原文文本不一致；
 3. Table I 数值与 7 条 E1 对应关系：确认仅有 6 个能级（$14^+, 16^+, 18^+$ 与 $13^-, 15^-, 17^-$）测出有限寿命与数值绝对 $B(E1)$，高自旋端 $20^+$ 与 $19^-$ 仅给出有效寿命上限故 $B(E1)$ 缺测，低自旋端 $12^+ \to 11^-$ 未测寿命；记录作者摘要/总结声称“seven rates”与 Table I 实际仅给 6 个数值的张力；
 4. 偶极矩演化：$D_0$ 在 $I \le 16\hbar$ 时为 $0.04(1)\text{ }e\text{fm}$，在 $I > 16\hbar$ 时为 $0.07(2)\text{ }e\text{fm}$，保留完整误差并指出增大趋势，不作过强统计跳变断言；
-5. TPSM 微观模型设置：$\epsilon=0.24, \epsilon\x27=0.14$，基底与有效电荷，不含八极项（TPSM1）比实验低一个数量级，含八极微扰（TPSM2）仍偏低，平均场保持空间反射对称性（宇称好量子数）；
+5. TPSM 微观模型设置：$\epsilon=0.24, \epsilon^{\prime}=0.14$，基底与有效电荷，不含八极项（TPSM1）比实验低一个数量级，含八极微扰（TPSM2）仍偏低，平均场保持空间反射对称性（宇称好量子数）；
 6. 证据边界与实验依赖：明确高自旋未测直接 $B(E3)$ 与静态 $\beta_3$；区分本篇厚靶实验与前篇（PRC 109, 054312）薄靶实验的不同采集与分支比输入依赖。
 
 ## Key Results
@@ -56,7 +56,7 @@ A. Karmakar et al., *Measurement of enhanced electric dipole transition strength
 | KM24-L5 | 测得 Band 3 负宇称寿命：$13^-$ 为 $0.40(3)\text{ ps}$、$15^-$ 为 $0.31(2)\text{ ps}$、$17^-$ 为 $0.29(2)\text{ ps}$；$19^-$ 仅测得有效寿命上限 $\tau < 0.12^u\text{ ps}$。 | experimental-data | direct | PDF p.2 Table I, 源码行 128–133 | false |
 | KM24-L6 | 绝对 $B(E1)$ 仅测出 6 条有限数值，非 7 条全出：$14^+ \to 13^-$ ($1.4(4) \times 10^{-4}$)、$16^+ \to 15^-$ ($2.4(6) \times 10^{-4}$)、$18^+ \to 17^-$ ($7.7(25) \times 10^{-4}$)、$13^- \to 12^+$ ($2.0(4) \times 10^{-4}$)、$15^- \to 14^+$ ($2.7(6) \times 10^{-4}$)、$17^- \to 16^+$ ($4.4(15) \times 10^{-4}\text{ }e^2\text{fm}^2$)；$20^+$ 与 $19^-$ 因仅有寿命上限故 $B(E1)$ 标为破折号 `-`；$12^+ \to 11^-$ 未测寿命。作者在摘要与总结中宣称“seven interleaved transitions with enhanced rates”与 Table I 的 6 个有限数值存在明确张力。 | experimental-data | direct | PDF p.2 Table I, 源码行 123–133; PDF p.1, 5 源码行 86, 209 | false |
 | KM24-L7 | 两带平均四极矩提取为 $Q_0 = 264(8)\text{ }e\text{fm}^2$。内禀偶极矩分段表现为：$I \le 16\hbar$ 时为 $D_0 = 0.04(1)\text{ }e\text{fm}$；$I > 16\hbar$ 时为 $D_0 = 0.07(2)\text{ }e\text{fm}$（若段间误差独立且近高斯，差值约 $1.34\sigma$，呈现增大趋势），伴随两带宇称劈裂闭合。 | experimental-derived | direct | PDF p.2-3, 源码行 156 | false |
-| KM24-L8 | TPSM 理论使用 $\epsilon=0.24, \epsilon\x27=0.14$，$\Delta_n=1.08\text{ MeV}, \Delta_p=1.03\text{ MeV}$（负宇称带降低对力 $\Delta_n=0.72\text{ MeV}, \Delta_p=0.85\text{ MeV}$），标准有效电荷 $e_p=1.5e, e_n=0.5e$。无八极相互作用的 TPSM1 比实验低一个数量级；含八极微扰的 TPSM2 提高约 2 倍，仍远低于实验值。平均场严格保持空间反射对称性（宇称好量子数）。 | model-result | direct | PDF p.3-5, 源码行 175, 187, 190, 193; Fig. 5 | false |
+| KM24-L8 | TPSM 理论使用 $\epsilon=0.24, \epsilon^{\prime}=0.14$，$\Delta_n=1.08\text{ MeV}, \Delta_p=1.03\text{ MeV}$（负宇称带降低对力 $\Delta_n=0.72\text{ MeV}, \Delta_p=0.85\text{ MeV}$），标准有效电荷 $e_p=1.5e, e_n=0.5e$。无八极相互作用的 TPSM1 比实验低一个数量级；含八极微扰的 TPSM2 提高约 2 倍，仍远低于实验值。平均场严格保持空间反射对称性（宇称好量子数）。 | model-result | direct | PDF p.3-5, 源码行 175, 187, 190, 193; Fig. 5 | false |
 | KM24-L9 | 实验未测得任何高自旋 $B(E3)$ 跃迁几率，也无静态八极形变 $\beta_3$ 的直接测量；作者基于 TPSM 保持空间反射对称性无法解释增强 $B(E1)$，唯象推测平均场破缺反射对称性形成稳定八极形变，并明确承认需要自洽破反射对称计算来排除平庸双准粒子解释。 | author-interpretation | direct | PDF p.4-5, 源码行 194, 209 | false |
 
 ## Summary

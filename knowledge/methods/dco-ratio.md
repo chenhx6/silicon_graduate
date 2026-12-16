@@ -115,3 +115,10 @@ R_DCO 的“dipole≈0.5 / quadrupole≈1”等经验值只对特定门和几何
 ### 实际135Pr角组与gate上标
 
 [[garg-2015-135pr-magnetic-rotation]] GA15-5/7的RDCO是target148/gate90除target90/gate148，Q/D上标只给gate multipolarity类、未给逐target完整门表。其约1/.4/.8/2仅本setup经验；747/813 .25/.22不以阈值唯一选δ。[[nndc-2008-135pr-selected-mixing-records]] N135-2/5另保留旧Adopted空MR与同名pol的不同量，不能据compiledlabel升级观测。
+
+## 相关研究与核验线索
+
+- **⁹¹Ru 方向关联比的归一**　两文使用同次采集。889.8 keV 线的原始比值和按几何基准归一后的比值对应同一次测量。 [[zheng-2020-ru91-multi-quasiparticle-excitations|Yong Zheng（2020）]]、[[zheng-2025-ru91-low-lying-positive-parity|Yong Zheng（2025）]]
+- **方向关联比随门和几何的变化**　¹⁴⁶Gd 改换门跃迁会改变基准比，¹¹⁷Xe 同一条线在两种角组下也给出不同读数。后者沿用了早期采集。 [[krishichayan-gd146-high-spin-linear-polarization|Krishichayan（2013）]]、[[paul-1998-xe117-high-fold-spectroscopy|E. S. Paul（1998）]]
+- **角度矩阵与 DCO 比值**　构造非对称符合矩阵时，要按探测器对的效率和角关联计算两种门选方向的产额。只有在门跃迁、取向和角度组一致时，已知多极性的标定线才可直接用于比较。 [[in-beam-array-coincidence-efficiency-and-angular-matrix|In-beam multi-detector array gamma-gamma coincidence absolute efficiency matrix and directional correlation angular modulation]]、[[hamilton-angular-distribution-dco-polarization-contract|Hamilton 核谱学角分布、DCO、去取向与 Compton 线偏振方法合同]]
+- **¹⁶³Lu 的 DCO 设门方向**　同一次采集中，角分布使用全阵列与选定角组的符合，DCO 则使用两个指定角组的符合。复算比值前需核对分母所用的门方向和各组探测器构成。 [[jensen-2004-lu163-coexisting-wobbling|D. R. Jensen（2004）]]

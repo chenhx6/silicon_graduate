@@ -66,3 +66,11 @@ N. Rather et al., *Physical Review C* **89**, 061303(R) (2014), DOI `10.1103/Phy
 ## Review Status
 
 Codex excerpt self-audit；`needs_review: true`，非人审。未完成的正文获取缺口由研究流程追踪。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-pairing-phase-transition-and-j2-anomaly|反磁转动高自旋区配对相变塌缩与动力学转动惯量突跃机制]]
+- [[amr-quantum-four-blade-microscopic-cranking-and-core-polarization|反磁转动四叶片量子推转与核芯自洽极小化模型]]
+- [[amr-valence-truncation-and-core-polarization-competition|反磁转动四叶片价核子截断与核芯极化竞争]]
+- [[amr-core-quadrupole-drive-and-shears-torque|反磁转动中核芯四极驱动与四叶片非谐剪刀力矩]]
+- [[amr-shears-critical-frequency-isotopic-scaling-and-shell-modulation|反磁转动四叶片剪刀临界闭合角速度的全核区同位素定标律与壳效应调制]]

@@ -23,6 +23,10 @@ raw_sha256: b7ba75ea84348c3c6f877be6ce21c522428d19f9f226f6f1929111313c284053
 archive_required: true
 models: [core-particle-coupling, particle-rotor-model]
 tags: [pairing, physical-subspace, approximation, cfp]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 旋转项开启路径与固定转子K路径不同

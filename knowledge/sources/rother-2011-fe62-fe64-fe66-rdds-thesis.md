@@ -20,6 +20,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-user-recheck.json
 nuclei: ["62Fe", "64Fe", "66Fe"]
 tags: [RDDS, fast-beam, shell-evolution, thesis]
+school: "Universität zu Köln"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页列 Wolfram Rother、62,64,66Fe 题名、科隆大学博士学位及 2011 年出版信息，第2页列同年4月8日口试。"
+citation_key: "rother_2011_lifetime"
 ---
 
 # Rother 2011：⁶²,⁶⁴,⁶⁶Fe 的快束 RDDS 寿命

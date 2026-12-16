@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "原子核磁转动、反磁转动与剪刀机制动力学"
-aliases: [磁转动, 剪刀机制, 反磁转动, Magnetic Rotation, Shears Mechanism, AMR模式]
+aliases: ["磁转动", "剪刀机制", "反磁转动", "magnetic rotation dynamics", "magnetic rotation shears mechanism", "AMR模式"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -101,3 +101,7 @@ $$B(M1; I \to I-1) \propto \left[ 1 - \left( \frac{I - I_{\text{bandhead}}}{I_{\
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **¹⁹⁸Bi 磁转动带的组态交叉**　¹⁹⁸Bi 的 B1、B2 带交叉分别被解释为准粒子数从六增至八、从四增至六。拟合剪刀相互作用时需按交叉前后的组态确定角动量。 [[pai-2014-198bi-multiquasiparticle-magnetic-rotation|H. Pai（2014）]]

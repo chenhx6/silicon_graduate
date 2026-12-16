@@ -171,7 +171,8 @@ class ScientificGuardrailTests(unittest.TestCase):
         self.assertIn("普通 Q&A 保持 read-only", query_workflow)
         self.assertIn("最小 on-touch migration", query_workflow)
         self.assertIn("未触及的历史页面不批量升级", query_workflow)
-        self.assertIn("Human review triage", ingest_workflow)
+        self.assertIn("Agent self-audit triage", ingest_workflow)
+        self.assertIn("可选历史信息", ingest_workflow)
         self.assertNotIn("ready-for-push", check_text)
 
     def test_post_commit_reconciliation_contract(self) -> None:
@@ -188,7 +189,7 @@ class ScientificGuardrailTests(unittest.TestCase):
         self.assertIn("Safe suspend 会暂停本轮自动 commit/push", check_text)
         self.assertIn("最终 hash 只在任务回执中报告", autonomous)
 
-    def test_high_confidence_requires_human_confirmation(self) -> None:
+    def test_high_confidence_is_independent_of_review_history(self) -> None:
         page = wiki_lint.Page(
             path=Path("knowledge/concepts/example.md"),
             relative="knowledge/concepts/example.md",
@@ -208,9 +209,58 @@ class ScientificGuardrailTests(unittest.TestCase):
             body="",
         )
         config = wiki_lint.load_config(REPO_ROOT / "system" / "lint-config.json")
-        issues: list[wiki_lint.Issue] = []
-        wiki_lint.validate_page(page, config, issues)
-        self.assertIn("HIGH_UNCONFIRMED", {issue.code for issue in issues})
+        page.body = "\n".join("## " + h for h in config["required_sections"]["concept"])
+        page.meta["concept_type"] = "test"
+        for status in [None, *config["allowed_review_status"], "historical"]:
+            with self.subTest(status=status):
+                page.meta.pop("review_status", None)
+                if status:
+                    page.meta["review_status"] = status
+                issues = []
+                wiki_lint.validate_page(page, config, issues)
+                self.assertFalse([issue for issue in issues if issue.severity != "info"])
+                self.assertEqual(page.meta["confidence"], "high")
+
+    def test_optional_review_column_never_controls_locator_checks(self) -> None:
+        config = wiki_lint.load_config(REPO_ROOT / "system" / "lint-config.json")
+        for review in [None, "true", "false"]:
+            header = "claim_kind | locator" + (" | needs_review" if review else "")
+            row = "model-result | " + ("| " + review if review else "")
+            page = wiki_lint.Page(Path("test.md"), "test.md", "test", "source",
+                                  {"raw_file": "raw/a.pdf", "citation_key": "null"},
+                                  f"| {header} |\n| --- | --- |\n| {row} |")
+            issues = []
+            stats = wiki_lint.audit_governance([page], config, issues)
+            self.assertEqual(stats.claim_missing_locator, 1)
+            self.assertEqual(stats.source_missing_citation_key, 1)
+            self.assertEqual(stats.claim_needs_review, int(review == "true"))
+
+    def test_claim_table_missing_scientific_columns_is_still_audited(self) -> None:
+        config = wiki_lint.load_config(REPO_ROOT / "system" / "lint-config.json")
+        body = "| ID | 陈述 | evidence_level |\n| --- | --- | --- |\n| C1 | observation | direct |\n"
+        page = wiki_lint.Page(Path("a.md"), "a.md", "a", "source",
+                              {"raw_file": "raw/a.pdf", "citation_key": "a"}, body)
+        issues = []
+        metrics = wiki_lint.audit_governance([page], config, issues)
+        self.assertEqual(metrics.claims_total, 1)
+        self.assertEqual({i.code for i in issues}, {"CLAIM_KIND_MISSING", "CLAIM_LOCATOR_MISSING"})
+
+    def test_explicit_branches_check_each_product(self) -> None:
+        config = wiki_lint.load_config(REPO_ROOT / "system" / "lint-config.json")
+        meta = {"beam": "28Si", "target": "110Pd", "reaction": "110Pd(28Si,xnyalpha)",
+                "reaction_channels": ["110Pd(28Si,4n)134Nd", "110Pd(28Si,alpha3n)131Ce"],
+                "residual_nuclei": ["134nd", "131ce"]}
+        page = wiki_lint.Page(Path("test.md"), "test.md", "test", "experiment", meta, "")
+        issues = []
+        wiki_lint.validate_experiment(page, config, issues)
+        self.assertEqual(issues, [])
+        meta["reaction_channels"][1] = "110Pd(28Si,alpha2n)131Ce"
+        wiki_lint.validate_experiment(page, config, issues)
+        self.assertIn("REACTION_BALANCE", {i.code for i in issues})
+        meta["reaction_channels"].pop()
+        issues = []
+        wiki_lint.validate_experiment(page, config, issues)
+        self.assertIn("REACTION_CHANNELS", {i.code for i in issues})
 
     def test_nucleus_mass_number_must_equal_z_plus_n(self) -> None:
         page = wiki_lint.Page(

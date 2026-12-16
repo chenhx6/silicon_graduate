@@ -1,7 +1,7 @@
 ---
 type: model
 title: Wilets-Jean 伽马不稳定模型
-aliases: [Wilets-Jean model, gamma-unstable model, O(5) limit, gamma-soft rotor]
+aliases: ["Wilets-Jean model", "Wilets-Jean gamma-unstable limit", "O(5) limit", "gamma-soft rotor"]
 created: 2026-11-06
 updated: 2026-12-16
 status: active
@@ -68,3 +68,7 @@ $$\Delta \tau = \pm 1$$
 ## Sources
 
 [[book-greiner-nuclear-models]] 的 Wilets–Jean 极限及 [[zamfir-casten-1991-gamma-softness-triaxiality]] 的低能谱判据。
+
+## 相关研究与核验线索
+
+- **形状判据**　从能谱的极限模式回到 γ 不稳定几何模型，核对势能对 γ 的依赖。 [[gamma-unstable-model|γ 不稳定几何模型]]

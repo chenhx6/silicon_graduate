@@ -70,3 +70,9 @@ units: ps, ns, ms, s
 ## Day21 checkpoint124：条件证据与量词纠正
 
 [[mukhopadhyay-2007-135nd-chiral-vibration-static]] MU07-D21-R43-1/4：1/τ为全部部分率和；寿命与已派生B的恒等式不识别真实分支或能量补偿机制。[[petrache-2006-near-degenerate-chiral-misinterpretation]] PE06-D21-R45-1给条件矩比，不是无模型形变测量。
+
+## 相关研究与核验线索
+
+- **快定时的质心差与时间谱拟合**　交换馈入线和退激线的起止门，用标定的瞬发响应修正质心差。若还保留完整时间谱，可将指数衰变与时间分辨函数卷积拟合，对照两种方法的寿命结果。 [[in-beam-fast-timing-generalized-centroid-difference-method|In-beam electronic fast-timing generalized centroid difference (GCD) method and picosecond lifetimes]]、[[in-beam-time-spectrum-gaussian-exponential-convolution-fitting|In-beam electronic time-difference spectrum analytical Gaussian-exponential convolution lineshape fitting and lifetime deconvolution]]
+- **脉冲束下的植入与衰变关联**　植入后的可观测时长随束流周期和采集终点而变。可将脉冲束 β 衰变的正反时间关联方法与 α 衰变课例对照，检验本底假设和拟合起点对半衰期的影响。 [[kurtukian-nieto-2008-pulsed-beam-half-life|Kurtukian-Nieto 等 2008 脉冲束下的植入–β 衰变半衰期]]、[[li-zhihuan-implant-decay-exposure-20261203|李智焕课程植入–衰变关联、活时间和半衰期拟合]]
+- **⁴⁵Sc 共振扫描与自然线宽**　⁴⁵Sc 共振的自然线宽由已有寿命换算。硬 X 射线扫描的观测峰宽主要反映入射束带宽，不能直接用来反推核态寿命。 [[shvydko-2023-resonant-xray-excitation-45sc|Yuri Shvyd’ko（2023）]]

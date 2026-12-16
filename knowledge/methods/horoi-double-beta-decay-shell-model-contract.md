@@ -194,3 +194,7 @@ Horoi 的文章将双贝塔衰变微观物理与实际多体算法推进到前�
 - [[beta-decay-phase-space-log-ft-and-cvc-unitarity]]
 - [[shimizu-shell-model-mcsm-qvsm-computational-contract]]
 - [[smirnova-isospin-symmetry-breaking-shell-model-contract]]
+
+## 相关研究与核验线索
+
+- **闭合近似与短程跃迁算符**　闭合近似用代表性能量处理虚中间态。对轻中微子交换，还要检验强相互作用重求和产生的短程敏感性，区分领头阶接触项与通常的短程关联修正。 [[engel-menendez-2017-double-beta-matrix-elements-review|Jonathan Engel（2017）]]、[[cirigliano-2018-leading-short-range-double-beta|Vincenzo Cirigliano（2018）]]

@@ -1,6 +1,7 @@
 """Real Markdown, PDF and stale-index cases for the research entry point."""
 import json
 from pathlib import Path
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -8,7 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import local_literature_archive as archive
-from wiki_lookup import find, update_index
+from wiki_lookup import INDEX, discover, find, update_index
 
 
 class LookupTests(unittest.TestCase):
@@ -74,6 +75,46 @@ class LookupTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             find(self.root, path='raw/../system/vocabulary.md')
 
+    def test_exact_name_cache_upgrade_edit_and_removal(self):
+        method = self.write('knowledge/methods/p.md', '---\ntitle: 效率\naliases: [Straße]\n---\n刻度\n')
+        self.write('knowledge/research-notes/n.md', '---\naliases: [STRASSE]\n---\n笔记\n')
+        update_index(self.root)
+        with sqlite3.connect(self.root / INDEX) as db:
+            db.execute('DROP TABLE page_names')
+        self.assertEqual(update_index(self.root)['changed'], 2)
+        self.assertEqual(update_index(self.root)['changed'], 0)
+        for name in ['STRASSE', '效率']:
+            pages = discover(self.root, query=name, cached=True)['pages']
+            self.assertEqual([p['path'] for p in pages], ['knowledge/methods/p.md'])
+            self.assertEqual(pages[0]['match_basis'], ['exact-name'])
+        research = discover(self.root, query='STRASSE', mode='research')['pages']
+        self.assertEqual([p['provisional'] for p in research], [False, True])
+        method.write_text('---\naliases: [absolute efficiency]\n---\n刻度\n', encoding='utf-8')
+        self.assertEqual(discover(self.root, query='STRASSE')['pages'], [])
+        method.unlink()
+        self.assertEqual(discover(self.root, query='absolute efficiency')['pages'], [])
+        with sqlite3.connect(self.root / INDEX) as db:
+            self.assertEqual(db.execute('SELECT path FROM page_names').fetchall(),
+                             [('knowledge/research-notes/n.md',)])
+
+    def test_review_history_cannot_supply_matches_links_or_rank(self):
+        self.write('knowledge/methods/b.md', '另一种标定方案\n')
+        snapshots = []
+        for status, flag in [('unreviewed', 'true'), ('human-reviewed', 'false')]:
+            self.write('knowledge/methods/a.md',
+                       f'---\nreview_status: {status}\nhigh_confirmed_by: Sentinel\nconfidence: high\n---\n'
+                       '## Human Review Record\nSentinel 勘误 [[b]]\n## Evidence\n'
+                       '| claim_kind | needs_review | locator |\n| --- | --- | --- |\n'
+                       f'| 标定方案 | {flag} | p.3 \\| p.4 |\n')
+            result = discover(self.root, query='标定方案', cached=False)
+            snapshots.append(result['pages'])
+            self.assertEqual(discover(self.root, query='Sentinel')['pages'], [])
+        self.assertEqual(*snapshots)
+        page = next(p for p in snapshots[0] if p['path'].endswith('/a.md'))
+        self.assertEqual(page['line'], 11)
+        self.assertEqual(page['excerpt'], r'| 标定方案 | p.3 \| p.4 |')
+        self.assertEqual(page['links'], [])
+
     def test_citation_and_manifest_identity(self):
         pdf, source = self.paper()
         manifest = self.write('raw/papers/manifest.json', json.dumps({'files': [
@@ -117,6 +158,15 @@ class LookupTests(unittest.TestCase):
         self.assertNotIn('knowledge/projects/scratch.md', [page['path'] for page in pages])
         self.assertIn('knowledge/sources/opposite.md', [page['path'] for page in pages[:5]])
 
+    def test_one_secondary_example_does_not_promote_an_unrelated_project(self):
+        self.write('knowledge/methods/direct.md', '---\ntitle: Recoil lifetime\n---\nRecoil lifetime\n')
+        self.write('knowledge/sources/sample.md', 'A measurement of a lifetime in a different experiment.\n')
+        self.write('knowledge/projects/map.md', 'Shape evolution [[sample]]\n')
+        result = discover(self.root, query='recoil lifetime measurement')
+        names = [p['path'] for p in result['pages']]
+        self.assertIn('knowledge/sources/sample.md', names)
+        self.assertNotIn('knowledge/projects/map.md', names)
+
     def test_unstudied_original_and_bad_bibliography(self):
         pdf, source = self.paper()
         source.unlink()
@@ -137,3 +187,17 @@ class LookupTests(unittest.TestCase):
         result = find(self.root, doi='10.1000/elsewhere', mode='cite')
         self.assertEqual(result['works'][0]['match_basis'], 'unverified-identifier-mention')
         self.assertNotEqual(result['works'][0]['status'], 'found-usable')
+
+    def test_review_attachment_does_not_inherit_article_key(self):
+        _, article = self.paper()
+        original = article.read_text().replace('0029-554X(70)90578-1', 'volume_12')
+        article.write_text(original)
+        self.write('raw/zotero/wiki-auto-generated.bib', r'@article{pub,doi={10.1016/volume\_12}}')
+        for scope in ['parent-research-article', 'related-research-article']:
+            with self.subTest(scope=scope):
+                self.write('knowledge/sources/attachment.md',
+                           original.replace('type: source', f'type: source\ndoi_scope: {scope}'))
+                work, = find(self.root, doi='10.1016/volume_12', mode='cite')['works']
+                self.assertEqual(work['citation_key'], 'pub')
+                attachment, = find(self.root, path='knowledge/sources/attachment.md', mode='cite')['works']
+                self.assertEqual(attachment['citation_status'], 'missing-key')

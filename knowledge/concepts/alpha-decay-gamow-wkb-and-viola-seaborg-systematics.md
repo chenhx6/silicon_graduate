@@ -87,3 +87,7 @@ In this wiki, $\alpha$ decay calculations are performed using the exact WKB pene
 - Gamow, G., *Zur Quantentheorie des Atomkernes*, Z. Phys. 51, 204 (1928).
 - Viola, V. E., Seaborg, G. T., *Nuclear systematics of the heavy elements - II. Lifetimes for alpha, beta, and spontaneous fission decay*, J. Inorg. Nucl. Chem. 28, 741 (1966).
 - Sobiczewski, A., Gareev, F. A., Kalinkin, B. N., *Closed shells for Z > 82 and N > 126 in a diffuse potential well*, Phys. Lett. 22, 500 (1966).
+
+## 相关研究与核验线索
+
+- **²⁰⁷Fr 衰变链中的逃逸 α**　评价表给出 ²⁰⁷Fr 基态的半衰期和 α 粒子的参考能量。SHIP 实验中有些信号只沉积部分能量，还需结合事件位置与等待时间检验逃逸 α 的解释。 [[ensdf-fr207-adopted-2011|ENSDF A=207 评价 ²⁰⁷Fr 基态半衰期与 α 参考能量]]、[[devaraja-2015-ship-alpha-chain-and-escape|Devaraja 等 2015 SHIP 的 α 衰变链与逃逸信号]]

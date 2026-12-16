@@ -20,6 +20,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["152Gd"]
 tags: ["AFRODITE", "DCO", "polarization-asymmetry", "multipole-mixing-ratio", "thesis"]
+school: "University of the Western Cape"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页题名页列 Suzan Phumudzo Bvumbi、152Gd 题名、西开普大学硕士学位及 2008 年12月。"
+citation_key: "bvumbi_2008_parity-assignment-investigating"
 ---
 
 # Bvumbi 2008：¹⁵²Gd 的 DCO、偏振与自旋宇称

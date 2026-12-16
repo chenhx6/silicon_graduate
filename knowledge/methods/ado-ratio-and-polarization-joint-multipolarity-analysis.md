@@ -87,3 +87,8 @@ $$\chi^2(\delta) = \left( \frac{R_{\text{ADO}}^{\text{exp}} - R_{\text{ADO}}^{\t
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **⁸⁰Se 的级联路径选择**　419.1 keV 的中间光子选择和 671.8 keV 的直达支路权重都会改变联合反演。两例计算只检验候选分选条件。 [[pado-se419-trigger-selection-20261209-source|⁸⁰Se 419.1 keV 的级联方向选择与同门单点见证]]、[[pado-se671-open-route-20261210-source|⁸⁰Se 671.8 keV 原点的 1449.3 keV 路径灵敏度]]
+- **⁴⁰K 的角分布、角关联与偏振联合指认**　⁴⁰K 的级联同时提供 DCO、ADO 和线偏振约束。复核混合比时需保留原实验的探测器几何和取向宽度假设。 [[rahaman-2024-40k-spectroscopy|Rozina Rahaman（2024）]]

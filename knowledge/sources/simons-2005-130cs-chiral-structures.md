@@ -193,3 +193,7 @@ The direct experiment establishes the extended `130Cs` band structure, angular-c
 本次`limits`旧摘要的“负P/主要M1→sameparity”简写：四值确实存在且central负，实际mult却均M1/E2；作者结合DCO、levelmap和bandA prior，不是测到四个高显著独立pureM1。本文P不等A，其Q来自[[jones-1995-clover-compton-calibration]]，JO95-4/6/7所述60keV/AD-STAG/finite-angle与countF不能自动补成当前Euroball run的选择。Eq3未显式a只证本文印式，不能证明a=1或未作修正。原counts、Qcurve选择/参数Cov、gateweights/精确每行门、背景Σ尚未取得。
 
 同parent七对支路的可复算中央控制与混合修正见[[polarimetry-shared-calibration-count-design]]“130Cs：把通用响应合同应用到四条实际link”。它们只把原Table的I作为photonbranch代理，绝非新的原实验strength/CI；原Fig6两个lowerlimit保持，未补齐原producer或实际混合比。原表caption151/数值409归一差异单列，不称新实验矛盾。下步最高信息仍为samecampaign ledger/Q/a、逐link门与jointΣ；更强的chirality判断另需partnerresolved lifetimes/absoluteB。
+
+## 后续研究笔记（暂定推理）
+
+- [[octupole-chiral-berry-phase-and-topological-gap|反射不对称手征三轴核中的 Berry 相位与拓扑量子几何态]]

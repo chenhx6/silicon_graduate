@@ -127,3 +127,7 @@ $$\langle j_1 j_2; J' | V | j_1 j_2; J' \rangle = - \sum_{J} (2J + 1) \begin{Bma
 - [[book-casten-nuclear-structure-simple-perspective]]
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **粒子空穴多重态的能序**　用 Pandya 变换将两粒子矩阵元转换到粒子空穴表象后，可比较不同总角动量分量对奇奇核带头能序的影响。带头能量还需结合角动量取向才能检验手征解释。 [[schiffer-true-universal-two-body-matrix-elements-and-chiral-bandheads|Schiffer-True universal two-body matrix elements (TBME), Pandya inversion and chiral bandhead coupling]]

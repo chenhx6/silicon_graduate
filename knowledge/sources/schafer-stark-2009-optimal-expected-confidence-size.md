@@ -19,6 +19,13 @@ raw_sha256: 5a5fa78e0aba198b70821829cf7d4c420469f6b712b4ec914c9abce4d8fee28b
 raw_storage_status: archived-local
 archive_required: true
 tags: [statistics, confidence-sets, spectroscopy]
+journal: "Journal of the American Statistical Association"
+volume: "104"
+pages: "1080--1089"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 置信集合的期望长度与检验反演

@@ -162,7 +162,7 @@ $$P_{90}=\frac{\frac32a_2+\frac58a_4}{1-\frac12a_2+\frac38a_4}.$$
 
 $$g_2=\frac{1.5+.875a_4}{D^2},\qquad
 g_4=\frac{.625-.875a_2}{D^2},\qquad
-\operatorname{Var}_{\rm local}P=g^T\Sigma_{a_2a_4}g.$$
+\operatorname{Var}_{\mathrm{local}}P=g^T\Sigma_{a_2a_4}g.$$
 
 未知Cov不能自动取零。只固定两边际sigma时，local sigmaP必在`[||g2|s2−|g4|s4|, |g2|s2+|g4|s4]`内；这是线性化与nominal printed sigmas的条件界，不是confidence region或原STAG误差预算。
 
@@ -199,8 +199,8 @@ $$\epsilon_c(E)=\left[\frac{N_\parallel+N_\perp}{2N_s}\right]_{\theta=0}\epsilon
 
 Ns为single-crystal计数率，epsilon_s为absolute singles效率。若**就在此theta0、相同selection/曝光T和singles归一**下记`Phi_ref=Ns/epsilon_s`，纯代数给
 
-$$F_{\rm count}=Q^2T(N_\parallel+N_\perp)
-=2T\Phi_{\rm ref}F_\epsilon.$$
+$$F_{\mathrm{count}}=Q^2T(N_\parallel+N_\perp)
+=2T\Phi_{\mathrm{ref}}F_\epsilon.$$
 
 不能漏掉2、曝光和normalization，或把Phi_ref自动认成总4π photon emission rate。Jones的90°数据还需匹配角分布/曝光，才可比count-F。S83的1.9%是对指定NaI reference的relative efficiency，不能当absolute epsilon_c；Fig2 stat<1%同时有最多10%source-strength systematics，Fig5/6 stat<2%也不提供完整Cov（S83-15）。
 
@@ -709,3 +709,9 @@ MI07-D17-19/20的最后选择检查区分inclusive未观测α与strictantiα。m
 [[miller-2007-sega-polarization]] MI07-D22-R118-1延续115的相同四计数条件模型。对给定margins，以alternative odds加权hypergeometric，反演包含观测x的两尾：下限满足Prω(X≥x)=.025，上限满足Prω(X≤x)=.025；边界表保留0/∞ odds极限。chosen表的central95 P区间为[−.023264,.620768]，单侧95 lower=.027894。前者含零而单侧p=.034634，不构成冲突；单侧和中央双侧的α分配不同。
 
 这里的cross-product odds是unconditional四Poisson模型的估计，不能直接称conditional MLE；exact interval来自条件分布的尾部反演。五项尾值/极端表/小margin精确枚举检查通过，只覆盖所声明模型。真实Q、shared a、null制备、背景及事件独立性不由区间反演验证；不得把chosen控制区间作为225.8keV、SeGA或核模型的实验置信区间。needs_review: true。
+
+## 相关研究与核验线索
+
+- **偏振面与散射面**　按事件把反应平面、偏振平面和散射平面对应起来，才能从康普顿截面计算给定几何下的计数不对称度。 [[jones-2021-linear-polarization-planes|Reaction planes, polarization planes and scattering planes in γ-ray linear polarization events]]
+- **未分辨峰的偏振响应**　²¹¹Bi 的两条近能线共用加权偏振观测。用方向关联或高分辨锗谱拆分贡献时，须匹配几何、能窗和分量效率。 [[kajfosz-1969-unresolved-cascade-polarization|J. Kajfosz（1969）]]、[[davies-hamilton-1968-bi211-polarization-mixing|K. E. Davies（1968）]]、[[turcotte-taras-1972-nai-polarimeter-analysis|A. Turcotte（1972）]]
+- **由散射不对称度求线偏振**　先用无偏振参考源校正两组散射方向的相对效率，再用相应能量的偏振灵敏度将不对称度换算为线偏振度。共用标定的跃迁还会共享一部分误差。 [[hamilton-compton-polarimeter-response-contract|Hamilton 第15章：Compton 偏振仪的 P-A-Q 响应合同]]

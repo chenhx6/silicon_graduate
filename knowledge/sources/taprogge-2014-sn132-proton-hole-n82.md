@@ -17,7 +17,7 @@ pages: 132501
 doi: 10.1103/PhysRevLett.112.132501
 language: en
 canonical_source: doi:10.1103/PhysRevLett.112.132501
-citation_key:
+citation_key: "taprogge_2014_proton-hole-state"
 raw_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2014_Taprogge et al_1 p 3  2 Proton-Hole State in Sn 132 and the Shell Structure Along N = 82.pdf"
 raw_sha256: 2be3b18534d83c40ae31d53eceaca0c65b6437a824f6f630e03fabdbbce42c86
 alternate_version_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2014_Taprogge et al_1 p 3  2 Proton-Hole State in Sn 132 and the Shell Structure Along N = 82 1.pdf"

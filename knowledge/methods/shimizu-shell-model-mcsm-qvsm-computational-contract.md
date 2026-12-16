@@ -247,3 +247,8 @@ QVSM 的结论来自零方差外推，ITSM 也包含重要性截断外推。因�
 - [[sn100-region-highspin-spectroscopy-contract]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
+
+## 相关研究与核验线索
+
+- **组态相互作用的对角化基准**　在完整对角化可行的价空间内，可固定相互作用和跃迁算符，用 Lanczos 结果检验压缩基底对低能谱和跃迁矩阵元的收敛性。 [[large-scale-shell-model|大规模微观壳模型（LSSM）]]
+- **锆同位素的形状变化**　蒙特卡罗壳模型用组态分布解释 N = 60 附近首个 2⁺ 态能量骤降。检验预言时，要先辨明哪些锆核能级已参与相互作用的拟合。 [[doctoral-r1-g28-togashi-2016-zr-mcsm-qpt|Tomoaki Togashi（2016）]]

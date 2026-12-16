@@ -12,7 +12,7 @@ reading_depth: deep-read
 title_original: "Beta decay of the axially asymmetric ground state of 192Re"
 year: 2021
 canonical_source: "https://doi.org/10.1016/j.physletb.2021.136088"
-citation_key: ""
+citation_key: "watanabe_2021_beta-decay-axially"
 raw_file: "raw/papers/gpt/query/20261107-campaign-G08/watanabe-2021-192re-beta-decay.pdf"
 raw_sha256: "58142e4d2335a126f270a3a076d7cc19d1d06c8ca9ed19c0a60adc207d7f9780"
 tags: ["experiment-ingest", "beta-decay", "192re", "192os", "gamma-soft", "kiss", "hfodd", "a190"]

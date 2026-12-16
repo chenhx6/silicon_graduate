@@ -2,7 +2,7 @@
 type: "source"
 title: "In-beam γ-ray spectroscopy of 66Ge"
 title_original: "In-beam γ-ray spectroscopy of 66Ge"
-authors: ["L. Cleemann et al."]
+authors: ["L. Cleemann", "J. Eberth", "W. Neumann", "N. Wiehl", "V. Zobel"]
 aliases: ["cleemann-1980-ge66-inbeam-spectroscopy"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "78a6733305be6736ee0cc31c13a8a0356f073b7b3e91e20e07ead0d14b988af2"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(80)90146-3"
+journal: "Nuclear Physics A"
+volume: "334"
+pages: "157--176"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "cleemann_1980_beam-ray"
 ---
 
 # In-beam γ-ray spectroscopy of 66Ge

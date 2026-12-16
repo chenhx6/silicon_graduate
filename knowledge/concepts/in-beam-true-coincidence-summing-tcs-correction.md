@@ -96,3 +96,7 @@ $$N_{\text{sum-in}}(E_1 + E_2) = N_0 \cdot b_1 b_2 \cdot \varepsilon_p(E_1) \var
 ## Supporting Evidence
 
 在束伽马谱学实验测定的角分布、DCO比值与能级寿命提供直接实证。
+
+## 相关研究与核验线索
+
+- **⁶⁰Co 近源效率标定**　锗阵列综述说明以单峰和符合计数标定效率时，如何处理角关联、偶然符合和真符合求和。 [[eberth-simpson-2008-germanium-tracking-review|J. Eberth（2008）]]

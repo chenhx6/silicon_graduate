@@ -56,3 +56,7 @@ Otsuka 等人指出，核力的张量分量通过单极项产生强烈的自旋-
 ## Sources
 
 [[book-nuclear-shell-model-70-years]]。
+
+## 相关研究与核验线索
+
+- **钋同位素的壳模型组态指认**　²⁰³Po 与 ²¹²Po 都用角度或偏振信息约束自旋宇称，再与各自的壳模型计算比较。后者部分谱线只有定性偏振证据。 [[chatterjee-2022-po203-single-particle-configurations|S. Chatterjee（2022）]]、[[po212-shell-model-reinterpretation|A. Fernández（2021）]]

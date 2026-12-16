@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1007_b
 raw_sha256: "69a5c3358b4ef67777bae15befccc0d2f60cdf7170fb76cd371c195d107e1a66"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Hyperfine Interactions"
+volume: "26"
+pages: "963--994"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "rikovska_1985_ray-linear-polarization"
 ---
 
 # γ-ray linear polarization measurements on oriented nuclei

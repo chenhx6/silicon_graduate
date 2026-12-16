@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: []
+authors: ["H. Rotter", "J. Döring", "L. Funke", "L. Käubler", "H. Prade", "R. Schwengner", "G. Winter", "A.E. Zobov", "A.P. Grinberg", "I.Kh. Lemberg", "A.S. Mishin", "L.A. Rassadin", "I.N. Chugunov", "A.D. Efimov", "K.I. Erokhina", "V.I. Isakov", "L.O. Norlin", "U. Rosengård"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1990
 doi: "10.1016/0375-9474(90)90150-k"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "c543900c5fa70f2c8ea51c5f12b8d7f49f1d8a48a95b5acc00113789805d24d1"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "514"
+pages: "401--433"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "rotter_1990_yrast-nucleus"
 ---
 
 # Yrast spectroscopy of the N = 48 nucleus ⁸⁴Kr

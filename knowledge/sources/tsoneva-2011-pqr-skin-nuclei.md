@@ -62,3 +62,7 @@ PLB 695, 174-180 (2011), DOI `10.1016/j.physletb.2010.11.002`.
 
 - PDF3–4 Figs. 2–4，低能组态、强度与等标量/等矢量分解。
 - PDF5–6 Fig. 5、Eqs. 3.4–3.5，计算跃迁密度与弥散度解释。
+
+## 后续研究笔记（暂定推理）
+
+- [[pqr-skin-emergence-and-ivgqr-continuum-dissolution|锡链低能四极响应与镍链参数化练习的证据边界]]

@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "a3ddf766f33344ab5d91d747f54c0f41c9ddd746debfe379076304dff4b89811"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "106"
+pages: "014308"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "gribble_2022_levels-mev-resonance"
 ---
 
 # Investigation of 11B and 40Ca levels at 8−9 MeV by Nuclear Resonance Fluorescence

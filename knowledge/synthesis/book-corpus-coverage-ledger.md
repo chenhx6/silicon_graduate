@@ -920,3 +920,7 @@ the script, PDFs, versions, source cards and matched knowledge references.
 The reusable work queue is complete at **318 packets / 33 PDFs / 12,076
 physical pages**. This is a coverage denominator and a plan for study, not
 318 completed readings.
+
+## 后续研究笔记（暂定推理）
+
+- [[book-reading-coverage-reconciliation-20261106|四部核结构书的阅读覆盖对账与 BM-II 带内 E2 连续单元]]

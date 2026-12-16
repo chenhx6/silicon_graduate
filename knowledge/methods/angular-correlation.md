@@ -365,3 +365,11 @@ JT74-11是由原Fig.2路径出发的本任务推导，非新实验。对3→2的
 [[hamilton-1948-successive-quanta-polarization]] HAM48-7–12区分αBC(first作direction、second作polarization)与αAB(反向)。原16pure序列有8组P依权重、8组不依；dependent组在等权时相消成null。该overall效率合同不代现代完整φresponse。摘要的relativeparity可识别仍要求已知directionalcoefficients、合适nonzero项及已知哪个role被偏重。
 
 α4=0不普遍排纯QQ：allowed pureE2的2→1→2路径因中间J=1没有rank4，6j严格0；这只是必要条件推断，非实测能级。α2/α4是W的cos²θ/cos⁴θ系数，不能与原polarization式中的cos(2θ)混读。
+
+## 相关研究与核验线索
+
+- **三步级联的混合比求解**　多种几何共同限制中间线的混合比。¹⁶⁰Dy 文中的 P 指共面几何，¹³³Ba 衰变的一对解还借助外引内转换资料筛选。 [[chow-wiedenbeck-1973-triple-cascade-mixing-ratios|G. Y. Chow（1973）]]、[[pande-singh-1971-dy160-triple-correlation|Sign of δ, the Amplitude Mixing Ratio of Gamma Transitions, and Gamma–Gamma–Gamma Angular Correlation Studies in 160Dy]]、[[potnis-1985-ba133-triple-directional-correlations|V. R. Potnis（1985）]]
+- **有限张角修正后的方向关联**　¹⁹²Os 和 ¹⁰²Ru 的级联都由修正后的二阶、四阶系数约束，比较不同自旋方案时须保留各自的门和跃迁顺序。 [[os192-gamma-gamma-directional-correlation|J. Becker（1975）]]、[[singh-taylor-1970-ru102-directional-multipole-mixing|B. Singh（1970）]]
+- **²¹⁵Po 的粒子与光子关联**　α–γ 夹角下的三重符合比给出偏振关联系数，另由转换线强得到的混合比平方只限制幅值。 [[krien-1970-po215-alpha-gamma-polarization|K. Krien（1970）]]
+- **¹⁴²Ba 交叉支路的自旋约束**　以低位纯 E2 线为参照，角关联仍允许 1326 keV 态取自旋 1 或 3。作者再用直达基态的支路排除 3。 [[scott-et-al-1979-ba142-angular-correlations|S. M. Scott（1979）]]
+- **¹⁰⁰Zr 的开角归一与零自旋指认**　先用 2⁺→0⁺→2⁺ 各向同性级联归一化 Gammasphere 的探测器角对，再由待测级联的角关联检验两个激发 0⁺ 态的指认。 [[wu-2024-zr100-gammasphere-angular-correlations|J. Wu（2024）]]

@@ -97,3 +97,8 @@ python3 system/scripts/analysis/nuclear_analyzer.py gatedmult --preset isolated_
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **未分辨散射峰的合计口径**　小角散射谱未能分开瑞利与康普顿分量，作者以两者之和比较材料，给出重叠峰只能报告合计量的实例。 [[kahane-moreh-shahal-1979-capture-gamma-rayleigh|S. Kahane（1979）]]
+- **²²⁹Th 未分辨双线的峰心与能差**　从 29.2 keV 混合峰提取异能态能量时，可对照峰心加分支修正、双线谱形拟合和四线能量双差。共用同一微量热计谱的结果含相关误差。 [[yamaguchi-2019-energy-229th-gamma-difference|A. Yamaguchi（2019）]]、[[sikorsky-2020-th229-isomer-energy-mmc|Tomas Sikorsky（2020）]]

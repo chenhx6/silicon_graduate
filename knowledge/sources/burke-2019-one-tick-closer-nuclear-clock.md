@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "burke_2019_one-tick-closer"
 ---
 
 # One tick closer to a nuclear clock

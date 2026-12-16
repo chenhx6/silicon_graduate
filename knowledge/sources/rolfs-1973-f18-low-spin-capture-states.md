@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [18f, polarized-gamma, radiative-capture]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Nuclear Physics A"
+volume: "199"
+pages: "274--288"
+authors: ["C. Rolfs", "W.E. Kieser", "R.E. Azuma", "A.E. Litherland"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按原文第 274 页保留副题。Crossref 题名较短，四人署名、卷号和页码一致。"
+citation_key: "rolfs_1973_18f-low-spin"
 ---
 
 # Nuclear structure of ¹⁸F (II). Low-spin (2s, 1d)² states

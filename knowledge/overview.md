@@ -417,7 +417,7 @@ This snapshot reflects the finalized article10-11 supplemental ingest after user
 | 方法页数 | 8 | `knowledge/methods/`；新增 angular-distribution |
 | 综合页数 | 5 | `knowledge/synthesis/`；新增 low-spin wobbling + γ-soft + TiP/IBFM cross-project synthesis |
 | 项目页数 | 6 | `knowledge/projects/`；新增 sigma-over-I uncertainty in P-ADO mixing-ratio extraction |
-| 人工确认的高置信度结论 | 0 | 必须有确认记录 |
+| 当时记录过人工确认的高置信度结论 | 0 | 此项仅统计历史事件。当前置信度由 Codex 根据具体主张的证据独立评定。 |
 | 页面级人工审阅页 | 36 | 23 个 source 页 + 13 个其他知识页；sigma-over-I project 已完成本轮人工审核 |
 | 页面级 unreviewed | 90 | 自动 lint governance 统计 |
 | source 页 unreviewed | 0 | 23 个 source 页当前均已完成人工页面级审阅 |

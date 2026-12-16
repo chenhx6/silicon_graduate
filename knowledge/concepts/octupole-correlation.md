@@ -106,3 +106,9 @@ E1 links、`B(E1)/B(E2)`、[[energy-displacement]]、相反宇称轨道耦合与
    - 微观约束 $sdf$-IBFM 计算显示，$^{143,145,147}\text{Ba}$ 基态及低激发带头态的八极玻色子平均占据数严格接近于零（$\langle \hat{n}_f \rangle \approx 0.000$），基态能带几乎纯由奇中子与四极 $sd$-玻色子核芯耦合构成（$^{145}\text{Ba}$ 基态 $5/2_1^-$ 中 $1h_{9/2} \otimes sd$ 占比达 $92\%$）；
    - 真正的八极激发态被大幅推迟至 $E_x > 0.7 - 1.2\text{ MeV}$ 较高激发能区（例如 $^{145}\text{Ba}$ 计算 $705\text{ keV}$ 的 $11/2_1^+$ 对应实验 $670\text{ keV}$ 态，$\langle \hat{n}_f \rangle = 0.82$；计算 $1167\text{ keV}$ 的 $15/2_4^-$ 对应实验 $1226\text{ keV}$ 态，$\langle \hat{n}_f \rangle = 0.89$），并向低宇称带发射强 $B(E3)$ 跃迁（如 $B(E3; 15/2_4^- \to 9/2_1^+) = 25\text{ W.u.}$，与偶偶核芯 $3_1^- \to 0_1^+$ 的 $23\text{ W.u.}$ 相当）；
    - 物理判据分水岭：锕系奇核（如 $^{225}\text{Ra}$）因深八极势阱与高单粒子态密度，在基态附近即展现交替宇称双重态；而中子丰富钡同位素属 $\beta_3$-软振动核，奇核基态的八极特征被奇核子阻塞完全淬灭，打破了“偶偶核有八极关联则邻近奇核基态必有宇称双重态”的简单经验推论。
+
+## 相关研究与核验线索
+
+- **八极关联的 E1 与 E3 证据**　¹¹⁴Xe 有门控寿命和弱 E3 连接，¹⁷²Pt 的绝对 E3 估计借用邻核 E1 输入，部分角度数据也复用早期采集。 [[de-angelis-2002-xe114-octupole-correlations|G. de Angelis（2002）]]、[[ertoprak-2020-pt172-octupole-collectivity|Evidence for octupole collectivity in ¹⁷²Pt]]
+- **¹⁹⁶Pt 的负宇称态次序**　多种俘获谱约束低自旋负宇称态。作者据能级次序和劈裂质疑简单的八极与四极振动耦合解释，部分自旋仍有备选。 [[cizewski-et-al-1979-pt196-negative-parity|J. A. Cizewski（1979）]]
+- **¹¹²Sn 的跨宇称 E1 分支**　¹¹²Sn 正负宇称集体带间的六条 E1 跃迁及多普勒衰减寿命支持八极关联解释，静态八极形变仍需额外约束。 [[mu-lin-2024-exotic-shapes-sn-isotopes|穆琳（2024）]]

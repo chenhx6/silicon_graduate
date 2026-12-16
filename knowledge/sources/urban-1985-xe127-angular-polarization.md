@@ -24,6 +24,7 @@ archive_manifest_sha256: e87101d1a5c1b88d32d947607c0721245b4af1a6041fe9bc1484ff1
 archive_required: true
 nuclei: [127Xe]
 tags: [angular-distribution, linear-polarization, e2-m1, isomer]
+citation_key: "urban_1985_beam"
 ---
 
 # Urban 等（1985）的 \(^{127}\mathrm{Xe}\) 角分布与线偏振

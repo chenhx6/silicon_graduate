@@ -16,7 +16,7 @@ volume: 47
 pages: 2008-2018
 doi: 10.1103/PhysRevC.47.2008
 canonical_source: "https://doi.org/10.1103/PhysRevC.47.2008"
-citation_key:
+citation_key: "hagemann_1993_electric-dipole-transitions"
 raw_file: raw/papers/gpt/query/20261107-continuation-G15/Hagemann-1993-PRC-47-2008.pdf
 raw_sha256: cc286cb71fc568db818ff926cfce70e9842af79a1438f9eccd10f4536bb60cb4
 raw_storage_status: fully-archived-local
@@ -25,6 +25,10 @@ nuclei: ["157ho", "165tm", "167tm", "169lu", "171lu", "173lu", "163er", "163yb",
 models: ["particle-rotor-model", "nilsson-potential", "rpa-microscopic-octupole", "pauli-blocking", "quasiparticle-vibration"]
 observables: ["B(E1)", "effective-charge", "b0-b1-parameters", "2qp-blocking-deltab"]
 tags: ["e1-transitions", "octupole-softness", "rpa", "pauli-blocking", "effective-e1-operator", "rare-earth", "fulltext-read"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # Hagemann1993：稀土E1的经验极化与微观估计

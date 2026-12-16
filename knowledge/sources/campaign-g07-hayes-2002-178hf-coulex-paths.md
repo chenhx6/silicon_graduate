@@ -18,7 +18,7 @@ doi: 10.1103/PhysRevLett.89.242501
 arxiv:
 language: en
 canonical_source: https://doi.org/10.1103/PhysRevLett.89.242501
-citation_key:
+citation_key: "hayes_2002_coulomb-excitation-paths"
 zotero_item_key:
 zotero_uri:
 library_file:

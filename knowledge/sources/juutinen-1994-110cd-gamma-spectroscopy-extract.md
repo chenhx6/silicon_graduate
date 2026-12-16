@@ -2,7 +2,7 @@
 type: "source"
 title: "Gamma-ray spectroscopy of ¹¹⁰Cd"
 title_original: "Gamma-ray spectroscopy of ¹¹⁰Cd"
-authors: ["S. Juutinen et al."]
+authors: ["S. Juutinen", "R. Julin", "M. Piiparinen", "P. Ahonen", "B. Cederwall", "C. Fahlander", "A. Lampinen", "T. Lönnroth", "A. Maj", "S. Mitarai", "D. Müller", "J. Nyberg", "P. S̆imec̆ek", "M. Sugawara", "I. Thorslund", "S. Törmänen", "A. Virtanen", "R. Wyss"]
 aliases: ["juutinen-1994-110cd-gamma-spectroscopy-extract"]
 created: "2026-11-27"
 updated: "2026-11-27"
@@ -20,6 +20,12 @@ raw_sha256: "d1c5bc46d6cb53a5c614f2eb3555973945b0c057aed31695a7b6b884d9b50601"
 raw_storage_status: "archived-local"
 archive_required: true
 tags: [archive-learning, publisher-extract, 110Cd]
+doi: "10.1016/0375-9474(94)90173-2"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "juutinen_1994_gamma-ray"
 ---
 
 # Gamma-ray spectroscopy of ¹¹⁰Cd

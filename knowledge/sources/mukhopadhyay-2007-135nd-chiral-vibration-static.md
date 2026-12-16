@@ -444,3 +444,7 @@ P0: none identified（本次新增范围无未隔离技术hard P0）。P1：MU07
 ## 2026-11-27 — 馆藏关联件核定
 
 本地关联件 `raw/papers/gpt/learning-daily/20260912-PREPLAN-135nd-crosswalk/almehed-2007-135nd-tac-rpa.pdf`，SHA-256 `244102a3716d2f12459c5d9b1dd9c024a51a579f6e11b7ecf8fbb6ac8b886c10`。 预印本 PDF 1 题名与作者行印证同文；图中 ¹³⁵Nd 两带寿命与比较量对应刊文。 按 APS 刊版定位和计读；预印本页号不能直接用于刊版。
+
+## 后续研究笔记（暂定推理）
+
+- [[135nd-134pr-partner-resolved-electromagnetic-benchmark-20261104|135Nd and 134Pr partner-resolved absolute electromagnetic benchmark and chiral selection rules]]

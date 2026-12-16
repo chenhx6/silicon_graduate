@@ -18,6 +18,14 @@ raw_sha256: 872bf870a55cf0d86db69f5d464dd2ce6713ab2de21fb62a9b1ca7a5ef81939e
 raw_storage_status: archived-local
 archive_required: true
 tags: [eu152, prompt-coincidence, compton-edge, background]
+journal: "Zeitschrift für Physik"
+volume: "256"
+pages: "387--415"
+authors: ["K. R. Baker", "J. H. Hamilton", "A. V. Ramayya"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Baker 等 1972 的 ¹⁵²Sm 与 ¹⁵²Gd 符合及康普顿边假峰

@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [168er, conversion-electron, mixing-ratio]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest-user-downloads-20261119.json"
+booktitle: "AIP Conference Proceedings"
+volume: "125"
+pages: "420--422"
+authors: ["W. Gelletly", "D. D. Warner", "G. C. Colvin", "K. Schreckenbach"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "gelletly_1985_mixing-ratios-gamma"
 ---
 
 # M1-E2 mixing ratios of gamma-ground transitions in ¹⁶⁸Er

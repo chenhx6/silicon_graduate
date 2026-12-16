@@ -155,3 +155,8 @@ Monte Carlo Shell Model 的 T-plot 将投影本征态
 - [[gamow-shell-model-dripline-continuum-contract]]
 - [[drip-line-physics-and-frib-science]]
 - [[nuclear-shape-coexistence-and-e0-transitions]]
+
+## 相关研究与核验线索
+
+- **缺中子侧的中子数 82 壳闭合**　¹⁶⁰Os 与 ¹⁵⁶W 的衰变链确定核素身份，关于壳闭合增强的判断还需结合邻核衰变系统学。 [[yang-2024-os160-w156-n82-stability|H. B. Yang（2024）]]
+- **第二类壳演化与有效单粒子能**　同一核内的粒子空穴重排可以改变单极场和壳隙。比较不同计算的有效单粒子能时，还须说明重心矩阵的定义和相互作用的分辨尺度。 [[doctoral-r1-g28-otsuka-2023-type-ii-shell-evolution|Takaharu Otsuka（2022）]]、[[duguet-2015-non-observable-nuclear-shell-structure|T. Duguet（2015）]]

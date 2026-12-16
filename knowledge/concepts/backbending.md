@@ -43,3 +43,8 @@ alignment、配对减弱、带混合与形变变化可共同影响相同观测�
 
 - [[de-voigt-dudek-szymanski-1983-high-spin-phenomena]]
 - [[stephens-1975-coriolis-rotation-alignment]]
+
+## 相关研究与核验线索
+
+- **回避交叉的相互作用强度**　用两带混合解释回弯时，先延拓未扰动的两支能带。在耦合近似恒定的两能级模型中，最小间距为耦合矩阵元绝对值的两倍。离散自旋采样可能错过该处。 [[cranked-shell-model-band-crossing-and-v12-interaction|Cranked shell model band crossing, avoided crossing Routhians and V12 interaction strength]]、[[bandcrossing-interaction-strength|能带交叉相互作用强度（相互作用矩阵元的绝对值）]]
+- **¹³⁷La 负宇称带的回弯**　以 17/2⁻ 态为带头的序列出现回弯。可按已定带成员重建转动频率和顺排量，再检验作者的准粒子组态解释。 [[li-mingliang-2006-high-spin-137la-138pr-98sr|李明亮（2006）]]

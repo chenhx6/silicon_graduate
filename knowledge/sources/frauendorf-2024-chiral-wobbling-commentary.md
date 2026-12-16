@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1007/s41365-024-01478-2"
 raw_file: "raw/papers/2024_Frauendorf_First evidence for chiral wobbling of triaxial nuclei.pdf"
 raw_sha256: 77fb7502953a6567330bb0b7725485c685969a9ba74e1023026dc0c256d23fe6
 archive_required: true
+volume: "35"
+pages: "123"
+authors: ["S. Frauendorf"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "frauendorf_2024_chiral-wobbling-triaxial"
 ---
 
 # First evidence for chiral wobbling of triaxial nuclei

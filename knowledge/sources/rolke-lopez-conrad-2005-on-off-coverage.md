@@ -18,6 +18,14 @@ raw_sha256: eb8ee4ad2d72b0c351ae49527c74c444c596f301443824ae2531d3dea93bcf49
 raw_storage_status: archived-local
 archive_required: true
 tags: [poisson, sideband, profile-likelihood, coverage]
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "551"
+pages: "493--503"
+authors: ["Wolfgang A. Rolke", "Angel M. López", "Jan Conrad"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Rolke、López 与 Conrad 的计数剖面似然及覆盖率

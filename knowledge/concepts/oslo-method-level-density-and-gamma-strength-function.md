@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "奥斯陆方法（Oslo Method）、核能级密度（NLD）与伽马光子强度函数（γSF）联合反演动力学"
-aliases: [奥斯陆方法, Oslo方法, 能级密度, 伽马光子强度函数, 伽马跃迁强度函数, Brink-Axel假说, 低能增强, LEE, 中子共振间距D0]
+aliases: ["奥斯陆方法", "Oslo方法", "能级密度", "伽马光子强度函数", "伽马跃迁强度函数", "Brink-Axel假说", "低能增强", "LEE", "Oslo法的中子共振间距归一化"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -131,3 +131,10 @@ $$\langle \Gamma_{\gamma 0} \rangle = \frac{D_0}{2\pi} \sum_{I_f, \pi_f} \int_0^
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **俘获数据给出的偶极强度标尺**　跨核平均 E1/M1 比与 ⁴⁶Sc 绝对分宽度可用来检查强度归一中的取样、能量幂次和单位。 [[kopecky-1979-average-e1-m1-strength|J. Kopecky（1979）]]、[[liou-chrien-1979-sc46-absolute-radiative-widths|H. I. Liou（1979）]]
+- **从级联谱反推光子强度**　¹⁷⁰Tm 和 ¹⁹⁸Au 的拟合随能级密度温度而变。Axel 的会议总结讨论平均后仍可能存在的入口效应，仅作综述参照。 [[axel-1979-capture-conference-concluding-remarks|Peter Axel（1979）]]、[[joly-drake-nilsson-1979-tm170-au198-strength|S. Joly（1979）]]
+- **¹³³I 的 Oslo 法初步数据**　会议记录和报告给出 ¹³⁰Te 靶上的质子与 γ 符合测量。报告只分析了部分文件，可用于核对实验条件，尚缺最终的能级密度和 γ 强度函数数据表。 [[indico-2026-133i-gamma-strength-record|Claudia Grieg（2026）]]、[[larsen-2026-133i-oslo-preliminary|Ann-Cecilie Larsen（2026）]]
+- **低能 γ 强度增强的磁性检验**　⁷⁰Cu 两种母态的选择性 β 馈入可检验 ⁷⁰Zn 低能增强的磁性。锆、钼核的壳模型计算另给出高角动量轨道重耦合产生强 M1 跃迁的机制。 [[ronning-2026-70zn-magnetic-lee|E. K. Ronning（2026）]]、[[schwengner-2013-m1-upbend-brink-axel|R. Schwengner（2013）]]

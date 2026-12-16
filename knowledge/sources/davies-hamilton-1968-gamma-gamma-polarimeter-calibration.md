@@ -20,6 +20,7 @@ archive_required: true
 archive_manifest: raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json
 nuclei: ["46Ti", "60Ni", "134Ba", "192Pt"]
 tags: ["gamma-gamma-correlation", "linear-polarization", "finite-solid-angle", "calibration"]
+citation_key: "davies_1968_gamma-linear"
 ---
 
 # Davies 与 Hamilton 1968：γ–γ 线偏振的有限接受度和标定

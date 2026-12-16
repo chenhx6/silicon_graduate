@@ -95,3 +95,7 @@ Lawrie 2020 把 QTR 的完整 3D solutions 解释为 [[tilted-precession-bands]]
 ### Day 22 简谐小角有效域 $f(n,I)$ 对决核芯动量与关键跃迁伴随缺口审计（Checkpoint 034）
 
 原034的数学充要认证与跨核固定数值不再使用。指定HFA/小角公式仍需按轴号、spin、惯量及参数域检验；完整波函数拓扑、能量阶梯和电磁观测各有独立限制。163Lu的476线有两根而未测偏振，属于具体实验边界，不是全区二声子已不存在的证明。见[[jensen-2002-second-phonon-wobbling-163lu]] JE02-D22-R092-1/2。
+
+## 相关研究与核验线索
+
+- **¹⁸⁵Au 的横向摆动候选**　作者结合带间 E2 分量和摆动能趋势提出横向摆动解释，复查 554.9 keV 跃迁时须采用表注指定的 E1 门。 [[pal-2026-au185-transverse-wobbling|Snigdha Pal（2026）]]

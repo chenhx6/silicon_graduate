@@ -5,7 +5,6 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: ai-draft
-review_status: unreviewed
 observable_kind:
 symbol:
 units:

@@ -62,3 +62,7 @@ Use linear polarization as an independent constraint whose physical meaning is c
 ## Project Relation
 
 This concept is the physical-P layer of [[gamma-ray-linear-polarization-in-nuclear-spectroscopy]]. It must remain separate from measured asymmetry, detector sensitivity, detection efficiency and angular-distribution alignment parameters.
+
+## 相关研究与核验线索
+
+- **角分布各向同性时的线偏振**　密度矩阵给出纯电、纯磁辐射的偏振差别。若母态有取向，混合项可使强度各向异性抵消，同时保留有限的线偏振。 [[tolhoek-cox-1953-oriented-nuclei-polarization|H. A. Tolhoek（1953）]]、[[green-1971-polarization-isotropic-angular-distributions|Linear polarization measurements on isotropic gamma-ray angular distributions]]

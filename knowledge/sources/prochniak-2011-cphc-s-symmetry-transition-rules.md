@@ -107,3 +107,7 @@ These are model results, not measured s/A labels or geometry. The numerical supp
 - [[rohozinski-2011-cphc-s-symmetry-chirality]]
 - [[grodner-2011-126cs-chiral-selection-rules]]
 - [[chirality-wobbling-competition-evidence]]
+
+## 后续研究笔记（暂定推理）
+
+- [[cphc-s-symmetry-and-chiral-staggering-damping|手征双重带中能级交错S(I)与B(M1)奇偶交错消失的微观机制：CPHC模型S-对称性破缺与多准粒子混合]]

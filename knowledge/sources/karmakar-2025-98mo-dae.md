@@ -15,12 +15,17 @@ year: 2025
 volume: 69
 pages: 1411–1412
 canonical_source: "dae:69:2025:1411-1412:karmakar"
-citation_key:
+citation_key: "karmakar_2025_studies-angular-momentum"
 raw_file: raw/papers/gpt/query/20261107-round2-mo98-e3/karmakar2025-thesis-summary-dae.pdf
 raw_sha256: db4857c6b8bba7bf685399f60cf7fc9ba3afa092bfb50d2cba45690150045e3d
 archive_required: true
 nuclei: [98mo, 100ru, 105pd, 101ru]
 tags: [thesis-summary, octupole, wobbling, a100, source-dependence]
+booktitle: "Proceedings of the DAE Symposium on Nuclear Physics"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件为 DAE 第 69 卷 1411–1412 页的两页学位论文摘要。"
 ---
 
 # 高角动量学位研究：实际摘要与完整论文的边界

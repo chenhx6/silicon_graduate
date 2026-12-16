@@ -19,6 +19,7 @@ raw_file: "raw/papers/detectors/detector/LaBr3/2020_Régis et al_γ - γ fast ti
 raw_sha256: "3b5550851c23e52e77fd58f6bfe6b23673061654f6ed84eff3b60c4a5723ed92"
 raw_storage_status: "archived-local"
 archive_required: true
+citation_key: "regis_2020_fast-timing-ray"
 ---
 
 # γ–γ fast timing at X-ray energies and investigation on various timing deviations

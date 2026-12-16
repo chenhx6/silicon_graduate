@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1103_P
 raw_sha256: "83907407e626f98fc77d2ae6fcfbedac68ddb9b343148a19bd37760806b36125"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "104"
+pages: "054316"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "fernandez_2021_reinterpretation-excited-shell"
 ---
 
 # Reinterpretation of excited states in ²¹²Po: Shell-model multiplets rather than α-cluster states

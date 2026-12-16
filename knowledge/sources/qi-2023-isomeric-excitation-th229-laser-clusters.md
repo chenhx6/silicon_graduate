@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "qi_2023_isomeric-excitation-laser"
 ---
 
 # Isomeric Excitation of 229Th in Laser-Heated Clusters

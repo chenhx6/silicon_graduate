@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "beeks_2021_thorium-energy-isomer"
 ---
 
 # The thorium-229 low-energy isomer and the nuclear clock
@@ -62,3 +63,8 @@ Broad review article; compiles data from primary literature. Projections on lase
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 2–4 讨论反冲和 β 馈入路线及晶体宿主条件。PDF 5 Fig. 3 重印 Sikorsky 2020 双峰，PDF 6 Fig. 4 是模拟超精细结构。
+
+## 相关研究与核验线索
+
+- **从制备到读出**　沿反冲核的提取、态识别与衰变读出查证实验条件，再比较单离子和晶体方案的频移来源。 [[thirolf-2019-229th-isomer-doorway-tutorial|Peter G. Thirolf（2019）]]、[[peik-2015-nuclear-clocks-resonant-gamma|Ekkehard Peik（2015）]]
+- **异能态的布居机制**　Masuda 等测量经第二激发态的 X 射线泵浦。电子再碰撞和激光加热团簇给出两种待检验的理论途径。 [[masuda-2019-x-ray-pumping-229th-isomer|Takahiko Masuda（2019）]]、[[wang-2021-exciting-229th-electron-recollision|Wu Wang（2021）]]、[[qi-2023-isomeric-excitation-th229-laser-clusters|Jintao Qi（2023）]]

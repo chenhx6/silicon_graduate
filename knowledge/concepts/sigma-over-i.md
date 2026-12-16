@@ -101,3 +101,7 @@ tags: [alignment, angular-distribution, mixing-ratio, pado-support]
 - [[summary-2013-bases-spin-parity-assignments]]
 - [[kramer-flecken-1989-use-dco-ratios]]
 - [[gray-2020-hyperfine-fields-g-factor-measurements]]
+
+## 相关研究与核验线索
+
+- **取向宽度与混合角的响应图**　两组注入和 ¹³⁵Pr 的有符号雅可比图显示联合响应在哪些位置退化，镨的文献幅比只固定了横坐标。 [[pdm-signed-jacobian-maps-20261126-source|P-ADO带符号Jacobian：两组注入几何与135Pr 747.3 keV]]

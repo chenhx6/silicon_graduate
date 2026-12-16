@@ -145,3 +145,7 @@ Nuclear Physics A 617 (1997) 131–147。理论论文，共 17 页。刊版首�
 ### Day24 checkpoint001 Agent self-audit triage
 
 P0: none identified（本次新增范围无未隔离技术hard P0）。P1：FM97-D24-001/002已对原参数、Fig7及弱布居字面回核；迁移/负证据边界保留，未核actualPRMproducer。后续论文/关键问答仍按具体claim回源，未触发用户人审事件。
+
+## 后续研究笔记（暂定推理）
+
+- [[mr-chiral-sd-multivalley-bifurcation-and-tunneling|MR、手征与超形变三维多极小 Routhian 分岔和隧穿]]

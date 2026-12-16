@@ -96,3 +96,7 @@ $$\frac{\Gamma_{\text{out}}(I_{\text{decay}})}{\Gamma_{\text{in}}(I_{\text{decay
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **三轴超形变带的退激竞争**　壳修正势能面可给出超形变与正常形变极小之间的势垒。解释超形变带的强度流失时，还要比较带内 E2、摆动带间跃迁与向正常形变态退激的部分宽度。 [[triaxial-superdeformed-pes-strutinsky-landscape|Triaxial superdeformed 3D (beta_2, gamma, beta_4) potential energy surface, macroscopic-microscopic Strutinsky shell corrections and secondary well stabilization]]、[[triaxial-superdeformed-wobbling-decayout-dynamics|Triaxial superdeformed (TSD) wobbling band decayout dynamics, tunneling barrier penetration and branching competition]]

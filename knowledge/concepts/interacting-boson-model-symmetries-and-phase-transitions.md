@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "相互作用玻色子模型（IBM/IBFM）动力学对称性、Casten三角形与形变相变"
-aliases: [相互作用玻色子模型, IBM模型, IBFM理论, Casten三角形, U5-SU3-O6相变, 玻色子费米子耦合]
+aliases: ["相互作用玻色子模型相变", "IBM模型", "IBFM理论", "Casten三角形", "U5-SU3-O6相变", "玻色子费米子耦合"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -115,3 +115,7 @@ $$V_{BF} = \sum_j \Gamma_j [Q_B \cdot (a_j^\dagger \tilde{a}_j)] + \sum_{j j'} \
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **¹⁵²Sm 激发带的临界点比较**　用跨带跃迁检验 X(5) 解释时，QB4 带头的分支只给出 E2 强度上限，须按能量核对带头编号。 [[basak-2026-sm152-excited-x5-bands|S. Basak（2026）]]

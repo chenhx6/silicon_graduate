@@ -80,3 +80,9 @@ Substitution of the new geometric correction into the old central values with th
 ## Review Status
 
 Codex source self-audit; not `human-reviewed`.
+
+## 后续研究笔记（暂定推理）
+
+- [[pr135-erratum-boundary|135Pr 勘误对 MR 证据链的边界]]
+- [[cross-array-polarization-likelihood-contract|跨阵列伽马偏振测量的全似然合同与多跃迁校准协方差]]
+- [[pr135-mr-crossing-racah-polarization-source-boundary|135Pr MR 交叉、有限 j 重耦合与偏振判据的原件边界]]

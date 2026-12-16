@@ -9,7 +9,7 @@ status: ai-draft
 review_status: unreviewed
 source_type: journal-article
 reading_depth: read
-authors: ["L. Funke"]
+authors: ["L. Funke", "J. Döring", "P. Kemnitz", "E. Will", "G. Winter", "A. Johnson", "L. Hildingsson", "Th. Lindblad"]
 tags: [nuclear-structure, local-literature-archive]
 year: 1986
 doi: "10.1016/0375-9474(86)90017-5"
@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0
 raw_sha256: "ed3945abff74d14998524b6ef51c18e326cf27e14f9e2c9134048aefdf4ff345"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Nuclear Physics A"
+volume: "455"
+pages: "206--230"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "funke_1986_three-quasiparticle-excitations"
 ---
 
 # Three-quasiparticle excitations in ⁸¹Kr

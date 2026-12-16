@@ -348,3 +348,7 @@ Rh99同一条件note还给最小额外输入示例（P00-15）：若独立验证
 ### P符号也可能表示强度比
 
 [[ewan-1969-single-geli-polarimeter]] EW69-D17-11/12的精确ratio桥撤回本session最初“P>1即印式failure”判断：r=(1+p)/(1−p)可>1，p=(r−1)/(r+1)有界。必须先定P是degree还是两电矢量intensityratio；数学自洽解释不等作者历史意图已取证，原Ref9/body/Cov缺口保持。
+
+## 相关研究与核验线索
+
+- **783.5 keV 偏振的同环选择**　⁸⁰Se 算例固定下游门和曝光，只改变是否计入同环另一台 Clover，就能从相同读数得到不同的混合比。 [[pado-se783-mask-20261210-source|⁸⁰Se 783.5 keV 的同环偏振分选与共同曝光反例]]

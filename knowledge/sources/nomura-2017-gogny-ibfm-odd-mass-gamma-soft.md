@@ -16,6 +16,15 @@ canonical_source: "Nomura et al., arXiv:1710.03908v2. Local manifest associates 
 raw_file: "raw/papers/gpt/query/20261106-spin-invariant-precedents/nomura2017-gogny-gamma-soft.pdf"
 raw_sha256: dd998d94379e00dc7b055ee5be3ebf10922582af93f613d6184bc05b56876c69
 archive_required: true
+doi: "10.1103/physrevc.96.064316"
+journal: "Physical Review C"
+volume: "96"
+pages: "064316"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "nomura_2017_shape-transitions-odd"
 ---
 
 # Shape transitions in odd-mass γ-soft nuclei within the interacting boson-fermion model based on the Gogny energy density functional

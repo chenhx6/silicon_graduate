@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "seiferle_2017_lifetime-measurement-isomer"
 ---
 
 # Lifetime Measurement of the 229Th Nuclear Isomer

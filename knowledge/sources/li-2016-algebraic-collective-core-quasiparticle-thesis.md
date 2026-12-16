@@ -21,6 +21,12 @@ raw_storage_status: archived-local
 archive_required: true
 nuclei: ["135Pr", "134Ce", "109Pd", "110Pd", "103Rh", "111Ru"]
 tags: [ACM, CQPC, triaxiality, gamma-softness, wobbling, thesis]
+school: "University of Notre Dame"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页为 CurateND 第1版题录，第2页列 Weichuan Li、题名、圣母大学博士学位及 2016 年10月。"
+citation_key: "li_2016_algebraic-collective-application"
 ---
 
 # Li 2016：软核、刚核与准粒子耦合的比较
@@ -104,7 +110,7 @@ PDF44 明确给反向例外：γ≈30° 时 QTR 的 B(M1) 可以小于 QTD；
 
 ## Key Results
 
-| ID | claim_kind | 原文支持的主张 | evidence_level | locator / boundary |
+| ID | claim_kind | 原文支持的主张 | evidence_level | locator |
 | --- | --- | --- | --- | --- |
 | LI16-1 | model-design | QTR 的核芯输入可按奇核能谱调整，QTD 的集体势按偶偶邻核谱拟合；比较并非自动同自由度、同标定问题 | direct | PDF34、60–62；未进行共同参数重拟合 |
 | LI16-2 | model-result | 第3章所计算的 QTD 摆动能随自旋上升；QTR 可有先降后升，两者差异依赖耦合及形变参数 | direct | PDF41、44；不是全体软核的无条件定理 |

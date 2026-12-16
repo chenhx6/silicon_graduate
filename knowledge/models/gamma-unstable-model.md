@@ -1,7 +1,7 @@
 ---
 type: model
 title: γ 不稳定几何模型
-aliases: [Wilets-Jean model, gamma-unstable model, γ-unstable model]
+aliases: ["gamma-independent potential", "gamma-unstable model", "γ-unstable model"]
 created: 2026-07-01
 updated: 2026-07-01
 status: active
@@ -58,3 +58,7 @@ tags: [gamma-softness, collective-model]
 
 - 2026-07-01：由 1991 判据论文建立。
 
+## 相关研究与核验线索
+
+- **势能与 γ 无关的极限**　Wilets–Jean 模型把集体势能取为仅依赖 β。可用其多重态和跃迁选择定则检验这一严格极限，并与 γ 方向仅有较小曲率的势能面比较。 [[wilets-jean-gamma-soft-model|Wilets-Jean 伽马不稳定模型]]
+- **镉同位素的竞争性集体解释**　¹¹²Cd 和 ¹¹⁴Cd 的两条 E2 退激支路可检验球形振子预期。弱支路影响强度比，γ 不稳定模型与玻色子 O(6) 极限都可参与比较。 [[peker-hamilton-1979-cd-low-lying-collectivity|L. K. Peker（1979）]]

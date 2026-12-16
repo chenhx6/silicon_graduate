@@ -17,7 +17,7 @@ pages: "no. 16"
 doi: ""
 language: en
 canonical_source: https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2020-29/mfm-27-16.pdf
-citation_key: ""
+citation_key: "bohr_1953_collective-individual-particle"
 raw_file: raw/papers/gpt/query/20261108-r3-bohr-1952/originals/bohr-mottelson-1953-mfm27-16.pdf
 raw_sha256: b0501e3e098869a7fb14527a3dc8c9b80444affdb265394a928e0794ae708945
 raw_storage_status: archived-local
@@ -29,6 +29,10 @@ models: [particle-collective-coupling, adiabatic-shell-structure]
 observables: [energy-spectrum, electromagnetic-transition]
 methods: [collective-coordinate-separation, weak-strong-coupling]
 tags: [doctoral-foundations, original-history, adiabaticity, microscopic-collective]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按原件题名页、署名、刊名、卷期和印年著录。"
 ---
 
 # 核场由核子自己产生，为什么不能直接照搬原子的分离

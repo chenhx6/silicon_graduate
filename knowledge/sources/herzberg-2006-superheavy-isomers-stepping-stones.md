@@ -17,7 +17,7 @@ pages: "896–899"
 doi: "10.1038/nature05069"
 language: "en"
 canonical_source: "doi:10.1038/nature05069"
-citation_key:
+citation_key: "herzberg_2006_isomers-superheavy-elements"
 raw_file: "raw/papers/isomer/isomer_application/superheavy_nuclei/2006_Herzberg et al_Nuclear isomers in superheavy elements as stepping stones towards the island of stability.pdf"
 raw_sha256: "a18026abedc0a0ce7829bcdd1a74dd404f991ea2c16b265d1b0496c3b5511788"
 archive_required: true

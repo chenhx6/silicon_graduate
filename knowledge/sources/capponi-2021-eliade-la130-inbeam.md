@@ -19,6 +19,12 @@ canonical_source: "https://doi.org/10.1088/1748-0221/16/12/T12001"
 raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1088_1748-0221_16_12_T12001.pdf"
 raw_sha256: "000d216163a6c52faa94f461dd4f8ebe648f9c6375a609f280587930f20a590d"
 archive_required: true
+authors: ["L. Capponi", "A. Kuşoğlu", "P.-A. Söderström", "D.L. Balabanski", "G.V. Turturică", "G. Bocchi", "S. Chesnevskaya", "A. Dhal", "D. Dinescu", "N. Djourelov", "Y. Niu", "A. Oprisa", "A. Pappalardo", "G. Suliman", "C.A. Ur"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "capponi_2021_beam-experiment-eliade"
 ---
 
 # First in-beam experiment with the ELIADE detectors: a spectroscopic study of 130La

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Davydov-Filippov三轴不对称转子模型、横向与纵向摆动（Wobbling）运动微观动力学"
-aliases: [Davydov-Filippov模型, 三轴不对称转子, 摆动运动, 横向摆动, 纵向摆动, TW, LW, Frauendorf-Donau模型, 摆动频率截面, 伪摆动证伪, 奇A核摆动]
+aliases: ["Davydov-Filippov模型", "三轴不对称转子", "摆动运动", "横向摆动", "纵向摆动", "Davydov-Filippov transverse wobbling", "Davydov-Filippov longitudinal wobbling", "Frauendorf-Donau模型", "摆动频率截面", "伪摆动证伪", "奇A核摆动"]
 created: 2026-11-02
 updated: 2026-11-06
 status: ai-draft
@@ -175,3 +175,7 @@ B(E2;2_2→2_1)/B(E2;2_1→0)=1.048894。
 - [[nuclear-chirality-and-wobbling-triaxial-foundations]]：三轴原子核在三个主轴上角动量投影不同是手征双重带与摆动运动的共同物理母体；
 - [[signature-inversion-and-triaxial-pn-interaction]]：签名反转与摆动运动中哥氏力引起的能级移动相互交织；
 - [[triaxial-projected-shell-model-microscopic-dynamics]]：TPSM 从微观 Nilsson+配对+四极力哈密顿量中直接投影出刚性/软性三轴带。
+
+## 相关研究与核验线索
+
+- **摆动频率对转动惯量的敏感性**　在相同惯量和自旋下，先比较有限维转子谱与简谐频率，再检验十六极形变通过所选惯量参数化引起的频移，避免把有限自旋效应归给形变。 [[bm2-finite-spin-harmonic-benchmark|BM-II 有限自旋纯转子与高自旋谐近似共同输入对账]]、[[triaxial-hexadecapole-deformation-and-wobbling-modification|Triaxial nuclear hexadecapole (beta_4, gamma_4) deformation perturbation, principal moments of inertia renormalization and wobbling frequency modification]]

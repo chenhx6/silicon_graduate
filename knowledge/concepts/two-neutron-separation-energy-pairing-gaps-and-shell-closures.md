@@ -135,3 +135,10 @@ $$\delta_{2n}(N_{\text{magic}}) \equiv S_{2n}(N_{\text{magic}}, Z) - S_{2n}(N_{\
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **质量差与基态形变**　沿同位素链用 FRDM 质量计算两中子分离能时，可同步检查预言的基态形变是否变化，以判断分离能折点还可能受到哪些集体关联的影响。 [[frdm-nuclear-mass-and-deformation-systematics|FRDM 宏观-微观模型全核素基态形变与结合能系统学手册]]
+- **谱线密度起点与配对能隙**　¹⁹⁶Pt 和 ¹⁹⁰Os 的初级谱线密度陡增位置可与奇偶质量差比较。铂谱与同卷负宇称研究的采集重叠程度尚未核清。 [[cizewski-casten-stelts-1979-empirical-energy-gap|J. A. Cizewski（1979）]]
+- **奇偶质量差中的极化贡献**　比较三点和五点质量差时，可用奇核自洽计算分解平滑背景、极化能与配对贡献。提高差分阶数能压低平滑项，极化贡献仍可能保留。 [[duguet-2001-odd-even-mass-staggering|T. Duguet（2001）]]
+- **质量奇偶交错中的平均场贡献**　关闭配对的平均场计算仍能产生质量奇偶交错。用三点质量差估计配对隙时，需区分奇核和偶核作为中心的情形。 [[satula-1998-odd-even-staggering-pairing-shape|W. Satuła（1998）]]

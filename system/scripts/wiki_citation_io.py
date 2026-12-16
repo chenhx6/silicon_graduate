@@ -117,6 +117,34 @@ def parse_bib(text):
 
 CITE = re.compile(r'\\(?:\w*cite\w*|Cite\w*)\*?\s*(?:\[[^\]]*\]\s*)*\{([^{}]+)\}')
 MARKDOWN = re.compile(r'(?<![\w.])@([\w:.-]+[\w])')
+BIBITEM = re.compile(r'\\bibitem\s*(?:\[[^\]]*\]\s*)?\{([^{}]+)\}')
+INCLUDE = re.compile(r'\\(?:input|include)\s*\{([^{}]+)\}')
+
+def inline_references(documents):
+    """Resolve inline references within each TeX document and its scanned inputs."""
+    children = set().union(*(links for _, _, links in documents.values()))
+    roots = documents.keys() - children
+    visited = set()
+    resolved, missing = set(), set()
+    for root in roots:
+        pending = [root]
+        seen, used, defined = set(), set(), set()
+        while pending:
+            path = pending.pop()
+            if path in seen or path not in documents:
+                continue
+            seen.add(path)
+            cites, items, links = documents[path]
+            used.update(cites)
+            defined.update(items)
+            pending.extend(links)
+        visited.update(seen)
+        resolved.update(used & defined)
+        missing.update(used - defined)
+    # An input cycle with no entry point cannot establish a bibliography.
+    for path in documents.keys() - visited:
+        missing.update(documents[path][0])
+    return resolved - missing
 
 
 def read_manuscript(path):
@@ -142,6 +170,7 @@ def read_manuscripts(files):
 
 def manuscript_keys(root, extra):
     cited, local = set(), set()
+    documents = {}
     errors = Counter()
     paths = [root / name for name in ('raw/writing', 'raw/proposal', 'outputs/reports', 'manuscripts')]
     paths.extend(root / name for name in extra)
@@ -165,8 +194,20 @@ def manuscript_keys(root, extra):
                 cited.update(MARKDOWN.findall(text))
             else:
                 text = re.sub(r'(?<!\\)%[^\n]*', '', text)
-            for group in CITE.findall(text):
-                cited.update(key.strip() for key in group.split(',') if key.strip() not in ('', '*', '...'))
+            keys = {key.strip() for group in CITE.findall(text) for key in group.split(',')
+                    if key.strip() not in ('', '*', '...')}
+            if path.suffix.lower() == '.tex':
+                items = set(BIBITEM.findall(text))
+                if r'\hyperref[bib-#1]' in text:
+                    labels = set(re.findall(r'\\label\{bib-([^{}]+)\}', text))
+                    items.update(labels.intersection(re.findall(r'\\sourcecite\{([^{}]+)\}', text)))
+                inputs = set()
+                for name in INCLUDE.findall(text):
+                    target = Path(os.path.normpath(path.parent / name))
+                    inputs.add(target if target.suffix else target.with_suffix('.tex'))
+                documents[path] = keys, items, inputs
+            else:
+                cited.update(keys)
         except ValueError:
             errors[path.suffix] += 1
             # Recover later well-formed entries in damaged manuscript bibliographies.
@@ -175,6 +216,9 @@ def manuscript_keys(root, extra):
                     local.update(key for key, *_ in parse_bib(chunk))
                 except ValueError:
                     continue
+    local.update(inline_references(documents) - cited)
+    for keys, _, _ in documents.values():
+        cited.update(keys)
     return cited, local, errors
 
 

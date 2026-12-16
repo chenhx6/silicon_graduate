@@ -69,3 +69,8 @@ Fit correlations, target matrix-element assumptions, lifetime/branching inputs, 
 ### checkpoint152：公开代码可运行控制核验
 
 使用官方可得 `sigma.f` 在声明双轴对称转子控制（Q=1与2，delta=0）上运行证实，FINT 奇次矩插值将正幅度三阶矩系统性低估（4.4458 vs 4.5），导致提取的 cos(3delta) = 1.0122 > 1 及表观负方差 -0.0245，被代码强制截零为 0.0000。此控制确立：形状宽度计算中的“零方差”可源于插值函数与截零规则，不能作为实验测定形状刚性的排他性证据（[[gosia-2012-manual-sigma-invariants]] GM12-D20-10）。
+
+## 相关研究与核验线索
+
+- **溴同位素的库仑激发与磁矩**　⁷⁹Br 和 ⁸¹Br 结合角关联、寿命及瞬态场进动约束低位态。后文引用的 ⁷⁹Br 数值按原测量计一次。 [[speidel-1994-br79-moments-and-lifetimes|K.-H. Speidel（1994）]]、[[jakob-1996-br81-coulex-and-magnetic-moments|G. Jakob（1996）]]
+- **快束库仑激发的角度选择**　把低能库仑激发的矩阵元分析推广到快束时，需按散射角接受范围计算虚光子谱，并以最小碰撞参数限制核相互作用的贡献。 [[relativistic-coulomb-excitation-and-virtual-photons|相对论重离子库仑激发、虚光子理论（Virtual Photons）与高能在束谱学洛伦兹变换法典]]

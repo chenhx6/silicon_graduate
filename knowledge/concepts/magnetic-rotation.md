@@ -87,3 +87,9 @@ $$\mathbf j_q(\mathbf r)=\left.\frac{\hbar}{2mi}(\nabla_{\mathbf r}-\nabla_{\mat
 若研究磁化流，还应按所用有效磁矩算符加入 $\nabla\times\mathbf M$；核子质量、有效质量及交换流约定必须与具体 EDF 一致。非零局部 $\mathbf j$ 是时间奇量，单独 $\mathcal T$ 不可能保持。取 $x$ 为剪刀平面 $yz$ 的法向时，平面解可以保持反幺正 $\mathcal S_x=\mathcal R_x(\pi)\mathcal T$；某个 $\mathcal R_z(\pi)$ 是否破缺须由实际占据和自洽密度检验。017 工件的单涡旋示例满足 $\mathcal S_x$ 且破缺单独 $\mathcal T$、$\mathcal R_z(\pi)$，这是构造例而非所有 MR 的对称性定理。
 
 固定叶片长度和有效磁矩时，$\mathbf I=\mathbf j_\pi+\mathbf j_\nu+\mathbf R$、$\boldsymbol\mu=g_\pi\mathbf j_\pi+g_\nu\mathbf j_\nu+g_R\mathbf R$，$B(M1)\propto|\boldsymbol\mu_\perp|^2$。芯对齐、配对、组态重排或电荷四极矩变化会改变 $B(M1)/B(E2)$；$B(E2)\propto\beta_2^2$ 只在固定几何和电荷归一的简化集体模型中成立。因此 MR、手征候选与常规电转动在同核并存是能带/组态层面的检验问题，不能由单一 $\beta_2$ 或 $j$ 阈值裁定。参见 [[octupole-mr-amr-evidence-gradient]] 与 017 工件。
+
+## 相关研究与核验线索
+
+- **铅同位素的磁转动候选带**　¹⁹⁷Pb、¹⁹⁸Pb 的偏振与退激线约束带的电磁性质，¹⁹⁶Pb 的两次布居可进一步对照倾斜轴推转解释。 [[pb197-pb198-magnetic-rotation|A. Görgen（2001）]]、[[singh-2002-pb196-magnetic-rotation|A. K. Singh（2002）]]
+- **剪刀闭合的跃迁信号**　若质子与中子角动量夹角随自旋增加而缩小，横向磁矩和带内 B(M1) 应随之减弱。可用逐态寿命和较弱的 E2 支路检验这一几何解释。 [[magnetic-rotation-and-shears-mechanism|原子核磁转动、反磁转动与剪刀机制动力学]]
+- **¹⁴¹Eu 两条偶极带的绝对跃迁强度**　DB1 和 DB2 各有三个能级的寿命测量，可用绝对 B(M1) 和 B(E2) 检验剪刀闭合及核芯转动对背弯的贡献。 [[podsvirova-2004-141eu-dipole-lifetimes|E. O. Podsvirova（2004）]]

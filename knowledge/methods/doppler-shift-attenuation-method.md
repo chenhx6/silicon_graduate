@@ -465,3 +465,8 @@ Suzuki真实正宇称25/2+/27/2+/29/2+的BM1=2.3/1.8/1.2、BE2=.077/.14/.11可�
 [[jensen-2001-165tm-h9-2-configuration]] J01-D18-4与[[mukhopadhyay-2008-136nd-transition-rates]] MU08-D18-9区分5fs/三步/shell-corrected stopping/5%已加，与2fs/五步/SRIM/最高15%排除。步长本身不证明某寿命分辨率或实际偏差。
 
 在均匀自治停止生成元整体乘S、全部feeding和能级时钟同时除S、固定分支与位置响应这一声明模型下，B乘S而Qt乘sqrt(S)，共同因子消去。原TableII中心R16–19为51/26、11/2、2/7、5/11，D=77/4。即使每带各自有跨spin恒定标尺，D也保持；这只排除此类标尺解释。真实停止曲线形变、逐态feeding、混合、branch、efficiency、污染、响应或转录等变化不在该消去域，不能从D唯一归因为微观组态或侧馈，更不能复活已撤回的2018 A/B桥接。详本页“Day18停止时钟与带间contrast”及MU08-D18-2/5–7；无actualSigma不报实验显著性。
+
+## 相关研究与核验线索
+
+- **反冲减速与寿命标尺**　多普勒频移衰减法依靠靶和衬底中的阻止本领把速度变化换算成时间。与反冲距离法比较寿命时，可分别检查减速历史、飞行距离和侧向馈入带来的偏差。 [[nuclear-lifetime-measurement-dsam-rdm-stopping-power|核激发态寿命测量全指南：DSAM、RDM活塞法与介质阻止本领反演]]
+- **多普勒线形给出的寿命上限**　³⁴Cl 的部分能级可由线形拟合得到寿命。³⁷Ar 的若干谱线只有移频分量，作者结合金衬底中的计算停止时间给出寿命上限。 [[bisoi-2014-34cl-high-spin|Abhijit Bisoi（2014）]]、[[das-2020-37ar-high-spin|Ananya Das（2020）]]

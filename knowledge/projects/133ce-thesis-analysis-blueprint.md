@@ -326,7 +326,7 @@ actual A包含效率、有限立体角、active mask、addback/self-pair veto与
 为隔离这一点，本任务只定义**无取向母态、点角度、各探测器等权、各环作方位平均**的数学族；不作AFRODITE实测响应。设两光子开角核为
 
 $$W(\hat n_t\!\cdot\!\hat n_g)=1+\sum_{k=2,4}a_kP_k(\hat n_t\!\cdot\!\hat n_g),\qquad
-G_k={\sum_rw_rP_k(\cos\theta_r)\over\sum_rw_r}.$$
+G_k=\frac{\sum_r w_r P_k(\cos\theta_r)}{\sum_r w_r}.$$
 
 Legendre addition theorem在方位平均后给
 
@@ -745,3 +745,7 @@ PA91-D25-A005-02/03另纠正reaction元数据与Fig2同ΔI1分母被误记为Fig
 ### Learning Decision与下一输入
 
 revises此前Day25过强认证，supports逐量依赖和输入合同。实际下一步是同母态计数/效率Cov或author header；受阻时继续现有可解析问题，不反复撞失败端点。计算与精确输入在本run forward-checks-005.py/json，长期结论在本页及两research notes。
+
+## 相关研究与核验线索
+
+- **¹³³Ce 南非实验的强度表与符合矩阵**　¹³³Ce 强度表中的 ADO、DCO 和偏振不对称度可从表内计数复算。与所存符合矩阵逐线比对时，还需核对事件分选和本底处理。 [[userdata-133ce-southafrica-dataset|User-supplied dataset（2019）]]

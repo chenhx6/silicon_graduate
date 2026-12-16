@@ -53,3 +53,7 @@ sources: [book-hamilton-electromagnetic-interaction, book-wu-nuclear-experiment-
 - [[book-zhu-probability-statistics-in-physics]]：误差传播、非线性拟合与双根判决。
 - [[behnke-hep-statistics-and-unfolding-contract]]：区间覆盖、系统误差与展开边界。
 - [[experimental-statistics-and-dual-root-determination]]：多极混合比双根与正交实验裁判。
+
+## 相关研究与核验线索
+
+- **定向核的角分布与偏振选根**　综述给出取向张量和角分布系数两种写法。⁵⁵Fe 与 ⁵⁶Fe 的实验可核对纯 E2 参照、级联馈入和偏振各自约束了哪些解。 [[rikovska-1985-oriented-nuclei-polarization-review|J. Rikovska（1985）]]、[[bauer-deutsch-1960-co55-fe55-polarization|R. W. Bauer（1960）]]、[[bradley-1986-fe56-nuclear-orientation|D. I. Bradley（1986）]]

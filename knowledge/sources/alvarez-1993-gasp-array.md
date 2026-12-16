@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1080/10506899308221154"
 raw_file: "raw/papers/detectors/Array/1993_Alvarez_The GASP array.pdf"
 raw_sha256: bef0d288410d7aa6f13d1bd9ab2d1973bfab5be66f12c3f0cd4bc699a5b3ef94
 archive_required: true
+journal: "Nuclear Physics News"
+volume: "3"
+pages: "10--13"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "alvarez_1993_gasp-array"
 ---
 
 # The GASP array

@@ -18,6 +18,14 @@ raw_sha256: a5b51117114b5dbd68a8d06f93d0223730c9fbcb2de84505e45b6500a3b741db
 raw_storage_status: archived-local
 archive_required: true
 tags: [poisson, conditional-binomial, sideband, hypothesis-test]
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "595"
+pages: "480--501"
+authors: ["Robert D. Cousins", "James T. Linnemann", "Jordan Tucker"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Cousins、Linnemann 与 Tucker 的 on/off 条件二项检验

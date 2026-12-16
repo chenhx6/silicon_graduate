@@ -18,6 +18,7 @@ detector_array: GASP configuration II with inner BGO removed plus Cologne plunge
 data_status: published
 sources: [klemme-1999-lifetimes-134nd-neighbors]
 tags: [fusion-evaporation, gasp, rdds, ddcm, coincidence-plunger, a130]
+reaction_channels: ["110Pd(28Si,4n)134Nd", "110Pd(28Si,alpha4n)130Ce", "110Pd(28Si,alpha3n)131Ce", "110Pd(28Si,alpha2n)132Ce", "110Pd(28Si,p4n)133Pr", "110Pd(28Si,p3n)134Pr", "110Pd(28Si,3n)135Nd"]
 ---
 
 # LNL GASP-II coincidence-plunger 125 MeV 实验

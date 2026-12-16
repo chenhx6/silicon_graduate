@@ -2,7 +2,7 @@
 type: "source"
 title: "Intrinsic background radiation of LaBr₃(Ce) detector via coincidence measurements and simulations"
 title_original: "Intrinsic background radiation of LaBr₃(Ce) detector via coincidence measurements and simulations"
-authors: ["H. Cheng et al."]
+authors: ["Hao Cheng", "Bao-Hua Sun", "Li-Hua Zhu", "Tian-Xiao Li", "Guang-Shuai Li", "Cong-Bo Li", "Xiao-Guang Wu", "Yun Zheng"]
 aliases: ["cheng-2020-labr3-intrinsic-activity-coincidence"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "1b17e34b6338b989b5d71bf45ec71a00d266b3871ab8d84a895d31713a120ba9"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1007/s41365-020-00812-8"
+journal: "Nuclear Science and Techniques"
+volume: "31"
+pages: "99"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "cheng_2020_intrinsic-background-radiation"
 ---
 
 # Intrinsic background radiation of LaBr₃(Ce) detector via coincidence measurements and simulations

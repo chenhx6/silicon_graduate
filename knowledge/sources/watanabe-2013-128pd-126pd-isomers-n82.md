@@ -17,7 +17,7 @@ pages: 152501
 doi: 10.1103/PhysRevLett.111.152501
 language: en
 canonical_source: doi:10.1103/PhysRevLett.111.152501
-citation_key:
+citation_key: "watanabe_2013_isomers-robust-shell"
 raw_file: "raw/papers/isomer/isomer_application/nuclear_astrophysics/2013_Watanabe et al_Isomers in Pd 128 and Pd 126  Evidence for a Robust Shell Closure at the Neutron Magic Number 82 in.pdf"
 raw_sha256: dc7d219ace89d0e16c99d2d044dfadce740c6d6c4ffb713c1ad2f854d4e65517
 archive_required: true

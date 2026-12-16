@@ -18,7 +18,7 @@ doi: 10.1103/l6vg-jfkv
 arxiv: 2607.18953
 language: en
 canonical_source: https://doi.org/10.1103/l6vg-jfkv
-citation_key:
+citation_key: "kruzsicz_2025_negative-parity"
 zotero_item_key:
 zotero_uri:
 library_file:

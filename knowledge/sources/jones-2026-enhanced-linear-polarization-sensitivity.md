@@ -18,6 +18,14 @@ raw_sha256: "369d5fe23485e7b266a4fb19ec4875d072b9786f465f9bdcf72b6c0e69487dc9"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.nima.2026.171400"
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "1089"
+pages: "171400"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "jones_2026_methods-enhancing-gamma"
 ---
 
 # Methods of enhancing gamma-ray linear polarization sensitivities

@@ -114,7 +114,7 @@ Decision: revises the Hara Table 5 coverage map. 137Pr 现在有可读的后续 
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 | --- | --- | --- | --- | --- | --- |
-| AG07-D19-1 | 对 Table I 中 $^{137}\text{Pr}$ Band 2 的跃迁强度与 TAC 磁转动模型进行系统学审计：(1) 公式重构检验：强度比公式 $R = 0.697 \times [I_\gamma(M1) E_\gamma(E2)^5] / [I_\gamma(E2) E_\gamma(M1)^3]$ 在 $29/2^-$ 态算出 $10.13\text{ (\mu}_N/e\text{b})^2$（强度传播误差 $\pm 1.92$），与表列 $10.4(1.9)$ 在 $3\%$ 内高度自洽；(2) 带交叉处强度比突降：$B(M1)/B(E2)$ 随自旋上升并在 $37/2^-$ 态达到峰值 $62.1 \pm 12.0\text{ (\mu}_N/e\text{b})^2$，随后在带交叉后的 $41/2^-$ 态断崖下跌至 $17.2 \pm 2.9\text{ (\mu}_N/e\text{b})^2$，比值下降达 $3.6105$ 倍（统计显著性 $z = 3.637\sigma$）；(3) 扁椭球剪刀模型：TAC 微观计算表明带头形变具有强扁椭球特征（$\gamma = 58^\circ$，距离 Lund 约定 $\gamma=60^\circ$ 纯 oblate 极限仅差 $2^\circ$），证实带交叉源于从 3qp 组态 $\pi h_{11/2} \otimes \nu(h_{11/2})^{-2}$ 向 5qp 组态 $\pi h_{11/2}(g_{7/2})^2 \otimes \nu(h_{11/2})^{-2}$ 跃迁，破对的 $(g_{7/2})^2$ 质子重新拉开剪刀叶片；(4) 方法学边界：光子分支比推导严格依赖 $\delta^2 \approx 0$（纯 M1）假设，且比值无法解耦分子 $B(M1)$ 与分母 $B(E2)$ 的各自变化，排他性验证必须依赖直接 DSAM/RDDS 寿命测量。 | task-shears-and-bandcrossing-audit | derived-and-boundary | PDF pp.3-7 Table I Figs.4-7; agarwal07-pr137-magnetic-rotation-result-054.json | true |
+| AG07-D19-1 | 对 Table I 中 $^{137}\text{Pr}$ Band 2 的跃迁强度与 TAC 磁转动模型进行系统学审计：(1) 公式重构检验：强度比公式 $R = 0.697 \times [I_\gamma(M1) E_\gamma(E2)^5] / [I_\gamma(E2) E_\gamma(M1)^3]$ 在 $29/2^-$ 态算出 $10.13\,(\mu_N/e\text{b})^2$（强度传播误差 $\pm 1.92$），与表列 $10.4(1.9)$ 在 $3\%$ 内高度自洽；(2) 带交叉处强度比突降：$B(M1)/B(E2)$ 随自旋上升并在 $37/2^-$ 态达到峰值 $62.1 \pm 12.0\,(\mu_N/e\text{b})^2$，随后在带交叉后的 $41/2^-$ 态断崖下跌至 $17.2 \pm 2.9\,(\mu_N/e\text{b})^2$，比值下降达 $3.6105$ 倍（统计显著性 $z = 3.637\sigma$）；(3) 扁椭球剪刀模型：TAC 微观计算表明带头形变具有强扁椭球特征（$\gamma = 58^\circ$，距离 Lund 约定 $\gamma=60^\circ$ 纯 oblate 极限仅差 $2^\circ$），证实带交叉源于从 3qp 组态 $\pi h_{11/2} \otimes \nu(h_{11/2})^{-2}$ 向 5qp 组态 $\pi h_{11/2}(g_{7/2})^2 \otimes \nu(h_{11/2})^{-2}$ 跃迁，破对的 $(g_{7/2})^2$ 质子重新拉开剪刀叶片；(4) 方法学边界：光子分支比推导严格依赖 $\delta^2 \approx 0$（纯 M1）假设，且比值无法解耦分子 $B(M1)$ 与分母 $B(E2)$ 的各自变化，排他性验证必须依赖直接 DSAM/RDDS 寿命测量。 | task-shears-and-bandcrossing-audit | derived-and-boundary | PDF pp.3-7 Table I Figs.4-7; agarwal07-pr137-magnetic-rotation-result-054.json | true |
 
 ## Day22 checkpoint098：磁转动比值和绝对强度的独立对照
 
@@ -130,3 +130,9 @@ Decision: revises the Hara Table 5 coverage map. 137Pr 现在有可读的后续 
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 2–5 §II–III、Fig. 4 和 Table I 把门控 \(R_{\mathrm{DCO}}\) 与 Clover 散射不对称度用于不同问题。507.2、576.7 keV 的 DCO 在 112 keV 的 M1 门下为 0.96(10)、0.91(13)，不与 517 keV E2 门下约 0.5 的偶极参考直接混用。表中不对称度分别为 −0.05(2)、−0.06(1)，支持磁性。弱 crossover 的 E2 来自符合和初末自旋宇称放置。PDF 5 右栏与 PDF 6 左栏的 \(B(M1)/B(E2)\) 由同母态强度和能量推得，采用了带内 \(\delta^2\) 可忽略的假设。用 Table I 已印输入重算 \(43/2^-\) 一行约为 24.03，表印 18.5(32)，原逐门强度未提供。PDF 6–7 的剪刀带重开和 3qp/5qp 归属来自 TAC 比较，只有相对强度信息支持，本文没有测定两支的绝对强度。
+
+## 后续研究笔记（暂定推理）
+
+- [[pb-pr-magnetic-rotation-core-crossing-systematics|Pb–Pr 磁转动系统学：核芯参与、配置交叉与终止的非普适边界]]
+- [[pr135-pr137-tac-rmf-bandcrossing-systematics|135Pr 与 137Pr：TAC-RMF/CDFT 视角下的磁转动带交叉与配对阻塞]]
+- [[mr-amr-observable-matrix-boundary|MR/AMR 可观测量矩阵与不可辨识边界]]

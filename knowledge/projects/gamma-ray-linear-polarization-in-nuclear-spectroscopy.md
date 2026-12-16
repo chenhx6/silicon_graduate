@@ -164,3 +164,8 @@ The current user review is complete for the three source notes and this evidence
 - Concepts: [[gamma-ray-linear-polarization]], [[lorentz-boost-correction]], [[magnetic-substate-population]], [[spin-alignment]]
 - Observables: [[experimental-asymmetry]], [[polarization-sensitivity]], [[detection-efficiency]], [[angular-distribution-coefficient]], [[multipole-mixing-ratio]]
 - Related project: [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]
+
+## 相关研究与核验线索
+
+- **线偏振能排除哪些分支**　⁶⁵Cu 的偏振可筛选角分布解，¹⁰⁶Pd 则用角关联筛选偏振解。¹⁵⁸Gd 仍有线偏振不足以区分两解的实例。 [[govor-2001-gd158-multipole-mixtures|L. I. Govor（2001）]]、[[weigt-1968-pd106-linear-polarization-directional-correlation|P. Weigt（1968）]]、[[high-energy-gamma-e1-m2-m1-e2-mixing|P. R. Oliva（1971）]]
+- **光中子极化与 γ 线偏振的区别**　¹⁶O 光致放出的中子经散射产生左右计数差，由此推得的出射中子极化可检验反应振幅的相对相位。 [[nath-firk-chiu-1979-o16-photoneutron-polarization|R. Nath（1979）]]

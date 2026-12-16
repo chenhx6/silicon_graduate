@@ -57,3 +57,7 @@ tags: [alignment, reaction-model, compound-nucleus, pado-support]
 ## Sources
 
 - [[ekstrom-1979-spin-alignment-attenuation-a61-a67]]
+
+## 相关研究与核验线索
+
+- **入口自旋通道与宇称奇不对称**　从不对称量反推复合核取向时，需说明入口通道布居、极化因子和宽度统计假设。 [[danilyan-et-al-1979-compound-nucleus-parity-effects|G. V. Danilyan（1979）]]

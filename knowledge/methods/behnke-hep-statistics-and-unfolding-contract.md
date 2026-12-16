@@ -56,3 +56,7 @@ sources: [book-behnke-data-analysis-hep, book-bonamente-statistics-scientific-da
 - [[book-bonamente-statistics-scientific-data]]：科学数据统计与分析.
 - [[book-zhu-probability-statistics-in-physics]]：实验物理中的概率和统计.
 - [[advanced-statistical-inference-feldman-cousins-and-mcmc]]：现代实验统计与 Feldman-Cousins 实战.
+
+## 相关研究与核验线索
+
+- **参照材料的独立性**　瞬发 γ 活化分析用多种参照材料核对元素含量。估计系统误差时须区分认证值和同一实验室用另一种方法取得的值。 [[anderson-et-al-1979-prompt-gamma-activation|D. L. Anderson（1979）]]

@@ -2,7 +2,7 @@
 type: "source"
 title: "Angular distribution of γ rays emitted by oriented nuclei: the case of 92Mo formed in the reaction 6Li+89Y"
 title_original: "Angular distribution of γ rays emitted by oriented nuclei: the case of 92Mo formed in the reaction 6Li+89Y"
-authors: ["Z. Huang et al."]
+authors: ["Z. Huang", "G. X. Zhang", "S. P. Hu", "B. Paes", "E. N. Cardozo", "J. L. Ferreira", "M. J. Ermamatov", "G. L. Zhang", "J. B. Lu", "M. Mazzocco", "Y. F. Lv", "H. Q. Zhang", "H. B. Sun", "D. Testov", "P. R. John", "J. J. Valiente-Dobón", "A. Goasduff", "M. Siciliano", "F. Galtarossa", "F. Recchia", "D. Mengoni", "D. Bazzacco", "J. Lubian", "X. B. Qin", "H. M. Zhao"]
 aliases: ["huang-2021-mo92-angular-distribution-two-solutions"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "daabf48e55bd97bc0ef54ace957cdcc512e36450fcab511e4dd1d3ef7a1cf40a"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1140/epja/s10050-021-00443-6"
+journal: "The European Physical Journal A"
+volume: "57"
+pages: "137"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "huang_2021_angular-distribution-rays"
 ---
 
 # Angular distribution of γ rays emitted by oriented nuclei: the case of 92Mo formed in the reaction 6Li+89Y

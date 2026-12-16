@@ -18,6 +18,16 @@ raw_sha256: d756bbd68c74684ecbc4dfc1bd1d16bf7a62ae23371d341d00924ddddac74946
 archive_required: true
 nuclei: [135nd]
 models: [3d-tac-cdft, PC-PK1]
+doi: "10.1016/j.physletb.2020.135795"
+journal: "Physics Letters B"
+volume: "810"
+pages: "135795"
+arxiv: "2009.08075v1"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件首页题名、首作者、年份与 Crossref 出版记录一致，补录该版 DOI 和卷页。"
+citation_key: "peng_2020_covariant-density-functional"
 ---
 
 # Covariant density functional theory for nuclear chirality in 135Nd

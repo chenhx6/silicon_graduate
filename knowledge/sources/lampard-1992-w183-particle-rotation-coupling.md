@@ -2,7 +2,7 @@
 type: "source"
 title: "Spectroscopy of 183W: Measured magnetic moments and rotation-particle coupling"
 title_original: "Spectroscopy of 183W: Measured magnetic moments and rotation-particle coupling"
-authors: ["G. J. Lampard et al."]
+authors: ["G.J. Lampard", "A.E. Stuchbery", "H.H. Bolotin"]
 aliases: ["lampard-1992-w183-particle-rotation-coupling"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "15472b2e4f7cc454770bf76a0c91aa71cae80d61c370d160cf95a909299f2020"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/0375-9474(92)90390-6"
+journal: "Nuclear Physics A"
+volume: "536"
+pages: "397--417"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "lampard_1992_measured-magnetic-moments"
 ---
 
 # Spectroscopy of 183W: Measured magnetic moments and rotation-particle coupling

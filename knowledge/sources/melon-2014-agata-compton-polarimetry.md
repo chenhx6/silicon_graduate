@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [agata, polarimetry, analyzing-power]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+booktitle: "EPJ Web of Conferences"
+volume: "66"
+pages: "11004"
+authors: ["B. Melon", "P. G. Bizzeti", "P. Sona", "C. Michelagnoli", "D. Bazzacco", "E. Farnea", "A. M. Bizzeti–Sona", "G. de Angelis", "A. Gadea", "A. Gottardo", "S. Lunardi", "S. M. Lenzi", "R. Menegazzo", "D. Mengoni", "A. Nannini", "D. R. Napoli", "A. Perego", "F. Recchia", "E. Sahin", "J. J. Valiente–Dobon", "C. A. Ur"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "melon_2014_agata-modules-compton"
 ---
 
 # AGATA modules as Compton polarimeters for the measurement of gamma-ray linear polarisation

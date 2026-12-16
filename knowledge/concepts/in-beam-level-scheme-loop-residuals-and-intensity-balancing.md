@@ -83,3 +83,10 @@ In this wiki, level scheme energy closed loops, Ritz combination residuals, and 
 - [[book-wu-nuclear-experiment-methods]]: 吴治华, 《原子核物理实验方法（第三版）》, 原子能出版社 (2005), 第10章 $\gamma$ 射线强度和能量的测量 §10.6, 印刷 pp. 285–303 / PDF pp. 293–311.
 - Radford, D. C., *ESCL8R and LEVRET: Software for interactive analysis of HPGe coincidence data*, Nucl. Instrum. Methods Phys. Res. A 361, 297 (1995).
 - Tuli, J. K., *Evaluated Nuclear Structure Data File (ENSDF) Manual*, BNL-NCS-51654 (2001).
+
+## 相关研究与核验线索
+
+- **能量闭合与近能峰拆分**　⁶⁷Ge 和 ¹¹²In 用激发函数、符合关系及平行级联能量和定位跃迁，可复查弱支路和近能峰的归属。 [[ge67-gamma-spectroscopic-investigations|V. Zobel（1980）]]、[[in112-level-structure-angular-correlation|T. Kohno（1983）]]
+- **能量闭合残差与刻度非线性**　若多条独立级联的能量闭合残差集中在相近的能区，可先检查参考峰的刻度残差和模数转换器的积分非线性，再判断是否需要调整跃迁放置。 [[hpge-detector-energy-non-linearity-inl-calibration|HPGe detector and multichannel ADC integral non-linearity (INL/DNL) high-order polynomial and spline residual energy calibration]]
+- **¹¹⁰Ag 异能态的级联放置**　以延迟符合追踪异能态馈入，可逐条区分仅满足能量组合的跃迁和另有符合支持的跃迁。 [[bogdanovic-et-al-1979-ag110-low-lying-states|M. Bogdanović（1979）]]
+- **⁸⁶Ge 重叠峰的能量闭合**　⁸⁶Ge 约 520 keV 的双线可用两分量的能量和及其误差与直达支路对照。再比较 371 keV 线在不同门下的可见性，可检验候选级联及自旋指认。 [[lettmann-2018-ge-kr-triaxiality-thesis|Marc Lettmann（2018）]]

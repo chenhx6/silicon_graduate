@@ -271,3 +271,10 @@ P1：学位论文/期刊依赖、模式与局域形状的过度解释、算符/�
 98Mo正文已得，绝对E3/寿命、真实核多轨道/形变与级联输入仍不完整；
 所有模型及部分读取来源保持对应边界。没有尚待用户批准的普通研究步骤，
 技术归档/Git问题若出现须单独隔离。
+
+## 相关研究与核验线索
+
+- **¹⁸⁰ᵐTa 的光致退激路径**　作者把光激发共振与 K 为 5 的正宇称带联系起来，回到异能态的分支仍是模型预期。 [[walker-2001-180ta-k5-band-intermediate-depletion|P. M. Walker（2001）]]
+- **双光子电子跃迁激发核的机制**　NETP 理论考察电子跃迁与核激发的能量匹配，可与自由电子俘获激发比较两种机制所需的原子态条件。 [[volotka-2016-two-photon-electron-transition-netp|A. V. Volotka（2016）]]
+- **⁹³ᵐMo 耗散信号的本底检验**　原实验用移频馈入线与停止后级联的符合推断耗散。评论和答复讨论阻止层产额与偶然符合，后续分离异能态束实验则用 268 keV 能窗约束激发概率上限。 [[chiara-2018-mo93m-isomer-depletion-neec|C. J. Chiara（2018）]]、[[guo-2021-mo93m-depletion-contamination-challenge|Song Guo（2021）]]、[[guo-2022-mo93m-isomer-beam-depletion-limit|S. Guo（2022）]]
+- **²²⁹Th 核钟的比频与闭环锁定**　与 ⁸⁷Sr 比频的实验用四条谱线消去一阶四极分裂，随文评议补充了梳齿指认和本底处理细节。闭环实验则用晶体的核吸收信号校正激光频率，检验运行稳定度。 [[zhang-2024-frequency-ratio-87sr-nuclear-clock|Chuankun Zhang（2024）]]、[[zhang-2024-nature-peer-review-file-nuclear-clock|Peer Review File: Frequency ratio of the 229mTh isomeric transition and the 87Sr atomic clock]]、[[toscani-de-col-2026-thorium-229-optical-nuclear-clock-feedback|L. Toscani De Col（2026）]]

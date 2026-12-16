@@ -1,6 +1,6 @@
 # 低能核结构研究 Wiki：工作约定
 
-> 当前规则（2026-11-05）：`review_status`、`needs_review` 和人工审核记录仅保存历史标注，不参与检索排序、置信度计算、核验优先级、措辞强度、知识晋升、论文使用或发布判断，也不自动触发用户确认。Agent 根据直接证据、来源独立性、误差、适用条件和竞争解释自主判断与核验。真实用户审核事件可以记录，但不赋予或撤销任何知识使用资格。
+> `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 本仓库是面向低能原子核结构研究的可追溯知识库。运行环境由使用者提供；仓库规则不假定 Docker、特定操作系统、固定路径或某个 AI 工具配置。运行权限不等于自动扩大研究范围或跳过证据审核。
 
@@ -51,8 +51,8 @@ Git 工作树可能包含用户或上一轮留下的修改。写入前先运行 
 2. 分开记录实验直接报告、作者解释、模型计算和本任务推断。
 3. 重复引用不等于独立证据；同一实验的论文、学位论文和综述要标明依赖关系。
 4. wobbling、chirality、γ-soft/γ-rigid、shape coexistence 等争议主题必须保留反证、替代解释和适用条件。
-5. 原文歧义、图表不可读、元数据或 locator 缺失时保留 `needs_review: true` 或相应 evidence boundary，不能补写确定结论；这类边界由 Codex 在研究报告中自审和追踪，不自动变成用户待办。
-6. Codex 可以依据直接来源、locator、竞争解释和适用条件完成 source/claim self-audit 并更新相应证据状态；不得把 self-audit 写成 `human-reviewed`。论文写作与问答的具体 claim 由 Agent 按实际证据自主核验，不因审核状态请求确认。
+5. Codex 对每项关键主张回读原件和定位，核对数据谱系、统计与系统误差、适用条件及最强反证，自主确定置信度和可用措辞。遇到图表不清或定位缺失，写明缺口、影响及下一步核验方法。
+6. 遇到矛盾，先核对版本、单位、约定和共同输入，再复算或查找独立证据。授权写入时同步修正受影响的主张和引用，记录原判断、触发证据与定位、新判断、理由和剩余不确定性。普通问答在回答中说明修正。详见[科学证据与置信度政策](system/evidence-policy.md)。
 
 A≈130 是重要研究锚点，不是收录边界。是否建立核素、实验、方法、概念或 project 页面，按来源提供的可复用结构信息、实验判据、比较价值和用户当前重点决定。
 
@@ -64,7 +64,7 @@ A≈130 是重要研究锚点，不是收录边界。是否建立核素、实验
 - 查询与回答：`system/workflows/query.md`
 - 跨来源综合：`system/workflows/reflect.md`
 - 科研选题、竞争假设与可恢复研究：`.agents/skills/wiki-research/SKILL.md`，接入既有自治研究流程；方法页 `knowledge/methods/evidence-driven-research-cycle.md`
-- L0–L4 与人工关口：`system/workflows/autonomous-research.md`
+- L0–L4 与数据授权：`system/workflows/autonomous-research.md`
 - 已完成学习计划追溯（按需）：`system/archives/30-day-learning-20261115.md`
 - 定时续跑：`system/workflows/scheduled-continuation.md`
 - 健康检查：`system/workflows/lint.md` 和 `check.md`
@@ -89,7 +89,7 @@ git push origin HEAD:main
 ```
 
 认证由 Git 当前环境负责，禁止把 token 写入仓库、日志或脚本。网络或认证失败时保留本地提交并如实记录 `final-not-pushed`，不要改全局凭据、SSL 或 Git 配置。
-普通 final commit、治理/工具修改和已通过发布门的内容默认自动 push；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布。科学 partial/stopped 状态和未触发的用户审核不阻止发布；来源身份、raw/哈希、权限、凭据、危险重叠或 Git 安全问题等未隔离 hard P0 仍必须停在本地。提交后执行 post-commit reconciliation，核对状态、提交文件和 handoff。
+普通 final commit、治理/工具修改和已通过发布门的内容默认自动 push；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布。已说明证据边界的科学 partial/stopped 状态可按发布门发布；来源身份、raw/哈希、权限、凭据、危险重叠或 Git 安全问题等未隔离 hard P0 仍必须停在本地。提交后执行 post-commit reconciliation，核对状态、提交文件和 handoff。
 Force push、历史重写、已发布标签改写、递归删除、raw 覆盖和其它不可逆操作仍需单独确认；持续 commit/push 授权不扩展到这些动作。当前提交用 branch + subject 作为稳定指针，最终精确 hash 只写入任务回执。
 
 ## 通用脚本
@@ -106,4 +106,4 @@ Force push、历史重写、已发布标签改写、递归删除、raw 覆盖和
 
 ## 变更记录
 
-必要的任务状态写入 `system/handoff.md`，日志只追加到 `system/log.md`。修改治理规则时同步更新 `check.md` 和相关用户指南；科学页面的结论、review 状态和引用元数据按原有 schema 维护。
+必要的任务状态写入 `system/handoff.md`，日志只追加到 `system/log.md`。修改治理规则时同步更新 `check.md` 和相关用户指南；科学页面按 schema 维护结论、证据、修正记录和引用元数据。保留真实用户审核历史，Codex 自审不得记作 `human-reviewed`。

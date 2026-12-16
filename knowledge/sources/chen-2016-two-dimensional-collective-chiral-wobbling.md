@@ -114,3 +114,7 @@ author-archive readiness的有界三路线见本run workers/chiral-producer-read
 ## Agent self-audit triage
 
 P0：本有界来源身份/权限/数据边界未发现阻断项。P1：实际mass grid、极点自伴域/regularization、basis截断和真实EM/核输入未得；这是已隔离的可复现性边界，不是作者谱错误判决。原PDF7次序/公式单位/边际密度literal均留待核producer。P2：citation key空、raw归档deferred，不动Bib/raw消项。
+
+## 后续研究笔记（暂定推理）
+
+- [[wobbling-anharmonicity-vs-dissipative-damping|三轴 γ 软度、量子非简谐性与内禀耗散阻尼：Hermitian 本征态与连续展宽的范畴破除]]

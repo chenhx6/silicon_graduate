@@ -18,6 +18,14 @@ raw_sha256: 5940bbfe73f4c05457ac09e574b95f593608037319833d18f532a6ff03598187
 raw_storage_status: archived-local
 archive_required: true
 tags: [alpha-decay, decay-chain, escape, ship]
+journal: "Physics Letters B"
+volume: "748"
+pages: "199--203"
+authors: ["H.M. Devaraja", "S. Heinz", "O. Beliuskina", "V. Comas", "S. Hofmann", "C. Hornung", "G. Münzenberg", "K. Nishio", "D. Ackermann", "Y.K. Gambhir", "M. Gupta", "R.A. Henderson", "F.P. Heßberger", "J. Khuyagbaatar", "B. Kindler", "B. Lommel", "K.J. Moody", "J. Maurer", "R. Mann", "A.G. Popeko", "D.A. Shaughnessy", "M.A. Stoyer", "A.V. Yeremin"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Devaraja 等 2015 SHIP 的 α 衰变链与逃逸信号

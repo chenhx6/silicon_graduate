@@ -18,6 +18,14 @@ raw_sha256: 413b742ffdbcd66ae462a3f0ff66471fb145f9b25a6cd3e11fe09217f90686b0
 raw_storage_status: archived-local
 archive_required: true
 tags: [decay, half-life, pulsed-beam, time-correlation, monte-carlo]
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "589"
+pages: "472--483"
+authors: ["T. Kurtukian-Nieto", "J. Benlliure", "K.-H. Schmidt"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
 ---
 
 # Kurtukian-Nieto 等 2008 脉冲束下的植入–β 衰变半衰期

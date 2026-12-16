@@ -1,8 +1,8 @@
 ---
 type: "source"
 title: "Multipole Mixing Ratios of γ-Transitions from Excited Levels of the 73As Nucleus"
-title_original: "Multipole Mixing Ratios of γ-Transitions from Excited Levels of the 73As Nucleus"
-authors: ["F. A. A. Jassem et al."]
+title_original: "Multipole Mixing Ratios of γ-Transitions from Excited Levels of the 73As Nucleus Populated in the 73G(p, n γ) Nuclear Reactions"
+authors: ["Fatima Abdul Amir Jassem", "Firas Mahmoud Hadi", "Hussein Ali Jan Miran"]
 aliases: ["jassem-2013-as73-internal-conversion-mixing"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "94492861fa02fa7a24aa4a70248166ddefac235acbfd4e2229539316564c6d94"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.5539/apr.v5n4p96"
+journal: "Applied Physics Research"
+volume: "5"
+pages: "96--100"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "按原刊第 96 页题名、作者和 DOI 著录。题名中的 73G 保留原刊拼写。"
+citation_key: "jassem_2013_multipole-mixing-ratios"
 ---
 
 # Multipole Mixing Ratios of γ-Transitions from Excited Levels of the 73As Nucleus

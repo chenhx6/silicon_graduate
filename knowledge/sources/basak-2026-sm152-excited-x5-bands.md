@@ -2,7 +2,7 @@
 type: "source"
 title: "Evidence of the excited X(5)-like critical-point symmetry structures in 152Sm"
 title_original: "Evidence of the excited X(5)-like critical-point symmetry structures in 152Sm"
-authors: ["S. Basak et al."]
+authors: ["S. Basak", "S. Rajbanshi", "T. Bhattacharjee", "D. Kumar", "A. Pal", "S.S. Alam", "A. Saha", "A.K. Sikdar", "J. Nandi", "Ananya Das", "Shabir Dar", "S. Samanta", "S. Chatterjee", "R. Raut", "S.S. Ghugre", "A. Adhikari", "Y. Sapkota", "R. Rahaman", "A. Gupta", "A. Bisoi", "S. Sharma", "S. Das", "P. Das", "U. Datta", "I. Ray", "G. Duchêne"]
 aliases: ["basak-2026-sm152-excited-x5-bands"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "575f5af1119bd183285a4187d06aacfb376360b31232e26e6f7e5903fb748917"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1016/j.physletb.2026.140662"
+journal: "Physics Letters B"
+volume: "879"
+pages: "140662"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "basak_2026_excited-like-critical"
 ---
 
 # Evidence of the excited X(5)-like critical-point symmetry structures in 152Sm

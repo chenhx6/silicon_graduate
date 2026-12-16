@@ -26,6 +26,7 @@ reactions: []
 observables: [electron-energy-gain-spectra, attosecond-pulse-train, quantum-coherent-modulation]
 methods: [ultrafast-transmission-electron-microscopy, ponderomotive-phase-modulation, semi-infinite-light-fields]
 tags: [electron-wavefunction-engineering, attosecond-physics, electron-optics, external-control-methods, nuclear-excitation-gedankenexperiment]
+citation_key: "vanacore_2018_attosecond-coherent-control"
 ---
 
 # Vanacore et al. (2018): Attosecond coherent control of free-electron wave functions using semi-infinite light fields

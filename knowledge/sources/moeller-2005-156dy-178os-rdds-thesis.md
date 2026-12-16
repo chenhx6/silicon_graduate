@@ -23,6 +23,12 @@ nuclei: [156dy, 178os]
 methods: [rdds, ddcm, gamma-gamma-coincidence]
 observables: [mean-lifetime, be2, transition-quadrupole-moment]
 tags: [plunger, gasp, x5, shape-phase-transition]
+school: "Universität zu Köln"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页图像列 Oliver Möller、156Dy 与 178Os 德文题名、科隆大学博士学位及 Köln 2005，第2页另记口试日期。"
+citation_key: "moller_2005_test-der-symmetrie"
 ---
 
 # 156Dy 和 178Os 的基态带寿命与 X(5) 检验

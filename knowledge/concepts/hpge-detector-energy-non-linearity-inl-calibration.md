@@ -88,3 +88,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py nonlincal --preset in_beam_c
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **标准源全谱能量刻度**　EURICA 标准源谱的复算既检查参考线的峰位残差，也核对重分箱前后含溢出道的总计数。两项检验分别针对能标偏差与计数损失。 [[li-zhihuan-experimental-data-analysis-case-followup-20261202|李智焕实验课程实测谱复算与处理决策]]

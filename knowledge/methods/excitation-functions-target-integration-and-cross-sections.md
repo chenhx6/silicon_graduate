@@ -87,3 +87,8 @@ $$\Gamma(E) = \begin{cases} \Gamma_{\text{low}}, & E < E_{\text{opt}} \quad (\te
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **瞬发与延迟产额的比较**　用俘获 γ 产额估算灵敏度时，瞬发谱和延迟活化的比较须计入样品处的通量、选定分支和能窗本底。 [[henkelmann-1979-neutron-capture-element-analysis|R. Henkelmann（1979）]]
+- **激发函数与异能态归属**　柳敏良结合激发函数和 γ–γ 符合把微秒异能态重新归入 ¹⁴²Pm。该态的 13⁻ 候选指认还用到了角分布比和跃迁强度比。 [[liu-minliang-2004-high-spin-141nd-142pm|柳敏良（2004）]]

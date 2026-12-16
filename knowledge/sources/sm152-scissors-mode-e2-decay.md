@@ -18,6 +18,14 @@ raw_file: "raw/papers/gpt/query/20261119-polarization-delta-collection/PhysRevC.
 raw_sha256: "b98f36071b52a88021d7cd8483c1c04ed4f37ec03733e4a8d7e77176c61d5cc0"
 raw_storage_status: archived-local
 archive_required: true
+journal: "Physical Review C"
+volume: "103"
+pages: "054302"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
+citation_key: "ide_2021_decay-characteristics-scissors"
 ---
 
 # E2 decay characteristics of the M1 scissors mode of ¹⁵²Sm

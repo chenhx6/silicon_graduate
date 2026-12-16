@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Chiral collective motion quartic double-well potential 1D Schrödinger equation diagonalization, tunneling splitting and wavefunctions"
-aliases: [chiral-schrodinger-diagonalizer, quartic-double-well-chirality, chiral-tunneling-splitting, lacm-chiral-vibration, 135nd-chiral-vibration]
+aliases: ["chiral-schrodinger-diagonalizer", "quartic-double-well-chirality", "quartic chiral tunneling splitting", "lacm-chiral-vibration", "135nd-chiral-vibration"]
 created: 2026-11-04
 updated: 2026-11-04
 status: ai-draft

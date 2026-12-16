@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "yamaguchi_2024_laser-triply-charged"
 ---
 
 # Laser spectroscopy of triply charged 229Th isomer for a nuclear clock
@@ -67,3 +68,7 @@ Demonstrates spectroscopy and lifetime of 229mTh3+ in an ion trap; closed-loop c
 - Natural Δf=80(20) μHz and Q≈2.5×10¹⁹ are derived from the lifetime and adopted f₀=2.020 PHz. Internal conversion is energetically forbidden for the probed Th³⁺ states; radiative dominance is supported by competing-rate calculations and not by detection of the nuclear VUV photons here. (PDF 4 Discussion and outlook; PDF 5 Ref. [13] and competing-rate references)
 - Isomer electronic hyperfine fits give A_m=−267(3) MHz and B_m=1,288(10) MHz for 6d ²D₃/₂. Nuclear moments and radius change use external ground-state quantities and electronic/nuclear models. (PDF 3 Fig. 3b–d and Properties; PDF 6–7 Methods Eq. (1) and nuclear moments; PDF 12 Extended Data Fig. 4)
 - Electronic isomer shift Δ₁₀₈₈=320(30) MHz; field-shift constant yields Δ⟨r²⟩=0.0097(26) fm². The modeled ΔE_C=0.04(11) MeV and adopted 8.338(24) eV give K=4(13)×10³, with uncertainty spanning zero. (PDF 4 Discussion and outlook, PDF 5 sensitivity discussion, PDF 7 Isomer shift and Sensitivity factor)
+
+## 相关研究与核验线索
+
+- **离子电荷态与光谱读出**　对照二价离子的超精细谱及离子阱精密测量方法，核对电荷态、读出跃迁和场频移的差异。 [[thielking-2018-laser-spectroscopy-229mth|Johannes Thielking（2018）]]、[[liang-2021-precision-measurement-trapped-ions|丁亮宇（2021）]]

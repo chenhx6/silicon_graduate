@@ -18,6 +18,15 @@ raw_storage_status: "archived-local"
 tags: [compton-polarimetry, clover, euroball]
 archive_required: true
 archive_manifest: "raw/papers/gpt/query/20261119-polarization-delta-collection/manifest.json"
+journal: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment"
+volume: "556"
+pages: "182--186"
+authors: ["Ch. Droste", "B. Czajkowska", "Z. Marcinkowska", "R.M. Lieder", "T. Morek", "T. Rza¸ca-Urban", "W. Gast"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "droste_2006_polarisation-sensitivity-cluster"
 ---
 
 # Polarisation sensitivity of the CLUSTER detector used in EUROBALL array

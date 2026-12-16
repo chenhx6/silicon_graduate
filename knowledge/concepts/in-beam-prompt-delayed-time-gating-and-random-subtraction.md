@@ -93,3 +93,7 @@ python3 system/scripts/analysis/nuclear_analyzer.py timegate --preset high_rate_
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **¹⁵²Eu 的延迟符合馈入**　延迟门筛出通向 89.8488 keV 异能态的级联，其他退激路径还需门外谱证据。 [[simic-et-al-1979-eu152-isomer-feeding|J. Simić（1979）]]

@@ -16,13 +16,17 @@ volume: "120"
 pages: "202001"
 doi: "10.1103/PhysRevLett.120.202001"
 arxiv: "1802.10097v1"
-citation_key:
+citation_key: "cirigliano_2018_leading-contribution-neutrinoless"
 canonical_source: "doi:10.1103/PhysRevLett.120.202001"
 raw_file: "raw/papers/gpt/query/20261108-r3-t07-weak-renormalization/cirigliano-2018-prl120-202001-arxiv-1802.10097v1.pdf"
 raw_sha256: "c15e22bdb9c811e986493ff2a0b01f2794c8a33a6493b4ba6d62701525304996"
 archive_required: true
 nuclei: [6he, 6be, 12be, 12c]
 tags: [doctoral-foundations, double-beta, chiral-eft, renormalization]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "来源页题名、作者与 Crossref 的 DOI、卷页或文章号比对。"
 ---
 
 # 长程传播为何仍需要一个短程参数

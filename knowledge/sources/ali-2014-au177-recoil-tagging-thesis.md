@@ -21,6 +21,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-acquisition-batch1.json
 nuclei: ["177Au", "179Au", "178Hg", "173Ir"]
 tags: ["recoil-decay-tagging", "DCO", "internal-conversion", "shape-coexistence", "thesis"]
+school: "University of Liverpool"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页题名页列 Fuad Arif Ali、177Au 题名、利物浦大学博士学位及 2014 年。"
+citation_key: "ali_2014_shape-coexistence-proton"
 ---
 
 # Ali 2014：¹⁷⁷Au 的反冲衰变标记与形状共存

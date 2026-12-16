@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "yamaguchi_2019_energy-clock-isomer"
 ---
 
 # Energy of the 229Th Nuclear Clock Isomer Determined by Absolute γ-ray Energy Difference

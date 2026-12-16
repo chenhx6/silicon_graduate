@@ -17,6 +17,15 @@ raw_sha256: "cc722604aa94e765559497ee21022550e035d2ce9407448b0ae81d27dd561005"
 raw_pdf_pages: "716-718"
 archive_required: true
 tags: ["mercury-isotopes", "triaxiality"]
+doi: "10.1007/978-1-4613-2940-4_93"
+pages: "717--719"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "peker_1979_phase-transition-between"
 ---
 
 # Peker 与 Hamilton 1979：偶 A 汞的三轴形状候选

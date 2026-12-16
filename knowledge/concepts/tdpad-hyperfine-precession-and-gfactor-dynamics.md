@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "时间差分扰动角分布（TDPAD）、核超精细进动与三矢量g因子动力学"
-aliases: [TDPAD, 时间差分扰动角分布, 核g因子, 拉莫尔进动, 电四极相互作用, 超精细磁场, 三矢量磁矩叠加, 128Cs手征g因子]
+aliases: ["TDPAD hyperfine precession", "时间差分扰动角分布", "核g因子", "拉莫尔进动", "电四极相互作用", "超精细磁场", "三矢量磁矩叠加", "128Cs手征g因子"]
 created: 2026-11-02
 updated: 2026-11-02
 status: ai-draft
@@ -124,3 +124,7 @@ $$\vec{j}_p \cdot \vec{I} = \frac{1}{2} \left[ I(I+1) + j_p(j_p+1) - |\vec{j}_n 
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **双室进动测量的磁场漂移**　超冷中子电偶极矩实验比较反向电场下的双室进动频率，抑制共同磁场漂移的效果取决于两室的响应匹配。 [[altarev-et-al-1979-ultracold-neutron-edm|I. S. Altarev（1979）]]

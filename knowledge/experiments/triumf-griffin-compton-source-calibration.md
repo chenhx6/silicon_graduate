@@ -18,6 +18,7 @@ detector_array: GRIFFIN-HPGe-clover
 data_status: published-summary-verified-events-response-covariance-not-acquired
 sources: [garnsworthy-2019-griffin-facility, grsisort-2026-compton-polarimetry-code]
 tags: [polarimetry, calibration, GRIFFIN, response-readiness]
+reaction_scope: "source-calibration"
 ---
 
 # GRIFFIN源偏振标定的可复用输入账本

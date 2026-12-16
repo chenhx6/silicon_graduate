@@ -175,3 +175,8 @@ W-J/D-F 相位差和 `136Sm` 寿命/`Q_t` 数值为可定位证据；GSD-SYN-1 �
 [[frauendorf-2024-wobbling-review]] F24-D22-R108-1讨论同一TPSM输入同时出现core的softness交错特征与odd核的wobbling支持预测；这是作者模型解释，不能将fixedbasisγ独立当实验刚度，也不能从邻芯softness普适否定wobbling。其对IBFM能谱趋势的反驳与实际混合比冲突是不同层级，原privateenergy/producer未取得。
 
 [[nomura-2022-questioning-wobbling-ibfm]] NOM22-D22-R108-1/2补充为什么整磁性向量重要：受限同质子/中子变形PES不能独立定Majorana强度，M1仍可受未确定项影响；该模型已有exchange term，不能称完全没有费米交换处理。127Xe的平均场v²=.4317使动力学/E2费米子prefactor较小、exchange权重接近最大，但这些不是实际B或普适M1零条件。额外磁性/混合对称响应能约束模型中静态PES不识别的方向；需实际数据/完整模型计算，不用固定γ宽度或M1百分比作跨核充要门。needs_review: true。
+
+## 相关研究与核验线索
+
+- **约束平均场中的 γ 软度**　读协变密度泛函的势能面时，可比较极小值附近沿 γ 方向的能量变化。要判断集体波函数的涨落范围，还需考察集体惯量和零点运动。 [[jcnp-cdft-potential-energy-surfaces-and-triaxial-softness|JCNP 协变密度泛函微观势能面与跨质量区三轴刚软性演化专题]]
+- **偶质量汞的刚性三轴解释**　作者假设基态偏扁，由能量与 E2 强度比推测三轴角的变化。检验这一解释还需比较 γ 软性和形状共存。 [[peker-hamilton-1979-hg-triaxial-shape-evidence|L. K. Peker（1979）]]

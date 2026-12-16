@@ -2,7 +2,7 @@
 type: "source"
 title: "Quadrupole decay strength of the M1 scissors mode"
 title_original: "Quadrupole decay strength of the M1 scissors mode"
-authors: ["T. Beck et al."]
+authors: ["T. Beck", "J. Beller", "V. Derya", "U. Gayer", "J. Isaak", "B. Löher", "L. Mertes", "N. Pietralla", "P. Ries", "C. Romig", "D. Savran", "M. Scheck", "W. Tornow", "H. R. Weller", "V. Werner", "M. Zweidinger"]
 aliases: ["beck-2015-gd156-scissors-quadrupole-strength"]
 tags: ["archive-learning", "nuclear-structure"]
 created: "2026-11-27"
@@ -18,6 +18,14 @@ raw_sha256: "97d66ffbb847c085fbfbdb52a25d0182d52c43ccb5d03c65fc05ed73c98aac72"
 raw_storage_status: "archived-local"
 archive_required: true
 doi: "10.1063/1.4932268"
+journal: "AIP Conference Proceedings"
+volume: "1681"
+pages: "040007"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "beck_2015_quadrupole-decay-strength"
 ---
 
 # Quadrupole decay strength of the M1 scissors mode

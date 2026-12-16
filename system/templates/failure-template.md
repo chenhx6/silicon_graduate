@@ -5,7 +5,6 @@ aliases: []
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: active
-review_status: unreviewed
 project:
 failure_date: YYYY-MM-DD
 revive_when:

@@ -64,3 +64,7 @@ archive_required: true
 ## Extracted Pages
 
 直接回读归档 PDF pp.3–7、14–15、23、26–27；式号与页码以 PDF 为准。HTML 和元数据页用于版本身份与转换件对照，未以其错位式号替代 PDF locator。
+
+## 后续研究笔记（暂定推理）
+
+- [[li-zhihuan-tail-transfer-20261208|李智焕 HPGe 课例的孤峰尾形与弱峰模板迁移]]

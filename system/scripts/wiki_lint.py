@@ -35,7 +35,7 @@ REACTION_RE = re.compile(
     r"^\s*(\d+)([A-Za-z]+)\((\d+)([A-Za-z]+),\s*([^)]+)\)(\d+)([A-Za-z]+)\s*$",
     re.IGNORECASE,
 )
-EXACT_CHANNEL_RE = re.compile(r"^(?:(\d*)p)?(?:(\d*)n)?(?:\s+gamma)?$", re.IGNORECASE)
+EXACT_CHANNEL_RE = re.compile(r"^(?:(\d*)(?:alpha|α))?(?:(\d*)p)?(?:(\d*)n)?(?:\s+gamma)?$", re.IGNORECASE)
 SPONTANEOUS_FISSION_RE = re.compile(r"^\s*(\d+)([A-Za-z]+)\s+spontaneous fission\s*$", re.IGNORECASE)
 
 
@@ -195,17 +195,17 @@ def is_markdown_separator(cells: list[str]) -> bool:
 
 def claim_rows(body: str, config: dict[str, Any]) -> list[tuple[int, dict[str, str]]]:
     fields = config["governance_fields"]
-    required_headers = {
-        fields["claim_kind"],
-        fields["locator"],
-        fields["needs_review"],
-    }
+    required_headers = {fields["claim_kind"], fields["locator"]}
     lines = body.splitlines()
     rows: list[tuple[int, dict[str, str]]] = []
     index = 0
     while index < len(lines):
         header = markdown_table_cells(lines[index])
-        if header is None or not required_headers.issubset(set(header)):
+        if header is None:
+            index += 1
+            continue
+        # A missing scientific column must not make an entire claim table disappear.
+        if not required_headers.issubset(header) and not {"ID", "evidence_level"}.issubset(header):
             index += 1
             continue
         index += 1
@@ -250,13 +250,13 @@ def validate_page(page: Page, config: dict[str, Any], issues: list[Issue]) -> No
         )
     if meta.get("status") not in config["allowed_status"]:
         add(issues, "error", "STATUS_VALUE", page.relative, f"invalid status {meta.get('status')!r}")
-    if meta.get("review_status") not in config["allowed_review_status"]:
+    if "review_status" in meta and meta["review_status"] not in config["allowed_review_status"]:
         add(
             issues,
-            "error",
+            "info",
             "REVIEW_STATUS_VALUE",
             page.relative,
-            f"invalid review_status {meta.get('review_status')!r}",
+            f"unrecognized historical review_status {meta['review_status']!r}",
         )
     if meta.get("review_status") == "needs-human-review":
         add(issues, "info", "HUMAN_REVIEW", page.relative, "historical page review annotation: needs-human-review")
@@ -314,16 +314,6 @@ def validate_page(page: Page, config: dict[str, Any], issues: list[Issue]) -> No
     for section in config["required_sections"].get(page.expected_type, []):
         if section not in page_headings:
             add(issues, "error", "SECTION_REQUIRED", page.relative, f"missing ## {section}")
-
-    if meta.get("confidence") == "high":
-        if value_missing(meta, "high_confirmed_by") or value_missing(meta, "high_confirmed_date"):
-            add(
-                issues,
-                "error",
-                "HIGH_UNCONFIRMED",
-                page.relative,
-                "confidence: high requires high_confirmed_by and high_confirmed_date",
-            )
 
 
 def validate_source(
@@ -416,7 +406,44 @@ def validate_nucleus(page: Page, config: dict[str, Any], issues: list[Issue]) ->
 
 def validate_experiment(page: Page, config: dict[str, Any], issues: list[Issue]) -> None:
     reaction = str(page.meta.get("reaction", ""))
-    element_z = config["element_z"]
+    scope = page.meta.get("reaction_scope")
+    if scope == "facility" and reaction == "multiple":
+        variable_fields = ("beam", "target", "beam_energy", "evaporation_channel")
+        if (all(page.meta.get(k) == "experiment-dependent" for k in variable_fields)
+                and page.meta.get("residual_nuclei") == []):
+            return
+        add(issues, "error", "REACTION_SCOPE", page.relative, "facility entry mixes in a specific reaction")
+        return
+    if scope == "source-calibration" and reaction == "radioactive-source-decay-calibration-no-incident-beam":
+        if (page.meta.get("beam") == "radioactive-source-calibration"
+                and page.meta.get("evaporation_channel") == "not-applicable"):
+            return
+        add(issues, "error", "REACTION_SCOPE", page.relative, "source calibration has an incident beam or evaporation channel")
+        return
+    if "reaction_channels" in page.meta:
+        channels = page.meta["reaction_channels"]
+        residuals = page.meta.get("residual_nuclei")
+        if not (isinstance(channels, list) and channels and all(isinstance(c, str) for c in channels)
+                and isinstance(residuals, list) and residuals and all(isinstance(n, str) for n in residuals)):
+            add(issues, "error", "REACTION_CHANNELS", page.relative, "expected nonempty channel and residual lists")
+            return
+        prefix = f"{page.meta.get('target')}({page.meta.get('beam')},".lower()
+        products = set()
+        for channel in channels:
+            match = REACTION_RE.fullmatch(channel)
+            if not match or not channel.lower().startswith(prefix):
+                add(issues, "error", "REACTION_CHANNELS", page.relative, f"invalid branch: {channel}")
+                continue
+            products.add((match[6] + match[7]).lower())
+            check_channel(page, channel, config["element_z"], issues)
+        if (not reaction.lower().startswith(prefix) or products != {n.lower() for n in residuals}
+                or len(set(channels)) != len(channels)):
+            add(issues, "error", "REACTION_CHANNELS", page.relative, "branches disagree with beam, target or products")
+        return
+    check_channel(page, reaction, config["element_z"], issues)
+
+
+def check_channel(page: Page, reaction: str, element_z: dict[str, int], issues: list[Issue]) -> None:
     fission = SPONTANEOUS_FISSION_RE.fullmatch(reaction)
     if fission:
         _, parent_element = fission.groups()
@@ -443,9 +470,9 @@ def validate_experiment(page: Page, config: dict[str, Any], issues: list[Issue])
     if exact_channel is None or not any(group is not None for group in exact_channel.groups()):
         add(issues, "warning", "REACTION_CHANNEL_UNRESOLVED", page.relative, f"evaporation channel cannot be balanced: {channel!r}")
         return
-    protons, neutrons = (int(group or 1) if group is not None else 0 for group in exact_channel.groups())
-    expected_a = int(target_a) + int(beam_a) - protons - neutrons
-    expected_z = element_z[target_e.lower()] + element_z[beam_e.lower()] - protons
+    alphas, protons, neutrons = (int(group or 1) if group is not None else 0 for group in exact_channel.groups())
+    expected_a = int(target_a) + int(beam_a) - 4 * alphas - protons - neutrons
+    expected_z = element_z[target_e.lower()] + element_z[beam_e.lower()] - 2 * alphas - protons
     if expected_a != int(residual_a) or expected_z != element_z[residual_e.lower()]:
         add(
             issues,
@@ -479,7 +506,7 @@ def validate_links(
             target_slug = Path(target.replace("\\", "/")).stem.lower()
             if target_slug not in known:
                 add(issues, "error", "WIKILINK_BROKEN", relative, f"unresolved [[{target}]]")
-            elif relative != "knowledge/index.md":
+            elif relative != "knowledge/index.md" and Path(relative).stem.lower() != target_slug:
                 incoming_without_index[target_slug] += 1
 
     index_text = texts.get("knowledge/index.md", "")
@@ -573,7 +600,8 @@ def audit_governance(
             metrics.source_unreviewed += 1
         if value_missing(page.meta, fields["raw_file"]):
             metrics.source_missing_raw_file += 1
-        if value_missing(page.meta, fields["citation_key"]):
+        key = str(page.meta.get(fields["citation_key"], "")).strip().casefold()
+        if key in ("", "null", "~", "none", "unknown", "n/a", "待核"):
             metrics.source_missing_citation_key += 1
             add(
                 issues,

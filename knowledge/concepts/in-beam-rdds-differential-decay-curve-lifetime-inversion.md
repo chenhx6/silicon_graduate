@@ -106,3 +106,7 @@ and a covariance or uncertainty contract.
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **¹⁰⁸Sn 距离曲线的馈入修正**　¹⁰⁸Sn 的 4⁺ 态寿命分析用衰变曲线拟合约束微分法中的馈入修正。两种方法共享多普勒峰面积和部分拟合信息。 [[siciliano-2017-sn106-sn108-rdds-thesis|Marco Siciliano（2017）]]

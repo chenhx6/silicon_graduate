@@ -141,3 +141,7 @@ $$\langle x_n \rangle \approx \frac{E^*}{B_n + 2T}$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+
+## 相关研究与核验线索
+
+- **深部非弹性碰撞的角能关联**　在 Wilczyński 图上联看出射角与总动能损失，可以区分近掠射的低耗散事件和强耗散事件，为解释多核子转移产物的激发程度提供约束。 [[heavy-ion-deep-inelastic-collisions-and-wilczynski-plot|Heavy-ion deep inelastic collisions (DIC), energy dissipation and Wilczynski plot]]

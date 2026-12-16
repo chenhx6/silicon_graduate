@@ -17,7 +17,7 @@ pages: 054324
 doi: "10.1103/PhysRevC.91.054324"
 language: en
 canonical_source: "doi:10.1103/PhysRevC.91.054324"
-citation_key:
+citation_key: "taprogge_2015_decay-excited"
 raw_file: "raw/papers/gpt/query/20261107-campaign-G09/Taprogge_2015_PRC_91_054324_AAM.pdf"
 raw_sha256: 7502ca1b2b53c2ae990ba4c505060d0265f8edac57b64727ff02ca86f3f6775d
 archive_required: true

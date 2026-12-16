@@ -20,6 +20,12 @@ archive_required: true
 archive_manifest: raw/theses/gpt/query/20261119-international-nuclear-structure/manifest-user-recheck.json
 nuclei: ["76Kr", "142Xe", "112Ba", "114Ba", "144Ba", "146Ba", "152Ba"]
 tags: ["octupole", "RHB", "QOCH", "DD-PC1", "thesis"]
+school: "University of Zagreb, Faculty of Science"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "PDF 第1页 Degree Grantor 栏列萨格勒布大学理学院，第2页列 Luka Lotina、英文题名、硕士论文及 2020 年。"
+citation_key: "lotina_2020_microscopic-description-shapes"
 ---
 
 # Lotina 2020：Kr、Xe 与 Ba 的轴向四极–八极集体计算

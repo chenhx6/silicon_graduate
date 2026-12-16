@@ -17,6 +17,14 @@ canonical_source: "https://doi.org/10.1103/PhysRevC.109.024307"
 raw_file: "raw/papers/2024_Gao et al_Evidence for possible multiple chiral doublet bands with identical.pdf"
 raw_sha256: 440cab3a2bfb0944e81d4892276528c90c9dde969ae5b94ae61aa1ea797c4e98
 archive_required: true
+volume: "109"
+pages: "024307"
+authors: ["T. J. Gao", "Jing-Bin Lu", "Yingjun Ma", "Yuhu Zhang", "S. Q. Zhang", "H. D. Wang", "Jia-Qiang Liu", "Pei-Yao Yang", "Zhen Ren", "Cheng-Qian Li", "Q. B. Chen", "Z. C. Gao", "Jian Li", "K. Y. Ma", "Guoxiang Dong"]
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原件或来源页的题名与出版标识相符。作者表和卷页按 Crossref DOI 记录补齐。"
+citation_key: "gao_2024_possible-multiple-chiral"
 ---
 
 # Evidence for possible multiple chiral doublet bands with identical configuration in the odd-odd nucleus 126Cs

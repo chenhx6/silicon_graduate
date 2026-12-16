@@ -68,3 +68,8 @@ tags: [collective-model, triaxiality]
 - 2026-07-01：建立手征与 wobbling 两类用途。
 - 2026-07-03：加入 Sensharma 2020 的 `187Au` LW/SP 能量与 transition-ratio 比较。
 - 2026-07-13：加入 Meng 2010 的手征量子恢复优势与 rigid-core/input-parameter 限制。
+
+## 相关研究与核验线索
+
+- **¹⁹³Au 的振动与转动解释**　把粒子–转子和振动耦合计算放在同一组正、负宇称能级上比较，可以追踪两种解释各自调整了哪些参数。 [[vieu-et-al-1979-au193-vibration-rotation|Ch. Vieu（1979）]]
+- **轻质量区手征几何的残余力检验**　A≈60 的粒子转子计算在给定粒子空穴组态下改变质子中子残余相互作用。对照双带能差、交错和取向概率，可检验三者对残余力的敏感程度。 [[ding-2025-chiral-rotation-a60-residual-interactions|G. L. Ding（2025）]]

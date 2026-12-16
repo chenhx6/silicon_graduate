@@ -62,3 +62,8 @@ Yi-Chun Hao, Ke-Yan Ma, Guo-Mo Zeng，*Investigation of antimagnetic rotation in
 ## Extracted Pages
 
 - DOI / APS Publication Receipt: PRC 114, 044309 (2026-10-07), `outputs/literature-acquisition/20261029-day27-hao2026-amr83rb85y.json`。
+
+## 后续研究笔记（暂定推理）
+
+- [[amr-pnc-pairing-fluctuations-and-smooth-truncation|反磁转动中粒子数守恒配对涨落对泡利角动量截断的平滑机制：85Y对决83Rb能带终止分岔微观解析]]
+- [[cdft-time-odd-fields-and-magnetic-moments|相对论时奇平均场与核磁矩微观分解：协变密度泛函（CDFT）流抵消与跨质量区重整化]]

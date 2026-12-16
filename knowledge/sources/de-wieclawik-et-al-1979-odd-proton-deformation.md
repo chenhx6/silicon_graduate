@@ -18,6 +18,15 @@ raw_pdf_pages: "804-806"
 raw_pdf_supplemental_pages: "843"
 archive_required: true
 tags: ["nilsson-model"]
+doi: "10.1007/978-1-4613-2940-4_123"
+pages: "805--807"
+publisher: "Plenum Press"
+booktitle: "Neutron Capture Gamma-Ray Spectroscopy"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "原卷章节首页、印刷页码与 Crossref 章节 DOI 对照。出版社按原卷版权页著录。"
+citation_key: "wieclawik_1979_deformation-potential-energy"
 ---
 
 # 1979：奇质子核形变势能与修正振子参数

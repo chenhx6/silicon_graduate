@@ -24,6 +24,7 @@ nuclei: ["229th"]
 observables: []
 methods: []
 tags: ["229th", "isomer", "nuclear-clock", "vuv-spectroscopy"]
+citation_key: "ding_2021_precision-measurement-trapped"
 ---
 
 # 离子阱精密测量 (Precision measurement with trapped ions)

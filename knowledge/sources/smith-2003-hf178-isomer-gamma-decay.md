@@ -105,3 +105,7 @@ PDF实际在 `tmp/day27-k-isomer-repair-046/smith-2003-hf178-gamma-manuscript.pd
 ## Human Review Triage
 
 本页为Codex定向source self-audit，非human-reviewed。P0身份/文件签名/哈希已核；P1为M2/E3未定混合、13-keV主支的依赖输入、缺原始事件/响应/协方差。已核内容不替代对最终期刊版本或不同核素分支的逐条核验。
+
+## 后续研究笔记（暂定推理）
+
+- [[k-isomer-hindrance-collapse-gamma-tunneling-vs-statistical|高K同质异能素阻退度崩塌机制裁决：三轴γ动力学隧穿对决偶然统计能级混合]]

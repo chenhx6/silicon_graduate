@@ -178,3 +178,8 @@ tags: [gamma-softness, gamma-rigidity, a130, deformation, evidence-map, data-ana
 ## Update Log
 
 - 2026-08-04：每周自测接入 `131Ce` Singh 2016 寿命入口；保留既有已审核 GSD-PROJ-6 为历史边界。用户随后完成 GSD-PROJ-8 targeted review，接受 `Q_t` 不独立证明 γ-softness 的分层。
+
+## 相关研究与核验线索
+
+- **γ 振动带的谱学约束**　¹²⁶Xe 须区分新测不对称度和外引偏振值。⁹⁸Mo 的双门谱补充了退激支路，文中角关联分析仍在进行。 [[chakraborty-2020-xe126-gamma-vibration|γ-vibration in 126Xe: A revisit]]、[[wisniewski-2018-mo98-fipps-gamma-collectivity|J. Wiśniewski（2018）]]
+- **⁶⁴Ge 的 γ 软性检验**　⁶⁴Ge 的反冲距离寿命给出两条较强的 E2 跃迁与很弱的第二个 2⁺ 态到基态的支路。检验非谐振动解释时，弱支路提供了能级比之外的约束。 [[doctoral-r1-g26-starosta-2007-64ge-rdm-e2|K. Starosta（2007）]]
