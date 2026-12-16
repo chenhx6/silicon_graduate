@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-guard-20261216-source]] — 逐候选轨迹校准与远支控制。
 - [[pado-curve-20261216-source]] — 负五主段校准与局部精度。
 - [[pado-taper-20261216-source]] — 负五远支与横向最坏端点。
 - [[pado-atlas-20261216-source]] — 未知取向下 222 组响应的全域可辨识性。
