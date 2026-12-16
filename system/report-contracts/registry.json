@@ -694,6 +694,12 @@
       "contract": "outputs/plans/20261216-pado-guard/contract.json",
       "receipt": "outputs/plans/20261216-pado-guard/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-gaps-20261216",
+      "contract": "outputs/plans/20261216-pado-gaps/contract.json",
+      "receipt": "outputs/plans/20261216-pado-gaps/qa.local.json",
+      "active": true
     }
   ]
 }
