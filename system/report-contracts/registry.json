@@ -706,6 +706,12 @@
       "contract": "outputs/plans/20261216-pado-raylimit/contract.json",
       "receipt": "outputs/plans/20261216-pado-raylimit/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-bow-20261216",
+      "contract": "outputs/plans/20261216-pado-bow/contract.json",
+      "receipt": "outputs/plans/20261216-pado-bow/qa.local.json",
+      "active": true
     }
   ]
 }
