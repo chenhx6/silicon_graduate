@@ -712,6 +712,12 @@
       "contract": "outputs/plans/20261216-pado-bow/contract.json",
       "receipt": "outputs/plans/20261216-pado-bow/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-bowflat-20261216",
+      "contract": "outputs/plans/20261216-pado-bowflat/contract.json",
+      "receipt": "outputs/plans/20261216-pado-bowflat/qa.local.json",
+      "active": true
     }
   ]
 }
