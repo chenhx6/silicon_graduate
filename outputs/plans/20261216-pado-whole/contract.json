@@ -1,0 +1,522 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-whole-20261216",
+  "title": "P–ADO 完整置信集合与选择后覆盖",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/local.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/obstruction.json",
+      "kind": "data"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/localcheck.py",
+      "kind": "data"
+    },
+    {
+      "id": "rule",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/selected.py",
+      "kind": "data"
+    },
+    {
+      "id": "extra",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/confirmation.json",
+      "kind": "data"
+    },
+    {
+      "id": "roots",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/stationary.json",
+      "kind": "data"
+    },
+    {
+      "id": "compare",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "old",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-atlas-20261216/pairs.json",
+      "kind": "data"
+    },
+    {
+      "id": "freeze",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/locked.json",
+      "kind": "data"
+    },
+    {
+      "id": "sample",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/ledger.csv",
+      "kind": "data"
+    },
+    {
+      "id": "test",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/test.json",
+      "kind": "data"
+    },
+    {
+      "id": "direct",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/edge-result.json",
+      "kind": "data"
+    },
+    {
+      "id": "cov1",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/verified.json",
+      "kind": "data"
+    },
+    {
+      "id": "cov2",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/certified.json",
+      "kind": "data"
+    },
+    {
+      "id": "fine",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/fine.json",
+      "kind": "data"
+    },
+    {
+      "id": "sub",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/refined.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/summary.json",
+      "kind": "data"
+    },
+    {
+      "id": "cover",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/certified.py",
+      "kind": "data"
+    },
+    {
+      "id": "final",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/finalcheck.py",
+      "kind": "data"
+    },
+    {
+      "id": "local",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/localrad.py",
+      "kind": "data"
+    },
+    {
+      "id": "selected",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/selected_mass.py",
+      "kind": "data"
+    },
+    {
+      "id": "edges",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/edgecheck.json",
+      "kind": "data"
+    },
+    {
+      "id": "cov3",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/jitter.json",
+      "kind": "data"
+    },
+    {
+      "id": "fit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/fit_edge.py",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261216-pado-whole/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261216-pado-whole/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261216-pado-whole/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-figure",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/figure.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-lines",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/lines.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-check",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/check.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-whole-20261216/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-whole16/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261216-pado-whole/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261216-pado-whole/report-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "ledger",
+        "proof",
+        "code",
+        "rule",
+        "extra",
+        "roots",
+        "compare",
+        "old",
+        "freeze",
+        "sample",
+        "test",
+        "direct",
+        "cov1",
+        "cov2",
+        "fine",
+        "sub",
+        "summary",
+        "cover",
+        "final",
+        "local",
+        "selected",
+        "edges",
+        "cov3",
+        "fit"
+      ],
+      "presentation": "条件误差分配、连续性与独立回放",
+      "acceptance": [
+        "report-nominal",
+        "report-main",
+        "report-finite",
+        "report-extra",
+        "report-stable",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "ledger",
+        "proof",
+        "code",
+        "rule",
+        "extra",
+        "roots",
+        "compare",
+        "old",
+        "freeze",
+        "sample",
+        "test",
+        "direct",
+        "cov1",
+        "cov2",
+        "fine",
+        "sub",
+        "summary",
+        "cover",
+        "final",
+        "local",
+        "selected",
+        "edges",
+        "cov3",
+        "fit"
+      ],
+      "outputs": [
+        "report-report",
+        "report-figure",
+        "report-lines",
+        "report-check",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "补充报告能否复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "方法补充报告",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-figure",
+        "report-lines",
+        "report-check"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "ledger",
+        "proof",
+        "code",
+        "rule",
+        "extra",
+        "roots",
+        "compare",
+        "old",
+        "freeze",
+        "sample",
+        "test",
+        "direct",
+        "cov1",
+        "cov2",
+        "fine",
+        "sub",
+        "summary",
+        "cover",
+        "final",
+        "local",
+        "selected",
+        "edges",
+        "cov3",
+        "fit",
+        "report-report",
+        "report-figure",
+        "report-lines",
+        "report-check"
+      ],
+      "claim_ids": [
+        "report-nominal",
+        "report-main",
+        "report-finite",
+        "report-extra",
+        "report-stable"
+      ]
+    },
+    {
+      "id": "report-nominal",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "7/14",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "score",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "sample",
+          "locator": "原 464",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-main",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "107/464",
+      "sources": [
+        {
+          "artifact": "ledger",
+          "locator": "score",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "sample",
+          "locator": "原 464",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-finite",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "195",
+      "sources": [
+        {
+          "artifact": "proof",
+          "locator": "disjoint",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "old",
+          "locator": "check.d",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-extra",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "58/384",
+      "sources": [
+        {
+          "artifact": "extra",
+          "locator": "score",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "freeze",
+          "locator": "jobs",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-stable",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.16752",
+      "sources": [
+        {
+          "artifact": "roots",
+          "locator": "H094",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "compare",
+          "locator": "witness",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-lines",
+        "report-check",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-figure",
+        "report-lines",
+        "report-check",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    }
+  ],
+  "view_artifact": "sop"
+}

@@ -724,6 +724,12 @@
       "contract": "outputs/plans/20261216-pado-opponent/contract.json",
       "receipt": "outputs/plans/20261216-pado-opponent/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-whole-20261216",
+      "contract": "outputs/plans/20261216-pado-whole/contract.json",
+      "receipt": "outputs/plans/20261216-pado-whole/qa.local.json",
+      "active": true
     }
   ]
 }

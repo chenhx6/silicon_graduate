@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-whole-20261216-source]] — 完整区间联合校准与选择后覆盖。
 - [[pado-opponent-20261216-source]] — 同自旋候选误收与完整区间精度。
 - [[pado-bowflat-20261216-source]] — 同自旋平滑补偿的第二次冻结检验。
 - [[pado-bow-20261216-source]] — 高自旋弯曲带的迁移失败与低自旋独立核验。
