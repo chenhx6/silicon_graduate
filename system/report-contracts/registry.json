@@ -682,6 +682,12 @@
       "contract": "outputs/plans/20261216-pado-taper/contract.json",
       "receipt": "outputs/plans/20261216-pado-taper/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-curve-20261216",
+      "contract": "outputs/plans/20261216-pado-curve/contract.json",
+      "receipt": "outputs/plans/20261216-pado-curve/qa.local.json",
+      "active": true
     }
   ]
 }
