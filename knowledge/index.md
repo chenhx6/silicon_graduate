@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-cross-20261216-source]] — 高自旋嵌套椭圆、三根与弯折校准。
 - [[pado-margin-20261216-source]] — 低自旋解析消元与窗外距离。
 - [[pado-coupled-20261216-source]] — 双根连续邻域与区间分配。
 - [[pado-fourway-20261216-source]] — 四类判断及门响应迁移。
