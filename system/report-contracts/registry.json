@@ -646,6 +646,12 @@
       "contract": "outputs/plans/20261216-pado-coupled/contract.json",
       "receipt": "outputs/plans/20261216-pado-coupled/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-margin-20261216",
+      "contract": "outputs/plans/20261216-pado-margin/contract.json",
+      "receipt": "outputs/plans/20261216-pado-margin/qa.local.json",
+      "active": true
     }
   ]
 }

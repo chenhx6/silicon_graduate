@@ -9,6 +9,7 @@ updated: 2026-11-26
 
 ## PDM 三模式软件与验证
 
+- [[pado-margin-20261216-source]] — 低自旋解析消元与窗外距离。
 - [[pado-coupled-20261216-source]] — 双根连续邻域与区间分配。
 - [[pado-fourway-20261216-source]] — 四类判断及门响应迁移。
 - [[pado-sign-20261216-source]] — 负号与 M1 占优的方向检验。
