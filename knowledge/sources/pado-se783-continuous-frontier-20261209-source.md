@@ -4,7 +4,7 @@ title: "⁸⁰Se 783.5 keV 单点幅比的名义临界精度、标定盒与连�
 title_original: "Se-783 nominal precision frontier, wider calibration boxes, and continuous gate azimuth bounds"
 aliases: [Se 783.5 nominal precision frontier, Se 783.5 wide calibration and gate azimuth]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, confidence-set, coincidence, detector-response]
 ---
 
 # ⁸⁰Se 783.5 keV 单点幅比的名义临界精度、标定盒与连续方位界
+
+## Bibliographic Record
+
+Continuation of the P–ADO response-profile report and frozen validation suite。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/continuation/manifest.json)，共 42 项。
 
 ## Summary
 

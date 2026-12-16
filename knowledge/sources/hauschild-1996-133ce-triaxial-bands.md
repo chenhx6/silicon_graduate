@@ -54,13 +54,13 @@ K. Hauschild等，*Physical Review C*54(1996)613–619，DOI10.1103/PhysRevC.54.
 
 全部 claims needs_review:true。
 
-| ID | 陈述 | locator | boundary |
-|---|---|---|---|
-| HA96-D24-001 | `116Cd(22Ne,5n)` 120MeV、早期Gammasphere31大HPGe、约1.5×10^9 fold>3事件，识别6条新约100keV间距序列、已知带1和3条SD带。 | PDF1–3/613–615 Figs1–3 | 相对群体与能级观测，不给绝对截面 |
-| HA96-D24-002 | 带1约10%、带2/4约2/1.5%、带3/5/6/7各约0.5%相对133Ce布居；DCO统计不足，ΔI2 stretched-E2为假设。 | PDF2–3 | multipolarity未独立闭合 |
-| HA96-D24-003 | 缺SD/低带link，Band1可能同质异能带头；高spin Jπ/带头需要假设，不能把能级排列直接给现代配置。 | PDF3–4 | linking transitions缺失 |
-| HA96-D24-004 | tentative configs：Band1 νh11^3；Band2/4 νh11^3πh11^2；Band3/5加πg7^2；Band6跨越后为7qp，Band7为5qp variants。 | PDF4–6/Figs5–9 | author/model interpretation，不是直接3qp观测 |
-| HA96-D24-005 | alignment/Harris/γ≈−30或−80参数依赖假设的bandhead spin/K；邻核比较为作者约束。 | PDF4–6 | 不迁WK22实际输入 |
+| ID | 陈述 | locator | boundary | claim_kind | evidence_level |
+|---|---|---|---| --- | --- |
+| HA96-D24-001 | `116Cd(22Ne,5n)` 120MeV、早期Gammasphere31大HPGe、约1.5×10^9 fold>3事件，识别6条新约100keV间距序列、已知带1和3条SD带。 | PDF1–3/613–615 Figs1–3 | 相对群体与能级观测，不给绝对截面 | experimental-fact | direct |
+| HA96-D24-002 | 带1约10%、带2/4约2/1.5%、带3/5/6/7各约0.5%相对133Ce布居；DCO统计不足，ΔI2 stretched-E2为假设。 | PDF2–3 | multipolarity未独立闭合 | experimental-fact | direct |
+| HA96-D24-003 | 缺SD/低带link，Band1可能同质异能带头；高spin Jπ/带头需要假设，不能把能级排列直接给现代配置。 | PDF3–4 | linking transitions缺失 | author-interpretation | direct |
+| HA96-D24-004 | tentative configs：Band1 νh11^3；Band2/4 νh11^3πh11^2；Band3/5加πg7^2；Band6跨越后为7qp，Band7为5qp variants。 | PDF4–6/Figs5–9 | author/model interpretation，不是直接3qp观测 | author-interpretation | direct |
+| HA96-D24-005 | alignment/Harris/γ≈−30或−80参数依赖假设的bandhead spin/K；邻核比较为作者约束。 | PDF4–6 | 不迁WK22实际输入 | author-interpretation | direct |
 
 ## Competing Interpretations and Limitations
 

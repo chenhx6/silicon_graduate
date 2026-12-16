@@ -4,7 +4,7 @@ title: "⁸⁰Se 671.8 keV 原点的 1449.3 keV 路径灵敏度"
 title_original: "Se-671.8 clean and direct-gate response alternatives"
 aliases: [Se 671.8 direct-gate exposure, Se 671.8 1449.3 route]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, gamma-cascade, detector-response]
 ---
 
 # ⁸⁰Se 671.8 keV 原点的 1449.3 keV 路径灵敏度
+
+## Bibliographic Record
+
+Se-671.8 two-route response continuation and interval replay at the original reading。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/se671-route-extension/manifest.json)，共 13 项。
 
 ## Summary
 

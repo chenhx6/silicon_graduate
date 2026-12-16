@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: query
-updated: 2026-11-15
+updated: 2026-12-16
 ---
 
 # QUERY：知识库查询流程
@@ -16,9 +16,27 @@ updated: 2026-11-15
 
 ### 1.1 任务路由
 
+科研问题先复用 Wiki。这个顺序也适用于实现代码、调试、做图、写稿、审稿、交接后续研时遇到的首次物理判断。简单问题可直接读已知位置，其他问题从下面的入口开始。
+
+```bash
+python3 system/scripts/wiki_lookup.py find --query '线偏振和角分布比的混合比双根'
+python3 system/scripts/wiki_lookup.py find --mode research --query '侧带的两组实验为何得到不同的摆动判断'
+python3 system/scripts/wiki_lookup.py find --mode cite --doi '10.1016/0029-554X(70)90578-1'
+python3 system/scripts/wiki_lookup.py find --path knowledge/sources/yamazaki-1967-aligned-angular-coefficients.md
+```
+
+1. 核对 `scope`、`freshness` 和 `pages`。从最相关段落回读方法、项目和失败记录，提出哪些输入、符号、模型条件或反例会改变本次判断。`related-author` 用于同作者消歧，`counter-candidate` 是反证线索。改变过的文件以当前内容为准。
+2. 用 `works` 核实原件身份、可读性、哈希和引用键。主题查询为控制开销只主动核查首个相关原件，`candidate-not-checked` 须按 source 路径再查。`collection` 需打开清单逐件定位。涉及精确公式、数据和引用时回到实际原页。未核清的同名文件保留候选。
+3. 根据 `gaps` 和实际证据指出缺的是输入、原件、版本、独立证据还是新进展。按需主动联网，说明新增材料怎样补足或修正已有结论。普通问答可简洁地把判断依据写在结论旁。对子任务传递已查位置和仍需验证的假设。
+4. 获准研究按原有证据流程记录有效增量、失败原因和可复用条件。原件或知识页落盘时通知观察器。写作前核对共用书目和当前稿件引用。
+
+`UserPromptSubmit` 只提供最多五条路径、行号和命中原因。`Stop` 根据本轮可见的成功工具调用记载观测顺序。`tmp/wiki-lookup/` 的摘要保留七天，缺失轨迹标为 unknown。`order` 表示整轮顺序，`targeted` 按作者年份提示单篇文献的先后，需回看实际动作消歧。命令访问记录不能证明主张已核实。项目钩子尚未启用、超时或上下文续接时直接执行上面的入口。命令行 `find` 和实际新增的 `notify` 会唤醒观察器。
+
 普通 Wiki 问答以直接回答、必要 inline evidence links 和证据边界为目标，不默认执行完整持续学习闭环，不自动追加迁移案例、失效检验、反向检验或研究问题，也不自动创建或默认检索 provisional research reasoning。
 
 路径规则：遵守 [`system/path-contract.md`](../path-contract.md)。问答的长期事实候选只来自 `knowledge/` 及其回链的 `raw/` 原文；`outputs/`、`system/`、`tools/` 和 `tmp/` 中的报告、计划、回执或日志不是长期事实源。若用户要求把输出中的内容用于后续问答或写作，先将可复用内容提炼到 `knowledge/` 并补齐 source/locator。
+
+用 `python3 system/scripts/wiki_lookup_eval.py --backend observations` 检查近期回合的可观察性、先后顺序和缺少结束记录的数量。按实际问题去重后，结合答复或工作稿复核旧知识对判断的影响。
 
 ### 1.2 外部文献补齐与主题候选
 
@@ -68,7 +86,7 @@ L0-L4 路由由 `autonomous-research.md` 维护。普通问答保持只读；授
 
 ### 3.1 QMD 状态与范围
 
-QMD 已启用为本地候选检索层。project-local 索引位于被 Git 忽略的 `.qmd/`，collection 为 `nuclear-knowledge`，只索引 `knowledge/**/*.md`。从仓库根目录检查：
+QMD 用于补充候选。实际索引路径以 `qmd status` 为准，`qmd collection show nuclear-knowledge` 必须指向本库 `knowledge/` 且仅索引 `**/*.md`。在统一入口加 `--qmd` 融合关键词排名，或用 `--semantic` 对自然语言做语义扩展。超时回到当前文本。独立的 `.agents/local-literature/knowledge.sqlite` 只保存可重建候选，运行 `python3 system/scripts/wiki_lookup.py index` 可增量补录。从仓库根目录检查：
 
 ```powershell
 $qmd = Get-Command qmd.cmd -ErrorAction SilentlyContinue
@@ -118,6 +136,8 @@ qmd.cmd get "qmd://nuclear-knowledge/synthesis/example.md"
 若 QMD 返回 `knowledge/research-notes/`，ordinary Q&A 在全文回读前将其从候选集合排除；研究型路由使用它时，必须同时读取其 grounded sources。单一 collection 的隔离依赖这一候选过滤与 provenance 回读，不依赖排名分数。
 
 ### 3.4 索引维护
+
+`python3 system/scripts/wiki_refresh.py notify` 后接刚写入的仓库相对路径列表。`wake` 启动有限期观察，自动核对手工变更。`reconcile --dry-run` 只看差异，`reconcile` 补查积压，授权维护和写作使用 `reconcile --maintain-bib`。用 `python3 system/scripts/wiki_citation_key.py check` 核对书目。处理失败的分项和待生成向量留在队列，查 `.agents/local-literature/refresh-status.json` 及实际 `qmd status`。普通问答可排队书目任务。写作和归档遵守[书目约定](../zotero-integration.md)。
 
 `knowledge/` 有实质修改后，QMD refresh 可按任务价值判断。普通单篇摄入不强制 embed；批量摄入、多篇完成、用户明确要求刷新，或大型 project/synthesis 依赖最新检索时运行：
 

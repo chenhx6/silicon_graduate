@@ -4,7 +4,7 @@ title: "⁸⁰Se 783.5 keV 真门幅比的连续界与逐对响应检验"
 title_original: "Continuous Se-783 gate response bounds and detector-pair exposure tests"
 aliases: [Se 783.5 true-gate direction weights, PADO Se-783 TV]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, detector-response, coincidence, confidence-set]
 ---
 
 # ⁸⁰Se 783.5 keV 真门幅比的连续界与逐对响应检验
+
+## Bibliographic Record
+
+P–ADO Se-783 true coincidence gate continuation, fixed polar rings and marginal errors。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/gate/tv-extension/manifest.json)，共 36 项。
 
 ## Summary
 

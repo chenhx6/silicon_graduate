@@ -4,7 +4,7 @@ title: "原 P–ADO 两档注入的四个精确幅比冲突"
 title_original: "Exact aliases for four required original P–ADO injection states"
 aliases: [PADO original exact alias audit, PADO O09 O10 repeat bound]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,14 @@ tags: [pado, mixing-ratio, confidence-set, identifiability]
 ---
 
 # 原 P–ADO 两档注入的四个精确幅比冲突
+
+## Bibliographic Record
+
+Independent electromagnetic radiation-amplitude replay on the original frozen case ledger。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/frozen-alias-audit/manifest.json)，共 3 项。
+
+## Scope and Reading Depth
+
+核对原 125°/90° 几何的四个注入点、两档误差和竞争支。
 
 ## Summary
 

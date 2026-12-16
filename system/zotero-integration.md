@@ -1,7 +1,7 @@
 ---
 type: system-integration
 graph-excluded: true
-updated: 2026-11-07
+updated: 2026-12-16
 ---
 
 # Zotero 轻量连接约定
@@ -20,7 +20,7 @@ updated: 2026-11-07
 
 ## 当前书目入口
 
-`raw/zotero/wiki-auto-generated.bib` 是现有source的自动导出入口，
+`raw/zotero/wiki-auto-generated.bib` 是论文和报告共用的自动书目，
 由下面的脚本流程维护，可供用户按自己的Zotero工作方式导入或引用。
 摄入时通过DOI、题名、作者年份和已有citation key核对身份；存在真实Zotero item
 key时再关联，不把Zotero登记设为学习前提。
@@ -37,11 +37,21 @@ inbox/JSON或其它导出，只读核对，不覆盖、不迁移。Agent不直�
 
 ## 自动书目衔接
 
-`system/scripts/wiki_citation_key.py export --root .` 从已有 citation key 的 source
-生成 `raw/zotero/wiki-auto-generated.bib`；需要填补缺失 key 时，`sync` 会先修改
-source 再导出，须属于当前获准的 source/书目维护范围。不要手改生成文件，不因
-馆藏清点自动运行全库 `sync`。inbox、Zotero 身份与自动生成书目保持各自职责；
-本地目录只关联这些记录，不批量创建 source，也不把导出条目当作全文可用证明。
+普通问答和写作前运行只读检查。授权维护时先看差集，再执行更新。两条命令均从仓库根目录运行，使用 Python 3 和 PyYAML。
+
+```bash
+python3 system/scripts/wiki_citation_key.py check --root .
+python3 system/scripts/wiki_citation_key.py update --root .
+```
+
+命令向标准输出返回 JSON。`source_only` 和 `bib_only` 比较运行前的键集，`missing_key` 包含空键与 `null`。`decisions` 按来源文件名排序，从 1 编号，再依次列出馆藏记录。`summary` 汇总各项原因。`added` 包含新导出的已有键和新分配键，后者另列于 `assigned`。`updated` 记录从预印本升级的旧键。`aliases` 保留同文多键，`conflicts` 标出同键异文。`written` 表示是否实际写入。`update --dry-run` 只预览。
+
+- `check` 扫描根目录稿件及 `raw/writing/`、`raw/proposal/`、`outputs/reports/`、`manuscripts/` 下的 TeX、Markdown 和配套 Bib。可重复传入 `--manuscript PATH` 补充文件或目录。`cited_missing_from_auto` 是正文引用与当前自动书目的差集。`cited_unresolved_after` 再扣除候选增量和扫描范围内其他 Bib 的键。`manuscript_errors` 记录读取或解析失败数。跨稿件的键集比较无法判定每份稿件实际加载的书目，交付仍以单稿编译为准。
+- `update` 仅维护 `raw/zotero/wiki-auto-generated.bib`。同目录临时锁串行化维护任务，写前复核原文件内容，临时文件落盘后原子替换。输入结构错误、自动 Bib 重复键或非法键、锁冲突及写入失败以非零状态退出。单项身份冲突、缺字段和私有材料保留原因，其余可独立导出。旧键失去来源关联时仍保留原条目。已有键先按 DOI 或 arXiv 号复用，同一 arXiv 的正式出版版可沿用预印本键。无标识符的来源按题名、年份和作者匹配。旧版本年份不同的书保留各自身份。
+- 可对两条命令重复传入 `--catalog PATH`，读取 JSON 数组或含 `files`、`works` 数组的清单。每条公开作品须显式声明 `public: true`、`identity_verified: true`、`bibliography_verified: true`，并提供 `source_type`、`authors`、`title_original` 或 `title`、`year`、有效 `doi` 或 `arxiv`，以及期刊名、出版社或授予单位等相应字段。已有 `citation_key` 可选。只导出书目字段。路径、附件、私稿和凭据禁止进入书目。新 source 可从已发布 Bib 恢复同一作品的键。
+- 来源页也可使用上述三项核验声明。缺少声明的历史期刊论文仅在具备原题、作者、年份、期刊、DOI、`archive_required: true` 和原件哈希时进入新增核对。脚本复算本地原件 SHA-256，在 PDF 前三页（需 `pdftotext`）或 TeX、XML、JSON 中匹配 DOI 或足够长的规范化原题。无法匹配的记录暂缓。条目可用性与论文具体论断的证据核验分别判断。
+
+`export` 兼容调用安全增量更新。`fill` 和 `sync` 会修改来源页，仅在明确授权修改 source 时使用。普通问答、馆藏清点及日常书目维护使用 `check` 或按授权运行 `update`，由调用方管理后续待处理项。保留已发布的自动 Bib 作为恢复旧键的依据。
 
 ## 来源页映射
 

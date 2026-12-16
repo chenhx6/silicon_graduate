@@ -2,7 +2,7 @@
 
 ## 增量入口
 
-`documents_qa.py` 是只读检查器。增量检查处理 staged、unstaged 和未忽略的新文档。全库检查读取 Git 维护的根目录文档、`.agents/skills/`、`knowledge/`、`system/` 和 `outputs/` 中的 Markdown 与 LaTeX，默认跳过 `raw/`、缓存、临时目录与标记为生成物的文件。显式 `--delivery PATH ...` 检查生成文件及授权的 `raw/writing/gpt/`、`raw/proposal/` 工作源文件；报告契约按精确清单核对实际交付产物。
+日常钩子检查根目录和 `.agents/skills/`、`knowledge/`、`system/`、`outputs/`、`raw/writing/gpt/`、`raw/proposal/` 中的 Markdown 与 TeX 文档。自动发现使用文件系统，优先用 `rg` 遵循忽略规则。单独执行 `documents_qa.py PATH ...` 可核查指定文档的全部问题。命令行 `--changed` 和 `--all` 供显式按 Git 范围检查。
 
 | 规则 | 检查范围 |
 | --- | --- |
@@ -13,11 +13,13 @@
 | `TABLE_HEADER`、`TABLE_ROW` | 直接核对源码列数，可发现解析器已丢弃的内容。核对单元格内容归属。 |
 | `MATH_RENDER` | `--render` 调用 Pandoc，用 GFM 的源位置定位无法转成 MathML 的公式。用户宏和实现差异需按目标渲染器核对。 |
 
-`UserPromptSubmit` 保存本轮 Git HEAD，并记录已有未提交文档的内容与诊断指纹。`Stop` 对本轮实际变动的文档比较起点和当前诊断，也覆盖本轮已经提交的文档。历史诊断写入回执的 `inherited_issues`，新增诊断才触发至多两轮修复。`*-issues.json` 保留阻塞时的诊断，`*-qa.json` 记录当前结果。显式文档检查仍报告指定文件的全部语法问题。
+`UserPromptSubmit` 记录文档版本。首次在 `tmp/documents-qa/hooks/documents.sqlite` 建立压缩的本地对照内容，后续只为新增或文件属性改变的文档读取内容。`Stop` 用版本信息筛选候选，再用 SHA-256 跳过字节相同的文件。对变化文档整篇检查表格、公式结构、编码和控制字符。Markdown 按段落比较公式，保留表格及多行公式上下文，只将新增或变化的公式段落交给 Pandoc，并将诊断映射回原文行号。旧版本仅在辨别历史问题时按需回查。渲染工具不可用时单列工具异常，仍报告可定位的表格和语法问题。同一版本重复触发 `Stop` 时复用当轮诊断。
+
+只有发现问题时才按需检查旧版本，比较代码、理由、行内容及出现次数，行号移动的旧问题计为 `inherited_issues`。新增问题最多触发两轮修复。`*-issues.json` 保存阻塞诊断，`*-qa.json` 记录本轮结果，空回合静默结束。并行回合使用各自起始版本，被替换的旧内容在七天后随缓存更新清理。
 
 两个事件各有 35 秒工作预算。耗尽预算时，hook 结束工作进程，在 Codex 的 45 秒命令限时内返回工具异常和中断阶段，并尝试保存带 `execution` 计时的回执。启动失败的回执可供结束事件引用。
 
-Hook 跟踪已注册报告的输入和产物身份。快速检查写入本轮临时回执。完整报告按[报告契约验收](report-contracts.md)生成发布回执，发布预检核对该回执与实际文件。新会话按 Codex 的项目信任流程确认项目 hook。测试入口为 `python3 -m unittest system.tests.test_documents_qa system.tests.test_documents_qa_hook_paths -v`。
+完整报告按[报告契约验收](report-contracts.md)生成交付回执。正式交付和发布时核对其对应的输入、工具和产物。新会话按 Codex 的项目信任流程核准项目钩子。测试入口为 `python3 -m unittest system.tests.test_documents_qa system.tests.test_documents_qa_hook_paths -v`。
 
 ## 社区工具与适用边界
 

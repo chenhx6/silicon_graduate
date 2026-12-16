@@ -4,7 +4,7 @@ title: "单点 P–ADO 续研：全域精确根、原点窄区间与重复精度
 title_original: "单点 P–ADO 反演续研：精确分支、原点精度与重复精度"
 aliases: [PADO exact fibers and repeat precision, 单点混合比精确根与重复精度]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -29,6 +29,10 @@ tags: [pado, mixing-ratio, exact-fiber, confidence-set, detector-response]
 ## Scope and Reading Depth
 
 一个 $P,\ R_{\mathrm{ADO}}$ 观测对，原完整取向 $s=\sigma/I_i\in[0,\infty]$。沿用原 40 个注入、两种原几何、原误差和预定精度半宽；按同一初末态的原角组讨论。实验采用已发表两项误差的冻结对称化。重复功效证书区分联合高斯与仅知正态边缘、确定性与随机化，并用最坏依赖检查。三条新窄窗的设计使用已知案例；逐例计数不外推到通用反演。
+
+## Summary
+
+两组角度的 20 个原中心共对应 25 个有限参数对。逐点精确反演和重复精度分别列在下表。
 
 ## Key Results
 

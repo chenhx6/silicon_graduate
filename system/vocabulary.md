@@ -1,7 +1,7 @@
 ---
 type: system-vocabulary
 graph-excluded: true
-updated: 2026-07-03
+updated: 2026-12-16
 ---
 
 # 双语术语归一化表
@@ -238,6 +238,20 @@ updated: 2026-07-03
 - do_not_merge_with: `time gate`、`particle gate`、`energy window`（无符合语境时）
 - query_expansion: `开门/拉门/开窗` ↔ `gate/gated by` ↔ `coincidence gate` ↔ `gamma-gamma coincidence gate`，并保留能量与 gate 类型
 - notes: 默认只在 γ 谱学符合语境中映射到 coincidence gating
+
+### analysis gate
+
+- canonical: `analysis gate`
+- zh: `分析门`、`选门`、`开门`
+- en: `gate`、`gating`
+- abbreviation: 无
+- aliases: `加门`、`开窗`、`硬门`、`高斯门`、`hard gate`、`Gaussian gate`
+- category: data-analysis
+- scope: 谱学图例注明门变量、门类型和数值。对取向参数 `s = sigma/I`，用 `Gate: hard, 0.20 <= s <= 0.40` 表示区间选取，用 `Gate: Gaussian, mu=0.30, std=0.10` 表示全域高斯加权。
+- ambiguity: “开窗”可指截取区间或加权选门，需核对实际操作。`window` 单独出现时不推定高斯权重。
+- do_not_merge_with: `gamma-gamma coincidence gate`、显示窗口、无权重说明的能量范围
+- query_expansion: `取向选门` ↔ `gate on sigma/I`，保留所用变量和权重
+- notes: P-ADO 分析的参数门作用于取向网格。符合门作用于实验事例。
 
 ### wobbling motion
 

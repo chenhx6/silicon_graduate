@@ -2,7 +2,7 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-11-26
+updated: 2026-12-16
 ---
 
 # Wiki Index
@@ -11,6 +11,7 @@ updated: 2026-11-26
 
 - [[pado-whole-20261216-source]] — 完整区间联合校准与选择后覆盖。
 - [[pado-opponent-20261216-source]] — 同自旋候选误收与完整区间精度。
+- [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。
 - [[pado-bowflat-20261216-source]] — 同自旋平滑补偿的第二次冻结检验。
 - [[pado-bow-20261216-source]] — 高自旋弯曲带的迁移失败与低自旋独立核验。
 - [[pado-raylimit-20261216-source]] — 有限射线的条件精度界及两尺度补偿。
@@ -1340,6 +1341,9 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Sources
 
+- [[multipolepdm-20261120-v011-validation]] — multipolePDM 0.1.1：分组响应、角空间统计与注入验证。
+- [[prekopa-1973-logarithmic-concavity]] — Prékopa 1973 对数凹函数与边缘积分。
+
 - [[li-zhihuan-joint-tail-20261208]] — 孤峰原箱联合似然、尾尺度共享与转移边界。
 - [[li-zhihuan-tail-transfer-20261208]] — HPGe 孤峰尾模板、留翼检验与稀疏校准下的弱线推断。
 - [[li-zhihuan-close-peaks-20261207]] — HPGe 近邻峰的尾部控制、原箱联合拟合与弱峰上限。
@@ -1366,11 +1370,47 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[li-zhihuan-icc-branching-20261203]] — ¹³³Cs 光子与总分支、壳层物理域与寿命强度。
 - [[cs133-icc-branching-direct-inputs-20261203]] — DDEP 评价说明、独立电子谱和 BrIcc 原样响应。
 - [[li-zhihuan-polarimetry-branches-20261203]] — EXILL 实测偏振校准计数、门角色与混合比分支似然对照。
+- [[li-zhihuan-ado-dco-angle-groups-20261203]] — ADO 和 DCO 的门方向、逐角对计数、事件协方差和 ⁶¹Ni 原文对照。
+- [[li-zhihuan-conditional-coincidence-20261203]] — EURICA 实测级联双比、角组与时窗的条件符合分母。
 - [[li-zhihuan-hpge-summing-20261203]] — HPGe 实测峰面积、核数据分母、簇内真符合求和与近远几何双比。
+- [[li-zhihuan-eu152-cascade-controls-20261203]] — ¹⁵²Eu 两子核级联作业、负对照和 ¹³³Ba 加和。
 - [[lnhb-ddep-eu152-decay-2004]] — LNHB 评价分支与光子能量。
 - [[kulp-2007-eu152-coincidences]] — ¹⁵²Sm 双线及符合效率原文。
+- [[baker-1972-sm152-gd152-coincidences]] — 跨子核门中的康普顿边假峰。
+
+- [[li-zhihuan-gamma-gate-covariance-20261203]] — EURICA 门谱、时间与能量本底、加权事例协方差。
+- [[radford-1995-in-beam-coincidence-background]] — 二维连续背景及反应道修正原文。
+
+- [[li-zhihuan-sparse-count-inference-20261203]] — 空计数与曝光、常数和指数复算、侧窗联合拟合与区间覆盖。
+- [[rolke-lopez-conrad-2005-on-off-coverage]] — 双泊松剖面、物理边界和零计数调整。
+- [[cousins-linnemann-tucker-2008-on-off-test]] — 条件二项零信号检验及背景曝光假设。
+
+- [[li-zhihuan-ra210-spatial-gates-20261203]] — ²¹⁰Ra 保存矩阵、空间门、相位本底与半衰期条件拟合。
+- [[ensdf-ra210-alpha-2025-and-2014]] — ²¹⁰Ra α 能量及两版半衰期评价。
+- [[hessberger-gsi-ra-alpha-gamma-fine-structure]] — ²⁰⁹Ra 和 ²¹⁰Ra 的重合强线及弱支 α–γ 符合。
+
+- [[li-zhihuan-double-alpha-chain-20261203]] — 双 α 候选顺序、真对损失、错配控制与子代等待时间。
+- [[devaraja-2015-ship-alpha-chain-and-escape]] — SHIP 的位置关联和 ²¹¹Ac–²⁰⁷Fr 逃逸候选。
+- [[ensdf-fr207-adopted-2011]] — ²⁰⁷Fr 评价半衰期与参考 α 能量。
+
+- [[li-zhihuan-implant-decay-exposure-20261203]] — 课件正负侧窗分能区复算、半衰期窗口、束相位及每个延迟 bin 的有效分母。
+- [[kurtukian-nieto-2008-pulsed-beam-half-life]] — GSI 束流周期、正反首候选、数值谱比与束间歇对照。
+
+- [[li-zhihuan-ppac-dssd-pairing-20261203]] — PPAC 与 DSSD 事例键、共享顶点残差、跨层双解和开角选样控制。
+
+- [[li-zhihuan-ppac-tracking-and-vertex-20261202]] — PPAC 时和门和 2B 分母、缺层回退、斜靶与不变质量误差传播。
+
+- [[li-zhihuan-carbon14-kinematics-and-response-20261202]] — 碳-14 课程重放、Q 选支、质量壳、角度接受度和留出响应。
+
+- [[li-zhihuan-multistream-timing-and-coincidence-20261202]] — 李智焕实验课的时钟回绕与清零、EURICA 符合窗对账和 DSSD–MWPC 定时与曝光。
+
 - [[nuclear-experiment-methods-and-data-analysis-courses-20261201]] — 课件与课程原件入口，串联 HPGe 标定、少计数拟合和 γ–γ 符合。
+- [[experimental-nuclear-data-analysis-course-first-pass-20261202]] — 进阶课程六章与 36 项原件，逐课记录从读出到物理量的处理选择及检验。
+- [[experimental-data-analysis-independent-method-papers-20261202]] — BigRIPS PPAC、氧-28 不变质量及衰变关联和联合拟合的原论文对照。
 - [[li-zhihuan-experimental-data-analysis-case-followup-20261202]] — EURICA 实测标准源谱复算，及 PPAC、DSSD、运动学与衰变案例的对照验收。
+- [[li-zhihuan-liquid-scintillator-psd-and-gic-20261202]] — 10,000 条 BC501A 实测波形，积分门留出检查及 GIC 幅度与定时对照。
+- [[li-zhihuan-three-layer-silicon-pid-20261202]] — 硅望远镜分支计数、同样本 PID 及入射几何对穿透点的影响。
+- [[li-zhihuan-dssd-ambiguity-and-sparse-fits-20261202]] — DSSD 公共误差与配对候选，以及弱峰自适应选窗的零信号检验。
 
 ### 133Ce深入学习与两篇学位论文补充
 
@@ -1980,6 +2020,12 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Experiments
 
+- [[agata-advanced-gamma-tracking-array]] — 先进伽马跟踪阵列（AGATA）。
+- [[ciae-hi13-tandem-accelerator]] — 中国原子能科学研究院 HI-13 串列加速器。
+- [[gretina-gamma-ray-energy-tracking-in-beam-nuclear-array]] — 美国伽马射线能量跟踪在束核阵列（GRETINA）。
+- [[hiaf-high-intensity-heavy-ion-accelerator]] — 惠州强流重离子加速器装置（HIAF）。
+- [[hirfl-csr-cooler-storage-ring]] — 兰州重离子研究装置与冷却储存环（HIRFL-CSR）。
+
 - [[triumf-griffin-compton-source-calibration]] - GRIFFIN已知source的P/A/Q、scatter/gate角色、角组与actualdata/Σ输入账本。
 
 - [[tsukuba-127-128i-li7-28-32mev]] - 28 MeV/32 MeV `124Sn(7Li,3n/4n)128,127I`、日本筑波大学串列与 10-HPGe 反康谱仪阵列在束 γ 谱学数据集；实际多极性分析使用 ADO。
@@ -2020,6 +2066,12 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 
 ## Models
 
+- [[3d-tilted-axis-cranking]] — 三维倾斜轴推转模型（3D-TAC）。
+- [[large-scale-shell-model]] — 大规模微观壳模型（LSSM）。
+- [[nucleon-pair-approximation]] — 核子配对近似（NPA）。
+- [[quasiparticle-phonon-model]] — 准粒子-声子模型（QPM）。
+- [[wilets-jean-gamma-soft-model]] — Wilets-Jean 伽马不稳定模型。
+
 - [[compound-nucleus-reaction-model]] - Ekstrom 1979 中用于 MANDY alignment estimate 的 CNR reaction-population boundary page。
 
 - [[gamma-unstable-model]] / [[davydov-triaxial-rotor-model]] - γ-soft 与 rigid triaxial 的几何极限。
@@ -2034,6 +2086,9 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[li-2024-144ba-octupole-cdf-3d-lattice]] - `144Ba` PC-PK1 3D-lattice cranking CDFT；`β30≈0.128` 至 `I≈24ℏ` 的模型结果与 pairing/parity-projection 边界。
 
 ## Observables
+
+- [[bandcrossing-interaction-strength]] — 能带交叉相互作用强度。
+- [[decoupling-parameter]] — 解耦参数（a）。
 
 - [[quadrupole-invariants-q2-q3]] — 四极标量矩的闭合、符号约定与截断条件。
 
@@ -2095,6 +2150,9 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
  - [[doppler-correction]] - event-by-event 能量校正、速度/角度协方差与停止历史诊断；峰宽多解及 Lorentz angular correction 边界。
 
 ## Synthesis
+
+- [[jcnp-cdft-potential-energy-surfaces-and-triaxial-softness]] — JCNP 协变密度泛函微观势能面与跨质量区三轴刚软性演化专题。
+- [[pseudospin-symmetry-origin-and-chiral-coupling]] — 原子核赝自旋对称性微观相对论起源及其与手征/八极前沿耦合专题。
 
 - [[doppler-velocity-validation-contract]] - 原始观测、模型、速度stage、frame/covariance/selection与actualdata readiness的简明跨source验证契约。
 

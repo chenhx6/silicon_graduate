@@ -4,7 +4,7 @@ title: "⁸⁰Se 783.5 keV 原 20% 合同的 0.303 标量标定盒"
 title_original: "Se-783.5 twenty-percent strict performance through calibration budget 0.303"
 aliases: [Se 783.5 calibration budget 0.303, PADO wider all-fit calibration]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,14 @@ tags: [pado, mixing-ratio, confidence-set, calibration]
 ---
 
 # ⁸⁰Se 783.5 keV 原 20% 合同的 0.303 标量标定盒
+
+## Bibliographic Record
+
+Frozen Se-783 original P–ADO point, whole calibration-box refit, wider randomized and deterministic candidates。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/calibration-20261210/manifest.json)，共 19 项。
+
+## Scope and Reading Depth
+
+核对固定角组和原误差下的增益盒，以及确定和随机触发规则各自的精度界。
 
 ## Summary
 

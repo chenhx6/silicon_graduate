@@ -3,7 +3,7 @@ type: model
 title: 三维倾斜轴推转模型（3D-TAC）
 aliases: [3D-TAC, 3D tilted axis cranking, three-dimensional cranking, aplanar cranking]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 model_family: self-consistent-cranking-model
@@ -40,12 +40,20 @@ $$E(\theta, \phi; J) = \langle \Phi(\theta, \phi) | H | \Phi(\theta, \phi) \rang
 
 当总角动量脱离任何主平面（即 $\theta \ne 0, \pi/2$ 且 $\phi \ne 0, \pi/2$）时，体系在时间反演 $\mathcal{T}$ 与空间转动 $\mathcal{R}(\pi)$ 的联合操作下具有手征性，自发破缺为互为镜像对称的左手系与右手系，能量极小在势能面 $E(\theta, \phi)$ 上表现为两个简并的非平面极小点。
 
-## Degrees of Freedom and Assumptions
+## Assumptions
 
 - **自由度**：准粒子在变形平均场中的独立运动，以及角动量矢量在内禀系中的空间指向取向 $(\theta, \phi)$；
 - **关键假设**：角动量矢量在内禀系中具有明确的半经典取向；假设高自旋下转动自由度与内禀激发解耦。
 
-## Boundary and Failure Domain
+## Predicted Observables
+
+比较转动频率对应的自旋、取向和跃迁强度。手征伙伴带的劈裂还涉及下节所述的量子涨落。
+
+## Known Limitations
 
 - **经典破缺 vs 量子穿透**：3D-TAC 是平均场半经典模型，只能预测非平面势能面极小的出现（自发破缺），但**不能给出有限核中左手与右手简并态之间的量子隧穿能量劈裂 $\Delta E(I)$**；
 - **静态近似局限**：在势垒较低或低自旋平面相向手征相过渡区，必须引入三维转动投影（3D-AMP）或倾斜轴推转加无规相位近似（TAC+RPA），否则无法计算实验室系下的实验室多极电磁跃迁率 $B(M1)$ 与 $B(E2)$。
+
+## Sources
+
+[[peng-chen-2020-135nd-3d-tac-cdft]] 的 ¹³⁵Nd 计算与 [[zhu-2003-135nd-composite-chiral-pair]] 的实验资料。

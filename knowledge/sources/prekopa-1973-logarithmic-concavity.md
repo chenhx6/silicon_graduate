@@ -1,16 +1,18 @@
 ---
 type: source
 title: "Prékopa 1973 对数凹函数与边缘积分"
+aliases: [Prékopa 1973, 边缘积分与对数凹性]
+canonical_source: "Prékopa, On logarithmic concave measures and functions, Acta Sci. Math. 34 (1973), 335–343"
 title_original: "On logarithmic concave measures and functions"
 authors: ["András Prékopa"]
 year: 1973
 journal: Acta Scientiarum Mathematicarum
 citation_key: Prekopa1973LogConcave
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 review_status: unreviewed
 status: active
-reading_depth: partial
+reading_depth: skimmed
 source_type: journal-article
 raw_file: "raw/papers/gpt/query/20261215-pado-logconcavity/manifest.json"
 raw_sha256: "021a27e70c85dbd1f0717a10f2102b13b84bf7daa7de87a12885db9819fe494e"

@@ -4,7 +4,7 @@ title: "单点 P–ADO 的真均值邻域和原协方差约束"
 title_original: "Latent-mean neighborhoods and original covariance requirements in single-point P–ADO"
 aliases: [Se neighborhood strict power, original equal-retention mean neighborhood, event overlap in PADO]
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: reproducible-local-research
@@ -22,6 +22,14 @@ tags: [pado, se80, calibration, covariance, mixing-ratio]
 
 # 单点 P–ADO 的真均值邻域和原协方差约束
 
+## Bibliographic Record
+
+P–ADO latent-mean neighborhood and ordered event audit 2026-12-13。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/pado-mean-neighborhood-20261213/manifest.json)，共 108 项。
+
+## Scope and Reading Depth
+
+核对硒 783.5 keV 等保留候选的真均值邻域、角组几何与有序计数。
+
 ## Summary
 
 在 Se 783.5 keV 等保留清洁三门候选中，两项真均值各可偏离原公布值 0.0015，原读数查表给约 $[-2.3160,-1.672784]$。相关绝对值不超过 $1/128$ 时，逐邻域态原 20% 窄报及全物理参数域覆盖均通过。实际分选响应与联合误差尚无本次直接证据。 [研究报告、作者稿与复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-mean-neighborhood-20261213/README.md)
@@ -38,3 +46,7 @@ tags: [pado, se80, calibration, covariance, mixing-ratio]
 ## Competing Interpretations and Limitations
 
 小邻域只是说明条件固定表的鲁棒性。原两位小数真均值格的全格结果、物理分选及边缘非高斯效应须分别核验。清洁计数算例中相关为线性传播结果，不能当作已测的 Se 相关或全真均值域的高斯模型。原整数和半整数注入的等律反例、原全部逐行台账及精度条件沿用。
+
+## Extracted Pages
+
+邻域构造、几何证书、协方差与七门复算分别见 Key Results 的逐项定位。

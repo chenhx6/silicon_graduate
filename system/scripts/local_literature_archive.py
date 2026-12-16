@@ -7,6 +7,7 @@ derived search aids. No network, ingestion or citation export runs implicitly.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import hashlib
@@ -14,9 +15,12 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import sqlite3
+import stat as stat_mode
 import sys
 import tempfile
+import time
 import unicodedata
 import uuid
 import zipfile
@@ -63,7 +67,7 @@ def arxiv_id(value):
         r"(?:\d{4}\.\d{4,5}|[a-z-]+/\d{7})(?:v\d+)?", value, re.I) else ""
 
 
-def safe_path(root, value):
+def safe_path(root, value, *, checked_dirs=None):
     """Reject every symlink component and private path, even inside the repo."""
     value = str(value).replace("\\", "/")
     path = Path(value)
@@ -73,6 +77,14 @@ def safe_path(root, value):
         raise ValueError("private or excluded path")
     if not path.parts or path.parts[0] != "raw":
         raise ValueError("only raw originals are indexable")
+    if len(path.parts) > 1 and path.parts[1] == "data":
+        if len(path.parts) < 3 or path.parts[2] != "gpt":
+            raise ValueError("experimental data excluded")
+    if checked_dirs is not None and path.parent in checked_dirs:
+        current = root / path
+        if current.is_symlink():
+            raise ValueError("symlinks are not followed")
+        return current
     current = root
     for part in path.parts:
         current = current / part
@@ -80,15 +92,34 @@ def safe_path(root, value):
             raise ValueError("symlinks are not followed")
     if not current.resolve().is_relative_to(root):
         raise ValueError("path outside repository")
-    if len(path.parts) > 1 and path.parts[1] == "data":
-        if len(path.parts) < 3 or path.parts[2] != "gpt":
-            raise ValueError("experimental data excluded")
+    if checked_dirs is not None:
+        checked_dirs.add(path.parent)
     return current
 
 
 def load_json(path, default):
     if not path.exists():
         return default
+    if path.name == "catalog.json" and path.stat().st_size > 16 * 1024**2:
+        # atomic_json writes work objects at indent 4. Decode one at a time
+        # instead of materializing a second, wide Unicode copy of the catalogue.
+        with path.open(encoding="utf-8-sig") as stream:
+            header = []
+            for line in stream:
+                if line == '  "works": [\n':
+                    result = json.loads("".join(header) + '  "works": []}')
+                    block = []
+                    for line in stream:
+                        if line == "  ]\n" and not block and stream.read().strip() == "}":
+                            return result
+                        block.append(line)
+                        if line in ("    },\n", "    }\n"):
+                            result["works"].append(json.loads("".join(block).rstrip(",\n")))
+                            block.clear()
+                    raise ValueError("incomplete catalogue")
+                header.append(line)
+                if len(header) > 65536:
+                    break
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
@@ -105,25 +136,69 @@ def atomic_json(path, data):
 
 
 @contextmanager
+def process_lock(path, *, wait=False):
+    """The OS releases the lock even when a worker is killed."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a+b") as stream:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                stream.seek(0)
+                while True:
+                    try:
+                        msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+                        break
+                    except PermissionError as exc:
+                        if not wait:
+                            raise RuntimeError(f"locked: {path}") from exc
+                        time.sleep(.25)
+            else:
+                import fcntl
+                flags = fcntl.LOCK_EX if wait else fcntl.LOCK_EX | fcntl.LOCK_NB
+                fcntl.flock(stream, flags)
+        except BlockingIOError as exc:
+            raise RuntimeError(f"locked: {path}") from exc
+        yield
+
+@contextmanager
 def writer(root):
     home = root / HOME
     home.mkdir(parents=True, exist_ok=True)
     path = home / "write.lock"
-    try:
-        fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
-    except FileExistsError:
-        raise RuntimeError(f"catalogue locked: {path}; inspect the writer before removing a stale lock")
-    try:
-        with os.fdopen(fd, "w") as stream:
-            stream.write(json.dumps({"pid": os.getpid(), "started": now()}))
-        yield home
-    finally:
-        path.unlink(missing_ok=True)
+    with process_lock(home / "catalogue.guard"):
+        if path.exists():
+            try:
+                managed = load_json(path, {}).get("guard") == "catalogue.guard"
+            except (ValueError, AttributeError):
+                managed = False
+            if not managed:
+                raise RuntimeError(f"catalogue locked: {path}")
+        atomic_json(path, {"pid": os.getpid(), "started": now(), "guard": "catalogue.guard"})
+        try:
+            # A kill between the two renames leaves the JSON commit marker
+            # unchanged and the preceding index available for recovery.
+            previous = home / ".previous.sqlite"
+            if (home / ".next.json").exists() and previous.exists():
+                catalogue = load_json(home / "catalog.json", {})
+                db = sqlite3.connect(previous.as_uri() + "?mode=ro", uri=True)
+                try:
+                    generation = db.execute("SELECT value FROM generation").fetchone()
+                finally:
+                    db.close()
+                if generation == (catalogue.get("generation"),):
+                    os.replace(previous, home / "index.sqlite")
+                del catalogue
+            yield home
+        finally:
+            path.unlink(missing_ok=True)
 
 
 def source_metadata(page):
     text = page.read_text(encoding="utf-8-sig")
-    from wiki_lint import parse_frontmatter_text
+    if __package__:
+        from .wiki_lint import parse_frontmatter_text
+    else:
+        from wiki_lint import parse_frontmatter_text
     fallback, _, errors = parse_frontmatter_text(text)
     try:
         import yaml
@@ -217,60 +292,141 @@ class Groups:
             self.parent[self.find(value)] = root
 
 
-def scan_files(root, roots):
-    found = set()
-    for relative in roots:
-        start = safe_path(root, relative)
-        if start.is_file():
-            found.add(start.relative_to(root).as_posix())
-            continue
-        for parent, dirs, files in os.walk(start, followlinks=False):
-            dirs[:] = [d for d in dirs if d not in EXCLUDED and
-                       not (Path(parent) / d).is_symlink()]
-            for name in files:
-                path = Path(parent) / name
-                if path.suffix.lower() not in DOCUMENTS and path.name != "manifest.json":
+def _directory_entries(folder):
+    folders = []
+    files = []
+    try:
+        with os.scandir(folder) as entries:
+            for entry in entries:
+                if entry.name.startswith('.') or entry.name in EXCLUDED:
                     continue
-                relative = path.relative_to(root).as_posix()
-                try:
-                    safe_path(root, relative)
-                    found.add(relative)
-                except ValueError:
-                    pass
-    return found
+                if entry.is_dir(follow_symlinks=False):
+                    folders.append(Path(entry.path))
+                elif entry.is_file(follow_symlinks=False):
+                    files.append(Path(entry.path))
+    except FileNotFoundError:
+        pass  # moved between directory listings
+    return folders, files
+
+
+def scan_tree(root, bases, pool):
+    """List document candidates without following symlinks, one directory level at a time."""
+    folders = set()
+    for base in sorted(bases, key=lambda name: len(Path(name).parts)):
+        start = root / base
+        if base != 'knowledge':
+            safe_path(root, base)
+        if start.is_symlink():
+            raise ValueError('symlink scan root')
+        if start.is_file():
+            yield base
+        elif not any(start.is_relative_to(parent) for parent in folders):
+            folders.add(start)
+    while folders:
+        current, folders = folders, set()
+        for children, files in pool.map(_directory_entries, current):
+            folders.update(children)
+            for path in files:
+                relative = path.relative_to(root)
+                if relative.parts[:2] == ('raw', 'data') and relative.parts[2] != 'gpt':
+                    continue
+                if relative.parts[0] == 'knowledge':
+                    if path.suffix == '.md':
+                        yield relative.as_posix()
+                elif path.suffix.lower() in DOCUMENTS or path.name == 'manifest.json':
+                    yield relative.as_posix()
+
+
+def scan_files(root, roots):
+    if 'knowledge' in roots:
+        raise ValueError("only raw originals are indexable")
+    with ThreadPoolExecutor(16) as pool:
+        return set(scan_tree(root, roots, pool))
 
 
 def rebuild_sqlite(home, catalogue):
     fd, temporary = tempfile.mkstemp(prefix=".index-", suffix=".sqlite", dir=home)
     os.close(fd)
+    connection = None
     try:
         connection = sqlite3.connect(temporary)
+        connection.execute("PRAGMA page_size=32768")
+        connection.execute("PRAGMA journal_mode=OFF")  # disposable staging file
+        connection.execute("PRAGMA cache_size=-65536")
+        connection.execute("CREATE TABLE work_records(work_id TEXT PRIMARY KEY, data TEXT)")
+        connection.execute("CREATE TABLE identities(identity TEXT, work_id TEXT)")
+        connection.execute("CREATE INDEX identities_by_identity ON identities(identity)")
         connection.execute("CREATE TABLE generation (value TEXT)")
         connection.execute("INSERT INTO generation VALUES (?)", (catalogue["generation"],))
         connection.execute("CREATE VIRTUAL TABLE search USING fts5(work_id UNINDEXED, body)")
+        has_text = (home / "fulltext").is_dir()
         for work in catalogue["works"]:
+            connection.execute("INSERT INTO work_records VALUES (?, ?)",
+                               (work["id"], json.dumps(work, ensure_ascii=False)))
+            connection.executemany("INSERT INTO identities VALUES (?, ?)",
+                                   [(key, work["id"]) for key in work["identity_keys"]
+                                    if key.startswith(("doi:", "arxiv:", "file:"))])
             text = work["search_text"]
-            for artifact in work["artifacts"]:
+            for artifact in work["artifacts"] if has_text else ():
                 cache = home / "fulltext" / (artifact.get("sha256", "") + ".txt")
                 if cache.is_file():
                     text += "\n" + cache.read_text(encoding="utf-8")
             connection.execute("INSERT INTO search VALUES (?, ?)", (work["id"], text))
         connection.commit()
+        if connection.execute("PRAGMA quick_check").fetchone() != ("ok",):
+            raise ValueError("invalid staged catalogue index")
         connection.close()
         os.replace(temporary, home / "index.sqlite")
     finally:
+        if connection is not None:
+            connection.close()
         Path(temporary).unlink(missing_ok=True)
 
+def publish_catalog(home, catalogue):
+    """Commit JSON last. Readers ignore mismatched FTS generations after a crash."""
+    index = home / "index.sqlite"
+    previous = home / ".previous.sqlite"
+    staged = home / ".next.json"
+    atomic_json(staged, catalogue)
+    try:
+        previous.unlink(missing_ok=True)
+        if index.exists():
+            try:
+                os.link(index, previous)
+            except OSError:
+                copy = home / ".copy.sqlite"
+                try:
+                    shutil.copyfile(index, copy)
+                    os.replace(copy, previous)
+                finally:
+                    copy.unlink(missing_ok=True)
+        rebuild_sqlite(home, catalogue)
+        try:
+            os.replace(staged, home / "catalog.json")
+        except BaseException:
+            if previous.exists():
+                os.replace(previous, index)
+            else:
+                index.unlink(missing_ok=True)
+            raise
+    finally:
+        staged.unlink(missing_ok=True)
+        previous.unlink(missing_ok=True)
 
-def inventory(root, roots=None):
+
+def inventory(root, roots=None, *, changed=(), validate=None):
     root = Path(root).resolve()
     with writer(root) as home:
         old = load_json(home / "catalog.json", {})
         if roots is None:
-            roots = old.get("scan_roots", list(DEFAULT_ROOTS))
+            roots = DEFAULT_ROOTS
+        roots = list(dict.fromkeys([*old.get("scan_roots", []), *roots]))
+        checked_dirs = set()
+        requested = changed if isinstance(changed, dict) else {}
+        changed = set(changed)
         old_artifacts = {a["path"]: a for w in old.get("works", []) for a in w["artifacts"]}
         old_ids = {key: w["id"] for w in old.get("works", []) for key in w["identity_keys"]}
-        old_merged = {w["id"]: w.get("merged_accessions", []) for w in old.get("works", [])}
+        old_works = {w["id"]: w for w in old.get("works", [])}
         next_id = old.get("next_accession", 1)
         overrides = load_json(home / "overrides.json", {}).get("artifacts", {})
         warnings = []
@@ -285,21 +441,51 @@ def inventory(root, roots=None):
         groups = Groups()
         source_rows = []
         paths = scan_files(root, roots)
-        for name in old_artifacts:
-            if any(name == r or name.startswith(r.rstrip("/") + "/") for r in roots):
-                paths.add(name)
+        paths.update(old_artifacts)
+
+        # One safety check and stat per existing member, shared by all referring
+        # manifests. Check again immediately before opening newly indexed bytes.
+        def inspect_file(name):
+            try:
+                path = safe_path(root, name, checked_dirs=checked_dirs)
+                return path, path.lstat()
+            except FileNotFoundError:
+                return path, None
+            except ValueError as exc:
+                return None, str(exc)
+
+        with ThreadPoolExecutor(12) as pool:
+            inspected = dict(zip(paths, pool.map(inspect_file, paths)))
+
+        def member_path(name):
+            if name not in inspected:
+                inspected[name] = inspect_file(name)
+            path, info = inspected[name]
+            if path is None:
+                raise ValueError(info)
+            return path
+
         bindings = {}
         expected = {}
         rejected_manifests = set()
+        source_manifests = set()
         source_dir = root / "knowledge/sources"
         if ((root / "knowledge").is_symlink() or source_dir.is_symlink() or
                 not source_dir.resolve().is_relative_to(root)):
             raise ValueError("source directory symlink or path escape")
-        for page in sorted(source_dir.glob("*.md")):
-            if page.is_symlink() or not page.resolve().is_relative_to(source_dir.resolve()):
+        pages = sorted(source_dir.glob("*.md"))
+        def read_source(page):
+            if page.is_symlink() or page.resolve() != page:
+                return None
+            return source_metadata(page)
+
+        with ThreadPoolExecutor(12) as pool:
+            sources = list(pool.map(read_source, pages))
+        for page, parsed in zip(pages, sources):
+            if parsed is None:
                 warnings.append({"source": page.name, "kind": "excluded-source-symlink"})
                 continue
-            meta, errors = source_metadata(page)
+            meta, errors = parsed
             relative = page.relative_to(root).as_posix()
             if errors:
                 warnings.append({"source": relative, "kind": "source-parse", "errors": errors})
@@ -324,16 +510,18 @@ def inventory(root, roots=None):
                 warnings.append({"source": relative, "kind": "no-raw-pointer"})
                 continue
             try:
-                rawpath = safe_path(root, raw)
+                rawpath = member_path(raw)
                 raw = rawpath.relative_to(root).as_posix()
+                if rawpath.name == "manifest.json":
+                    source_manifests.add(raw)
                 expected[raw] = str(meta.get("raw_sha256", ""))
                 members = [{"path": raw, "role": "main", "sha256": expected[raw]}]
                 if rawpath.suffix.lower() == ".json" and rawpath.is_file():
-                    if expected[raw] and digest(rawpath) != expected[raw].lower():
+                    if expected[raw] and digest(safe_path(root, raw)) != expected[raw].lower():
                         warnings.append({"source": relative, "kind": "manifest-hash-mismatch"})
                         rejected_manifests.add(raw)
                         continue
-                    payload = load_json(rawpath, {})
+                    payload = load_json(safe_path(root, raw), {})
                     if isinstance(payload, dict) and isinstance(payload.get("files"), list):
                         members = payload["files"]
                 # A source may cite a collection of independent papers.
@@ -347,7 +535,7 @@ def inventory(root, roots=None):
                     name = member.get("path") or member.get("raw_file")
                     if not name:
                         continue
-                    safe = safe_path(root, name)
+                    safe = member_path(name)
                     name = safe.relative_to(root).as_posix()
                     paths.add(name)
                     expected[name] = str(member.get("sha256", ""))
@@ -375,7 +563,7 @@ def inventory(root, roots=None):
                 for member in payload.get("files", []):
                     target = member.get("path")
                     if target:
-                        safe_path(root, target)
+                        member_path(target)
                         paths.add(target)
                         member_roles[target] = str(member.get("role", "main"))
                         parent = source_by_path.get(member.get("source_page"))
@@ -392,7 +580,7 @@ def inventory(root, roots=None):
         reextracted = 0
         for name in sorted(paths | set(overrides)):
             try:
-                path = safe_path(root, name)
+                path = member_path(name)
             except ValueError as exc:
                 warnings.append({"path": name, "kind": "excluded", "error": str(exc)})
                 continue
@@ -409,19 +597,21 @@ def inventory(root, roots=None):
             metadata_only = bool(srcs and all(
                 any(t in src["source_type"] for t in ("metadata", "abstract", "journal-instructions"))
                 for src, _ in srcs))
+            stat = inspected[name][1]
             artifact = {"path": name, "role": role, "metadata_only": metadata_only,
                         "expected_sha256": expected.get(name, ""), "edition": override.get("edition", "unknown"),
-                        "exists": path.is_file(), "readability": "missing", "sha256": "",
+                        "exists": bool(stat and stat_mode.S_ISREG(stat.st_mode)), "readability": "missing", "sha256": "",
                         "extractor_version": extractor_version(path)}
             if artifact["exists"]:
-                stat = path.stat()
                 signature = [stat.st_size, stat.st_mtime_ns]
                 cached = old_artifacts.get(name)
                 if (cached and cached.get("signature") == signature and
+                        (name not in changed or requested.get(name) == cached["sha256"]) and
                         cached.get("extractor_version", "base-v1") == extractor_version(path)):
                     for field in ("sha256", "extraction", "readability", "signature"):
                         artifact[field] = cached[field]
                 else:
+                    safe_path(root, name)
                     before = signature
                     artifact["sha256"] = digest(path)
                     artifact["extraction"] = extract(path)
@@ -466,8 +656,9 @@ def inventory(root, roots=None):
             buckets.setdefault(groups.find("file:" + name), {"artifacts": [], "sources": []})["artifacts"].append(artifact)
         for src in source_rows:
             buckets.setdefault(groups.find(src["key"]), {"artifacts": [], "sources": []})["sources"].append(src)
-        keys_by_bucket = {representative: sorted(k for k in groups.parent if groups.find(k) == representative)
-                          for representative in buckets}
+        keys_by_bucket = {representative: [] for representative in buckets}
+        for key in sorted(groups.parent):
+            keys_by_bucket[groups.find(key)].append(key)
         # On a split, a prior accession can belong to only one new component.
         # Retain it with the strongest surviving registered/byte identity.
         owners = {}
@@ -482,6 +673,7 @@ def inventory(root, roots=None):
                 if old_id not in owners or candidate < owners[old_id]:
                     owners[old_id] = candidate
         works = []
+        reused = 0
         for representative, bucket in sorted(buckets.items()):
             keys = keys_by_bucket[representative]
             prior = sorted({old_ids[k] for k in keys if k in old_ids and
@@ -490,9 +682,15 @@ def inventory(root, roots=None):
             if not prior:
                 next_id += 1
             sources = bucket["sources"]
+            files = bucket["artifacts"]
+            previous = old_works.get(accession)
+            if (changed and len(prior) == 1 and previous["identity_keys"] == keys
+                    and previous["artifacts"] == files and previous["sources"] == sources):
+                works.append(previous)
+                reused += 1
+                continue
             primary = next((s for s in sources if not re.search(
                 r"erratum|corrigendum", s["source_type"], re.I)), sources[0] if sources else {})
-            files = bucket["artifacts"]
             override = next((a["override"] for a in files if a["override"].get("title")), {})
             first = next((a for a in files if a["exists"]), {})
             title = override.get("title") or primary.get("title")
@@ -508,22 +706,20 @@ def inventory(root, roots=None):
             search_text = "\n".join([str(title)] + [json.dumps(s, ensure_ascii=False) for s in sources] +
                                     [a["path"] + "\n" + a.get("extraction", {}).get("text", "") for a in files])
             merged = sorted((set(prior[1:]) | {alias for old_id in prior
-                              for alias in old_merged.get(old_id, [])}) - {accession})
+                              for alias in old_works[old_id].get("merged_accessions", [])}) - {accession})
             works.append({"id": accession, "merged_accessions": merged,
                           "identity_keys": keys, "title": title,
                           "canonical_edition": canonical, "preferred_artifact": preferred,
                           "artifacts": files, "sources": sources, "search_text": search_text})
         catalogue = {"schema": SCHEMA, "generation": uuid.uuid4().hex,
                      "updated_at": now(), "scan_roots": list(roots), "next_accession": next_id,
-                     "refresh": {"files_reextracted": reextracted}, "warnings": warnings,
+                     "source_manifests": sorted(source_manifests),
+                     "refresh": {"files_reextracted": reextracted, "works_reused": reused},
+                     "warnings": warnings,
                      "works": works}
-        # Two atomic snapshots; query checks their generation before using FTS.
-        atomic_json(home / "catalog.json", catalogue)
-        try:
-            rebuild_sqlite(home, catalogue)
-        except sqlite3.Error as exc:
-            catalogue["warnings"].append({"kind": "fts-unavailable", "error": str(exc)})
-            atomic_json(home / "catalog.json", catalogue)
+        if validate is not None:
+            validate(old, catalogue)
+        publish_catalog(home, catalogue)
         return catalogue
 
 

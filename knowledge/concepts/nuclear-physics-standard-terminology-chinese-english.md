@@ -3,7 +3,7 @@ type: concept
 title: "低能核物理与核结构核心中英文标准术语与概念体系规范"
 aliases: [核物理中英文术语对照, 标准术语规范, Nuclear Structure Terminology Standard, 中文核谱学术语]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-16
 status: ai-draft
 review_status: unreviewed
 tags: [terminology, nuclear-structure, in-beam-spectroscopy, collective-motion, triaxiality]
@@ -49,6 +49,9 @@ tags: [terminology, nuclear-structure, in-beam-spectroscopy, collective-motion, 
 | 英文术语 (English Term) | 推荐标准中文 (Recommended Chinese) | 习用/别称 (Alternative) | 典型物理语境与定义 |
 | :--- | :--- | :--- | :--- |
 | **Directional Distribution (AD)** | **方向角分布** | 角分布 | 单个探测器相对于束流轴测量计数角响应：$W(\theta)$ |
+| **Gate / gating** | **门 / 选门** | 开门、加门、开窗 | 符合选门用 coincidence gate。图例注明所选物理量和门条件 |
+| **Hard gate** | **硬门** | 区间门、硬截断 | 本项目按闭区间等权选取，例如 `Gate: hard, 0.20 <= s <= 0.40` |
+| **Gaussian gate** | **高斯门** | 高斯加权 | 本项目在取向网格全域加权，例如 `Gate: Gaussian, mu=0.30, std=0.10`，其中 `s = sigma/I` |
 | **Directional Correlation of Oriented nuclei (DCO)** | **定向核方向角关联比值** | DCO 比值 | 束内双探头重符合下探测角度几何相关的特征强度比 |
 | **Angular Distribution from Oriented states (ADO)** | **定向态角分布比值** | ADO 比值 | 特定两个特征角度下的规一化发射计数比值 |
 | **Linear polarization** | **线偏振 / 线极化** | 偏振度 | 康普顿散射垂直与平行平面的散射不对称度：$P$ |

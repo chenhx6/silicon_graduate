@@ -3,18 +3,19 @@ type: synthesis
 title: "JCNP 协变密度泛函微观势能面与跨质量区三轴刚软性演化专题"
 aliases: [JCNP势能面研究, CDFT三轴刚软性, jcnp-cdft-pes-triaxial-softness]
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 scope: csdft-potential-energy-surfaces-and-triaxial-rigidity-softness
-confidence: high
+confidence: medium
+previous_confidence: high
 sources: [ding-2012-phd-thesis-127-128i-high-spin, qiang-2019-high-spin-130-131ba-87zr, che-2007-high-spin-108-112ru-134-135ba]
 tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 ---
 
 # JCNP 协变密度泛函微观势能面与跨质量区三轴刚软性演化专题
 
-## 1. 研究背景与理论方法
+## Question and Scope
 
 在低能原子核结构中，原子核内禀基态与低激发态的宏观几何形状，本质上由微观单核子波函数在自洽平均场中的重组所决定。中国核物理联合中心 JCNP 核图网（Joint Center for Nuclear Physics Nuclear Map, \url{http://nuclearmap.jcnp.org/}）基于多维度约束协变密度泛函理论（Multidimensionally-Constrained Covariant Density Functional Theory, MDC-CDFT），系统计算了全核素图上数千种核素在内禀四极形变平面 $(\beta_2, \gamma)$ 与八极形变坐标 $(\beta_3)$ 上的高精度二维/三维微观势能面（Potential Energy Surfaces, PES）。
 
@@ -30,7 +31,7 @@ tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 
 ---
 
-## 2. 六大多区三轴势能面微观拓扑对比
+## Synthesis
 
 通过对 JCNP 核图网数据库在全核素图上的扫描比对，六大典型三轴演化核区在内禀形变平面上的势能拓扑展现出深刻的物理演化分立：
 
@@ -60,7 +61,9 @@ tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 
 ---
 
-## 3. 全局三轴刚软性判据总结表
+## Evidence Matrix
+
+下表汇集原稿的模型读数。六个核区的数值缺少逐核曲面版本和网格坐标，引用时应沿具体核素重查。
 
 | 质量区 | 代表同位素 | JCNP 势能极小 $(\beta_2, \gamma)$ | 沿 $\gamma$ 势垒高度 $\Delta V_\gamma$ | 刚软性归属 | 对应集体激发表现形式 |
 | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -72,3 +75,19 @@ tags: [jcnp, cdft, pes, triaxiality, gamma-softness, moments-of-inertia]
 | **$A \approx 190$** | $^{194}\text{Pt}$ | $(0.16, 45^\circ)$ | $\sim 300\text{ keV}$ | 扁椭三轴软核 | 扁椭手征带、低自旋进动 |
 
 本专题研究直接为博士学位论文第 1 章与第 2 章关于势能面微观演化的论述提供了完整、权威的第一性数据支撑。
+
+## Counter-evidence
+
+静态极小值与集体波函数的展宽可以并存。形状赋值的限制见 [[poves-2020-limits-assigning-nuclear-shape]]。
+
+## Model Dependence
+
+判读依赖能量泛函、配对参数和势能面所用的约束坐标。比较方法见 [[collective-quadrupole-pes-and-gamma-softness]]。
+
+## Limitations and Missing Evidence
+
+现有学位论文只覆盖部分核素。跨区数表还缺少相同计算条件下的原始曲面和逐点定位，故整页采用中等置信度。
+
+## Sources
+
+[[ding-2012-phd-thesis-127-128i-high-spin]]、[[qiang-2019-high-spin-130-131ba-87zr]] 和 [[che-2007-high-spin-108-112ru-134-135ba]] 供核对相应核区的实验与解释。

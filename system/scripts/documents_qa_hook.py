@@ -1,46 +1,145 @@
 #!/usr/bin/env python3
-"""Turn-scoped document checks; bounded repair and explicit delivery status receipts."""
+"""Incremental readability checks for Markdown and TeX edited in a turn."""
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 from dataclasses import asdict
 from hashlib import sha256
 import json
 import os
 from pathlib import Path
 import signal
+import shutil
+import sqlite3
+import stat
 import subprocess
 import sys
-from tempfile import NamedTemporaryFile, TemporaryFile
-from time import monotonic
+import zlib
+from tempfile import NamedTemporaryFile, TemporaryDirectory, TemporaryFile
+from time import monotonic, time
 
-from documents_qa import DELIVERY_PATHSPECS, ROOT, SUFFIXES, check_bytes, eligible, git, git_paths
+from documents_qa import ROOT, SCOPES, Issue, check_bytes, check_render, in_scope, markdown_lines
 
 MAX_REPAIRS = 2
 WORK_TIMEOUT_SECONDS = 35
 RECEIPT_TIMEOUT_SECONDS = 3
 HOOK_EVENTS = {'UserPromptSubmit', 'Stop'}
 TRACE_PREFIX = b'documents_qa_trace '
-HOOK_PATHSPECS = (
-    *(spec for spec in DELIVERY_PATHSPECS if spec.startswith(':')),
-    *(f':(top,glob,icase){scope}/**/*{suffix}'
-      for scope in DELIVERY_PATHSPECS if not scope.startswith(':')
-      for suffix in sorted(SUFFIXES)),
-)
+DOCUMENT_ROOTS = (*SCOPES, 'raw/writing/gpt', 'raw/proposal')
 
 
-def changed_document_paths(root):
-    with ThreadPoolExecutor(max_workers=2) as executor:
-        tracked = executor.submit(git_paths, root, '--no-optional-locks', 'diff',
-                                  '--name-only', '--no-renames', '-z', 'HEAD', '--', *HOOK_PATHSPECS)
-        untracked = executor.submit(git_paths, root, '--no-optional-locks', 'ls-files',
-                                    '--others', '--exclude-standard', '-z', '--', *HOOK_PATHSPECS)
-        return set(tracked.result()) | set(untracked.result())
+def document_names(root):
+    """Enumerate authoring paths only, including documents created outside Git."""
+    folders = []
+    for scope in DOCUMENT_ROOTS:
+        path = root / scope
+        if path.is_dir() and path.resolve() == path:
+            folders.append(scope)
+    if shutil.which('rg'):
+        args = ['rg', '--files', '--hidden', '--no-require-git', '--no-ignore-global', '-0']
+        for paths in (['--max-depth', '1', '.'], folders):
+            if not paths:
+                continue
+            result = subprocess.run([*args, *paths], cwd=root, capture_output=True)
+            if result.returncode not in (0, 1):
+                raise OSError(result.stderr.decode(errors='replace'))
+            for raw in result.stdout.split(b'\0'):
+                if raw:
+                    name = Path(os.fsdecode(raw)).as_posix()
+                    if in_scope(name, delivery=True):
+                        yield name
+        return
+    for path in root.iterdir():
+        if in_scope(path.name, delivery=True):
+            yield path.name
+    for scope in folders:
+        for directory, _, files in os.walk(root / scope):
+            for filename in files:
+                name = (Path(directory) / filename).relative_to(root).as_posix()
+                if in_scope(name, delivery=True):
+                    yield name
 
 
-def read_documents(root, names):
-    for name in sorted(names):
-        if eligible(root, name, delivery=True):
-            yield name, (root / name).read_bytes()
+def stamp(info):
+    if not stat.S_ISREG(info.st_mode):
+        return None
+    return f'{info.st_dev}:{info.st_ino}:{info.st_size}:{info.st_mtime_ns}:{info.st_ctime_ns}'
+
+
+def inventory(root):
+    # Directory scans skip links. Reject a link substituted for a document
+    # before reading any bytes, including when the file has the same size.
+    names = sorted(name for name in set(document_names(root))
+                   if not any(part.startswith('.env') for part in Path(name).parts))
+    def version(name):
+        try:
+            return stamp((root / name).lstat())
+        except FileNotFoundError:
+            return None
+
+    with ThreadPoolExecutor(max_workers=24) as workers:
+        versions = workers.map(version, names)
+        return {name: version for name, version in zip(names, versions) if version is not None}
+
+
+def read_version(root, name, expected):
+    path = root / name
+    with path.open('rb') as stream:
+        if stamp(os.fstat(stream.fileno())) != expected:
+            raise OSError(f'Document replaced before QA: {name}')
+        data = stream.read()
+        if stamp(os.fstat(stream.fileno())) != expected:
+            raise OSError(f'Document changed during QA: {name}')
+    return data
+
+
+def baseline(root, cache, versions):
+    """Share immutable prior bytes across turns. No document lint runs on submit."""
+    cache.mkdir(parents=True, exist_ok=True)
+    with closing(sqlite3.connect(cache / 'documents.sqlite', timeout=WORK_TIMEOUT_SECONDS - 4)) as db, db:
+        db.execute('CREATE TABLE IF NOT EXISTS documents(name TEXT PRIMARY KEY, stamp TEXT, digest TEXT)')
+        db.execute('CREATE TABLE IF NOT EXISTS contents(digest TEXT PRIMARY KEY, body BLOB, retired REAL)')
+        db.execute('BEGIN IMMEDIATE')
+        known = {name: (version, digest) for name, version, digest in db.execute('SELECT * FROM documents')}
+        changed = [name for name, version in versions.items() if known.get(name, (None,))[0] != version]
+        missing = known.keys() - versions.keys()
+        if changed or missing:
+            db.executemany('DELETE FROM documents WHERE name=?', [(name,) for name in missing])
+            def capture(name):
+                data = read_version(root, name, versions[name])
+                return sha256(data).hexdigest(), zlib.compress(data, 1)
+            with ThreadPoolExecutor(max_workers=20) as workers:
+                for name, saved in zip(changed, workers.map(capture, changed)):
+                    digest, compressed = saved
+                    db.execute('INSERT OR IGNORE INTO contents VALUES (?,?,NULL)', (digest, compressed))
+                    db.execute('INSERT OR REPLACE INTO documents VALUES (?,?,?)', (name, versions[name], digest))
+            # A concurrent turn can still need the previous version after a replacement.
+            db.execute('UPDATE contents SET retired=? WHERE retired IS NULL AND digest NOT IN (SELECT digest FROM documents)', (time(),))
+            db.execute('UPDATE contents SET retired=NULL WHERE retired IS NOT NULL AND digest IN (SELECT digest FROM documents)')
+            db.execute('DELETE FROM contents WHERE retired < ?', (time() - 7 * 86400,))
+        before = {name: [version, digest] for name, version, digest in db.execute('SELECT * FROM documents ORDER BY name')}
+        # Concurrent turns can share the same baseline without duplicating it in every receipt.
+        encoded = json.dumps(before, separators=(',', ':')).encode()
+        identifier = sha256(encoded).hexdigest()
+        db.execute('CREATE TABLE IF NOT EXISTS baselines(id TEXT PRIMARY KEY, versions BLOB, used REAL)')
+        db.execute('INSERT OR IGNORE INTO baselines VALUES (?,?,?)', (identifier, zlib.compress(encoded, 1), time()))
+        db.execute('UPDATE baselines SET used=? WHERE id=? AND used<?', (time(), identifier, time() - 86400))
+        db.execute('DELETE FROM baselines WHERE used<?', (time() - 7 * 86400,))
+        return identifier
+
+
+def load_baseline(cache, state):
+    if state.get('version') == 2:
+        return state['before']
+    with closing(sqlite3.connect((cache / 'documents.sqlite').as_uri() + '?mode=ro', uri=True)) as db:
+        row = db.execute('SELECT versions FROM baselines WHERE id=?', (state['baseline'],)).fetchone()
+    if not row:
+        raise ValueError('Document baseline has expired')
+    data = zlib.decompress(row[0])
+    if sha256(data).hexdigest() != state['baseline']:
+        raise ValueError('Document baseline is corrupt')
+    return json.loads(data)
+
 
 def issue_signatures(data, issues):
     if not issues:
@@ -50,34 +149,131 @@ def issue_signatures(data, issues):
                    + lines[issue.line - 1].removesuffix(b'\r')).hexdigest()
             for issue in issues]
 
-def baseline_issues(root, state, name):
-    if name in state['before']:
-        return Counter(state.get('before_issues', {}).get(name, []))
-    head = state['head']
-    entry = git(root, 'ls-tree', '--full-tree', head, '--', f':(literal){name}')
-    if not entry.startswith((b'100644 blob ', b'100755 blob ')):
-        return Counter()
-    data = git(root, 'cat-file', 'blob', f'{head}:{name}')
-    return Counter(issue_signatures(data, check_bytes(name, data)))
+def math_blocks(data):
+    """Keep the original table/paragraph context and the first physical line."""
+    if not data or not any(token in data for token in (b'$', b'math', rb'\(', rb'\[')):
+        return []
+    try:
+        lines = data.decode('utf-8-sig').replace('\r\n', '\n').split('\n')
+    except UnicodeDecodeError:
+        return []  # check_bytes reports the encoding error
+    blocks = []
+    start = None
+    display = False
+    for number, (line, mode) in enumerate(markdown_lines(lines + ['']), 1):
+        if mode == 'math':
+            # Render a fenced math block as display math, including its two delimiters.
+            if start is None:
+                start = number - 1
+            if number <= len(lines) and lines[number].lstrip().startswith(('```', '~~~')):
+                blocks.append((start, '$$\n' + '\n'.join(lines[start:number]) + '\n$$'))
+                start = None
+            continue
+        if mode == 'markdown' and line.strip():
+            if start is None:
+                start = number
+            if line.strip() == '$$':
+                display = not display
+        elif start is not None and (not display or number > len(lines) or mode is None):
+            text = '\n'.join(lines[start-1:number-1])
+            if '$' in text or r'\(' in text or r'\[' in text:
+                blocks.append((start, text))
+            start = None
+            display = False
+    return blocks
 
-def syntax_delta(root, state, candidates):
+
+def render_issues(cache, name, blocks, old_blocks, syntax):
+    # Compare multisets so a moved paragraph stays clean, while a new duplicate
+    # still gets checked. Pandoc positions refer to the compact input below.
+    prior = Counter(text for _, text in old_blocks)
+    lines, positions = [], []
+    for start, text in blocks:
+        if prior[text]:
+            prior[text] -= 1
+            continue
+        paragraph = text.split('\n')
+        lines.extend(paragraph)
+        positions.extend(range(start, start + len(paragraph)))
+        lines.append('')
+        positions.append(start + len(paragraph) - 1)
+    if not lines:
+        return []
+    with TemporaryDirectory(dir=cache) as directory:
+        path = Path(directory) / 'document.md'
+        path.write_text('\n'.join(lines), encoding='utf-8')
+        issues = check_render(path.parent, [path.name])
+    diagnosed = {issue.line for issue in syntax if issue.code.startswith(('MATH_', 'TEX_'))}
+    results = []
+    for issue in issues:
+        if issue.code == 'PANDOC_ERROR':
+            raise OSError(f'{name}: {issue.reason}')
+        original = positions[issue.line - 1]
+        if original not in diagnosed:
+            results.append(Issue(name, original, issue.code, issue.reason))
+    return results
+
+
+def previous_bytes(cache, previous):
+    if not previous:
+        return b''
+    with closing(sqlite3.connect((cache / 'documents.sqlite').as_uri() + '?mode=ro', uri=True)) as db:
+        row = db.execute('SELECT body FROM contents WHERE digest=?', (previous[1],)).fetchone()
+    if not row:
+        raise ValueError('Document baseline has expired')
+    data = zlib.decompress(row[0])
+    if sha256(data).hexdigest() != previous[1]:
+        raise ValueError('Invalid cached document version')
+    return data
+
+
+def syntax_delta(root, cache, state, versions):
     files, new_issues, inherited_issues = {}, [], []
-    for name, data in read_documents(root, candidates):
+    checked = state.setdefault('checked', {})
+    before = load_baseline(cache, state)
+    render_errors = []
+    for name, version in versions.items():
+        previous = before.get(name)
+        if previous and previous[0] == version:
+            continue
+        data = read_version(root, name, version)
         digest = sha256(data).hexdigest()
-        if state['before'].get(name) == digest:
+        if previous and previous[1] == digest:
             continue
         files[name] = digest
-        findings = check_bytes(name, data)
-        if not findings:
+        prior = checked.get(name)
+        if prior and prior['digest'] == digest:
+            new_issues.extend(Issue(**item) for item in prior['new'])
+            inherited_issues.extend(Issue(**item) for item in prior['inherited'])
             continue
-        baseline = baseline_issues(root, state, name)
-        for issue, signature in zip(findings, issue_signatures(data, findings)):
-            if baseline[signature]:
-                baseline[signature] -= 1
-                inherited_issues.append(issue)
-            else:
-                new_issues.append(issue)
-    return files, new_issues, inherited_issues
+        findings = check_bytes(name, data)
+        blocks = math_blocks(data) if Path(name).suffix.lower() in {'.md', '.markdown'} else []
+        old = previous_bytes(cache, previous) if blocks or findings else b''
+        old_blocks = math_blocks(old) if blocks else []
+        inherited = []
+        try:
+            rendered = render_issues(cache, name, blocks, old_blocks, findings)
+            findings.extend(rendered)
+            if rendered and old_blocks:
+                inherited = render_issues(cache, name, old_blocks, blocks, [])
+        except (OSError, RuntimeError, subprocess.TimeoutExpired) as exc:
+            render_errors.append(Issue(name, 1, 'RENDER_TOOL_ERROR', str(exc)))
+        record = {'digest': digest, 'new': [], 'inherited': []}
+        if findings:
+            if old:
+                inherited.extend(check_bytes(name, old))
+            original = Counter(issue_signatures(old, inherited))
+            for issue, signature in zip(findings, issue_signatures(data, findings)):
+                if original[signature]:
+                    original[signature] -= 1
+                    inherited_issues.append(issue)
+                    record['inherited'].append(asdict(issue))
+                else:
+                    new_issues.append(issue)
+                    record['new'].append(asdict(issue))
+        if not render_errors or render_errors[-1].path != name:
+            checked[name] = record
+    return files, new_issues, inherited_issues, render_errors
 
 
 def save(path, value):
@@ -86,10 +282,6 @@ def save(path, value):
         json.dump(value, handle, ensure_ascii=True)
         handle.write('\n')
     Path(handle.name).replace(path)
-
-
-def git_head(root):
-    return git(root, 'rev-parse', 'HEAD').decode('ascii').strip()
 
 
 class ExecutionTrace:
@@ -126,18 +318,17 @@ def turn_cache(root):
 
 
 def turn_receipt(cache, key, status, *, files=None, issues=None, inherited_issues=None,
-                 repairs=0, reports=None, event='Stop', execution=None):
+                 repairs=0, event='Stop', execution=None):
     value = {'schema': 'wiki-document-turn-qa-v1', 'status': status,
              'delivery_allowed': status == 'passed', 'files': files or {}, 'issues': issues or [],
-             'inherited_issues': inherited_issues or [], 'repairs': repairs, 'reports': reports or [],
+             'inherited_issues': inherited_issues or [], 'repairs': repairs, 'reports': [],
              'event': event, 'execution': execution or {},
-             'boundary': 'Turn QA covers new syntax findings. Registered reports require a complete current report receipt.'}
+             'boundary': 'Checks newly introduced Markdown and TeX readability issues in changed documents.'}
     save(cache / f'{key}-qa.json', value)
     return value
 
 
 def handle(root, payload, trace=None):
-    from report_qa import check_contract, load, registry, registered_snapshot, safe_path, verify_receipt
     root = root.resolve()
     event = payload.get('hook_event_name')
     if not isinstance(event, str) or event not in HOOK_EVENTS:
@@ -151,25 +342,17 @@ def handle(root, payload, trace=None):
     state_path = cache / f'{key}.json'
     if event == 'UserPromptSubmit':
         if not state_path.exists():
-            trace.enter('git_head')
-            head = git_head(root)
-            trace.enter('git_enumeration')
-            names = changed_document_paths(root)
+            trace.enter('document_inventory')
+            versions = inventory(root)
             trace.enter('baseline_documents')
-            before, before_issues = {}, {}
-            for name, data in read_documents(root, names):
-                before[name] = sha256(data).hexdigest()
-                before_issues[name] = issue_signatures(data, check_bytes(name, data))
-            trace.enter('report_snapshot')
-            reports_before = registered_snapshot(root)
+            before = baseline(root, cache, versions)
             trace.enter('baseline_write')
-            save(state_path, {'head': head, 'before': before, 'before_issues': before_issues,
-                              'reports_before': reports_before, 'repairs': 0, 'execution': trace.details()})
+            save(state_path, {'version': 3, 'baseline': before, 'repairs': 0, 'execution': trace.details()})
         return {}
     qa_path = cache / f'{key}-qa.json'
     if not state_path.is_file():
         if qa_path.is_file():
-            error = load(qa_path)
+            error = json.loads(qa_path.read_text(encoding='utf-8'))
             if isinstance(error, dict) and error.get('status') == 'tool_error':
                 issue = next(iter(error.get('issues') or []), {})
                 return error_message(error.get('event', 'UserPromptSubmit'), issue,
@@ -177,64 +360,42 @@ def handle(root, payload, trace=None):
         turn_receipt(cache, key, 'not_checked', issues=[{'code': 'BASELINE_MISSING'}], execution=trace.details())
         return {'systemMessage': 'documents_QA has no baseline for this turn; delivery not verified. Run QA explicitly.'}
     state = json.loads(state_path.read_text(encoding='utf-8'))
-    trace.enter('git_head')
-    current_head = git_head(root)
-    trace.enter('git_enumeration')
-    candidates = changed_document_paths(root) | state['before'].keys()
-    if current_head != state['head']:
-        trace.enter('committed_paths')
-        candidates |= set(git_paths(root, 'diff', '--name-only', '--no-renames', '-z',
-                                    state['head'], current_head, '--', *HOOK_PATHSPECS))
+    if state.get('version') not in (2, 3):
+        turn_receipt(cache, key, 'not_checked', issues=[{'code': 'BASELINE_VERSION'}], execution=trace.details())
+        return {'systemMessage': 'documents_QA baseline predates the current checker. Check edited documents explicitly.'}
+    trace.enter('document_inventory')
+    versions = inventory(root)
     trace.enter('document_comparison')
-    files, findings, inherited = syntax_delta(root, state, candidates)
-    reports = []
-    trace.enter('report_snapshot')
-    snapshots = registered_snapshot(root)
-    trace.enter('report_checks')
-    for entry in registry(root):
-        if snapshots.get(entry['id']) == state.get('reports_before', {}).get(entry['id']):
-            continue
-        receipt_path = safe_path(root, entry['receipt'])
-        previous = load(receipt_path) if receipt_path.is_file() else None
-        # Preserve a full delivery receipt when all its actual bytes still match.
-        if previous and not verify_receipt(root, previous, expected_manifest=entry['contract']):
-            reports.append({'id': entry['id'], 'status': 'passed', 'receipt': entry['receipt']})
-            continue
-        report = check_contract(root, entry['contract'], previous=previous, quick=True)
-        report_key = sha256(entry['id'].encode()).hexdigest()
-        quick_path = cache / f'{key}-report-{report_key}.json'
-        save(quick_path, {**report, 'release_allowed': False})
-        quick_status = report['status']
-        reports.append({'id': entry['id'], 'status': 'not_checked' if quick_status == 'passed' else quick_status,
-                        'quick_status': quick_status, 'receipt': str(quick_path.relative_to(root)),
-                        'full_receipt_required': True})
+    files, findings, inherited, errors = syntax_delta(root, cache, state, versions)
+    if files:
+        save(state_path, state)
     issues = [asdict(issue) for issue in findings]
-    report_statuses = {r['status'] for r in reports}
-    status = ('tool_error' if 'tool_error' in report_statuses else 'failed' if issues or 'failed' in report_statuses
-              else 'not_checked' if 'not_checked' in report_statuses or not (files or reports) else 'passed')
+    status = 'passed' if files else 'not_checked'
+    if issues:
+        status = 'failed'
+    elif errors:
+        status = 'tool_error'
     trace.enter('receipt_write')
-    turn_receipt(cache, key, status, files=files, issues=issues, inherited_issues=[asdict(issue) for issue in inherited],
-                 repairs=state['repairs'], reports=reports, execution=trace.details())
+    turn_receipt(cache, key, status, files=files, issues=issues + [asdict(i) for i in errors],
+                 inherited_issues=[asdict(i) for i in inherited],
+                 repairs=state['repairs'], execution=trace.details())
     qa_path = qa_path.relative_to(root)
-    if not issues and not report_statuses.intersection({'failed', 'tool_error', 'not_checked'}):
+    if not issues:
+        if errors:
+            return {'systemMessage': f'documents_QA could not verify math rendering in {errors[0].path}. '
+                                     f'{errors[0].reason} Current QA receipt: {qa_path}'}
         if state['repairs']:
             outcome = 'passed after repair' if status == 'passed' else 'cleared the repair block. No changed documents remain'
             return {'systemMessage': f'documents_QA {outcome}. Current QA receipt: {qa_path}'}
         return {}
     receipt = cache / f'{key}-issues.json'
-    save(receipt, {'files': list(files), 'issues': issues, 'reports': reports,
+    save(receipt, {'files': list(files), 'issues': issues, 'reports': [],
                    'status': status, 'current_receipt': str(qa_path)})
     diagnostics = '\n'.join(f'{i.path}:{i.line} {i.code} {i.reason}' for i in findings[:12])
     details = (f"status={status}. {len(issues)} new syntax issue(s). {len(inherited)} inherited.\n"
                f"Checklist: {receipt.relative_to(root)}\nCurrent QA receipt: {qa_path}\n{diagnostics}")
-    details += '\n' + '\n'.join(
-        f"report {r['id']}: {r['status']} ({r['receipt']})"
-        + (' Run the complete report QA to obtain a current full receipt.' if r.get('full_receipt_required') else '')
-        for r in reports
-    )
     active = payload.get('stop_hook_active') is True
-    # Pending scientific/visual audits go to explicit delivery work, never an endless repair loop.
-    if not issues or state['repairs'] >= MAX_REPAIRS or (active and state['repairs'] == 0):
+    if state['repairs'] >= MAX_REPAIRS or (active and state['repairs'] == 0):
         return {'systemMessage': 'documents_QA stopped automatic retries. Delivery remains unverified/failed; report this checklist.\n' + details}
     state['repairs'] += 1
     save(state_path, state)
@@ -361,7 +522,7 @@ def main():
             trace = ExecutionTrace(sys.stderr)
             try:
                 response = handle(root, payload, trace)
-            except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+            except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError, sqlite3.Error, zlib.error) as exc:
                 response = record_tool_error(root, payload, {'code': type(exc).__name__, 'reason': str(exc)}, trace.details())
         elif len(sys.argv) == 3 and sys.argv[1] == '--record-failure':
             response = record_tool_error(Path(sys.argv[2]).resolve(), payload['payload'],

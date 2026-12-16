@@ -15,15 +15,17 @@ description: >-
 ## 检索与使用
 
 1. 需要找文献、读取原件、查证主张或准备获取时，先查本地；已知 source 或文件路径
-   可直接核验。按 DOI/arXiv、题名作者或主题使用
-   `system/scripts/local_literature_archive.py` 的 `check-local` / `find` JSON 结果。
+   可直接核验。按[统一查询流程](../../../system/workflows/query.md)调用
+   `python3 system/scripts/wiki_lookup.py find --mode cite --doi '文献 DOI'`，或用
+   `--arxiv`、`--path`、`--query` 查版本、题名作者或主题。需要完整馆藏记录时使用
+   `system/scripts/local_literature_archive.py` 的 `check-local` / `find`。
    具体参数先读脚本 `--help`；脚本未就绪时如实报告，使用限定范围的路径/文件名、
    source 和 manifest 检索，不能声称已调用索引。
 2. 索引缺失、过期或范围不足时，只做必要的 `inventory` / `refresh` 或有界回退；
    缓存更新限于被忽略的 `.agents/local-literature/`，不写 source 或原件。
    已有索引可用时直接查询；仅凭时间流逝不在每次问答重扫全库。出现新增文件、
    路径变化、未覆盖目录或有意义的漏检线索再刷新。
-   没有命中只说明本次范围未发现。外部发现新身份后、下载前再次 `check-local`；
+   没有命中只说明本次范围未发现。外部发现新身份后、下载前再次按具体身份查统一入口；
    外网 403 或历史获取失败不证明本地无全文。同一任务无新线索不重复空扫描。
 3. 仅用已验证属于文献自身的 DOI 建立身份，参考文献中的 DOI 不可合并作品。
    题名近似、同一实验和相同字节分别作为候选、来源依赖和副本关系处理。

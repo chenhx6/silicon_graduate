@@ -1,0 +1,44 @@
+# 在完整 Wiki 的根目录、已激活的虚拟环境中运行（推荐 64 位 CPython 3.12）
+# python -m pip install -r requirements.txt
+# python -m pip check
+# 在同一终端启动 Codex，让自动钩子也能找到该环境。
+
+# Wiki 检索、书目、文献下载及 PDF / 图片检查
+PyYAML>=6,<7
+requests>=2.32,<3
+urllib3>=2,<3
+PyMuPDF>=1.24,<2
+Pillow>=10
+
+# NNDC、网页解析和测试。复用项目对 mcp、httpx、beautifulsoup4、lxml、pytest 的约束。
+-r tools/nndc_mcp/requirements.txt
+
+# 安装随 Wiki 分发的 PDM 源码，含 PySide6、绘图、Excel、JupyterLab、测试及构建工具。
+./raw/code/PDM/GUI[analysis,dev]
+
+# 兼容使用 np.trapezoid 的计算脚本和仍使用 np.trapz 的 Oslo 分析。
+numpy>=2,<2.4
+scipy>=1.15,<2
+sympy>=1.14,<2
+mpmath>=1.3,<2
+threadpoolctl>=3
+jupyter>=1
+
+# P-ADO 高精度计算、线性规划与最优传输
+python-flint>=0.8
+highspy>=1.11,<2
+POT>=0.9.5,<1
+
+# CERN PyROOT 的 pip 发行包处于 alpha 阶段。Linux x86_64 优先用 ROOT 6.40.00，
+# 避开 6.42.02 在该平台查找 manylinux-gcc-wrapper 时的启动错误。
+ROOT==0.1a12 ; implementation_name == "cpython" and sys_platform == "linux" and \
+    platform_machine == "x86_64" and python_version >= "3.10" and python_version < "3.15"
+ROOT==6.42.2a1 ; implementation_name == "cpython" and sys_platform == "linux" and \
+    python_version >= "3.11" and python_version < "3.16" and \
+    (platform_machine == "aarch64" or (platform_machine == "x86_64" and python_version == "3.15"))
+ROOT==6.42.2a1 ; implementation_name == "cpython" and sys_platform == "darwin" and \
+    platform_machine == "arm64" and platform_release >= "24" and python_version >= "3.11" and python_version < "3.16"
+
+# Windows 使用 PyROOT 时另装 CERN ROOT。两份锁定 6.40.04 的 Day17 复算须使用该版本。
+# 使用 pip 版时在未加载系统 ROOT 的终端运行，避免混用两个版本的动态库。
+# 按需另装系统工具。公式渲染使用 Pandoc，PDF 工作流还会调用 Poppler 和 TeX。

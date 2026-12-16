@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # Report QA capability acceptance SOP
 
-Contract: report-qa-capabilities / 1
+Contract: report-qa-capabilities / 2
 
 ## Report structure
 
@@ -191,7 +191,7 @@ Contract: report-qa-capabilities / 1
     {
       "artifact": "log",
       "lineage": "local-unittest-run",
-      "locator": "final summary: Ran 93 tests; OK"
+      "locator": "final summary: Ran 100 tests; OK"
     }
   ],
   "type": "claim"

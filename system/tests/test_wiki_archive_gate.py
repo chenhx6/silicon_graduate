@@ -34,6 +34,41 @@ class ArchiveGateTests(unittest.TestCase):
         }), encoding="utf-8")
         return artifact, manifest
 
+    def test_manifest_revision_checks_successor_and_original_bytes(self):
+        root = self.make_repo()
+        artifact, manifest = self.make_manifest(root)
+        snapshot = artifact.with_name("original.png")
+        snapshot.write_bytes(artifact.read_bytes())
+        original_hash = sha256(snapshot)
+        artifact.write_bytes(b"a revised figure")
+        registry = root / "system/archives/input-versions.json"
+        registry.parent.mkdir(parents=True)
+        record = {"current_sha256": sha256(artifact),
+                  "snapshots": {original_hash: snapshot.relative_to(root).as_posix()}}
+        registry.write_text(json.dumps({artifact.relative_to(root).as_posix(): record}))
+
+        def check():
+            return run_check(root, [str(manifest)], full=False)
+
+        self.assertTrue(check()["ok"])
+        artifact.write_bytes(b"unregistered revision")
+        self.assertFalse(check()["ok"])
+        artifact.write_bytes(b"a revised figure")
+        snapshot.write_bytes(b"tamper")
+        self.assertFalse(check()["ok"])
+        snapshot.write_bytes(b"figure")
+        data = json.loads(manifest.read_bytes())
+        data["files"][0]["size"] += 1
+        manifest.write_text(json.dumps(data))
+        self.assertEqual(check()["failures"][0]["kind"], "size")
+        data["files"][0]["size"] -= 1
+        manifest.write_text(json.dumps(data))
+        snapshot.replace(root / "original.png")
+        self.assertFalse(check()["ok"])
+        record["snapshots"][original_hash] = "raw/../original.png"
+        registry.write_text(json.dumps({artifact.relative_to(root).as_posix(): record}))
+        self.assertFalse(check()["ok"])
+
     def test_source_hash_and_manifest_pass(self):
         root = self.make_repo()
         _, manifest = self.make_manifest(root)

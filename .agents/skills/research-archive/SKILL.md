@@ -18,6 +18,12 @@ the source.
 
 ## Workflow
 
+Before acquiring a work, use `python3 system/scripts/wiki_lookup.py find --mode cite`
+with its DOI, arXiv ID or title. After durable writes and verification, pass the
+changed repository-relative paths to `python3 system/scripts/wiki_refresh.py notify`.
+Use the [shared query workflow](../../../system/workflows/query.md) to reconcile
+the catalogue and bibliography within the authorized maintenance scope.
+
 1. Choose a stable `raw/` destination before downloading or generating a
    source-dependent artifact.
    - Papers: `raw/papers/gpt/learning-daily/<date>-<topic>/`

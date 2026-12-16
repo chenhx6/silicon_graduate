@@ -4,7 +4,7 @@ title: "P–ADO 原全套精度矩阵的七条谱线响应续证"
 title_original: "Frozen P–ADO validation matrix with seven additional measured-line response checks"
 aliases: [PADO December 10 validation ledger, PADO original suite response update]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,14 @@ tags: [pado, mixing-ratio, validation, detector-response]
 ---
 
 # P–ADO 原全套精度矩阵的七条谱线响应续证
+
+## Bibliographic Record
+
+Frozen original two-geometry, two-error-tier validation suite and measured-line responses。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/validation-20261210/manifest.json)，共 3 项。
+
+## Scope and Reading Depth
+
+核对 40 个注入用例及实测表与原版的对应关系，逐线记录条件响应。
 
 ## Summary
 

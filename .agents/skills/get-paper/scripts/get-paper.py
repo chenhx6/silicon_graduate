@@ -25,6 +25,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 from collections import Counter
+from contextlib import nullcontext
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from functools import lru_cache
@@ -32,6 +33,12 @@ from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
 from typing import Any
 
+
+WIKI_ROOT = next((base for base in Path(__file__).resolve().parents
+                  if (base / "system/scripts/paper_download.py").is_file()), None)
+if WIKI_ROOT:
+    sys.path.insert(0, str(WIKI_ROOT / "system/scripts"))
+    import paper_download
 
 USER_AGENT = "wiki-get-paper/1.0"
 MAX_METADATA_BYTES = 32 * 1024 * 1024
@@ -376,7 +383,9 @@ def merge_paper(target: Paper, incoming: Paper) -> Paper:
 
 def same_paper(left: Paper, right: Paper) -> bool:
     if left.arxiv_id and right.arxiv_id:
-        return left.arxiv_id.split("v")[0] == right.arxiv_id.split("v")[0]
+        if left.doi and right.doi and left.doi.casefold() != right.doi.casefold():
+            return False
+        return left.arxiv_id.casefold() == right.arxiv_id.casefold()
     if left.doi and right.doi:
         return left.doi.casefold() == right.doi.casefold()
     if not left.title or normalize_title(left.title) != normalize_title(right.title):
@@ -772,6 +781,10 @@ def extract_zip(blob: bytes, destination: Path, max_bytes: int, max_files: int) 
     return files
 
 
+def complete_pdf(blob: bytes) -> bool:
+    return blob.startswith(b"%PDF-") and b"%%EOF" in blob[-1024:]
+
+
 def extract_artifact(
     blob: bytes,
     *,
@@ -790,7 +803,7 @@ def extract_artifact(
     try:
         if "text/html" in content_type or blob.lstrip()[:64].lower().startswith((b"<!doctype", b"<html")):
             raise GetPaperError("上游返回 HTML 而非论文源码或 PDF")
-        if blob.startswith(b"%PDF"):
+        if complete_pdf(blob):
             (staging / "paper.pdf").write_bytes(blob)
             result = {"kind": "pdf", "files": ["paper.pdf"], "main_tex": None}
         elif "application/pdf" in content_type:
@@ -818,6 +831,8 @@ def extract_artifact(
             result = {"kind": "plain", "files": [target.name], "main_tex": "source.tex"}
         else:
             raise GetPaperError(f"无法识别下载内容类型: {content_type or 'unknown'}")
+        if not result['files']:
+            raise GetPaperError("下载的归档为空")
         result["tree_sha256"] = directory_digest(staging)
         if destination.exists():
             if destination.is_dir():
@@ -1056,6 +1071,8 @@ def download_arxiv_source(
 
 def download_pdf(url: str, destination: Path, *, force: bool) -> dict[str, Any]:
     blob, metadata = request_bytes(url, timeout=90, attempts=3, max_bytes=MAX_ARTIFACT_BYTES)
+    if not complete_pdf(blob):
+        raise GetPaperError("PDF 文件头或结束标志缺失")
     result = extract_artifact(
         blob,
         content_type=metadata.get("content_type", ""),
@@ -1127,7 +1144,7 @@ def download_raw_candidates(urls: list[str], destination: Path, *, force: bool) 
         for index, url in enumerate(urls, start=1):
             blob, metadata = request_bytes(url, timeout=120, attempts=1, max_bytes=None, unrestricted=True)
             content_type = metadata.get("content_type", "").casefold()
-            is_pdf = blob.startswith(b"%PDF") or "application/pdf" in content_type
+            is_pdf = complete_pdf(blob) and not metadata.get("http_error")
             suffix = ".pdf" if is_pdf else (".html" if "html" in content_type or blob.lstrip().startswith(b"<") else ".bin")
             name = "paper.pdf" if is_pdf and not pdf_found else f"response-{index:03d}{suffix}"
             (staging / name).write_bytes(blob)
@@ -1170,18 +1187,29 @@ def write_raw_manifest(output_root: Path, payload: dict[str, Any]) -> Path:
     destination = Path(str(payload.get("path") or "")).resolve()
     artifact = payload.get("artifact") if isinstance(payload.get("artifact"), dict) else {}
     files: list[dict[str, Any]] = []
+    main_file = artifact.get('main_tex') or 'paper.pdf'
+    responses = {response['file']: response for response in artifact.get('responses', [])}
     if destination.is_dir():
         for path in sorted(candidate for candidate in destination.rglob("*") if candidate.is_file()):
             try:
-                relative = path.relative_to(Path.cwd().resolve()).as_posix()
+                relative = path.relative_to(WIKI_ROOT or Path.cwd().resolve()).as_posix()
             except ValueError:
                 relative = str(path)
+            if path == output_root / 'manifest.json':
+                continue
             data = path.read_bytes()
+            role = 'metadata'
+            if path == destination / 'source' / main_file:
+                role = 'main'
+            elif artifact.get('main_tex') and path.is_relative_to(destination / 'source'):
+                role = 'supplement'
             files.append({
                 "path": relative,
                 "sha256": hashlib.sha256(data).hexdigest(),
                 "size": len(data),
                 "source": str(artifact.get("kind") or "raw-pull"),
+                "role": role,
+                "source_url": responses.get(path.name, {}).get('retrieval_url') or artifact.get('retrieval_url'),
             })
     manifest = {
         "archive_type": "research-archive-v1",
@@ -1190,10 +1218,11 @@ def write_raw_manifest(output_root: Path, payload: dict[str, Any]) -> Path:
         "acquisition_context": "evidence-check",
         "learning_candidate": True,
         "learning_topic": str(payload.get("paper", {}).get("title") or "paper retrieval"),
-        "collection_reason": "Complete raw-pull response set for local source audit.",
+        "collection_reason": "Paper retrieval for local source audit.",
+        "source_url": artifact.get("retrieval_url") or payload["paper"].get("url"),
         "identifier": payload.get("identifier"),
         "citation": payload.get("paper"),
-        "full_text_obtained": bool(artifact.get("pdf_found")),
+        "full_text_obtained": bool(artifact.get("pdf_found") or artifact.get("kind") == "pdf" or artifact.get("main_tex")),
         "files": files,
     }
     path = output_root / "manifest.json"
@@ -1257,8 +1286,61 @@ def load_cached_payload(destination: Path, task: str) -> dict[str, Any]:
     )
     payload["reused"] = True
     payload["path"] = str(destination)
-    write_json(metadata_path, payload)
     return payload
+
+
+def work_identity(identifier: str) -> str:
+    arxiv = arxiv_id_from_text(identifier)
+    if arxiv:
+        return "arxiv:" + arxiv.casefold()
+    doi = doi_from_text(identifier)
+    if doi:
+        return "doi:" + doi.casefold()
+    raise GetPaperError(f"无法解析标识符: {identifier}")
+
+
+def previous_download(receipt: Path) -> Path | None:
+    # notify() may still be queued, and temporary runs are outside the catalogue.
+    try:
+        record = json.loads(receipt.read_text(encoding="utf-8"))
+        directory = (WIKI_ROOT / record["directory"]).resolve()
+        if directory.is_relative_to(WIKI_ROOT):
+            digest = hashlib.sha256((directory / "metadata.json").read_bytes()).hexdigest()
+            if digest == record["sha256"]:
+                return directory
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return None
+
+
+def cached_download(destination, receipt, task, identity, source_required, raw_pull):
+    previous = previous_download(receipt) if receipt else None
+    target = destination
+    for directory in dict.fromkeys([destination, previous]):
+        if not directory or not (directory / 'metadata.json').is_file():
+            continue
+        try:
+            cached = load_cached_payload(directory, task)
+            if work_identity(cached.get('identifier') or '') != identity:
+                raise GetPaperError(f"输出目录标识符冲突: {directory}")
+        except GetPaperError:
+            if directory == destination:
+                raise
+            continue
+        artifact = cached.get('artifact') or {}
+        # Legacy DOI caches could contain an arXiv download instead of the journal paper.
+        preprint = identity.startswith('doi:') and (
+            artifact.get('main_tex') or arxiv_id_from_text(artifact.get('retrieval_url') or '')
+        )
+        if not preprint and artifact.get('main_tex') and not raw_pull:
+            return cached, directory
+        if not preprint and not source_required and 'paper.pdf' in artifact.get('files', []):
+            if complete_pdf((directory / 'source/paper.pdf').read_bytes()):
+                return cached, directory
+        if directory == destination:
+            suffix = '-source' if source_required else '-retry'
+            target = destination.with_name(destination.name + suffix)
+    return None, target
 
 
 def fetch_paper(
@@ -1271,18 +1353,73 @@ def fetch_paper(
     max_extract_bytes: int,
     max_files: int,
     raw_pull: bool = False,
+    candidate: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    destination = output_root / folder_for_identifier(identifier)
-    metadata_path = destination / "metadata.json"
-    if metadata_path.exists() and not force:
-        return load_cached_payload(destination, task)
-    paper = metadata_for_identifier(identifier)
-    if paper is None:
-        raise GetPaperError(f"无法解析标识符或取得元数据: {identifier}")
-    arxiv_id = paper.arxiv_id or arxiv_id_from_text(identifier)
+    identity = work_identity(identifier)
+    lock = paper_download.work_lock(WIKI_ROOT, identity) if WIKI_ROOT else nullcontext()
+    with lock as receipt:
+        destination = output_root / folder_for_identifier(identifier)
+        arxiv = arxiv_id_from_text(identifier)
+        doi = '' if arxiv else identity.removeprefix('doi:')
+        source_required = not pdf_fallback or 'arxiv.org/src/' in identifier.lower()
+        if WIKI_ROOT:
+            candidate = candidate or {}
+            hit = paper_download.local_pdf(WIKI_ROOT, doi=doi, arxiv=(arxiv or '').lower(),
+                                           title=candidate.get('title'), authors=candidate.get('authors'))
+            if hit and not force and not source_required:
+                return reused_pdf(identifier, task, hit)
+        if not force:
+            cached, destination = cached_download(destination, receipt, task, identity, source_required, raw_pull)
+            if cached:
+                return cached
+        archive = WIKI_ROOT and destination.resolve().is_relative_to(WIKI_ROOT / 'raw')
+        if archive and destination.exists() and any(destination.iterdir()):
+            raise GetPaperError(f"保留已有归档，请指定新目录: {destination}")
+        paper = metadata_for_identifier(identifier)
+        if paper is None:
+            raise GetPaperError(f"无法解析标识符或取得元数据: {identifier}")
+        if doi and paper.doi and work_identity(paper.doi) != identity:
+            raise GetPaperError("返回元数据 DOI 与请求不符")
+        if arxiv and paper.arxiv_id and paper.arxiv_id.casefold() != arxiv.casefold():
+            raise GetPaperError("返回元数据 arXiv 版本与请求不符")
+        if WIKI_ROOT and paper.title and paper.authors:
+            hit = paper_download.local_pdf(WIKI_ROOT, doi=doi, arxiv=(arxiv or '').lower(),
+                                           title=paper.title, authors=paper.authors)
+            if hit and not force and not source_required:
+                return reused_pdf(identifier, task, hit)
+        payload = acquire_paper(identifier, paper, destination, task, pdf_fallback, force,
+                                max_extract_bytes, max_files, raw_pull)
+        if receipt and destination.resolve().is_relative_to(WIKI_ROOT):
+            directory = destination.resolve()
+            paths = [directory / 'metadata.json']
+            artifact = payload.get('artifact') or {}
+            paths.extend(directory / 'source' / name for name in artifact.get('files', []))
+            if payload.get('manifest_path'):
+                paths.append(Path(payload['manifest_path']))
+            if artifact.get('main_tex') or artifact.get('pdf_found') or artifact.get('kind') == 'pdf':
+                write_json(receipt, {'directory': directory.relative_to(WIKI_ROOT).as_posix(),
+                                     'sha256': hashlib.sha256(paths[0].read_bytes()).hexdigest()})
+            paper_download.notify_archive(WIKI_ROOT, paths)
+        return payload
+
+
+def reused_pdf(identifier, task, hit):
+    path = WIKI_ROOT / hit['path']
+    paper = {key: hit.get(key) for key in ('title', 'authors', 'year', 'doi', 'arxiv')}
+    return {'schema_version': 1, 'identifier': identifier, 'reused': True, 'paper': paper,
+            'task': task, 'task_sha256': hashlib.sha256(task.encode()).hexdigest(),
+            'relevance_score': relevance_score(task, paper.get('title') or '', ''),
+            'path': str(path), 'local_path': hit['path'], 'match_basis': hit.get('match_basis'),
+            'source_kind': 'pdf', 'artifact': {'kind': 'pdf', 'sha256': hit['sha256'],
+                                              'bytes': path.stat().st_size, 'main_tex': None}}
+
+
+def acquire_paper(identifier, paper, destination, task, pdf_fallback, force,
+                  max_extract_bytes, max_files, raw_pull):
+    metadata_path = destination / 'metadata.json'
+    arxiv_id = arxiv_id_from_text(identifier)
     if arxiv_id:
         paper.arxiv_id = arxiv_id
-    destination.mkdir(parents=True, exist_ok=True)
     payload: dict[str, Any] = {
         "schema_version": 1,
         "identifier": identifier,
@@ -1309,15 +1446,19 @@ def fetch_paper(
             errors.append(f"arXiv source: {sanitized_error(error)}")
     if payload["artifact"] is None and raw_pull:
         try:
-            doi = doi_from_text(identifier) or paper.doi
-            candidates = publisher_candidate_urls(doi, paper) if doi else [v for v in (paper.pdf_url, paper.oa_url) if v]
+            doi = None if arxiv_id else doi_from_text(identifier) or paper.doi
+            candidates = publisher_candidate_urls(doi, paper) if doi else [f'https://arxiv.org/pdf/{arxiv_id}']
+            if doi:
+                candidates = [url for url in candidates if not arxiv_id_from_text(url)]
             if candidates:
                 payload["artifact"] = download_raw_candidates(candidates, destination / "source", force=force)
                 payload["source_kind"] = payload["artifact"]["kind"]
         except (GetPaperError, OSError) as error:
             errors.append(f"raw pull: {sanitized_error(error)}")
     if payload["artifact"] is None and pdf_fallback:
-        pdf_url = paper.pdf_url or paper.oa_url
+        pdf_url = f'https://arxiv.org/pdf/{arxiv_id}' if arxiv_id else paper.pdf_url or paper.oa_url
+        if pdf_url and not arxiv_id and arxiv_id_from_text(pdf_url):
+            raise GetPaperError("仅发现 arXiv 版本，请按 arXiv ID 获取预印本")
         if pdf_url:
             try:
                 payload["artifact"] = download_pdf(pdf_url, destination / "source", force=force)
@@ -1329,8 +1470,13 @@ def fetch_paper(
     payload["errors"] = errors
     payload["path"] = str(destination)
     write_json(metadata_path, payload)
-    if raw_pull:
-        payload["manifest_path"] = str(write_raw_manifest(output_root, payload))
+    if raw_pull or (WIKI_ROOT and destination.resolve().is_relative_to(WIKI_ROOT / 'raw')):
+        output_root = destination.parent
+        lock = paper_download.work_lock(WIKI_ROOT, 'manifest:' + str(output_root.resolve())) if WIKI_ROOT else nullcontext()
+        with lock:
+            if (output_root / 'manifest.json').exists():
+                output_root = destination
+            payload["manifest_path"] = str(write_raw_manifest(output_root, payload))
     return payload
 
 def output_manifest_path(output: str | None) -> Path | None:
@@ -1379,6 +1525,7 @@ def command_search(args: argparse.Namespace) -> int:
                         max_extract_bytes=args.max_extract_bytes,
                         max_files=args.max_files,
                         raw_pull=args.raw_pull,
+                        candidate=result,
                     )
                 )
             except GetPaperError as error:

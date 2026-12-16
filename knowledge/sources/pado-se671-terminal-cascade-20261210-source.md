@@ -4,7 +4,7 @@ title: "⁸⁰Se 671.8 keV 的终端门、中间光子全迹与单点幅比"
 title_original: "Se-671.8 terminal gate and intermediate-photon marginalization"
 aliases: [Se 671.8 clean 665.8 gate, Se 671.8 traced photon]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, gamma-cascade, coincidence, confidence-set]
 ---
 
 # ⁸⁰Se 671.8 keV 的终端门、中间光子全迹与单点幅比
+
+## Bibliographic Record
+
+Se-671.8 conditional terminal-gate analysis and independently replayed interval certificates。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/se671-cascade/manifest.json)，共 9 项。
 
 ## Summary
 

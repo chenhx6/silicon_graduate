@@ -4,7 +4,7 @@ title: "单点 P–ADO 的整格拟合、邻域精度及 Pr 747.3 前后门"
 title_original: "Complete rounded-bin fits, neighborhood precision and alternative coincidence gates in P–ADO"
 aliases: [Se exact terminal image, Se 0.004 mean-robust report, Pr 747 upstream and downstream gate]
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: reproducible-local-research
@@ -22,6 +22,14 @@ tags: [pado, se80, pr135, confidence, discrete-readout]
 
 # 单点 P–ADO 的整格拟合、邻域精度及 Pr 747.3 前后门
 
+## Bibliographic Record
+
+P–ADO rounded precision and original Pr gates package, 2026-12-13。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-rounded-certificates-20261213/manifest.json)，共 110 项。
+
+## Scope and Reading Depth
+
+核对硒的印刷格、相关性限制和镨的原门证据，按各自主张保留适用条件。
+
 ## Summary
 
 Se 783.5 的清洁三门等有效保留候选在两项真均值各偏离公布值 0.004 时保住原 20% 严格窄报率。原两项边缘标准误、原角组、完整取向及布居约束均沿用。Pr 747.3 另核前后门拟合和原有效曝光的校准界。原全套仍未通过。 [中文报告、稿件与复现](../../raw/writing/pado/20261201-research/response-profile-study/pado-se-rounded-certificates-20261213/README.md)
@@ -37,3 +45,7 @@ Se 783.5 的清洁三门等有效保留候选在两项真均值各偏离公布�
 ## Competing Interpretations and Limitations
 
 Se 的局部通过要求指定候选响应，与原实验联合误差仍待核查。部分其它舍入格的固定概率随机化只在报告构造中使用。完整印刷真均值格的样本搜索结果接近门槛，未同时给全域覆盖和逐态严格功效。Pr 的纯 E2 工件用于独立响应资格审计，未参与目标量似然。O09 原同律反证和两原角组 40 档、补充 40 档及三核 25 条逐行对账保持。
+
+## Extracted Pages
+
+原格与邻域证书、全域对偶、原谱选门的对应文件见 Key Results。

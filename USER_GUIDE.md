@@ -8,6 +8,12 @@
 
 本文件是快速使用指南。需要了解目录层级、证据术语、人工审阅、project、写作准备和可复制提示词时，请查看 [USER_GUIDE_DETAIL.md](USER_GUIDE_DETAIL.md)。
 
+## Ubuntu 24.04 与 WSL2 部署
+
+在完整仓库的根目录运行 `bash setup.sh`。安装完成后重新打开 Bash，运行 `bash setup.sh --check` 可复查环境。日常安装 Python 包使用 `python -m pip install 包名`。首次启动 Codex 时按提示登录并用 `/hooks` 核对项目钩子。
+
+历史复算按[原件归档流程](system/workflows/research-archive.md)核对输入版本。旧清单引用的题设可通过[版本登记](system/archives/input-versions.json)定位到保留原哈希的快照。
+
 ## 1. 目录怎么理解
 
 ```text
@@ -40,6 +46,10 @@ SHA-256，多文件用 `manifest.json`。每日运行和发布预检自动检查
 Agent 在找文献或获取原件前，按 [本地文献馆藏](system/workflows/local-literature-archive.md)
 先核对已有材料、实际版本和附件；这是内部研究能力，无需用户操作检索界面。
 目录登记不代表已学习，也不改变原件或既有阅读记录。
+
+你可以直接描述物理问题。Codex 会先找我们已有的方法、反例和数据，核对适用条件，
+再针对缺口联网查证。手动加入文献后由会话观察和下次对账更新馆藏，已核实的公开
+条目在授权维护时进入共用书目。详见[知识检索与引用](USER_GUIDE_DETAIL.md#6-how-to-ask-knowledge-questions--如何提问)。
 
 同一会议卷中的不同章可共用原件 PDF。章级来源以 `raw_pdf_pages`
 记录从 1 起的 PDF 页段，保留各自的作品标识，并使用相同的原件哈希。
@@ -352,7 +362,7 @@ git push origin HEAD:main
 
 ## 8. 自动 lint
 
-Markdown、LaTeX 与 PDF 的文档检查入口见 [documents_QA](.agents/skills/documents-qa/SKILL.md)。Stop Hook 按本轮新增语法诊断触发修复。从钩子消息中的 `*-qa.json` 核对当前结果和工具异常的发生阶段。报告快检结果保存在本轮临时目录。
+[documents_QA](.agents/skills/documents-qa/SKILL.md) 按本轮文件内容的变化检查 Markdown、LaTeX。重点检查表格竖线转义、列数、公式渲染和乱码。`Stop` 钩子按新增问题触发修复，从 `*-qa.json` 查看本轮结果和工具异常的发生阶段。
 
 归档编辑 hook 核验本轮指定或 Git 发现的相关变动。推送前的发布预检还会复核所有必归档来源和生效的归档清单。
 

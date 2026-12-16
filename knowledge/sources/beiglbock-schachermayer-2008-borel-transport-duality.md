@@ -5,7 +5,7 @@ title_original: "Duality for Borel measurable cost functions"
 authors: ["Mathias Beiglböck", "Walter Schachermayer"]
 aliases: [Beiglbock Schachermayer transport duality, arXiv 0807.1468]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: theory
@@ -27,6 +27,14 @@ tags: [optimal-transport, statistical-inference, pado]
 
 本次直接读取 arXiv:0807.1468v1（2008 年 7 月 9 日）的 PDF 第 1–4 页。用于确认两个边缘固定、联合律未知时，最坏触发概率的对偶形式。刊版为 *Transactions of the American Mathematical Society* 363, 4203–4224（2011），DOI 10.1090/S0002-9947-2011-05174-3。
 
+## Scope and Reading Depth
+
+本页覆盖原文第 2 页的定理陈述及其适用条件。
+
+## Summary
+
+在下列条件下可用一维对偶势给出输运代价的界，具体构造仍需验证可积性。
+
 ## Key Results
 
 | ID | 陈述 | claim_kind | evidence_level | locator |
@@ -37,3 +45,7 @@ tags: [optimal-transport, statistical-inference, pado]
 ## Competing Interpretations and Limitations
 
 该定理适用于本课题固定边缘的有界触发概率。用它构造具体置信规则仍需验证所用的 Borel 可测性、物理域、覆盖和严格重复。对归档原文的引用只涵盖上述定位。最优得分的正部以及响应区间的特化论证另见 [[pado-se783-continuous-frontier-20261209-source]]。
+
+## Extracted Pages
+
+arXiv 0807.1468v1，第 2 页定理 1、式 (3)、引理 1.1 和定理 2。

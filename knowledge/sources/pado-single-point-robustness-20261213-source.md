@@ -4,7 +4,7 @@ title: "单点 P–ADO 的原印刷精度、门保留率与定量极限"
 title_original: "Rounded single-point P–ADO inference, gate retention and strict precision bounds"
 aliases: [PADO rounded full mean bin, PADO gate yield precision, Se cascade closure, N09 precision bound]
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: reproducible-local-research
@@ -21,6 +21,14 @@ tags: [pado, mixing-ratio, confidence-coverage, se80, pr135, au187]
 ---
 
 # 单点 P–ADO 的原印刷精度、门保留率与定量极限
+
+## Bibliographic Record
+
+PADO original input robustness package, 2026-12-13。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-point-robustness-20261213/manifest.json)，共 131 项。
+
+## Scope and Reading Depth
+
+核对原读数、产额盒、角对计数与优化界，条件模型沿用原分析设置。
 
 ## Summary
 
@@ -41,3 +49,7 @@ tags: [pado, mixing-ratio, confidence-coverage, se80, pr135, au187]
 ## Competing Interpretations and Limitations
 
 表的全域覆盖与给定真均值窗的严格窄报是两项结论。候选表用原公布值作设计参考，其误差保证适用于表冻结后的抽样律。用同次两数自适应选择模型或表需要对整体选择过程校准。数值拟合外包合并了相容的全部全局中心。原 Se 角比、偏振分选权及联合误差未核，三门等权的逐窗标量保留比也须有原记录。原题仍只使用目标两量。原整数 40 档为四可达、三十六排除，补充半整数 40 档为十三可达、二十七排除，三核逐行台账 25 条。 [独立审稿](../../raw/writing/pado/20261201-research/response-profile-study/pado-single-point-robustness-20261213/peer-review/review.md)
+
+## Extracted Pages
+
+窄盒、原格、原角计数和优化证书分别见 Key Results 的文件定位。

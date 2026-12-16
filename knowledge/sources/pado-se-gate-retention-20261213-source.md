@@ -4,7 +4,7 @@ title: "⁸⁰Se 783.5 keV 的门保留率、分母与原图核验"
 title_original: "Gate retention and denominator provenance for the 80Se 783.5 keV P–ADO point"
 aliases: [Se gate survival, Se pair denominator, Se Kr polarization replay]
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: public-source-retrieval-audit
@@ -21,6 +21,10 @@ tags: [pado, se80, count-provenance, coincidence-response]
 ---
 
 # ⁸⁰Se 783.5 keV 的门保留率、分母与原图核验
+
+## Scope and Reading Depth
+
+核对原图、角分布比与偏振的分母定义，并比较共同母样本的候选门保留率。
 
 ## Summary
 
@@ -42,3 +46,7 @@ tags: [pado, se80, count-provenance, coincidence-response]
 ## Bibliographic Record
 
 Biswas 等，*Physics Letters B* **881**, 140929，DOI `10.1016/j.physletb.2026.140929`，主文 PDF 第 2–4、7 页及刊补第 3–4、13、16 页。Rajbanshi 2025 Kr 刊补 PDF 第 10、13 页。Rahaman 2026 `014309-3`、`014309-4`。BrIccFO `Z=34, E2, 665.8 keV`，`Tot` 表及其邻能点/No Hole 变体。
+
+## Extracted Pages
+
+图谱和计数口径见 Bibliographic Record，各候选的复算位置列在 Key Results。

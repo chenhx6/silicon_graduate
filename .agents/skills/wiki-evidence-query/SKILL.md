@@ -68,6 +68,15 @@ description: >-
 
 ## Knowledge-source routing
 
+Use `python3 system/scripts/wiki_lookup.py find --query 'scientific question'`
+at the first scientific decision, including during coding. Use `--mode research`
+for authorized synthesis or exploration and `--mode cite --doi DOI` for an
+identified work. Open the current passages, recover applicable constraints,
+failed attempts and contrary evidence, and trace important claims to the
+original. Follow [the shared workflow](../../../system/workflows/query.md)
+for external checks, acquisition and writeback. Pass verified locations and
+remaining gaps to any subtask.
+
 - **Wiki-grounded:** use source, nucleus, band, concept, observable, project,
   and synthesis pages for personalized and traceable context. Claims described
   as Wiki-grounded must match the current record and its source/locator status.

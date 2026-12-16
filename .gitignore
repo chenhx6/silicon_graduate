@@ -66,8 +66,25 @@ raw/code/PDM/analysis/*
 tmp/
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+/venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+.coverage.*
+node_modules/
 .trash/
 .qmd/
+# Local environment settings and credentials. Keep shareable templates visible.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
 # Agent-local catalogue, extracted full text and derived search database
 /.agents/local-literature/
 /outputs/literature-acquisition/20261107-local-literature-publication.local.json

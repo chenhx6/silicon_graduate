@@ -1,0 +1,4992 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-inject-virtual-20261216",
+  "title": "P-ADO 单次注入的似然投影与混合比对照",
+  "version": "3.3.0",
+  "artifacts": [
+    {
+      "id": "excel",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/cal_p_ado/inject_virtual.xlsx",
+      "kind": "data"
+    },
+    {
+      "id": "program",
+      "path": "raw/writing/pado/Upload/p_ado/main.py",
+      "kind": "data"
+    },
+    {
+      "id": "statistics",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/YAnalysis.py",
+      "kind": "data"
+    },
+    {
+      "id": "plots",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/YPlot.py",
+      "kind": "data"
+    },
+    {
+      "id": "notebook",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/inject_virtual.ipynb",
+      "kind": "data"
+    },
+    {
+      "id": "abc",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_ABC.csv",
+      "kind": "data"
+    },
+    {
+      "id": "comparison",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_comparison.csv",
+      "kind": "data"
+    },
+    {
+      "id": "hdi125",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_HDI.csv",
+      "kind": "data"
+    },
+    {
+      "id": "hdi26",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_HDI.csv",
+      "kind": "data"
+    },
+    {
+      "id": "diagnostics",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_jacobian.csv",
+      "kind": "data"
+    },
+    {
+      "id": "branches",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_branches.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/atlas.py",
+      "kind": "data"
+    },
+    {
+      "id": "export",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/export_cases.py",
+      "kind": "data"
+    },
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "front",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/front.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "angle",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/angle.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "delta",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/delta.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "compare-angle",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/compare-angle.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "compare-delta",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/compare-delta.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "fig0",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig1",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig2",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig3",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig4",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig5",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig6",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig7",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig8",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig9",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig10",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig11",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig12",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig13",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig14",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig15",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig16",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig17",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig18",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig19",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig20",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig21",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig22",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig23",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig24",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig25",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig26",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig27",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig28",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig29",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig30",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig31",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig32",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig33",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig34",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig35",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig36",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig37",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig38",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig39",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig40",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig41",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.1_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig42",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig43",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig44",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig45",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig46",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig47",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig48",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig49",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig50",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig51",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig52",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig53",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig54",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig55",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig56",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig57",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig58",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig59",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig60",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig61",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig62",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig63",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig64",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig65",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig66",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig67",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig68",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig69",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig70",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig71",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig72",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig73",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig74",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig75",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig76",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig77",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig78",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig79",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig80",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig81",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig82",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig83",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+0.5_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig84",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig85",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig86",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig87",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig88",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig89",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig90",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig91",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig92",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig93",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig94",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig95",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig96",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig97",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig98",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig99",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig100",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig101",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig102",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig103",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig104",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig105",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig106",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig107",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig108",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig109",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig110",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig111",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig112",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig113",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig114",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig115",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig116",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig117",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig118",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig119",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig120",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig121",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig122",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig123",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig124",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig125",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+10_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig126",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig127",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig128",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig129",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig130",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig131",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig132",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig133",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig134",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig135",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig136",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig137",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig138",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig139",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig140",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig141",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig142",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig143",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig144",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig145",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig146",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig147",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig148",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig149",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig150",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig151",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig152",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig153",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig154",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig155",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig156",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig157",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig158",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig159",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig160",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig161",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig162",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig163",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig164",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig165",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig166",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig167",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+1_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig168",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig169",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig170",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig171",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig172",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig173",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig174",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig175",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig176",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig177",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig178",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig179",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig180",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig181",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig182",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig183",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig184",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig185",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig186",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig187",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig188",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig189",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig190",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig191",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig192",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig193",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig194",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig195",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig196",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig197",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig198",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig199",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig200",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig201",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig202",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig203",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig204",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig205",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig206",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig207",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig208",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig209",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta+5_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig210",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig211",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig212",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig213",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig214",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig215",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig216",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig217",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig218",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig219",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig220",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig221",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig222",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig223",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig224",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig225",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig226",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig227",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig228",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig229",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig230",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig231",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig232",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig233",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig234",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig235",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig236",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig237",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig238",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig239",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig240",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig241",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig242",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig243",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig244",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig245",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig246",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig247",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig248",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig249",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig250",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig251",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.1_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig252",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig253",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig254",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig255",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig256",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig257",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig258",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig259",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig260",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig261",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig262",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig263",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig264",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig265",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig266",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig267",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig268",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig269",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig270",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig271",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig272",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig273",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig274",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig275",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig276",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig277",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig278",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig279",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig280",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig281",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig282",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig283",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig284",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig285",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig286",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig287",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig288",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig289",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig290",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig291",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig292",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig293",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-0.5_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig294",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig295",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig296",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig297",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig298",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig299",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig300",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig301",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig302",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig303",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig304",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig305",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig306",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig307",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig308",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig309",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig310",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig311",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig312",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig313",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig314",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig315",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig316",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig317",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig318",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig319",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig320",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig321",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig322",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig323",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig324",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig325",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig326",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig327",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig328",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig329",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig330",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig331",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig332",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig333",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig334",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig335",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-10_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig336",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig337",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig338",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig339",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig340",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig341",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig342",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig343",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig344",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig345",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig346",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig347",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig348",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig349",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig350",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig351",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig352",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig353",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig354",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig355",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig356",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig357",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig358",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig359",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig360",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig361",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig362",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig363",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig364",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig365",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig366",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig367",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig368",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig369",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig370",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig371",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig372",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig373",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig374",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig375",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig376",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig377",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-1_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig378",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig379",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig380",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig381",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig382",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig383",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig384",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig385",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig386",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig387",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig388",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig389",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig390",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig391",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig392",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig393",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig394",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig395",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig396",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig397",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig398",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS125_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig399",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_01_p_ado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig400",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig401",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig402",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig403",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig404",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig405",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig406",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig407",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig408",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig409",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_angle_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig410",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_ABC.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig411",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_L.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig412",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_PDM.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig413",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_gate.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig414",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig415",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig416",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig417",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig418",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig419",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta-5_thetaS26_delta_s_best.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig420",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_median_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig421",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_median_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig422",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_median_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig423",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_mode_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig424",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_mode_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig425",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_PDM_mode_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig426",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_median_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig427",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_median_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig428",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_median_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig429",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_mode_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig430",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_mode_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig431",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_mode_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig432",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig433",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig434",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_global_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig435",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_global_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig436",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig437",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_angle_paired_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig438",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_median_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig439",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_median_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig440",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_median_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig441",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_mode_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig442",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_mode_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig443",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_PDM_mode_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig444",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_median_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig445",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_median_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig446",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_median_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig447",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_mode_bias.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig448",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_mode_direct.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig449",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_mode_intervals.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig450",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_gaussian_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig451",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_gaussian_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig452",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_global_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig453",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_global_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig454",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_hard_integral.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig455",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_delta_paired_hard_profile.png",
+      "kind": "figure"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "tmp/inject-compare-1216/build/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "plan",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261216-plan.md",
+      "kind": "data"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261216-inject-virtual/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261216-inject-virtual/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261216-inject-virtual/build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261216-inject-virtual/sop.md",
+      "kind": "generated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "analysis",
+      "title": "3. 三条主分析路径",
+      "heading": "3. 三条主分析路径",
+      "parent": null,
+      "artifact": "plan",
+      "node_ids": [
+        "analysis"
+      ]
+    },
+    {
+      "id": "report",
+      "title": "6. 引用 Notebook 图的 LaTeX 报告",
+      "heading": "6. 引用 Notebook 图的 LaTeX 报告",
+      "parent": null,
+      "artifact": "plan",
+      "node_ids": [
+        "report"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "analysis",
+      "reader_question": "三种投影与注入值相差多少？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "excel",
+        "program",
+        "statistics",
+        "plots",
+        "notebook",
+        "abc",
+        "comparison",
+        "hdi125",
+        "hdi26",
+        "diagnostics",
+        "branches",
+        "atlas",
+        "export"
+      ],
+      "presentation": "Notebook 原图及逐例统计",
+      "acceptance": [
+        "paired",
+        "injected",
+        "angle-contrast",
+        "split",
+        "pdm",
+        "zero",
+        "science-check"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "excel",
+        "program",
+        "statistics",
+        "plots",
+        "notebook",
+        "abc",
+        "comparison",
+        "hdi125",
+        "hdi26",
+        "diagnostics",
+        "branches",
+        "atlas",
+        "export"
+      ],
+      "outputs": [
+        "tex",
+        "front",
+        "angle",
+        "delta",
+        "compare-angle",
+        "compare-delta",
+        "fig0",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "fig10",
+        "fig11",
+        "fig12",
+        "fig13",
+        "fig14",
+        "fig15",
+        "fig16",
+        "fig17",
+        "fig18",
+        "fig19",
+        "fig20",
+        "fig21",
+        "fig22",
+        "fig23",
+        "fig24",
+        "fig25",
+        "fig26",
+        "fig27",
+        "fig28",
+        "fig29",
+        "fig30",
+        "fig31",
+        "fig32",
+        "fig33",
+        "fig34",
+        "fig35",
+        "fig36",
+        "fig37",
+        "fig38",
+        "fig39",
+        "fig40",
+        "fig41",
+        "fig42",
+        "fig43",
+        "fig44",
+        "fig45",
+        "fig46",
+        "fig47",
+        "fig48",
+        "fig49",
+        "fig50",
+        "fig51",
+        "fig52",
+        "fig53",
+        "fig54",
+        "fig55",
+        "fig56",
+        "fig57",
+        "fig58",
+        "fig59",
+        "fig60",
+        "fig61",
+        "fig62",
+        "fig63",
+        "fig64",
+        "fig65",
+        "fig66",
+        "fig67",
+        "fig68",
+        "fig69",
+        "fig70",
+        "fig71",
+        "fig72",
+        "fig73",
+        "fig74",
+        "fig75",
+        "fig76",
+        "fig77",
+        "fig78",
+        "fig79",
+        "fig80",
+        "fig81",
+        "fig82",
+        "fig83",
+        "fig84",
+        "fig85",
+        "fig86",
+        "fig87",
+        "fig88",
+        "fig89",
+        "fig90",
+        "fig91",
+        "fig92",
+        "fig93",
+        "fig94",
+        "fig95",
+        "fig96",
+        "fig97",
+        "fig98",
+        "fig99",
+        "fig100",
+        "fig101",
+        "fig102",
+        "fig103",
+        "fig104",
+        "fig105",
+        "fig106",
+        "fig107",
+        "fig108",
+        "fig109",
+        "fig110",
+        "fig111",
+        "fig112",
+        "fig113",
+        "fig114",
+        "fig115",
+        "fig116",
+        "fig117",
+        "fig118",
+        "fig119",
+        "fig120",
+        "fig121",
+        "fig122",
+        "fig123",
+        "fig124",
+        "fig125",
+        "fig126",
+        "fig127",
+        "fig128",
+        "fig129",
+        "fig130",
+        "fig131",
+        "fig132",
+        "fig133",
+        "fig134",
+        "fig135",
+        "fig136",
+        "fig137",
+        "fig138",
+        "fig139",
+        "fig140",
+        "fig141",
+        "fig142",
+        "fig143",
+        "fig144",
+        "fig145",
+        "fig146",
+        "fig147",
+        "fig148",
+        "fig149",
+        "fig150",
+        "fig151",
+        "fig152",
+        "fig153",
+        "fig154",
+        "fig155",
+        "fig156",
+        "fig157",
+        "fig158",
+        "fig159",
+        "fig160",
+        "fig161",
+        "fig162",
+        "fig163",
+        "fig164",
+        "fig165",
+        "fig166",
+        "fig167",
+        "fig168",
+        "fig169",
+        "fig170",
+        "fig171",
+        "fig172",
+        "fig173",
+        "fig174",
+        "fig175",
+        "fig176",
+        "fig177",
+        "fig178",
+        "fig179",
+        "fig180",
+        "fig181",
+        "fig182",
+        "fig183",
+        "fig184",
+        "fig185",
+        "fig186",
+        "fig187",
+        "fig188",
+        "fig189",
+        "fig190",
+        "fig191",
+        "fig192",
+        "fig193",
+        "fig194",
+        "fig195",
+        "fig196",
+        "fig197",
+        "fig198",
+        "fig199",
+        "fig200",
+        "fig201",
+        "fig202",
+        "fig203",
+        "fig204",
+        "fig205",
+        "fig206",
+        "fig207",
+        "fig208",
+        "fig209",
+        "fig210",
+        "fig211",
+        "fig212",
+        "fig213",
+        "fig214",
+        "fig215",
+        "fig216",
+        "fig217",
+        "fig218",
+        "fig219",
+        "fig220",
+        "fig221",
+        "fig222",
+        "fig223",
+        "fig224",
+        "fig225",
+        "fig226",
+        "fig227",
+        "fig228",
+        "fig229",
+        "fig230",
+        "fig231",
+        "fig232",
+        "fig233",
+        "fig234",
+        "fig235",
+        "fig236",
+        "fig237",
+        "fig238",
+        "fig239",
+        "fig240",
+        "fig241",
+        "fig242",
+        "fig243",
+        "fig244",
+        "fig245",
+        "fig246",
+        "fig247",
+        "fig248",
+        "fig249",
+        "fig250",
+        "fig251",
+        "fig252",
+        "fig253",
+        "fig254",
+        "fig255",
+        "fig256",
+        "fig257",
+        "fig258",
+        "fig259",
+        "fig260",
+        "fig261",
+        "fig262",
+        "fig263",
+        "fig264",
+        "fig265",
+        "fig266",
+        "fig267",
+        "fig268",
+        "fig269",
+        "fig270",
+        "fig271",
+        "fig272",
+        "fig273",
+        "fig274",
+        "fig275",
+        "fig276",
+        "fig277",
+        "fig278",
+        "fig279",
+        "fig280",
+        "fig281",
+        "fig282",
+        "fig283",
+        "fig284",
+        "fig285",
+        "fig286",
+        "fig287",
+        "fig288",
+        "fig289",
+        "fig290",
+        "fig291",
+        "fig292",
+        "fig293",
+        "fig294",
+        "fig295",
+        "fig296",
+        "fig297",
+        "fig298",
+        "fig299",
+        "fig300",
+        "fig301",
+        "fig302",
+        "fig303",
+        "fig304",
+        "fig305",
+        "fig306",
+        "fig307",
+        "fig308",
+        "fig309",
+        "fig310",
+        "fig311",
+        "fig312",
+        "fig313",
+        "fig314",
+        "fig315",
+        "fig316",
+        "fig317",
+        "fig318",
+        "fig319",
+        "fig320",
+        "fig321",
+        "fig322",
+        "fig323",
+        "fig324",
+        "fig325",
+        "fig326",
+        "fig327",
+        "fig328",
+        "fig329",
+        "fig330",
+        "fig331",
+        "fig332",
+        "fig333",
+        "fig334",
+        "fig335",
+        "fig336",
+        "fig337",
+        "fig338",
+        "fig339",
+        "fig340",
+        "fig341",
+        "fig342",
+        "fig343",
+        "fig344",
+        "fig345",
+        "fig346",
+        "fig347",
+        "fig348",
+        "fig349",
+        "fig350",
+        "fig351",
+        "fig352",
+        "fig353",
+        "fig354",
+        "fig355",
+        "fig356",
+        "fig357",
+        "fig358",
+        "fig359",
+        "fig360",
+        "fig361",
+        "fig362",
+        "fig363",
+        "fig364",
+        "fig365",
+        "fig366",
+        "fig367",
+        "fig368",
+        "fig369",
+        "fig370",
+        "fig371",
+        "fig372",
+        "fig373",
+        "fig374",
+        "fig375",
+        "fig376",
+        "fig377",
+        "fig378",
+        "fig379",
+        "fig380",
+        "fig381",
+        "fig382",
+        "fig383",
+        "fig384",
+        "fig385",
+        "fig386",
+        "fig387",
+        "fig388",
+        "fig389",
+        "fig390",
+        "fig391",
+        "fig392",
+        "fig393",
+        "fig394",
+        "fig395",
+        "fig396",
+        "fig397",
+        "fig398",
+        "fig399",
+        "fig400",
+        "fig401",
+        "fig402",
+        "fig403",
+        "fig404",
+        "fig405",
+        "fig406",
+        "fig407",
+        "fig408",
+        "fig409",
+        "fig410",
+        "fig411",
+        "fig412",
+        "fig413",
+        "fig414",
+        "fig415",
+        "fig416",
+        "fig417",
+        "fig418",
+        "fig419",
+        "fig420",
+        "fig421",
+        "fig422",
+        "fig423",
+        "fig424",
+        "fig425",
+        "fig426",
+        "fig427",
+        "fig428",
+        "fig429",
+        "fig430",
+        "fig431",
+        "fig432",
+        "fig433",
+        "fig434",
+        "fig435",
+        "fig436",
+        "fig437",
+        "fig438",
+        "fig439",
+        "fig440",
+        "fig441",
+        "fig442",
+        "fig443",
+        "fig444",
+        "fig445",
+        "fig446",
+        "fig447",
+        "fig448",
+        "fig449",
+        "fig450",
+        "fig451",
+        "fig452",
+        "fig453",
+        "fig454",
+        "fig455",
+        "science"
+      ]
+    },
+    {
+      "id": "report",
+      "reader_question": "图、估计与区间能否从同一批文件复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "plan"
+      ],
+      "presentation": "中文 LaTeX 报告",
+      "acceptance": [
+        "visual-check",
+        "build-check",
+        "pdf-check"
+      ],
+      "depends_on": [
+        "analysis"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "plan",
+        "tex",
+        "front",
+        "angle",
+        "delta",
+        "compare-angle",
+        "compare-delta",
+        "fig0",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "fig10",
+        "fig11",
+        "fig12",
+        "fig13",
+        "fig14",
+        "fig15",
+        "fig16",
+        "fig17",
+        "fig18",
+        "fig19",
+        "fig20",
+        "fig21",
+        "fig22",
+        "fig23",
+        "fig24",
+        "fig25",
+        "fig26",
+        "fig27",
+        "fig28",
+        "fig29",
+        "fig30",
+        "fig31",
+        "fig32",
+        "fig33",
+        "fig34",
+        "fig35",
+        "fig36",
+        "fig37",
+        "fig38",
+        "fig39",
+        "fig40",
+        "fig41",
+        "fig42",
+        "fig43",
+        "fig44",
+        "fig45",
+        "fig46",
+        "fig47",
+        "fig48",
+        "fig49",
+        "fig50",
+        "fig51",
+        "fig52",
+        "fig53",
+        "fig54",
+        "fig55",
+        "fig56",
+        "fig57",
+        "fig58",
+        "fig59",
+        "fig60",
+        "fig61",
+        "fig62",
+        "fig63",
+        "fig64",
+        "fig65",
+        "fig66",
+        "fig67",
+        "fig68",
+        "fig69",
+        "fig70",
+        "fig71",
+        "fig72",
+        "fig73",
+        "fig74",
+        "fig75",
+        "fig76",
+        "fig77",
+        "fig78",
+        "fig79",
+        "fig80",
+        "fig81",
+        "fig82",
+        "fig83",
+        "fig84",
+        "fig85",
+        "fig86",
+        "fig87",
+        "fig88",
+        "fig89",
+        "fig90",
+        "fig91",
+        "fig92",
+        "fig93",
+        "fig94",
+        "fig95",
+        "fig96",
+        "fig97",
+        "fig98",
+        "fig99",
+        "fig100",
+        "fig101",
+        "fig102",
+        "fig103",
+        "fig104",
+        "fig105",
+        "fig106",
+        "fig107",
+        "fig108",
+        "fig109",
+        "fig110",
+        "fig111",
+        "fig112",
+        "fig113",
+        "fig114",
+        "fig115",
+        "fig116",
+        "fig117",
+        "fig118",
+        "fig119",
+        "fig120",
+        "fig121",
+        "fig122",
+        "fig123",
+        "fig124",
+        "fig125",
+        "fig126",
+        "fig127",
+        "fig128",
+        "fig129",
+        "fig130",
+        "fig131",
+        "fig132",
+        "fig133",
+        "fig134",
+        "fig135",
+        "fig136",
+        "fig137",
+        "fig138",
+        "fig139",
+        "fig140",
+        "fig141",
+        "fig142",
+        "fig143",
+        "fig144",
+        "fig145",
+        "fig146",
+        "fig147",
+        "fig148",
+        "fig149",
+        "fig150",
+        "fig151",
+        "fig152",
+        "fig153",
+        "fig154",
+        "fig155",
+        "fig156",
+        "fig157",
+        "fig158",
+        "fig159",
+        "fig160",
+        "fig161",
+        "fig162",
+        "fig163",
+        "fig164",
+        "fig165",
+        "fig166",
+        "fig167",
+        "fig168",
+        "fig169",
+        "fig170",
+        "fig171",
+        "fig172",
+        "fig173",
+        "fig174",
+        "fig175",
+        "fig176",
+        "fig177",
+        "fig178",
+        "fig179",
+        "fig180",
+        "fig181",
+        "fig182",
+        "fig183",
+        "fig184",
+        "fig185",
+        "fig186",
+        "fig187",
+        "fig188",
+        "fig189",
+        "fig190",
+        "fig191",
+        "fig192",
+        "fig193",
+        "fig194",
+        "fig195",
+        "fig196",
+        "fig197",
+        "fig198",
+        "fig199",
+        "fig200",
+        "fig201",
+        "fig202",
+        "fig203",
+        "fig204",
+        "fig205",
+        "fig206",
+        "fig207",
+        "fig208",
+        "fig209",
+        "fig210",
+        "fig211",
+        "fig212",
+        "fig213",
+        "fig214",
+        "fig215",
+        "fig216",
+        "fig217",
+        "fig218",
+        "fig219",
+        "fig220",
+        "fig221",
+        "fig222",
+        "fig223",
+        "fig224",
+        "fig225",
+        "fig226",
+        "fig227",
+        "fig228",
+        "fig229",
+        "fig230",
+        "fig231",
+        "fig232",
+        "fig233",
+        "fig234",
+        "fig235",
+        "fig236",
+        "fig237",
+        "fig238",
+        "fig239",
+        "fig240",
+        "fig241",
+        "fig242",
+        "fig243",
+        "fig244",
+        "fig245",
+        "fig246",
+        "fig247",
+        "fig248",
+        "fig249",
+        "fig250",
+        "fig251",
+        "fig252",
+        "fig253",
+        "fig254",
+        "fig255",
+        "fig256",
+        "fig257",
+        "fig258",
+        "fig259",
+        "fig260",
+        "fig261",
+        "fig262",
+        "fig263",
+        "fig264",
+        "fig265",
+        "fig266",
+        "fig267",
+        "fig268",
+        "fig269",
+        "fig270",
+        "fig271",
+        "fig272",
+        "fig273",
+        "fig274",
+        "fig275",
+        "fig276",
+        "fig277",
+        "fig278",
+        "fig279",
+        "fig280",
+        "fig281",
+        "fig282",
+        "fig283",
+        "fig284",
+        "fig285",
+        "fig286",
+        "fig287",
+        "fig288",
+        "fig289",
+        "fig290",
+        "fig291",
+        "fig292",
+        "fig293",
+        "fig294",
+        "fig295",
+        "fig296",
+        "fig297",
+        "fig298",
+        "fig299",
+        "fig300",
+        "fig301",
+        "fig302",
+        "fig303",
+        "fig304",
+        "fig305",
+        "fig306",
+        "fig307",
+        "fig308",
+        "fig309",
+        "fig310",
+        "fig311",
+        "fig312",
+        "fig313",
+        "fig314",
+        "fig315",
+        "fig316",
+        "fig317",
+        "fig318",
+        "fig319",
+        "fig320",
+        "fig321",
+        "fig322",
+        "fig323",
+        "fig324",
+        "fig325",
+        "fig326",
+        "fig327",
+        "fig328",
+        "fig329",
+        "fig330",
+        "fig331",
+        "fig332",
+        "fig333",
+        "fig334",
+        "fig335",
+        "fig336",
+        "fig337",
+        "fig338",
+        "fig339",
+        "fig340",
+        "fig341",
+        "fig342",
+        "fig343",
+        "fig344",
+        "fig345",
+        "fig346",
+        "fig347",
+        "fig348",
+        "fig349",
+        "fig350",
+        "fig351",
+        "fig352",
+        "fig353",
+        "fig354",
+        "fig355",
+        "fig356",
+        "fig357",
+        "fig358",
+        "fig359",
+        "fig360",
+        "fig361",
+        "fig362",
+        "fig363",
+        "fig364",
+        "fig365",
+        "fig366",
+        "fig367",
+        "fig368",
+        "fig369",
+        "fig370",
+        "fig371",
+        "fig372",
+        "fig373",
+        "fig374",
+        "fig375",
+        "fig376",
+        "fig377",
+        "fig378",
+        "fig379",
+        "fig380",
+        "fig381",
+        "fig382",
+        "fig383",
+        "fig384",
+        "fig385",
+        "fig386",
+        "fig387",
+        "fig388",
+        "fig389",
+        "fig390",
+        "fig391",
+        "fig392",
+        "fig393",
+        "fig394",
+        "fig395",
+        "fig396",
+        "fig397",
+        "fig398",
+        "fig399",
+        "fig400",
+        "fig401",
+        "fig402",
+        "fig403",
+        "fig404",
+        "fig405",
+        "fig406",
+        "fig407",
+        "fig408",
+        "fig409",
+        "fig410",
+        "fig411",
+        "fig412",
+        "fig413",
+        "fig414",
+        "fig415",
+        "fig416",
+        "fig417",
+        "fig418",
+        "fig419",
+        "fig420",
+        "fig421",
+        "fig422",
+        "fig423",
+        "fig424",
+        "fig425",
+        "fig426",
+        "fig427",
+        "fig428",
+        "fig429",
+        "fig430",
+        "fig431",
+        "fig432",
+        "fig433",
+        "fig434",
+        "fig435",
+        "fig436",
+        "fig437",
+        "fig438",
+        "fig439",
+        "fig440",
+        "fig441",
+        "fig442",
+        "fig443",
+        "fig444",
+        "fig445",
+        "fig446",
+        "fig447",
+        "fig448",
+        "fig449",
+        "fig450",
+        "fig451",
+        "fig452",
+        "fig453",
+        "fig454",
+        "fig455"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "visual",
+        "build",
+        "sop"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-check",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "excel",
+        "program",
+        "statistics",
+        "plots",
+        "notebook",
+        "abc",
+        "comparison",
+        "hdi125",
+        "hdi26",
+        "diagnostics",
+        "branches",
+        "atlas",
+        "export",
+        "tex",
+        "front",
+        "angle",
+        "delta",
+        "compare-angle",
+        "compare-delta",
+        "fig0",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "fig10",
+        "fig11",
+        "fig12",
+        "fig13",
+        "fig14",
+        "fig15",
+        "fig16",
+        "fig17",
+        "fig18",
+        "fig19",
+        "fig20",
+        "fig21",
+        "fig22",
+        "fig23",
+        "fig24",
+        "fig25",
+        "fig26",
+        "fig27",
+        "fig28",
+        "fig29",
+        "fig30",
+        "fig31",
+        "fig32",
+        "fig33",
+        "fig34",
+        "fig35",
+        "fig36",
+        "fig37",
+        "fig38",
+        "fig39",
+        "fig40",
+        "fig41",
+        "fig42",
+        "fig43",
+        "fig44",
+        "fig45",
+        "fig46",
+        "fig47",
+        "fig48",
+        "fig49",
+        "fig50",
+        "fig51",
+        "fig52",
+        "fig53",
+        "fig54",
+        "fig55",
+        "fig56",
+        "fig57",
+        "fig58",
+        "fig59",
+        "fig60",
+        "fig61",
+        "fig62",
+        "fig63",
+        "fig64",
+        "fig65",
+        "fig66",
+        "fig67",
+        "fig68",
+        "fig69",
+        "fig70",
+        "fig71",
+        "fig72",
+        "fig73",
+        "fig74",
+        "fig75",
+        "fig76",
+        "fig77",
+        "fig78",
+        "fig79",
+        "fig80",
+        "fig81",
+        "fig82",
+        "fig83",
+        "fig84",
+        "fig85",
+        "fig86",
+        "fig87",
+        "fig88",
+        "fig89",
+        "fig90",
+        "fig91",
+        "fig92",
+        "fig93",
+        "fig94",
+        "fig95",
+        "fig96",
+        "fig97",
+        "fig98",
+        "fig99",
+        "fig100",
+        "fig101",
+        "fig102",
+        "fig103",
+        "fig104",
+        "fig105",
+        "fig106",
+        "fig107",
+        "fig108",
+        "fig109",
+        "fig110",
+        "fig111",
+        "fig112",
+        "fig113",
+        "fig114",
+        "fig115",
+        "fig116",
+        "fig117",
+        "fig118",
+        "fig119",
+        "fig120",
+        "fig121",
+        "fig122",
+        "fig123",
+        "fig124",
+        "fig125",
+        "fig126",
+        "fig127",
+        "fig128",
+        "fig129",
+        "fig130",
+        "fig131",
+        "fig132",
+        "fig133",
+        "fig134",
+        "fig135",
+        "fig136",
+        "fig137",
+        "fig138",
+        "fig139",
+        "fig140",
+        "fig141",
+        "fig142",
+        "fig143",
+        "fig144",
+        "fig145",
+        "fig146",
+        "fig147",
+        "fig148",
+        "fig149",
+        "fig150",
+        "fig151",
+        "fig152",
+        "fig153",
+        "fig154",
+        "fig155",
+        "fig156",
+        "fig157",
+        "fig158",
+        "fig159",
+        "fig160",
+        "fig161",
+        "fig162",
+        "fig163",
+        "fig164",
+        "fig165",
+        "fig166",
+        "fig167",
+        "fig168",
+        "fig169",
+        "fig170",
+        "fig171",
+        "fig172",
+        "fig173",
+        "fig174",
+        "fig175",
+        "fig176",
+        "fig177",
+        "fig178",
+        "fig179",
+        "fig180",
+        "fig181",
+        "fig182",
+        "fig183",
+        "fig184",
+        "fig185",
+        "fig186",
+        "fig187",
+        "fig188",
+        "fig189",
+        "fig190",
+        "fig191",
+        "fig192",
+        "fig193",
+        "fig194",
+        "fig195",
+        "fig196",
+        "fig197",
+        "fig198",
+        "fig199",
+        "fig200",
+        "fig201",
+        "fig202",
+        "fig203",
+        "fig204",
+        "fig205",
+        "fig206",
+        "fig207",
+        "fig208",
+        "fig209",
+        "fig210",
+        "fig211",
+        "fig212",
+        "fig213",
+        "fig214",
+        "fig215",
+        "fig216",
+        "fig217",
+        "fig218",
+        "fig219",
+        "fig220",
+        "fig221",
+        "fig222",
+        "fig223",
+        "fig224",
+        "fig225",
+        "fig226",
+        "fig227",
+        "fig228",
+        "fig229",
+        "fig230",
+        "fig231",
+        "fig232",
+        "fig233",
+        "fig234",
+        "fig235",
+        "fig236",
+        "fig237",
+        "fig238",
+        "fig239",
+        "fig240",
+        "fig241",
+        "fig242",
+        "fig243",
+        "fig244",
+        "fig245",
+        "fig246",
+        "fig247",
+        "fig248",
+        "fig249",
+        "fig250",
+        "fig251",
+        "fig252",
+        "fig253",
+        "fig254",
+        "fig255",
+        "fig256",
+        "fig257",
+        "fig258",
+        "fig259",
+        "fig260",
+        "fig261",
+        "fig262",
+        "fig263",
+        "fig264",
+        "fig265",
+        "fig266",
+        "fig267",
+        "fig268",
+        "fig269",
+        "fig270",
+        "fig271",
+        "fig272",
+        "fig273",
+        "fig274",
+        "fig275",
+        "fig276",
+        "fig277",
+        "fig278",
+        "fig279",
+        "fig280",
+        "fig281",
+        "fig282",
+        "fig283",
+        "fig284",
+        "fig285",
+        "fig286",
+        "fig287",
+        "fig288",
+        "fig289",
+        "fig290",
+        "fig291",
+        "fig292",
+        "fig293",
+        "fig294",
+        "fig295",
+        "fig296",
+        "fig297",
+        "fig298",
+        "fig299",
+        "fig300",
+        "fig301",
+        "fig302",
+        "fig303",
+        "fig304",
+        "fig305",
+        "fig306",
+        "fig307",
+        "fig308",
+        "fig309",
+        "fig310",
+        "fig311",
+        "fig312",
+        "fig313",
+        "fig314",
+        "fig315",
+        "fig316",
+        "fig317",
+        "fig318",
+        "fig319",
+        "fig320",
+        "fig321",
+        "fig322",
+        "fig323",
+        "fig324",
+        "fig325",
+        "fig326",
+        "fig327",
+        "fig328",
+        "fig329",
+        "fig330",
+        "fig331",
+        "fig332",
+        "fig333",
+        "fig334",
+        "fig335",
+        "fig336",
+        "fig337",
+        "fig338",
+        "fig339",
+        "fig340",
+        "fig341",
+        "fig342",
+        "fig343",
+        "fig344",
+        "fig345",
+        "fig346",
+        "fig347",
+        "fig348",
+        "fig349",
+        "fig350",
+        "fig351",
+        "fig352",
+        "fig353",
+        "fig354",
+        "fig355",
+        "fig356",
+        "fig357",
+        "fig358",
+        "fig359",
+        "fig360",
+        "fig361",
+        "fig362",
+        "fig363",
+        "fig364",
+        "fig365",
+        "fig366",
+        "fig367",
+        "fig368",
+        "fig369",
+        "fig370",
+        "fig371",
+        "fig372",
+        "fig373",
+        "fig374",
+        "fig375",
+        "fig376",
+        "fig377",
+        "fig378",
+        "fig379",
+        "fig380",
+        "fig381",
+        "fig382",
+        "fig383",
+        "fig384",
+        "fig385",
+        "fig386",
+        "fig387",
+        "fig388",
+        "fig389",
+        "fig390",
+        "fig391",
+        "fig392",
+        "fig393",
+        "fig394",
+        "fig395",
+        "fig396",
+        "fig397",
+        "fig398",
+        "fig399",
+        "fig400",
+        "fig401",
+        "fig402",
+        "fig403",
+        "fig404",
+        "fig405",
+        "fig406",
+        "fig407",
+        "fig408",
+        "fig409",
+        "fig410",
+        "fig411",
+        "fig412",
+        "fig413",
+        "fig414",
+        "fig415",
+        "fig416",
+        "fig417",
+        "fig418",
+        "fig419",
+        "fig420",
+        "fig421",
+        "fig422",
+        "fig423",
+        "fig424",
+        "fig425",
+        "fig426",
+        "fig427",
+        "fig428",
+        "fig429",
+        "fig430",
+        "fig431",
+        "fig432",
+        "fig433",
+        "fig434",
+        "fig435",
+        "fig436",
+        "fig437",
+        "fig438",
+        "fig439",
+        "fig440",
+        "fig441",
+        "fig442",
+        "fig443",
+        "fig444",
+        "fig445",
+        "fig446",
+        "fig447",
+        "fig448",
+        "fig449",
+        "fig450",
+        "fig451",
+        "fig452",
+        "fig453",
+        "fig454",
+        "fig455"
+      ],
+      "claim_ids": [
+        "paired",
+        "injected",
+        "angle-contrast",
+        "split",
+        "pdm",
+        "zero"
+      ]
+    },
+    {
+      "id": "paired",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "HDI 有 8 对改变",
+      "sources": [
+        {
+          "artifact": "comparison",
+          "locator": "120 PDM pairs, matching thetaS, truth, selection and projection",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "injected",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "20 个注入点",
+      "sources": [
+        {
+          "artifact": "excel",
+          "locator": "inject125, inject26 and input",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "angle-contrast",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "0.3594",
+      "sources": [
+        {
+          "artifact": "abc",
+          "locator": "angle C median ETI width, 26 degrees",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "split",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "37.481",
+      "sources": [
+        {
+          "artifact": "hdi125",
+          "locator": "delta L/global/profile truth -5",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "pdm",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "0.798",
+      "sources": [
+        {
+          "artifact": "comparison",
+          "locator": "delta PDM gaussian integral, 125 degrees, truth -5",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "zero",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "精确零值",
+      "sources": [
+        {
+          "artifact": "diagnostics",
+          "locator": "20 reports, both coordinates",
+          "lineage": "同批中心注入与原程序输出"
+        }
+      ],
+      "limitations": "单次无涨落中心与有限网格的投影曲线质量",
+      "alternative": "比较两组角度、筛选条件与分离分支",
+      "audit_id": "science-check"
+    },
+    {
+      "id": "visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "visual",
+      "targets": [
+        "tex",
+        "front",
+        "angle",
+        "delta",
+        "compare-angle",
+        "compare-delta",
+        "fig0",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "fig10",
+        "fig11",
+        "fig12",
+        "fig13",
+        "fig14",
+        "fig15",
+        "fig16",
+        "fig17",
+        "fig18",
+        "fig19",
+        "fig20",
+        "fig21",
+        "fig22",
+        "fig23",
+        "fig24",
+        "fig25",
+        "fig26",
+        "fig27",
+        "fig28",
+        "fig29",
+        "fig30",
+        "fig31",
+        "fig32",
+        "fig33",
+        "fig34",
+        "fig35",
+        "fig36",
+        "fig37",
+        "fig38",
+        "fig39",
+        "fig40",
+        "fig41",
+        "fig42",
+        "fig43",
+        "fig44",
+        "fig45",
+        "fig46",
+        "fig47",
+        "fig48",
+        "fig49",
+        "fig50",
+        "fig51",
+        "fig52",
+        "fig53",
+        "fig54",
+        "fig55",
+        "fig56",
+        "fig57",
+        "fig58",
+        "fig59",
+        "fig60",
+        "fig61",
+        "fig62",
+        "fig63",
+        "fig64",
+        "fig65",
+        "fig66",
+        "fig67",
+        "fig68",
+        "fig69",
+        "fig70",
+        "fig71",
+        "fig72",
+        "fig73",
+        "fig74",
+        "fig75",
+        "fig76",
+        "fig77",
+        "fig78",
+        "fig79",
+        "fig80",
+        "fig81",
+        "fig82",
+        "fig83",
+        "fig84",
+        "fig85",
+        "fig86",
+        "fig87",
+        "fig88",
+        "fig89",
+        "fig90",
+        "fig91",
+        "fig92",
+        "fig93",
+        "fig94",
+        "fig95",
+        "fig96",
+        "fig97",
+        "fig98",
+        "fig99",
+        "fig100",
+        "fig101",
+        "fig102",
+        "fig103",
+        "fig104",
+        "fig105",
+        "fig106",
+        "fig107",
+        "fig108",
+        "fig109",
+        "fig110",
+        "fig111",
+        "fig112",
+        "fig113",
+        "fig114",
+        "fig115",
+        "fig116",
+        "fig117",
+        "fig118",
+        "fig119",
+        "fig120",
+        "fig121",
+        "fig122",
+        "fig123",
+        "fig124",
+        "fig125",
+        "fig126",
+        "fig127",
+        "fig128",
+        "fig129",
+        "fig130",
+        "fig131",
+        "fig132",
+        "fig133",
+        "fig134",
+        "fig135",
+        "fig136",
+        "fig137",
+        "fig138",
+        "fig139",
+        "fig140",
+        "fig141",
+        "fig142",
+        "fig143",
+        "fig144",
+        "fig145",
+        "fig146",
+        "fig147",
+        "fig148",
+        "fig149",
+        "fig150",
+        "fig151",
+        "fig152",
+        "fig153",
+        "fig154",
+        "fig155",
+        "fig156",
+        "fig157",
+        "fig158",
+        "fig159",
+        "fig160",
+        "fig161",
+        "fig162",
+        "fig163",
+        "fig164",
+        "fig165",
+        "fig166",
+        "fig167",
+        "fig168",
+        "fig169",
+        "fig170",
+        "fig171",
+        "fig172",
+        "fig173",
+        "fig174",
+        "fig175",
+        "fig176",
+        "fig177",
+        "fig178",
+        "fig179",
+        "fig180",
+        "fig181",
+        "fig182",
+        "fig183",
+        "fig184",
+        "fig185",
+        "fig186",
+        "fig187",
+        "fig188",
+        "fig189",
+        "fig190",
+        "fig191",
+        "fig192",
+        "fig193",
+        "fig194",
+        "fig195",
+        "fig196",
+        "fig197",
+        "fig198",
+        "fig199",
+        "fig200",
+        "fig201",
+        "fig202",
+        "fig203",
+        "fig204",
+        "fig205",
+        "fig206",
+        "fig207",
+        "fig208",
+        "fig209",
+        "fig210",
+        "fig211",
+        "fig212",
+        "fig213",
+        "fig214",
+        "fig215",
+        "fig216",
+        "fig217",
+        "fig218",
+        "fig219",
+        "fig220",
+        "fig221",
+        "fig222",
+        "fig223",
+        "fig224",
+        "fig225",
+        "fig226",
+        "fig227",
+        "fig228",
+        "fig229",
+        "fig230",
+        "fig231",
+        "fig232",
+        "fig233",
+        "fig234",
+        "fig235",
+        "fig236",
+        "fig237",
+        "fig238",
+        "fig239",
+        "fig240",
+        "fig241",
+        "fig242",
+        "fig243",
+        "fig244",
+        "fig245",
+        "fig246",
+        "fig247",
+        "fig248",
+        "fig249",
+        "fig250",
+        "fig251",
+        "fig252",
+        "fig253",
+        "fig254",
+        "fig255",
+        "fig256",
+        "fig257",
+        "fig258",
+        "fig259",
+        "fig260",
+        "fig261",
+        "fig262",
+        "fig263",
+        "fig264",
+        "fig265",
+        "fig266",
+        "fig267",
+        "fig268",
+        "fig269",
+        "fig270",
+        "fig271",
+        "fig272",
+        "fig273",
+        "fig274",
+        "fig275",
+        "fig276",
+        "fig277",
+        "fig278",
+        "fig279",
+        "fig280",
+        "fig281",
+        "fig282",
+        "fig283",
+        "fig284",
+        "fig285",
+        "fig286",
+        "fig287",
+        "fig288",
+        "fig289",
+        "fig290",
+        "fig291",
+        "fig292",
+        "fig293",
+        "fig294",
+        "fig295",
+        "fig296",
+        "fig297",
+        "fig298",
+        "fig299",
+        "fig300",
+        "fig301",
+        "fig302",
+        "fig303",
+        "fig304",
+        "fig305",
+        "fig306",
+        "fig307",
+        "fig308",
+        "fig309",
+        "fig310",
+        "fig311",
+        "fig312",
+        "fig313",
+        "fig314",
+        "fig315",
+        "fig316",
+        "fig317",
+        "fig318",
+        "fig319",
+        "fig320",
+        "fig321",
+        "fig322",
+        "fig323",
+        "fig324",
+        "fig325",
+        "fig326",
+        "fig327",
+        "fig328",
+        "fig329",
+        "fig330",
+        "fig331",
+        "fig332",
+        "fig333",
+        "fig334",
+        "fig335",
+        "fig336",
+        "fig337",
+        "fig338",
+        "fig339",
+        "fig340",
+        "fig341",
+        "fig342",
+        "fig343",
+        "fig344",
+        "fig345",
+        "fig346",
+        "fig347",
+        "fig348",
+        "fig349",
+        "fig350",
+        "fig351",
+        "fig352",
+        "fig353",
+        "fig354",
+        "fig355",
+        "fig356",
+        "fig357",
+        "fig358",
+        "fig359",
+        "fig360",
+        "fig361",
+        "fig362",
+        "fig363",
+        "fig364",
+        "fig365",
+        "fig366",
+        "fig367",
+        "fig368",
+        "fig369",
+        "fig370",
+        "fig371",
+        "fig372",
+        "fig373",
+        "fig374",
+        "fig375",
+        "fig376",
+        "fig377",
+        "fig378",
+        "fig379",
+        "fig380",
+        "fig381",
+        "fig382",
+        "fig383",
+        "fig384",
+        "fig385",
+        "fig386",
+        "fig387",
+        "fig388",
+        "fig389",
+        "fig390",
+        "fig391",
+        "fig392",
+        "fig393",
+        "fig394",
+        "fig395",
+        "fig396",
+        "fig397",
+        "fig398",
+        "fig399",
+        "fig400",
+        "fig401",
+        "fig402",
+        "fig403",
+        "fig404",
+        "fig405",
+        "fig406",
+        "fig407",
+        "fig408",
+        "fig409",
+        "fig410",
+        "fig411",
+        "fig412",
+        "fig413",
+        "fig414",
+        "fig415",
+        "fig416",
+        "fig417",
+        "fig418",
+        "fig419",
+        "fig420",
+        "fig421",
+        "fig422",
+        "fig423",
+        "fig424",
+        "fig425",
+        "fig426",
+        "fig427",
+        "fig428",
+        "fig429",
+        "fig430",
+        "fig431",
+        "fig432",
+        "fig433",
+        "fig434",
+        "fig435",
+        "fig436",
+        "fig437",
+        "fig438",
+        "fig439",
+        "fig440",
+        "fig441",
+        "fig442",
+        "fig443",
+        "fig444",
+        "fig445",
+        "fig446",
+        "fig447",
+        "fig448",
+        "fig449",
+        "fig450",
+        "fig451",
+        "fig452",
+        "fig453",
+        "fig454",
+        "fig455",
+        "pdf"
+      ],
+      "pages": 154
+    },
+    {
+      "id": "build-check",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "front",
+        "angle",
+        "delta",
+        "compare-angle",
+        "compare-delta",
+        "fig0",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "fig10",
+        "fig11",
+        "fig12",
+        "fig13",
+        "fig14",
+        "fig15",
+        "fig16",
+        "fig17",
+        "fig18",
+        "fig19",
+        "fig20",
+        "fig21",
+        "fig22",
+        "fig23",
+        "fig24",
+        "fig25",
+        "fig26",
+        "fig27",
+        "fig28",
+        "fig29",
+        "fig30",
+        "fig31",
+        "fig32",
+        "fig33",
+        "fig34",
+        "fig35",
+        "fig36",
+        "fig37",
+        "fig38",
+        "fig39",
+        "fig40",
+        "fig41",
+        "fig42",
+        "fig43",
+        "fig44",
+        "fig45",
+        "fig46",
+        "fig47",
+        "fig48",
+        "fig49",
+        "fig50",
+        "fig51",
+        "fig52",
+        "fig53",
+        "fig54",
+        "fig55",
+        "fig56",
+        "fig57",
+        "fig58",
+        "fig59",
+        "fig60",
+        "fig61",
+        "fig62",
+        "fig63",
+        "fig64",
+        "fig65",
+        "fig66",
+        "fig67",
+        "fig68",
+        "fig69",
+        "fig70",
+        "fig71",
+        "fig72",
+        "fig73",
+        "fig74",
+        "fig75",
+        "fig76",
+        "fig77",
+        "fig78",
+        "fig79",
+        "fig80",
+        "fig81",
+        "fig82",
+        "fig83",
+        "fig84",
+        "fig85",
+        "fig86",
+        "fig87",
+        "fig88",
+        "fig89",
+        "fig90",
+        "fig91",
+        "fig92",
+        "fig93",
+        "fig94",
+        "fig95",
+        "fig96",
+        "fig97",
+        "fig98",
+        "fig99",
+        "fig100",
+        "fig101",
+        "fig102",
+        "fig103",
+        "fig104",
+        "fig105",
+        "fig106",
+        "fig107",
+        "fig108",
+        "fig109",
+        "fig110",
+        "fig111",
+        "fig112",
+        "fig113",
+        "fig114",
+        "fig115",
+        "fig116",
+        "fig117",
+        "fig118",
+        "fig119",
+        "fig120",
+        "fig121",
+        "fig122",
+        "fig123",
+        "fig124",
+        "fig125",
+        "fig126",
+        "fig127",
+        "fig128",
+        "fig129",
+        "fig130",
+        "fig131",
+        "fig132",
+        "fig133",
+        "fig134",
+        "fig135",
+        "fig136",
+        "fig137",
+        "fig138",
+        "fig139",
+        "fig140",
+        "fig141",
+        "fig142",
+        "fig143",
+        "fig144",
+        "fig145",
+        "fig146",
+        "fig147",
+        "fig148",
+        "fig149",
+        "fig150",
+        "fig151",
+        "fig152",
+        "fig153",
+        "fig154",
+        "fig155",
+        "fig156",
+        "fig157",
+        "fig158",
+        "fig159",
+        "fig160",
+        "fig161",
+        "fig162",
+        "fig163",
+        "fig164",
+        "fig165",
+        "fig166",
+        "fig167",
+        "fig168",
+        "fig169",
+        "fig170",
+        "fig171",
+        "fig172",
+        "fig173",
+        "fig174",
+        "fig175",
+        "fig176",
+        "fig177",
+        "fig178",
+        "fig179",
+        "fig180",
+        "fig181",
+        "fig182",
+        "fig183",
+        "fig184",
+        "fig185",
+        "fig186",
+        "fig187",
+        "fig188",
+        "fig189",
+        "fig190",
+        "fig191",
+        "fig192",
+        "fig193",
+        "fig194",
+        "fig195",
+        "fig196",
+        "fig197",
+        "fig198",
+        "fig199",
+        "fig200",
+        "fig201",
+        "fig202",
+        "fig203",
+        "fig204",
+        "fig205",
+        "fig206",
+        "fig207",
+        "fig208",
+        "fig209",
+        "fig210",
+        "fig211",
+        "fig212",
+        "fig213",
+        "fig214",
+        "fig215",
+        "fig216",
+        "fig217",
+        "fig218",
+        "fig219",
+        "fig220",
+        "fig221",
+        "fig222",
+        "fig223",
+        "fig224",
+        "fig225",
+        "fig226",
+        "fig227",
+        "fig228",
+        "fig229",
+        "fig230",
+        "fig231",
+        "fig232",
+        "fig233",
+        "fig234",
+        "fig235",
+        "fig236",
+        "fig237",
+        "fig238",
+        "fig239",
+        "fig240",
+        "fig241",
+        "fig242",
+        "fig243",
+        "fig244",
+        "fig245",
+        "fig246",
+        "fig247",
+        "fig248",
+        "fig249",
+        "fig250",
+        "fig251",
+        "fig252",
+        "fig253",
+        "fig254",
+        "fig255",
+        "fig256",
+        "fig257",
+        "fig258",
+        "fig259",
+        "fig260",
+        "fig261",
+        "fig262",
+        "fig263",
+        "fig264",
+        "fig265",
+        "fig266",
+        "fig267",
+        "fig268",
+        "fig269",
+        "fig270",
+        "fig271",
+        "fig272",
+        "fig273",
+        "fig274",
+        "fig275",
+        "fig276",
+        "fig277",
+        "fig278",
+        "fig279",
+        "fig280",
+        "fig281",
+        "fig282",
+        "fig283",
+        "fig284",
+        "fig285",
+        "fig286",
+        "fig287",
+        "fig288",
+        "fig289",
+        "fig290",
+        "fig291",
+        "fig292",
+        "fig293",
+        "fig294",
+        "fig295",
+        "fig296",
+        "fig297",
+        "fig298",
+        "fig299",
+        "fig300",
+        "fig301",
+        "fig302",
+        "fig303",
+        "fig304",
+        "fig305",
+        "fig306",
+        "fig307",
+        "fig308",
+        "fig309",
+        "fig310",
+        "fig311",
+        "fig312",
+        "fig313",
+        "fig314",
+        "fig315",
+        "fig316",
+        "fig317",
+        "fig318",
+        "fig319",
+        "fig320",
+        "fig321",
+        "fig322",
+        "fig323",
+        "fig324",
+        "fig325",
+        "fig326",
+        "fig327",
+        "fig328",
+        "fig329",
+        "fig330",
+        "fig331",
+        "fig332",
+        "fig333",
+        "fig334",
+        "fig335",
+        "fig336",
+        "fig337",
+        "fig338",
+        "fig339",
+        "fig340",
+        "fig341",
+        "fig342",
+        "fig343",
+        "fig344",
+        "fig345",
+        "fig346",
+        "fig347",
+        "fig348",
+        "fig349",
+        "fig350",
+        "fig351",
+        "fig352",
+        "fig353",
+        "fig354",
+        "fig355",
+        "fig356",
+        "fig357",
+        "fig358",
+        "fig359",
+        "fig360",
+        "fig361",
+        "fig362",
+        "fig363",
+        "fig364",
+        "fig365",
+        "fig366",
+        "fig367",
+        "fig368",
+        "fig369",
+        "fig370",
+        "fig371",
+        "fig372",
+        "fig373",
+        "fig374",
+        "fig375",
+        "fig376",
+        "fig377",
+        "fig378",
+        "fig379",
+        "fig380",
+        "fig381",
+        "fig382",
+        "fig383",
+        "fig384",
+        "fig385",
+        "fig386",
+        "fig387",
+        "fig388",
+        "fig389",
+        "fig390",
+        "fig391",
+        "fig392",
+        "fig393",
+        "fig394",
+        "fig395",
+        "fig396",
+        "fig397",
+        "fig398",
+        "fig399",
+        "fig400",
+        "fig401",
+        "fig402",
+        "fig403",
+        "fig404",
+        "fig405",
+        "fig406",
+        "fig407",
+        "fig408",
+        "fig409",
+        "fig410",
+        "fig411",
+        "fig412",
+        "fig413",
+        "fig414",
+        "fig415",
+        "fig416",
+        "fig417",
+        "fig418",
+        "fig419",
+        "fig420",
+        "fig421",
+        "fig422",
+        "fig423",
+        "fig424",
+        "fig425",
+        "fig426",
+        "fig427",
+        "fig428",
+        "fig429",
+        "fig430",
+        "fig431",
+        "fig432",
+        "fig433",
+        "fig434",
+        "fig435",
+        "fig436",
+        "fig437",
+        "fig438",
+        "fig439",
+        "fig440",
+        "fig441",
+        "fig442",
+        "fig443",
+        "fig444",
+        "fig445",
+        "fig446",
+        "fig447",
+        "fig448",
+        "fig449",
+        "fig450",
+        "fig451",
+        "fig452",
+        "fig453",
+        "fig454",
+        "fig455",
+        "pdf",
+        "log"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 154
+    }
+  ],
+  "view_artifact": "sop"
+}

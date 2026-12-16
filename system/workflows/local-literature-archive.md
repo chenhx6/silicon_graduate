@@ -14,6 +14,12 @@ updated: 2026-11-07
 
 ## 内部接口与存储
 
+日常发现从[统一查询入口](query.md)开始。原件目录和实时知识页共同参与查重。
+明确新增、移动、修订或删除时以 `wiki_refresh.py notify` 逐路径登记。会话观察和
+启动对账补齐手工变化。增量更新合并旧根和已知原件，按版本确认成功的工作。
+执行 `python3 system/scripts/wiki_refresh.py reconcile --dry-run` 检查待处理项。
+索引过期时直接核查当前文件，文件名、引文 DOI 和清单中相邻成员只作身份线索。
+
 执行入口为 `system/scripts/local_literature_archive.py`；命令均输出 JSON，
 供智能体内部调用。参数包括 `--root`、`--query`、`--doi`、`--arxiv`、
 `--scan-root`（可重复）和 `--limit`；`--help` 可查看实际接口。

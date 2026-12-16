@@ -4,6 +4,9 @@
 from __future__ import annotations
 
 import importlib.util
+import hashlib
+import time
+from concurrent.futures import ThreadPoolExecutor
 import io
 import json
 import sys
@@ -15,7 +18,7 @@ from unittest import mock
 
 
 SCRIPT = Path(__file__).with_name("get-paper.py")
-REPO_DATA = Path(__file__).resolve().parents[3] / "tmp" / "runs" / "get-paper-tests"
+REPO_DATA = Path(__file__).resolve().parents[4] / "tmp" / "runs" / "get-paper-tests"
 REPO_DATA.mkdir(parents=True, exist_ok=True)
 SPEC = importlib.util.spec_from_file_location("get_paper", SCRIPT)
 if SPEC is None or SPEC.loader is None:
@@ -196,7 +199,7 @@ class GetPaperTests(unittest.TestCase):
                 "status": "200",
                 "content_type": "application/pdf",
             }
-            with mock.patch.object(MODULE, "request_bytes", return_value=(b"%PDF-1.4\n", metadata)):
+            with mock.patch.object(MODULE, "request_bytes", return_value=(b"%PDF-1.4\n%%EOF", metadata)):
                 result = MODULE.download_pdf("https://example.org/paper.pdf", destination, force=False)
             self.assertEqual(result["kind"], "pdf")
             self.assertTrue((destination / "paper.pdf").is_file())
@@ -206,7 +209,7 @@ class GetPaperTests(unittest.TestCase):
             destination = Path(temporary) / "paper" / "source"
             responses = iter([
                 (b"<html>redirect/login response</html>", {"url": "http://publisher.example/landing", "status": "403", "content_type": "text/html"}),
-                (b"%PDF-1.4\ncomplete bytes", {"url": "http://publisher.example/paper.pdf", "status": "200", "content_type": "application/pdf"}),
+                (b"%PDF-1.4\ncomplete bytes\n%%EOF", {"url": "http://publisher.example/paper.pdf", "status": "200", "content_type": "application/pdf"}),
             ])
             with mock.patch.object(MODULE, "request_bytes", side_effect=lambda *args, **kwargs: next(responses)):
                 result = MODULE.download_raw_candidates(["http://publisher.example/landing", "http://publisher.example/paper.pdf"], destination, force=False)
@@ -299,7 +302,7 @@ class GetPaperTests(unittest.TestCase):
                 },
             }
             (destination / "metadata.json").write_text(json.dumps(payload), encoding="utf-8")
-            with mock.patch.object(MODULE, "metadata_for_identifier", side_effect=AssertionError("network used")):
+            with mock.patch.object(MODULE, "WIKI_ROOT", None), mock.patch.object(MODULE, "metadata_for_identifier", side_effect=AssertionError("network used")):
                 cached = MODULE.fetch_paper(
                     "arXiv:2601.01205",
                     output_root,
@@ -340,5 +343,163 @@ class GetPaperTests(unittest.TestCase):
             MODULE.validate_remote_url(url, unrestricted=True)
 
 
-if __name__ == "__main__":
+
+@unittest.skipUnless(MODULE.WIKI_ROOT, 'Wiki integration')
+class WikiDownloadTests(unittest.TestCase):
+    doi = '10.1234/article'
+    pdf = b'%PDF-1.5\nfixture\n%%EOF\n'
+
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory(dir=REPO_DATA)
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.output = self.root / 'raw/papers/example'
+        self.local = self.root / 'raw/papers/local.pdf'
+        self.local.parent.mkdir(parents=True)
+        self.local.write_bytes(self.pdf)
+        self.work = dict(path='raw/papers/local.pdf', status='found-usable', role='main',
+                         match_basis='doi', doi=self.doi, edition='published')
+        self.lookup = mock.Mock()
+        self.lookup.find.return_value = {'works': []}
+        self.refresh = mock.Mock()
+        paper = MODULE.Paper(title='Paper title', authors=['A Author'], doi=self.doi,
+                             pdf_url='https://example.org/public.pdf')
+        self.response = (self.pdf, dict(url=paper.pdf_url, content_type='application/pdf', status='200'))
+        self.request = mock.Mock(return_value=self.response)
+        self.metadata = mock.Mock(return_value=paper)
+        for patch in [mock.patch.object(MODULE, 'WIKI_ROOT', self.root),
+                      mock.patch.dict(sys.modules, wiki_lookup=self.lookup, wiki_refresh=self.refresh),
+                      mock.patch.object(MODULE, 'request_bytes', self.request),
+                      mock.patch.object(MODULE, 'metadata_for_identifier', self.metadata)]:
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def fetch(self, identifier=None, output=None, **options):
+        return MODULE.fetch_paper(identifier or self.doi, output or self.output, task='test',
+                                  pdf_fallback=options.pop('pdf_fallback', True), force=False,
+                                  max_extract_bytes=5000, max_files=5, **options)
+
+    def test_exact_local_hit_before_metadata_and_raw_pull(self):
+        self.lookup.find.return_value = {'works': [self.work]}
+        result = self.fetch('https://doi.org/10.1234/ARTICLE', raw_pull=True)
+        self.assertEqual(result['local_path'], self.work['path'])
+        self.metadata.assert_not_called()
+        self.request.assert_not_called()
+        self.refresh.notify.assert_not_called()
+        self.assertFalse(self.output.exists())
+
+    def test_only_matching_full_edition(self):
+        for change in [dict(role='supplement'), dict(role='erratum'), dict(status='metadata-only'),
+                       dict(edition='accepted'), dict(edition='preprint'), dict(doi='10.1234/other'),
+                       dict(path='../escape.pdf'), dict(sha256='0' * 64), dict(match_basis='reference')]:
+            with self.subTest(change=change):
+                self.lookup.find.return_value = {'works': [{**self.work, **change}]}
+                self.assertIsNone(MODULE.paper_download.local_pdf(self.root, doi=self.doi))
+        self.lookup.find.return_value = {'works': [self.work]}
+        self.local.write_bytes(b'%PDF-1.4\ntruncated')
+        self.assertIsNone(MODULE.paper_download.local_pdf(self.root, doi=self.doi))
+
+    def test_title_authors_after_metadata(self):
+        work = dict(self.work, doi='', title='Paper title', authors=['A Author'], match_basis='title-author')
+        self.lookup.find.side_effect = lambda root, **kw: {'works': [work] if kw.get('query') else []}
+        self.assertTrue(self.fetch()['reused'])
+        self.request.assert_not_called()
+        self.assertFalse(MODULE.paper_download.matches(work, self.doi, '', work['title'], ['B Author']))
+
+    def test_search_fetch_top_uses_candidate_before_network(self):
+        candidate = dict(title='Paper title', authors=['A Author'], doi=self.doi, relevance_score=1)
+        work = dict(self.work, doi='', title=candidate['title'], authors=candidate['authors'])
+        self.lookup.find.side_effect = lambda root, **kw: {'works': [work] if kw.get('query') else []}
+        with mock.patch.object(MODULE, 'search_sources', return_value={'results': [candidate]}), \
+                mock.patch('builtins.print') as output:
+            code = MODULE.main(['search', '--task', 'paper', '--fetch-top', '1', '--output', str(self.output)])
+        self.assertEqual(code, 0)
+        self.assertTrue(json.loads(output.call_args.args[0])['fetched'][0]['reused'])
+        self.metadata.assert_not_called()
+        self.request.assert_not_called()
+
+    def test_arxiv_version_and_source(self):
+        work = dict(self.work, arxiv='2601.01205v1', edition='preprint', match_basis='arxiv')
+        self.lookup.find.return_value = {'works': [work]}
+        self.assertTrue(self.fetch('arXiv:2601.01205v1')['reused'])
+        self.assertFalse(MODULE.paper_download.matches(work, '', '2601.01205v2', '', []))
+        self.assertFalse(MODULE.same_paper(MODULE.Paper('Title', arxiv_id='2601.01205v1'),
+                                           MODULE.Paper('Title', arxiv_id='2601.01205v2')))
+        self.request.return_value = (b'\\documentclass{article}\n\\begin{document}x\\end{document}',
+                                     dict(url='https://arxiv.org/src/2601.01205v1', content_type='text/plain'))
+        with mock.patch.object(MODULE, 'arxiv_license', return_value=None):
+            result = self.fetch('arXiv:2601.01205v1', pdf_fallback=False)
+        self.assertEqual(result['artifact']['main_tex'], 'source.tex')
+
+    def test_concurrent_outputs_before_catalogue_refresh(self):
+        def delayed_request(*args, **kwargs):
+            time.sleep(0.08)
+            return self.response
+        self.request.side_effect = delayed_request
+        with ThreadPoolExecutor(2) as pool:
+            futures = [pool.submit(self.fetch, identifier, self.output / str(i))
+                       for i, identifier in enumerate([self.doi, 'https://doi.org/10.1234/ARTICLE'])]
+            results = [future.result(timeout=5) for future in futures]
+        self.assertEqual(self.request.call_count, 1)
+        self.assertEqual(sum(bool(item.get('reused')) for item in results), 1)
+        self.assertEqual(results[0]['path'], results[1]['path'])
+        self.assertGreaterEqual(self.lookup.find.call_count, 2)
+        self.refresh.notify.assert_called_once()
+        root, paths = self.refresh.notify.call_args.args
+        self.assertEqual(root, self.root)
+        self.assertTrue(all(name.startswith('raw/') and (root / name).is_file() for name in paths))
+        self.assertTrue(any(name.endswith('/paper.pdf') for name in paths))
+
+    def test_cross_directory_receipt_validates_tree_and_preserves_metadata(self):
+        result = self.fetch()
+        directory = Path(result['path'])
+        before = (directory / 'metadata.json').read_bytes()
+        self.assertTrue(self.fetch(output=self.output / 'another')['reused'])
+        self.assertEqual((directory / 'metadata.json').read_bytes(), before)
+        (directory / 'source/paper.pdf').write_bytes(b'%PDF-1.4\nchanged\n%%EOF')
+        repaired = self.fetch(output=self.output / 'repair')
+        self.assertEqual(self.request.call_count, 2)
+        self.assertNotEqual(result['path'], repaired['path'])
+        self.assertEqual(json.loads(Path(repaired['manifest_path']).read_text())['files'][-1]['role'], 'main')
+
+    def test_metadata_only_cache_does_not_block_acquisition(self):
+        paper = self.metadata.return_value
+        url = paper.pdf_url
+        paper.pdf_url = None
+        first = self.fetch()
+        self.assertIsNone(first['artifact'])
+        paper.pdf_url = url
+        second = self.fetch()
+        self.assertEqual(second['source_kind'], 'pdf')
+        self.assertNotEqual(first['path'], second['path'])
+        self.assertNotEqual(first['manifest_path'], second['manifest_path'])
+        self.assertFalse(json.loads(Path(first['manifest_path']).read_text())['full_text_obtained'])
+
+    def test_bad_pdf_retry_and_raw_response(self):
+        self.request.return_value = (b'<html>login</html>', self.response[1])
+        with self.assertRaises(MODULE.GetPaperError):
+            self.fetch()
+        self.refresh.notify.assert_not_called()
+        result = self.fetch(raw_pull=True, output=self.output / 'audit')
+        self.assertFalse(result['artifact']['pdf_found'])
+        self.assertFalse(json.loads(Path(result['manifest_path']).read_text())['full_text_obtained'])
+        self.assertIn('raw/papers/example/audit/manifest.json', self.refresh.notify.call_args.args[1])
+        self.request.return_value = self.response
+        self.assertEqual(self.fetch()['source_kind'], 'pdf')
+
+    @unittest.skipUnless(importlib.util.find_spec('requests'), 'Bethge requires requests')
+    def test_bethge_uses_member_digest_before_range(self):
+        import day17_bethge_archive_member as bethge
+        self.lookup.find.return_value = {'works': [dict(self.work, doi=bethge.DOI)]}
+        with mock.patch.multiple(bethge, ROOT=self.root, RUN=self.root / 'outputs', DEST=self.root / 'tmp',
+                                 MEMBER_SHA=hashlib.sha256(self.pdf).hexdigest()), \
+                mock.patch.object(bethge.requests, 'get') as request, mock.patch('builtins.print'):
+            bethge.main()
+            request.assert_not_called()
+            receipt = json.loads((bethge.RUN / 'bethge1966-archive-member-receipt.json').read_text())
+            self.assertEqual(receipt['status'], 'reused')
+            self.assertEqual(receipt['total_bytes_read'], 0)
+
+
+if __name__ == '__main__':
     unittest.main(verbosity=2)

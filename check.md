@@ -12,9 +12,10 @@ updated: 2026-11-19
 
 ## 自动检查入口
 
-文档编辑按 [documents_QA](.agents/skills/documents-qa/SKILL.md) 检查本轮路径。Stop Hook 按本轮新增语法诊断触发修复。工具异常时从当轮回执核对失败阶段，并显式检查交付文件。交付 PDF 前另做实际编译和版面验收。
+文档编辑按 [documents_QA](.agents/skills/documents-qa/SKILL.md) 检查本轮变化。钩子只负责 Markdown、TeX 文档质量，重点检查表格竖线、列数、公式和乱码。新增诊断触发修复。工具异常时从当轮回执核对失败阶段，并显式检查交付文件。交付 PDF 前另做实际编译和版面验收。
 
 归档编辑 hook 核验指定或 Git 发现的归档相关变动。发布预检同时复核全库已登记的必归档来源、归档清单与生效的报告回执。
+旧清单引用已修订的研究输入时，按[版本登记](system/archives/input-versions.json)核对现行文件哈希及历史快照的原哈希和大小。
 
 Git 基线整理另核对：长期知识、可复用脚本和已整理交付物显式暂存；
 `outputs/**/*.local.*`、编译中间物、原文摘录 worker 包、未公开演示稿及图像衍生物
@@ -156,6 +157,9 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 
 ## F. 摄入、查询与综合
 
+- [ ] 研究判断已回读相关项目、方法和反例，说明旧结论的适用性。子任务接收定位和缺口。下载前按身份再次核查同版原件。
+- [ ] 原件和来源变化已通知刷新队列。授权维护时核对 `wiki_refresh.py reconcile --maintain-bib` 分项结果和 `wiki_citation_key.py check` 的冲突、旧键及本稿引用。
+
 - [ ] 用户未指定摄入模式时采用标准深入阅读模式；Agent 只建议切换，没有自行升级或降低。
 - [ ] 三种用户模式与 `reading_depth` 四值保持分离；source 的 `reading_depth`、Covered scope 和 Not covered 反映实际完成范围，未从局部深查推断全文 `deep-read`。
 - [ ] 标准深入阅读逐项评估论文问题、动机、设计逻辑、证据链、假设/限制、比较、迁移边界、竞争解释、反向检验、研究问题和认识修正，但没有机械制造固定产量。
@@ -201,7 +205,7 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 - [ ] 如果核心 PDF 读取未完成，已 safe suspend 并列出已读范围、未读 section/figure/table/locator，而不是省略核心读取。
 ### QMD 本地检索
 
-- [ ] 从仓库根目录运行 `qmd.cmd status` 时使用 project-local `.qmd/index.sqlite`，collection 名为 `nuclear-knowledge`，范围仅为 `knowledge/**/*.md`。
+- [ ] 从仓库根目录核对 `qmd status` 实际索引位置和 `qmd collection show nuclear-knowledge` 的根目录，范围仅为 `knowledge/**/*.md`。
 - [ ] `.qmd/` 作为可重建缓存已被 Git 忽略，没有把 SQLite 索引或模型提交进仓库。
 - [ ] 普通单篇文献摄入未强制 `qmd.cmd embed`；若 QMD refresh deferred，已说明原因和建议补跑时机。批量摄入、多篇完成、用户明确要求或大型 project/synthesis 依赖最新检索时，已运行或明确安排 `qmd.cmd update` / `qmd.cmd embed -c nuclear-knowledge`。
 - [ ] 精确查询优先 `rg`/`qmd search`，语义查询按需使用 `qmd vsearch`；完整 `qmd query` 只在收益足以覆盖数分钟冷启动时使用。

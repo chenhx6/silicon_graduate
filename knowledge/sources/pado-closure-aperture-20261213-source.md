@@ -4,7 +4,7 @@ title: "单点 P–ADO 的等保留定量反演与有限孔径证书"
 title_original: "Equal-retention and finite-aperture certificates for single-point P–ADO inference"
 aliases: [PADO equal-retention precision, Se clean equal-retention belt, Pr ordered apertures, Au wing efficiency]
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: reproducible-local-research
@@ -22,6 +22,14 @@ tags: [pado, mixing-ratio, confidence-coverage, se80, pr135, au187]
 
 # 单点 P–ADO 的等保留定量反演与有限孔径证书
 
+## Bibliographic Record
+
+P–ADO cascade closure and original ring aperture package, 2026-12-13。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/manifest.json)，共 121 项。
+
+## Scope and Reading Depth
+
+核对清洁等保留条件下的硒级联闭合，以及镨和金的有限孔径计算。
+
 ## Summary
 
 固定清洁等保留的 Se 783.5 keV 候选，核证原 $\pm20\%$ 严格精度可同时保覆盖、全部拟合中心及原观测。Pr 和 Au 的有限孔径计算核查原响应可定号的条件、同响应反例及原幅比精度界。原全套仍受 O09 异号同观测律排除。 [中文报告、期刊稿与复算](../../raw/writing/pado/20261201-research/response-profile-study/pado-closure-aperture-20261213/README.md)
@@ -38,3 +46,7 @@ tags: [pado, mixing-ratio, confidence-coverage, se80, pr135, au187]
 ## Competing Interpretations and Limitations
 
 Se 置信集只读取两个原观测。其候选响应须核定原逐窗保留、有效角对和偏振分母。非零相关证书将相关性作为取样律的参数，拟合度量预先固定为零相关标准化残差。独立复算验证了所有有限报告格的全局拟合。原两角组、原 40 整数档与补充 40 半整数档仍为 4/36 和 13/27，三核 25 条保持原读数和误差。Pr 的纯线对照属于响应独立核验。Au 的圆孔径和峰宽反例是仪器响应候选，原图不能直接确定其逐槽翼窗峰效率。
+
+## Extracted Pages
+
+固定格表、方法无关上界、槽权反例与翼窗计算见下列逐项链接。

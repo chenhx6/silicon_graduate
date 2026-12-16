@@ -109,13 +109,23 @@ python3 .agents/skills/get-paper/scripts/get-paper.py fetch '<arXiv URL/ID 或 D
   --output "$paper_run"
 ```
 
-脚本行为：
+`fetch`、`search --fetch-top`（含 `--raw-pull`）在 Wiki 内按作品加跨进程锁，在锁内通过
+`wiki_lookup.find` 核对 DOI 或 arXiv ID，有题名和作者时补查。命中同版可用主文后直接返回
+`reused: true`，`local_path` 指向已有原件。复用下载缓存时 `path` 指向原下载目录，
+按当前任务重算评分。两种复用均可跨输出目录，使用返回路径读取文件。
+
+需要源码时给出 arXiv `/src/` 链接或使用 `--no-pdf-fallback`，明确版本时保留 `vN`。
+出版版用期刊 DOI 获取。补件和勘误分别按其标识符核对，主文命中后仍须核对所需附件。
+显式 `--force` 可重新取证，已有 `raw/` 归档应另选新目录。独立复制单脚本运行时仅校验输出缓存。
+
+下载行为：
 
 - arXiv：优先 `https://arxiv.org/src/<id>`；成功解包后记录全部文件与主 TeX 候选；
 - arXiv API 不可用时，先用 abs 页面元数据补标题、作者、摘要、DOI 和许可，再直取源码；
 - 无 LaTeX 源时，仅在 `--no-pdf-fallback` 未启用且存在明确开放获取 PDF 时下载；
 - 非 arXiv 论文只接受 OpenAlex/Crossref/Semantic Scholar 元数据与可确认的开放全文链接；
-- 所有下载仅接受 HTTPS，拒绝本地、私网和特殊地址及不安全重定向；只从明确 OA 位置取 PDF；
+- 常规下载仅接受 HTTPS，拒绝本地、私网和特殊地址及不安全重定向；只从明确 OA 位置取 PDF；
+- `--raw-pull` 按候选地址保存原始响应，核查 `responses` 和 `pdf_found`，失败页按访问记录处理；
 - 所有归档先完整解包到临时目录，限制文件数、解压总大小与路径边界，拒绝绝对路径、`..`、符号链接、
   硬链接和设备文件；成功后才原子替换目标目录。
 

@@ -25,10 +25,20 @@ updated: 2026-11-15
 来源页指向清单，并保留逐文件 locator、阅读范围和未取得全文的限制。只获得摘要、
 元数据或访问失败页时，归档实际获得的内容并标明其身份，不冒充全文。
 来源页同样记录清单本身的 `raw_sha256`，文件内容和清单身份分别核验。
+
+同一路径的研究输入发生修订时，旧清单保留原哈希与大小。已有可核验的历史快照时，
+在 [输入版本登记](../archives/input-versions.json) 中记录原路径、现行哈希及旧哈希对应的
+`raw/` 快照。归档检查先确认现行文件，再按旧清单逐字节核对快照。路径越界、原件缺失、
+现行版本未登记或快照校验失败都会阻止通过。P–ADO 的两版题设见
+[[pado-domain-20261214-source]] 的历史输入定位。
 其它 `*_file`/`*_sha256` 配套材料也验证；`library_file` 是原 Zotero 库的外部
 书目指针，`actual_body_file`、`public_staging_file` 和 `staging_file` 是已有页面的
 历史暂存记录，均不作为已归档凭证
 或访问外部目录的授权；有效原件由 `raw_file` 校验。
+
+材料和清单核验后，向 `python3 system/scripts/wiki_refresh.py notify` 传入实际变更的
+仓库相对路径。Python 写入方可调用 `wiki_refresh.notify(root, paths)`。原件、清单和
+来源页分别通知。后续对账、检索和书目授权见[统一查询流程](query.md)。
 
 ## 回答中的外部来源自动留档
 

@@ -3,18 +3,19 @@ type: synthesis
 title: "原子核赝自旋对称性微观相对论起源及其与手征/八极前沿耦合专题"
 aliases: [赝自旋对称性专题, pseudospin-symmetry-and-chiral-coupling, 赝自旋微观机制]
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 scope: relativistic-pseudospin-symmetry-and-exotic-band-couplings
-confidence: high
-sources: [ding-2012-phd-thesis-127-128i-high-spin, wang-shouyu-2020-mchid-review]
+confidence: medium
+previous_confidence: high
+sources: [ding-2012-phd-thesis-127-128i-high-spin, wang-2020-recent-progress-multiple-chiral-doublets, guo-2020-pseudospin-chiral-quartet-131ba]
 tags: [pseudospin, pss, relativistic-mean-field, chirality, octupole, pcq]
 ---
 
 # 原子核赝自旋对称性微观相对论起源及其与手征/八极前沿耦合专题
 
-## 1. 概念提出与微观相对论起源
+## Question and Scope
 
 ### 1.1 经验现象的发现
 在原子核单粒子能级谱中，实验学者很早便注意到一个奇特的近简并现象：某些具有不同主量子数 $n$ 与轨道角动量 $l$ 的单粒子轨道，在能量上表现出异乎寻常的接近。例如：
@@ -58,7 +59,7 @@ tags: [pseudospin, pss, relativistic-mean-field, chirality, octupole, pcq]
 
 ---
 
-## 2. 变形场中的赝自旋对称性与 Nilsson 渐近量子数映射
+## Model Dependence
 
 在四极形变平均场中，单粒子轨道由渐近量子数 $[N n_z \Lambda]\Omega$ 描述。经表象变换，一对赝自旋伙伴态在渐近基底下的量子数具有确定的一一映射法则：
 \begin{equation}
@@ -72,7 +73,14 @@ tags: [pseudospin, pss, relativistic-mean-field, chirality, octupole, pcq]
 
 ---
 
-## 3. 赝自旋与手征转动/八极关联的前沿耦合
+## Evidence Matrix
+
+| 问题 | 证据入口 | 适用范围 |
+| --- | --- | --- |
+| 多重手征带如何归类 | [[wang-2020-recent-progress-multiple-chiral-doublets]] | 综述中的判据与候选 |
+| ¹³¹Ba 的四重带如何解释 | [[guo-2020-pseudospin-chiral-quartet-131ba]] | 该核的能谱与作者的组态指认 |
+
+## Synthesis
 
 ### 3.1 赝自旋-手征多重带（PCQ）与三重态能谱（王守宇 2020 CPC 综述）
 在 $A \approx 100$ 与 $A \approx 130$ 质量区的奇 $A$ 核与奇奇核中，当中子费米面跨越赝自旋伙伴态（如 $^{105}\text{Ag}$ 中的 $\pi g_{9/2}^{-1} \otimes \nu h_{11/2}(d_{5/2}/g_{7/2})$ 构型）时，微观投影粒子-转子模型（MPRM）预测并证实了多能带相干耦合：
@@ -84,3 +92,15 @@ tags: [pseudospin, pss, relativistic-mean-field, chirality, octupole, pcq]
 微观研究指出，八极相干跃迁矩阵元 $\langle j || r^3 Y_3 || j' \rangle$ 对参与核子波函数的自旋-轨道重叠极其敏感。当赝自旋对称性较好时，两对伙伴轨道对单极电偶极矩的贡献相互干涉；而当自旋-轨道耦合导致 PSS 明显破缺时，单向八极矩阵元显著增强，直接催化了交替宇称带与内禀偶极矩 $|D_0|$ 的形成。
 
 这一专题不仅彻底澄清了“假自旋”历史口语的学术不规范性，将其统一归一为具有严谨相对论基石的“赝自旋”，更为博士学位论文深入探讨微观对称性交织提供了前沿理论制高点。
+
+## Counter-evidence
+
+相近能量还可能来自不同组态的偶然接近。判断时需要同时比较跃迁和组态证据。
+
+## Limitations and Missing Evidence
+
+原稿从个例推及普遍的八极耦合机制，尚缺逐核矩阵元和竞争组态的独立核验。整页据此采用中等置信度。
+
+## Sources
+
+[[ding-2012-phd-thesis-127-128i-high-spin]]、[[wang-2020-recent-progress-multiple-chiral-doublets]]、[[guo-2020-pseudospin-chiral-quartet-131ba]]。综述与所引实验可以共享数据。

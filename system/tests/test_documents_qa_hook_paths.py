@@ -1,7 +1,9 @@
-"""Git discovery and subprocess timeout regressions for both QA hook events."""
+"""Incremental document discovery and subprocess timeout regressions for both QA hook events."""
 
 import json
+import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -68,11 +70,11 @@ class HookDocumentPaths(unittest.TestCase):
         self.assertEqual(response['decision'], 'block')
         receipt = self.read_receipt(stop)
         self.assertEqual(receipt['status'], 'failed')
-        self.assertIn('git_enumeration', receipt['execution']['completed_stages_seconds'])
+        self.assertIn('document_inventory', receipt['execution']['completed_stages_seconds'])
         self.assertIn('document_comparison', receipt['execution']['completed_stages_seconds'])
 
     def test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure(self):
-        progress = hook.TRACE_PREFIX.decode() + json.dumps({'stage': 'git_enumeration'})
+        progress = hook.TRACE_PREFIX.decode() + json.dumps({'stage': 'document_inventory'})
         code = f'import sys, time\nprint({progress!r}, file=sys.stderr, flush=True)\ntime.sleep(60)\n'
         for event in ('UserPromptSubmit', 'Stop'):
             with self.subTest(event=event):
@@ -85,7 +87,7 @@ class HookDocumentPaths(unittest.TestCase):
                     response = hook.run_hook(self.root, payload, timeout=1)
                 self.assertLess(monotonic() - started, 7)
                 self.assertIsNotNone(children[0].poll())
-                self.assertIn('HOOK_DEADLINE at git_enumeration', response['systemMessage'])
+                self.assertIn('HOOK_DEADLINE at document_inventory', response['systemMessage'])
                 receipt = self.read_receipt(payload)
                 self.assertEqual(receipt['event'], event)
                 self.assertFalse(receipt['delivery_allowed'])
@@ -111,9 +113,13 @@ class HookDocumentPaths(unittest.TestCase):
         config = json.loads((project / '.codex/hooks.json').read_text(encoding='utf-8'))
         for event in hook.HOOK_EVENTS:
             with self.subTest(event=event):
-                for group in config['hooks'][event]:
-                    for command in group['hooks']:
-                        self.assertGreater(command['timeout'], hook.WORK_TIMEOUT_SECONDS + hook.RECEIPT_TIMEOUT_SECONDS + 4)
+                commands = [command for group in config['hooks'][event] for command in group['hooks']
+                            if 'documents_qa_hook.py' in command['command']]
+                self.assertTrue(commands)
+                for command in commands:
+                    self.assertGreater(command['timeout'], hook.WORK_TIMEOUT_SECONDS + hook.RECEIPT_TIMEOUT_SECONDS + 4)
+                    for key in ('command', 'commandWindows'):
+                        self.assertNotIn('git ', command[key])
 
     def test_both_events_prune_other_files_before_document_reads(self):
         self.write('notes.md', 'Edited note.\n')
@@ -124,11 +130,9 @@ class HookDocumentPaths(unittest.TestCase):
         self.write('ignored.md', '$$\n')
         self.write('raw/papers/original.md', '$$\n')
         self.write('outputs/data/array.csv', '1\n')
-        baseline = {'notes.md', 'raw/proposal/稿件 Draft.TeX', 'raw/writing/gpt/Appendix.LTX'}
 
-        with patch.object(hook, 'read_documents', wraps=hook.read_documents) as read_documents:
+        with patch.object(hook, 'check_bytes', side_effect=AssertionError('submit must not lint')):
             self.assertEqual(self.event('UserPromptSubmit'), {})
-            self.assertEqual(set(read_documents.call_args.args[1]), baseline)
 
         report = 'outputs/reports/topic/Report.Markdown'
         self.write(report, '$$\n')
@@ -136,11 +140,83 @@ class HookDocumentPaths(unittest.TestCase):
         self.git('add', '--', report, 'outputs/reports/topic/figure.svg')
         self.commit()
 
-        with patch.object(hook, 'read_documents', wraps=hook.read_documents) as read_documents:
+        with patch.object(hook, 'check_bytes', wraps=hook.check_bytes) as check:
             response = self.event('Stop')
-            self.assertEqual(set(read_documents.call_args.args[1]), baseline | {report})
+            self.assertEqual({call.args[0] for call in check.call_args_list}, {report})
         self.assertEqual(response.get('decision'), 'block')
         self.assertIn(f'{report}:1 MATH_UNCLOSED', response['reason'])
+
+    def test_no_git_no_report_scan_and_no_repeat_reads(self):
+        self.write('system/report-contracts/registry.json', 'invalid registry')
+        self.write('knowledge/已有.md', '正文\n')
+        self.write('outputs/ignore.pdf', 'not a document source')
+        self.write('raw/papers/paper.md', '$$\n')
+        with patch('documents_qa.git', side_effect=AssertionError('git called')):
+            self.assertEqual(self.event('UserPromptSubmit'), {})
+            self.assertEqual(self.event('Stop'), {})
+            with patch.object(hook, 'check_bytes', side_effect=AssertionError('unmodified document')):
+                start = self.supervised_payload('UserPromptSubmit', 'again')
+                self.assertEqual(hook.handle(self.root, start), {})
+                self.assertEqual(hook.handle(self.root, dict(start, hook_event_name='Stop')), {})
+
+    def test_same_size_rewrite_and_restored_mtime(self):
+        self.event('UserPromptSubmit')
+        path = self.root / 'notes.md'
+        old = path.stat()
+        path.write_bytes(b'\xff' + b'x' * (old.st_size - 1))
+        os.utime(path, ns=(old.st_atime_ns, old.st_mtime_ns))
+        self.assertIn('ENCODING', self.event('Stop')['reason'])
+
+    def test_overlapping_turns_keep_their_own_document_versions(self):
+        first = self.supervised_payload('UserPromptSubmit', 'first')
+        second = self.supervised_payload('UserPromptSubmit', 'second')
+        hook.handle(self.root, first)
+        self.write('notes.md', 'bad \ufffd\n')
+        hook.handle(self.root, second)
+        self.write('notes.md', 'heading\nbad \ufffd\n')
+        self.assertEqual(hook.handle(self.root, dict(second, hook_event_name='Stop')), {})
+        self.assertEqual(hook.handle(self.root, dict(first, hook_event_name='Stop'))['decision'], 'block')
+
+    def test_render_failure_preserves_other_diagnostics_and_is_retried(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', '| key | x |\n| --- | --- |\n| v | $|x|$ |\n')
+        with patch.object(hook, 'check_render', side_effect=OSError('renderer unavailable')):
+            self.assertIn('TABLE_ROW', self.event('Stop')['reason'])
+            self.write('notes.md', r'$\alpha$')
+            self.assertIn('renderer unavailable', self.event('Stop')['systemMessage'])
+        with patch.object(hook, 'check_render', return_value=[]) as render:
+            self.assertIn('passed', self.event('Stop')['systemMessage'])
+            render.assert_called_once()
+
+    def test_text_only_edit_skips_rendering_of_old_formula_blocks(self):
+        self.write('notes.md', '题目\n\n$$\n' + r'\badtex' + '\n$$\n\n旧段落\n')
+        self.event('UserPromptSubmit')
+        self.write('notes.md', '新题目\n\n$$\n' + r'\badtex' + '\n$$\n\n新段落\n')
+        with patch.object(hook, 'check_render', side_effect=AssertionError('old formula')):
+            self.assertEqual(self.event('Stop'), {})
+
+    @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc unavailable')
+    def test_render_position_for_changed_paragraph_and_legacy_math(self):
+        old = r'已有 $\oldcommand$' + '\n\n'
+        self.write('notes.md', old + '新段落\n')
+        self.event('UserPromptSubmit')
+        self.write('notes.md', '标题\n\n' + old + '正文\n\n' + r'新式 $\badtex$' + '\n')
+        result = self.event('Stop')
+        self.assertIn('notes.md:7 MATH_RENDER', result['reason'])
+        self.assertNotIn('notes.md:3', result['reason'])
+
+    @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc unavailable')
+    def test_table_rendering_and_unchanged_document_after_repair(self):
+        self.event('UserPromptSubmit')
+        table = '| Name | x |\n| --- | --- |\n'
+        self.write('notes.md', table + '| V | $|x|$ |\n\n' + r'$\badtex$')
+        reason = self.event('Stop')['reason']
+        self.assertIn('TABLE_ROW', reason)
+        self.assertIn('MATH_RENDER', reason)
+        self.write('notes.md', table + r'| V | $\lvert x\rvert$ |')
+        self.assertIn('passed', self.event('Stop')['systemMessage'])
+        with patch.object(hook, 'check_bytes', side_effect=AssertionError('repeated check')):
+            self.assertIn('passed', self.event('Stop')['systemMessage'])
 
 
 if __name__ == '__main__':

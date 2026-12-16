@@ -4,7 +4,7 @@ title: "¹⁸⁷Au 各向同性真门的开角界与原 P–ADO 相容性"
 title_original: "Angle-independent Au-187 isotropic upstream gate response bounds"
 aliases: [Au-187 upstream gate angle bound, Au 376 and 462 isotropic gate check]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, detector-response, au187]
 ---
 
 # ¹⁸⁷Au 各向同性真门的开角界与原 P–ADO 相容性
+
+## Bibliographic Record
+
+Guo Au-187 original summary measurements and Urban upstream cascades, isotropic endpoint。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/au-opening-bound/manifest.json)，共 3 项。
 
 ## Summary
 

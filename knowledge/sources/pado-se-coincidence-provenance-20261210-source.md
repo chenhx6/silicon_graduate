@@ -4,7 +4,7 @@ title: "⁸⁰Se 原逐线门的 Se–Kr 采集谱系、旁路与同环掩码检
 title_original: "Se–Kr campaign provenance, alternate gamma branches and detector ring masks"
 aliases: [Se Kr acquisition follow-up, Se raw acceptance provenance]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, coincidence, detector-response, spectra]
 ---
 
 # ⁸⁰Se 原逐线门的 Se–Kr 采集谱系、旁路与同环掩码检验
+
+## Bibliographic Record
+
+Se/Kr campaign provenance with public supplemental data, DAE proceedings and conditional checks。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/acquisition-20261210/manifest.json)，共 14 项。
 
 ## Summary
 

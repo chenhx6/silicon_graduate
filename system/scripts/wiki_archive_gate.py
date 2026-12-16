@@ -111,6 +111,25 @@ def manifest_entries(root: Path, manifest: Path) -> list[dict[str, object]]:
     return normalized
 
 
+def historical_input(root: Path, relative: Path, expected: str, current: str) -> Path | None:
+    """Resolve a recorded revision only when both the path and successor digest match."""
+    registry = root / "system/archives/input-versions.json"
+    if not registry.is_file():
+        return None
+    versions = json.loads(registry.read_text(encoding="utf-8"))
+    record = versions.get(relative.as_posix()) if isinstance(versions, dict) else None
+    if not isinstance(record, dict) or record.get("current_sha256") != current:
+        return None
+    snapshots = record.get("snapshots")
+    name = snapshots.get(expected) if isinstance(snapshots, dict) else None
+    if not isinstance(name, str) or not name.startswith("raw/"):
+        return None
+    snapshot = safe_relative(root, name)
+    if snapshot.as_posix() != name or not (root / snapshot).is_file():
+        return None
+    return snapshot
+
+
 def check_manifest(root: Path, manifest: Path) -> list[dict[str, object]]:
     failures: list[dict[str, object]] = []
     try:
@@ -145,6 +164,17 @@ def check_manifest(root: Path, manifest: Path) -> list[dict[str, object]]:
             )
             continue
         actual = sha256(path)
+        if actual != entry["sha256"]:
+            try:
+                snapshot = historical_input(root, relative, str(entry["sha256"]), actual)
+            except (OSError, ValueError) as exc:
+                failures.append({"kind": "snapshot", "manifest": str(manifest),
+                                 "path": str(relative), "error": str(exc)})
+                continue
+            if snapshot is not None:
+                relative = snapshot
+                path = root / snapshot
+                actual = sha256(path)
         expected_size = entry.get("size")
         if expected_size is not None and (
             type(expected_size) is not int or expected_size != path.stat().st_size

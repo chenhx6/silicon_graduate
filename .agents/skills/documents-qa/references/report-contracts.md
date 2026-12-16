@@ -64,7 +64,7 @@ python3 system/scripts/report_qa.py render-pages outputs/reports/TOPIC/report.pd
 
 将需要报告级交付门的当前报告显式登记到 `system/report-contracts/registry.json`：reports 每项为 `id/contract/receipt/active`。报告契约和回执分别保存，禁止回执覆盖输入或产物。
 
-`UserPromptSubmit` 和 `Stop` 保存已注册报告的输入与产物快照，也能发现只涉及数据或图件的变动。快检将结果写入 `tmp/documents-qa/hooks/`，跳过的 PDF 或渲染检查保持 `not_checked`。已有完整回执通过版本比对后可以复用。交付时运行完整 `check` 以写入注册的回执路径。
+日常文档钩子只检查本轮改动的 Markdown 和 TeX 的可读性。报告的数据、图件、工具或正文变化后，正式交付时按合同复核输入、产物和受影响的检查项。
 
 报告交付时运行完整 check 和 verify。发布 preflight 对所有 active 注册报告检查回执、契约、检查器/渲染工具版本、全部产物及页图身份；有失败、未检查或工具异常时不能声称该报告通过。归档门、Git 门和科学证据规则继续独立执行。
 

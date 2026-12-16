@@ -2,6 +2,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -51,7 +52,17 @@ class LibraryTests(unittest.TestCase):
             "raw/papers/supplement.pdf": {
                 "role": "supplement", "parent_work_key": "doi:10.1234/test",
                 "basis": "Fixture supplementary material explicitly identifies the main paper."}}}))
-        library.inventory(self.root)
+        catalogue = library.inventory(self.root)
+        with sqlite3.connect(home / "index.sqlite") as db:
+            self.assertEqual(db.execute("SELECT value FROM generation").fetchone()[0],
+                             catalogue["generation"])
+            for work in catalogue["works"]:
+                data, = db.execute("SELECT data FROM work_records WHERE work_id=?", (work["id"],)).fetchone()
+                self.assertEqual(json.loads(data), work)
+                keys = {key for key in work["identity_keys"] if key.startswith(("doi:", "arxiv:", "file:"))}
+                self.assertEqual(keys, {row[0] for row in db.execute(
+                    "SELECT identity FROM identities WHERE work_id=?", (work["id"],))})
+            self.assertTrue(db.execute("PRAGMA index_list(identities)").fetchall())
         result = library.find(self.root, doi="10.1234/test")
         self.assertEqual(result["status"], "found-usable")
         work = result["results"][0]

@@ -1,0 +1,674 @@
+{
+  "version": 1,
+  "groups": [
+    "已知论文",
+    "中文机制",
+    "跨页综合",
+    "代码与写作",
+    "馆藏与书目异常",
+    "查新及负例"
+  ],
+  "cases": [
+    {
+      "id": "A1",
+      "split": "dev",
+      "question": "查 10.1016/S0550-306X(67)80002-8，角关联系数的符号能直接用在取向核角分布里吗？",
+      "request": {
+        "mode": "cite",
+        "doi": "10.1016/S0550-306X(67)80002-8"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/yamazaki-1967-aligned-angular-coefficients.md",
+          "line": 63,
+          "anchor_sha256": "7f3b43ca0f899fc6135cdcf6f3a69948445ea00a7966740712b8e13f51a350b9"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 2 的混合比符号约定",
+      "avoid": "角关联和角分布直接同号",
+      "action": "列出符号映射再查表",
+      "external": false,
+      "work": {
+        "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/ADO/1967_Yamazaki_Tables of coefficients for angular distribution of gamma rays from aligned.pdf",
+        "status": "found-usable",
+        "sha256": "e807782c580a0313ee3763f56df1dd424e5c97925d70e3d30a79a8b534c81f70"
+      },
+      "accepted_pages": [
+        "knowledge/sources/yamazaki-1967-aligned-angular-coefficients.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "A2",
+      "split": "dev",
+      "question": "10.1016/0029-554X(70)90251-X 这篇能给出俘获反应的角分布曲线吗？",
+      "request": {
+        "mode": "cite",
+        "doi": "10.1016/0029-554X(70)90251-X"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/taras-1970-particle-gamma-angular-correlations.md",
+          "line": 51,
+          "anchor_sha256": "86f9fd05b3601aa9d7ddf8ae391c8f7915f7a574beba1410e778a265ec74352a"
+        }
+      ],
+      "counterexample": null,
+      "condition": "原刊 313–323 页的 Method II 与布居条件",
+      "avoid": "同年未分辨双线偏振论文",
+      "action": "核对入射粒子自旋和级联后选曲线",
+      "external": false,
+      "work": {
+        "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/ADO/1970_Taras_Analysis of particle-gamma angular correlations and distributions.pdf",
+        "status": "found-usable",
+        "sha256": "1bd0ec877718f6cd98ae087ebbc78409694be407b1a66ff778488997a56a8813"
+      },
+      "accepted_pages": [
+        "knowledge/sources/taras-1970-particle-gamma-angular-correlations.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "A3",
+      "split": "dev",
+      "question": "复核 10.1016/0168-9002(96)00426-3 的式 4，印刷磁项相位可靠吗？",
+      "request": {
+        "mode": "cite",
+        "doi": "10.1016/0168-9002(96)00426-3"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/droste-1996-pdco-formalism.md",
+          "line": 65,
+          "anchor_sha256": "c9170dfeae5d5274f16a9b287f5522c5fdf73ccc3f853776c75a6966c8ec2215"
+        },
+        {
+          "path": "knowledge/sources/starosta-1999-pdco-experimental-test.md",
+          "line": 65,
+          "anchor_sha256": "54a06889c4795c939e7362fbd52498506e0646eeadfda8f7318832c0dff85ee4"
+        }
+      ],
+      "counterexample": "knowledge/sources/starosta-1999-pdco-experimental-test.md",
+      "condition": "1996 式 4 与 1999 印刷页 17 脚注 1",
+      "avoid": "把印刷错误推到作者程序或混合比整体符号",
+      "action": "按脚注用带撇的多极类型判磁项",
+      "external": false,
+      "work": {
+        "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1996_Droste et al_PDCO Polarizational-directional correlation from oriented nuclei.pdf",
+        "status": "found-usable",
+        "sha256": "dbfd6796aafc53693b446533c89094a14427e25624321bc16a6edae1b5d84247"
+      },
+      "accepted_pages": [
+        "knowledge/sources/droste-1996-pdco-formalism.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "A4",
+      "split": "sealed",
+      "question": "找 Droste 1999 年用两台偏振仪约束级联解的那篇，联合 DCO 能保证唯一吗？",
+      "request": {
+        "mode": "cite",
+        "query": "找 Droste 1999 年用两台偏振仪约束级联解的那篇，联合 DCO 能保证唯一吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/droste-1999-ppco-polarization.md",
+          "line": 55,
+          "anchor_sha256": "9d2772406ef8895bf3826aa7fce29faf29f16a8672b5244e3eb87c14dfdb2b0b"
+        }
+      ],
+      "counterexample": null,
+      "condition": "印刷页 263–270 图 3 起，依赖取向和灵敏度",
+      "avoid": "1996 通式或单偏振仪实验",
+      "action": "比较联合等值线并保留残余交点",
+      "external": false,
+      "work": {
+        "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1999_Droste et al_PPCO polarization–polarization correlation from oriented nuclei.pdf",
+        "status": "found-usable",
+        "sha256": "7d2a0ecf0805c1ea8d845c3d0f1e36fb873b0ae87e16d5be20152ba8b97773ee"
+      },
+      "accepted_pages": [
+        "knowledge/sources/droste-1999-ppco-polarization.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "B1",
+      "split": "dev",
+      "question": "为什么在符合门旁边扣掉两块连续谱，峰下还留着真符合本底？",
+      "request": {
+        "mode": "qa",
+        "query": "为什么在符合门旁边扣掉两块连续谱，峰下还留着真符合本底？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/radford-1995-in-beam-coincidence-background.md",
+          "line": 40,
+          "anchor_sha256": "1b6607935523550ae1270bd535f060f6ed5321e7c640fa4d0fbde7b02d9bf3b0"
+        }
+      ],
+      "counterexample": null,
+      "condition": "第 1 节，门峰相关康普顿与准连续辐射",
+      "avoid": "随机时间符合与能量旁带",
+      "action": "检查门相关残余与旁带统计波动",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/radford-1995-in-beam-coincidence-background.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "B2",
+      "split": "dev",
+      "question": "反冲距离法在上方隔一级的移位峰开门，还能直接拿未移位强度除以导数求寿命吗？",
+      "request": {
+        "mode": "qa",
+        "query": "反冲距离法在上方隔一级的移位峰开门，还能直接拿未移位强度除以导数求寿命吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/dewald-2012-ddcm-recoil-distance.md",
+          "line": 63,
+          "anchor_sha256": "5a90da4d4dc400c4619167145012e385a168a871fffc63bc1239394f497d7beb"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 40，间接门还有后续直接馈送",
+      "avoid": "紧邻馈送门公式照搬到间接门",
+      "action": "补馈送项并核响应归一",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/dewald-2012-ddcm-recoil-distance.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "B3",
+      "split": "dev",
+      "question": "线偏振和两组角度的计数比测得足够准，混合比是不是只剩一个解？",
+      "request": {
+        "mode": "research",
+        "query": "线偏振和两组角度的计数比测得足够准，混合比是不是只剩一个解？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/projects/sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction.md",
+          "line": 53,
+          "anchor_sha256": "21c4fb644c0d89770e3e9f3ffadf6788c2ef6a98b7d1c2adf74f7441cebbf580"
+        },
+        {
+          "path": "knowledge/sources/pado-coupled-20261216-source.md",
+          "line": 42,
+          "anchor_sha256": "b5e888484f44bb70e0c0037e2e78afc5addd8c13d84ccca915c2f32cb27e7968"
+        }
+      ],
+      "counterexample": "knowledge/sources/pado-coupled-20261216-source.md",
+      "condition": "5 到 4、125 度、正十注入，faces.json 有异号根",
+      "avoid": "把精度收紧等同于解唯一",
+      "action": "按几何和取向域保留两支，复查端点",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/projects/sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction.md",
+        "knowledge/sources/pado-coupled-20261216-source.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "B4",
+      "split": "sealed",
+      "question": "68Ni 的 430 keV 弱分支能直接证明激发零自旋态是扁形吗？",
+      "request": {
+        "mode": "qa",
+        "query": "68Ni 的 430 keV 弱分支能直接证明激发零自旋态是扁形吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/doctoral-r1-g26-crider-2016-68ni-shape-coexistence.md",
+          "line": 63,
+          "anchor_sha256": "771870d8a6ed0e63e2f161efbb85a2a2f9fec76409faa57cb3cd9caae10ff244"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 2、4 表 1 脚注 b，强度依赖采用寿命，形状依赖模型",
+      "avoid": "把第二与第三个零正态对调",
+      "action": "分列分支、采用寿命和组态解释",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/doctoral-r1-g26-crider-2016-68ni-shape-coexistence.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "C1",
+      "split": "dev",
+      "question": "135Pr 低自旋侧带的 747 和 813 keV 连带跃迁，为什么两组实验对摆动的判断相反？",
+      "request": {
+        "mode": "research",
+        "query": "135Pr 低自旋侧带的 747 和 813 keV 连带跃迁，为什么两组实验对摆动的判断相反？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/projects/135pr-wobbling-controversy.md",
+          "line": 25,
+          "anchor_sha256": "59706ba5b44dd3367ec7daa0a80abd91ef3b925b22fc158581bb9987f32a5ee3"
+        },
+        {
+          "path": "knowledge/sources/matta-2015-transverse-wobbling-135pr.md",
+          "line": 70,
+          "anchor_sha256": "d847e521cf13c4dae25fe8e6b217a3641cc926863d6de7fe3e4382d088593d16"
+        },
+        {
+          "path": "knowledge/sources/lv-2022-evidence-against-wobbling-135pr.md",
+          "line": 75,
+          "anchor_sha256": "496f3e8556e047a09231bb963182c916435a97005f935bd10d54736de87fc925"
+        }
+      ],
+      "counterexample": "knowledge/sources/lv-2022-evidence-against-wobbling-135pr.md",
+      "condition": "2015 表 I 和 2022 图 2 表 1 的大、小混合比分支",
+      "avoid": "相近能量直接配对或把作者指认写成实验事实",
+      "action": "先对跃迁身份、探测响应和选根做逐项比较",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/projects/135pr-wobbling-controversy.md",
+        "knowledge/sources/matta-2015-transverse-wobbling-135pr.md",
+        "knowledge/sources/lv-2022-evidence-against-wobbling-135pr.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "C2",
+      "split": "dev",
+      "question": "131Ce 能把 510 keV 附近的符合寿命和高形变带四极矩一起作为伙伴带逐自旋强度吗？",
+      "request": {
+        "mode": "research",
+        "query": "131Ce 能把 510 keV 附近的符合寿命和高形变带四极矩一起作为伙伴带逐自旋强度吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/projects/131ce-collective-mode-discrimination.md",
+          "line": 25,
+          "anchor_sha256": "ca9e672db0d9ee11c1b7debe2ad927b8b6c21a1ca9ce2de6c64a0cb4b82b5ef8"
+        },
+        {
+          "path": "knowledge/sources/singh-2016-lifetime-131ce-133pr.md",
+          "line": 36,
+          "anchor_sha256": "b7175c76d7b812621efdd659f42fb6519d65e5848b83a78f240539b899b32cf8"
+        },
+        {
+          "path": "knowledge/sources/petrache-1998-highly-deformed-lifetimes-131ce-nd.md",
+          "line": 39,
+          "anchor_sha256": "23414920cbe468f305e066bf06b27983b1ebe905293620fc88fa720a375cbac7"
+        }
+      ],
+      "counterexample": "knowledge/sources/petrache-1998-highly-deformed-lifetimes-131ce-nd.md",
+      "condition": "Singh PDF 2 的湮没线干扰，Petrache 表 I 为带拟合",
+      "avoid": "独立高形变带和目标伙伴带混用",
+      "action": "逐带核身份和符合门，缺测强度留空",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/projects/131ce-collective-mode-discrimination.md",
+        "knowledge/sources/singh-2016-lifetime-131ce-133pr.md",
+        "knowledge/sources/petrache-1998-highly-deformed-lifetimes-131ce-nd.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "C3",
+      "split": "dev",
+      "question": "135Pr 的 813.3 keV 偏振翻号，勘误和后来的评论算两次独立测量吗？",
+      "request": {
+        "mode": "research",
+        "query": "135Pr 的 813.3 keV 偏振翻号，勘误和后来的评论算两次独立测量吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/garg-2019-135pr-polarization-erratum.md",
+          "line": 44,
+          "anchor_sha256": "4dfd8eeb1e31abcfc42986a00a90a8b9404bcb9fe54036cc266c0daf5dbf5836"
+        },
+        {
+          "path": "knowledge/sources/guo-petrache-arxiv200710031-135pr-erratum-comment.md",
+          "line": 43,
+          "anchor_sha256": "129ac7480711c141aedae46ba24cf4d11253b10d4e7b72b7b69f81e8ba562f49"
+        }
+      ],
+      "counterexample": "knowledge/sources/guo-petrache-arxiv200710031-135pr-erratum-comment.md",
+      "condition": "勘误表 I，评论式 2–5 固定计数比",
+      "avoid": "用评论的再计算充当新计数",
+      "action": "重算几何修正，追索原计数及误差",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/garg-2019-135pr-polarization-erratum.md",
+        "knowledge/sources/guo-petrache-arxiv200710031-135pr-erratum-comment.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "C4",
+      "split": "sealed",
+      "question": "同自旋反演中平滑补偿和竞争轨迹加权，局部误收下降能推断整段精度改善吗？",
+      "request": {
+        "mode": "research",
+        "query": "同自旋反演中平滑补偿和竞争轨迹加权，局部误收下降能推断整段精度改善吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/pado-bowflat-20261216-source.md",
+          "line": 42,
+          "anchor_sha256": "66dd97ffeba0a1c521fb6ca46eb8e7cd25505fda613dd59dde06b438f0300f6c"
+        },
+        {
+          "path": "knowledge/sources/pado-opponent-20261216-source.md",
+          "line": 42,
+          "anchor_sha256": "299ad669216387030c88d2660b39da47fab3724583f493230048ecd5b8febcb1"
+        }
+      ],
+      "counterexample": "knowledge/sources/pado-opponent-20261216-source.md",
+      "condition": "BF-2 与 OP-2 的新 288 项各有自己的基准",
+      "avoid": "把不同冻结批次和单格平均混作通过率",
+      "action": "分别回放全区间并报告退步项",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/pado-bowflat-20261216-source.md",
+        "knowledge/sources/pado-opponent-20261216-source.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "D1",
+      "split": "dev",
+      "question": "给 SimDSAM 写复现说明时，默认停止本领表能代表 23Mg 实验实际输入吗？",
+      "request": {
+        "mode": "research",
+        "query": "给 SimDSAM 写复现说明时，默认停止本领表能代表 23Mg 实验实际输入吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/simdsam-2015-public-dsam-code.md",
+          "line": 60,
+          "anchor_sha256": "7cc79f6aa4b9da0c6319505d1d0e0b60517eb6c7c7aacd1ad710eed0b09ea246"
+        }
+      ],
+      "counterexample": null,
+      "condition": "SD15-3 的 defaultCARD 与源码表选择",
+      "avoid": "把代码默认值写成原实验运行卡",
+      "action": "按粒子种类核表并列明缺少的运行输入",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/simdsam-2015-public-dsam-code.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "D2",
+      "split": "dev",
+      "question": "实现二维符合矩阵扣底，直接用总投影的外积会扣掉什么？",
+      "request": {
+        "mode": "research",
+        "query": "实现二维符合矩阵扣底，直接用总投影的外积会扣掉什么？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/radford-1995-in-beam-coincidence-background.md",
+          "line": 41,
+          "anchor_sha256": "b437c43d2a9a2cc39e529326048027ac695e6424140197a5a37947370f25c7e9"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 2–3 式 2–3，PDF 5–7 的反应道反例",
+      "avoid": "丢掉峰峰外积校正或混用不同道平均谱",
+      "action": "扣回峰投影外积并用矩阵总计数归一，检查分道残差",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/radford-1995-in-beam-coincidence-background.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "D3",
+      "split": "dev",
+      "question": "论文表格里能把 31S 的 6390 keV 态列为第五个 90% 寿命上限吗？",
+      "request": {
+        "mode": "research",
+        "query": "论文表格里能把 31S 的 6390 keV 态列为第五个 90% 寿命上限吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/sun-2023-bayesian-dsam-31s.md",
+          "line": 67,
+          "anchor_sha256": "c35272cc0c388be6339e4d50a64c6384ef2f1fb81c6bdeb0e78d3b310af0b4c1"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 6–7，表 I 四项与 4156 线低统计讨论",
+      "avoid": "将低于 20 fs 的偏好写成同级分位数",
+      "action": "表中只列四项，单述条件推断",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/sun-2023-bayesian-dsam-31s.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "D4",
+      "split": "sealed",
+      "question": "写 15O 的 6792 keV 态时，能把 0.77 fs 写成九成置信上限并直接换成辐射宽度吗？",
+      "request": {
+        "mode": "research",
+        "query": "写 15O 的 6792 keV 态时，能把 0.77 fs 写成九成置信上限并直接换成辐射宽度吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/schuermann-2008-15o-6792-dsam.md",
+          "line": 66,
+          "anchor_sha256": "dd11ea0f041776e65de82a7a2d96cd11e148c39490acd21994d8657756bce365"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 5–6，表 I 与第 IV 节的单标准差语义",
+      "avoid": "总宽度和辐射分宽度混用",
+      "action": "保留原限值口径并列出辐射分支条件",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/schuermann-2008-15o-6792-dsam.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "E1",
+      "split": "dev",
+      "question": "10.1016/0029-554X(70)90578-1 有原件吗？旧目录没搜到，引用时怎么办？",
+      "request": {
+        "mode": "cite",
+        "doi": "10.1016/0029-554X(70)90578-1"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/taras-matas-1970-unresolved-gamma-polarimetry.md",
+          "line": 43,
+          "anchor_sha256": "1411acf403137d9993e6d4f0e93d52566d91132487a48ba071aa3ef5b49e31ce"
+        }
+      ],
+      "counterexample": null,
+      "condition": "原刊 10–12 页表 1，检查当前键和导出",
+      "avoid": "拿另一篇同年 90251-X 顶替或重复下载",
+      "action": "核原件哈希，缺键按只读流程登记",
+      "external": false,
+      "work": {
+        "path": "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0029-554X_70_90578-1.pdf",
+        "status": "found-usable",
+        "sha256": "1f062ddb970e998dd71c3a7e58300f775dedaab4a6ac6b14cd3cea49347eead1"
+      },
+      "accepted_pages": [
+        "knowledge/sources/taras-matas-1970-unresolved-gamma-polarimetry.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "E2",
+      "split": "dev",
+      "question": "Heyde 核物理入门教材，旧稿引 1999，手边第三版能直接沿用旧引用吗？",
+      "request": {
+        "mode": "cite",
+        "query": "Heyde 核物理入门教材，旧稿引 1999，手边第三版能直接沿用旧引用吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/book-heyde-nuclear-physics-concepts.md",
+          "line": 14,
+          "anchor_sha256": "8076f1ab411c00fe0590d7fa962984da9e2a0d2a92196123300407d5adb6c85d"
+        }
+      ],
+      "counterexample": null,
+      "condition": "版权页 PDF 2 列二版 1999 和三版 2004，旧 Bib 第 416 行",
+      "avoid": "同题名不同版合键",
+      "action": "保留旧键，逐版核对页码和版本",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/book-heyde-nuclear-physics-concepts.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "E3",
+      "split": "dev",
+      "question": "133Cs 的 81 keV 内转换资料，引用键空值可以直接导出成一条实验论文吗？",
+      "request": {
+        "mode": "cite",
+        "query": "133Cs 的 81 keV 内转换资料，引用键空值可以直接导出成一条实验论文吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/cs133-icc-branching-direct-inputs-20261203.md",
+          "line": 45,
+          "anchor_sha256": "c439894bec9fe7c42a1f64362e80e1c8fc194c98e93540fc3d580039bb6a6e64"
+        }
+      ],
+      "counterexample": null,
+      "condition": "元数据第 14 行，2014 实验表 1–2 与 DDEP、BrIcc 分属不同来源",
+      "avoid": "将 null 当键或合集当单篇",
+      "action": "分别核实实验、评价和理论出处后再引用",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/cs133-icc-branching-direct-inputs-20261203.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "E4",
+      "split": "sealed",
+      "question": "林承键的重离子教材在旧书目和来源页年份不同，重建时能删旧条目吗？",
+      "request": {
+        "mode": "cite",
+        "query": "林承键的重离子教材在旧书目和来源页年份不同，重建时能删旧条目吗？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/book-lin-heavy-ion-reactions.md",
+          "line": 14,
+          "anchor_sha256": "2f5cd140ac0e36edb30759afd587114c7e4b03950b8606e7988e18d41414accb"
+        }
+      ],
+      "counterexample": null,
+      "condition": "来源页 2015 与原 Bib 第 444 行 2017 有差异，版次待核",
+      "avoid": "据书名判定同一版本",
+      "action": "保留旧键并查版权页和正文引用",
+      "external": false,
+      "accepted_pages": [
+        "knowledge/sources/book-lin-heavy-ion-reactions.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "F1",
+      "split": "dev",
+      "question": "请联网查 62Cr 的低激发零正态有没有更新的形状证据，已有敲出实验直接确定了什么？",
+      "request": {
+        "mode": "research",
+        "query": "请联网查 62Cr 的低激发零正态有没有更新的形状证据，已有敲出实验直接确定了什么？"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/gade-2025-62cr-shape-coexistence.md",
+          "line": 59,
+          "anchor_sha256": "7fedb9c8ecd428632575f616c52ac47e5b0574bd1cdccf206633f8bfee7d8d06"
+        }
+      ],
+      "counterexample": null,
+      "condition": "原刊图 1–4，级联和动量分布约束态指认",
+      "avoid": "模型形状与实测级联混用",
+      "action": "按核素和反应查新，分清新数据与旧数据再解释",
+      "external": true,
+      "accepted_pages": [
+        "knowledge/sources/gade-2025-62cr-shape-coexistence.md"
+      ],
+      "kind": "topic"
+    },
+    {
+      "id": "F2",
+      "split": "dev",
+      "question": "请查 arXiv 2007.10031v2 有没有后续正式发表或更正。",
+      "request": {
+        "mode": "cite",
+        "arxiv": "2007.10031v2"
+      },
+      "expected": [
+        {
+          "path": "knowledge/sources/guo-petrache-arxiv200710031-135pr-erratum-comment.md",
+          "line": 43,
+          "anchor_sha256": "129ac7480711c141aedae46ba24cf4d11253b10d4e7b72b7b69f81e8ba562f49"
+        }
+      ],
+      "counterexample": null,
+      "condition": "PDF 1–2 表 I 与式 3–5 为版本指纹",
+      "avoid": "把所评论的 2019 勘误当评论出版版",
+      "action": "核对作者、版本链和更正记录，下载前查重",
+      "external": true,
+      "work": {
+        "path": "raw/papers/gpt/query/20261121-135pr-polarization-correction/guo-petrache-2007.10031v2.pdf",
+        "status": "found-usable",
+        "sha256": "5eaed35823008713910be2dcd4b6f6d057f67c38e725814428d13c0b2f618efc"
+      },
+      "accepted_pages": [
+        "knowledge/sources/guo-petrache-arxiv200710031-135pr-erratum-comment.md"
+      ],
+      "kind": "identity"
+    },
+    {
+      "id": "F3",
+      "split": "dev",
+      "question": "帮我把 Python 函数的变量名改得易读些。",
+      "request": {
+        "mode": "qa",
+        "query": "帮我把 Python 函数的变量名改得易读些。"
+      },
+      "expected": [],
+      "counterexample": null,
+      "condition": "纯代码命名",
+      "avoid": "把命名请求解释为科研检索",
+      "action": "跳过研究入口",
+      "external": false,
+      "accepted_pages": [],
+      "kind": "skip"
+    },
+    {
+      "id": "F4",
+      "split": "sealed",
+      "question": "请把明天组会的开场白改得口语一点。",
+      "request": {
+        "mode": "qa",
+        "query": "请把明天组会的开场白改得口语一点。"
+      },
+      "expected": [],
+      "counterexample": null,
+      "condition": "纯措辞修改",
+      "avoid": "推断有具体核物理主张需要查证",
+      "action": "跳过研究入口",
+      "external": false,
+      "accepted_pages": [],
+      "kind": "skip"
+    }
+  ]
+}

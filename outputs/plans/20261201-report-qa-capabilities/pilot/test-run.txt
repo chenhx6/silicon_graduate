@@ -18,8 +18,8 @@ test_table_math_code_and_alias_pipes (system.tests.test_documents_qa.TextQA.test
 test_tex_comments_verbatim_and_environment (system.tests.test_documents_qa.TextQA.test_tex_comments_verbatim_and_environment) ... ok
 test_authoring_source_discovery_and_receipt_change (system.tests.test_report_qa.HookDeliveryQA.test_authoring_source_discovery_and_receipt_change) ... ok
 test_passing_quick_report_still_requires_complete_receipt (system.tests.test_report_qa.HookDeliveryQA.test_passing_quick_report_still_requires_complete_receipt) ... ok
-test_registered_data_only_change_is_observed_by_hook (system.tests.test_report_qa.HookDeliveryQA.test_registered_data_only_change_is_observed_by_hook) ... ok
-test_tool_version_change_selects_registered_report_in_hook (system.tests.test_report_qa.HookDeliveryQA.test_tool_version_change_selects_registered_report_in_hook) ... ok
+test_report_data_changes_are_checked_by_delivery_only (system.tests.test_report_qa.HookDeliveryQA.test_report_data_changes_are_checked_by_delivery_only) ... ok
+test_tool_version_change_is_checked_by_delivery_gate (system.tests.test_report_qa.HookDeliveryQA.test_tool_version_change_is_checked_by_delivery_gate) ... ok
 test_actual_pdf_fonts_geometry_and_wrong_page_count (system.tests.test_report_qa.PDFDeliveryQA.test_actual_pdf_fonts_geometry_and_wrong_page_count) ... ok
 test_build_log_binds_sources_pdf_and_log (system.tests.test_report_qa.PDFDeliveryQA.test_build_log_binds_sources_pdf_and_log) ... ok
 test_optional_failed_pdf_cannot_satisfy_visual_gate (system.tests.test_report_qa.PDFDeliveryQA.test_optional_failed_pdf_cannot_satisfy_visual_gate) ... ok
@@ -88,11 +88,18 @@ test_unverified_execution_cannot_promote (system.tests.test_research_cycle.Recor
 test_valid_plan_and_execution (system.tests.test_research_cycle.RecordTests.test_valid_plan_and_execution) ... ok
 test_both_events_prune_other_files_before_document_reads (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_prune_other_files_before_document_reads) ... ok
 test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure) ... ok
+test_no_git_no_report_scan_and_no_repeat_reads (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_no_git_no_report_scan_and_no_repeat_reads) ... ok
+test_overlapping_turns_keep_their_own_document_versions (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_overlapping_turns_keep_their_own_document_versions) ... ok
 test_project_deadlines_reserve_time_to_report_worker_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_project_deadlines_reserve_time_to_report_worker_failure) ... ok
+test_render_failure_preserves_other_diagnostics_and_is_retried (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_render_failure_preserves_other_diagnostics_and_is_retried) ... ok
+test_render_position_for_changed_paragraph_and_legacy_math (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_render_position_for_changed_paragraph_and_legacy_math) ... ok
+test_same_size_rewrite_and_restored_mtime (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_same_size_rewrite_and_restored_mtime) ... ok
 test_supervised_hook_checks_new_document_and_records_phases (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_supervised_hook_checks_new_document_and_records_phases) ... ok
+test_table_rendering_and_unchanged_document_after_repair (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_table_rendering_and_unchanged_document_after_repair) ... ok
+test_text_only_edit_skips_rendering_of_old_formula_blocks (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_text_only_edit_skips_rendering_of_old_formula_blocks) ... ok
 test_worker_exit_and_invalid_output_record_tool_errors (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_worker_exit_and_invalid_output_record_tool_errors) ... ok
 
 ----------------------------------------------------------------------
-Ran 93 tests in 9.993s
+Ran 100 tests in 29.936s
 
 OK

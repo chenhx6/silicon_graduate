@@ -4,7 +4,7 @@ title: "¹³⁵Pr 三条原谱线的分环曝光多面体与混合比精度"
 title_original: "Pr-135 ring exposure polytope and single-line signed mixing ratio"
 aliases: [Pr-135 angular display calibration, Pr ring exposure polytope]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 source_type: research-code-and-data
@@ -21,6 +21,10 @@ tags: [pado, mixing-ratio, detector-response, pr135]
 ---
 
 # ¹³⁵Pr 三条原谱线的分环曝光多面体与混合比精度
+
+## Bibliographic Record
+
+Lv et al. Fig. 2 original green error bars, Table 1, and full signed P–ADO inverse。原件与复算文件见[归档清单](../../raw/writing/pado/20261201-research/response-profile-study/pr-ring-polytope/manifest.json)，共 6 项。
 
 ## Summary
 

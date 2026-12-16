@@ -4,7 +4,9 @@
 Actions:
   audit   - Report sources missing or having empty citation_key (dry-run).
   fill    - Generate citation_key for sources that lack one; write back to YAML.
-  export  - Export all citation_key-bearing sources to BibTeX.
+  check   - Report the proposed bibliography delta as JSON.
+  update  - Publish safe changes to the automatic bibliography only.
+  export  - Compatibility alias for update.
   sync    - fill + export in sequence.
 
 Key format: firstauthor_year_shortkeyword
@@ -18,11 +20,21 @@ BibTeX output: raw/zotero/wiki-auto-generated.bib
 from __future__ import annotations
 
 import argparse
+import json
+from collections import Counter, defaultdict
+from contextlib import nullcontext
 import hashlib
 import re
 import sys
+import subprocess
+from concurrent.futures import ThreadPoolExecutor
 import unicodedata
 from pathlib import Path
+
+if __package__:
+    from . import wiki_citation_io as bib
+else:
+    import wiki_citation_io as bib
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -47,6 +59,8 @@ def _strip_yaml_block(text: str) -> tuple[dict, str]:
         if m:
             key = m.group(1)
             val = m.group(2).strip()
+            if key == 'citation_key' and val.strip("'\"").lower() in ('null', '~'):
+                val = ''
             # Handle YAML lists on one line: [a, b, c]
             if val.startswith("[") and val.endswith("]"):
                 items = [v.strip().strip('"').strip("'") for v in val[1:-1].split(",")]
@@ -299,69 +313,348 @@ def _escape_bibtex(s: str) -> str:
     """Escape special LaTeX characters in BibTeX values."""
     if not s:
         return ""
-    # Protect existing braces
-    s = s.replace("\\", "\\\\")
-    for ch in ("&", "%", "#", "_"):
-        s = s.replace(ch, f"\\{ch}")
-    return s
+    return re.sub(r"([&%#_$\{\}])", r"\\\1", s).replace("~", r"\textasciitilde{}").replace("^", r"\textasciicircum{}")
+
+
+
+KEY = re.compile(r'[A-Za-z0-9_.$:-]+')
+UNSAFE = re.compile(
+    r'\\|://|@|(?:^|\s)(?:/|\.{1,2}/|[a-z]:/)|(?:raw|tmp|home|users|private|knowledge)/|'
+    r'\b(?:bearer|token|password|passwd|secret|credential|api[_-]?key|authorization|private|unpublished|internal)\b|'
+    r'(?:gh[pousr]_|sk-|AKIA)[\w-]{10,}|\.(?:pdf|docx?|sqlite)\b|[\x00-\x1f]|私有|内部稿|未发表', re.I)
+DOI = re.compile(r'10\.\d{4,9}/[-._;()/:A-Z0-9]+', re.I)
+ARXIV = re.compile(r'(?:\d{4}\.\d{4,5}|[a-z.-]+/\d{7})(?:v\d+)?', re.I)
+
+
+def scalar(value):
+    if type(value) not in (str, int):
+        return ''
+    value = str(value).strip()
+    return '' if value.lower() in ('null', '~', 'none', 'unknown', 'n/a', '待核') else value
+
+
+def identifiers(fields):
+    doi = re.sub(r'^(?:https?://(?:dx\.)?doi.org/|doi:\s*)', '', scalar(fields.get('doi')).lower().replace(r'\_', '_'))
+    arxiv = re.sub(r'^arxiv:\s*', '', scalar(fields.get('eprint')).lower())
+    result = set()
+    if DOI.fullmatch(doi):
+        result.add('doi:' + doi)
+    if ARXIV.fullmatch(arxiv):
+        result.add('arxiv:' + re.sub(r'v\d+$', '', arxiv))
+    return result
+
+
+def title_id(fields):
+    return re.sub(r'[\W_]', '', scalar(fields.get('title')).casefold())
+
+
+def identity(fields):
+    author = re.sub(r'[\W_]', '', scalar(fields.get('author')).casefold())
+    return identifiers(fields) or {f"title:{title_id(fields)}:{fields.get('year', '')}:{author}"}
+
+
+def safe_key(key):
+    return bool(KEY.fullmatch(key) and scalar(key) and not UNSAFE.search(key))
+
+
+def verified_public(meta):
+    return (meta.get('public') is True and meta.get('identity_verified') is True
+            and meta.get('bibliography_verified') is True)
+
+
+def confirm_archive(root, meta, fields):
+    path = (root / meta['raw_file']).resolve()
+    if not path.is_relative_to(root.resolve() / 'raw') or path.suffix.lower() not in ('.pdf', '.tex', '.xml', '.json'):
+        return 'unsupported-archive'
+    try:
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != meta['raw_sha256'].lower():
+            return 'hash-mismatch'
+        if path.suffix.lower() == '.pdf':
+            data = subprocess.run(['pdftotext', '-f', '1', '-l', '3', '-', '-'], input=data,
+                                  capture_output=True, timeout=30, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return 'archive-unavailable'
+
+    def normalize(value):
+        return re.sub(r'[^a-z0-9]', '', value.lower())
+
+    content = normalize(data.decode('utf-8', errors='ignore'))
+    title = normalize(fields['title'])
+    if normalize(fields['doi']) in content or (len(title) >= 15 and title in content):
+        return ''
+    return 'unconfirmed-archive-identity'
+
+
+def candidate(meta, catalog):
+    source_type = scalar(meta.get('source_type') or meta.get('type')).lower()
+    kind = _BIBTEX_TYPE_MAP.get(source_type)
+    if source_type.startswith('journal-article') or source_type in (
+            'article', 'review-article', 'experiment-and-model', 'commentary-article', 'method-article', 'comment-article'):
+        kind = 'article'
+    elif source_type.startswith('doctoral-thesis'):
+        kind = 'phdthesis'
+    elif source_type in ('preprint', 'dataset', 'evaluated-data', 'formal-data'):
+        kind = 'misc'
+    if (not kind or source_type.startswith(('software', 'bibliographic')) or
+            re.search(r'private|internal|unpublished|draft|local|project', source_type) or
+            any(meta.get(k) for k in ('private', 'internal', 'confidential', 'unpublished', 'is_private', 'draft')) or
+            any(meta.get(k, True) is not True for k in ('public', 'allow_public', 'public_export', 'public_allowed', 'export_allowed')) or
+            any(str(meta.get(k, 'public')).lower() not in ('public', 'open')
+                for k in ('visibility', 'access', 'privacy', 'confidentiality'))):
+        return 'private-or-out-of-scope', None
+    authors = meta.get('authors') or meta.get('author')
+    if isinstance(authors, list) and all(isinstance(a, str) and scalar(a) for a in authors):
+        authors = _format_authors_bibtex(authors)
+    author = re.sub(r',?\s+et al\.?$', ' and others', scalar(authors), flags=re.I)
+    fields = {'author': author, 'title': scalar(meta.get('title_original')) or scalar(meta.get('title')),
+              'year': scalar(meta.get('year'))}
+    if not author or not title_id(fields) or not re.fullmatch(r'[12]\d{3}', fields['year']):
+        return 'incomplete-metadata', None
+    for name in ('journal', 'volume', 'pages', 'doi', 'publisher', 'school', 'booktitle', 'isbn'):
+        value = scalar(meta.get(name))
+        if value:
+            fields[name] = value
+    # Older journal records sometimes carry the complete imprint in one field.
+    imprint = re.fullmatch(r'([A-Za-z][A-Za-z .&:-]+) (\d+) \((\d{4})\), (\d+[-–]\d+), published edition',
+                           scalar(meta.get('canonical_source')))
+    if kind == 'article' and imprint and imprint[3] == fields['year'] and 'journal' not in fields:
+        if fields.get('volume', imprint[2]) != imprint[2]:
+            return 'conflicting-imprint', None
+        fields.update(journal=imprint[1], volume=imprint[2])
+        fields.setdefault('pages', re.sub('[-–]', '--', imprint[4]))
+    if 'doi' in fields:
+        fields['doi'] = re.sub(r'^(?:https?://(?:dx\.)?doi.org/|doi:\s*)', '', fields['doi'], flags=re.I)
+        if not DOI.fullmatch(fields['doi']):
+            return 'invalid-doi', None
+    arxiv = scalar(meta.get('arxiv') or meta.get('eprint'))
+    if arxiv:
+        fields['eprint'] = re.sub(r'^arxiv:\s*', '', arxiv, flags=re.I)
+        if not ARXIV.fullmatch(fields['eprint']):
+            return 'invalid-arxiv', None
+        fields['archiveprefix'] = 'arXiv'
+    if kind.endswith('thesis'):
+        fields.setdefault('school', scalar(meta.get('institution')))
+    required = {'book': 'publisher', 'phdthesis': 'school', 'mastersthesis': 'school',
+                'incollection': 'booktitle', 'inproceedings': 'booktitle', 'article': 'journal'}
+    if kind in required and not fields.get(required[kind]):
+        if kind == 'article' and arxiv and 'doi' not in fields:
+            kind = 'misc'
+        else:
+            return 'missing-' + required[kind], None
+    if any(UNSAFE.search(value) for value in fields.values()):
+        return 'unsafe-field', None
+    explicit = verified_public(meta)
+    archived = (not catalog and kind == 'article' and 'doi' in fields and meta.get('archive_required') is True
+                and scalar(meta.get('raw_file')) and re.fullmatch('[a-fA-F0-9]{64}', scalar(meta.get('raw_sha256')))
+                and scalar(meta.get('title_original')) and meta.get('identity_verified', True) is True
+                and meta.get('bibliography_verified', True) is True)
+    if not explicit and not archived:
+        return 'unverified', None
+    if not identifiers(fields) and (catalog or kind == 'misc'):
+        return 'missing-identifier', None
+    return '', (kind, fields)
+
+
+def render_entry(key, kind, fields):
+    lines = [f'@{kind}{{{key},']
+    for name, value in fields.items():
+        escaped = _escape_bibtex(value)
+        if name == 'title':
+            escaped = '{' + escaped + '}'
+        lines.append(f'  {name} = {{{escaped}}},')
+    return '\n'.join(lines + ['}'])
+
+
+def catalog_records(root, paths):
+    for name in paths:
+        payload = json.loads((root / name).read_text(encoding='utf-8-sig'))
+        if isinstance(payload, dict):
+            payload = payload.get('files', payload.get('works'))
+        if not isinstance(payload, list) or not all(isinstance(m, dict) for m in payload):
+            raise ValueError('invalid catalog manifest')
+        yield from payload
+
+
+def changes(root, text, catalog, manuscripts):
+    entries = list(bib.parse_bib(text))
+    counts = Counter(key.casefold() for key, *_ in entries)
+    old = {key: fields for key, _, fields, _ in entries}
+    old_by_id = defaultdict(set)
+    for key, fields in old.items():
+        for token in identity(fields):
+            old_by_id[token].add(key)
+    sources = bib.read_sources(root / 'knowledge/sources')
+    source_keys = {scalar(m.get('citation_key')) for m, _ in sources} - {''}
+    cited, local, errors = bib.manuscript_keys(root, manuscripts)
+    report = {
+        'sources': len(sources), 'source_keys': len(source_keys), 'bib_entries': len(entries),
+        'missing_key': sum(not scalar(m.get('citation_key')) for m, _ in sources),
+        'null_keys': sum(null for _, null in sources),
+        'duplicate_bib_keys': sorted(k for k, n in counts.items() if n > 1 and safe_key(k)),
+        'invalid_bib_keys': sum(not safe_key(k) for k, *_ in entries),
+        'bib_only': sorted(k for k in old.keys() - source_keys if safe_key(k)),
+        'source_only': sorted(k for k in source_keys - old.keys() if safe_key(k)),
+        'cited_missing_from_auto': sorted(k for k in cited - old.keys() if safe_key(k)),
+        'cited_in_local_bib': sorted(k for k in cited & local if safe_key(k)),
+        'manuscript_errors': errors,
+    }
+    rows = [(m, null, False) for m, null in sources]
+    rows.extend((m, False, True) for m in catalog_records(root, catalog))
+    reserved = {key.casefold() for key in old.keys() | source_keys | cited | local}
+    claims = defaultdict(list)
+    eligible = []
+    decisions = []
+    archives = []
+    for index, (meta, null, catalog_row) in enumerate(rows, 1):
+        key = scalar(meta.get('citation_key'))
+        decision = {'row': index, 'input': 'catalog' if catalog_row else 'source'}
+        if null:
+            decision['null'] = True
+        decisions.append(decision)
+        reason, record = candidate(meta, catalog_row)
+        if key and not safe_key(key):
+            decision['status'] = 'invalid-key'
+            continue
+        if key:
+            decision['key'] = key
+            claims[key.casefold()].append(meta)
+            reserved.add(key.casefold())
+        if reason:
+            decision['status'] = reason
+            continue
+        kind, fields = record
+        if not verified_public(meta) and (key not in old or not old[key].get('doi')):
+            if key or not any(old_by_id[t] for t in identity(fields)):
+                archives.append((meta, fields, decision))
+        eligible.append((key, kind, fields, decision))
+
+    with ThreadPoolExecutor(max_workers=5) as workers:
+        jobs = [(workers.submit(confirm_archive, root, meta, fields), decision)
+                for meta, fields, decision in archives]
+        for job, decision in jobs:
+            reason = job.result()
+            if reason:
+                decision['status'] = reason
+
+    conflicts = {key for key, values in claims.items() if len(values) > 1 and
+                 len({(scalar(m.get('doi')).lower(), scalar(m.get('title_original') or m.get('title'))) for m in values}) > 1}
+    # A single arXiv identity cannot choose between incompatible publication DOIs.
+    publications = defaultdict(set)
+    for fields in list(old.values()) + [fields for _, _, fields, d in eligible if 'status' not in d]:
+        tokens = identifiers(fields)
+        for token in tokens:
+            if token.startswith('arxiv:'):
+                publications[token].update(t for t in tokens if t.startswith('doi:'))
+    ambiguous = {token for token, dois in publications.items() if len(dois) > 1}
+    additions = {}
+    assigned = []
+    kinds = {}
+    replacements = {}
+    spans = {key: span for key, _, _, span in entries}
+    mapping = defaultdict(set)
+    for token, keys in old_by_id.items():
+        mapping[token].update(keys)
+    # Explicit keys take precedence. Prefer a publication over its preprint.
+    eligible.sort(key=lambda row: (not row[0], 'doi' not in row[2], row[0], sorted(identity(row[2])), row[2]['title']))
+    for key, kind, fields, decision in eligible:
+        if 'status' in decision:
+            continue
+        tokens = identity(fields)
+        if tokens & ambiguous:
+            decision['status'] = 'identifier-conflict'
+            continue
+        matches = set().union(*(mapping[t] for t in tokens))
+        if key and (key.casefold() in conflicts or (key in old and key not in matches)
+                    or (key.casefold() in counts and key not in old)):
+            conflicts.add(key.casefold())
+            decision['status'] = 'key-conflict'
+            continue
+        if not key and matches:
+            key = sorted(matches)[0]
+        if key in matches:
+            prior = old.get(key, additions.get(key))
+            if ('doi' in fields and 'doi' in prior and fields['doi'].lower() != prior['doi'].lower().replace(r'\_', '_')):
+                decision['status'] = 'identifier-conflict'
+                continue
+            decision.update(key=key, status='reuse')
+            if 'eprint' in prior and not prior.get('doi') and 'doi' in fields and kind == 'article':
+                if key in old:
+                    replacements[spans[key]] = render_entry(key, kind, fields)
+                else:
+                    additions[key] = fields
+                    kinds[key] = kind
+                for token in tokens:
+                    mapping[token].add(key)
+                decision['status'] = 'published-version'
+            continue
+        generated = not key
+        if generated:
+            base = generate_citation_key({'authors': fields['author'].split(' and '), 'year': fields['year'],
+                                          'title': fields['title']})
+            key = _ensure_unique(base, reserved)
+            if key in reserved:
+                key = base + '-' + hashlib.sha256(str(sorted(tokens)).encode()).hexdigest()[:12]
+        if not safe_key(key) or key.casefold() in counts or key.casefold() in {k.lower() for k in additions}:
+            decision['status'] = 'key-conflict'
+            continue
+        reserved.add(key.casefold())
+        additions[key] = fields
+        for token in tokens:
+            mapping[token].add(key)
+        decision.update(key=key, status='add')
+        kinds[key] = kind
+        if generated:
+            assigned.append(key)
+
+    report['conflicts'] = sorted(conflicts)
+    report['historical_keys'] = sorted(old.keys() - source_keys - {
+        d['key'] for d in decisions if d['status'] in ('reuse', 'published-version')
+    })
+    report['historical_keys'] = [k for k in report['historical_keys'] if safe_key(k)]
+    report['assigned'] = sorted(assigned)
+    report['aliases'] = sorted({tuple(sorted(keys)) for keys in mapping.values()
+                                if len(keys) > 1 and all(safe_key(k) for k in keys)})
+    report['aliases'] = [list(keys) for keys in report['aliases']]
+    report['decisions'] = decisions
+    report['summary'] = Counter(d['status'] for d in decisions)
+    report['added'] = sorted(additions)
+    report['updated'] = sorted(k for k in spans if spans[k] in replacements)
+    report['cited_unresolved_after'] = sorted(k for k in cited - local - old.keys() - additions.keys() if safe_key(k))
+    if report['duplicate_bib_keys'] or report['invalid_bib_keys'] or not (additions or replacements):
+        return report, text
+    for (start, end), replacement in sorted(replacements.items(), reverse=True):
+        text = text[:start] + replacement + text[end:]
+    if not text:
+        text = '% Auto-generated by system/scripts/wiki_citation_key.py\n'
+    text = re.sub(r'(?m)^% Do not edit manually; regenerate with: .*$',
+                  '% Maintain with python3 system/scripts/wiki_citation_key.py update --root .', text)
+    text = re.sub(r'(?m)^% \d+ entries.*$', f'% {len(entries) + len(additions)} entries', text)
+    if additions:
+        rendered = [render_entry(key, kinds[key], fields) for key, fields in sorted(additions.items())]
+        text = text.rstrip() + '\n\n' + '\n\n'.join(rendered) + '\n'
+    if Counter(k for k, *_ in bib.parse_bib(text)) != Counter(list(old) + list(additions)):
+        raise ValueError('unexpected bibliography key change')
+    return report, text
+
+
+def maintain(root, path, write=False, catalog=(), manuscripts=()):
+    if path.resolve() != root.resolve() / 'raw/zotero/wiki-auto-generated.bib':
+        raise ValueError('unexpected bibliography destination')
+    with bib.publication_lock(path) if write else nullcontext():
+        before = bib.snapshot(path)
+        text = (before or b'').decode('utf-8')
+        report, result = changes(root, text, catalog, manuscripts)
+        report['written'] = False
+        if write and result != text and not (report['duplicate_bib_keys'] or report['invalid_bib_keys']):
+            bib.publish(path, before, result.encode('utf-8'))
+            report['written'] = True
+        return report
 
 
 def export_bibtex(sources_dir: Path, output_path: Path) -> int:
-    """Export all source pages with citation_key to BibTeX. Returns entry count."""
-    entries: list[tuple[str, str]] = []
-
-    for md in sorted(sources_dir.glob("*.md")):
-        text = md.read_text(encoding="utf-8")
-        meta, _ = _strip_yaml_block(text)
-        key = meta.get("citation_key", "")
-        if not key:
-            continue
-
-        source_type = meta.get("source_type", "misc")
-        bib_type = _BIBTEX_TYPE_MAP.get(source_type, "misc")
-
-        authors = _format_authors_bibtex(meta.get("authors"))
-        title = str(meta.get("title_original", meta.get("title", ""))).strip('"').strip("'")
-        year = str(meta.get("year", "")).strip('"').strip("'")
-        journal = str(meta.get("journal", "")).strip('"').strip("'")
-        volume = str(meta.get("volume", "")).strip('"').strip("'")
-        pages = str(meta.get("pages", "")).strip('"').strip("'")
-        doi = str(meta.get("doi", "")).strip('"').strip("'")
-        arxiv = str(meta.get("arxiv", "")).strip('"').strip("'")
-
-        lines = [f"@{bib_type}{{{key},"]
-        if authors:
-            lines.append(f"  author = {{{_escape_bibtex(authors)}}},")
-        if title:
-            lines.append(f"  title = {{{{{_escape_bibtex(title)}}}}},")
-        if year:
-            lines.append(f"  year = {{{year}}},")
-        if journal and bib_type == "article":
-            lines.append(f"  journal = {{{_escape_bibtex(journal)}}},")
-        if volume:
-            lines.append(f"  volume = {{{volume}}},")
-        if pages:
-            lines.append(f"  pages = {{{_escape_bibtex(pages)}}},")
-        if doi:
-            lines.append(f"  doi = {{{doi}}},")
-        if arxiv:
-            lines.append(f"  eprint = {{{arxiv}}},")
-            lines.append(f"  archiveprefix = {{arXiv}},")
-        lines.append("}")
-        entries.append((key, "\n".join(lines)))
-
-    # Write BibTeX file
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    header = (
-        "% Auto-generated by system/scripts/wiki_citation_key.py\n"
-        "% Do not edit manually; regenerate with: python3 system/scripts/wiki_citation_key.py export\n"
-        f"% {len(entries)} entries from knowledge/sources/\n\n"
-    )
-    output_path.write_text(
-        header + "\n\n".join(e[1] for e in entries) + "\n",
-        encoding="utf-8"
-    )
-    return len(entries)
+    report = maintain(sources_dir.resolve().parents[1], output_path, True)
+    return report['bib_entries'] + len(report['added'])
 
 
 # ---------------------------------------------------------------------------
@@ -373,7 +666,7 @@ def run_audit(sources_dir: Path) -> int:
     for md in sorted(sources_dir.glob("*.md")):
         text = md.read_text(encoding="utf-8")
         meta, _ = _strip_yaml_block(text)
-        key = meta.get("citation_key", "")
+        key = scalar(meta.get("citation_key"))
         if not key:
             missing += 1
     print(f"Sources total: {len(list(sources_dir.glob('*.md')))}")
@@ -422,11 +715,13 @@ def run_fill(sources_dir: Path, dry_run: bool = False) -> int:
 
 def main():
     parser = argparse.ArgumentParser(description="Wiki citation_key manager")
-    parser.add_argument("action", choices=["audit", "fill", "export", "sync"],
+    parser.add_argument("action", choices=["audit", "fill", "export", "sync", "check", "update"],
                         help="Action to perform")
     parser.add_argument("--root", default=".", help="Wiki root directory")
     parser.add_argument("--dry-run", action="store_true",
-                        help="Preview changes without writing (fill only)")
+                        help="Preview changes without writing ")
+    parser.add_argument('--catalog', action='append', default=[], help='Verified JSON manifest relative to root')
+    parser.add_argument('--manuscript', action='append', default=[], help='Additional manuscript directory or file')
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -443,15 +738,23 @@ def main():
     elif args.action == "fill":
         run_fill(sources_dir, dry_run=args.dry_run)
 
-    elif args.action == "export":
-        n = export_bibtex(sources_dir, bib_path)
-        print(f"Exported {n} entries to {bib_path}")
-
-    elif args.action == "sync":
-        run_fill(sources_dir, dry_run=args.dry_run)
-        if not args.dry_run:
-            n = export_bibtex(sources_dir, bib_path)
-            print(f"Exported {n} entries to {bib_path}")
+    else:
+        if args.action == 'sync':
+            run_fill(sources_dir, dry_run=args.dry_run)
+            if args.dry_run:
+                return
+        try:
+            result = maintain(root, bib_path, args.action != 'check' and not args.dry_run,
+                              args.catalog, args.manuscript)
+        except (ValueError, OSError) as error:
+            message = str(error) if type(error) is ValueError else type(error).__name__
+            if isinstance(error, OSError):
+                message += f' (errno {error.errno})'
+            print(json.dumps({'error': message}), file=sys.stderr)
+            sys.exit(1)
+        print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
+        if result['invalid_bib_keys'] or result['duplicate_bib_keys']:
+            sys.exit(1)
 
 
 if __name__ == "__main__":

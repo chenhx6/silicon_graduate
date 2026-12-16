@@ -371,24 +371,19 @@ class ReportQA(ReportFixture):
 
 class HookDeliveryQA(ReportFixture):
     # Reuse fixture helpers without duplicating inherited report tests.
-    def test_registered_data_only_change_is_observed_by_hook(self):
-        import subprocess
-        def git(*args):
-            subprocess.run(['git', '-C', str(self.root), *args], check=True, capture_output=True)
-        self.put(qa.REGISTRY, {'schema': 'wiki-report-registry-v1', 'reports': [{'id':'demo','contract':'system/report.json','receipt':'outputs/qa.json'}]})
-        git('init', '-q'); git('add', '--', 'system', 'outputs')
-        git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')
-        payload={'session_id':'report-fixture','turn_id':'turn','hook_event_name':'UserPromptSubmit'}
-        hook.handle(self.root,payload)
-        self.put('system/data.json', {'selected': 2, 'total': 5})
-        response=hook.handle(self.root,dict(payload,hook_event_name='Stop'))
-        self.assertIn('Delivery remains',response['systemMessage'])
-        self.assertFalse((self.root/'outputs/qa.json').exists())
-        turn=qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
-        report=qa.load(self.root/turn['reports'][0]['receipt']);self.assertFalse(report['release_allowed'])
-        self.assertEqual(report['affected_nodes'],['input','write'])
-
-
+    def test_report_data_changes_are_checked_by_delivery_only(self):
+        self.put(qa.REGISTRY, {'schema': 'wiki-report-registry-v1', 'reports': [
+            {'id': 'demo', 'contract': 'system/report.json', 'receipt': 'outputs/qa.json'}]})
+        qa.save_receipt(self.root, 'outputs/qa.json', self.check())
+        payload = {'session_id': 'report-fixture', 'turn_id': 'turn', 'hook_event_name': 'UserPromptSubmit'}
+        with patch.object(qa, 'registered_snapshot', side_effect=AssertionError('report snapshot')):
+            hook.handle(self.root, payload)
+            self.put('system/data.json', {'selected': 2, 'total': 5})
+            self.assertEqual(hook.handle(self.root, dict(payload, hook_event_name='Stop')), {})
+        self.assertFalse(qa.registry_gate(self.root)['ok'])
+        turn = qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
+        self.assertFalse(turn['files'])
+        self.assertFalse(turn['reports'])
 
     def test_authoring_source_discovery_and_receipt_change(self):
         import subprocess
@@ -403,7 +398,7 @@ class HookDeliveryQA(ReportFixture):
 
 
 
-    def test_tool_version_change_selects_registered_report_in_hook(self):
+    def test_tool_version_change_is_checked_by_delivery_gate(self):
         import subprocess
         self.c['checks'].append({'id':'render','type':'render','artifact':'report'});self.save_contract()
         self.put(qa.REGISTRY,{'schema':'wiki-report-registry-v1','reports':[{'id':'demo','contract':'system/report.json','receipt':'outputs/qa.json'}]})
@@ -418,29 +413,19 @@ class HookDeliveryQA(ReportFixture):
         with patch.object(qa,'tool_versions',return_value={'pandoc':'new'}):
             response=hook.handle(self.root,dict(payload,hook_event_name='Stop'))
             self.assertFalse(qa.registry_gate(self.root)['ok'])
-        self.assertIn('Delivery remains',response['systemMessage'])
+        self.assertEqual(response, {})
         self.assertEqual((self.root/'outputs/qa.json').read_bytes(), full_receipt)
         turn=qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
-        self.assertEqual(qa.load(self.root/turn['reports'][0]['receipt'])['status'],'not_checked')
+        self.assertEqual(turn['reports'], [])
 
     def test_passing_quick_report_still_requires_complete_receipt(self):
-        import subprocess
         self.put(qa.REGISTRY, {'schema': 'wiki-report-registry-v1', 'reports': [
             {'id': 'demo', 'contract': 'system/report.json', 'receipt': 'outputs/qa.json'}]})
-        for args in [('init','-q'),('add','--','system','outputs'),('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture')]:
-            subprocess.run(['git','-C',str(self.root),*args],check=True,capture_output=True)
-        payload = {'session_id': 'report-fixture', 'turn_id': 'passing-quick', 'hook_event_name': 'UserPromptSubmit'}
-        hook.handle(self.root, payload)
         self.put('system/data.json', {'selected': 1, 'total': 5, 'metadata': 'changed'})
-        response = hook.handle(self.root, dict(payload, hook_event_name='Stop'))
-        self.assertIn('Run the complete report QA', response['systemMessage'])
-        turn = qa.load(hook.turn_cache(self.root) / f"{hook.turn_key(payload)}-qa.json")
-        self.assertEqual(turn['reports'][0]['quick_status'], 'passed')
-        self.assertEqual(turn['status'], 'not_checked')
-        self.assertFalse(turn['delivery_allowed'])
-        self.assertFalse(qa.load(self.root/turn['reports'][0]['receipt'])['release_allowed'])
+        self.assertEqual(qa.check_contract(self.root, 'system/report.json', quick=True)['status'], 'passed')
         self.assertFalse((self.root/'outputs/qa.json').exists())
         self.assertFalse(qa.registry_gate(self.root)['ok'])
+
 
 @unittest.skipUnless(shutil.which('pdflatex') and shutil.which('pdfinfo') and shutil.which('pdftoppm'), 'PDF toolchain unavailable')
 class PDFDeliveryQA(ReportFixture):

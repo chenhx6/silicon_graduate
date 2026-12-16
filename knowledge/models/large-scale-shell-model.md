@@ -3,7 +3,7 @@ type: model
 title: 大规模微观壳模型（LSSM）
 aliases: [LSSM, large-scale shell model, exact shell model, ANTOINE, NuShellX, KSHELL]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-16
 status: active
 review_status: unreviewed
 model_family: configuration-interaction-model
@@ -17,6 +17,10 @@ tags: [shell-model, m-scheme, lanczos, tensor-force, shell-evolution]
 ## Purpose
 
 大规模组态相互作用微观壳模型是低能核结构微观理论的第一性黄金标准。它在选定的价核子模型空间（Model Space）内，利用 Lanczos 迭代算法在包含数亿至百亿维度的 $M$-scheme Slater 行列式基底下精确对角化有效哈密顿量，用于研究原子核结合能、能级谱学、单极张量力驱动的壳演化、Gamow-Teller $\beta$ 衰变强度与无中微子双贝塔衰变（$0\nu\beta\beta$）核矩阵元。
+
+## Assumptions
+
+先指定惰性核芯、价轨道和有效相互作用。截断和有效算符的取法随模型空间而变。
 
 ## Hamiltonian or Core Formalism
 
@@ -39,8 +43,16 @@ Otsuka 等人指出，核力的张量分量通过单极项产生强烈的自旋-
 - **KSHELL**（清水则孝等）：高度并行的混合 MPI/OpenMP GPU 加速 Lanczos 求解器；
 - **BIGSTICK**（C. W. Johnson 等）：因数分解算法优化存储。
 
-## Boundary and Failure Domain
+## Predicted Observables
+
+对角化给出能级和波函数。比较电磁跃迁强度或矩时，需同时记录相应算符。
+
+## Known Limitations
 
 - **指数墙（Exponential Wall）**：基矢维度随价核子数与轨道数呈组合爆炸式增长。在 A~130 区域，完全开放整个 $50\text{--}82$ 质子与中子主壳（含 $1g_{7/2}, 2d_{5/2}, 2d_{3/2}, 3s_{1/2}, 1h_{11/2}$）对于双奇核或中间形变核超出当代计算机内存极限；
 - **必须的有效电荷**：由于高阶组态截断，必须采用经验有效电荷（$e_p \approx 1.5e, e_n \approx 0.5e$）以补偿核芯极化效应；
 - **连续谱与滴线弱束缚**：标准 LSSM 假定束缚态谐振子基，在质子或中子滴线区无法自洽描述晕核与共振态。
+
+## Sources
+
+[[book-nuclear-shell-model-70-years]]。

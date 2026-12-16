@@ -1,7 +1,7 @@
 ---
 type: system-workflow
 graph-excluded: true
-updated: 2026-10-29
+updated: 2026-12-16
 ---
 
 # 文献检索与访问配置
@@ -38,6 +38,13 @@ args = ["<wiki>/system/scripts/run_paper_search_mcp.py", "<paper-search-install>
 - 引用计数记录数据库、查询时间和论文 DOI/UID；不同库计数不直接合并。Starter 的检索及计数不代表拥有完整引文关系权限。
 - Expanded API 未订阅，不可用；不要调用 Expanded endpoint 或 `get_webofscience_related_records`。
 - 遇到 401/403，记录认证或权限失败并换用 Crossref、arXiv、OpenAlex 等可用入口；429 按服务限流退避，不反复消耗额度。
+
+## 下载前查重
+
+- [get-paper](../../.agents/skills/get-paper/SKILL.md) 的 `fetch`、`search --fetch-top` 和原始响应模式共用作品锁。锁内先查 `wiki_lookup.find`，核对 `found-usable`、`main`、身份、版本、路径和 PDF 完整性。无 DOI 的候选需题名、作者列表和出版版信息吻合。明示 arXiv 修订号时按该版核对。需要出版版、源码、勘误或特定补件时分别检查缺件。
+- [Bethge 下载器](../scripts/day17_bethge_archive_member.py) 按论文 DOI `10.1515/zna-1966-0727` 和已登记的 ZIP 成员 SHA-256 核验。原件或临时副本命中时跳过 Range 请求。
+- [下载辅助模块](../scripts/paper_download.py) 在 `tmp/runs/paper-download/` 保存锁和临时回执。并发等待者获取锁后重查，回执指向的元数据和文件树须通过哈希核验。成功写入 `raw/` 后调用 `wiki_refresh.notify`，传入仓库相对路径。`tmp/` 中的下载仍需按[研究归档流程](research-archive.md)归档，归档写入方负责通知。
+- Paper Search MCP 启动器仅配置服务进程。对 MCP、外部 `nature-downloader` 和浏览器获取，调用前用 `wiki_lookup.find` 核对候选及所需版本和附件，获取后对照实际文件、来源、哈希与归档记录回放。缺少调用记录时将检查顺序记为未知。
 
 ## Elsevier（2026-10-26）
 

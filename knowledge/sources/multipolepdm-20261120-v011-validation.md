@@ -4,7 +4,7 @@ title: "multipolePDM 0.1.1：分组响应、角空间统计与注入验证"
 title_original: "multipolePDM 0.1.1 grouped response and validation"
 aliases: [PDM0.1.1验证, PDM大混合比覆盖率]
 created: 2026-11-20
-updated: 2026-11-25
+updated: 2026-12-16
 status: ai-draft
 review_status: unreviewed
 source_type: research-code-and-data
@@ -24,15 +24,28 @@ tags: [pdm, pdco, validation, polarization, uncertainty, detector-geometry]
 
 # multipolePDM 0.1.1：方法实现与验证边界
 
-## 来源身份与定位
+## Bibliographic Record
 
 2026-11-25工作源码的命名订正前，将原验证集合的75项可维护代码／说明／Notebook引用改绑到逐字节匹配原哈希的固定快照，当前`raw_file`指向该冻结索引。原`validation_v0_1_1/manifest.json`本身与其精确副本均保持原字节，所有历史预期哈希、结果、输入和发布包不变；这不是重跑或重新发布0.1.1。当前源码的v3导出语义见执行合同中的命名小节，不据新界面措辞重写历史证据。
+
+## Scope and Reading Depth
 
 本页记录用户批准的程序改造及本地数值验证，不是新的实验测量，也不是已发表的独立验证论文。物理模型沿用 [[pdco-pdm-response-contract-20261118]]；程序规格见 [[pdm-three-mode-execution-contract-20261120]]。此前的误差模型、网格及135Pr权重研究见 [[pdm-20261120-error-geometry-grid-study]]，不能用研究原型替代正式程序验收。
 
 集合根为 `raw/code/PDM/analysis/`。`validation_v0_1_1/validation.json` 汇总实际计数；manifest 登记本轮代码、输入、结果和测试日志。0.1.1已发布PyPI，公开制品哈希、实际安装路径/版本和三模式GUI均已核验。完整回归225项通过；完整源码ZIP解压后的三个Notebook运行通过。具体日志和公开元数据在同一归档集合，Windows/macOS原生GUI仍未实测。不能仅凭物理测试推断所有交互行为正确。
 
-## 实现定义
+## Summary
+
+0.1.1 的验收覆盖三种响应、分组几何与区间计算。注入结果另列反演覆盖不足的条件。
+
+## Key Results
+
+| 检查项目 | claim_kind | evidence_level | locator |
+| --- | --- | --- | --- |
+| 三种模式的验证计数 | experimental-criterion | direct | `validation_v0_1_1/validation.json` |
+| 文献案例的区间及多支结果 | model-result | direct | `intervals_68.csv`，见下文“文献比较的范围” |
+
+### 实现定义
 
 - 三模式共用一个密度映射核。P_ADO使用单线偏振与角分布比；P_DCO使用单线偏振与DCO比；PDCO使用方向门条件偏振与DCO比。只有一个共同初态Gaussian宽度sigma，下游布居传播后不重新指定第二个Gaussian。
 - 多行探测器组先加总强度，再取比或计算偏振。默认组内相对权重归一，原始加权和须明确选择。未选择方位表示固定极角下的方位强度平均，不是phi=0，也不是4pi积分。DCO与PDCO偏振可分别选择是否保留方位条件。
@@ -41,7 +54,7 @@ tags: [pdm, pdco, validation, polarization, uncertainty, detector-geometry]
 
 代码定位：`GUI/src/multipolepdm/physics/joint.py` 的组强度，`physics/detectors.py` 的方向与有效权重，`pdm/observations.py` 的观测密度。参考态和未观测传播条件仍须与相应原文模型一致。
 
-## 区间与坐标口径
+### 区间与坐标口径
 
 默认在arctan(delta)及sigma/I的边缘PDF上评估精确68% ETI和HDI。每个HDI连通分段分别记录质量及段内最高PDF位置；并列峰或平顶保留全部位置范围。各分段质量之和为0.68，不是每段各0.68。
 
@@ -49,7 +62,7 @@ delta的报告值由角区间端点、q50及各分段mode分别取tan得到。�
 
 代码定位：`pdm/statistics.py` 的 `summarize_density`、`_hdi_segment`、`_moments` 和 `_delta_report`；测试见 `validation_v0_1_1/logs/statistics-tests.log`。网格采用实际坐标求导和积分；步长不能整除范围时保留较短的最后一格，不偷偷重调全轴步长。
 
-## 正负混合比与大混合比注入
+### 正负混合比与大混合比注入
 
 `benchmarks/sigma03_relP80_relR10/` 保存冻结工况、原始表和图数据：三模式，各取delta为正负0.1、0.5、1、5、10；真值sigma/I=0.3，反演仍扫描sigma。目标为5到4的M1/E2，门为4到2的E2；比值极角125/90度，P在90度，PDCO偏振门在125度，主工况作方位平均。误差为 `max(0.1075,0.8*abs(P0))` 和 `0.1*abs(R0)`；这是合成测试策略，不修改实际实验的不确定度。
 
@@ -63,7 +76,7 @@ delta的报告值由角区间端点、q50及各分段mode分别取tan得到。�
 
 主要locator：`deterministic.json` 的 `arctan_delta.*_contains_truth`、`hdi_segments`；`repeated_coverage.json` 的 `case_id=PDCO_-10`；`grid_and_endpoint_sensitivity.json`。本轮没有为提高包含率调角度、缩小误差或固定反演sigma。
 
-## 纯E2校准与退化响应
+### 纯E2校准与退化响应
 
 `GUI/tests/test_pure_calibration_v011.py` 直接检查共同理论手册的 `eq:e2-analytic-test`：完全对齐的2到0纯E2给出归一角分布 `(15/2) sin(theta)^2 cos(theta)^2`，45度处为15/8、P=+1；90度强度节点处不能定义偏振。各向同性初态给归一强度1与P=0。生产振幅与独立系数实现分别核验这些解析值。
 
@@ -71,20 +84,22 @@ delta的报告值由角区间端点、q50及各分段mode分别取tan得到。�
 
 对于本模型的轴对称初态，同一极角锥面及其镜像上的方向交换可产生严格常数DCO比。必须保留相应解析恒等式，不能把约1e-15的舍入Jacobian归一成假的二维密度。`physics/symmetries.py` 对全部有权重的方向检查精确条件，不以首行代替多组，也不靠任意删除小正Jacobian实现。其它非零小Jacobian仍只是诊断告警。
 
-## 文献比较的范围
+### 文献比较的范围
 
 `cases/results_v0_1_1/` 和 `cases/followup/results_v0_1_1/` 共39项声明模型：30项混合反演、9项纯跃迁前向控制，另有8项加密。它们不是39个独立实验。输入覆盖80Se、135Pr、185Au、154Tb、164Yb、190Tl，按核素及能量识别，不依赖工作簿行号，不使用74Br作为本轮验证样本。
 
 新几何快照保留原P/R及左右误差和文献原件哈希；135Pr改用强度加权，154Tb与190Tl的主模型采用不筛方位的理想环。185Au比值顺序假设和164Yb门/目标假设均保留，没有挑较吻合的一组当实验真值。文献delta、固定取向与校准取向只作事后对照，未作为反演约束。`literature_references.csv` 区分固定设置、报告误差及未报告误差；`intervals_68.csv` 保存所有HDI分量及各自mode。
 
-## 可复用结论与开放问题
+## Competing Interpretations and Limitations
 
 前向理论的一致性、密度归一和数值收敛，与反演的真值包含率是不同的检查。本轮已验证一套可复现的分组响应和角空间统计实现，同时明确暴露大混合比PDCO工况的包含率缺口。不能用通过的单元测试、纯E2解析值或文献中心值接近程度替代覆盖率结论。下一步物理研究应针对这类工况比较可辨识性、分支质量、扫描域和观测误差模型，而不是静默删去不利结果。
 
-## 软件交付证据
+## Extracted Pages
+
+### 软件交付证据
 
 公开版本为 https://pypi.org/project/multipolePDM/0.1.1/ 。`validation_v0_1_1/publication/` 保留API原始响应、获取元数据和两个发布文件的SHA-256核对。`logs/pypi-import.json` 记录从公开索引安装的实际路径与版本；`logs/pypi-gui-smoke.json` 记录三模式真实offscreen计算/保存。独立审查发现的退化方向组、单位切换与导图/失败重试问题均经修复和回归关闭，详细证据见 `logs/independent-review.md`。首次索引缓存尚未更新时的未验证回退运行不计入验收。
 
-## 0.1.2维护后的五项历史引用补齐
+### 0.1.2维护后的五项历史引用补齐
 
 2026-11-25：原134项清单字节另存`manifest.before-release-012.original.json`，本页迁至`rebound-release-012/manifest.json`。仅将仍指向工作树的pyproject与四个旧示例改绑到经原SHA-256/大小核验的HEAD历史字节；五个期望哈希及旧科学/发布结果均未改写。当前0.1.2继续维护工作源码，不承担旧快照哈希。

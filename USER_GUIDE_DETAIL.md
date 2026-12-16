@@ -90,6 +90,16 @@ Research note 还使用第三个独立状态：`reasoning_status`。新 note 为
 
 ## 6. How to ask knowledge questions / 如何提问
 
+直接用自然语言提问即可。譬如问「线偏振和角分布比测得更准，混合比就只剩一个解吗？」
+Codex 会先查已有研究、计算条件和反例，再沿来源核实相关原页。已有证据不足、需要查新
+或核对勘误时继续联网。回答应体现旧研究怎样改变本次判断。执行细节见[查询工作流](system/workflows/query.md)。
+
+运行中的 Codex 通过提示和结束事件唤醒有限时长的观察器。手工改动在观察期间或下次
+唤醒时补查。写作默认用 `raw/zotero/wiki-auto-generated.bib`，通过作品身份查引用键，
+出处页、实际版次和引用范围逐项核准。维护及差异解释见[书目说明](system/zotero-integration.md)。
+
+Codex CLI 在 `/hooks` 中逐条核准新增或更新的项目钩子。`UserPromptSubmit` 和 `Stop` 下，`documents_qa_hook.py` 负责文档增量检查，`wiki_lookup_hook.py` 负责研究检索提示和观察。日常文档检查只处理有变化的 Markdown、TeX 内容。整份报告使用独立的交付验收流程。
+
 问题中最好说明对象、比较范围、证据分类和出处要求。例如：
 
 ```text

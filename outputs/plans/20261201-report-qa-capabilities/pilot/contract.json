@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "report-qa-capabilities",
-  "version": "1",
+  "version": "2",
   "title": "Report QA capability acceptance SOP",
   "artifacts": [
     {
@@ -329,7 +329,7 @@
         },
         {
           "artifact": "log",
-          "locator": "final summary: Ran 93 tests; OK",
+          "locator": "final summary: Ran 100 tests; OK",
           "lineage": "local-unittest-run"
         }
       ],

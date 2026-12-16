@@ -5656,7 +5656,7 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 ## 2026-11-03 — Bohr & Mottelson Vol. II Chapter 5 Nilsson model and Coriolis alignment unit
 
 完成 Bohr & Mottelson《Nuclear Structure》第二卷第 5 章 §5-1 与 §5-3（印刷 pp.211–238、243–255 / PDF pp.233–260、265–277）全文与图 5-1–5-10 核读。
-核对 Nilsson 变形谐振子哈密顿量、大形变圆柱基底渐近量子数 \([N n_3 \Lambda \Omega]\) 能级下倾/上倾标度律、独宇称侵入轨道形成、回避交叉定理、单核子转移反应截面指纹谱法则、\(K=1/2\) 带 Coriolis 解耦参数 \(a\) 与签名裂相、二阶 Coriolis 惯量重整化（含 BCS 配对因子）、Coriolis 经验衰减因子（\(\rho_{\rm att} \a0.6 \sim 0.8\)）微观机理，以及 Stephens 转动顺排（RAL）与退耦带形成机制。新增方法合同、source claims 更新（BM2-7 升级 direct，新增 BM2-29 至 BM2-32）、索引、概念页交叉引用与学习回执。
+核对 Nilsson 变形谐振子哈密顿量、大形变圆柱基底渐近量子数 \([N n_3 \Lambda \Omega]\) 能级下倾/上倾标度律、独宇称侵入轨道形成、回避交叉定理、单核子转移反应截面指纹谱法则、\(K=1/2\) 带 Coriolis 解耦参数 \(a\) 与签名裂相、二阶 Coriolis 惯量重整化（含 BCS 配对因子）、Coriolis 经验衰减因子（\(\rho_{\rm att} \approx 0.6 \sim 0.8\)）微观机理，以及 Stephens 转动顺排（RAL）与退耦带形成机制。新增方法合同、source claims 更新（BM2-7 升级 direct，新增 BM2-29 至 BM2-32）、索引、概念页交叉引用与学习回执。
 raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，验证完成。
 
 ## 2026-11-03 — Bohr & Mottelson Vol. II Chapter 6 collective vibrations, EWSR sum rules, and CAP unit
@@ -5717,9 +5717,9 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 
 完成 Jouni Suhonen《From Nucleons to Nucleus: Concepts of Microscopic Nuclear Theory》（Springer 2007）第 17、18、19 章（印刷 pp. 523–626 / 物理 PDF pp. 533–636）全文核读与书签对账：
 1. 形式化开壳奇奇核准粒子无规相位近似（pnQRPA）运动方程（式 19.1–19.8），阐明相关矩阵 $A, B$ 的两体相互作用矩阵元展开与正交归一化条件 $\sum (|X|^2 - |Y|^2) = 1$；
-2. 形式化 Gamow-Teller 跃迁算符在准粒子表象下的约化矩阵元（式 19.67–19.68），给出向后传播振幅 $Y_V_V_{pn}$ 带来的基态关联修正；
+2. 形式化 Gamow-Teller 跃迁算符在准粒子表象下的约化矩阵元（式 19.67–19.68），给出向后传播振幅 $Y_{pn}$ 带来的基态关联修正；
 3. 基于 pnQRPA 完备性关系严格推导证明模型无关的 Ikeda 求和规则（Ikeda Sum Rule）恒等式：$S_- - S_+ \equiv 3(N-Z)$（式 19.75–19.79）；
-4. 微观解构粒子-粒子相互作用参数 $g_{\text{pp}}$ 导致 $\beta^+$ 衰变与 $2\nu\beta\beta$ 矩阵元相消抑制并在临界点 $g_{\text{pp}}^n_{\text{crit}} \a1.1 - 1.3$ 发生质中超流相变失稳机制；
+4. 微观解构粒子-粒子相互作用参数 $g_{\text{pp}}$ 导致 $\beta^+$ 衰变与 $2\nu\beta\beta$ 矩阵元相消抑制并在临界点 $g_{\text{pp}}^n_{\text{crit}} \approx 1.1 - 1.3$ 发生质中超流相变失稳机制；
 5. 新增方法合同 [[suhonen-pnqrpa-and-ikeda-sum-rule-contract]]，升级来源卡 [[book-suhonen-from-nucleons-to-nucleus]]（Claims SUH-1 至 SUH-11 经核查 direct 且 needs_review: false，reading_depth 升级为 deep-read）；
 6. 全库维持 0 lint 错误，单元测试通过，边界与变动归档检查全数通过。
 
@@ -5770,7 +5770,7 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 完成全库馆藏教材与前沿专著的全量深度吸收与方法合同化工程，将所有核心专著阅读深度全面升级至 `deep-read`（23 部）与 `read`（3 部），实现 `skimmed` 状态归零：
 1. **卢希庭《原子核物理（修订版）》**：形式化宏观 Bethe-Weizsäcker 结合能公式与 $\beta$ 稳定线方程、Bateman 级联衰变动力学与久期/暂时平衡判据、Fermi $\beta$ 衰变统计理论与 Kurie 图谱线型、电磁内转换系数（ICC）多极性判据，以及慢中子 Breit-Wigner 单能级共振公式（Claims LU-16 至 LU-22，来源卡升级为 `deep-read`，新增方法合同 [[lu-nuclear-physics-core-theories-and-decay-contract]]）；
 2. **R. F. Casten《Nuclear Structure from a Simple Perspective》**：形式化两态混合排斥下限与跨带 $E2$ 跃迁相消定理、价核子质子-中子相互作用驱动形变相变机制、$N_p N_n$ 体系学与 $P$ 因子相变标度律、IBM-1 Casten 动力学对称性三角形，以及 $\gamma$ 刚性与 $\gamma$ 软度的能级交错指数 $S(J)$ 判据（Claims CAS90-9 至 CAS90-15，来源卡升级为 `deep-read`，新增方法合同 [[casten-valence-pn-interaction-and-casten-triangle-contract]]）；
-3. **Bohr & Mottelson《Nuclear Structure, Vol. I: Single-Particle Motion》**：形式化反幺正时间反演算符代数与 Kramers 简并定理、强核力同位旋 $SU(2)$ 不变性与 Morpurgo $E1$ 跃迁禁戒定则、均一核物质费米气体模型（$k_F \a1.36\text{ fm}^{-1}, \epsilon_F \approx 38.5\text{ MeV}$）与 Lane 同位旋势，以及表面导数型自旋-轨道耦合 Woods-Saxon 势与经典幻数起源（Claims BM1-8 至 BM1-15，来源卡升级为 `deep-read`，新增方法合同 [[bm1-symmetries-fermi-gas-and-nuclear-matter-contract]]）；
+3. **Bohr & Mottelson《Nuclear Structure, Vol. I: Single-Particle Motion》**：形式化反幺正时间反演算符代数与 Kramers 简并定理、强核力同位旋 $SU(2)$ 不变性与 Morpurgo $E1$ 跃迁禁戒定则、均一核物质费米气体模型（$k_F \approx 1.36\text{ fm}^{-1}, \epsilon_F \approx 38.5\text{ MeV}$）与 Lane 同位旋势，以及表面导数型自旋-轨道耦合 Woods-Saxon 势与经典幻数起源（Claims BM1-8 至 BM1-15，来源卡升级为 `deep-read`，新增方法合同 [[bm1-symmetries-fermi-gas-and-nuclear-matter-contract]]）；
 4. **林承键《重离子核反应》**：形式化半经典弹性散射菲涅耳衍射 1/4 截面点相互作用半径反演、Wong 单抛物线势垒穿透公式与高低能渐近线、Rowley 熔合势垒分布二阶导数反演定理 $D_{\text{fus}}(E) = d^2(E\sigma_{\text{fus}})/dE^2$、深部非弹性散射（DIC）大自旋转移与 Wilczynski 鸟嘴形图谱，以及复合核中子蒸发残核自旋窗口优化（Claims LIN-10 至 LIN-14，来源卡升级为 `deep-read`，新增方法合同 [[lin-heavy-ion-fusion-and-barrier-distribution-contract]]）；
 5. **Nakhostin（吴鸿毅译）《辐射探测器信号处理》**：形式化 Shockley-Ramo 电荷感应定理与平顶成形消除弹道亏损、Jordanov 递归离散差分有限梯形滤波算法、移动窗口反褶积（MWD）与高计数率自适应基线恢复（BLR）、数字恒比定时（Digital CFD）双延迟过零点插值算法，以及前放等效噪声电荷（ENC）解析模型与最优成形时间 $\tau_{\text{opt}}$（Claims NAK-8 至 NAK-12，来源卡升级为 `deep-read`，新增方法合同 [[nakhostin-digital-pulse-processing-and-shaping-contract]]）；
 6. **朱永生《实验物理中的概率和统计（第二版）》**：形式化极大似然估计有效性与 Cramér-Rao 最小方差下限（CRLB）、Levenberg-Marquardt 自适应阻尼多峰解叠算法、MINOS 剖面似然非对称非正态误差、Neyman-Pearson 最优假设检验与信号显著性 $Z\sigma$ 规范，以及蒙特卡罗舍选抽样算法（Claims ZHU-15 至 ZHU-20，来源卡升级为 `deep-read`，新增方法合同 [[zhu-advanced-statistics-and-parameter-estimation-contract]]）；
@@ -5813,8 +5813,8 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 
 ## 2026-11-04 — Academic manuscript draft on A≈130 triaxial collective modes complete
 
-完成学术期刊论文完整初稿《Triaxial Collective Excitations across the $A \a$A \aA \a130$ Region: Resolving the Frontiers of Nuclear Chirality and Wobbling》（[[triaxial-collective-excitations-a130-manuscript]]）：
-1. **中英文完整长摘要与导论**：系统提炼 $A \a$A \aA \a130$ 质量区非轴对称集体激发理论前沿与在束实验争议焦点；
+完成学术期刊论文完整初稿《Triaxial Collective Excitations across the $A \approx 130$ Region: Resolving the Frontiers of Nuclear Chirality and Wobbling》（[[triaxial-collective-excitations-a130-manuscript]]）：
+1. **中英文完整长摘要与导论**：系统提炼 $A \approx 130$ 质量区非轴对称集体激发理论前沿与在束实验争议焦点；
 2. **第 I 节：微观理论与解析求和规则**：形式化朗道陀螺分离线、Greiner $D_2$ 对称三态能量求和恒等式 $E(2_1^+) + E(2_2^+) = E(3_1^+)$、Casten 跃迁相消定理与 $S(J)$ 交错指数；
 3. **第 II 节：$^{135}\text{Pr}$ 低自旋摆动证伪**：精确剖析 Gammasphere 方向角分布双根退化（$\Delta\chi^2=0$），证实 JUROGAM II 康普顿线偏振度 $P=-0.21(4)$ 以 $11.1\sigma$ 排他性排除横向摆动解，确立其为 $81.9\%\ M1$ 占优的未有利旋称伙伴带（TiP）；
 4. **第 III 节：$^{135}\text{Nd} / {}^{134}\text{Pr}$ 手征双重带电磁基准**：严格验证 Koike-Starosta-Hamamoto 选择定则（带内 $B(M1)$ 奇偶交错 $S_{M1}(I)$ 100% 同相一致、带内 $B(E2)$ 相似度偏差 $<15\%$、简并点处带间 $\Delta I=0$ $M1$ 跃迁深极小 $<0.05\ \mu_N^2$）与 Grodner $g$ 因子相等性，排他性否定平面旋称伙伴带与形状共存；
@@ -5839,7 +5839,7 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 完成 Candidate 2（`131Xe` low-spin identity and branch boundary）科学综合与谱系对账：
 1. **单物理采集谱系确认**：确认 Banik 2020、Jehangir 2022 与 Chakraborty 2023 全部基于同一批在加尔各答 VECC 测量的 INGA 数据（$38\text{ MeV}$ $\alpha + {}^{130}\text{Te}$），非独立物理实验复现；
 2. **1601-keV 关键节点宇称修订审校**：2020 年标定为 $17/2^+$（对应 $794.8\text{ keV}$ 为 $E1$ 跃迁），2023 年因发现连接 $834.6\text{ keV}$ $13/2^-$ 态的 $766.5\text{ keV}$ 跨带线而将该态宇称翻转为 $17/2^-$（使 $794.8\text{ keV}$ 变为 $M1/E2$ 混合跃迁），明确该修订缺少直接偏振/内转换系数测定的版本边界；
-3. **RDCO 二次有理方程双实数根解耦**：从有理方程推导 $881.8\text{ keV}$ 与 $1055.1\text{ keV}$ 的小根（$\delta_1 \a0.1(2)$，对应 $M1$ 占优未有利旋称伙伴带）与大根（$\delta_2 \sim 3 - 8$，对应横向摆动候选），重算同母态约化比 $R_M \a1.27\ \mu_N^2/(e^2\text{b}^2)$，确立需 Clover 线偏振与皮秒寿命打破双根退化的实验设计合同；
+3. **RDCO 二次有理方程双实数根解耦**：从有理方程推导 $881.8\text{ keV}$ 与 $1055.1\text{ keV}$ 的小根（$\delta_1 \approx 0.1(2)$，对应 $M1$ 占优未有利旋称伙伴带）与大根（$\delta_2 \sim 3 - 8$，对应横向摆动候选），重算同母态约化比 $R_M \approx 1.27\ \mu_N^2/(e^2\text{b}^2)$，确立需 Clover 线偏振与皮秒寿命打破双根退化的实验设计合同；
 4. **交付成果与质量门**：
    - 新增研究笔记 [[131xe-low-spin-parity-and-mixing-ratio-disambiguation-20261104]]；
    - 链接于 `knowledge/index.md`，全库 1,346 页面通过 `wiki_lint.py` 严格测试（保持 **0 错误**）；
@@ -5996,7 +5996,7 @@ raw 未修改。JSON、边界、变动归档与 Git diff check 全数通过，�
 
 完成 Ashok Kumar Jain 等《Nuclear Isomers: A Primer》的 book-to-skill 结构化交付：
 1. **技能资产交付**：在 `.agents/skills/jain-nuclear-isomers/` 建立并补齐 `SKILL.md`、`glossary.md`、`patterns.md`、`cheatsheet.md` 与 5 张核心章节卡（自旋陷阱、Seniority 代数与半满壳相消、双峰裂变势垒与形状异能态、$K$-异能态与阻碍度幂律、三轴形变诱导 $K$-混合与阻碍度塌缩指纹）。
-2. **研究方法固化**：将单 $j$ 壳层半满壳 $B(E2) \equiv 0$ 绝对相消、轴对称 $K$-禁戒折合阻碍度经验幂律 $f_\nu \a100$、三轴形变 $K$-混合引起的 $f_\nu \ll 10$ 异常暴跌判据、第二超形变极小 WKB 裂变穿隧转换为低能核结构与在束谱学可调用的标准模型规范。
+2. **研究方法固化**：将单 $j$ 壳层半满壳 $B(E2) \equiv 0$ 绝对相消、轴对称 $K$-禁戒折合阻碍度经验幂律 $f_\nu \approx 100$、三轴形变 $K$-混合引起的 $f_\nu \ll 10$ 异常暴跌判据、第二超形变极小 WKB 裂变穿隧转换为低能核结构与在束谱学可调用的标准模型规范。
 3. **交叉回链**：深度回链至 `knowledge/sources/book-jain-nuclear-isomers.md`、`knowledge/concepts/nuclear-isomers-and-k-hindrance-mechanisms.md` 与分析脚本 `seniority_scheme_half_filled_isomer_calculator.py`、`k_isomer_hindrance_calculator.py`；原著 PDF 保持只读。
 4. **回执与状态**：回执保存于 `outputs/learning-milestones/20261104-jain-nuclear-isomers-book-to-skill-closure.json`；继续全库核结构与前沿谱学研学。
 ## 2026-11-04 — A. A. Raduta Nuclear Coherent States book-to-skill delivery complete
@@ -7584,30 +7584,114 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 84项相关回归通过，独立代码复核11项发现修复并复查关闭；实际PDF完成编译、文本/字体/页面检查、全页渲染与Agent查看，保留自审身份和实际证据边界。
 - 科学判断与视觉理解由Agent实际核验，程序通过不认证科学真理；记录机器实际检查范围，未知成本不填零。长期方法为 [[report-production-and-verifiable-qa]]，实际验收与Git回执位于 `outputs/plans/20261201-report-qa-capabilities/`。
 
+## 2026-12-01 — 核物理实验课程预读
+
+- 归档两门课的网页、可取得的作业数据及关键参考文献，对照本地十份课件，为 HPGe 标定、弱峰拟合和 γ–γ 符合编排四次实操。课程来源与读段见 [[nuclear-experiment-methods-and-data-analysis-courses-20261201]]。
+
+## 2026-12-02 — 文档 QA 重复阻塞修复
+
+- 在真实 Git 测试库中复现追加日志触发历史语法错误。Stop Hook 改用本轮起点诊断，保留历史项和当前回执，新增项继续触发限定轮数的修复。
+
+## 2026-12-02 — 实验课程实例走读
+
+- 按真实实验处理流程调整计划。核读 EURICA 标准源刻度、逐事件组装、连通 addback 及两种交叉结构的对照。走读定位见 [[nuclear-experiment-methods-and-data-analysis-courses-20261201]]。
+
+## 2026-12-02 — 实验课程首轮全章对账
+
+- 归档 45 件公开原件，进阶 36 项逐课入账，基础十章回查处理相关页。对照 BigRIPS PPAC、不变质量与衰变时间谱的原论文。源事件复跑边界及数值、图式定位见 [[experimental-nuclear-data-analysis-course-first-pass-20261202]]。
+
 ## 2026-12-02 — P–ADO 单点有符号混合比
 
 - 完成未知高斯取向宽度的单点反演、全套注入与三核实测复算、PDM 同输入比较、特殊角组消元与纯多极边界检验。长期记录见 [[pado-single-point-20261202-source]]，本地成品与审查入口见对应 handoff。
+
+## 2026-12-02 — 文档 QA 钩子枚举提速
+
+- Git 在枚举阶段按目录和文档后缀筛选路径。两个自动事件各回放三次均在 9 秒以内完成。64 项相关测试通过，新增语法诊断仍触发修复。
+
+## 2026-12-02 — 李智焕实验课程案例复算
+
+- 用公开实测谱完成 EURICA 作业 3.1 复算和拟合对照。核对 PPAC 和 DSSD 的分母及多解、运动学的模拟真值与衰变本底窗。刻度代码和 LNHB 评价原件已按清单保存，详细定位见 [[li-zhihuan-experimental-data-analysis-case-followup-20261202]]。
+
+## 2026-12-02 — 李智焕实验课液闪与 GIC 波形
+
+- 复算课内液闪 10,000 条实测波形，固定样本做尾门扫描和留出检验。对照 GIC 极零、梯形成型和前沿定时。六件原件和方法入口见 [[li-zhihuan-liquid-scintillator-psd-and-gic-20261202]]。
+
+## 2026-12-02 — 李智焕实验课硅望远镜、DSSD 多解与弱峰择窗
+
+- 回查课内硅望远镜、LISE++ 表格、DSSD 配对和少计数拟合。已执行本地直方图解码、能损积分、标定协方差抽样和 8,000 个弱峰玩具。结论与来源见 [[li-zhihuan-three-layer-silicon-pid-20261202]] 和 [[li-zhihuan-dssd-ambiguity-and-sparse-fits-20261202]]。
+
+## 2026-12-02 — 李智焕实验课多设备定时与符合窗
+
+- 闭合 EURICA 保存时间谱与 prompt 矩阵，复算 DSSD 正背面及 MWPC 的定时门和三类衰变空间门。用已知真值的时钟回放检查清零、回绕、漂移和留出门效率。五件原件和分析边界见 [[li-zhihuan-multistream-timing-and-coincidence-20261202]]。
 
 ## 2026-12-02 — P–ADO 一维误差和期刊稿
 
 - 完成混合比剖面、定向覆盖和弱取向独立复算。按照三份盲态模拟审稿补入窄支包络、已刊谱线条件边界和单点估计工具。两份 XeLaTeX 交付经独立合同验收，复算附件在干净目录复跑。可复用结果见 [[pado-one-sigma-20261202-source]]。
 
+## 2026-12-02 — 李智焕碳-14 运动学与探测响应
+
+- 重跑课程的固定种子生成器并复现十张保存谱。复算 Q3 选支、质量壳与同样本接受度，构造留出迁移响应。实测对照见 [[li-zhihuan-carbon14-kinematics-and-response-20261202]]。
+
+## 2026-12-02 — 李智焕 PPAC 定时与斜靶顶点
+
+- 复算课程的 1A 时和门和 2B 读出分母，配对回放五层径迹、漏层补偿、整体对齐和靶面传播。证据分层和控制图见 [[li-zhihuan-ppac-tracking-and-vertex-20261202]]。
+
+## 2026-12-03 — 李智焕实验课 PPAC 与 DSSD 双粒子配对
+
+- 核对 3.7 保存计数、换序实例和 2.2 的事例键。用留出模拟复算共享顶点对配对、坏命中、死条和开角的影响。见 [[li-zhihuan-ppac-dssd-pairing-20261203]]。
+
+## 2026-12-03 — 李智焕实验课植入–衰变与观测截断
+
+- 解码正负时间保存谱，复算分能区侧窗差及半衰期起点。独立 run 回放束相位、末端截断和全候选复用。归档 GSI 原文，证据见 [[li-zhihuan-implant-decay-exposure-20261203]]。
+
+## 2026-12-03 — 李智焕实验课双 α 关联
+
+- 解码两级能量关联和等待时间，比较首两命中与全组合、反序门和观察截断。归档 SHIP 逃逸实验及 ENSDF 评价，见 [[li-zhihuan-double-alpha-chain-20261203]]。
+
+## 2026-12-03 — 李智焕实验课 ²¹⁰Ra 作业
+
+- 复算课件 7 MeV 附近的同像素分时谱、能窗和固定平台。用带真值的留出模拟验证邻位、本底和重叠成分。归档两版 ENSDF 与 GSI 原件，见 [[li-zhihuan-ra210-spatial-gates-20261203]]。
+
+## 2026-12-03 — 李智焕实验课低计数与侧窗似然
+
+- 复算课程常数及指数例和 ²¹⁰Ra 联合本底。枚举覆盖、发现检验和漏峰，归档原论文。见 [[li-zhihuan-sparse-count-inference-20261203]]。
+
 ## [2026-12-03] research | P–ADO finite-acceptance identification
 
 - Derived and checked the interference-only and full-balancing angular conditions, the physical segment confidence set, and the old-geometry Pr result. Linked source and local reports in the project handoff.
+
+## 2026-12-03 — 李智焕实验课 γ–γ 门谱
+
+- 解码时间窗矩阵与 Radware 净谱，复算选门及转置。在同批事例中核对时间与能量本底和门间协方差，见 [[li-zhihuan-gamma-gate-covariance-20261203]]。
+
+## 2026-12-03 — 李智焕实验课 ¹⁵²Eu 级联作业
+
+- 复算同分支和跨分支能门，回查核数据及假伙伴峰。用同样本模拟验证 ¹³³Ba 160.6 keV 的加和拓扑，见 [[li-zhihuan-eu152-cascade-controls-20261203]]。
 
 ## [2026-12-03] research | P–ADO 单点主导多极验收
 
 - 校订配平手算式，按光子强度份额 50% 判决。全宽度复算显示原配平示例无法判定主导成分，保留四阶的 $26^\circ/90^\circ$ 半宽 $3^\circ$ 设计在指定注入和误差下可支持 $E2$ 占优。分析边界和报告见 [[pado-dominance-20261203-source]]。
 
-## 2026-12-03 — 报告门与 HPGe 复算验收
+## 2026-12-03 — 李智焕实验课 HPGe 峰效率与真符合求和
 
-- 按 87 项新版回归重建试点日志、审计与验收回执。归档枚举按来源页和清单过滤，生命周期检查核验编辑涉及的原件集合。组合回归 110 项通过。
-- 重跑 12 条 HPGe 谱线和三组响应，定向归档 11.21 秒通过。完整发布预检核验 714 份来源页和 4 个清单，归档和报告门通过。复算见 [[li-zhihuan-hpge-summing-20261203]]。
+- 复跑公开标准源合并谱，核对光子发射概率与共用活度，用三组簇响应回代同一实测峰面积。数据条件、几何双比和独立 8π 原文见 [[li-zhihuan-hpge-summing-20261203]]。
+
+## 2026-12-03 — 李智焕实验课条件符合效率
+
+- 用保存矩阵复算同级联双比和固定门的馈入线比。留出模拟检验能量相关时窗和逐路角组分母，见 [[li-zhihuan-conditional-coincidence-20261203]]。
+
+## 2026-12-03 — 李智焕课程角组迁移
+
+- 从 ⁶¹Ni 原刊复查 ADO、DCO 门角色，复算 EURICA 合并峰盒并构造保留边际的反例。按整事例对照角比协方差，见 [[li-zhihuan-ado-dco-angle-groups-20261203]]。
 
 ## 2026-12-03 — 李智焕课程线偏振
 
 - 复算 EXILL 无偏振校准净计数与同级联的双向偏振，按合成峰窗和旁带核验几何约定及混合比候选似然。见 [[li-zhihuan-polarimetry-branches-20261203]]。
+
+## 2026-12-03 — 报告门与 HPGe 复算验收
+
+- 按 87 项新版回归重建试点日志、审计与验收回执。归档枚举按来源页和清单过滤，生命周期检查核验编辑涉及的原件集合。组合回归 110 项通过。
+- 重跑 12 条 HPGe 谱线和三组响应，定向归档 11.21 秒通过。完整发布预检核验 714 份来源页和 4 个清单，归档和报告门通过。复算见 [[li-zhihuan-hpge-summing-20261203]]。
 
 ## 2026-12-03 — 李智焕课程内转换与绝对强度
 
@@ -8082,27 +8166,52 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 复算 Se 的 140 格确定性规则及增益和相关带的全域正证。核纯线 812.8 条件增益排除、Pr 813.2 与 726.0 同掩码的大幅比尾和原注入矩混合极限。更新报告与作者稿。 [[pado-gain-and-controls-20261213-source]]
 
+
 ## [2026-12-13 08:55] research | certify a joint P–ADO gain band and original response tests
 
 - 保持唯一题设、原角组、原误差和逐例台账。复算 Se 整段增益表、计入 Pr 控制误差、核验 Au E2 对手和 Se 同能相加，交付两份中文 PDF 与源码。原生研究目标继续。
+
 
 ## [2026-12-13 10:05] research | certify P–ADO gain mixtures and pair-exposure limits
 
 - 保原题、原两量、误差和物理域。复放硒增益上沿 1.165 的严格抽签规则，核查单位标量增益下逐对曝光反例、镨唯一拟合宽度与金的选门似然。两份中文 PDF 和源码核验。原生目标继续。
 
+
 ## [2026-12-13 11:00] research | verify Se ordered-control marks and rectangle repeat limits
 
 - 为两条硒同点态构造纯线角对分类分数，并用原误差下连续配对竞争态检验宽响应族的矩形报告重复精度。
 
+
 ## [2026-12-13 12:32] research | certify the P–ADO directional belt for broad Se exposures
 
 - 原两观测、误差和全取向保持。全 Gaussian 相关下验证硒宽资格族方向接受区，复算零协方差原矩反例、等权镨及金正反门原宽度。作者稿、研究报告和证书归档。原目标继续。
+
 
 ## [2026-12-13 12:55] research | verify Gaussian marginal limits of the directional P–ADO table
 
 - 用有限最小割及零协方差的确切连续耦合核验同一方向报告规则的最坏严格重复率。区域与原误差保持。
 
 
+
 ## [2026-12-13 13:51] research | certify single-point P–ADO with Gaussian marginal uncertainty
 
 - 固定原两数与误差，独立复算硒 98 格全域覆盖、原严格宽度、非高斯清洁计数边缘、两张旧表漏盖反例及格外有限回退。核原刊末级门、O09 可见同律和独立对称矩证书，完成报告与作者稿。原全套严格验收仍未过。
+
+## [2026-12-16 11:03 UTC] system | 科研知识复用、馆藏观察和自动书目
+
+- 联合检索回放 24 题，检查 123 条新增引用与既有 524 键。文本索引、馆藏及书目分项对账成功。向量任务单独记录，钩子核准和后续实题复盘见[验收](../outputs/plans/20261216-wiki-knowledge-reuse/acceptance.md)。
+
+## [2026-12-16 12:41 UTC] system | 文档钩子按内容增量检查
+
+- 修复报告快照占满回合预算的问题。文档钩子直接比较文件版本及内容，检查表格、公式和编码。74 项回归和无 Git 环境下的报错、修复、空回合验证通过。
+
+- 补充回放发现整篇渲染长日志会超时。改为渲染变化公式段落并恢复原文行号，9 份文档回放用时 5.2 秒，含新增两例共 76 项回归通过。
+
+## [2026-12-16 13:18 UTC] system | 知识检索钩子启动修复
+
+- 修复系统 Python 缺少 PyYAML 时知识检索钩子以 1 退出的问题。书目解析器改为按需加载，后台刷新优先使用虚拟环境。44 项回归通过。使用 Codex 进程的环境回放原消息，四次调用均返回 0。独立 Codex 会话正常结束。隔离文档测试定位到表格错列、公式渲染失败及非法 UTF-8，修正后通过。
+
+## [2026-12-16 15:50 UTC] system | 部署与 Git 基线整理
+
+- 核对 Ubuntu 安装入口、文献检索、自动书目和实验课程记录。补齐索引、来源定位与结构字段，按原记录保留证据边界。旧题设快照与 72 份历史清单要求的 SHA-256 一致。
+- 五组文档与报告回归共 100 项通过，已更新试点回执。复核中心注入报告的新回执。将 108 份本机运行记录从跟踪清单移出，保留本地文件及已引用的研究成果。

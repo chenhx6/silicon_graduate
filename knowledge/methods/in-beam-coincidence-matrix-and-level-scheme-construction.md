@@ -113,3 +113,4 @@ $$I_{\text{tot}} = I_\gamma \cdot (1 + \alpha_{\text{tot}})$$
 
 - [[triaxial-collective-modes-unified-theory-and-spectroscopy]]
 - [[nuclear-spectroscopy-and-structure-master-field-manual]]
+- [[nuclear-experiment-methods-and-data-analysis-courses-20261201]] — EURICA 教学例覆盖事件组装、定时修正和 addback，可对照峰旁能量窗、随机时间窗及 Radware 基本式的适用条件。
