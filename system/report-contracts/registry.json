@@ -700,6 +700,12 @@
       "contract": "outputs/plans/20261216-pado-gaps/contract.json",
       "receipt": "outputs/plans/20261216-pado-gaps/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-raylimit-20261216",
+      "contract": "outputs/plans/20261216-pado-raylimit/contract.json",
+      "receipt": "outputs/plans/20261216-pado-raylimit/qa.local.json",
+      "active": true
     }
   ]
 }
