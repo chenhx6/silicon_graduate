@@ -640,6 +640,12 @@
       "contract": "outputs/plans/20261216-pado-fourway/contract.json",
       "receipt": "outputs/plans/20261216-pado-fourway/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-coupled-20261216",
+      "contract": "outputs/plans/20261216-pado-coupled/contract.json",
+      "receipt": "outputs/plans/20261216-pado-coupled/qa.local.json",
+      "active": true
     }
   ]
 }
