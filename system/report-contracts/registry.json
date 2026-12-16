@@ -676,6 +676,12 @@
       "contract": "outputs/plans/20261216-pado-atlas/contract.json",
       "receipt": "outputs/plans/20261216-pado-atlas/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-taper-20261216",
+      "contract": "outputs/plans/20261216-pado-taper/contract.json",
+      "receipt": "outputs/plans/20261216-pado-taper/qa.local.json",
+      "active": true
     }
   ]
 }
