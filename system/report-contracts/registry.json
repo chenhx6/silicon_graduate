@@ -766,6 +766,12 @@
       "contract": "outputs/plans/20261217-pado-lipschitz/contract.json",
       "receipt": "outputs/plans/20261217-pado-lipschitz/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-cap-20261217",
+      "contract": "outputs/plans/20261217-pado-cap/contract.json",
+      "receipt": "outputs/plans/20261217-pado-cap/qa.local.json",
+      "active": true
     }
   ]
 }

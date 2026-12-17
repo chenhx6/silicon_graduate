@@ -1,0 +1,1010 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-cap-20261217",
+  "title": "取向和误差相关性未知时的 P–ADO 单点反演",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "cases",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/cases.json",
+      "kind": "data"
+    },
+    {
+      "id": "statistics",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/statistics.json",
+      "kind": "data"
+    },
+    {
+      "id": "first",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/check192.json",
+      "kind": "data"
+    },
+    {
+      "id": "second",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/holdout-results.json",
+      "kind": "data"
+    },
+    {
+      "id": "validation",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/validation.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/comparison.json",
+      "kind": "data"
+    },
+    {
+      "id": "real",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/real.json",
+      "kind": "data"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/solve.py",
+      "kind": "data"
+    },
+    {
+      "id": "fit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/direct_cap.py",
+      "kind": "data"
+    },
+    {
+      "id": "margin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/direct_rectangle.py",
+      "kind": "data"
+    },
+    {
+      "id": "math",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/width.py",
+      "kind": "data"
+    },
+    {
+      "id": "shape",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/parabola.json",
+      "kind": "data"
+    },
+    {
+      "id": "analytic",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/analytic/audit.log",
+      "kind": "data"
+    },
+    {
+      "id": "se",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/independent/replay350.json",
+      "kind": "data"
+    },
+    {
+      "id": "pr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/robust/audit.md",
+      "kind": "data"
+    },
+    {
+      "id": "calibration",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/physics/replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/adaptive.md",
+      "kind": "data"
+    },
+    {
+      "id": "archive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/calculation.zip",
+      "kind": "data"
+    },
+    {
+      "id": "seed",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/seeds.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof2",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/analytic/review.md",
+      "kind": "data"
+    },
+    {
+      "id": "guard",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/protected.json",
+      "kind": "data"
+    },
+    {
+      "id": "design",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/holdout.json",
+      "kind": "data"
+    },
+    {
+      "id": "audit",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/independent/review.md",
+      "kind": "data"
+    },
+    {
+      "id": "spin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/spin.json",
+      "kind": "data"
+    },
+    {
+      "id": "nominal",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/revised-all8192.json",
+      "kind": "data"
+    },
+    {
+      "id": "sensitivity",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/smooth32.json",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/complete.csv",
+      "kind": "data"
+    },
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "input",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "old",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-lipschitz-20261217/combined.json",
+      "kind": "data"
+    },
+    {
+      "id": "base",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/independent.json",
+      "kind": "data"
+    },
+    {
+      "id": "original",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/controls.json",
+      "kind": "data"
+    },
+    {
+      "id": "prior",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/jets.json",
+      "kind": "data"
+    },
+    {
+      "id": "kr",
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rahaman-2026-82kr-article.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261217-pado-cap/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261217-pado-cap/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261217-pado-cap/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-line",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/line.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-interference",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/interference.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-correlation",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/correlation.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-lines",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/lines.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/matrix.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-cap17/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261217-pado-cap/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261217-pado-cap/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-line",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/line.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-interference",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/interference.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-correlation",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/correlation.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-lines",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/lines.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-npr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/template/npr.cls",
+      "kind": "data"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-cap-20261217/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-cap17/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261217-pado-cap/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261217-pado-cap/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "cases",
+        "statistics",
+        "first",
+        "second",
+        "validation",
+        "summary",
+        "real",
+        "code",
+        "fit",
+        "margin",
+        "math",
+        "shape",
+        "analytic",
+        "se",
+        "pr",
+        "calibration",
+        "proof",
+        "archive",
+        "seed",
+        "proof2",
+        "guard",
+        "design",
+        "audit",
+        "spin",
+        "nominal",
+        "sensitivity",
+        "ledger",
+        "question",
+        "input",
+        "old",
+        "base",
+        "original",
+        "prior",
+        "kr"
+      ],
+      "presentation": "完整分支、端点带与任意依赖矩形",
+      "acceptance": [
+        "report-se",
+        "report-double",
+        "report-trial",
+        "report-proof",
+        "report-table",
+        "report-null",
+        "report-test",
+        "report-readout",
+        "paper-se",
+        "paper-double",
+        "paper-trial",
+        "paper-proof",
+        "paper-table",
+        "paper-null",
+        "paper-test",
+        "paper-readout",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "cases",
+        "statistics",
+        "first",
+        "second",
+        "validation",
+        "summary",
+        "real",
+        "code",
+        "fit",
+        "margin",
+        "math",
+        "shape",
+        "analytic",
+        "se",
+        "pr",
+        "calibration",
+        "proof",
+        "archive",
+        "seed",
+        "proof2",
+        "guard",
+        "design",
+        "audit",
+        "spin",
+        "nominal",
+        "sensitivity",
+        "ledger",
+        "question",
+        "input",
+        "old",
+        "base",
+        "original",
+        "prior",
+        "kr"
+      ],
+      "outputs": [
+        "report-report",
+        "report-line",
+        "report-interference",
+        "report-correlation",
+        "report-lines",
+        "report-geometry",
+        "report-matrix",
+        "paper-paper",
+        "paper-line",
+        "paper-interference",
+        "paper-correlation",
+        "paper-lines",
+        "paper-npr",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告与论文能否分别复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "报告和期刊作者稿",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check",
+        "paper-visual-check",
+        "paper-build-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-line",
+        "report-interference",
+        "report-correlation",
+        "report-lines",
+        "report-geometry",
+        "report-matrix",
+        "paper-paper",
+        "paper-line",
+        "paper-interference",
+        "paper-correlation",
+        "paper-lines",
+        "paper-npr"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build",
+        "paper-pdf",
+        "paper-package",
+        "paper-log",
+        "paper-visual",
+        "paper-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "cases",
+        "statistics",
+        "first",
+        "second",
+        "validation",
+        "summary",
+        "real",
+        "code",
+        "fit",
+        "margin",
+        "math",
+        "shape",
+        "analytic",
+        "se",
+        "pr",
+        "calibration",
+        "proof",
+        "archive",
+        "seed",
+        "proof2",
+        "guard",
+        "design",
+        "audit",
+        "spin",
+        "nominal",
+        "sensitivity",
+        "ledger",
+        "question",
+        "input",
+        "old",
+        "base",
+        "original",
+        "prior",
+        "kr",
+        "report-report",
+        "report-line",
+        "report-interference",
+        "report-correlation",
+        "report-lines",
+        "report-geometry",
+        "report-matrix",
+        "paper-paper",
+        "paper-line",
+        "paper-interference",
+        "paper-correlation",
+        "paper-lines",
+        "paper-npr"
+      ],
+      "claim_ids": [
+        "report-se",
+        "report-double",
+        "report-trial",
+        "report-proof",
+        "report-table",
+        "report-null",
+        "report-test",
+        "report-readout",
+        "paper-se",
+        "paper-double",
+        "paper-trial",
+        "paper-proof",
+        "paper-table",
+        "paper-null",
+        "paper-test",
+        "paper-readout"
+      ]
+    },
+    {
+      "id": "report-se",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1.58645",
+      "sources": [
+        {
+          "artifact": "cases",
+          "locator": "B26_783p5 和 5-125-10_10.0",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "se",
+          "locator": "rows[1] 和 fresh_disk",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-double",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1.65698",
+      "sources": [
+        {
+          "artifact": "cases",
+          "locator": "B26_783p5 和 5-125-10_10.0",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "base",
+          "locator": "roots",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-trial",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "134",
+      "sources": [
+        {
+          "artifact": "base",
+          "locator": "roots",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "spin",
+          "locator": "第 4 列",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-proof",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.125004",
+      "sources": [
+        {
+          "artifact": "math",
+          "locator": "K 与 B",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "analytic",
+          "locator": "Width minimum",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-table",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "201",
+      "sources": [
+        {
+          "artifact": "summary",
+          "locator": "all.guarded",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "guard",
+          "locator": "bands",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-null",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1.409627",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "Pr 813.2",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "margin",
+          "locator": "optimize",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-test",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "34",
+      "sources": [
+        {
+          "artifact": "second",
+          "locator": "T052-region",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "validation",
+          "locator": "tail.guarded.totals",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-readout",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "0.21738",
+      "sources": [
+        {
+          "artifact": "calibration",
+          "locator": "printed_Q_at_target",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "kr",
+          "locator": "表 I 和式 4",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-se",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1.58645",
+      "sources": [
+        {
+          "artifact": "cases",
+          "locator": "B26_783p5 和 5-125-10_10.0",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "se",
+          "locator": "rows[1] 和 fresh_disk",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-double",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1.65698",
+      "sources": [
+        {
+          "artifact": "cases",
+          "locator": "B26_783p5 和 5-125-10_10.0",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "base",
+          "locator": "roots",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-trial",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "134",
+      "sources": [
+        {
+          "artifact": "base",
+          "locator": "roots",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "spin",
+          "locator": "第 4 列",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-proof",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "0.125004",
+      "sources": [
+        {
+          "artifact": "math",
+          "locator": "K 与 B",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "analytic",
+          "locator": "Width minimum",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-table",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "201",
+      "sources": [
+        {
+          "artifact": "summary",
+          "locator": "all.guarded",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "guard",
+          "locator": "bands",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-null",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1.409627",
+      "sources": [
+        {
+          "artifact": "pr",
+          "locator": "Pr 813.2",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "margin",
+          "locator": "optimize",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-test",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "34",
+      "sources": [
+        {
+          "artifact": "second",
+          "locator": "T052-region",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "validation",
+          "locator": "tail.guarded.totals",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-readout",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "0.21738",
+      "sources": [
+        {
+          "artifact": "calibration",
+          "locator": "printed_Q_at_target",
+          "lineage": "固定原误差、单光子共同布居"
+        },
+        {
+          "artifact": "kr",
+          "locator": "表 I 和式 4",
+          "lineage": "固定原误差、单光子共同布居"
+        }
+      ],
+      "limitations": "每态名义覆盖与单次中心，不作实测重新定值",
+      "alternative": "保留等优根和未知相关检验",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-line",
+        "report-interference",
+        "report-correlation",
+        "report-lines",
+        "report-geometry",
+        "report-matrix",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 10
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-line",
+        "report-interference",
+        "report-correlation",
+        "report-lines",
+        "report-geometry",
+        "report-matrix",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 10
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "paper-visual",
+      "targets": [
+        "paper-paper",
+        "paper-line",
+        "paper-interference",
+        "paper-correlation",
+        "paper-lines",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-paper",
+        "paper-line",
+        "paper-interference",
+        "paper-correlation",
+        "paper-lines",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    }
+  ],
+  "view_artifact": "sop"
+}
