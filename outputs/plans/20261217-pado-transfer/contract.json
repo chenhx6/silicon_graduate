@@ -1,0 +1,490 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-transfer-20261217",
+  "title": "新设计的单点 P–ADO 区间和端点补偿",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "input",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/ledger.json",
+      "kind": "data"
+    },
+    {
+      "id": "base",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/independent.json",
+      "kind": "data"
+    },
+    {
+      "id": "bound",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/adaptive-proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "equivalent",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/equivalent.json",
+      "kind": "data"
+    },
+    {
+      "id": "transfer",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/strip.py",
+      "kind": "data"
+    },
+    {
+      "id": "adaptive",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/adaptive.py",
+      "kind": "data"
+    },
+    {
+      "id": "frozen",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/locked.json",
+      "kind": "data"
+    },
+    {
+      "id": "test",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/confirmation.json",
+      "kind": "data"
+    },
+    {
+      "id": "primary",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/adapt8192.json",
+      "kind": "data"
+    },
+    {
+      "id": "coarse",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/adapt4096.json",
+      "kind": "data"
+    },
+    {
+      "id": "summary",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/triple.json",
+      "kind": "data"
+    },
+    {
+      "id": "edge",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/cuts.json",
+      "kind": "data"
+    },
+    {
+      "id": "program",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/apply.py",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/results.csv",
+      "kind": "data"
+    },
+    {
+      "id": "stress",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/adjacent.json",
+      "kind": "data"
+    },
+    {
+      "id": "exact",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/dyadic.py",
+      "kind": "data"
+    },
+    {
+      "id": "check",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/verify_cut.py",
+      "kind": "data"
+    },
+    {
+      "id": "package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/calculation.zip",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261217-pado-transfer/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261217-pado-transfer/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261217-pado-transfer/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-results",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/results.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-lines",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/lines.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-transfer-20261217/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-transfer17/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261217-pado-transfer/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261217-pado-transfer/report-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "input",
+        "data",
+        "base",
+        "bound",
+        "equivalent",
+        "transfer",
+        "adaptive",
+        "frozen",
+        "test",
+        "primary",
+        "coarse",
+        "summary",
+        "proof",
+        "edge",
+        "program",
+        "ledger",
+        "stress",
+        "exact",
+        "check",
+        "package"
+      ],
+      "presentation": "端点补偿与连续轨迹覆盖",
+      "acceptance": [
+        "report-checked",
+        "report-injection",
+        "report-shared",
+        "report-triple",
+        "report-stable",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "input",
+        "data",
+        "base",
+        "bound",
+        "equivalent",
+        "transfer",
+        "adaptive",
+        "frozen",
+        "test",
+        "primary",
+        "coarse",
+        "summary",
+        "proof",
+        "edge",
+        "program",
+        "ledger",
+        "stress",
+        "exact",
+        "check",
+        "package"
+      ],
+      "outputs": [
+        "report-report",
+        "report-geometry",
+        "report-results",
+        "report-lines",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "几何推广能否复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "方法补充报告",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-geometry",
+        "report-results",
+        "report-lines"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "input",
+        "data",
+        "base",
+        "bound",
+        "equivalent",
+        "transfer",
+        "adaptive",
+        "frozen",
+        "test",
+        "primary",
+        "coarse",
+        "summary",
+        "proof",
+        "edge",
+        "program",
+        "ledger",
+        "stress",
+        "exact",
+        "check",
+        "package",
+        "report-report",
+        "report-geometry",
+        "report-results",
+        "report-lines"
+      ],
+      "claim_ids": [
+        "report-checked",
+        "report-injection",
+        "report-shared",
+        "report-triple",
+        "report-stable"
+      ]
+    },
+    {
+      "id": "report-checked",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "390225",
+      "sources": [
+        {
+          "artifact": "edge",
+          "locator": "cells 与 fails",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "check",
+          "locator": "verify_matrix 与 solver",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-injection",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "337",
+      "sources": [
+        {
+          "artifact": "summary",
+          "locator": "original.shortened",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "primary",
+          "locator": "scores",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-shared",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "144",
+      "sources": [
+        {
+          "artifact": "test",
+          "locator": "before 与 after",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "frozen",
+          "locator": "jobs",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-triple",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "6.43243",
+      "sources": [
+        {
+          "artifact": "proof",
+          "locator": "roots",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "exact",
+          "locator": "isolate_exact",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-stable",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "956",
+      "sources": [
+        {
+          "artifact": "equivalent",
+          "locator": "adjacent_checked",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "stress",
+          "locator": "max_shift",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-geometry",
+        "report-results",
+        "report-lines",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 4
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-geometry",
+        "report-results",
+        "report-lines",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 4
+    }
+  ],
+  "view_artifact": "sop"
+}

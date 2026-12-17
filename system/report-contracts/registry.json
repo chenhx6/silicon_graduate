@@ -748,6 +748,12 @@
       "contract": "outputs/plans/20261217-pado-reading/contract.json",
       "receipt": "outputs/plans/20261217-pado-reading/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-transfer-20261217",
+      "contract": "outputs/plans/20261217-pado-transfer/contract.json",
+      "receipt": "outputs/plans/20261217-pado-transfer/qa.local.json",
+      "active": true
     }
   ]
 }
