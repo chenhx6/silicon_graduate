@@ -2,13 +2,14 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Wiki Index
 
 ## PDM 三模式软件与验证
 
+- [[pado-mean-20261216-source]] — 单点幅比的端点修正、局部标准差与有偏估计误差界。
 - [[pado-whole-20261216-source]] — 完整区间联合校准与选择后覆盖。
 - [[pado-opponent-20261216-source]] — 同自旋候选误收与完整区间精度。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。

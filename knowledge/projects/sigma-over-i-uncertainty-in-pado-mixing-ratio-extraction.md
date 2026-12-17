@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-12
+updated: 2026-12-17
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -21,6 +21,8 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 先解决一次中心注入的反演。每个指定真态只生成一次理论中心，赋予贴近实验的对称误差，不加随机涨落。求解器只接收原几何、自旋、两项观测与误差，隐藏两项真值，保留现行双闭域。先少数典型点，再做全套注入和三核实测。逐支报告有符号中心、误差端点、物理可用性、等优根和小幅比误选。暂停大规模重复抽样和成功率上界研究，方法成熟后再评估。单次结果单列，不用既往重复验收数字代替。
 
 实测只把原始 P、角比及其误差作为数据。文献混合比是依赖原分析的对照，不能作为已知真值或调参目标。重点核查 INGA 等实验既往混合比可能不准确的情形，不预判实验有误。遇到冲突独立核对原分析假设、取向、全分支、符号约定、响应、选门、校准及测量依据，保留原始读数和不确定度，按证据区分可能解释。研究定义见 `raw/writing/pado/20261201-research/01-research-question.md`。
+
+[[pado-mean-20261216-source]] 单侧端点收窄后为 104/464、指定 36/80、三核名义 7/14。H135 对扰动敏感。104 项中 32 项的较大侧宽小于局部二阶标准差下界。允许偏差时，以原目标宽度作均方根误差上限的附加诊断至多 60/80、253/464。后续查原矩阵单根过宽处及共同门响应。
 
 [[pado-whole-20261216-source]] 整段联合表的第二批定量由 44 到 58/384，定号由 165 降到 148。全域覆盖超过 68.27%，H094 窄报后的条件包含约 16.75%。保留主法 103/464、36/80、名义 7/14，后续核查强竞争解和窄区间代价。
 

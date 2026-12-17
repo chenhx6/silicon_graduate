@@ -736,6 +736,12 @@
       "contract": "outputs/plans/20261216-pado-whole/contract.json",
       "receipt": "outputs/plans/20261216-pado-whole/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-mean-20261216",
+      "contract": "outputs/plans/20261216-pado-mean/contract.json",
+      "receipt": "outputs/plans/20261216-pado-mean/qa.local.json",
+      "active": true
     }
   ]
 }

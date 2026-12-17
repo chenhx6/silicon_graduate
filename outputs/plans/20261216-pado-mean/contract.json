@@ -1,0 +1,1090 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-mean-20261216",
+  "title": "从单点 P–ADO 提取有符号混合比与可靠不确定度",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "id": "question",
+      "path": "raw/writing/pado/20261201-research/01-research-question.md",
+      "kind": "data"
+    },
+    {
+      "id": "input",
+      "path": "raw/writing/pado/20261201-research/data/experimental_suite_inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "data",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/inputs.json",
+      "kind": "data"
+    },
+    {
+      "id": "ledger",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/ledger.csv",
+      "kind": "data"
+    },
+    {
+      "id": "evidence",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/ledger.json",
+      "kind": "data"
+    },
+    {
+      "id": "totals",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/totals.json",
+      "kind": "data"
+    },
+    {
+      "id": "ind",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/independent.json",
+      "kind": "data"
+    },
+    {
+      "id": "jets",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/jets.json",
+      "kind": "data"
+    },
+    {
+      "id": "neighbors",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/near.json",
+      "kind": "data"
+    },
+    {
+      "id": "ratio",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/moments.json",
+      "kind": "data"
+    },
+    {
+      "id": "old",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/ref.json",
+      "kind": "data"
+    },
+    {
+      "id": "fresh",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/fresh.json",
+      "kind": "data"
+    },
+    {
+      "id": "second",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/confirmation.json",
+      "kind": "data"
+    },
+    {
+      "id": "third",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/third.json",
+      "kind": "data"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/trim-proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "cap",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/cap_proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "rule",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/trim.py",
+      "kind": "data"
+    },
+    {
+      "id": "kernel",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/caps.py",
+      "kind": "data"
+    },
+    {
+      "id": "estimator",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/finite_ratio.py",
+      "kind": "data"
+    },
+    {
+      "id": "sd",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/local_jet.py",
+      "kind": "data"
+    },
+    {
+      "id": "code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/infer.py",
+      "kind": "data"
+    },
+    {
+      "id": "thirdlock",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/lock3.json",
+      "kind": "data"
+    },
+    {
+      "id": "angle",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-atlas-20261216/pairs.json",
+      "kind": "data"
+    },
+    {
+      "id": "gates",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/spectral/results.json",
+      "kind": "data"
+    },
+    {
+      "id": "choices",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/selection/result.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-margin-20261216/pure.json",
+      "kind": "data"
+    },
+    {
+      "id": "PDM",
+      "path": "raw/writing/pado/20261201-research/synthesis-20261215/density.json",
+      "kind": "data"
+    },
+    {
+      "id": "external",
+      "path": "raw/papers/gpt/query/20261216-pado-gaussian-ratio/arxiv-1501-06630/source/paper.pdf",
+      "kind": "data"
+    },
+    {
+      "id": "pack",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/reproduction.zip",
+      "kind": "data"
+    },
+    {
+      "id": "risks",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/weighted.json",
+      "kind": "data"
+    },
+    {
+      "id": "graph",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/cliques.json",
+      "kind": "data"
+    },
+    {
+      "id": "pairs",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/risk.json",
+      "kind": "data"
+    },
+    {
+      "id": "margin",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/controls.json",
+      "kind": "data"
+    },
+    {
+      "id": "regression",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/regression.json",
+      "kind": "data"
+    },
+    {
+      "id": "guard",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/guard.json",
+      "kind": "data"
+    },
+    {
+      "id": "steps",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/stability.json",
+      "kind": "data"
+    },
+    {
+      "id": "replay",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "risk_code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/pair_bound.py",
+      "kind": "data"
+    },
+    {
+      "id": "check_code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/checked_trim.py",
+      "kind": "data"
+    },
+    {
+      "id": "full_code",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/extract.py",
+      "kind": "data"
+    },
+    {
+      "id": "numerical",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/review/numerical-replay.json",
+      "kind": "data"
+    },
+    {
+      "id": "audittext",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/review/trim-review.md",
+      "kind": "data"
+    },
+    {
+      "id": "obs",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/observations.json",
+      "kind": "data"
+    },
+    {
+      "id": "matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/rectangles.npz",
+      "kind": "data"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261216-pado-mean/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261216-pado-mean/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "acceptance",
+      "path": "outputs/plans/20261216-pado-mean/acceptance.md",
+      "kind": "document"
+    },
+    {
+      "id": "report-report",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-cost",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/cost.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-belts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/belts.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-lines",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/lines.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-matrix",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/matrix.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "report-measured",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/measured.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "report-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "report-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/report-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "report-log",
+      "path": "tmp/pado-mean16/report/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "report-visual",
+      "path": "outputs/plans/20261216-pado-mean/report-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "report-build",
+      "path": "outputs/plans/20261216-pado-mean/report-build.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-paper",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/paper.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/geometry.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-cost",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/cost.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-belts",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/belts.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "paper-npr",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/template/npr.cls",
+      "kind": "data"
+    },
+    {
+      "id": "paper-pdf",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/paper.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "paper-package",
+      "path": "raw/writing/pado/20261201-research/response-profile-study/pado-mean-20261216/journal-npr/paper-source.zip",
+      "kind": "data"
+    },
+    {
+      "id": "paper-log",
+      "path": "tmp/pado-mean16/paper/paper.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "paper-visual",
+      "path": "outputs/plans/20261216-pado-mean/paper-visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "paper-build",
+      "path": "outputs/plans/20261216-pado-mean/paper-build.local.json",
+      "kind": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "研究证据",
+      "heading": "研究证据",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "图文交付",
+      "heading": "图文交付",
+      "parent": null,
+      "artifact": "acceptance",
+      "node_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "evidence",
+      "reader_question": "一个点携带多少有符号幅比信息？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "question",
+        "input",
+        "data",
+        "ledger",
+        "evidence",
+        "totals",
+        "ind",
+        "jets",
+        "neighbors",
+        "ratio",
+        "old",
+        "fresh",
+        "second",
+        "third",
+        "proof",
+        "cap",
+        "rule",
+        "kernel",
+        "estimator",
+        "sd",
+        "code",
+        "thirdlock",
+        "angle",
+        "gates",
+        "choices",
+        "controls",
+        "PDM",
+        "external",
+        "pack",
+        "risks",
+        "graph",
+        "pairs",
+        "margin",
+        "regression",
+        "guard",
+        "steps",
+        "replay",
+        "risk_code",
+        "check_code",
+        "full_code",
+        "numerical",
+        "audittext",
+        "obs",
+        "matrix"
+      ],
+      "presentation": "精确分支、局部标准差和端点覆盖",
+      "acceptance": [
+        "report-pair",
+        "report-count",
+        "report-local",
+        "report-trial",
+        "report-test",
+        "report-loss",
+        "report-pure",
+        "report-gating",
+        "paper-pair",
+        "paper-count",
+        "paper-local",
+        "paper-trial",
+        "paper-test",
+        "paper-loss",
+        "paper-pure",
+        "paper-gating",
+        "science-audit"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "question",
+        "input",
+        "data",
+        "ledger",
+        "evidence",
+        "totals",
+        "ind",
+        "jets",
+        "neighbors",
+        "ratio",
+        "old",
+        "fresh",
+        "second",
+        "third",
+        "proof",
+        "cap",
+        "rule",
+        "kernel",
+        "estimator",
+        "sd",
+        "code",
+        "thirdlock",
+        "angle",
+        "gates",
+        "choices",
+        "controls",
+        "PDM",
+        "external",
+        "pack",
+        "risks",
+        "graph",
+        "pairs",
+        "margin",
+        "regression",
+        "guard",
+        "steps",
+        "replay",
+        "risk_code",
+        "check_code",
+        "full_code",
+        "numerical",
+        "audittext",
+        "obs",
+        "matrix"
+      ],
+      "outputs": [
+        "report-report",
+        "report-geometry",
+        "report-cost",
+        "report-belts",
+        "report-lines",
+        "report-matrix",
+        "report-measured",
+        "paper-paper",
+        "paper-geometry",
+        "paper-cost",
+        "paper-belts",
+        "paper-npr",
+        "science"
+      ]
+    },
+    {
+      "id": "delivery",
+      "reader_question": "报告与论文能否分别复核？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "acceptance"
+      ],
+      "presentation": "报告和期刊作者稿",
+      "acceptance": [
+        "report-visual-check",
+        "report-build-check",
+        "report-pdf-check",
+        "paper-visual-check",
+        "paper-build-check",
+        "paper-pdf-check"
+      ],
+      "depends_on": [
+        "evidence"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "acceptance",
+        "report-report",
+        "report-geometry",
+        "report-cost",
+        "report-belts",
+        "report-lines",
+        "report-matrix",
+        "report-measured",
+        "paper-paper",
+        "paper-geometry",
+        "paper-cost",
+        "paper-belts",
+        "paper-npr"
+      ],
+      "outputs": [
+        "sop",
+        "report-pdf",
+        "report-package",
+        "report-log",
+        "report-visual",
+        "report-build",
+        "paper-pdf",
+        "paper-package",
+        "paper-log",
+        "paper-visual",
+        "paper-build"
+      ]
+    }
+  ],
+  "metrics": [],
+  "checks": [
+    {
+      "id": "science-audit",
+      "type": "audit",
+      "scope": "scientific",
+      "artifact": "science",
+      "targets": [
+        "question",
+        "input",
+        "data",
+        "ledger",
+        "evidence",
+        "totals",
+        "ind",
+        "jets",
+        "neighbors",
+        "ratio",
+        "old",
+        "fresh",
+        "second",
+        "third",
+        "proof",
+        "cap",
+        "rule",
+        "kernel",
+        "estimator",
+        "sd",
+        "code",
+        "thirdlock",
+        "angle",
+        "gates",
+        "choices",
+        "controls",
+        "PDM",
+        "external",
+        "pack",
+        "risks",
+        "graph",
+        "pairs",
+        "margin",
+        "regression",
+        "guard",
+        "steps",
+        "replay",
+        "risk_code",
+        "check_code",
+        "full_code",
+        "numerical",
+        "audittext",
+        "obs",
+        "matrix",
+        "report-report",
+        "report-geometry",
+        "report-cost",
+        "report-belts",
+        "report-lines",
+        "report-matrix",
+        "report-measured",
+        "paper-paper",
+        "paper-geometry",
+        "paper-cost",
+        "paper-belts",
+        "paper-npr"
+      ],
+      "claim_ids": [
+        "report-pair",
+        "report-count",
+        "report-local",
+        "report-trial",
+        "report-test",
+        "report-loss",
+        "report-pure",
+        "report-gating",
+        "paper-pair",
+        "paper-count",
+        "paper-local",
+        "paper-trial",
+        "paper-test",
+        "paper-loss",
+        "paper-pure",
+        "paper-gating"
+      ]
+    },
+    {
+      "id": "report-pair",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1.65698",
+      "sources": [
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "jets",
+          "locator": "5-26-10_-5.0 和 5-125-10_10.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-count",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "134",
+      "sources": [
+        {
+          "artifact": "totals",
+          "locator": "injections",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-local",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1.9506",
+      "sources": [
+        {
+          "artifact": "jets",
+          "locator": "5-26-10_-5.0 和 5-125-10_10.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "neighbors",
+          "locator": "5-26-10_-5.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-trial",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "H135",
+      "sources": [
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "third",
+          "locator": "148 等",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "proof",
+          "locator": "mass 和 rectangles",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-test",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "104/464",
+      "sources": [
+        {
+          "artifact": "totals",
+          "locator": "injections",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "ledger",
+          "locator": "完整候选和宽度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-loss",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "1321",
+      "sources": [
+        {
+          "artifact": "graph",
+          "locator": "all.checked 与 upper",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "risks",
+          "locator": "all.certificates",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-pure",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "2.034",
+      "sources": [
+        {
+          "artifact": "margin",
+          "locator": "pure",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "controls",
+          "locator": "B26_1193p3",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-gating",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "report-report",
+      "needle": "18.31579",
+      "sources": [
+        {
+          "artifact": "gates",
+          "locator": "single_companion_witnesses",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "obs",
+          "locator": "B26_338p5",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-pair",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1.65698",
+      "sources": [
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "jets",
+          "locator": "5-26-10_-5.0 和 5-125-10_10.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-count",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "134",
+      "sources": [
+        {
+          "artifact": "totals",
+          "locator": "injections",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-local",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1.9506",
+      "sources": [
+        {
+          "artifact": "jets",
+          "locator": "5-26-10_-5.0 和 5-125-10_10.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "neighbors",
+          "locator": "5-26-10_-5.0",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-trial",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "H135",
+      "sources": [
+        {
+          "artifact": "evidence",
+          "locator": "5-125-10_10.0 和 H135",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "third",
+          "locator": "148 等",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "proof",
+          "locator": "mass 和 rectangles",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-test",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "104/464",
+      "sources": [
+        {
+          "artifact": "totals",
+          "locator": "injections",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "ledger",
+          "locator": "完整候选和宽度",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-loss",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "1321",
+      "sources": [
+        {
+          "artifact": "graph",
+          "locator": "all.checked 与 upper",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "risks",
+          "locator": "all.certificates",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-pure",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "2.034",
+      "sources": [
+        {
+          "artifact": "margin",
+          "locator": "pure",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "controls",
+          "locator": "B26_1193p3",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "paper-gating",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "paper-paper",
+      "needle": "18.31579",
+      "sources": [
+        {
+          "artifact": "gates",
+          "locator": "single_companion_witnesses",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        },
+        {
+          "artifact": "obs",
+          "locator": "B26_338p5",
+          "lineage": "冻结两量、原误差、同一辐射响应"
+        }
+      ],
+      "limitations": "共同单光子响应与独立正态工作模型，单次不等于重复表现",
+      "alternative": "保留全部等优中心、角度边界和候选门响应",
+      "audit_id": "science-audit"
+    },
+    {
+      "id": "report-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "report-visual",
+      "targets": [
+        "report-report",
+        "report-geometry",
+        "report-cost",
+        "report-belts",
+        "report-lines",
+        "report-matrix",
+        "report-measured",
+        "report-pdf",
+        "report-package"
+      ],
+      "pages": 8
+    },
+    {
+      "id": "report-build-check",
+      "type": "build-log",
+      "artifact": "report-log",
+      "binding_artifact": "report-build",
+      "required_text": "Output written on",
+      "targets": [
+        "report-report",
+        "report-geometry",
+        "report-cost",
+        "report-belts",
+        "report-lines",
+        "report-matrix",
+        "report-measured",
+        "report-pdf",
+        "report-package",
+        "report-log"
+      ]
+    },
+    {
+      "id": "report-pdf-check",
+      "type": "pdf",
+      "artifact": "report-pdf",
+      "pages": 8
+    },
+    {
+      "id": "paper-visual-check",
+      "type": "audit",
+      "scope": "visual",
+      "artifact": "paper-visual",
+      "targets": [
+        "paper-paper",
+        "paper-geometry",
+        "paper-cost",
+        "paper-belts",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package"
+      ],
+      "pages": 7
+    },
+    {
+      "id": "paper-build-check",
+      "type": "build-log",
+      "artifact": "paper-log",
+      "binding_artifact": "paper-build",
+      "required_text": "Output written on",
+      "targets": [
+        "paper-paper",
+        "paper-geometry",
+        "paper-cost",
+        "paper-belts",
+        "paper-npr",
+        "paper-pdf",
+        "paper-package",
+        "paper-log"
+      ]
+    },
+    {
+      "id": "paper-pdf-check",
+      "type": "pdf",
+      "artifact": "paper-pdf",
+      "pages": 7
+    }
+  ],
+  "view_artifact": "sop"
+}
