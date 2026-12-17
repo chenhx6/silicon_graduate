@@ -8,17 +8,17 @@
   "checked_claim_ids": [
     "regression-claim"
   ],
-  "evidence_boundary": "Engineering self-audit of the five-suite unittest log and bound inputs. The log records 100 passes and zero skips, including incremental document checks, rendering failures, overlapping turns, worker deadlines and report receipt verification.",
+  "evidence_boundary": "The five-suite unittest log records 111 passes and zero skips. The tests cover reuse across entry points, concurrent writers, rule changes, renderer errors, timeout recovery, overlapping turns and report receipt verification.",
   "files": {
-    "report": "7277ac5e77359e990be11f12ffea7c90d299ab807b10cc1a1dbda037097e854b",
-    "data": "9eec2a0e57e6b1991d17d6faf7530a4ae2c2245660418216316e70d36d80aaa8",
-    "log": "663f4cf8f35757890affd50506e74bfe0e9303310579f43da92522afd7de3c84",
+    "report": "1086cded18cadea4b32e8853970d1988b2ac9a6c53a85de9d1abd3eff40c9862",
+    "data": "b4dbb3b4da92ba26162eb96e3c8a683b53d13b4706e6ee15f8165118e335d65d",
+    "log": "18a470078606dd19e343d595400e3f33ab27e44bf5b304a43a20ecd163d70c04",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
-    "syntax-validator": "0cd6538af13771724f4547608e6aee4cbe05f59fb9a1b9c6b2f8b33ee8f344e7",
+    "syntax-validator": "844bfb46c80565da7adf79d9355ae7fd8532613d760a4fa82b7054a1153e1215",
     "report-tests": "199e89eb1c569e22cfa56e7ecc81a45e63948d9a3ce8e2d599e7d6fb7455d335",
     "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5",
-    "document-hook": "83b00b3ccce77ce6bd355ec733f90df9e04f3e611034171b71afc2b97999198a",
-    "hook-tests": "58cf9d50f6c43c9e6f28e2857799403d38ce57bac582289cdab9f08e6f058b11"
+    "document-hook": "077f68b9c7956a1a8456faf71d6d4f4706e139aa3ca94176308b2ac048cb4e9f",
+    "hook-tests": "643162d86d19c51dd868f90dbe486b52eb8d0c5376be71ef8e90303d3ba3acdc"
   }
 }

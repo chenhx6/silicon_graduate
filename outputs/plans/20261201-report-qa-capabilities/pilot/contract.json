@@ -329,7 +329,7 @@
         },
         {
           "artifact": "log",
-          "locator": "final summary: Ran 100 tests; OK",
+          "locator": "unittest summary (Ran 111 tests, OK)",
           "lineage": "local-unittest-run"
         }
       ],

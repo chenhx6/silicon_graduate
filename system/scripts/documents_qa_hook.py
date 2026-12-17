@@ -2,9 +2,10 @@
 """Incremental readability checks for Markdown and TeX edited in a turn."""
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import closing
+from contextlib import closing, nullcontext
 from dataclasses import asdict
 from hashlib import sha256
+from itertools import islice
 import json
 import os
 from pathlib import Path
@@ -15,10 +16,10 @@ import stat
 import subprocess
 import sys
 import zlib
-from tempfile import NamedTemporaryFile, TemporaryDirectory, TemporaryFile
+from tempfile import NamedTemporaryFile, TemporaryFile
 from time import monotonic, time
 
-from documents_qa import ROOT, SCOPES, Issue, check_bytes, check_render, in_scope, markdown_lines
+from documents_qa import ROOT, SCOPES, Issue, PassedChecks, check_bytes, check_render, in_scope, markdown_lines
 
 MAX_REPAIRS = 2
 WORK_TIMEOUT_SECONDS = 35
@@ -91,6 +92,18 @@ def read_version(root, name, expected):
         if stamp(os.fstat(stream.fileno())) != expected:
             raise OSError(f'Document changed during QA: {name}')
     return data
+
+
+def changed_documents(root, versions):
+    """Overlap filesystem reads while keeping the comparison order and memory bounded."""
+    def read(name):
+        data = read_version(root, name, versions[name])
+        return name, data, sha256(data).hexdigest()
+
+    names = iter(versions)
+    with ThreadPoolExecutor(max_workers=8) as workers:
+        while batch := list(islice(names, 32)):
+            yield from workers.map(read, batch)
 
 
 def baseline(root, cache, versions):
@@ -199,10 +212,7 @@ def render_issues(cache, name, blocks, old_blocks, syntax):
         positions.append(start + len(paragraph) - 1)
     if not lines:
         return []
-    with TemporaryDirectory(dir=cache) as directory:
-        path = Path(directory) / 'document.md'
-        path.write_text('\n'.join(lines), encoding='utf-8')
-        issues = check_render(path.parent, [path.name])
+    issues = check_render(cache, [name], contents={name: '\n'.join(lines).encode('utf-8')})
     diagnosed = {issue.line for issue in syntax if issue.code.startswith(('MATH_', 'TEX_'))}
     results = []
     for issue in issues:
@@ -214,11 +224,12 @@ def render_issues(cache, name, blocks, old_blocks, syntax):
     return results
 
 
-def previous_bytes(cache, previous):
+def previous_bytes(db, previous):
     if not previous:
         return b''
-    with closing(sqlite3.connect((cache / 'documents.sqlite').as_uri() + '?mode=ro', uri=True)) as db:
-        row = db.execute('SELECT body FROM contents WHERE digest=?', (previous[1],)).fetchone()
+    if db is None:
+        raise ValueError('Document baseline has expired')
+    row = db.execute('SELECT body FROM contents WHERE digest=?', (previous[1],)).fetchone()
     if not row:
         raise ValueError('Document baseline has expired')
     data = zlib.decompress(row[0])
@@ -228,27 +239,61 @@ def previous_bytes(cache, previous):
 
 
 def syntax_delta(root, cache, state, versions):
+    before = load_baseline(cache, state)
+    changed = {name: stamp for name, stamp in versions.items()
+               if name not in before or before[name][0] != stamp}
+    state['reuse'] = {'full': 0, 'static': 0, 'delta': 0, 'turn': 0}
+    if not changed:
+        return {}, [], [], []
+    passed = PassedChecks(root)
+    if not passed.identity or state.get('checker') != passed.identity:
+        state['checked'] = {}
+    state['checker'] = passed.identity
+    database = cache / 'documents.sqlite'
+    # Version 2 snapshots may be entirely inline, with no database yet.
+    connection = nullcontext(None)
+    if database.is_file():
+        connection = closing(sqlite3.connect(database.as_uri() + '?mode=ro', uri=True))
+    try:
+        with connection as db:
+            return check_changes(root, cache, state, changed, before, db, passed)
+    finally:
+        passed.flush()
+
+
+def check_changes(root, cache, state, changed, before, db, passed):
     files, new_issues, inherited_issues = {}, [], []
     checked = state.setdefault('checked', {})
-    before = load_baseline(cache, state)
+    reuse = state['reuse']
     render_errors = []
-    for name, version in versions.items():
+    for name, data, digest in changed_documents(root, changed):
         previous = before.get(name)
-        if previous and previous[0] == version:
-            continue
-        data = read_version(root, name, version)
-        digest = sha256(data).hexdigest()
         if previous and previous[1] == digest:
             continue
         files[name] = digest
+        markdown = Path(name).suffix.lower() in {'.md', '.markdown'}
+        if passed.has(name, digest, 'render' if markdown else 'static'):
+            reuse['full'] += 1
+            continue
         prior = checked.get(name)
         if prior and prior['digest'] == digest:
+            reuse['turn'] += 1
             new_issues.extend(Issue(**item) for item in prior['new'])
             inherited_issues.extend(Issue(**item) for item in prior['inherited'])
             continue
-        findings = check_bytes(name, data)
-        blocks = math_blocks(data) if Path(name).suffix.lower() in {'.md', '.markdown'} else []
-        old = previous_bytes(cache, previous) if blocks or findings else b''
+        # A clean delta can leave old formulas unchecked. Only the same
+        # baseline may reuse it, and it never proves a full document render.
+        delta = 'delta:' + (previous[1] if previous else '')
+        if passed.has(name, digest, delta):
+            reuse['delta'] += 1
+            continue
+        if passed.has(name, digest, 'static'):
+            reuse['static'] += 1
+            findings = []
+        else:
+            findings = check_bytes(name, data)
+        blocks = math_blocks(data) if markdown else []
+        old = previous_bytes(db, previous) if blocks or findings else b''
         old_blocks = math_blocks(old) if blocks else []
         inherited = []
         try:
@@ -273,6 +318,10 @@ def syntax_delta(root, cache, state, versions):
                     record['new'].append(asdict(issue))
         if not render_errors or render_errors[-1].path != name:
             checked[name] = record
+            if not findings:
+                passed.record(name, digest, 'static')
+                if markdown:
+                    passed.record(name, digest, delta)
     return files, new_issues, inherited_issues, render_errors
 
 
@@ -378,7 +427,7 @@ def handle(root, payload, trace=None):
     trace.enter('receipt_write')
     turn_receipt(cache, key, status, files=files, issues=issues + [asdict(i) for i in errors],
                  inherited_issues=[asdict(i) for i in inherited],
-                 repairs=state['repairs'], execution=trace.details())
+                 repairs=state['repairs'], execution={**trace.details(), 'reuse': state['reuse']})
     qa_path = qa_path.relative_to(root)
     if not issues:
         if errors:

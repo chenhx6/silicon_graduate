@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Read-only QA for maintained scientific Markdown and TeX."""
+"""Check scientific Markdown and TeX, caching successful checks in project scratch."""
 
 import argparse
 from collections import defaultdict
+from contextlib import closing
 from dataclasses import asdict, dataclass
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
 import shutil
+import sqlite3
 import subprocess
 import sys
+from time import monotonic, time
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPES = ('.agents/skills', 'knowledge', 'system', 'outputs')
@@ -35,6 +39,83 @@ class Issue:
     line: int
     code: str
     reason: str
+
+
+def checker_identity(root):
+    """Bind cached checks to the scripts, project rules and rendering tool."""
+    script = Path(__file__).resolve()
+    skill = root / '.agents/skills/documents-qa'
+    inputs = [script, script.with_name('documents_qa_hook.py'), skill / 'SKILL.md',
+              skill / 'references/qa-rules.md', skill / 'references/markdown-latex-style.md']
+    fingerprint = sha256(sys.version.encode())
+    for path in inputs:
+        fingerprint.update(sha256(path.read_bytes()).digest() if path.is_file() else b'-')
+    pandoc = shutil.which('pandoc')
+    if pandoc:
+        path = Path(pandoc).resolve()
+        info = path.stat()
+        fingerprint.update(str((path, info.st_dev, info.st_ino, info.st_size,
+                                info.st_mtime_ns, info.st_ctime_ns)).encode())
+    return fingerprint.hexdigest()
+
+
+class PassedChecks:
+    """Only clean, completed scopes are shared. Cache failure means a fresh check."""
+
+    def __init__(self, root):
+        self.known = set()
+        self.pending = []
+        self.identity = None
+        self.path = root / 'tmp/documents-qa/passed.sqlite'
+        self.cutoff = time() - 7 * 86400
+        self.last_flush = monotonic()
+        try:
+            if self.path.resolve() != self.path:
+                return
+            self.identity = checker_identity(root)
+            if self.path.is_file():
+                with closing(sqlite3.connect(self.path.as_uri() + '?mode=ro', uri=True, timeout=0.2)) as db:
+                    self.known = {row[0] for row in db.execute(
+                        'SELECT token FROM passed WHERE checked_at >= ?', (self.cutoff,))}
+        except sqlite3.OperationalError:
+            # Another writer can be creating the table. Check locally and
+            # let flush publish our own completed checks after it commits.
+            pass
+        except (OSError, sqlite3.Error, RuntimeError):
+            self.identity = None
+
+    def token(self, name, digest, scope):
+        return sha256(json.dumps([self.identity, name, digest, scope]).encode()).hexdigest()
+
+    def has(self, name, digest, scope):
+        return self.identity is not None and self.token(name, digest, scope) in self.known
+
+    def record(self, name, digest, scope):
+        if self.identity is None:
+            return
+        token = self.token(name, digest, scope)
+        if token not in self.known:
+            self.known.add(token)
+            self.pending.append(token)
+        # A deadline may interrupt a large batch. Preserve finished files as we go.
+        if len(self.pending) >= 64 or monotonic() - self.last_flush >= 1:
+            self.flush()
+
+    def flush(self):
+        if not self.pending:
+            return
+        try:
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            with closing(sqlite3.connect(self.path, timeout=2)) as db, db:
+                db.execute('BEGIN IMMEDIATE')
+                db.execute('CREATE TABLE IF NOT EXISTS passed(token TEXT PRIMARY KEY, checked_at REAL)')
+                db.execute('DELETE FROM passed WHERE checked_at < ?', (self.cutoff,))
+                db.executemany('INSERT OR REPLACE INTO passed VALUES (?, ?)',
+                               [(token, time()) for token in self.pending])
+        except (OSError, sqlite3.Error):
+            self.identity = None
+        self.pending.clear()
+        self.last_flush = monotonic()
 
 
 def git(root, *args):
@@ -321,8 +402,10 @@ def check_bytes(name, data):
     return sorted(issues)
 
 
-def scan(root, names, *, delivery=False):
+def scan(root, names, *, delivery=False, render=False):
     inspected, skipped, issues = [], [], []
+    cache = PassedChecks(root.resolve())
+    reused = {'full': 0, 'static': 0}
     for name in sorted(set(names)):
         if not eligible(root, name, delivery=delivery):
             continue
@@ -335,11 +418,49 @@ def scan(root, names, *, delivery=False):
             skipped.append(name)
             continue
         inspected.append(name)
-        issues.extend(check_bytes(name, data))
-    return {'files': inspected, 'generated_skipped': skipped, 'issues': issues}
+        digest = sha256(data).hexdigest()
+        needs_render = render and Path(name).suffix.lower() in {'.md', '.markdown'}
+        scope = 'render' if needs_render else 'static'
+        if cache.has(name, digest, scope):
+            reused['full'] += 1
+            continue
+        if needs_render and cache.has(name, digest, 'static'):
+            findings = []
+            reused['static'] += 1
+        else:
+            findings = check_bytes(name, data)
+        if needs_render:
+            try:
+                findings.extend(check_render(root, [name], contents={name: data}))
+            except (OSError, RuntimeError, subprocess.TimeoutExpired):
+                cache.flush()
+                raise
+        issues.extend(findings)
+        if not findings:
+            cache.record(name, digest, 'static')
+            if needs_render:
+                cache.record(name, digest, 'render')
+    cache.flush()
+    return {'files': inspected, 'generated_skipped': skipped, 'issues': sorted(issues), 'reuse': reused}
 
 
-def check_render(root, names):
+def render_input(text):
+    """Pandoc treats fenced math as code in GFM. Preserve source line numbers."""
+    if 'math' not in text:
+        return text
+    lines = text.split('\n')
+    start = None
+    for index, (_, mode) in enumerate(markdown_lines(lines)):
+        if mode == 'math':
+            if start is None:
+                start = index - 1
+        elif start is not None:
+            lines[start] = lines[index] = '$$'
+            start = None
+    return '\n'.join(lines)
+
+
+def check_render(root, names, *, contents=None):
     """Locate formulas Pandoc parsed but could not turn into MathML."""
     if not shutil.which('pandoc'):
         raise RuntimeError('Pandoc is required for --render')
@@ -348,12 +469,13 @@ def check_render(root, names):
         if Path(name).suffix.lower() not in {'.md', '.markdown'}:
             continue
         try:
-            text = (root / name).read_text(encoding='utf-8-sig')
+            data = contents[name] if contents is not None else (root / name).read_bytes()
+            text = data.decode('utf-8-sig').replace('\r\n', '\n')
         except UnicodeDecodeError:
             continue
         result = subprocess.run(
             ['pandoc', '--sandbox', '-f', 'gfm+sourcepos', '-t', 'html', '--mathml'],
-            input=text, encoding='utf-8', capture_output=True, timeout=30,
+            input=render_input(text), encoding='utf-8', capture_output=True, timeout=30,
         )
         if result.returncode:
             issues.append(Issue(name, 1, 'PANDOC_ERROR', result.stderr.strip()))
@@ -398,12 +520,10 @@ def main():
             names = all_paths(root, delivery=args.delivery) if args.all else changed_paths(root, delivery=args.delivery)
     except (OSError, subprocess.SubprocessError) as exc:
         parser.error(f'cannot determine document scope: {exc}')
-    result = scan(root, names, delivery=args.delivery)
-    if args.render:
-        try:
-            result['issues'] = sorted(result['issues'] + check_render(root, result['files']))
-        except (RuntimeError, subprocess.TimeoutExpired) as exc:
-            parser.error(str(exc))
+    try:
+        result = scan(root, names, delivery=args.delivery, render=args.render)
+    except (OSError, RuntimeError, subprocess.TimeoutExpired) as exc:
+        parser.error(str(exc))
     if args.format == 'json':
         print(json.dumps({**result, 'issues': [asdict(i) for i in result['issues']]}, ensure_ascii=True, indent=2))
     else:

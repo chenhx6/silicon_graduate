@@ -281,4 +281,4 @@ Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就�
 
 `report_pdf_qa.py` 使用现有 Poppler 工具读取 PDF 页数、字体、文字与页面边界。渲染页图保存在新建的 tmp 子目录，视觉核验由 Agent 实际完成并登记。最终 QA 与 PDF/页图身份绑定。
 
-`documents_qa.py --delivery PATH ...` 显式覆盖生成物和 `raw/writing/gpt/`、`raw/proposal/` 工作文稿；默认扫描范围继续保护原始材料。现有 hook 记录四态并跟踪已注册报告，发布预检核对所有 active 报告的完整回执。
+`documents_qa.py --delivery PATH ...` 显式覆盖生成物和 `raw/writing/gpt/`、`raw/proposal/` 工作文稿。日常文档检查按文件版本与检查范围复用通过记录，见[增量规则](../../.agents/skills/documents-qa/references/qa-rules.md#增量入口)。发布预检通过 `report_qa.py` 核对所有 active 报告的完整回执。

@@ -13,6 +13,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import documents_qa_hook as hook
+import documents_qa as qa
 
 
 class HookDocumentPaths(unittest.TestCase):
@@ -48,6 +49,138 @@ class HookDocumentPaths(unittest.TestCase):
     def read_receipt(self, payload):
         path = hook.turn_cache(self.root) / f'{hook.turn_key(payload)}-qa.json'
         return json.loads(path.read_text(encoding='utf-8'))
+
+    def explicit(self, *args, expected=0):
+        result = subprocess.run([sys.executable, '-B', qa.__file__, '--root', str(self.root),
+                                 '--format', 'json', *args], capture_output=True, text=True)
+        self.assertEqual(result.returncode, expected, result.stderr or result.stdout)
+        return json.loads(result.stdout)
+
+    @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc unavailable')
+    def test_cli_to_stop_reuses_matching_files_only(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', r'Valid $\alpha$.')
+        self.write('knowledge/draft.md', 'First draft')
+        self.explicit('--render', '--changed')
+        self.write('knowledge/draft.md', 'Bad \ufffd')
+        with patch.object(hook, 'check_bytes', wraps=hook.check_bytes) as check, \
+                patch.object(hook, 'check_render', side_effect=AssertionError('already rendered')):
+            self.assertIn('CONTROL_CHAR', self.event('Stop')['reason'])
+        self.assertNotIn('notes.md', [call.args[0] for call in check.call_args_list])
+        receipt = self.read_receipt(self.supervised_payload('Stop', 'discovery'))
+        self.assertEqual(set(receipt['files']), {'notes.md', 'knowledge/draft.md'})
+        self.assertEqual(receipt['execution']['reuse']['full'], 1)
+
+    def test_static_pass_still_requires_math_render(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', r'New $\badtex$.')
+        self.explicit('notes.md')
+        issue = qa.Issue('document.md', 1, 'MATH_RENDER', 'invalid formula')
+        with patch.object(hook, 'check_render', return_value=[issue]) as render:
+            self.assertIn('MATH_RENDER', self.event('Stop')['reason'])
+            render.assert_called_once()
+
+    @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc unavailable')
+    def test_explicit_render_detects_invalid_math_fence(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', '~~~math\n' + r'\unknownCommand' + '\n~~~\n')
+        report = self.explicit('--render', 'notes.md', expected=1)
+        self.assertIn('MATH_RENDER', [i['code'] for i in report['issues']])
+        self.assertIn('MATH_RENDER', self.event('Stop')['reason'])
+
+    def test_stop_to_cli_and_rule_change(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', 'New text.')
+        self.assertEqual(self.event('Stop'), {})
+        with patch.object(qa, 'check_bytes', side_effect=AssertionError('repeated static scan')):
+            self.assertEqual(qa.scan(self.root, ['notes.md'])['issues'], [])
+        self.write('.agents/skills/documents-qa/references/qa-rules.md', 'changed rules')
+        with patch.object(hook, 'check_bytes', wraps=hook.check_bytes) as check:
+            self.assertEqual(self.event('Stop'), {})
+        self.assertIn('notes.md', [call.args[0] for call in check.call_args_list])
+
+    def test_generated_skips_and_failed_scans_do_not_count_as_passes(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', '<!-- auto-generated -->\n$$\n')
+        self.assertEqual(self.explicit('notes.md')['generated_skipped'], ['notes.md'])
+        self.explicit('--delivery', 'notes.md', expected=1)
+        self.assertIn('MATH_UNCLOSED', self.event('Stop')['reason'])
+
+    @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc unavailable')
+    def test_delta_is_specific_to_baseline_and_cannot_certify_old_math(self):
+        clean = self.supervised_payload('UserPromptSubmit', 'clean')
+        hook.handle(self.root, clean)
+        bad = r'$\unavailableCommand$' + '\n\n'
+        self.write('notes.md', bad + 'old paragraph')
+        self.event('UserPromptSubmit')
+        self.write('notes.md', bad + 'new paragraph')
+        self.assertEqual(self.event('Stop'), {})
+        report = self.explicit('--render', 'notes.md', expected=1)
+        self.assertEqual(report['reuse'], {'static': 1, 'full': 0})
+        self.assertIn('MATH_RENDER', hook.handle(self.root, dict(clean, hook_event_name='Stop'))['reason'])
+
+    def test_renderer_error_preserves_only_completed_files(self):
+        self.write('other.md', r'$\alpha$')
+        with patch.object(qa, 'check_render', side_effect=[[], RuntimeError('renderer unavailable')]):
+            with self.assertRaises(RuntimeError):
+                qa.scan(self.root, ['notes.md', 'other.md'], render=True)
+        with patch.object(qa, 'check_render', return_value=[]) as render:
+            result = qa.scan(self.root, ['notes.md', 'other.md'], render=True)
+        self.assertEqual(result['reuse'], {'full': 1, 'static': 0})
+        self.assertEqual(render.call_args.args[1], ['other.md'])
+        self.assertEqual(render.call_count, 1)
+
+    def test_broken_cache_falls_back_to_real_checks(self):
+        self.event('UserPromptSubmit')
+        self.write('notes.md', 'changed')
+        self.explicit('notes.md')
+        (self.root / 'tmp/documents-qa/passed.sqlite').write_bytes(b'damaged')
+        with patch.object(hook, 'check_bytes', wraps=hook.check_bytes) as check:
+            self.assertEqual(self.event('Stop'), {})
+            check.assert_called_once()
+        self.write('notes.md', 'bad \ufffd')
+        self.assertIn('CONTROL_CHAR', self.event('Stop')['reason'])
+
+    def test_concurrent_first_open_preserves_both_writers(self):
+        # SQLite creates the file before the first schema transaction commits.
+        path = self.root / 'tmp/documents-qa/passed.sqlite'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        first = qa.PassedChecks(self.root)
+        path.touch()
+        second = qa.PassedChecks(self.root)
+        first.record('a.md', 'digest-a', 'static')
+        second.record('b.md', 'digest-b', 'static')
+        first.flush()
+        second.flush()
+        reader = qa.PassedChecks(self.root)
+        self.assertTrue(reader.has('a.md', 'digest-a', 'static'))
+        self.assertTrue(reader.has('b.md', 'digest-b', 'static'))
+
+    def test_incremental_checkpoint_survives_interruption(self):
+        for index in range(33):
+            self.write(f'knowledge/{index:02}.md', 'initial')
+        self.event('UserPromptSubmit')
+        for index in range(33):
+            self.write(f'knowledge/{index:02}.md', 'changed')
+        with patch.object(hook, 'check_bytes', side_effect=[[] for _ in range(32)] + [OSError('stopped')]):
+            with self.assertRaises(OSError):
+                self.event('Stop')
+        with patch.object(hook, 'check_bytes', wraps=hook.check_bytes) as check:
+            self.assertEqual(self.event('Stop'), {})
+            check.assert_called_once()
+        receipt = self.read_receipt(self.supervised_payload('Stop', 'discovery'))
+        self.assertEqual(receipt['execution']['reuse']['delta'], 32)
+
+    def test_tex_delivery_and_markdown_with_identical_bytes_have_separate_checks(self):
+        self.event('UserPromptSubmit')
+        self.write('raw/proposal/figure.tex', 'Text\n')
+        self.write('notes.md', 'Text\n')
+        self.explicit('--delivery', '--all')
+        with patch.object(hook, 'check_bytes', side_effect=AssertionError('already checked')):
+            self.assertEqual(self.event('Stop'), {})
+        receipt = self.read_receipt(self.supervised_payload('Stop', 'discovery'))
+        self.assertEqual(receipt['execution']['reuse']['full'], 1)
+        self.assertEqual(receipt['execution']['reuse']['static'], 1)
 
     def replace_worker(self, code, children):
         launch = subprocess.Popen

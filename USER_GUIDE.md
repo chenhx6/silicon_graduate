@@ -352,6 +352,8 @@ git push origin HEAD:main
 
 [documents_QA](.agents/skills/documents-qa/SKILL.md) 按本轮文件内容的变化检查 Markdown、LaTeX。重点检查表格竖线转义、列数、公式渲染和乱码。`Stop` 钩子按新增问题触发修复，从 `*-qa.json` 查看本轮结果和工具异常的发生阶段。
 
+同一工作区中，运行 `python3 system/scripts/documents_qa.py --render PATH` 后，`Stop` 会核对文件内容、检查规则和工具版本，复用仍然有效的结果。只做过静态检查的 Markdown 会补查公式渲染。回执的 `execution.reuse` 显示[各类复用次数](.agents/skills/documents-qa/references/qa-rules.md#增量入口)。
+
 归档编辑 hook 核验本轮指定或 Git 发现的相关变动。推送前的发布预检还会复核所有必归档来源和生效的归档清单。
 
 整份报告使用 [报告生产流程](system/workflows/report-production.md)：先声明章节、节点、口径、证据和产物，再登记到 `system/report-contracts/registry.json`。生成物与授权的工作写作文件可以显式检查：

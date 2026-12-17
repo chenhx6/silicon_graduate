@@ -88,18 +88,29 @@ test_unverified_execution_cannot_promote (system.tests.test_research_cycle.Recor
 test_valid_plan_and_execution (system.tests.test_research_cycle.RecordTests.test_valid_plan_and_execution) ... ok
 test_both_events_prune_other_files_before_document_reads (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_prune_other_files_before_document_reads) ... ok
 test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_both_events_time_out_with_a_receipt_and_keep_the_initial_failure) ... ok
+test_broken_cache_falls_back_to_real_checks (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_broken_cache_falls_back_to_real_checks) ... ok
+test_cli_to_stop_reuses_matching_files_only (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_cli_to_stop_reuses_matching_files_only) ... ok
+test_concurrent_first_open_preserves_both_writers (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_concurrent_first_open_preserves_both_writers) ... ok
+test_delta_is_specific_to_baseline_and_cannot_certify_old_math (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_delta_is_specific_to_baseline_and_cannot_certify_old_math) ... ok
+test_explicit_render_detects_invalid_math_fence (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_explicit_render_detects_invalid_math_fence) ... ok
+test_generated_skips_and_failed_scans_do_not_count_as_passes (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_generated_skips_and_failed_scans_do_not_count_as_passes) ... ok
+test_incremental_checkpoint_survives_interruption (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_incremental_checkpoint_survives_interruption) ... ok
 test_no_git_no_report_scan_and_no_repeat_reads (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_no_git_no_report_scan_and_no_repeat_reads) ... ok
 test_overlapping_turns_keep_their_own_document_versions (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_overlapping_turns_keep_their_own_document_versions) ... ok
 test_project_deadlines_reserve_time_to_report_worker_failure (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_project_deadlines_reserve_time_to_report_worker_failure) ... ok
 test_render_failure_preserves_other_diagnostics_and_is_retried (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_render_failure_preserves_other_diagnostics_and_is_retried) ... ok
 test_render_position_for_changed_paragraph_and_legacy_math (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_render_position_for_changed_paragraph_and_legacy_math) ... ok
+test_renderer_error_preserves_only_completed_files (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_renderer_error_preserves_only_completed_files) ... ok
 test_same_size_rewrite_and_restored_mtime (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_same_size_rewrite_and_restored_mtime) ... ok
+test_static_pass_still_requires_math_render (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_static_pass_still_requires_math_render) ... ok
+test_stop_to_cli_and_rule_change (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_stop_to_cli_and_rule_change) ... ok
 test_supervised_hook_checks_new_document_and_records_phases (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_supervised_hook_checks_new_document_and_records_phases) ... ok
 test_table_rendering_and_unchanged_document_after_repair (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_table_rendering_and_unchanged_document_after_repair) ... ok
+test_tex_delivery_and_markdown_with_identical_bytes_have_separate_checks (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_tex_delivery_and_markdown_with_identical_bytes_have_separate_checks) ... ok
 test_text_only_edit_skips_rendering_of_old_formula_blocks (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_text_only_edit_skips_rendering_of_old_formula_blocks) ... ok
 test_worker_exit_and_invalid_output_record_tool_errors (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_worker_exit_and_invalid_output_record_tool_errors) ... ok
 
 ----------------------------------------------------------------------
-Ran 100 tests in 29.936s
+Ran 111 tests in 13.587s
 
 OK

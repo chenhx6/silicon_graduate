@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-17
 ---
 
+## 2026-12-17 — 文档检查结果复用
+
+`main` 上的「让显式文档检查与 Stop 钩子复用同一版本的检查结果」将逐文件通过记录保存在工作区的 `tmp/documents-qa/passed.sqlite`。显式检查输出的 `reuse` 和钩子回执的 `execution.reuse` 可核对命中情况。增量渲染绑定起始版本，静态检查和全文渲染的覆盖范围见[增量规则](../.agents/skills/documents-qa/references/qa-rules.md#增量入口)。复测命令为 `python3 -B -m unittest system.tests.test_documents_qa system.tests.test_documents_qa_hook_paths system.tests.test_report_qa`。
+
 ## 2026-12-17 — 来源关联、书目与自主证据判断
 
 `main` 上的「补全科研知识关联与引用键，按证据独立评定置信度」以[证据政策](evidence-policy.md)为准。历史审核字段全部可选。两篇综合页按主张记录证据、反证与修正条件，分别见 [JCNP 势能面](../knowledge/synthesis/jcnp-cdft-potential-energy-surfaces-and-triaxial-softness.md)和[赝自旋与手征耦合](../knowledge/synthesis/pseudospin-symmetry-origin-and-chiral-coupling.md)。
