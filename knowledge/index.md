@@ -9,6 +9,7 @@ updated: 2026-12-17
 
 ## PDM 三模式软件与验证
 
+- [[pado-lipschitz-20261217-source]] — 取向曲线带、端点割线界和 814 项区间对照。
 - [[pado-pieces-20261217-source]] — 取向分段校准、负五注入及独立中心检验。
 - [[pado-transfer-20261217-source]] — 连续取向轨迹的端点校准及新角组验证。
 - [[pado-reading-20261217-source]] — 从实测点读出有符号幅比、强度份额与竞争解距离。
