@@ -2,7 +2,7 @@
   "schema": "wiki-report-contract-v1",
   "id": "pado-inject-virtual-20261216",
   "title": "P-ADO 单次注入的似然投影与混合比对照",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "artifacts": [
     {
       "id": "excel",
@@ -70,6 +70,16 @@
       "kind": "data"
     },
     {
+      "id": "mapping-code",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/YMapping.py",
+      "kind": "data"
+    },
+    {
+      "id": "mapping-checks",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_map_checks.csv",
+      "kind": "data"
+    },
+    {
       "id": "tex",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/report.tex",
       "kind": "source-text"
@@ -77,6 +87,11 @@
     {
       "id": "front",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/front.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "mapping",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/mapping.tex",
       "kind": "source-text"
     },
     {
@@ -2440,13 +2455,33 @@
       "kind": "figure"
     },
     {
+      "id": "fig468",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_map_d.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig469",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_map_grid.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig470",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_map_ratio.png",
+      "kind": "figure"
+    },
+    {
+      "id": "fig471",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/delta_all_thetaS125_26_map_x.png",
+      "kind": "figure"
+    },
+    {
       "id": "pdf",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/report.pdf",
       "kind": "pdf"
     },
     {
       "id": "log",
-      "path": "tmp/inject-1217/build/report.log",
+      "path": "tmp/inject-map-1217/build/report.log",
       "kind": "build-log"
     },
     {
@@ -2515,7 +2550,9 @@
         "diagnostics",
         "branches",
         "atlas",
-        "export"
+        "export",
+        "mapping-code",
+        "mapping-checks"
       ],
       "presentation": "Notebook 原图及逐例统计",
       "acceptance": [
@@ -2542,11 +2579,14 @@
         "diagnostics",
         "branches",
         "atlas",
-        "export"
+        "export",
+        "mapping-code",
+        "mapping-checks"
       ],
       "outputs": [
         "tex",
         "front",
+        "mapping",
         "angle",
         "delta",
         "compare-angle",
@@ -3019,6 +3059,10 @@
         "fig465",
         "fig466",
         "fig467",
+        "fig468",
+        "fig469",
+        "fig470",
+        "fig471",
         "science"
       ]
     },
@@ -3043,6 +3087,7 @@
         "plan",
         "tex",
         "front",
+        "mapping",
         "angle",
         "delta",
         "compare-angle",
@@ -3514,7 +3559,11 @@
         "fig464",
         "fig465",
         "fig466",
-        "fig467"
+        "fig467",
+        "fig468",
+        "fig469",
+        "fig470",
+        "fig471"
       ],
       "outputs": [
         "pdf",
@@ -3546,8 +3595,11 @@
         "branches",
         "atlas",
         "export",
+        "mapping-code",
+        "mapping-checks",
         "tex",
         "front",
+        "mapping",
         "angle",
         "delta",
         "compare-angle",
@@ -4019,7 +4071,11 @@
         "fig464",
         "fig465",
         "fig466",
-        "fig467"
+        "fig467",
+        "fig468",
+        "fig469",
+        "fig470",
+        "fig471"
       ],
       "claim_ids": [
         "paired",
@@ -4140,6 +4196,7 @@
       "targets": [
         "tex",
         "front",
+        "mapping",
         "angle",
         "delta",
         "compare-angle",
@@ -4612,9 +4669,13 @@
         "fig465",
         "fig466",
         "fig467",
+        "fig468",
+        "fig469",
+        "fig470",
+        "fig471",
         "pdf"
       ],
-      "pages": 162
+      "pages": 166
     },
     {
       "id": "build-check",
@@ -4625,6 +4686,7 @@
       "targets": [
         "tex",
         "front",
+        "mapping",
         "angle",
         "delta",
         "compare-angle",
@@ -5097,6 +5159,10 @@
         "fig465",
         "fig466",
         "fig467",
+        "fig468",
+        "fig469",
+        "fig470",
+        "fig471",
         "pdf",
         "log"
       ]
@@ -5105,7 +5171,7 @@
       "id": "pdf-check",
       "type": "pdf",
       "artifact": "pdf",
-      "pages": 162
+      "pages": 166
     }
   ],
   "view_artifact": "sop"

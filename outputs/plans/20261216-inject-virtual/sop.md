@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # P-ADO 单次注入的似然投影与混合比对照
 
-Contract: pado-inject-virtual-20261216 / 4.0.0
+Contract: pado-inject-virtual-20261216 / 4.1.0
 
 ## Report structure
 
@@ -18,13 +18,13 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
 | --- | --- |
 | reader_question | 三种投影与注入值相差多少？ |
 | metric_ids |  |
-| evidence_ids | excel, program, statistics, plots, notebook, abc, comparison, hdi125, hdi26, diagnostics, branches, atlas, export |
+| evidence_ids | excel, program, statistics, plots, notebook, abc, comparison, hdi125, hdi26, diagnostics, branches, atlas, export, mapping-code, mapping-checks |
 | presentation | Notebook 原图及逐例统计 |
 | acceptance | paired, injected, angle-contrast, split, pdm, zero, science-check |
 | depends_on |  |
 | owner | Codex |
-| inputs | excel, program, statistics, plots, notebook, abc, comparison, hdi125, hdi26, diagnostics, branches, atlas, export |
-| outputs | tex, front, angle, delta, compare-angle, compare-delta, fig0, fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44, fig45, fig46, fig47, fig48, fig49, fig50, fig51, fig52, fig53, fig54, fig55, fig56, fig57, fig58, fig59, fig60, fig61, fig62, fig63, fig64, fig65, fig66, fig67, fig68, fig69, fig70, fig71, fig72, fig73, fig74, fig75, fig76, fig77, fig78, fig79, fig80, fig81, fig82, fig83, fig84, fig85, fig86, fig87, fig88, fig89, fig90, fig91, fig92, fig93, fig94, fig95, fig96, fig97, fig98, fig99, fig100, fig101, fig102, fig103, fig104, fig105, fig106, fig107, fig108, fig109, fig110, fig111, fig112, fig113, fig114, fig115, fig116, fig117, fig118, fig119, fig120, fig121, fig122, fig123, fig124, fig125, fig126, fig127, fig128, fig129, fig130, fig131, fig132, fig133, fig134, fig135, fig136, fig137, fig138, fig139, fig140, fig141, fig142, fig143, fig144, fig145, fig146, fig147, fig148, fig149, fig150, fig151, fig152, fig153, fig154, fig155, fig156, fig157, fig158, fig159, fig160, fig161, fig162, fig163, fig164, fig165, fig166, fig167, fig168, fig169, fig170, fig171, fig172, fig173, fig174, fig175, fig176, fig177, fig178, fig179, fig180, fig181, fig182, fig183, fig184, fig185, fig186, fig187, fig188, fig189, fig190, fig191, fig192, fig193, fig194, fig195, fig196, fig197, fig198, fig199, fig200, fig201, fig202, fig203, fig204, fig205, fig206, fig207, fig208, fig209, fig210, fig211, fig212, fig213, fig214, fig215, fig216, fig217, fig218, fig219, fig220, fig221, fig222, fig223, fig224, fig225, fig226, fig227, fig228, fig229, fig230, fig231, fig232, fig233, fig234, fig235, fig236, fig237, fig238, fig239, fig240, fig241, fig242, fig243, fig244, fig245, fig246, fig247, fig248, fig249, fig250, fig251, fig252, fig253, fig254, fig255, fig256, fig257, fig258, fig259, fig260, fig261, fig262, fig263, fig264, fig265, fig266, fig267, fig268, fig269, fig270, fig271, fig272, fig273, fig274, fig275, fig276, fig277, fig278, fig279, fig280, fig281, fig282, fig283, fig284, fig285, fig286, fig287, fig288, fig289, fig290, fig291, fig292, fig293, fig294, fig295, fig296, fig297, fig298, fig299, fig300, fig301, fig302, fig303, fig304, fig305, fig306, fig307, fig308, fig309, fig310, fig311, fig312, fig313, fig314, fig315, fig316, fig317, fig318, fig319, fig320, fig321, fig322, fig323, fig324, fig325, fig326, fig327, fig328, fig329, fig330, fig331, fig332, fig333, fig334, fig335, fig336, fig337, fig338, fig339, fig340, fig341, fig342, fig343, fig344, fig345, fig346, fig347, fig348, fig349, fig350, fig351, fig352, fig353, fig354, fig355, fig356, fig357, fig358, fig359, fig360, fig361, fig362, fig363, fig364, fig365, fig366, fig367, fig368, fig369, fig370, fig371, fig372, fig373, fig374, fig375, fig376, fig377, fig378, fig379, fig380, fig381, fig382, fig383, fig384, fig385, fig386, fig387, fig388, fig389, fig390, fig391, fig392, fig393, fig394, fig395, fig396, fig397, fig398, fig399, fig400, fig401, fig402, fig403, fig404, fig405, fig406, fig407, fig408, fig409, fig410, fig411, fig412, fig413, fig414, fig415, fig416, fig417, fig418, fig419, fig420, fig421, fig422, fig423, fig424, fig425, fig426, fig427, fig428, fig429, fig430, fig431, fig432, fig433, fig434, fig435, fig436, fig437, fig438, fig439, fig440, fig441, fig442, fig443, fig444, fig445, fig446, fig447, fig448, fig449, fig450, fig451, fig452, fig453, fig454, fig455, fig456, fig457, fig458, fig459, fig460, fig461, fig462, fig463, fig464, fig465, fig466, fig467, science |
+| inputs | excel, program, statistics, plots, notebook, abc, comparison, hdi125, hdi26, diagnostics, branches, atlas, export, mapping-code, mapping-checks |
+| outputs | tex, front, mapping, angle, delta, compare-angle, compare-delta, fig0, fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44, fig45, fig46, fig47, fig48, fig49, fig50, fig51, fig52, fig53, fig54, fig55, fig56, fig57, fig58, fig59, fig60, fig61, fig62, fig63, fig64, fig65, fig66, fig67, fig68, fig69, fig70, fig71, fig72, fig73, fig74, fig75, fig76, fig77, fig78, fig79, fig80, fig81, fig82, fig83, fig84, fig85, fig86, fig87, fig88, fig89, fig90, fig91, fig92, fig93, fig94, fig95, fig96, fig97, fig98, fig99, fig100, fig101, fig102, fig103, fig104, fig105, fig106, fig107, fig108, fig109, fig110, fig111, fig112, fig113, fig114, fig115, fig116, fig117, fig118, fig119, fig120, fig121, fig122, fig123, fig124, fig125, fig126, fig127, fig128, fig129, fig130, fig131, fig132, fig133, fig134, fig135, fig136, fig137, fig138, fig139, fig140, fig141, fig142, fig143, fig144, fig145, fig146, fig147, fig148, fig149, fig150, fig151, fig152, fig153, fig154, fig155, fig156, fig157, fig158, fig159, fig160, fig161, fig162, fig163, fig164, fig165, fig166, fig167, fig168, fig169, fig170, fig171, fig172, fig173, fig174, fig175, fig176, fig177, fig178, fig179, fig180, fig181, fig182, fig183, fig184, fig185, fig186, fig187, fig188, fig189, fig190, fig191, fig192, fig193, fig194, fig195, fig196, fig197, fig198, fig199, fig200, fig201, fig202, fig203, fig204, fig205, fig206, fig207, fig208, fig209, fig210, fig211, fig212, fig213, fig214, fig215, fig216, fig217, fig218, fig219, fig220, fig221, fig222, fig223, fig224, fig225, fig226, fig227, fig228, fig229, fig230, fig231, fig232, fig233, fig234, fig235, fig236, fig237, fig238, fig239, fig240, fig241, fig242, fig243, fig244, fig245, fig246, fig247, fig248, fig249, fig250, fig251, fig252, fig253, fig254, fig255, fig256, fig257, fig258, fig259, fig260, fig261, fig262, fig263, fig264, fig265, fig266, fig267, fig268, fig269, fig270, fig271, fig272, fig273, fig274, fig275, fig276, fig277, fig278, fig279, fig280, fig281, fig282, fig283, fig284, fig285, fig286, fig287, fig288, fig289, fig290, fig291, fig292, fig293, fig294, fig295, fig296, fig297, fig298, fig299, fig300, fig301, fig302, fig303, fig304, fig305, fig306, fig307, fig308, fig309, fig310, fig311, fig312, fig313, fig314, fig315, fig316, fig317, fig318, fig319, fig320, fig321, fig322, fig323, fig324, fig325, fig326, fig327, fig328, fig329, fig330, fig331, fig332, fig333, fig334, fig335, fig336, fig337, fig338, fig339, fig340, fig341, fig342, fig343, fig344, fig345, fig346, fig347, fig348, fig349, fig350, fig351, fig352, fig353, fig354, fig355, fig356, fig357, fig358, fig359, fig360, fig361, fig362, fig363, fig364, fig365, fig366, fig367, fig368, fig369, fig370, fig371, fig372, fig373, fig374, fig375, fig376, fig377, fig378, fig379, fig380, fig381, fig382, fig383, fig384, fig385, fig386, fig387, fig388, fig389, fig390, fig391, fig392, fig393, fig394, fig395, fig396, fig397, fig398, fig399, fig400, fig401, fig402, fig403, fig404, fig405, fig406, fig407, fig408, fig409, fig410, fig411, fig412, fig413, fig414, fig415, fig416, fig417, fig418, fig419, fig420, fig421, fig422, fig423, fig424, fig425, fig426, fig427, fig428, fig429, fig430, fig431, fig432, fig433, fig434, fig435, fig436, fig437, fig438, fig439, fig440, fig441, fig442, fig443, fig444, fig445, fig446, fig447, fig448, fig449, fig450, fig451, fig452, fig453, fig454, fig455, fig456, fig457, fig458, fig459, fig460, fig461, fig462, fig463, fig464, fig465, fig466, fig467, fig468, fig469, fig470, fig471, science |
 
 ### Node report
 
@@ -37,7 +37,7 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
 | acceptance | visual-check, build-check, pdf-check |
 | depends_on | analysis |
 | owner | Codex |
-| inputs | plan, tex, front, angle, delta, compare-angle, compare-delta, fig0, fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44, fig45, fig46, fig47, fig48, fig49, fig50, fig51, fig52, fig53, fig54, fig55, fig56, fig57, fig58, fig59, fig60, fig61, fig62, fig63, fig64, fig65, fig66, fig67, fig68, fig69, fig70, fig71, fig72, fig73, fig74, fig75, fig76, fig77, fig78, fig79, fig80, fig81, fig82, fig83, fig84, fig85, fig86, fig87, fig88, fig89, fig90, fig91, fig92, fig93, fig94, fig95, fig96, fig97, fig98, fig99, fig100, fig101, fig102, fig103, fig104, fig105, fig106, fig107, fig108, fig109, fig110, fig111, fig112, fig113, fig114, fig115, fig116, fig117, fig118, fig119, fig120, fig121, fig122, fig123, fig124, fig125, fig126, fig127, fig128, fig129, fig130, fig131, fig132, fig133, fig134, fig135, fig136, fig137, fig138, fig139, fig140, fig141, fig142, fig143, fig144, fig145, fig146, fig147, fig148, fig149, fig150, fig151, fig152, fig153, fig154, fig155, fig156, fig157, fig158, fig159, fig160, fig161, fig162, fig163, fig164, fig165, fig166, fig167, fig168, fig169, fig170, fig171, fig172, fig173, fig174, fig175, fig176, fig177, fig178, fig179, fig180, fig181, fig182, fig183, fig184, fig185, fig186, fig187, fig188, fig189, fig190, fig191, fig192, fig193, fig194, fig195, fig196, fig197, fig198, fig199, fig200, fig201, fig202, fig203, fig204, fig205, fig206, fig207, fig208, fig209, fig210, fig211, fig212, fig213, fig214, fig215, fig216, fig217, fig218, fig219, fig220, fig221, fig222, fig223, fig224, fig225, fig226, fig227, fig228, fig229, fig230, fig231, fig232, fig233, fig234, fig235, fig236, fig237, fig238, fig239, fig240, fig241, fig242, fig243, fig244, fig245, fig246, fig247, fig248, fig249, fig250, fig251, fig252, fig253, fig254, fig255, fig256, fig257, fig258, fig259, fig260, fig261, fig262, fig263, fig264, fig265, fig266, fig267, fig268, fig269, fig270, fig271, fig272, fig273, fig274, fig275, fig276, fig277, fig278, fig279, fig280, fig281, fig282, fig283, fig284, fig285, fig286, fig287, fig288, fig289, fig290, fig291, fig292, fig293, fig294, fig295, fig296, fig297, fig298, fig299, fig300, fig301, fig302, fig303, fig304, fig305, fig306, fig307, fig308, fig309, fig310, fig311, fig312, fig313, fig314, fig315, fig316, fig317, fig318, fig319, fig320, fig321, fig322, fig323, fig324, fig325, fig326, fig327, fig328, fig329, fig330, fig331, fig332, fig333, fig334, fig335, fig336, fig337, fig338, fig339, fig340, fig341, fig342, fig343, fig344, fig345, fig346, fig347, fig348, fig349, fig350, fig351, fig352, fig353, fig354, fig355, fig356, fig357, fig358, fig359, fig360, fig361, fig362, fig363, fig364, fig365, fig366, fig367, fig368, fig369, fig370, fig371, fig372, fig373, fig374, fig375, fig376, fig377, fig378, fig379, fig380, fig381, fig382, fig383, fig384, fig385, fig386, fig387, fig388, fig389, fig390, fig391, fig392, fig393, fig394, fig395, fig396, fig397, fig398, fig399, fig400, fig401, fig402, fig403, fig404, fig405, fig406, fig407, fig408, fig409, fig410, fig411, fig412, fig413, fig414, fig415, fig416, fig417, fig418, fig419, fig420, fig421, fig422, fig423, fig424, fig425, fig426, fig427, fig428, fig429, fig430, fig431, fig432, fig433, fig434, fig435, fig436, fig437, fig438, fig439, fig440, fig441, fig442, fig443, fig444, fig445, fig446, fig447, fig448, fig449, fig450, fig451, fig452, fig453, fig454, fig455, fig456, fig457, fig458, fig459, fig460, fig461, fig462, fig463, fig464, fig465, fig466, fig467 |
+| inputs | plan, tex, front, mapping, angle, delta, compare-angle, compare-delta, fig0, fig1, fig2, fig3, fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19, fig20, fig21, fig22, fig23, fig24, fig25, fig26, fig27, fig28, fig29, fig30, fig31, fig32, fig33, fig34, fig35, fig36, fig37, fig38, fig39, fig40, fig41, fig42, fig43, fig44, fig45, fig46, fig47, fig48, fig49, fig50, fig51, fig52, fig53, fig54, fig55, fig56, fig57, fig58, fig59, fig60, fig61, fig62, fig63, fig64, fig65, fig66, fig67, fig68, fig69, fig70, fig71, fig72, fig73, fig74, fig75, fig76, fig77, fig78, fig79, fig80, fig81, fig82, fig83, fig84, fig85, fig86, fig87, fig88, fig89, fig90, fig91, fig92, fig93, fig94, fig95, fig96, fig97, fig98, fig99, fig100, fig101, fig102, fig103, fig104, fig105, fig106, fig107, fig108, fig109, fig110, fig111, fig112, fig113, fig114, fig115, fig116, fig117, fig118, fig119, fig120, fig121, fig122, fig123, fig124, fig125, fig126, fig127, fig128, fig129, fig130, fig131, fig132, fig133, fig134, fig135, fig136, fig137, fig138, fig139, fig140, fig141, fig142, fig143, fig144, fig145, fig146, fig147, fig148, fig149, fig150, fig151, fig152, fig153, fig154, fig155, fig156, fig157, fig158, fig159, fig160, fig161, fig162, fig163, fig164, fig165, fig166, fig167, fig168, fig169, fig170, fig171, fig172, fig173, fig174, fig175, fig176, fig177, fig178, fig179, fig180, fig181, fig182, fig183, fig184, fig185, fig186, fig187, fig188, fig189, fig190, fig191, fig192, fig193, fig194, fig195, fig196, fig197, fig198, fig199, fig200, fig201, fig202, fig203, fig204, fig205, fig206, fig207, fig208, fig209, fig210, fig211, fig212, fig213, fig214, fig215, fig216, fig217, fig218, fig219, fig220, fig221, fig222, fig223, fig224, fig225, fig226, fig227, fig228, fig229, fig230, fig231, fig232, fig233, fig234, fig235, fig236, fig237, fig238, fig239, fig240, fig241, fig242, fig243, fig244, fig245, fig246, fig247, fig248, fig249, fig250, fig251, fig252, fig253, fig254, fig255, fig256, fig257, fig258, fig259, fig260, fig261, fig262, fig263, fig264, fig265, fig266, fig267, fig268, fig269, fig270, fig271, fig272, fig273, fig274, fig275, fig276, fig277, fig278, fig279, fig280, fig281, fig282, fig283, fig284, fig285, fig286, fig287, fig288, fig289, fig290, fig291, fig292, fig293, fig294, fig295, fig296, fig297, fig298, fig299, fig300, fig301, fig302, fig303, fig304, fig305, fig306, fig307, fig308, fig309, fig310, fig311, fig312, fig313, fig314, fig315, fig316, fig317, fig318, fig319, fig320, fig321, fig322, fig323, fig324, fig325, fig326, fig327, fig328, fig329, fig330, fig331, fig332, fig333, fig334, fig335, fig336, fig337, fig338, fig339, fig340, fig341, fig342, fig343, fig344, fig345, fig346, fig347, fig348, fig349, fig350, fig351, fig352, fig353, fig354, fig355, fig356, fig357, fig358, fig359, fig360, fig361, fig362, fig363, fig364, fig365, fig366, fig367, fig368, fig369, fig370, fig371, fig372, fig373, fig374, fig375, fig376, fig377, fig378, fig379, fig380, fig381, fig382, fig383, fig384, fig385, fig386, fig387, fig388, fig389, fig390, fig391, fig392, fig393, fig394, fig395, fig396, fig397, fig398, fig399, fig400, fig401, fig402, fig403, fig404, fig405, fig406, fig407, fig408, fig409, fig410, fig411, fig412, fig413, fig414, fig415, fig416, fig417, fig418, fig419, fig420, fig421, fig422, fig423, fig424, fig425, fig426, fig427, fig428, fig429, fig430, fig431, fig432, fig433, fig434, fig435, fig436, fig437, fig438, fig439, fig440, fig441, fig442, fig443, fig444, fig445, fig446, fig447, fig448, fig449, fig450, fig451, fig452, fig453, fig454, fig455, fig456, fig457, fig458, fig459, fig460, fig461, fig462, fig463, fig464, fig465, fig466, fig467, fig468, fig469, fig470, fig471 |
 | outputs | pdf, log, visual, build, sop |
 
 ## Metric definitions
@@ -73,8 +73,11 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
     "branches",
     "atlas",
     "export",
+    "mapping-code",
+    "mapping-checks",
     "tex",
     "front",
+    "mapping",
     "angle",
     "delta",
     "compare-angle",
@@ -546,7 +549,11 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
     "fig464",
     "fig465",
     "fig466",
-    "fig467"
+    "fig467",
+    "fig468",
+    "fig469",
+    "fig470",
+    "fig471"
   ],
   "type": "audit"
 }
@@ -690,11 +697,12 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
 {
   "artifact": "visual",
   "id": "visual-check",
-  "pages": 162,
+  "pages": 166,
   "scope": "visual",
   "targets": [
     "tex",
     "front",
+    "mapping",
     "angle",
     "delta",
     "compare-angle",
@@ -1167,6 +1175,10 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
     "fig465",
     "fig466",
     "fig467",
+    "fig468",
+    "fig469",
+    "fig470",
+    "fig471",
     "pdf"
   ],
   "type": "audit"
@@ -1184,6 +1196,7 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
   "targets": [
     "tex",
     "front",
+    "mapping",
     "angle",
     "delta",
     "compare-angle",
@@ -1656,6 +1669,10 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
     "fig465",
     "fig466",
     "fig467",
+    "fig468",
+    "fig469",
+    "fig470",
+    "fig471",
     "pdf",
     "log"
   ],
@@ -1669,7 +1686,7 @@ Contract: pado-inject-virtual-20261216 / 4.0.0
 {
   "artifact": "pdf",
   "id": "pdf-check",
-  "pages": 162,
+  "pages": 166,
   "type": "pdf"
 }
 ```
