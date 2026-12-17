@@ -23,7 +23,7 @@ tags: [pado, mixing-ratio, experimental-interpretation, confidence]
 
 ## Bibliographic Record
 
-[综合报告](../../raw/writing/pado/20261201-research/synthesis-20261217/report.pdf) · [逐例交互页](../../raw/writing/pado/20261201-research/synthesis-20261217/P-ADO.html) · [Excel](../../raw/writing/pado/20261201-research/synthesis-20261217/P-ADO.xlsx) · [独立论文稿](../../raw/writing/pado/20261201-research/synthesis-20261217/journal-npr/paper.pdf) · [复算材料](../../raw/writing/pado/20261201-research/synthesis-20261217/evidence.zip)
+[综合报告](../../raw/writing/pado/20261201-research/synthesis-20261217/report.pdf) · [逐例交互页](../../raw/writing/pado/20261201-research/synthesis-20261217/P-ADO.html) · [Excel](../../raw/writing/pado/20261201-research/synthesis-20261217/P-ADO.xlsx) · [独立论文稿](../../raw/writing/pado/20261201-research/synthesis-20261217/journal-npr/paper.pdf) · [完整包与新点程序](../../raw/writing/pado/20261201-research/synthesis-20261217/P-ADO-complete.zip)
 
 ## Scope and Reading Depth
 
@@ -49,6 +49,12 @@ tags: [pado, mixing-ratio, experimental-interpretation, confidence]
 边界拟合的数值回放曾只包围全局最小点，无法单凭区间很窄断言唯一。补查以可行点给出目标函数上界，再对上界内所有幅比格和取向格检查向内导数，边界上的单变量导数只剩一个经隔离的极小根。此前台账的浮点中心与该根相差不超过 0.0000004，报告显示精度和物理判断相同。
 
 控制线偏离和 338.5 keV 伴随门权争议沿用 [[pado-mean-20261216-source]]。最近候选只证明拟合贴近程度。分界取到最小值不说明对应多极严格占优。相对似然不是分支概率。未把强端修正并入冻结主结果，未更改实测读数。全套唯一且窄的原要求与精确异号反例冲突。有效的单点结果仍应逐线列出。
+
+## 单点程序与补充核验
+
+[输入说明](../../raw/writing/pado/20261201-research/synthesis-20261217/single-point/README.md) · [单点入口](../../raw/writing/pado/20261201-research/synthesis-20261217/single-point/point.py) · [设计表](../../raw/writing/pado/20261201-research/synthesis-20261217/single-point/designs.json) · [附加模拟](../../raw/writing/pado/20261201-research/synthesis-20261217/single-point/examples.json) · [独立包清单](../../raw/writing/pado/20261201-research/synthesis-20261217/single-point/manifest.json)
+
+单点入口按 33 种冻结设计的自旋、角组和误差匹配，匹配时调用本研究的校准程序。其余设计使用原始强度方程和二维误差投影。额外三组中心用 $d=-0.734$、取向比 0.42 生成，全部找回生成幅比。两组不共用分母时直接使用两个分母，暂不套用四域距离与边缘矩形模块。对初态 1/2 的无取向信息对照返回全域。独立解压后重建的附加模拟和边界最小点证书与本地一致。上述数值是同源模拟，不能外推为真实装置的覆盖验证。
 
 ## Extracted Pages
 
