@@ -3,7 +3,7 @@ type: method
 title: "Olaf Behnke 高能与实验核物理统计推断、Feldman-Cousins 与反褶积展开方法合同"
 aliases: [Behnke-HEP-statistics-contract, Demortier-interval-contract, Blobel-unfolding-contract]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-18
 status: active
 review_status: unreviewed
 method_type: statistics-method-contract
@@ -16,37 +16,25 @@ sources: [book-behnke-data-analysis-hep, book-bonamente-statistics-scientific-da
 
 ## Purpose
 
-本方法合同严格绑定 Olaf Behnke 等《Data Analysis in High Energy Physics: A Practical Guide to Statistical Methods》（Wiley-VCH 2013）第 3、4、6、8 章（印刷 pp. 75–152, 187–232, 263–296 / 物理 PDF pp. 75–152, 187–232, 263–296），
-系统形式化假设检验检验统计量选取、$p$ 值与多重检验试验数效应（Look-Elsewhere Effect）、Feldman-Cousins 似然比排序统一置信区间（Demortier 第 4 章）、Volker Blobel 奇异值分解（SVD）正则化反褶积展开（Unfolding）理论，
-以及系统误差顶层/底层分类与协方差矩阵合成法则（Wanke 第 8 章），
-为在束微弱跃迁检验、多重峰仪器响应反褶积展开与全局系统误差控制提供国际顶级大科学实验标准的数理统计依据。
+用 Behnke 等编的统计教材讨论控制样本、弱峰检验和反褶积。章内印刷页与馆藏 PDF 的偏移随章节变化，具体引用见 [[book-behnke-data-analysis-hep]]。
 
 ## Inputs and Assumptions
 
-1. **零假设与备择假设定义**：原假设 $H_0$（如无新能带或纯偶极跃迁）与备择假设 $H_1$（如存在摆动带或四极跃迁）；检验统计量 $q$ 满足 Neyman-Pearson 单调性；
-2. **仪器展宽响应核可测性**：探测系统将真实物理谱 $f(x)$ 映射为实验测量谱 $g(y) = \int R(y, x) f(x) dx + b(y)$；响应矩阵 $\mathbf{R}$ 由标准单能校准源或 Geant4 模拟完全标定；
-3. **参数空间物理边界**：信号参数严格位于物理定义域内（例如信号计数 $s \ge 0$，跃迁几率比值 $\ge 0$）；
-4. **系统误差协方差分解**：总协方差矩阵分解为相互正交的统计部分与各独立系统分量：$\mathbf{V}_{\text{tot}} = \mathbf{V}_{\text{stat}} + \sum_k \mathbf{V}_{\text{syst}}^{(k)}$。
+1. 预先给出信号与本底模型、选门和搜索范围，并定义何种数据更不利于待检验假设。
+2. 响应 $R_{ij}$ 表示真实第 $j$ 箱的事件被记入第 $i$ 箱的概率。拟合观测均值 $\nu=R\mu+\beta$ 时，效率损失、箱间迁移和本底 $\beta$ 必须与原始计数定义相符。
+3. 共同系统量用共享参数及联合标定约束，或用带交叉项的协方差。直接相加方差分量要求相应误差不相关。
 
 ## What It Can Establish
 
-1. **Feldman-Cousins 似然比排序统一置信带（Demortier 第 4 章，式 4.15–4.21）**：
-   $$R(x) = \frac{\mathcal{L}(x | \mu)}{\mathcal{L}(x | \hat{\mu}_{\text{phys}})}$$
-   - 彻底解决在物理边界（$\mu \ge 0$）附近传统 Neyman 构造产生空集（Empty set）或因实验者自选双侧/单侧区间翻转（Flip-flopping）导致的覆盖率不足危机；
-   - 自动实现从微弱信号上限给出（Upper limits）向显著测量双侧区间（Two-sided intervals）的平滑无偏过渡；
-2. **Volker Blobel SVD 奇异值正则化反褶积展开（第 6 章，式 6.20–6.35）**：
-   $$\mathbf{R} = \mathbf{U} \mathbf{S} \mathbf{V}^T, \quad \mathbf{c} = \mathbf{S}^{-1} \mathbf{U}^T \vec{g}$$
-   - 证明直接求逆矩阵 $\mathbf{R}^{-1}$ 会被高频测量噪声剧烈放大，产生灾难性的正负剧烈振荡与大负相关；
-   - 形式化基于 Tikhonov 导数正则化的最优阻尼权重 $w_i = s_i^2 / (s_i^2 + \tau)$，平滑截断零奇异值分量，从实测多普勒展宽能谱中无偏反演真实的未展宽核辐射内禀初谱；
-3. **系统误差切变测试（Cut Variations）与协方差矩阵合成法则（Wanke 第 8 章，式 8.12–8.18）**：
-   - 形式化顶层（Top-down）与底层（Bottom-up）系统误差识别法；
-   - 证明通过系统调整门限（如时间门、能量反符合阈值）提取的残差漂移中包含了纯统计子集涨落，必须使用 Barlow 判定定理 $\sigma_{\text{syst}} = \sqrt{|\sigma_1^2 - \sigma_2^2|}$ 扣除统计共享分量，防止虚假双重累加系统误差。
+1. **有限计数区间**　按指定概率模型和似然比排序构造 Neyman 带。离散下可过覆盖，边界上的下端可为零。侧窗的有限精度需纳入重复实验。参见 [[feldman-cousins-unified-confidence-intervals-with-physical-boundaries]]。
+2. **展开与正则化**　对已白化的线性问题，最小化 $\lVert Ax-y\rVert^2+\tau\lVert Lx\rVert^2$。若逆存在，令 $A^\#=(A^\mathsf T A+\tau L^\mathsf T L)^{-1}A^\mathsf T$。当 $E[y]=Ax$ 时，$E[\hat x]-x=(A^\# A-I)x$。标准的 $s_i^2/(s_i^2+\tau)$ 滤波因子适用于 $L=I$ 的普通奇异值分解。一般导数惩罚要保留 $L$。见原书 §6.3.1.1 印刷第 203 页、PDF 第 238 页式 (6.33)–(6.35)。
+3. **联合检验**　比较两个门设置时，变化量的方差为 $V_1+V_2-2\operatorname{Cov}(Y_1,Y_2)$。若设定间共享事例，须估计交叉项。只有特殊的协方差关系才会化为方差差的绝对值。见 [[pdg-2025-probability]] 式 (39.13)–(39.19)。
 
 ## What It Cannot Establish Alone
 
-1. **反褶积展开对正则化参数 $\tau$ 的先验敏感性**：过强的正则化（$\tau \gg 1$）会导致展开谱被过度平滑，抹杀真实存在的精细微观共振多重峰；过弱的正则化会导致统计噪声残存振荡；
-2. **多重测试 Look-Elsewhere 效应在未指定搜索能窗时的局限**：在全能谱盲扫新能带时，局部 $3\sigma$ 峰位在计入全谱试验次数后全局显著性可能塌缩至 $< 1.5\sigma$；
-3. **数据盲化（Data Blinding）被过早解密**：若实验者在未冻结分析代码与选门标准前过早查看感兴趣能区数据，认知偏差（Cognitive bias）会自动引导参数选择向预期结论靠拢。
+- 只用正则化后的平滑曲线难以判断窄结构。检验给定的本征谱模型时，可以将预测按响应折叠后和原始计数拟合，检验响应变化及偏差。见 [[pdg-2025-statistics]] 第 14 页式 (40.44)–(40.45)。
+- 扫描范围和窗口相关性影响全局显著性。见 [[gamma-spectroscopy-counting-and-inference]] 的侧窗算例。
+- 2026-12-18 回读教材式 (6.35)，修正了旧页“正则化无偏反演”和固定局部到全局显著性折算。对实际探测器仍需独立响应验证。
 
 ## Sources
 

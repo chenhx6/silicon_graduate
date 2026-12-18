@@ -2,10 +2,14 @@
 type: system-overview
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Knowledge Base Health Dashboard
+
+## 2026-12-18 实验统计
+
+从 [[gamma-spectroscopy-counting-and-inference]] 进入在束 γ 谱的计数、选门、协方差和区间算例。原文定位见 [[pdg-2025-probability]]、[[pdg-2025-statistics]]，中文教材对照见 [[book-zhu-probability-statistics-in-physics]]。
 
 ## 2026-11-08：A130正文重写已启动
 

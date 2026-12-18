@@ -4,7 +4,7 @@ method_type: experimental-analysis-contract
 title: "现代实验物理高级统计推断：Profile Likelihood、Feldman-Cousins 与 Bootstrap 实战"
 aliases: [高级实验统计推断, Profile Likelihood实战, Feldman-Cousins方法, Bootstrap误差反演]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-18
 status: ai-draft
 review_status: unreviewed
 tags: [profile-likelihood, feldman-cousins, bootstrap-resampling, mcmc, experimental-statistics]
@@ -14,47 +14,29 @@ tags: [profile-likelihood, feldman-cousins, bootstrap-resampling, mcmc, experime
 
 ## Purpose
 
-### 经典高斯误差分析的失效边界
-
-在传统的初等数据处理中，实验者通常依赖高斯对称误差（$\hat{\theta} \pm \sigma$）与一阶泰勒展开误差传递公式：$\sigma_y^2 \approx \sum (\partial f/\partial x_i)^2 \sigma_i^2$。
-
-然而，根据 Olaf Behnke 等《Data Analysis in High Energy Physics》（Wiley 2013）与 Massimiliano Bonamente《Statistics and Analysis of Scientific Data》（Springer 2022），在现代束内核谱学与微弱信号检测中，经典高斯假设常常在以下三大物理场景中**彻底失效**：
-1. **小样本微弱计数极限**：在束稀有衰变道（如高自旋极弱跨带线）全能峰净计数仅有十几个至几十个，服从非对称 Poisson 分布而非连续高斯分布；
-2. **物理边界约束（Bounded Parameters）**：物理量天然受限于物理区间（如跃迁分支比 $b_\gamma \in [0, 1]$，混合比四极成分 $\delta^2/(1+\delta^2) \in [0, 1]$），高斯对称置信区间经常给出无意义的负下限；
-3. **强非线性与多极点发散**：当函数在测量点附近导数接近零或发散（如从角分布提取混合比 $\delta$ 时，公式分母存在二次奇异性），一阶微分传递产生严重假性奇异误差。
-
----
+小计数、物理边界、近零分母与竞争极值都会使对称标准差难以概括数据。峰窗和侧窗原始计数可各自服从泊松分布，相减后的净面积可以为负。示例见 [[gamma-spectroscopy-counting-and-inference]]。
 
 ## Inputs and Assumptions
 
-### 现代高级统计三大核心利器
+### 剖面似然
 
-### (1) 剖面似然（Profile Likelihood Ratio, PLR）与冗余参数消除
-设实验测量的物理参数分为两类：**感兴趣参数 $\mu$**（如摆动跃迁的混合比 $\delta$）与**冗余干扰参数 $\vec{\theta}$**（如 HPGe 探测效率漂移因子、连续本底斜率、束流涨落）。
-定义剖面似然检验统计量：
-$$\lambda(\mu) = \frac{\mathcal{L}(\mu, \hat{\hat{\vec{\theta}}}(\mu))}{\mathcal{L}(\hat{\mu}, \hat{\vec{\theta}})}$$
-其中分母是全参数空间的最大似然值，分子是固定 $\mu$ 时对冗余参数 $\vec{\theta}$ 单独寻优的条件极大似然。
+对目标参数 $\mu$ 和干扰参数 $\nu$，令
 
-**Wilks 定理与置信区间**：
-在大样本渐近极限下，$-2\ln\lambda(\mu)$ 服从自由度为 1 的 $\chi^2$ 分布：
-$$-2\ln\lambda(\mu) = \Delta\chi^2(\mu) \le 1.0 \implies 68.27\% \text{ 置信区间 (1}\sigma\text{)}$$
-$$-2\ln\lambda(\mu) = \Delta\chi^2(\mu) \le 9.0 \implies 99.73\% \text{ 置信区间 (3}\sigma\text{)}$$
-该方法天然给出了真实的非对称置信区间，且完全对冗余系统误差进行了边缘化自适应吸收！
+$$
+q(\mu)=-2\ln\frac{\max_\nu L(\mu,\nu)}{\max_{\mu',\nu}L(\mu',\nu)}.
+$$
 
-### (2) Feldman-Cousins 统一置信带算法（物理边界守护）
-为彻底消除在物理边界附近“经典 Neyman 构造产生空集”或“自选区间翻转规则（Flip-flopping）导致覆盖率不足”的缺陷，Feldman 与 Cousins 提出了基于似然比排序（Likelihood-ratio ordering principle）的统一构造：
-$$R(x) = \frac{P(x | \mu)}{P(x | \hat{\mu}_{\text{phys}})}$$
-其中 $\hat{\mu}_{\text{phys}}$ 是受物理边界限制的极大似然估计值（例如若自由拟合值 $\hat{\mu} < 0$，则强制取 $\hat{\mu}_{\text{phys}} = 0$）。
-按 $R(x)$ 从大到小累加观测结果，直至满足置信水平（$1-\alpha$），无缝衔接了从小计数的“置信上限给出”到大计数的“双侧区间给出”。
+单个可识别目标参数在正则内点、大样本条件下，$q\le1$ 和 $q\le9$ 分别近似给出 68.27% 和 99.73% 置信集。小样本、边界和多个解要检验抽样分布。剖面取条件极大值，贝叶斯边缘化则积分联合后验。见 [[pdg-2025-statistics]] 式 (40.40)–(40.43)、(40.51) 及表 40.1。
 
-### (3) 非参数 Bootstrap 蒙特卡罗重采样法
-对于极端复杂、导数无法解析求解的物理量（如从寿命 $\tau$、混合比 $\delta$ 和能级分支比计算三轴核态内禀四极矩 $Q_t$ 与动力学转动惯量 $\mathcal{J}^{(2)}$）：
-1. 从实验测定的均值与完全协方差矩阵中，生成 $N = 10^5$ 组多元高斯伪实验样本（Toy MC data）；
-2. 对每组样本计算物理量 $Y^{(k)} = f(\vec{X}^{(k)})$；
-3. 对输出结果序列排序，直接提取第 $16\%$、第 $50\%$、第 $84\%$ 分位数：
-   $$\hat{Y} = Y_{50\%}, \quad +\sigma = Y_{84\%} - Y_{50\%}, \quad -\sigma = Y_{50\%} - Y_{16\%}$$
-该方法彻底规避了一阶偏导线性近似，在存在多个局部极值或非单调函数时仍能严格保证真实概率覆盖率！
+### 统一置信带
 
+在每个假设参数下对可能的数据按似然比排序，累积概率达到预设覆盖后反演。离散接受域可能过覆盖，干扰参数仍需处理。见 [[feldman-cousins-unified-confidence-intervals-with-physical-boundaries]]。
+
+### 重采样与误差传播
+
+非参数 bootstrap 对独立样本单位有放回重抽。若同一事件贡献多个计数，应保留整个事件。参数模拟从拟合的联合测量模型生成数据，例如按原始计数与标定似然重复拟合。从已知均值与协方差生成高斯向量是带分布假设的模拟。同样的协方差可以对应不同的尾部。模拟分位数描述所选生成模型下的变化，要验证覆盖需固定真值重复构造区间。
+
+2026-12-18　旧页将剖面称为边缘化、将高斯抽样称作非参数 bootstrap，并赋予分位数无条件覆盖。依据 [[pdg-2025-probability]] 式 (39.16)–(39.19)、[[pdg-2025-statistics]] 第 12–13、27–30 页及低计数反例，现分别声明抽样模型和覆盖对象。
 
 ## What It Can Establish
 
@@ -63,7 +45,7 @@ $$R(x) = \frac{P(x | \mu)}{P(x | \hat{\mu}_{\text{phys}})}$$
 
 ## What It Cannot Establish Alone
 
-不能在单一角度或无偏振测量条件下排他性裁决多极混合比双根简并。
+若全部候选给出相同的联合观测分布，统计量增加也无法区分。偏振、额外角组或内转换是否有效，取决于各支预测差和误差。
 
 
 ## Sources

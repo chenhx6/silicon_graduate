@@ -1,7 +1,13 @@
 ---
 graph-excluded: true
-updated: 2026-12-17
+updated: 2026-12-18
 ---
+
+## Active handoff — 2026-12-18 PDG 概率与统计
+
+`main` 的「精读 PDG 2025 概率与统计并核对在束 γ 谱推断条件」记录用户指定两章的精读。已核对[第 39 章](../knowledge/sources/pdg-2025-probability.md)和[第 40 章](../knowledge/sources/pdg-2025-statistics.md)全本，原件路径及校验值见来源页。第 40 章使用与官网逐字节相同的馆藏。实验问题从[符合计数与区间](../knowledge/methods/gamma-spectroscopy-counting-and-inference.md)进入。
+
+两章自审核对了离散上尾、重复计入本底先验、单轴与联合误差、Feldman–Cousins 表值和分支比较。第 40 章第 26、35 页的两处疑点是本库核读意见。应用到实测谱前核对事件复用、有效曝光和共同标定，¹²⁹Cs 刊表只作条件算例。A130 稿件原有的封面、PDF 及独立书目问题由原写作任务维护。
 
 ## 2026-12-17 — 文档检查结果复用
 

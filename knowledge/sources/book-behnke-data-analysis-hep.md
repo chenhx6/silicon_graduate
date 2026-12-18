@@ -3,7 +3,7 @@ type: source
 title: "Olaf Behnke 等 2013 - Data Analysis in High Energy Physics: A Practical Guide to Statistical Methods"
 aliases: [Behnke2013, Data Analysis in HEP, 高能与实验物理数据分析指南]
 created: 2026-11-01
-updated: 2026-11-27
+updated: 2026-12-18
 status: ai-draft
 review_status: unreviewed
 source_type: book
@@ -34,12 +34,14 @@ tags: [statistical-methods, hypothesis-testing, confidence-intervals, nuisance-p
 
 ## 核心章节精要与方法内容
 
-### Chapter 3 & 4: Profile Likelihood & Systematic Uncertainties (pp. 65–124)
+### 第 2、4 章的剖面似然与区间
+
 - **剖面似然比（Profile Likelihood Ratio, PLR）**：
   设感兴趣参数为 $\mu$（如多极混合比 $\delta$ 或跃迁强度），冗余扰动参数为 $\vec{\theta}$（如探测器效率、背景斜率）。构造剖面似然检验统计量：
   $$\lambda(\mu) = \frac{\mathcal{L}(\mu, \hat{\hat{\vec{\theta}}}(\mu))}{\mathcal{L}(\hat{\mu}, \hat{\vec{\theta}})}$$
-  利用 Wilks 定理，$-2\ln\lambda(\mu) \sim \chi^2(1)$，可在不受冗余参数干扰的前提下，构造精确的 $68.27\%$（$1\sigma$）、$95.45\%$（$2\sigma$）与 $99.73\%$（$3\sigma$）置信区间。
-- **Feldman-Cousins 统一置信带方法**：彻底解决物理边界处（如分支比 $\in [0, 1]$）经典 Neyman 构造出现的无解或负截面缺陷。
+
+  单个可识别目标参数、正则内点且信息充分时，$-2\ln\lambda(\mu)$ 渐近服从 $\chi^2_1$。剖面区间在有限样本可偏离标称覆盖。见 PDF 第 55–56 页 §2.3.4 与第 139、141 页式 (4.36)–(4.37)。
+- **Feldman–Cousins 统一带**　对指定模型按似然比排序并反演，物理边界及干扰参数的处理见 [[pdg-2025-statistics]] 第 28–33 页。
 
 
 ## Bibliographic Record
@@ -63,6 +65,10 @@ tags: [statistical-methods, hypothesis-testing, confidence-intervals, nuisance-p
 |---|---|---|---|---|---|
 | SRC-1 | 本专著提供了自洽的核理论与实验分析基准。 | model-result | direct | Ch. 1 | false |
 
+
+## 2026-12-18 统计方法对读
+
+第 6 章 §6.3.1.1 印刷第 203 页（本册 PDF 第 238 页）式 (6.33)–(6.35) 将正则化估计写成真值、系统项和随机项之和。系统项为 $(A^\# A-I)x_{\mathrm{exact}}$，依赖真实谱形。原方法页的“无偏反演”和本页原有“精确区间”均超出原文，已按上式及第 2、4 章的大样本条件修正。见 [[behnke-hep-statistics-and-unfolding-contract]] 和 [[pdg-2025-statistics]] 式 (40.44)–(40.45)。两书共用该方法，无法给出特定阵列的实际偏差。
 
 ## Competing Interpretations and Limitations
 

@@ -8215,3 +8215,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 核对 Ubuntu 安装入口、文献检索、自动书目和实验课程记录。补齐索引、来源定位与结构字段，按原记录保留证据边界。旧题设快照与 72 份历史清单要求的 SHA-256 一致。
 - 五组文档与报告回归共 100 项通过，已更新试点回执。复核中心注入报告的新回执。将 108 份本机运行记录从跟踪清单移出，保留本地文件及已引用的研究成果。
+
+## [2026-12-18 17:01 UTC] ingest | PDG 2025 实验概率与统计
+
+- 按用户给定版本保存概率章，核对并复用统计章，登记两条独立章节书目。[原件清单](../raw/papers/gpt/query/20261218-pdg-probability-statistics/manifest.json)与两页来源通过逐项归档核查。
+- [在束 γ 谱统计方法](../knowledge/methods/gamma-spectroscopy-counting-and-inference.md)收录条件计数、共享事件、区间与混合比算例。核对教材和原论文，订正无偏性、正则化、置信水平及双根比较条件。文档公式检查和 Wiki lint 通过。

@@ -2,10 +2,16 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Wiki Index
+
+## 实验核物理中的概率与统计
+
+- [[gamma-spectroscopy-counting-and-inference]] — 从符合门和侧窗计数到峰强、寿命与混合比分支，含弱峰、覆盖率和二维误差椭圆算例。
+- [[pdg-2025-probability]] — PDG 第 39 章，计数模型、条件分布、变量变换和协方差传播。
+- [[pdg-2025-statistics]] — PDG 第 40 章，估计、控制样本、显著性、置信区间与实验灵敏度。
 
 ## PDM 三模式软件与验证
 
@@ -770,7 +776,7 @@ Gemini负责主体执行，总控负责蓝图、详细合同和接受/返修。
 - [[coriolis-decoupling-parameter-khalf-and-stephens-simon-bands]] — **科里奥利解耦参数a、K=1/2转动带旋称劈裂与Stephens-Simon退耦带动力学**：基于 Bohr & Mottelson Vol. II §4-3 与 §5-3，推导高 $j$ 轨道单粒子解耦参数 $a_{\text{pure}} = (-1)^{j-1/2}(j+1/2)$ 与 Stephens-Simon 彻底退耦带倒转机制（$h_{11/2}: a=-6.0$），建立从实测能级三参数正规方程组无偏线性反演转动常数 $A$、解耦参数 $a$ 与转动惯量 $\mathcal{J}$ 的算法，严格对账 $^{169}\text{Tm}$ 实验基准。
 - [[alpha-decay-gamow-wkb-and-viola-seaborg-systematics]] — **Alpha衰变Gamow量子隧道穿透、离心势垒阻碍与Viola-Seaborg系统学**：基于卢希庭《原子核物理》第5章，推导经典禁区库仑势垒穿透概率 $P = \exp[-2G]$、解析 $L=0$ Gamow因子 $2G_0 = \frac{8(Z-2)\alpha_{\text{em}}}{v/c}[\arccos\sqrt{x_0} - \sqrt{x_0(1-x_0)}]$ 与 $L > 0$ 离心势垒数值积分，建立结合Geiger-Nuttall定律、Sobiczewski拟合参数的Viola-Seaborg寿命预测及实验阻碍因子（HF）与团簇预成几率 $S_\alpha$ 诊断。
 - [[triaxial-wobbling-tilted-precession-and-chiral-geometry]] — **三轴转子摆动运动、Elena Lawrie倾斜进动判据与核手征性几何**：基于Petrache编著CRC 2025专著《Chirality and Wobbling in Atomic Nuclei》第2、3、5、6、7、11章及Bohr-Mottelson Vol. II §4-5，推导三轴转子惯量序 $\mathcal{J}_m > \mathcal{J}_s > \mathcal{J}_l$、横向摆动（TW）频率 $\hbar\omega_{\text{TW}}(I) = 2 I \sqrt{(A_m - \bar{A}_s)(A_l - \bar{A}_s)}$、临界自旋 $I_c = j \mathcal{J}_m/(\mathcal{J}_m - \mathcal{J}_s)$ 与负斜率判据，建立Elena Lawrie区分声子摆动与倾斜进动（TiP）的七维判据（Table 6.1）以及孟杰三维角动量手征三脚架体积元 $\mathcal{V}_{\text{chiral}} = \vec{j}_p \cdot (\vec{j}_n \times \vec{R})$ 与 $B(M1)/B(E2)$ 奇偶交错诊断。
-- [[feldman-cousins-unified-confidence-intervals-with-physical-boundaries]] — **小信号测量的Feldman-Cousins统一置信区间与物理边界**：基于朱永生《实验物理中的概率和统计》第11章与Feldman & Cousins (1998)，建立有已知本底 $b$ 且待测信号受物理边界约束（$\mu \ge 0$）下的似然比顺序求和置信带构造方法，严格消除经典Neyman空集与涵盖概率不足缺陷，实现低计数测量中上限（$n \le b$）与双侧置信区间（$n > b$）的自然平滑过渡。
+- [[feldman-cousins-unified-confidence-intervals-with-physical-boundaries]] — 小信号的似然比排序、并列处理和置信带反演，区分固定本底计算与刊表修正。
 - [[hpge-coaxial-electric-field-shockley-ramo-and-ballistic-deficit]] — **HPGe同轴探测器电场分布、Shockley-Ramo脉冲形成与弹道亏损**：基于吴治华《原子核物理实验方法》第5章、汪晓莲《粒子探测技术》第5章与Nakhostin《辐射探测器信号处理》，推导同轴HPGe耗尽电压 $V_{\text{dep}}$ 与 $77\text{ K}$ 漂移速度饱和电场分布，建立Shockley-Ramo感应电流与电荷收集时间模型，论证数字梯形滤波器平顶 $T_{\text{flat}} \ge t_{c,\text{max}}$ 对弹道亏损的完全消除机制，并系统调和N型（反向电极）相比P型在束核反应快中子辐照寿命提升10-20倍的微观空穴漂移陷阱机制。
 - [[heavy-ion-fusion-wong-barrier-penetration-and-spin-distribution]] — **重离子熔合Wong势垒穿透、初态自旋分布与蒸发余核出射道规划**：基于林承键《重离子核反应》第6章与Bertulani反应论第5章，建立抛物线有效势垒分波Hill-Wheeler穿透概率与初态自旋角动量分布 $P(\ell)$ 计算引擎，数值分波求和与Wong解析公式精确吻合（$<0.05\%$），整合Cohen-Plasil-Swiatecki转动液滴模型（RLDM）裂变角动量极限 $\ell_{\text{fiss}}$ 与统计中子蒸发最佳激发能窗口 $E^*_{\text{opt}}(xn)$，为在束高自旋态布居与反应提案提供定量设计依据。
 - [[dsam-doppler-shift-attenuation-and-picosecond-lifetime-inversion]] — **多普勒频移衰减法（DSAM）质心频移与皮秒核能级寿命反演**：基于吴治华《原子核物理实验方法》第15章与Nolan & Sharpey-Schafer (1979)，建立Lindhard-Scharff-Schiott (LSS) 电子与核阻止本领及Blaugrund多次散射修正模型，推导衰减因子 $F(\tau)$ 理论标定曲线，实现从实测在束 $\gamma$ 峰质心频移向激发态皮秒寿命（$\tau \sim 0.01 - 2.0\text{ ps}$）的高精度反演与 $1\sigma$ 误差传递，为三轴摆动与手征双带跃迁几率 $B(E2)/B(M1)$ 提取提供实验基石。
@@ -788,7 +794,7 @@ Gemini负责主体执行，总控负责蓝图、详细合同和接受/返修。
 - [[gamma-vibrational-band-mixing-and-mikhailov-z-gamma-parameter]] — **Gamma振动带混合、Mikhailov z_gamma参数与Alaga定则修正**：基于Alaga (1955)、Mikhailov (1966)与Bohr-Mottelson Vol. II §4-2，推导 $\gamma$ 振动带（$K=2$）向基带（$K=0$）退激的Clebsch-Gordan几何矩阵元，建立考虑Coriolis耦合与 $\Delta K=2$ 混合的摄动展开 $M(E2) \propto [1 + z_\gamma \Delta(I(I+1))]$，从实验分支比精确反演无量纲混合参数 $z_\gamma$ 与转-振耦合矩阵元 $h_2$，定量标定刚性轴对称转子向 $\gamma$ 软核/三轴核的结构演化。
 - [[in-beam-level-scheme-loop-residuals-and-intensity-balancing]] — **在束能级纲图Ritz闭合环残差、强度平衡与反应侧馈提取**：基于吴治华《原子核物理实验方法》第10章§10.6与Radford (1995) Radware算法，建立检验能级放置一致性的Ritz能量闭合环检验模型（归一化残差 $Z_{\text{loop}} \le 1.5\sigma$ 为优良，$>3.0\sigma$ 自动报警），整合BrIcc全内转换电子校正计算能级出入总跃迁强度，定量提取各激发态直接来自反应连续态的瞬发侧馈产额 $I_{\text{side}}$ 与分支份额。
 - [[davydov-chaban-non-adiabatic-triaxial-rotor-model]] — **Davydov-Chaban非绝热三轴转子模型与动态beta拉伸**：基于Davydov & Chaban (1960)经典理论与Bohr-Mottelson Vol. II §4-2，突破刚性三轴假设，引入核芯四极形变动力学可变性参量 $\mu$，代数求解一元四次平衡方程 $p^3(p-1) = \mu^4 \varepsilon(J, \gamma)$，获得离心力驱动的动态形变膨胀比 $p = \beta / \beta_0$，精确再现 $^{112}\text{Ru}$、$^{190}\text{Pt}$ 等三轴核中基带与 $\gamma$ 振动带头能谱间距。
-- [[dco-mixing-ratio-double-root-arbitration-and-profile-likelihood]] — **DCO多极混合比双根仲裁与轮廓极大似然**：基于朱永生《实验物理中的概率和统计》第6、8、9章与Hamilton (1975)第14章，从有理二次方程 $R_{\text{DCO}}(\delta) = R_{\text{exp}}$ 严格推导双实数根数学起源，通过紧致化参数 $\theta_\delta = \arctan(\delta)$ 建立全域无奇点 $\chi^2(\theta_\delta)$ 剖面似然，联合Clover康普顿线偏振度 $P(\delta)$、BrIcc内转换系数 $\alpha_K(\delta)$ 与Weisskopf单粒子跃迁强度上限（$B(M1) \le 5\ \text{W.u.}$），运用Wilks定理对数似然比检验 $\Delta\chi^2 \ge 9.0$ 给出在 $\ge 99.73\%$（$3\sigma$）置信水平下排除虚假伪根的严谨物理仲裁判据。
+- [[dco-mixing-ratio-double-root-arbitration-and-profile-likelihood]] — DCO 混合比候选根、联合似然与分支校准，保留取向、门条件和竞争解。
 - [[multi-quasiparticle-multiple-chiral-doublets-mchid-and-aplanarity]] — **多准粒子多重手征双重带（MchiD）与非共面角动量几何**：基于孟杰与王玉鹏在Petrache (2025)专著第3章、陈启博等第10章与Xiong等(ADNDT 2019)，建立偶偶核4准粒子构型 $\pi h_{11/2}^2 \otimes \nu h_{11/2}^{-2}$ 沿短-长-中三轴正交非共面角动量空间排列与标量三重积 $\chi = \vec{j}_\pi \cdot (\vec{j}_\nu \times \vec{R})$ 手征测度，定量给出同一核内核芯多重形变共存或激发组态驱动的多对孪生手征带（M$\chi$D）判定法典（能级简并 $\Delta E \le 100\text{ keV}$、无旋称交错平滑 $S(I)$ 谱及带间 $E2$ 受阻定则）。
 - [[heavy-ion-deep-inelastic-collisions-and-wilczynski-plot]] — **重离子深部非弹性散射（DIC）、能量耗散与Wilczynski关联图**：基于林承键《重离子核反应》第5章与吴治华第11章，建立碰撞窗口 $L_{\text{crit}} < \ell \le L_{\text{grazing}}$ 下的两体巨能量耗散（TKEL）与弛豫动力学，推导双核刚体粘滞极限（Sticking limit）将相对轨道角动量的近 $30\% - 50\%$ 转移为碎片内禀自旋（可达 $60\ \hbar$）的机制，模拟正向库仑偏转支与强核力吸引导致的越过 $0^\circ$ 负角盘旋支，构建出标志性鸟嘴形 Wilczynski 能量-角度关联脊线。
 - [[microscopic-octupole-collective-modes-and-ewsr-sum-rules]] — **微观八极集体模式、IS-EWSR求和定则与交替宇称能带**：基于卢希庭《原子核物理》第8章§8.3与Bohr-Mottelson Vol. II §6-3，建立八极反射不对称梨形形变理论，推导等标八极能量加权求和规则 $S_{\text{IS}}(E3)$ 耗尽度，利用交替宇称带（$0^+, 1^-, 2^+, 3^-, \dots$）分支比 $\frac{B(E1)}{B(E2)} = \frac{16(2I-1)}{15(I-1)}\frac{D_0^2}{Q_0^2}$ 反演电荷-质量偏离内禀偶极矩 $D_0$ 与 $\beta_3$ 形变，并量化宇称位移 $\delta E(I)$ 随自旋的离心稳定化演化。
@@ -829,7 +835,7 @@ Gemini负责主体执行，总控负责蓝图、详细合同和接受/返修。
 
 - [[reconciliation-of-detector-dead-time-and-pulse-pileup]] — **辐射探测器死时间模型、脉冲堆积与计数损失核算：吴治华《实验方法》与汪晓莲《探测技术》的系统性调和**：深入调和吴治华非麻痹型 ADC 转换模型与汪晓莲麻痹型微观物理过程，揭示大计数率下麻痹型系统的灾难性双根疑难与高通量误判风险，建立包含模拟成形与数字写入的 Müller 混合级联模型、峰区脉冲堆积损失以及 Shockley-Ramo 定理下的弹道亏损消除与 N 型/P 型 HPGe 快中子辐照寿命准则。
 - [[heavy-ion-fusion-evaporation-and-reaction-channel-design]] — **重离子熔合蒸发反应截面、光学势垒分布与在束 $\gamma$ 谱学出射道设计：林承键《重离子核反应》与 Bertulani 理论融会**：基于 Bass 相互作用势与 Wong 势垒穿透公式，建立重离子熔合入射道动力学、RLDM 转动液滴裂变截断与有效剩余蒸发截面模型，推导 $A \sim 130$ 区 $xn$ 统计蒸发去激最佳激发能高斯窗口，以及反冲运动学多普勒频移、几何展宽控制与薄自支撑/衬底靶材配置实战法典。
-- [[poisson-maximum-likelihood-and-gamma-peak-fitting-bias]] — **实验核物理小信号能谱拟合、泊松最大似然估计与 Neyman 卡方偏差消除：朱永生《概率和统计》方法论实践**：系统剖析传统数据加权 Neyman 最小二乘卡方在低计数（$n_i \le 10$）弱 $\gamma$ 谱线拟合中引入的 $15\% \sim 35\%$ 系统性下偏成因，建立严格无偏的 Baker-Cousins 泊松似然比偏差 $\chi_\lambda^2$ 拟合范式、Wilks 定理渐近卡方检验、Profile Likelihood 轮廓误差置信区间与新物理跃迁 $5\sigma$ 黄金发现判据。
+- [[poisson-maximum-likelihood-and-gamma-peak-fitting-bias]] — 原始谱的泊松似然、空道、非负估计量偏差与固定峰位下的局部检验。
 - [[coriolis-attenuation-and-quasiparticle-band-crossing]] — **科里奥利相互作用衰减因子、粒子-转子耦合与准粒子带交叉（Backbending）微观机制：Bohr-Mottelson 经典理论重构**：基于 Bohr-Mottelson Vol. II 与 Frauendorf 理论，推导轴对称变形粒子-转子哈密顿量及非对角科氏矩阵元，阐明残余配对 Bogoliubov 因子与核芯动力学极化驱动的科里奥利衰减因子 $\xi \sim 0.75$ 微观成因，解构旋转坐标系 Routhian 准粒子对齐与回弯现象（Backbending）的动力学破缺。
 - [[giant-dipole-resonance-lorentzian-and-trk-sum-rule]] — **巨偶极共振（GDR）双洛伦兹线形、Danos 形变分裂与 TRK 能量加权求和规则：光核反应微观动力学**：基于卢希庭《原子核物理》与 Bohr-Mottelson，推导 Thomas-Reiche-Kuhn 经典求和规则及介子交换流（MEC）$\sim 25\%$ 增强因子，建立轴对称与三轴核 Danos 流体动力学双峰分裂模型与椭球轴比公式，确立利用光核吸收峰频比逆向反演核基态四极形变 $\beta_2$ 的光学标尺。
 - [[isovector-giant-resonance-isospin-splitting-and-lane-potential]] — **巨共振同位旋劈裂（$T_>, T_<$）、Lane 对称势与泡利阻塞微观机理：同位旋代数与电荷无关性破缺**：推导异旋激发算符在基态 $|T_0, T_0\rangle$ 下的 Clebsch-Gordan 矢量耦合分解，阐明 Lane 光学对称势能差 $\Delta E_T = (V_1/A)(T_0+1)$ 的微观标定方法，并定量证明泡利不相容原理在重中子过剩核（如 $^{208}\text{Pb}$）中对高同位旋客分支 $T_>$ 跃迁强度的极限几何阻抑（压低至仅残存 $4.3\%$）。
@@ -867,7 +873,7 @@ Gemini负责主体执行，总控负责蓝图、详细合同和接受/返修。
 - [[electric-dipole-polarizability-neutron-skin-and-eos]] — **核电偶极极化率（alpha_D）、中子皮厚度与状态方程对称能斜率（L）动力学**：基于 Tamii 2011 (PRL)、Roca-Maza 2011 与 Piekarewicz 2012，建立反能加权积分 $\alpha_D = (\hbar c / 2\pi^2) \sigma_{-2}$（$^{208}\text{Pb}$ 测得 $20.1\text{ fm}^3$）、核流体液滴模型宏观对称能 $J$ 约束、微观线性协方差反演中子皮厚度 $\Delta r_{np} = 0.156 \pm 0.024\text{ fm}$，以及对称能斜率参数 $L \approx 45 \sim 50\text{ MeV}$ 锁定宇宙中子星宏观半径 $R_{1.4M_\odot} \approx 12.0 \sim 12.5\text{ km}$（与 GW170817 及 NICER 引力波与 X 射线观测闭环）。
 - [[frdm-nuclear-mass-and-deformation-systematics]] — **FRDM 宏观-微观模型全核素基态形变与结合能系统学手册**：基于 Möller 2019 (ADNDT)，建立全核素图基态四极形变 $\beta_2$、十六极形变 $\beta_4$、三轴形变 $\gamma$ 与单粒子分离能基准，给出 \approx 130$（Ce, Pr, Nd）基态形变参数对照表。
 - [[coherent-state-model-and-semiclassical-triaxiality]] — **相干态表象与三轴非对称转动半经典动力学**：基于 Raduta 2016 专著，阐述玻色子相干态角动量投影、半经典相轨道与庞加莱截面分析，揭示转动能量极小值分岔与手征/摆动模式的经典动力系统对应。
-- [[advanced-statistical-inference-feldman-cousins-and-mcmc]] — **现代实验物理高级统计推断：Profile Likelihood、Feldman-Cousins 与 Bootstrap 实战**：基于 Behnke 与 Bonamente，解决微弱 Poisson 计数、物理边界（分支比 $\in [0, 1]$）与强非线性参数的真实非对称置信区间反演。
+- [[advanced-statistical-inference-feldman-cousins-and-mcmc]] — 剖面似然、Feldman–Cousins 统一带及重采样各自的假设和覆盖要求。
 - [[triaxial-rigid-rotor-davydov-filipov-model]]
 - [[nuclear-k-isomers-and-hindrance-systematics]] — **原子核K-同核异能态、每度禁戒约化阻碍度（f_nu）与三轴γ隧穿塌缩动力学**：基于 Walker-Dracoulis 1999、Jain 2021 与 Hayes 2005，系统解构四大类同核异能态微观机制、禁戒度 $\nu = |\Delta K| - \lambda$、阻碍因子 $F_W$ 与单度约化阻碍度 $f_\nu = F_W^{1/\nu}$ 标度律，推导三轴非轴对称 $\gamma$ 空间量子隧穿引起的 $f_\nu$ 指数塌缩模型，确立 $^{130}\text{Ba}$（$8^-$）等过渡核 $f_\nu \sim 4 \sim 6$ 异常软度诊断法典。 — **三轴刚性转子 Davydov-Filipov 模型解析解与跃迁比率推导**：基于 Greiner《Nuclear Models》，推导非对称转子哈密顿量在 $ 群下的矩阵对角化、提取非对称角 $\gamma$ 的 (2_2^+)/E(2_1^+)$ 能级比值定理与 (E2)$ 跨带分支比。
 - [[nuclear-isomers-and-k-hindrance-mechanisms]] — **同核异能态微观机制、K-阻碍跃迁与在束谱学时间窗判据**：基于 Jain《Nuclear Isomers》与 Bohr-Mottelson，阐述自旋陷阱、Seniority 异能态、hBc禁戒度 $
@@ -884,7 +890,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[davydov-filippov-triaxial-rotor-and-wobbling-dynamics]] — **Davydov-Filippov三轴不对称转子模型、横向与纵向摆动（Wobbling）运动微观动力学**：基于 Davydov-Filippov 1958、Bohr-Mottelson 与 Frauendorf-Dönau 2014，严格给出流体力学转动惯量与 $I=2^+, 4^+$ 解析能级及 $B(E2)$ 分支比，解构奇 $A$ 核横向摆动（TW，频率随自旋下降）与纵向摆动（LW，频率随自旋上升）微观物理图像，确立排他性证伪签名伙伴带伪摆动的三重电磁与谱学判据。
 - [[charged-particle-identification-and-stopping-power]] — **带电粒子鉴别（ΔE-E望远镜）、Bethe-Bloch阻止本领与探测器非理想效应冲突消除**：深度比对吴治华《原子核物理实验方法》与汪晓莲《粒子探测技术》，统一相对论性 Bethe-Bloch 阻止本领与 Goulding $PI$ 幂函数射程律，彻底消除半导体探测器重离子脉冲高度亏损（死层窗口亏损、非电离核阻止亏损、等离子体复合亏损）认知差异，并依据 Vavilov 参数 $\kappa = \xi / T_{\text{max}}$ 确立玻尔高斯能散、Vavilov 分布与朗道非对称长尾分布的物理判据。
 - [[heavy-ion-fusion-evaporation-and-statistical-decay]] — **重离子熔合蒸发反应动力学、统计衰变级联与在束γ谱学实验设计准则**：基于林承键《重离子核反应》与 Hauser-Feshbach 统计理论，推导 Bass 邻近势库仑位垒与旋转液滴模型（RLDM）裂变失稳角动量截断 $l_{\text{crit}}$，模拟 $xn, pxn, \alpha xn$ 统计蒸发级联分支比与残核截面，建立靶核选择、束流能量峰值定位与衬底介质配置的实验设计实战法典。
-- [[experimental-uncertainty-propagation-and-double-root-triage]] — **实验数据统计、协方差误差传播、泊松低计数极大似然与双根判据分选**：基于朱永生《实验物理中的概率和统计》与核谱学数据评价，推导多变量非线性协方差误差矩阵传播定理 $\mathbf{V}_y = \mathbf{J} \mathbf{V}_x \mathbf{J}^T$，消除共同系统标度误差中的皮尔悖论（PPP），建立低计数无偏连续 Baker-Cousins 似然比偏差 $\chi^2_\lambda$ 范式，并利用内转换系数 $\alpha_K$、线偏振度 $P$ 与单粒子极限彻底裁决多极混合比 $\delta(E2/M1)$ 的双实数根二义性。
+- [[experimental-uncertainty-propagation-and-double-root-triage]] — 共用刻度下的误差传播、泊松拟合和可区分混合比分支的附加测量。
 - [[collective-quadrupole-pes-and-gamma-softness]] — **Bohr集体哈密顿量四极势能面（PES）、γ软度与三轴刚度微观动力学判据**：基于 Bohr-Mottelson 1975、Wilets-Jean 1956 与 Kumar-Baranger 1967，建立六阶四极势能展开 $V(\beta, \gamma)$，解析求解长椭、扁椭与三轴构型曲率刚度 $C_\beta, C_\gamma$、势能面鞍点势垒 $\Delta V_\gamma$ 与零点振动能量 $E_{0, \gamma}$，推导无量纲刚度比值 $\mathcal{R}_\gamma = \Delta V_\gamma / E_{0, \gamma}$，从第一性原理终结 $A \approx 130$ 质量区“$\gamma$ 软核还是刚性三轴核”的学术争议。
 - [[hpge-digital-pulse-processing-pzc-and-ballistic-deficit]] — **高纯锗（HPGe）数字化脉冲成形、极零相消（PZC）与弹道亏损动力学消除**：深度比对吴治华《原子核物理实验方法》与汪晓莲《粒子探测技术》，推导电荷敏前放指数衰减极点的频域抵消条件 $\tau_{\text{PZ}} = \tau_{\text{preamp}}$，量化载流子漂移时间 $t_c$ 导致的弹道亏损（BD）二阶解析展开与平顶覆盖消除律 $t_{\text{flat}} \ge t_c$，建立高计数率可瘫痪/非瘫痪死时间模型与谱线堆积判弃（PUR）准则。
 - [[chiral-geometry-tilted-axis-cranking-and-aplanarity]] — **倾斜轴推转（TAC）、3D手征三面体几何与非共面手征体积度规动力学**：基于 Frauendorf 2001 与 Petrache 2024 专著，在内禀参考系中解构短轴粒子 $\mathbf{j}_p$、长轴空穴 $\mathbf{j}_n$ 与中轴核心转动 $\mathbf{R}$ 构成的倾斜角动量三面体，推导非共面体积度规 $\mathcal{V}_{\text{chiral}} = |\mathbf{j}_p \cdot (\mathbf{R} \times \mathbf{j}_n)| / (|j_p||j_n||R|)$，阐明手征振动向静态手征转动的宏观量子相变机制与电磁孪生四项判决法典。
@@ -938,7 +944,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[nuclear-physics-standard-terminology-chinese-english]] — **低能核物理与核结构核心中英文标准术语与概念体系规范**：依据卢希庭《原子核物理（修订版）》与全国科技名词审定委员会，统一形变、集体运动、在束谱学与反应动力学的地道中文学术表达，为开题报告与中文期刊写作立标。
 - [[nuclear-detector-spectroscopy-wu-vs-wang-reconciliation]] — **实验核谱学探测技术指南：吴治华《原子核物理实验方法》与汪晓莲《粒子探测技术》视界解冲突与互补手册**：剖析低能束内谱学（keV 级极高能量分辨率、HPGe、$\mu 级梯形成形消除弹道亏损）与高能粒子物理（GeV、空间径迹、ns 级快速成形防堆积）的物理目标差异，彻底化解两书表观矛盾。
 - [[digital-pulse-processing-algorithms-nuclear-detectors]] — **现代半导体与闪烁体探测器数字脉冲处理算法实战**：推导数字极零相消、Jordanov 递归梯形滤波、滑动基线恢复与数字 CFD 恒比定时离散方程。
-- [[experimental-statistics-and-dual-root-determination]] — **实验物理统计分析、误差传播与多解/双根退化判决指南**：推导 Legendre 展开加权最小二乘法、$ 二次方程导致的混合比 $\delta(E2/M1)$ 双根退化机理与线偏振破除双根的联合似然检验。
+- [[experimental-statistics-and-dual-root-determination]] — 角分布的协方差拟合、混合比多解及偏振的区分能力。
 - `system/scripts/analysis/nuclear_analyzer.py` () — **实验物理跨设备零外部依赖 Python 分析工具链**：包含 , , ,  及其自动化测试套件 。
 
 ## Day30 课程收束与月度Prospectus
