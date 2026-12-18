@@ -772,6 +772,12 @@
       "contract": "outputs/plans/20261217-pado-cap/contract.json",
       "receipt": "outputs/plans/20261217-pado-cap/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-rmi-20261219",
+      "contract": "outputs/plans/20261219-pado-rmi/contract.json",
+      "receipt": "outputs/plans/20261219-pado-rmi/qa.local.json",
+      "active": true
     }
   ]
 }
