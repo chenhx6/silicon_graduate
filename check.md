@@ -1,7 +1,7 @@
 ---
 type: system-checklist
 graph-excluded: true
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Wiki 系统核查清单
@@ -116,6 +116,9 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 - [ ] 搜索已限定到 `knowledge/`、`system/`、`AGENTS.md`、`check.md`、`USER_GUIDE_DETAIL.md` 或明确目标文件；未无目的扫描 `.git/`、`.qmd/`、`.obsidian/`、`tmp/`、`raw/`、`outputs/`、`share_message/`、`__pycache__/`、`.pytest_cache/`。
 ## B. 原始证据完整性
 
+- [ ] 已对照原始输入核查数据处理，排除为美化图形或迎合预期结论而改值、删点、补点或隐藏分支的情况。校正与筛选有依据可查。
+- [ ] 原始计算或实验数据缺失时，已明确说明缺失项、可核验范围和对结论的影响。估算、插值与模拟数据已标明来源。
+- [ ] 按[科学数据处理原则](system/evidence-policy.md#科学数据处理与可追溯性)区分原始结果、数值投影等派生结果、统计结果和绘图显示变换。统计量可从显示变换前的数据复算。
 - [ ] `raw/` 只有本轮明确授权的 Agent 管理入口发生变化；`raw/zotero/wiki-inbox.bib` 与其他未授权 raw 文件未被修改、移动、重命名或删除。
 - [ ] 每个已摄入来源均记录 `raw_file` 与 `raw_sha256`。
 - [ ] 共用会议卷 PDF 的章级来源记录各自的 `raw_pdf_pages`（从 1 起的 PDF 页段，如 `52-73`）。同路径须同哈希，章间页段互不重叠，作品标识保持唯一。
