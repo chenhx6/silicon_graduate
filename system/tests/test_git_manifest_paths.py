@@ -1,5 +1,8 @@
 """Publication path boundaries, using isolated local repositories only."""
 import importlib.util
+from unittest.mock import patch
+from contextlib import redirect_stdout
+import io
 from pathlib import Path
 import subprocess
 import tempfile
@@ -73,6 +76,92 @@ class ManifestPaths(unittest.TestCase):
         other.mkdir()
         (other / '.git').write_text('gitdir: ../.git/worktrees/example\n')
         self.assertEqual(helper.repository_root(other), other)
+
+
+class OrderedPublication(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.origin = self.root / "remote.git"
+        self.git("init", "-q", "-b", "main")
+        self.git("init", "--bare", "-q", "-b", "main", str(self.origin))
+        self.git("remote", "add", "origin", str(self.origin))
+        self.base = self.commit("baseline")
+        self.git("push", "-q", "origin", "main")
+
+    def git(self, *args):
+        return subprocess.check_output(["git", "-C", str(self.root), *args], text=True).strip()
+
+    def commit(self, subject, name="笔记.md"):
+        file = self.root / name
+        file.parent.mkdir(exist_ok=True, parents=True)
+        file.write_text(subject + "\n")
+        self.git("add", "--", name)
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                 "commit", "-qm", subject)
+        return self.git("rev-parse", "HEAD")
+
+    def publish(self, **options):
+        with redirect_stdout(io.StringIO()):
+            return helper.publish_pending(self.root, **options)
+
+    def test_pushes_each_commit_and_resumes_after_rejection(self):
+        first = self.commit("first")
+        second = self.commit("second")
+        third = self.commit("third")
+        original = helper.run
+        attempts = []
+
+        def reject_second(root, *args, **kwargs):
+            if args[0] == "push" and "--dry-run" not in args:
+                attempts.append(args[-1])
+                if len(attempts) == 2:
+                    return subprocess.CompletedProcess(args, 1)
+            return original(root, *args, **kwargs)
+
+        with patch.object(helper, "run", side_effect=reject_second):
+            self.assertEqual(self.publish(dry_run=True), 0)
+            self.assertEqual(helper.remote_main(self.root), self.base)
+            self.assertEqual(self.publish(), 53)
+            self.assertEqual(helper.remote_main(self.root), first)
+            self.assertEqual(self.publish(), 0)
+            self.assertEqual(self.publish(), 0)
+        self.assertEqual(attempts, [f"{sha}:refs/heads/main" for sha in (first, second, second, third)])
+        self.assertEqual(helper.remote_main(self.root), third)
+
+    def test_no_jump_over_unfinished_or_private_commit(self):
+        completed = self.commit("done")
+        self.commit("WIP ingest: unfinished")
+        self.commit("later")
+        self.assertEqual(self.publish(), 54)
+        self.assertEqual(helper.remote_main(self.root), completed)
+
+    def test_rejects_new_commit_after_verification(self):
+        verified = self.commit("first")
+        self.commit("other task")
+        with self.assertRaisesRegex(ValueError, "HEAD changed"):
+            self.publish(expected_head=verified)
+        self.assertEqual(helper.remote_main(self.root), self.base)
+
+    def test_protected_path_in_earlier_commit(self):
+        self.commit("private", "raw/papers/x.pdf")
+        self.commit("later")
+        with self.assertRaisesRegex(ValueError, "protected raw"):
+            self.publish()
+        self.assertEqual(helper.remote_main(self.root), self.base)
+
+    def test_diverged_remote_and_merge(self):
+        self.git("switch", "-q", "-c", "other")
+        other = self.commit("other", "other.md")
+        self.git("push", "-q", "origin", "HEAD:main")
+        self.git("switch", "-q", "main")
+        self.commit("local")
+        self.assertEqual(self.publish(), 51)
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                 "merge", "-q", "--no-edit", "other")
+        self.assertEqual(self.publish(), 51)
+        self.assertEqual(helper.remote_main(self.root), other)
 
 
 if __name__ == '__main__':

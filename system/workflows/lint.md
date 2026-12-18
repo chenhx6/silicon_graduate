@@ -9,33 +9,17 @@ updated: 2026-12-16
 
 ## 自动入口
 
-默认从仓库根目录运行：
+从仓库根目录核对本轮暂存清单后执行一次合并预检。
 
-```powershell
-python system/scripts/wiki_lint.py --fail-on error
-python3 system/scripts/wiki_boundary_check.py --root .
-python3 system/scripts/wiki_automation_preflight.py --root .
-python3 system/scripts/wiki_archive_gate.py check --root . --changed
+```bash
+python3 system/scripts/wiki_automation_preflight.py --staged --lint
 ```
 
-规则由 `system/lint-config.json` 声明，实现位于 `system/scripts/wiki_lint.py`。脚本只依赖 Python 标准库。
+若还要检查 Git 忽略的清单，改用 `--lint -- PATH ...` 显式列齐任务文件。合并入口复用同批同版本文件的 SHA-256，覆盖路径、来源、附件、清单、关联报告及结构检查。错误阻止发布。按实际影响核实新增警告。
 
-常用变体：
+单独排查用 `python3 system/scripts/wiki_lint.py -- PATH ...`。`--staged` 只选暂存文件，默认 `--changed` 选择 Git 可见的知识和系统改动。空范围保持为空。日常解析当前页面的链接时只列出目标文件名并读取必要索引。规则见 `system/lint-config.json`。测试按受影响模块运行。
 
-```powershell
-python system/scripts/wiki_lint.py --fail-on warning
-python system/scripts/wiki_lint.py --format json --output outputs/lint-report.json
-python -m unittest discover -s system/tests -p "test_*.py" -v
-```
-
-退出码只表示是否达到 `--fail-on` 阈值。默认 error 阻止提交。Codex 按具体问题核实 warning/info，历史标注统计仅供追溯。
-
-路径契约检查先于普通 lint：`wiki_boundary_check.py` 只读确认六类目录、`outputs/plans/`、知识迁移状态和 QMD collection；失败时摄入与每日学习 safe-suspend。它不扫描或修改 raw 原始内容。
-
-automation preflight 还自动执行研究材料归档门：本轮来源、已登记持续检查的来源和
-新格式清单中的 raw 原件缺失、哈希不匹配或路径越界会失败。`--full` 另行盘点全库
-历史缺口；旧下载回执会单列，不被认证为新格式归档清单。详见
-`system/workflows/research-archive.md`。
+仅明确全库审计运行 `python3 system/scripts/wiki_automation_preflight.py --full --lint`，核对所有来源、历史学习清单、注册报告、跨页重复、孤页和 QMD 范围。若需单独的完整结构报告，可用 `wiki_lint.py --full --format json --output tmp/lint-report.json`。归档规则见 [研究材料留档](research-archive.md)。
 
 ## 检查层级
 

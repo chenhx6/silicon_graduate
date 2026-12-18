@@ -24,7 +24,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from wiki_knowledge_writeback import snapshot_knowledge, validate_writeback
+from wiki_knowledge_writeback import knowledge_blobs, snapshot_knowledge, validate_writeback
 from wiki_learning_deadline import (
     find_active_learning_receipt,
     resolve_baseline_knowledge,
@@ -816,6 +816,7 @@ def validate_durable_knowledge(
     report_path: Path,
     root: Path,
     knowledge_before: dict[str, str] | None = None,
+    *, git_blobs: bool = False,
 ) -> dict[str, Any]:
     """Validate the structured report-to-knowledge writeback contract."""
 
@@ -823,20 +824,27 @@ def validate_durable_knowledge(
         report_path,
         root,
         before=knowledge_before,
+        after=knowledge_blobs(root) if git_blobs else None,
         allow_not_applicable=False,
     )
 
 
-def run_preflight(root: Path) -> dict[str, Any]:
+def run_preflight(root: Path, paths: list[str] | None = None) -> dict[str, Any]:
+    scope = ["--lint", "--", *paths] if paths else ["--capabilities-only"]
     result = subprocess.run(
-        [sys.executable, "system/scripts/wiki_automation_preflight.py", "--root", str(root)],
+        [sys.executable, "system/scripts/wiki_automation_preflight.py", "--root", str(root), *scope],
         cwd=root,
         text=True,
         capture_output=True,
         check=False,
     )
+    try:
+        lint = json.loads(result.stdout).get("lint")
+    except (ValueError, AttributeError):
+        lint = None
     return {
         "exit": result.returncode,
+        "lint": lint,
         "stdout_tail": result.stdout[-3000:],
         "stderr_tail": result.stderr[-1000:],
     }
@@ -950,21 +958,17 @@ def run_checks(
     report_before: str | None = None,
     knowledge_before: dict[str, str] | None = None,
     day_index: int | None = None,
+    *, git_blobs: bool = False,
 ) -> dict[str, Any]:
-    preflight = run_preflight(root)
-    lint = subprocess.run(
-        [sys.executable, "system/scripts/wiki_lint.py", "--fail-on", "error", "--no-git"],
-        cwd=root,
-        text=True,
-        capture_output=True,
-        check=False,
-    )
+    durable_knowledge = validate_durable_knowledge(report_path, root, knowledge_before, git_blobs=git_blobs)
+    paths = [report_path.resolve().relative_to(root.resolve()).as_posix(), *durable_knowledge["changed_paths"]]
+    preflight = run_preflight(root, paths)
     diff = subprocess.run(
-        ["git", "diff", "--check"], cwd=root, text=True, capture_output=True, check=False
+        ["git", "--literal-pathspecs", "diff", "--check", "HEAD", "--", *paths],
+        cwd=root, text=True, capture_output=True, check=False
     )
     report_after = report_signature(report_path)
     report_validation = validate_report(report_path)
-    durable_knowledge = validate_durable_knowledge(report_path, root, knowledge_before)
     curriculum_coverage = (
         validate_curriculum_coverage(report_path, day_index)
         if day_index is not None
@@ -978,8 +982,8 @@ def run_checks(
         "report_missing_headings": report_validation["missing_headings"],
         "durable_knowledge": durable_knowledge,
         "curriculum_coverage": curriculum_coverage,
-        "lint_exit": lint.returncode,
-        "lint_tail": lint.stdout[-2000:] if lint.stdout else lint.stderr[-2000:],
+        "lint_exit": int(bool(preflight["lint"]["errors"])) if preflight.get("lint") else None,
+        "lint_tail": json.dumps(preflight.get("lint"), ensure_ascii=False)[-2000:],
         "git_diff_check_exit": diff.returncode,
         "git_diff_check_tail": diff.stdout[-1000:] + diff.stderr[-1000:],
     }
@@ -1304,7 +1308,8 @@ def resume_running_receipt(paths: Paths, receipt_path: Path, args: argparse.Name
             if datetime.now(TIMEZONE) < schedule_deadline:
                 time_module.sleep(2)
 
-        checks = run_checks(root, report_path, report_before, knowledge_before, day_index=day_index)
+        checks = run_checks(root, report_path, report_before, knowledge_before, day_index=day_index,
+                            git_blobs=baseline_provenance.get("git_blobs", False))
         coverage = checks.get("curriculum_coverage") or {}
         coverage_valid = bool(coverage.get("valid"))
         requested_card_complete = day_index in coverage.get("completed_day_indices", [])
@@ -1480,10 +1485,8 @@ def finalize_interactive_closeout(paths: Paths, receipt_path: Path) -> int:
     if deadline_info["is_override"] and clock_state.get("deadline_override_sha256") != deadline_info["override_sha256"]:
         raise RuntimeError("run-local clock ledger is not bound to the user deadline override")
 
-    preflight = run_preflight(root)
-    if preflight["exit"] != 0:
-        raise RuntimeError("automation preflight failed during interactive closeout: " + preflight["stderr_tail"])
-    checks = run_checks(root, report_path, None, knowledge_before, day_index=day_index)
+    checks = run_checks(root, report_path, None, knowledge_before, day_index=day_index,
+                        git_blobs=baseline_provenance.get("git_blobs", False))
     coverage = checks.get("curriculum_coverage") or {}
     coverage_valid = bool(coverage.get("valid"))
     requested_card_complete = day_index in coverage.get("completed_day_indices", [])
@@ -1787,14 +1790,16 @@ def main() -> int:
                 write_json_atomic(run_dir / "run.json", receipt)
                 print(json.dumps(receipt, ensure_ascii=False, indent=2))
                 return 3
-            knowledge_before = snapshot_knowledge(root)
+            git_blobs = (root / ".git").exists()
+            knowledge_before = knowledge_blobs(root) if git_blobs else snapshot_knowledge(root)
+            baseline_key = "knowledge_git_blobs_before" if git_blobs else "knowledge_sha256_before"
             write_json_atomic(run_dir / "baseline.json", {
                 "schema_version": 1, "kind": "runner-entry-baseline",
                 "run_id": run_id, "run_date": run_date, "day_index": day_index,
                 "observed_at": datetime.now(TIMEZONE).isoformat(),
                 "report_existed_before": report_before is not None,
                 "report_signature_before": report_before,
-                "knowledge_sha256_before": knowledge_before,
+                baseline_key: knowledge_before,
             })
             prompt = render_prompt(
                 paths,
@@ -1968,6 +1973,7 @@ def main() -> int:
                 report_before,
                 knowledge_before,
                 day_index=day_index if args.mode == "daily-learning" else None,
+                git_blobs=git_blobs,
             )
             coverage = checks.get("curriculum_coverage") or {}
             coverage_valid = args.mode != "daily-learning" or bool(coverage.get("valid"))

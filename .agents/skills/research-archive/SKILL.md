@@ -19,10 +19,7 @@ the source.
 ## Workflow
 
 Before acquiring a work, use `python3 system/scripts/wiki_lookup.py find --mode cite`
-with its DOI, arXiv ID or title. After durable writes and verification, pass the
-changed repository-relative paths to `python3 system/scripts/wiki_refresh.py notify`.
-Use the [shared query workflow](../../../system/workflows/query.md) to reconcile
-the catalogue and bibliography within the authorized maintenance scope.
+with its DOI, arXiv ID or title. For an authorized ingest, pass the changed source pages, originals and manifests together to `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...`. Use `notify` only to queue work. See the [shared query workflow](../../../system/workflows/query.md).
 
 1. Choose a stable `raw/` destination before downloading or generating a
    source-dependent artifact.
@@ -49,24 +46,8 @@ the catalogue and bibliography within the authorized maintenance scope.
    archived path and set `raw_sha256` for a single-file source. For a
    collection, point `raw_file` to its manifest, record the manifest's own
    `raw_sha256`, and cite exact file entries in the notes.
-   For newly registered sources also set `archive_required: true`; these
-   sources are rechecked even after their Markdown page is committed.
-5. Run the archive gate before claiming the source was ingested:
-
-   ```bash
-   python3 system/scripts/wiki_archive_gate.py check --root . -- path/to/source.md path/to/manifest.json
-   ```
-
-   For a final repository check:
-
-   ```bash
-   python3 system/scripts/wiki_archive_gate.py check --root . --full
-   ```
-
-   The normal bounded publication check is `check --root . --changed`.
-   It runs automatically through `wiki_automation_preflight.py`, which the
-   daily runner and Git publication helper already call, and through the
-   explicit `after-edit` and `session-summary` lifecycle checks.
+   Set `archive_required: true` for new sources. Verify their originals and attachments when the task touches those records and during an explicit full audit.
+5. Use `python3 system/scripts/wiki_automation_preflight.py --staged --lint` once for the task. Include ignored manifests by using `--lint -- PATH ...` with the complete task list instead. The combined check covers source pages, linked originals, manifests and related reports. For a standalone diagnosis use `wiki_archive_gate.py check -- PATH ...`. Reserve `check --full` for explicit repository-wide audits.
 
 6. If the gate fails, report the missing path or hash mismatch and keep the
    source at its evidence boundary. Do not replace a missing artifact with a

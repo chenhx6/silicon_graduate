@@ -74,6 +74,46 @@ class WikiAutomationPreflightTests(unittest.TestCase):
         self.assertFalse(payload["archive_gate"]["ok"])
         self.assertEqual(payload["write_probes"], [])
 
+    def test_history_and_other_work_are_outside_the_task(self):
+        source = self.tmp / "knowledge/sources/old.md"
+        source.parent.mkdir()
+        source.write_text("---\ntype: source\narchive_required: true\nraw_file: raw/missing.pdf\n---\n")
+        def git(*args):
+            subprocess.run(["git", "-C", str(self.tmp), *args], check=True, capture_output=True)
+        git("add", "knowledge")
+        git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "base")
+        self.assertTrue(self.invoke()[1]["ok"])
+        self.assertFalse(self.invoke("--full")[1]["archive_gate"]["ok"])
+        source.write_text(source.read_text() + "other task\n")
+        page = "knowledge/projects/a130-thesis-evidence-matrix.md"
+        (self.tmp / page).write_text("# changed\n")
+        git("add", page)
+        for args in [("--", page), ("--staged",)]:
+            result, payload = self.invoke(*args)
+            self.assertEqual(result.returncode, 0, payload)
+            self.assertEqual(payload["selected_files"], 1)
+            self.assertEqual(payload["archive_gate"]["checked_sources"], [])
+        self.assertFalse(self.invoke("--changed")[1]["ok"])
+        (self.tmp / page).write_text("# further edit\n")
+        self.assertIn("staged files differ", self.invoke("--staged")[1]["error"]["message"])
+
+    def test_only_a_related_broken_receipt_blocks_publication(self):
+        registry = self.tmp / "system/report-contracts/registry.json"
+        registry.parent.mkdir()
+        contract = "system/report-contracts/sample.json"
+        receipt = "tmp/sample.json"
+        page = "knowledge/projects/a130-thesis-evidence-matrix.md"
+        entry = {"id": "sample", "contract": contract, "receipt": receipt}
+        registry.write_text(json.dumps({"schema": "wiki-report-registry-v1", "reports": [entry]}))
+        (self.tmp / contract).write_text(json.dumps({"artifacts": [{"path": page}], "checks": []}))
+        (self.tmp / receipt).write_text("{}")
+        self.assertEqual(self.invoke("--", "system/other.py")[1]["report_gate"]["reports"], [])
+        for name in (page, receipt, contract, "system/report-contracts/registry.json"):
+            self.assertFalse(self.invoke("--", name)[1]["report_gate"]["ok"], name)
+        (self.tmp / contract).unlink()
+        (self.tmp / receipt).write_text(json.dumps({"artifacts": {"source": {"path": page}}}))
+        self.assertFalse(self.invoke("--", page)[1]["report_gate"]["ok"])
+
 
 if __name__ == "__main__":
     unittest.main()

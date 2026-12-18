@@ -137,6 +137,7 @@ def scan_boundary(
     root: Path,
     *,
     check_qmd_enabled: bool = True,
+    paths: Sequence[str] | None = None,
     qmd_runner: Callable[[Sequence[str], Path], tuple[int, str, str]] | None = None,
 ) -> dict[str, Any]:
     """Return a JSON-serializable boundary report without changing the tree."""
@@ -157,7 +158,10 @@ def scan_boundary(
         errors.append(_issue("LEGACY_PATH_PRESENT", directory, "legacy path is not canonical; use outputs/plans/ and remove only with explicit user direction"))
 
     root_scratch = []
+    selected = None if paths is None else set(paths)
     for child in sorted(root.iterdir()) if root.is_dir() else ():
+        if selected is not None and child.name not in selected:
+            continue
         name = child.name.lower()
         if (
             name in {"nul", "scratch"}
@@ -172,6 +176,8 @@ def scan_boundary(
 
     checks["moved_knowledge"] = {}
     for old, new in MOVED_KNOWLEDGE.items():
+        if selected is not None and not selected.intersection((old, new)):
+            continue
         old_exists = (root / old).exists()
         new_exists = (root / new).exists()
         checks["moved_knowledge"][old] = {"old_exists": old_exists, "canonical": new, "canonical_exists": new_exists}
@@ -184,7 +190,10 @@ def scan_boundary(
     output_unknown: list[str] = []
     output_knowledge_pages: list[str] = []
     if outputs.is_dir():
+        categories = {Path(name).parts[1] for name in paths or [] if name.startswith("outputs/")}
         for child in outputs.iterdir():
+            if selected is not None and child.name not in categories:
+                continue
             if child.name.startswith("."):
                 continue
             if child.is_dir() and child.name not in OUTPUT_ROOTS and not (
@@ -192,7 +201,10 @@ def scan_boundary(
                 or child.name.startswith("high-spin")
             ):
                 output_unknown.append(_relative(root, child))
-        for path in outputs.rglob("*.md"):
+        candidates = outputs.rglob("*.md") if paths is None else (
+            root / name for name in paths if name.startswith("outputs/") and name.endswith(".md")
+        )
+        for path in candidates:
             page_type = _frontmatter_type(path)
             if page_type in KNOWLEDGE_PAGE_TYPES:
                 relative = _relative(root, path)
@@ -229,8 +241,17 @@ def main() -> int:
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--json", action="store_true", help="emit JSON (default is also JSON for automation)")
     parser.add_argument("--skip-qmd", action="store_true", help="skip the optional QMD collection probe")
-    args = parser.parse_args()
-    result = scan_boundary(args.root, check_qmd_enabled=not args.skip_qmd)
+    parser.add_argument("--full", action="store_true", help="inspect every historical output")
+    parser.add_argument("paths", nargs="*")
+    args = parser.parse_intermixed_args()
+    if args.full and args.paths:
+        parser.error("--full cannot be combined with task paths")
+    if __package__:
+        from .wiki_scope import git_changes, task_paths
+    else:
+        from wiki_scope import git_changes, task_paths
+    paths = None if args.full else task_paths(args.root, args.paths or git_changes(args.root))
+    result = scan_boundary(args.root, check_qmd_enabled=not args.skip_qmd, paths=paths)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if result["ok"] else 1
 

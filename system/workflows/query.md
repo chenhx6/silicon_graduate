@@ -28,9 +28,9 @@ python3 system/scripts/wiki_lookup.py find --path knowledge/sources/yamazaki-196
 1. 核对 `scope`、`freshness` 和 `pages`。从最相关段落回读方法、项目和失败记录，提出哪些输入、符号、模型条件或反例会改变本次判断。`related-author` 用于同作者消歧，`counter-candidate` 是反证线索。改变过的文件以当前内容为准。
 2. 用 `works` 核实原件身份、可读性、哈希和引用键。主题查询为控制开销只主动核查首个相关原件，`candidate-not-checked` 须按 source 路径再查。`collection` 需打开清单逐件定位。涉及精确公式、数据和引用时回到实际原页。未核清的同名文件保留候选。
 3. 根据 `gaps` 和实际证据指出缺的是输入、原件、版本、独立证据还是新进展。按需主动联网，说明新增材料怎样补足或修正已有结论。普通问答可简洁地把判断依据写在结论旁。对子任务传递已查位置和仍需验证的假设。
-4. 获准研究按原有证据流程记录有效增量、失败原因和可复用条件。原件或知识页落盘时通知观察器。写作前核对共用书目和当前稿件引用。
+4. 获准研究按证据流程记录有效增量、失败原因和可复用条件。按本轮文件清单更新检索与书目。写作前核对本稿引用。
 
-`UserPromptSubmit` 只提供最多五条路径、行号和命中原因。`Stop` 根据本轮可见的成功工具调用记载观测顺序。`tmp/wiki-lookup/` 的摘要保留七天，缺失轨迹标为 unknown。`order` 表示整轮顺序，`targeted` 按作者年份提示单篇文献的先后，需回看实际动作消歧。命令访问记录不能证明主张已核实。项目钩子尚未启用、超时或上下文续接时直接执行上面的入口。命令行 `find` 和实际新增的 `notify` 会唤醒观察器。
+`UserPromptSubmit` 只提供最多五条路径、行号和命中原因。`Stop` 根据本轮可见的成功工具调用记载观测顺序。`tmp/wiki-lookup/` 的摘要保留七天，缺失轨迹标为 unknown。`order` 表示整轮顺序，`targeted` 按作者年份提示单篇文献的先后，需回看实际动作消歧。命令访问记录不能证明主张已核实。项目钩子尚未启用、超时或上下文续接时直接执行上面的入口。命令行 `find` 唤醒已登记的知识页更新，`notify` 仅登记路径。
 
 普通 Wiki 问答以直接回答、必要 inline evidence links 和证据边界为目标，不默认执行完整持续学习闭环，不自动追加迁移案例、失效检验、反向检验或研究问题，也不自动创建或默认检索 provisional research reasoning。
 
@@ -137,17 +137,11 @@ qmd.cmd get "qmd://nuclear-knowledge/synthesis/example.md"
 
 ### 3.4 索引维护
 
-`python3 system/scripts/wiki_refresh.py notify` 后接刚写入的仓库相对路径列表。`wake` 启动有限期观察，自动核对手工变更。`reconcile --dry-run` 只看差异，`reconcile` 补查积压，授权维护和写作使用 `reconcile --maintain-bib`。用 `python3 system/scripts/wiki_citation_key.py check` 核对书目。处理失败的分项和待生成向量留在队列，查 `.agents/local-literature/refresh-status.json` 及实际 `qmd status`。普通问答可排队书目任务。写作和归档遵守[书目约定](../zotero-integration.md)。
+授权摄入或写作后，将本轮知识页、原件、清单的仓库相对路径合并执行一次 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...`。移动文件同时列出新旧路径。无需书目维护时省略 `--maintain-bib`。`--dry-run` 查看差异。稿件核引用 `wiki_citation_key.py check --manuscript PATH`。
 
-`knowledge/` 有实质修改后，QMD refresh 可按任务价值判断。普通单篇摄入不强制 embed；批量摄入、多篇完成、用户明确要求刷新，或大型 project/synthesis 依赖最新检索时运行：
+`notify PATH ...` 只登记待办，`wake` 只唤醒已登记的知识页检索更新。命令行 `reconcile` 省略路径时展示待办数量。显式 `--pending` 处理积压，`--qmd` 集中更新 QMD 和向量。失败项留在队列，可根据 `.agents/local-literature/refresh-status.json` 重试相应路径。普通查询按需回读实时来源。
 
-```powershell
-qmd.cmd update
-qmd.cmd embed -c nuclear-knowledge
-qmd.cmd status
-```
-
-若本轮 deferred，最终复盘写明 `QMD refresh deferred`、原因和建议补跑时机。增量 `embed` 只处理新建或变化内容。`qmd pull` 仅下载/校验 embedding、generation 和 reranking 模型；正常查询与日常知识更新不需要重复运行。禁止使用 `qmd update --pull`，因为 Git 获取、冲突处理和用户工作树保护必须由显式 Git 工作流负责。
+仅完整维护使用 `reconcile --full` 发现全部变化并重建馆藏，获授权后加 `--maintain-bib` 处理全库书目。`qmd pull` 仅用于模型维护。Git 同步按发布流程执行。详见[书目约定](../zotero-integration.md)。
 
 ## 4. 回答要求
 

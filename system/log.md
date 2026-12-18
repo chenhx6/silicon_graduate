@@ -8220,3 +8220,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 按用户给定版本保存概率章，核对并复用统计章，登记两条独立章节书目。[原件清单](../raw/papers/gpt/query/20261218-pdg-probability-statistics/manifest.json)与两页来源通过逐项归档核查。
 - [在束 γ 谱统计方法](../knowledge/methods/gamma-spectroscopy-counting-and-inference.md)收录条件计数、共享事件、区间与混合比算例。核对教材和原论文，订正无偏性、正则化、置信水平及双根比较条件。文档公式检查和 Wiki lint 通过。
+
+## [2026-12-18 18:56 UTC] system | 按任务维护与顺序发布
+
+- [日常检查](../check.md#h-git-write-entry--commit--push-preflight)合并路径、来源归档、关联报告和 lint，按文件版本复用哈希。全库审计与馆藏重建改为显式触发。
+- 检索和书目按路径增量更新，定时学习按 Git 文件标识核对写回。发布工具逐个推送已完成的提交，按远端确认位置恢复。

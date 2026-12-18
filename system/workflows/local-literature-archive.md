@@ -15,9 +15,7 @@ updated: 2026-12-16
 ## 内部接口与存储
 
 日常发现从[统一查询入口](query.md)开始。原件目录和实时知识页共同参与查重。
-明确新增、移动、修订或删除时以 `wiki_refresh.py notify` 逐路径登记。会话观察和
-启动对账补齐手工变化。增量更新合并旧根和已知原件，按版本确认成功的工作。
-执行 `python3 system/scripts/wiki_refresh.py reconcile --dry-run` 检查待处理项。
+对明确新增、移动、修订或删除的路径执行 `python3 system/scripts/wiki_refresh.py reconcile -- PATH ...`。移动时传入新旧路径，授权更新书目时加 `--maintain-bib`。只登记待办用 `notify`。`wake` 仅唤醒待更新的知识页检索。全库清点限显式 `inventory` 或 `reconcile --full`。
 索引过期时直接核查当前文件，文件名、引文 DOI 和清单中相邻成员只作身份线索。
 
 执行入口为 `system/scripts/local_literature_archive.py`；命令均输出 JSON，
@@ -56,9 +54,7 @@ updated: 2026-12-16
 勘误用 `role: erratum` 和 `parent_work_key` 建立纠错关联，同时保留其独立source/DOI。
 只有确认同一作品才使用共同 `work_key`；不能用模糊相似度覆盖身份冲突。
 
-- `.agents/local-literature/catalog.json` 与 `index.sqlite` 是本地、Git 忽略、可重建的
-  目录与查询缓存；不得提交、发布或成为身份消歧的唯一凭据。重建须保留可重放的
-  override 依据与稳定身份映射，不静默丢弃人工消歧。忽略规则由主实现集成维护。
+- `.agents/local-literature/catalog.json` 保存上次建库快照，`index.sqlite` 以事务更新关联作品、版本和检索数据。读当前状态用统一检索入口或 `load_catalog()`。首次按路径建库仅覆盖已登记材料。完整清点合并增量，保留作品编号和消歧依据。缓存由 Git 忽略，具体身份仍须核对原件。
 - `tmp/local-literature/` 可存提取 scratch；不保存唯一原件或学习记录。
 - 默认范围是 `raw/papers/`、`raw/books/`、`raw/theses/`、`raw/reports/`、
   `raw/notes/`，以及既有 source/manifest 明确指向且位于允许范围的原件。

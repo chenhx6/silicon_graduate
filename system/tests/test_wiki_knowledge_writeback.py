@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,7 +11,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "system" / "scripts"))
 
-from wiki_knowledge_writeback import snapshot_knowledge, validate_writeback  # noqa: E402
+from wiki_knowledge_writeback import knowledge_blobs, snapshot_knowledge, validate_writeback  # noqa: E402
 
 
 class KnowledgeWritebackTests(unittest.TestCase):
@@ -30,6 +31,28 @@ class KnowledgeWritebackTests(unittest.TestCase):
             encoding="utf-8",
         )
         self.report = self.root / "outputs" / "learning-daily" / "2026-09-23.md"
+
+    def test_blob_baseline_tracks_staged_unstaged_untracked_deleted_and_committed_pages(self):
+        def git(*args):
+            subprocess.run(["git", "-C", str(self.root), "-c", "user.name=Test", "-c",
+                            "user.email=test@example.org", *args], check=True, capture_output=True)
+        git("init", "-q")
+        git("add", "--", "knowledge")
+        git("commit", "-qm", "base")
+        before = knowledge_blobs(self.root)
+        self.assertEqual(len(before), 2)
+        self.page.write_text("task edit\n")
+        edited = knowledge_blobs(self.root)
+        self.assertNotEqual(before, edited)
+        git("add", "--", "knowledge")
+        self.assertEqual(knowledge_blobs(self.root), edited)
+        git("commit", "-qm", "task")
+        self.assertEqual(knowledge_blobs(self.root), edited)
+        self.source.unlink()
+        new = self.source.with_name("new page.md")
+        new.write_text("new page\n")
+        self.assertEqual(set(knowledge_blobs(self.root)),
+                         {"knowledge/projects/example.md", "knowledge/sources/new page.md"})
 
     def write_report(self, status: str) -> None:
         block = {

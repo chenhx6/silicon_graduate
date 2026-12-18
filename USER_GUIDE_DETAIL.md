@@ -96,8 +96,7 @@
 Codex 会先查已有研究、计算条件和反例，再沿来源核实相关原页。已有证据不足、需要查新
 或核对勘误时继续联网。回答应体现旧研究怎样改变本次判断。执行细节见[查询工作流](system/workflows/query.md)。
 
-运行中的 Codex 通过提示和结束事件唤醒有限时长的观察器。手工改动在观察期间或下次
-唤醒时补查。写作默认用 `raw/zotero/wiki-auto-generated.bib`，通过作品身份查引用键，
+提示事件只唤醒已登记的知识页更新。手工修改后按实际路径执行 `wiki_refresh.py reconcile -- PATH ...`，摄入时加 `--maintain-bib`。写作默认用 `raw/zotero/wiki-auto-generated.bib`，通过作品身份查引用键，
 出处页、实际版次和引用范围逐项核准。维护及差异解释见[书目说明](system/zotero-integration.md)。
 
 Codex CLI 在 `/hooks` 中逐条核准新增或更新的项目钩子。`UserPromptSubmit` 和 `Stop` 下，`documents_qa_hook.py` 负责文档增量检查，`wiki_lookup_hook.py` 负责研究检索提示和观察。日常文档检查只处理有变化的 Markdown、TeX 内容。整份报告使用独立的交付验收流程。
@@ -179,9 +178,9 @@ Wiki 可在不同操作系统和 AI 工具环境中使用；`.codex/`、`.obsidi
 
 任何写任务第一次写入前建立 dirty baseline，区分本轮授权、明确承接 WIP、受保护的任务前修改和 unresolved overlap。后续发现新的必要关联文件时，只在该文件第一次写入前执行 file-entry gate；不要求每次编辑后重跑全量脚本。跨会话或 safe suspend 恢复时重新建立 baseline，并用 handoff、queue、分支/commit 和实际 diff 恢复归属。
 
-已有 pending WIP commit 与仍留在 Git index 的 staged 文件不同：commit 不会自动混入当前 commit，任务前 staged 文件却会。write-entry 和 commit preflight 必须检查完整 cached name/stat；无关 staged 内容不得混入本轮，也不得在归属不明时擅自 unstage。若治理允许且归属明确，可先安全保存到所属 WIP；否则暂停并询问用户。
+提交前对照本轮清单核对整个暂存区，保留他人工作。按 [Git 检查清单](check.md#h-git-write-entry--commit--push-preflight) 运行一次任务预检，提交后核对文件和树。`python3 system/scripts/git/git20260905.py --push-pending` 逐个推送已完成的提交，逐步确认远端位置。
 
-统一脚本 `system/scripts/clean_knowledge_eol_dirty.py` 只处理 tracked knowledge Markdown 的 LF/CRLF-only worktree dirty state，不忽略普通行尾空格、Markdown 双空格或 Tab。exit code `0` 表示清理流程成功，`1` 表示 substantive/mixed/unsafe 状态仍需按 baseline 和授权范围分类，`2` 表示脚本或 Git 错误并停止写操作。脚本不审批科学修改，也不替代 pending-WIP overlap 判断。
+只有明确的行尾维护任务才运行 `system/scripts/clean_knowledge_eol_dirty.py`。先用 `--dry-run` 识别 LF/CRLF 差异，保留实质内容和已暂存修改。
 
 `system/review-history.md` 仅追溯真实结束的人工审核轮次。可按用户实际意见和范围追加记录，结束语义不明确时保留原始批注。相关提交可记录 `review commit message`，提交 hash 和推送状态见任务回执。普通维护不回填历史。
 

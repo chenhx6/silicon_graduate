@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 显式检查与钩子按内容哈希、路径、检查范围、规则和工具身份共享通过记录。检查复用行为时，核对 `execution.reuse` 与文件清单，确认修改后的文件会重查，静态和增量结果仅覆盖实际已检范围。
 
-归档编辑 hook 核验指定或 Git 发现的归档相关变动。发布预检同时复核全库已登记的必归档来源、归档清单与生效的报告回执。
+以下清单按任务取用。日常只检查本次文件及直接依赖，包括来源所指的原件、清单、附件、关联报告和指定稿件。全库维护按目标显式启用 `--full`。空集合直接结束，旧警告在其所属任务处理。
 旧清单引用已修订的研究输入时，按[版本登记](system/archives/input-versions.json)核对现行文件哈希及历史快照的原哈希和大小。
 
 Git 基线整理另核对：长期知识、可复用脚本和已整理交付物显式暂存；
@@ -27,27 +27,17 @@ Git 基线整理另核对：长期知识、可复用脚本和已整理交付物�
 
 PDM 软件基线另核对 `raw/code/PDM/{GUI,analysis}/` 白名单：跟踪源码、测试、公开示例、文档及无输出 Notebook；数组、计算结果、历史快照、dist 和缓存仍忽略。历史清单中的代码依赖必须指向经原哈希验证的固定快照；保存前版清单和引用迁移记录，不以更新哈希掩盖代码版本变化，不放宽归档门。
 
-在仓库根目录运行：
+日常发布在暂存清单核对后运行一次合并检查。
 
 ```bash
-python system/scripts/wiki_lint.py --fail-on error
-python3 system/scripts/wiki_boundary_check.py --root .
-python3 system/scripts/wiki_automation_preflight.py --root .
+python3 system/scripts/wiki_automation_preflight.py --staged --lint
 ```
 
-- exit code `0`：没有达到失败阈值的问题；
-- exit code `1`：存在 error，提交前必须处理；
-- `--fail-on warning`：临时采用更严格阈值；
-- `--format json --output outputs/lint-report.json`：生成机器可读报告；
-- Gitee `chx6/silicon_graduate` 是维护远端；GitHub 仅作为镜像，不作为本仓库维护或 CI 入口。
+若任务含被忽略的原件清单，改用 `--lint -- PATH ...` 列齐本轮路径。`--changed` 包含 Git 可见的改动，只适合已确认全部变动均属于本任务的工作树。合并检查覆盖目录边界、归档、关联报告、结构和受保护书目。遇到错误只重检修正项及直接依赖。
 
-修改 lint 脚本或配置后还要运行：
+单项诊断用 `wiki_lint.py -- PATH ...`。终端看摘要，详细结果按需用 `--format json --output tmp/lint-report.json` 保存。脚本改动运行相关测试模块。仅全库维护按需执行 `wiki_automation_preflight.py --full --lint`、`wiki_refresh.py reconcile --full --maintain-bib` 或全套测试。全局统计以完整 lint 为准。
 
-```bash
-python -m unittest discover -s system/tests -p "test_*.py" -v
-```
-
-自动 lint 覆盖结构、链接、哈希、字段、A/Z/N、可解析的中子蒸发反应道和 Git 边界。`GOVERNANCE` 列出主张和来源字段缺口。历史计数仅供追溯。Codex 独立判断证据强度、来源依赖、物理等价性及问答和论文措辞。
+自动 lint 覆盖结构、链接、哈希、字段、A/Z/N、可解析的中子蒸发反应道和 Git 边界。Codex 根据直接证据、来源独立性和误差判断科学结论。
 
 `wiki_boundary_check.py` 是路径契约的只读机器门：检查 `raw/`、`knowledge/`、`outputs/`、`system/`、`tools/`、`tmp/` 存在，拒绝重新创建 `docs/plans/`，确认已迁移知识页不留在 `outputs/`，并核验 QMD `nuclear-knowledge` 只指向 `knowledge/**/*.md`。边界检查失败时，摄入和每日学习必须 safe-suspend；它不读取、修改或批量扫描 raw 内容。
 
@@ -100,8 +90,8 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 - [ ] Farmer 使用 rollout 的实际 thread `id`；旧格式缺 `id` 才回退 `session_id`，未把子代理的父 `session_id` 当作自身。父/子/兄弟事件分开；v2 子故障向父线程通知后由原生协作续接，同事件最多一个 pending；`notLoaded` 不等于失败，排队成功另核真实执行。
 - [ ] 历史子故障的父线程未处于当前 `task_started` 时不唤醒父任务，标为 `parent-inactive`；completed/cancelled父任务不因监控身份修正被批量重开。
 - [ ] Hook 只通过 `system/scripts/wiki_hook.py` 显式调用；输入按数据处理，未自动修改 Codex 配置、source/eval 目标文件或执行外部安装器。
-- [ ] 论文、学位论文、网页快照、图片、私有数据和其它 source-dependent 材料均已在 `raw/` 留档；source 页的 `raw_file`/`raw_sha256` 和集合 `manifest.json` 通过 `python3 system/scripts/wiki_archive_gate.py check --root . --changed`，新来源登记 `archive_required: true`；全库 `--full` 缺口单列，未冒称已全部归档。
-- [ ] 创建分支、提交、fetch 或 push 前运行 `python3 system/scripts/wiki_automation_preflight.py --root .`；不依赖 PowerShell、ACL、运行时 marker 或项目 sandbox profile。
+- [ ] 本次来源的 `raw_file`、`raw_sha256`、附件和集合清单已通过 H2 归档检查。原件身份或路径有误会阻止发布。
+- [ ] 预检结果与本轮提交文件、内容版本一致。
 - [ ] 定时任务正文未通过 shell、补丁或文件 API 读写 Codex 宿主 automation memory、global state、sandbox state 或任何 Wiki 外文件；宿主状态仅由 Codex automation 功能维护。
 - [ ] 定时任务的“一次/重复”、时区和下次运行时间在界面中无歧义；一次性请求未显示为“每天”。
 - [ ] 只有在存在运行回执且产物已核验时，才把定时任务报告为“已执行/已完成”；无回执明确写为“未触发/未验证”。
@@ -153,7 +143,7 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 
 ## E. 结构与链接
 
-- [ ] 所有知识页都有合法 YAML frontmatter 和允许的 `type`。
+- [ ] 检查范围内的知识页具有合法 YAML frontmatter 和允许的 `type`。
 - [ ] Wikilink 目标存在，或明确标记为待建页面。
 - [ ] 没有 slug/aliases 重复造成的概念分裂。
 - [ ] `knowledge/index.md` 覆盖全部正式知识页。
@@ -163,7 +153,7 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 ## F. 摄入、查询与综合
 
 - [ ] 研究判断已回读相关项目、方法和反例，说明旧结论的适用性。子任务接收定位和缺口。下载前按身份再次核查同版原件。
-- [ ] 原件和来源变化已通知刷新队列。授权维护时核对 `wiki_refresh.py reconcile --maintain-bib` 分项结果和 `wiki_citation_key.py check` 的冲突、旧键及本稿引用。
+- [ ] 授权摄入时已按实际路径一次执行 `wiki_refresh.py reconcile --maintain-bib -- PATH ...`，对照本轮来源核对增量结果。稿件核引用 `wiki_citation_key.py check --manuscript PATH`。
 
 - [ ] 用户未指定摄入模式时采用标准深入阅读模式；Agent 只建议切换，没有自行升级或降低。
 - [ ] 三种用户模式与 `reading_depth` 四值保持分离；source 的 `reading_depth`、Covered scope 和 Not covered 反映实际完成范围，未从局部深查推断全文 `deep-read`。
@@ -210,9 +200,9 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 - [ ] 如果核心 PDF 读取未完成，已 safe suspend 并列出已读范围、未读 section/figure/table/locator，而不是省略核心读取。
 ### QMD 本地检索
 
-- [ ] 从仓库根目录核对 `qmd status` 实际索引位置和 `qmd collection show nuclear-knowledge` 的根目录，范围仅为 `knowledge/**/*.md`。
+- [ ] 涉及 QMD 维护时已核对 `qmd status` 和 `qmd collection show nuclear-knowledge`，范围仅为 `knowledge/**/*.md`。
 - [ ] `.qmd/` 作为可重建缓存已被 Git 忽略，没有把 SQLite 索引或模型提交进仓库。
-- [ ] 普通单篇文献摄入未强制 `qmd.cmd embed`；若 QMD refresh deferred，已说明原因和建议补跑时机。批量摄入、多篇完成、用户明确要求或大型 project/synthesis 依赖最新检索时，已运行或明确安排 `qmd.cmd update` / `qmd.cmd embed -c nuclear-knowledge`。
+- [ ] 日常向量工作排队。需要更新 QMD collection 时按查询流程显式执行 `reconcile --qmd`。
 - [ ] 精确查询优先 `rg`/`qmd search`，语义查询按需使用 `qmd vsearch`；完整 `qmd query` 只在收益足以覆盖数分钟冷启动时使用。
 - [ ] 已对候选结果执行 `qmd get` 或直接读取完整文件，没有把搜索摘要、分数或 reranker 输出当成科学证据。
 - [ ] QMD 不可用、超时或索引异常时已如实报告并降级到 `rg`、index 和直接读取。
@@ -306,51 +296,36 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 
 ## H. Git write-entry / commit / push preflight
 
-`check.md` 本节是完整 Git preflight 的唯一权威执行清单。纯读取、搜索、普通问答和只给建议不运行清理脚本；任务一旦转入文件写入或 Git 写操作，按以下三阶段执行。
+本节规定 Git 发布的检查时机。普通问答保持只读。行尾清理仅在明确处理行尾问题时运行，先以 `clean_knowledge_eol_dirty.py --dry-run` 核实范围。
 
 ### H1. Write-entry preflight
 
-- [ ] 首个 Git 门之前已运行跨平台预检并确认 `git status -sb`、`git status --short`；配置、根目录和 `.git` 可写，受保护 BibTeX 哈希已记录。
-- [ ] 第一次新增、删除、移动、重命名或修改仓库文件前，已运行 `python3 system/scripts/clean_knowledge_eol_dirty.py`，再检查 status。
-- [ ] 已检查 `git diff --cached --name-only` 和 `git diff --cached --stat`，没有让任务前已 staged 的无关文件静默进入本轮 commit；未擅自 unstage 或覆盖用户内容。
-- [ ] 已建立入口 dirty baseline，并将现有变化分为 initial authorized scope、authorized inherited changes、protected pre-existing changes 和 unresolved/overlapping changes。
-- [ ] 清理脚本 exit code `0` 视为成功；exit code `1` 后已分类剩余 substantive/mixed/unsafe 文件，而非无条件中断；exit code `2` 已停止文件与 Git 写操作并报告错误。
-- [ ] 属于本轮授权或明确承接 WIP 的 substantive 修改已保留、检查 diff 且未 restore；无关真实修改保持 protected，不修改、不 stage、不 commit。
-- [ ] 来源不明、mixed/conflict、任务前已有修改且本轮需编辑同一文件，或 pending-WIP overlap 无法解决时，已在首次写入该文件前暂停。
-- [ ] 新的必要关联文件在第一次写入前已通过 file-entry gate：对照 baseline、WIP queue、既有 diff、必要性和治理/科学边界后才加入动态 authorized scope。
-- [ ] 任务期间只在状态意外变化、大量证据页再次打开、跨会话/safe-suspend 恢复或怀疑无关修改时额外重跑全量清理脚本。
+- [ ] 写入前运行 `git status --short --branch` 和 `git diff --cached --name-only`，记录分支、任务路径及已有修改。遇到重叠文件先核对内容和归属。无关改动只做路径隔离。
+- [ ] 只将本轮必要的直接依赖加入清单。恢复任务时按交接、分支与实际改动确认归属。涉及受保护书目的任务先记录输入哈希，H2 传入 `--baseline-bib-hash`。
 
 ### H2. WIP / final commit verification
 
-- [ ] 创建或 amend WIP、或创建 final commit 前，已重新运行清理脚本、`git status -sb`、`git status --short`、`git diff --stat`，并以入口 baseline 核对本轮变化。
-- [ ] staged-only knowledge 文件被脚本保留且没有被误判为清理失败；substantive、mixed 或 unsafe 状态已按授权范围和 WIP 归属处理。
+- [ ] 运行 `git diff --check -- PATH ...`，按任务清单检查实际差异、受影响文档和必要回归。
 - [ ] pending WIP 的预期文件已检查 overlap：无重叠可独立；同一范围继续并 amend；依赖关系写入 queue；共享文件无法隔离时先 final 上游或暂缓，没有静默创建两个独立冲突 WIP。
 - [ ] 普通摄入按 rolling WIP（如需要）→ Agent self-audit → final → 通过发布门后自动 push；技术 hard P0、检查失败或用户明确要求不 push 时保留本地状态，科学 partial/stopped 和未触发的用户审核不单独阻止发布；方案已确认且检查通过的治理、框架、脚本和说明任务可直接 final commit/push。
 - [ ] 没有使用 `git add .` 或其它宽泛 stage；只显式 stage 本轮实际修改且用户授权的文件。
 - [ ] commit 前已运行 `git diff --cached --name-only`、`git diff --cached --stat` 和 `git diff --cached --check`，完整 index 不含无关 `knowledge/`、`.obsidian/`、未授权 `raw/` 或历史 staged 文件。
-- [ ] 提交前若 handoff/queue/report 需要描述尚未发生的 commit，只使用 `commit target` / `checkpoint commit message`；没有把 `planned`、`will create` 或 `expected checkpoint` 留作最终实际状态。
+- [ ] 暂存文件与任务清单相符，再运行一次上述合并检查。部分暂存与工作树版本不一致时先隔离版本。保留已核对的父提交、`git write-tree` 结果和路径清单。
 
 ### H3. Post-commit / pre-push final check
 
 - [ ] 每个 WIP、amend 或 final commit 成功后都执行 H3；WIP 因技术 hard P0、安全暂停、检查失败或用户明确要求不 push 而不 push 时记录原因，不能以“未获授权”作为默认原因。
 - [ ] 已用 Git 解析实际 branch、HEAD subject、最终 commit hash 和提交文件，并核对 Active handoff、WIP queue 与报告；实际状态字段不再声称该 commit 仍是 `planned`、`will create` 或 `expected checkpoint`。
 - [ ] 当前 commit 包含的仓库文件没有记录该 commit 自身的精确 hash；仓库内使用 branch + subject 作为稳定指针，最终 hash 只写入任务回执。父提交、其它分支或已固定 commit 的 hash 已明确区分。
-- [ ] 若 post-commit reconciliation 需要修正当前任务的 handoff/queue/report，已显式暂存这些文件并 amend 同一 commit 一次，随后从头重跑 H3；未创建第二个 WIP 或纯状态 commit。
-- [ ] commit 后、push 前已重新运行清理脚本，再运行 `git status -sb`、`git status --short`、`git diff --stat`、`git diff --cached --name-only` 和 `git diff --cached --check`。
-- [ ] commit 后新出现的 unrelated `knowledge/**/*.md` 已按脚本结果和 baseline 分类；无法确认无实质差异、存在 mixed/conflict 或 overlap 未解决时没有 push。
-- [ ] 没有提交 LF/CRLF-only dirty state；脚本未审批科学修改，也未替代 Codex 对授权范围、baseline 和 pending WIP 归属的判断。
-- [ ] 已记录实际使用的 Git executable 与 `git --version`；Git 版本号不作为许可或拒绝条件。normal/system Git 与 Codex bundled Git 均可使用，但所选运行时必须通过以下仓库级预检；若 bundled Git 需要 `GIT_EXEC_PATH`，仅对该命令使用同一发行版的路径，未修改系统 `PATH`。
-- [ ] `git rev-parse --git-common-dir` 已解析到当前 Wiki 的 common Git dir；若主工作树触发 dubious-ownership，只对该条命令使用精确的 `-c safe.directory=E:/imp/wiki`，未写 global/system `safe.directory`、通配符或其它项目路径。
-- [ ] H3 fresh fetch、remote ancestry、`git push --dry-run origin HEAD:main` 和同一精确 refspec 的非 force push 均已检查；远端为 `https://gitee.com/chx6/silicon_graduate`。
-- [ ] 正常发布路径的最终提交不写入 `push in progress`、`publication preflight in progress` 或“no remote action”等瞬时状态；成功后的远端结果只写任务回执。只有 push 失败时才把同一 final commit 对账为 `final-not-pushed` 并 amend handoff/queue。
+- [ ] 执行 post-commit reconciliation，比较父提交、实际提交树与已核对的路径清单，核实交接及暂存区。任务文件发生变化才补查相关项。其它任务的修改只按路径隔离。
+- [ ] 通过发布门的 final 提交运行 `python3 system/scripts/git/git20260905.py --push-pending`。工具获取 Gitee `origin/main`，验证祖先关系和线性历史，按从旧到新逐个以 `<SHA>:refs/heads/main` 试推、非强制推送并核对远端。
+- [ ] 发布限已完成且允许发布的提交。遇 WIP、受保护路径、分叉或远端漂移时停止。网络失败保留本地提交，按最后确认的远端位置续推。发布状态不确定时先查远端。成功结果和精确 SHA 写任务回执。
 
-- [ ] Git 工作树状态已检查；用户已有修改未被覆盖。
 - [ ] `.gitignore` 没有把应持久化的 Markdown 知识页排除。
 - [ ] `raw/` 中的大型 PDF、数据与个人材料未进入普通 Git 跟踪。
 - [ ] 最终 diff 中不存在意外的 raw 修改。
 - [ ] `USER_GUIDE.md` 与当前目录、命令和 Obsidian 工作流一致。
-- [ ] 自动 lint 已运行且 error 为 0；warning/info 已解释。
-- [ ] `knowledge/overview.md` 的页面级与 claim-level 统计在阶段性更新触发时已与最新 lint `GOVERNANCE` 输出同步；普通单篇摄入 deferred 时已说明。
+- [ ] 任务范围内 lint 错误为零，新增警告已核实。全库统计仅取自显式完整检查。
 - [ ] 可追溯性被用于区分证据层级和校准措辞，而不是禁止合理推断。
 - [ ] 回答明确区分直接事实、作者解释、模型结果、跨来源综合和暂时推断。
 - [ ] 证据不完整时已降低表述强度并说明限制，而不是无必要地拒绝回答。
@@ -383,5 +358,5 @@ python -m unittest discover -s system/tests -p "test_*.py" -v
 - 生成视图从单一契约生成并检查一致性，生成物及显式授权写作源文件进入验收范围，原始材料保持只读。
 - 报告中的指标、计数、章节、图表引用和主张与对应输入对账；Agent 核验直接来源、误差、竞争解释和适用条件。
 - 最终 PDF 有实际编译、日志、字体/页数检查、全页渲染和逐页 Agent 核验；科学与视觉记录绑定真实文件身份，自审不伪称独立评审。
-- 完整 `report_qa.py check/verify` 回执绑定契约、评测器和最终产物；failed/not_checked/tool_error 不因 hook 结束而升级为 passed。发布 preflight 核对所有 active 注册报告，提交后再检查回执身份。
+- `report_qa.py check/verify` 回执绑定契约、评测器和最终产物。日常预检只验证本次变更关联的 active 报告及新增、调整的登记项。全库审计核对全部 active 回执。
 - 输入改变按依赖闭包返工并重验；历史回执保留，未知成本不填零。相关回归为 `python3 -m unittest system.tests.test_documents_qa system.tests.test_report_qa`。

@@ -100,12 +100,13 @@ Zotero Wiki Inbox
 → Git commit/push
 ```
 
-自动检查命令：
+日常任务显式暂存本轮文件，核对暂存清单后执行一次合并检查。
 
 ```bash
-python system/scripts/wiki_lint.py --fail-on error
-python system/scripts/wiki_boundary_check.py --root .
+python3 system/scripts/wiki_automation_preflight.py --staged --lint
 ```
+
+含 Git 忽略的归档清单时改用 `--lint -- PATH ...`，列出全部任务文件。提交后执行 `python3 system/scripts/git/git20260905.py --push-pending`，逐个发布已完成的提交。只有明确全库维护才用 `--full`。具体范围见[检查清单](check.md)。
 
 会话 hook 与 farmer 的显式检查命令见
 [`system/scripts/README.md`](system/scripts/README.md)。

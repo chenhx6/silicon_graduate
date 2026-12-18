@@ -8,15 +8,15 @@
   "checked_claim_ids": [
     "regression-claim"
   ],
-  "evidence_boundary": "The five-suite unittest log records 111 passes and zero skips. The tests cover reuse across entry points, concurrent writers, rule changes, renderer errors, timeout recovery, overlapping turns and report receipt verification.",
+  "evidence_boundary": "The five-suite unittest log records 111 passes and zero skips. The report preflight test covers unrelated edits, a directly affected report and an explicit full audit. The other tests cover reuse across entry points, concurrent writers, rule changes, renderer errors, timeout recovery, overlapping turns and report receipt verification.",
   "files": {
     "report": "1086cded18cadea4b32e8853970d1988b2ac9a6c53a85de9d1abd3eff40c9862",
     "data": "b4dbb3b4da92ba26162eb96e3c8a683b53d13b4706e6ee15f8165118e335d65d",
-    "log": "18a470078606dd19e343d595400e3f33ab27e44bf5b304a43a20ecd163d70c04",
+    "log": "2d842a092ea1a5027b5ae977e8fdbde0e0e7e6ecd567d44377b8d3b7779fea9d",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
     "syntax-validator": "844bfb46c80565da7adf79d9355ae7fd8532613d760a4fa82b7054a1153e1215",
-    "report-tests": "199e89eb1c569e22cfa56e7ecc81a45e63948d9a3ce8e2d599e7d6fb7455d335",
+    "report-tests": "880ac3e27e4adb264c9295917dae40e2918958eec48d35cbd693d958e883ad86",
     "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5",
     "document-hook": "077f68b9c7956a1a8456faf71d6d4f4706e139aa3ca94176308b2ac048cb4e9f",
     "hook-tests": "643162d86d19c51dd868f90dbe486b52eb8d0c5376be71ef8e90303d3ba3acdc"

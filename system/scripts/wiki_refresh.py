@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Durable per-version refresh queue and bounded session observer."""
+"""Durable, versioned updates for task files and explicit maintenance batches."""
 from __future__ import annotations
 
 import argparse
@@ -13,7 +13,6 @@ import re
 import sqlite3
 import subprocess
 import sys
-import time
 import uuid
 
 if __package__:
@@ -22,10 +21,7 @@ else:
     import local_literature_archive as archive
 
 COLLECTION = 'nuclear-knowledge'
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
 CITATION_SCRIPT = str(Path(__file__).resolve().with_name('wiki_citation_key.py'))
-SESSION = 600
-POLL = 10
 
 
 def _home(root):
@@ -67,8 +63,8 @@ def _roots(root):
         match = re.search(r'"scan_roots"\s*:\s*', header)
         try:
             extra = json.JSONDecoder().raw_decode(header[match.end():])[0] if match else []
-        except ValueError:
-            extra = archive.load_catalog(root)['scan_roots']
+        except ValueError as exc:
+            raise ValueError('incomplete catalogue header, run inventory') from exc
         roots.extend(extra)
     return list(dict.fromkeys(roots))
 
@@ -126,6 +122,7 @@ def _kinds(name):
         yield 'embed'
     if name.startswith(('raw/', 'knowledge/sources/')):
         yield 'catalog'
+    if name.startswith('knowledge/sources/') or Path(name).name == 'manifest.json':
         yield 'bib'
 
 
@@ -155,11 +152,7 @@ def notify(root, paths):
         paths = [paths]
     names = {_validate(root, path, roots) for path in paths}
     changes = {name: _version(root, name) for name in names}
-    queued = _record(root, changes)
-    result = {'queued': queued}
-    if queued and root == PROJECT_ROOT:
-        result['wake'] = wake(root)
-    return result
+    return {'queued': _record(root, changes)}
 
 
 def _discover(root, dry_run):
@@ -184,7 +177,7 @@ def _discover(root, dry_run):
             try:
                 return _version(root, name, cached.get(name))
             except (FileNotFoundError, ValueError):
-                return None  # moved, unsafe or still being written; revisit next poll
+                return None  # moved, unsafe or still being written
         for name, version in zip(modified, pool.map(read, modified)):
             if version is not None:
                 changes[name] = version
@@ -193,13 +186,26 @@ def _discover(root, dry_run):
     return modified
 
 
-def _pending(root):
+def _pending(root, selected=None, kinds=None):
     tasks = {}
     with _database(root, readonly=True) as db:
         if db:
-            for kind, name, token in db.execute('SELECT kind,path,token FROM tasks JOIN files USING(path)'):
+            sql = 'SELECT kind,path,token FROM tasks JOIN files USING(path) WHERE 1'
+            params = []
+            if selected is not None:
+                sql += ' AND path IN (SELECT value FROM json_each(?))'
+                params.append(json.dumps(sorted(selected)))
+            if kinds is not None:
+                sql += ' AND kind IN (SELECT value FROM json_each(?))'
+                params.append(json.dumps(kinds))
+            for kind, name, token in db.execute(sql, params):
                 tasks.setdefault(kind, {})[name] = token
     return tasks
+
+
+def _counts(root):
+    with _database(root, readonly=True) as db:
+        return dict(db.execute('SELECT kind,count(*) FROM tasks GROUP BY kind')) if db else {}
 
 
 def _ack(root, kind, batch):
@@ -227,35 +233,31 @@ def _collection(root):
         raise ValueError('qmd update would touch other collections')
 
 
-def _qmd(root):
+def _qmd(root, batch):
     _collection(root)
     _command(root, ['qmd', 'update'])
     status = _command(root, ['qmd', 'status'], 15)
     path = Path(re.search(r'(?m)^Index:\s+(.+)$', status).group(1))
     db = sqlite3.connect(path.as_uri() + '?mode=ro', uri=True)
     try:
-        indexed = dict(db.execute('SELECT path,hash FROM documents WHERE collection=? AND active=1',
-                                  (COLLECTION,)))
+        with _database(root, readonly=True) as queue:
+            for name, token in batch.items():
+                version = queue.execute("SELECT version FROM files WHERE path=? AND token=?",
+                                        (name, token)).fetchone()
+                actual = db.execute("SELECT hash FROM documents WHERE collection=? AND path=? AND active=1",
+                                    (COLLECTION, name.removeprefix('knowledge/'))).fetchone()
+                if not version or (actual[0] if actual else 'missing') != version[0]:
+                    raise ValueError(f'QMD hash mismatch: {name}')
     finally:
         db.close()
-    with _database(root, readonly=True) as queue:
-        live = dict(queue.execute("SELECT substr(path,11),version FROM files WHERE path LIKE 'knowledge/%' AND version!='missing'"))
-    if indexed != live:
-        raise ValueError('QMD paths or content hashes differ from observed knowledge')
-    if live:
-        sample = next(iter(sorted(live)))
-        text = (root / 'knowledge' / sample).read_text(encoding='utf-8-sig')
-        term = re.search(r'[A-Za-z]{3,}|[\u4e00-\u9fff]{2,}', text)
-        if term and not json.loads(_command(root, ['qmd', 'search', term[0], '-c', COLLECTION, '--json', '-n', '1'])):
-            raise ValueError('QMD search yielded no results')
 
 
-def _lookup(root):
+def _lookup(root, batch):
     if __package__:
         from . import wiki_lookup
     else:
         import wiki_lookup
-    wiki_lookup.update_index(root)
+    wiki_lookup.update_index(root, paths=batch)
 
 
 def _track_members(root, catalogue):
@@ -278,10 +280,14 @@ def _track_members(root, catalogue):
         db.executemany('INSERT OR IGNORE INTO files VALUES (?,?,?,?)', members())
 
 
-def _catalog(root, batch):
+def _catalog(root, batch, *, full=False):
     with _database(root, readonly=True) as db:
-        versions = {name: version for name, version, token in
-                    db.execute('SELECT path,version,token FROM files') if batch.get(name) == token}
+        versions = {}
+        if db:
+            for name, token in batch.items():
+                row = db.execute('SELECT version FROM files WHERE path=? AND token=?', (name, token)).fetchone()
+                if row:
+                    versions[name] = row[0]
     if len(versions) != len(batch):
         raise ValueError('catalogue batch superseded during refresh')
     for name in batch:
@@ -303,15 +309,23 @@ def _catalog(root, batch):
                 if item['readability'] == 'unreadable' and item['path'] not in prior_bad:
                     raise ValueError(f"unreadable artifact: {item['path']}")
 
-    catalogue = archive.inventory(root, changed=versions, validate=validate)
+    if full:
+        catalogue = archive.inventory(root, changed=versions, validate=validate)
+    else:
+        catalogue = archive.update_catalog(root, versions, validate=validate)
     _track_members(root, catalogue)
     return catalogue['generation']
 
 
-def _maintain_bib(root, batch):
+def _maintain_bib(root, batch, *, full=False):
     args = [sys.executable, CITATION_SCRIPT, 'update', '--root', '.']
     flags = ('public', 'identity_verified', 'bibliography_verified')
+    if full:
+        args.append('--full')
     for name in sorted(batch):
+        if name.startswith('knowledge/sources/') and (root / name).is_file() and not full:
+            args.extend(['--source', name])
+            continue
         if not name.startswith('raw/') or Path(name).name != 'manifest.json':
             continue
         path = archive.safe_path(root, name)
@@ -322,7 +336,8 @@ def _maintain_bib(root, batch):
                 for row in rows):
             # The exporter rechecks each member, including mixed manifests.
             args.extend(['--catalog', name])
-    _command(root, args, 1800)
+    if full or '--catalog' in args or '--source' in args:
+        _command(root, args, 1800)
 
 
 def _spawn(root, action):
@@ -399,76 +414,87 @@ def _embed(root, *, retry=False):
     return {'pending': len(_pending(root).get('embed', {}))}
 
 
-def _drain(root, maintain=False, *, retry=False):
+def _drain(root, maintain=False, *, retry=False, selected=None, full=False, qmd=False, qmd_only=False):
     # An explicit bibliography operation must survive a concurrent observer.
     with archive.process_lock(_home(root) / 'reconcile.lock', wait=maintain):
-        pending = _pending(root)
+        pending = _pending(root, selected, ['qmd', 'embed'] if qmd_only else None)
         done = []
         errors = {}
         for kind in ('lookup', 'qmd', 'embed', 'catalog', 'bib'):
-            batch = pending.get(kind)
-            if not batch or (kind == 'bib' and (not maintain or 'catalog' in errors)):
+            batch = pending.get(kind, {})
+            if not batch and not (full and kind in ('catalog', 'bib', 'lookup')):
+                continue
+            if kind in ('qmd', 'embed') and not (full or qmd):
+                continue
+            if kind == 'bib' and (not maintain or 'catalog' in errors):
                 continue
             try:
                 if kind == 'lookup':
-                    _lookup(root)
+                    _lookup(root, None if full else batch)
                 elif kind == 'qmd':
-                    _qmd(root)
+                    _qmd(root, batch)
                 elif kind == 'embed':
                     if 'qmd' not in errors and _embedding_ready(root, batch, retry=retry):
                         _spawn(root, '_retry_embed' if retry else '_embed')
                     continue  # only the vector worker acknowledges this batch
                 elif kind == 'catalog':
-                    _catalog(root, batch)
+                    _catalog(root, batch, full=full)
                 else:
-                    _maintain_bib(root, batch)
+                    _maintain_bib(root, batch, full=full)
                 _ack(root, kind, batch)
                 done.append(kind)
             except Exception as exc:
                 errors[kind] = str(exc)
-        remaining = _pending(root)
-        result = {'completed': done, 'errors': errors, 'pending': {k: len(v) for k, v in remaining.items()}}
+        result = {'completed': done, 'errors': errors, 'pending': _counts(root)}
         archive.atomic_json(_home(root) / 'refresh-status.json', result)
         return result
 
 
-def reconcile(root, *, dry_run=False, maintain=False):
-    """Discover external edits and retry outstanding tasks. Bib writes require maintain=True."""
+def reconcile(root, *, dry_run=False, maintain=False, paths=(), full=False, qmd=False, pending=False):
+    """Process a literal task batch, the notification queue, or an explicit inventory."""
     root = Path(root).resolve()
-    changed = _discover(root, dry_run)
+    selected = None
+    if (full and paths) or (pending and (full or paths)):
+        raise ValueError('choose task paths, --pending or --full')
+    if full:
+        changed = _discover(root, dry_run)
+    elif paths:
+        roots = _roots(root)
+        selected = {_validate(root, path, roots) for path in paths}
+        changes = {name: _version(root, name) for name in selected}
+        with _database(root, readonly=True) as db:
+            changed = [name for name, (_, version) in changes.items()
+                       if not db or db.execute('SELECT version FROM files WHERE path=?',
+                                               (name,)).fetchone() != (version,)]
+        if not dry_run:
+            _record(root, changes)
+    else:
+        changed = []
     if dry_run:
         return {'dry_run': True, 'changes': len(changed), 'paths': changed[:20],
                 'embedding': archive.load_json(_home(root) / 'embed-status.json', {}),
-                'pending': {k: len(v) for k, v in _pending(root).items()}}
-    return {'changes': len(changed), **_drain(root, maintain, retry=True)}
+                'pending': _counts(root)}
+    if not (full or paths or pending or qmd):
+        return {'changes': 0, 'completed': [], 'errors': {}, 'pending': _counts(root)}
+    result = _drain(root, maintain, retry=True, selected=selected, full=full, qmd=qmd,
+                    qmd_only=qmd and not (paths or full or pending))
+    return {'changes': len(changed), **result}
 
 
 def wake(root):
-    """Renew the observation deadline and start a detached contender for the watch lock."""
+    """Wake pending local lookup tasks once, without polling the whole vault."""
     root = Path(root).resolve()
-    signal = _home(root) / 'wake.json'
-    archive.atomic_json(signal, {'expires': time.time() + SESSION})
-    return {'pid': _spawn(root, '_watch').pid, 'session_seconds': SESSION}
+    if not _counts(root).get('lookup'):
+        return {'queued': 0}
+    return {'pid': _spawn(root, '_watch').pid}
 
 
 def _watch(root):
-    home = _home(root)
-    signal = home / 'wake.json'
-    with archive.process_lock(home / 'watch.lock'):
-        worker = None
-        while time.time() < archive.load_json(signal, {})['expires']:
-            try:
-                _discover(root, False)
-                (home / 'watch-error.json').unlink(missing_ok=True)
-                if worker is None or worker.poll() is not None:
-                    pending = _pending(root)
-                    jobs = pending.keys() - {'bib'}
-                    if jobs and (jobs != {'embed'} or _embedding_ready(root, pending['embed'])):
-                        worker = _spawn(root, '_drain')
-            except Exception as exc:
-                archive.atomic_json(home / 'watch-error.json', {'error': str(exc), 'time': archive.now()})
-            time.sleep(POLL)
-    return {'status': 'expired'}
+    batch = _pending(root, kinds=['lookup']).get('lookup', {})
+    if batch:
+        _lookup(root, batch)
+        _ack(root, 'lookup', batch)
+    return {'lookup': len(batch)}
 
 
 def main():
@@ -478,20 +504,28 @@ def main():
     parser.add_argument('--dry-run', action='store_true', help='Report detected changes without writing')
     parser.add_argument('--maintain-bib', action='store_true',
                         help='Run the citation updater for an authorized maintenance batch')
+    parser.add_argument('--full', action='store_true', help='discover all roots and rebuild the full catalogue')
+    parser.add_argument('--pending', action='store_true', help='process the entire notification backlog')
+    parser.add_argument('--qmd', action='store_true', help='flush queued QMD collection updates and embeddings')
     parser.add_argument('paths', nargs='*')
     args = parser.parse_intermixed_args()
     root = args.root.resolve()
     try:
-        if args.action != 'reconcile' and (args.dry_run or args.maintain_bib):
-            raise ValueError('--dry-run and --maintain-bib require reconcile')
-        if bool(args.paths) != (args.action == 'notify'):
-            raise ValueError('notify requires one or more paths; other actions take no paths')
+        if args.action != 'reconcile' and (args.dry_run or args.maintain_bib or args.full or args.qmd or args.pending):
+            raise ValueError('refresh options require reconcile')
+        if args.maintain_bib and not (args.paths or args.pending or args.full or args.dry_run):
+            raise ValueError('choose source paths, --pending or --full for bibliography maintenance')
+        if args.action == 'notify' and not args.paths:
+            raise ValueError('notify requires paths')
+        if args.paths and args.action not in ('notify', 'reconcile'):
+            raise ValueError('paths are only accepted for notify and reconcile')
         if args.action == 'notify':
             result = notify(root, args.paths)
         elif args.action == '_retry_embed':
             result = _embed(root, retry=True)
         elif args.action == 'reconcile':
-            result = reconcile(root, dry_run=args.dry_run, maintain=args.maintain_bib)
+            result = reconcile(root, dry_run=args.dry_run, maintain=args.maintain_bib,
+                               paths=args.paths, full=args.full, qmd=args.qmd, pending=args.pending)
         else:
             result = {'wake': wake, '_watch': _watch, '_drain': _drain, '_embed': _embed}[args.action](root)
     except Exception as exc:

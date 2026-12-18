@@ -98,18 +98,9 @@ schedule 的 canonical session index。用户需要查看某日对话时，在�
 
 ## Wiki local-project automation
 
-The task runner is supplied by the user's local environment. A task may call
-`python3 system/scripts/wiki_automation_preflight.py --root .` before Git
-publication to verify the working tree and protected BibTeX baseline. The
-preflight also runs the read-only path-boundary check; it is a diagnostic
-convenience, not a second permission system; it does not inspect Desktop state,
-ACLs, or PowerShell markers. Keep task recovery in
-`system/handoff.md`, reports, and Git files inside the Wiki.
+The local runner uses `wiki_automation_preflight.py --capabilities-only` at entry. It records existing Git blob IDs for clean knowledge pages and computes IDs for working changes. Earlier SHA-256 baselines remain readable. At closeout it uses `--lint -- PATH ...` once for the report and the changed knowledge pages. Pass ignored manifests explicitly when preparing a publication.
 
-For publication, check the intended files explicitly, run lint, fetch `origin`
-the configured remote, verify remote ancestry, then use
-`git push --dry-run origin HEAD:main` followed by the same non-force refspec.
-The Wiki's standing commit/push authorization permits this automatically after
+After checking the task files and committed tree, use `python3 system/scripts/git/git20260905.py --push-pending`. It fetches the live tip and publishes each completed commit in order with a dry run, a non-force push and remote verification. The Wiki's standing commit/push authorization permits this after
 the publication gate; current instructions such as `不要 push`, `只 commit`
 or `只修改` override it. Network or authentication failure leaves the local
 content intact and is reported as `final-not-pushed`.

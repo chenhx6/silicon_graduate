@@ -27,16 +27,18 @@ python3 system/scripts/update_nature_skills.py --rollback
 
 可用 `--repo-path`、`--destination-path` 和 `--backup-root` 覆盖默认目录。更新器会检查固定上游、技能目录和 SHA-256，先写入 staging，再激活并保留 `previous` 回退副本；不会执行上游脚本。
 
-## Git 与行尾检查
+## 任务预检与维护
+
+按 [H1–H3](../../check.md#h-git-write-entry--commit--push-preflight) 核对任务清单。日常提交前选择下面一种命令。
 
 ```bash
-python3 system/scripts/clean_knowledge_eol_dirty.py
-python3 system/scripts/clean_knowledge_eol_dirty.py --dry-run
-python3 system/scripts/wiki_boundary_check.py --root .
-python3 system/scripts/wiki_automation_preflight.py --root .
+python3 system/scripts/wiki_automation_preflight.py --staged --lint
+python3 system/scripts/wiki_automation_preflight.py --lint -- PATH ...
 ```
 
-行尾脚本只处理 `knowledge/**/*.md` 的 LF/CRLF-only 差异；`wiki_boundary_check.py` 只读检查六类目录、`outputs/plans/` 计划路径、已迁移知识页和 QMD collection。`wiki_automation_preflight.py` 会先运行该边界检查，再检查项目配置、受保护 BibTeX 哈希和仓库根目录/`.git` 的临时写探针；边界失败时不会执行写探针。
+第二种适合补入被 Git 忽略的清单，列齐任务路径。`--changed` 选择 Git 可见的全部变动。`--capabilities-only` 供启动时检查环境、受保护 BibTeX 和 Git 写入能力。`--full --lint` 用于明确的全库审计。`clean_knowledge_eol_dirty.py --dry-run` 只在专门处理行尾时使用。
+
+授权摄入用 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...` 合并维护目标知识页、原件、清单和书目。`notify` 仅登记待办。命令行 `reconcile` 省略路径时展示待办数量，显式 `--pending` 处理积压，`--qmd` 请求集合和向量更新，`--full` 才发现全库变化、重建馆藏。
 
 ## Agent hook 与 farmer
 
@@ -51,7 +53,7 @@ python3 system/scripts/wiki_hook.py session-summary --root .
 ```
 
 归档编辑检查使用指定的来源页与清单。省略路径时检查 Git 发现的归档相关变动。
-Git 忽略的清单可作为显式路径传入。发布预检另外复核所有必归档来源和生效的全库清单。
+Git 忽略的清单可显式传入。合并预检已经覆盖相同版本的归档检查。
 
 Codex 的[文档钩子](../../.codex/hooks.json)记录回合开始时的文档版本，结束时只检查内容发生变化的 Markdown 和 TeX。重点为表格竖线、错列、公式渲染和乱码。`tmp/documents-qa/hooks/` 保存本地对照缓存及诊断。含公式的 Markdown 可显式运行 `python3 system/scripts/documents_qa.py --render PATH`。详见[增量规则](../../.agents/skills/documents-qa/references/qa-rules.md)。
 
@@ -66,11 +68,7 @@ python3 system/scripts/wiki_archive_gate.py check --root . -- path/to/source.md 
 python3 system/scripts/wiki_archive_gate.py check --root . --full
 ```
 
-日常自动入口为 `check --root . --changed`，已经接入 automation preflight，
-所以每日 runner 和现有 Git 发布脚本会检查。新来源设置 `archive_required: true`
-后会在后续预检中继续核对原件，六类 `gpt/learning-daily/` 目录中的清单也会复核，
-即使 raw 被 Git 忽略。`--full` 会报告历史 source 页中已经存在的缺失 raw 文件；
-这类历史缺口不能用 URL 冒充已归档原件，需保留 access/readiness boundary。
+日常核对任务涉及的来源、清单及其直接依赖。`archive_required: true` 登记持续留档责任。全库审计才使用 `--full` 核对全部历史来源和学习清单。缺档须记录真实获取边界。
 旧下载器回执单列为 `legacy_receipts_not_archive_validated`，不算通过新清单检查；
 新清单使用 `archive_type: research-archive-v1`。详见 `system/workflows/research-archive.md`。
 
@@ -240,15 +238,15 @@ acceptance-only 或未计数运行不会推进或生成下一日正式 prompt。
 
 ### 显式清单发布辅助工具
 
-`python3 system/scripts/git/git20260905.py --dry-run --manifest <清单.json>`
-只验证清单路径、分支、现有索引与受保护哈希；不会证明科学正确、课程卡完成或 H3 已通过。
+`python3 system/scripts/git/git20260905.py --push-pending` 从当前 Gitee `origin/main` 起逐个发布本地 `main` 上已完成的线性提交。每次对同一 SHA 执行 dry-run、非强制 push 和远端核对。中断后重跑可续推。加 `--dry-run` 仅检查队列和试推。遇 WIP、受保护路径、分叉或远端漂移时停止。
+
+`python3 system/scripts/git/git20260905.py --dry-run --manifest <清单.json>` 按清单检查分支、现有索引、受保护哈希和任务文件。
 清单须由执行者对照 dirty baseline 逐文件审阅，禁止从全部 dirty 自动授予发布范围。
 路径必须是仓库内现存的单个普通文件；目录、符号链接、受保护路径与路径穿越会被拒绝。
 中文、空白和引号路径用 Git NUL 状态解析保留，暂存按 literal pathspec 执行。
 重命名、复制、冲突或删除需另行审阅处理，不能由该工具猜测授权。
 
-不带 `--dry-run` 会提交并尝试非 force 推送，执行者须先完成 `check.md` H2/H3
-所要求的检查和对账；辅助工具不会推进课程状态。相关边界回归运行：
+正式清单模式检查一次任务文件，提交后用父提交、树和路径清单对账，随后顺序推送。边界回归命令为
 `python3 -m unittest system.tests.test_git_manifest_paths`。
 Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就绪”输出授分或发布。
 

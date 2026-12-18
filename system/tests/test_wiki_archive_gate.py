@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from system.scripts.wiki_archive_gate import changed_archive_scope, changed_paths, main, run_check, sha256
+from system.scripts.wiki_archive_gate import batch_digest, changed_archive_scope, changed_paths, main, run_check, sha256
 from system.scripts import wiki_hook
 
 
@@ -207,7 +207,7 @@ class ArchiveGateTests(unittest.TestCase):
             manifest.relative_to(root).as_posix(),
         ])
 
-    def test_registered_manifest_rechecked_when_raw_is_git_ignored(self):
+    def test_ignored_history_only_checked_in_full_mode_or_explicitly(self):
         root = self.make_repo()
         subprocess.run(["git", "init", "-q", str(root)], check=True, capture_output=True)
         (root / ".gitignore").write_text("raw/**\n")
@@ -218,10 +218,12 @@ class ArchiveGateTests(unittest.TestCase):
             [sys.executable, str(script), "check", "--root", str(root), "--changed"],
             capture_output=True, text=True, check=False,
         )
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("archived file is missing", result.stdout)
+        self.assertEqual(result.returncode, 0)
+        self.assertEqual(json.loads(result.stdout)["checked_manifests"], [])
+        self.assertFalse(run_check(root, [str(artifact.parent / "manifest.json")], full=False)["ok"])
+        self.assertFalse(run_check(root, None, full=True)["ok"])
 
-    def test_enrolled_source_checked_without_a_git_change(self):
+    def test_enrolled_source_without_a_git_change_is_full_maintenance(self):
         root = self.make_repo()
         artifact, _ = self.make_manifest(root)
         source = root / "knowledge/sources/enrolled.md"
@@ -232,8 +234,9 @@ class ArchiveGateTests(unittest.TestCase):
         artifact.write_bytes(b"replaced")
         with patch("system.scripts.wiki_archive_gate.changed_paths", return_value=[]):
             selected = changed_archive_scope(root)
-        self.assertIn(str(source), selected)
-        result = run_check(root, selected, full=False)
+        self.assertEqual(selected, [])
+        self.assertTrue(run_check(root, selected, full=False)["ok"])
+        result = run_check(root, None, full=True)
         self.assertIn("source-hash", {failure["kind"] for failure in result["failures"]})
 
     def test_library_and_historical_staging_paths_are_not_archive_files(self):
@@ -297,8 +300,35 @@ class ArchiveGateTests(unittest.TestCase):
         payload = json.loads(result.stdout)
         self.assertEqual(result.returncode, 0, result.stdout)
         self.assertEqual(payload["checked_manifests"], [])
-        self.assertEqual(payload["legacy_receipts_not_archive_validated"], [str(receipt)])
+        self.assertNotIn("legacy_receipts_not_archive_validated", payload)
+        full = json.loads(subprocess.check_output(
+            [sys.executable, str(script), "check", "--root", str(root), "--full"]))
+        self.assertEqual(full["legacy_receipts_not_archive_validated"], [str(receipt)])
         self.assertFalse(run_check(root, [str(receipt)], full=False)["ok"])
+
+    def test_explicit_manifest_is_not_expanded_twice(self):
+        root = self.make_repo()
+        artifact, manifest = self.make_manifest(root)
+        source = root / 'knowledge/sources/new.md'
+        source.write_text(f"---\nraw_file: {manifest.relative_to(root)}\nraw_sha256: {sha256(manifest)}\n---\n")
+        with patch("system.scripts.wiki_archive_gate.sha256", wraps=sha256) as digest:
+            result = run_check(root, [str(source), str(manifest)], full=False)
+        self.assertTrue(result['ok'])
+        self.assertEqual(sum(c.args[0] == artifact for c in digest.call_args_list), 1)
+
+    def test_shared_hash_is_scoped_to_one_unchanged_file_version(self):
+        root = self.make_repo()
+        artifact, _ = self.make_manifest(root)
+        digest = batch_digest()
+        with patch("system.scripts.wiki_archive_gate.sha256", wraps=sha256) as read:
+            original = digest(artifact)
+            self.assertEqual(original, digest(artifact))
+            self.assertEqual(read.call_count, 1)
+            artifact.write_bytes(b"replacement data for test")
+            self.assertNotEqual(original, digest(artifact))
+            self.assertEqual(read.call_count, 2)
+            batch_digest()(artifact)
+            self.assertEqual(read.call_count, 3)
 
     def test_after_edit_cannot_pass_with_failed_archive_gate(self):
         root = self.make_repo()

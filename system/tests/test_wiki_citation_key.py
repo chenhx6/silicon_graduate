@@ -62,7 +62,7 @@ class CitationTest(unittest.TestCase):
         (self.root / 'refs.bib').write_text('@misc{local,title={{Local}}}')
 
         def cli(action):
-            return json.loads(subprocess.check_output([sys.executable, manager.__file__, action, '--root', self.root]))
+            return json.loads(subprocess.check_output([sys.executable, manager.__file__, action, '--root', self.root, '--full']))
 
         preview = cli('check')
         self.assertFalse(self.path.exists())
@@ -76,6 +76,21 @@ class CitationTest(unittest.TestCase):
         self.assertNotIn(b'/home', first)
         self.assertEqual(source.read_bytes(), before)
         self.assertEqual(self.inbox.read_bytes(), b'private inbox')
+
+    def test_scoped_update_leaves_other_sources_and_manuscripts_out(self):
+        self.source("one", citation_key="one")
+        self.source("other", citation_key="two", doi="10.1234/other")
+        (self.root / "draft.bib").write_text("broken")
+        with patch.object(bib, "manuscript_keys", side_effect=AssertionError("unrelated manuscript")), \
+                patch.object(bib, "read_sources", side_effect=AssertionError("all sources")):
+            result = self.update(paths=["knowledge/sources/one.md"])
+        self.assertEqual(result["added"], ["one"])
+        self.assertNotIn("two", self.path.read_text())
+        self.assertNotIn("historical_keys", result)
+        self.assertFalse(self.update(paths=[])["written"])
+        preview = manager.maintain(self.root, self.path)
+        self.assertEqual(preview["added"], ["two"])
+        self.assertEqual(preview["manuscript_errors"], {".bib": 1})
 
     def test_privacy_and_verification(self):
         for i, data in enumerate([dict(private=True), dict(public=False), dict(identity_verified=False),

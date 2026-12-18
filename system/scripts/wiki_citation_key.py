@@ -33,8 +33,10 @@ from pathlib import Path
 
 if __package__:
     from . import wiki_citation_io as bib
+    from .wiki_scope import git_changes, task_paths
 else:
     import wiki_citation_io as bib
+    from wiki_scope import git_changes, task_paths
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -519,7 +521,7 @@ def catalog_records(root, paths):
         yield from payload
 
 
-def changes(root, text, catalog, manuscripts):
+def changes(root, text, catalog, manuscripts, *, paths=None):
     entries = list(bib.parse_bib(text))
     counts = Counter(key.casefold() for key, *_ in entries)
     old = {key: fields for key, _, fields, _ in entries}
@@ -527,10 +529,18 @@ def changes(root, text, catalog, manuscripts):
     for key, fields in old.items():
         for token in identity(fields):
             old_by_id[token].add(key)
-    sources = bib.read_sources(root / 'knowledge/sources')
+    if paths is None:
+        sources = bib.read_sources(root / 'knowledge/sources')
+    else:
+        sources = [bib.source_metadata(root / path) for path in paths
+                   if Path(path).parent == Path('knowledge/sources') and path.endswith('.md')]
     source_keys = {scalar(m.get('citation_key')) for m, _ in sources} - {''}
-    cited, local, errors = bib.manuscript_keys(root, manuscripts)
+    if paths is None or manuscripts:
+        cited, local, errors = bib.manuscript_keys(root, manuscripts, full=paths is None)
+    else:
+        cited, local, errors = set(), set(), {}
     report = {
+        'scope': 'full' if paths is None else 'paths',
         'sources': len(sources), 'source_keys': len(source_keys), 'bib_entries': len(entries),
         'missing_key': sum(not scalar(m.get('citation_key')) for m, _ in sources),
         'null_keys': sum(null for _, null in sources),
@@ -659,6 +669,11 @@ def changes(root, text, catalog, manuscripts):
     report['aliases'] = sorted({tuple(sorted(keys)) for keys in mapping.values()
                                 if len(keys) > 1 and all(safe_key(k) for k in keys)})
     report['aliases'] = [list(keys) for keys in report['aliases']]
+    if paths is not None:
+        # Out-of-scope sources cannot establish that a key has become obsolete.
+        report.pop('historical_keys')
+        report.pop('bib_only')
+        report['aliases'] = [row for row in report['aliases'] if set(row) & source_keys]
     report['decisions'] = decisions
     report['summary'] = Counter(d['status'] for d in decisions)
     report['added'] = sorted(additions)
@@ -681,13 +696,13 @@ def changes(root, text, catalog, manuscripts):
     return report, text
 
 
-def maintain(root, path, write=False, catalog=(), manuscripts=()):
+def maintain(root, path, write=False, catalog=(), manuscripts=(), *, paths=None):
     if path.resolve() != root.resolve() / 'raw/zotero/wiki-auto-generated.bib':
         raise ValueError('unexpected bibliography destination')
     with bib.publication_lock(path) if write else nullcontext():
         before = bib.snapshot(path)
         text = (before or b'').decode('utf-8')
-        report, result = changes(root, text, catalog, manuscripts)
+        report, result = changes(root, text, catalog, manuscripts, paths=paths)
         report['written'] = False
         if write and result != text and not (report['duplicate_bib_keys'] or report['invalid_bib_keys']):
             bib.publish(path, before, result.encode('utf-8'))
@@ -765,7 +780,16 @@ def main():
                         help="Preview changes without writing ")
     parser.add_argument('--catalog', action='append', default=[], help='Verified JSON manifest relative to root')
     parser.add_argument('--manuscript', action='append', default=[], help='Additional manuscript directory or file')
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument('--full', action='store_true', help='audit all source pages and manuscripts')
+    scope.add_argument('--changed', action='store_true', help='Git source changes only (default)')
+    scope.add_argument('--staged', action='store_true', help='staged sources only')
+    parser.add_argument('--source', action='append', default=[], help='literal source page, repeatable')
     args = parser.parse_args()
+    if args.source and (args.full or args.staged or args.changed):
+        parser.error('choose --source or one selection mode')
+    if args.action in ('audit', 'fill', 'sync') and not args.full:
+        parser.error('repository-wide key maintenance requires --full')
 
     root = Path(args.root).resolve()
     sources_dir = root / "knowledge" / "sources"
@@ -787,8 +811,16 @@ def main():
             if args.dry_run:
                 return
         try:
+            paths = None
+            if not args.full:
+                names = args.source
+                if args.changed or args.staged or (not names and not args.catalog and not args.manuscript):
+                    names = git_changes(root, ['knowledge/sources'], staged=args.staged)
+                paths = task_paths(root, names)
+                if any(Path(p).parent != Path('knowledge/sources') or not p.endswith('.md') for p in paths):
+                    raise ValueError('expected a knowledge/sources/*.md file')
             result = maintain(root, bib_path, args.action != 'check' and not args.dry_run,
-                              args.catalog, args.manuscript)
+                              args.catalog, args.manuscript, paths=paths)
         except (ValueError, OSError) as error:
             message = str(error) if type(error) is ValueError else type(error).__name__
             if isinstance(error, OSError):
@@ -796,7 +828,7 @@ def main():
             print(json.dumps({'error': message}), file=sys.stderr)
             sys.exit(1)
         print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
-        if result['invalid_bib_keys'] or result['duplicate_bib_keys']:
+        if result['invalid_bib_keys'] or result['duplicate_bib_keys'] or result['conflicts']:
             sys.exit(1)
 
 

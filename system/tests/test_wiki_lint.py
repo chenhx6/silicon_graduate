@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -43,6 +44,26 @@ class FrontmatterTests(unittest.TestCase):
 
 
 class LinkTests(unittest.TestCase):
+    def test_task_resolves_existing_targets_without_linting_their_contents(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = root / "knowledge/sources"
+            sources.mkdir(parents=True)
+            (sources / "broken.md").write_text("# Old failure\n[[another-missing]]\n")
+            index = root / "knowledge/index.md"
+            index.write_text("[[broken]]\n")
+            config = REPO_ROOT / "system/lint-config.json"
+            def check():
+                return wiki_lint.run_lint(root, config, check_git=False, paths=["knowledge/index.md"])
+            report = check()
+            self.assertEqual((report.pages, report.source_hashes_checked, report.wikilinks), (0, 0, 1))
+            self.assertEqual(report.counts["error"], 0)
+            index.write_text("[[missing-target]]\n")
+            self.assertEqual([i.code for i in check().issues], ["WIKILINK_BROKEN"])
+            full = wiki_lint.run_lint(root, config, check_git=False, full=True)
+            self.assertEqual(full.pages, 1)
+            self.assertTrue(any(i.path == "knowledge/sources/broken.md" for i in full.issues))
+
     def test_ignores_wikilinks_in_fenced_code(self) -> None:
         text = "[[real-page]]\n```markdown\n[[example-only]]\n```\n"
         self.assertEqual(wiki_lint.wikilinks(text), ["real-page"])

@@ -6,6 +6,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import local_literature_archive as library
@@ -118,6 +119,50 @@ class LibraryTests(unittest.TestCase):
         p.unlink()
         self.assertNotEqual(library.find(self.root, query="original")["status"],
                             "found-usable")
+
+    def test_daily_identity_grouping_and_old_index_source_migration(self):
+        paper = self.pdf("raw/papers/main.pdf")
+        self.source("main", "raw/papers/main.pdf", doi="10.1234/main")
+        other = self.pdf("raw/papers/other.pdf", "Other paper")
+        before = library.inventory(self.root)
+        original = next(w for w in before["works"] if w["sources"])
+        unrelated = next(w for w in before["works"] if not w["sources"])
+        with sqlite3.connect(self.root / library.HOME / "index.sqlite") as db:
+            db.execute("DROP TABLE bindings")
+        self.source("main", "raw/papers/main.pdf", doi="10.1234/main", title_original="Corrected")
+        duplicate = self.root / "raw/papers/copy.pdf"
+        duplicate.write_bytes(paper.read_bytes())
+        version = self.pdf("raw/papers/preprint.pdf", "Earlier edition")
+        self.source("preprint", "raw/papers/preprint.pdf", doi="10.1234/main")
+        with patch.object(library, "load_catalog", side_effect=AssertionError("snapshot loaded")), \
+                patch.object(library, "digest", wraps=library.digest) as digest:
+            library.update_catalog(self.root, {"knowledge/sources/main.md": "changed"})
+            library.update_catalog(self.root, {"raw/papers/copy.pdf": library.digest(duplicate)})
+            library.update_catalog(self.root, {"knowledge/sources/preprint.md": "new"})
+            library.index_text(self.root, "raw/papers/main.pdf")
+            self.assertEqual(library.find(self.root, doi="10.1234/main")["status"], "found-usable")
+        self.assertNotIn(other, [c.args[0] for c in digest.call_args_list])
+        current = library.load_catalog(self.root)
+        self.assertEqual(len(current["works"]), 2)
+        self.assertIn(unrelated, current["works"])
+        work = next(w for w in current["works"] if w["sources"])
+        self.assertEqual(work["id"], original["id"])
+        self.assertEqual({self.root / a["path"] for a in work["artifacts"]}, {paper, duplicate, version})
+        self.assertEqual(len(work["sources"]), 2)
+
+    def test_delta_removes_obsolete_source_warnings_and_manifest_links(self):
+        source = self.source("book", "", authors="Alice Author")
+        self.assertEqual(library.inventory(self.root)["warnings"][0]["kind"], "no-raw-pointer")
+        manifest = self.root / "raw/papers/manifest.json"
+        manifest.write_text('{"files":[]}')
+        self.source("book", "raw/papers/manifest.json", authors="Alice Author")
+        library.update_catalog(self.root, {"knowledge/sources/book.md": "new"})
+        current = library.load_catalog(self.root)
+        self.assertEqual(current["warnings"], [])
+        self.assertEqual(current["source_manifests"], ["raw/papers/manifest.json"])
+        source.unlink()
+        library.update_catalog(self.root, {"knowledge/sources/book.md": "missing"})
+        self.assertEqual(library.load_catalog(self.root)["source_manifests"], [])
 
     def test_absent_index_and_lock_have_explicit_states(self):
         self.assertEqual(library.find(self.root, doi="10.1/x")["status"],

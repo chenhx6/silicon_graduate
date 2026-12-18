@@ -19,10 +19,12 @@ if __package__:
     from . import local_literature_archive as archive
     from .literature_learning import terms
     from .wiki_lint import markdown_table_cells, parse_frontmatter_text, wikilinks
+    from .wiki_knowledge_writeback import knowledge_blobs
 else:
     import local_literature_archive as archive
     from literature_learning import terms
     from wiki_lint import markdown_table_cells, parse_frontmatter_text, wikilinks
+    from wiki_knowledge_writeback import knowledge_blobs
 
 INDEX = archive.HOME / 'knowledge.sqlite'
 SKIP = {'knowledge/index.md', 'knowledge/overview.md'}
@@ -134,7 +136,7 @@ def _entry(root, path, signature):
             ' '.join(_terms(title)), ' '.join(_terms(body)), identities)
 
 
-def update_index(root):
+def update_index(root, paths=None, *, live=False):
     """Commit the page list and full-text changes in a single SQLite transaction."""
     root = Path(root).resolve()
     cache = root / INDEX
@@ -152,8 +154,33 @@ def update_index(root):
             db.execute('CREATE INDEX names_by_path ON page_names(path)')
             # Rebuild old caches once, with aliases and without review terms.
             db.execute("UPDATE pages SET signature=''")
-        previous = {name: (row, sig) for row, name, sig in db.execute('SELECT rowid,path,signature FROM pages')}
-        paths = sorted(path for path in _files(root) if path.as_posix() not in SKIP)
+        # A live query compares Git identities, including reversions and deletions.
+        # A task notification updates just its paths and invalidates their old identities.
+        db.execute('CREATE TABLE IF NOT EXISTS page_blobs(path TEXT PRIMARY KEY, oid TEXT)')
+        versions = None
+        if paths is None and (root / '.git').exists():
+            versions = knowledge_blobs(root)
+            for name in SKIP:
+                versions.pop(name, None)
+            recorded = dict(db.execute('SELECT path,oid FROM page_blobs'))
+            if live and recorded:
+                known = {row[0] for row in db.execute('SELECT path FROM pages')}
+                paths = [name for name in versions.keys() | recorded.keys()
+                         if versions.get(name) != recorded.get(name)]
+                paths.extend(known - versions.keys())
+        if paths is None:
+            previous = {name: (row, sig) for row, name, sig in db.execute('SELECT rowid,path,signature FROM pages')}
+            paths = (sorted(map(Path, versions)) if versions is not None else
+                     sorted(path for path in _files(root) if path.as_posix() not in SKIP))
+            db.execute('DELETE FROM page_blobs')
+            names = list(versions or {})
+        else:
+            names = sorted(set(paths) - SKIP)
+            db.executemany('DELETE FROM page_blobs WHERE path=?', ((name,) for name in names))
+            previous = {name: (row, sig) for row, name, sig in db.execute(
+                'SELECT rowid,path,signature FROM pages WHERE path IN (SELECT value FROM json_each(?))',
+                (json.dumps(names),))}
+            paths = [Path(name) for name in names if (root / name).is_file()]
         with ThreadPoolExecutor(max_workers=24) as pool:
             stats = pool.map(_signature, (root / p for p in paths))
             changed = [(p, sig) for p, sig in zip(paths, stats)
@@ -170,6 +197,9 @@ def update_index(root):
                     db.execute('INSERT INTO passages(rowid,title,body) VALUES (?,?,?)', (row, *entry[9:11]))
                     db.executemany('INSERT INTO page_names VALUES (?,?)',
                                    [(key, entry[0]) for key in entry[11]])
+        if versions is not None:
+            db.executemany('INSERT INTO page_blobs VALUES (?,?)',
+                           ((name, versions[name]) for name in names if name in versions))
         return {'changed': len(changed), 'removed': len(remove), 'pages': db.execute('SELECT count(*) FROM pages').fetchone()[0]}
 
 
@@ -312,14 +342,17 @@ def _rank(db, query, expanded, mode, extra):
     return [(name, evidence[name]) for name in ranked]
 
 
-def _excerpt(root, row, keywords, reasons):
+def _excerpt(root, row, keywords, reasons, live=False):
     name = row['path']
     path = root / name
     if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(root / 'knowledge'):
         return None
-    if _signature(path) != row['signature']:
+    signature = _signature(path)
+    if signature != row['signature'] and not live:
         return None
     lines = path.read_text(encoding='utf-8-sig').splitlines()
+    if signature != _signature(path):
+        return None
     start = lines.index('---', 1) + 1 if lines[:1] == ['---'] and '---' in lines[1:] else 0
     candidates = []
     body_lines = evidence_text('\n'.join(lines[start:])).splitlines()
@@ -355,7 +388,7 @@ def discover(root, query='', doi='', arxiv='', path='', mode='qa', *, cached=Fal
     editing = re.search(r'重命名|变量名|缩进|代码格式|开场白|口语|润色|改写|语气|措辞|排版', query)
     if editing and not (doi or arxiv or path or RESEARCH.search(query)):
         return {'route':'skip', 'scope':{'mode':mode}, 'freshness':{}, 'pages':[], 'gaps':[], 'works':[]}
-    freshness = {'knowledge': 'cached' if cached else update_index(root), 'qmd': 'skipped'}
+    freshness = {'knowledge': 'cached' if cached else update_index(root, live=True), 'qmd': 'skipped'}
     expansion = []
     pages = []
     extra = []
@@ -388,7 +421,7 @@ def discover(root, query='', doi='', arxiv='', path='', mode='qa', *, cached=Fal
             candidates = []
             for name, reasons in match[:5]:
                 row = db.execute('SELECT * FROM pages WHERE path=?', (name,)).fetchone()
-                candidates.append(pool.submit(_excerpt, root, row, keywords, reasons))
+                candidates.append(pool.submit(_excerpt, root, row, keywords, reasons, not cached))
             pages = [page for future in candidates if (page := future.result())]
         if not cached and (mode == 'cite' or not (doi or arxiv or path)):
             linked = [link for page in pages[:3] for link in page['links']]
@@ -398,7 +431,7 @@ def discover(root, query='', doi='', arxiv='', path='', mode='qa', *, cached=Fal
                     break
                 for row in db.execute('SELECT * FROM pages WHERE stem=?' + allowed, (Path(link).stem,)):
                     if row['path'] not in names:
-                        page = _excerpt(root, row, keywords, ['linked'])
+                        page = _excerpt(root, row, keywords, ['linked'], not cached)
                         if page:
                             pages.append(page)
                             names.add(row['path'])
@@ -511,18 +544,11 @@ def _indexed_records(root, result, query, doi, arxiv, path):
     catalog = home / 'catalog.json'
     if not index.is_file() or not catalog.is_file():
         return None
-    with catalog.open(encoding='utf-8-sig') as stream:
-        header = stream.read(16384)
     try:
-        metadata = {}
-        for field in ('generation', 'updated_at', 'scan_roots'):
-            match = re.search(r'^\s*"' + field + r'":\s*', header, re.M)
-            if not match:
-                return None
-            metadata[field] = json.JSONDecoder().raw_decode(header[match.end():])[0]
+        snapshot = archive.catalog_header(home)
         with closing(sqlite3.connect(index.as_uri() + '?mode=ro', uri=True)) as db:
-            if db.execute('SELECT value FROM generation').fetchone()[0] != metadata['generation']:
-                return None
+            db.execute('BEGIN')
+            metadata = archive.current_metadata(db, snapshot)
             keys = ['file:' + w['path'] for w in result['works'] if w.get('path')]
             if doi:
                 keys.append('doi:' + doi)

@@ -15,8 +15,10 @@ from typing import Iterable
 
 try:
     from .wiki_lint import parse_frontmatter_text
+    from .wiki_scope import git_changes
 except ImportError:
     from wiki_lint import parse_frontmatter_text
+    from wiki_scope import git_changes
 
 
 RAW_ROOT = Path("raw")
@@ -45,6 +47,28 @@ def sha256(path: Path) -> str:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(block)
     return digest.hexdigest()
+
+
+def batch_digest():
+    """Share verified file versions within one invocation only."""
+    cache = {}
+
+    def signature(path):
+        info = path.stat()
+        return (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
+
+    def read(path):
+        version = signature(path)
+        previous = cache.get(path)
+        if previous and previous[0] == version:
+            return previous[1]
+        value = sha256(path)
+        if signature(path) != version:
+            raise ValueError(f"archive file changed while hashing: {path}")
+        cache[path] = (version, value)
+        return value
+
+    return read
 
 
 def frontmatter(path: Path) -> dict[str, object]:
@@ -130,7 +154,7 @@ def historical_input(root: Path, relative: Path, expected: str, current: str) ->
     return snapshot
 
 
-def check_manifest(root: Path, manifest: Path) -> list[dict[str, object]]:
+def check_manifest(root: Path, manifest: Path, *, digest=sha256) -> list[dict[str, object]]:
     failures: list[dict[str, object]] = []
     try:
         entries = manifest_entries(root, manifest)
@@ -163,7 +187,7 @@ def check_manifest(root: Path, manifest: Path) -> list[dict[str, object]]:
                 }
             )
             continue
-        actual = sha256(path)
+        actual = digest(path)
         if actual != entry["sha256"]:
             try:
                 snapshot = historical_input(root, relative, str(entry["sha256"]), actual)
@@ -174,7 +198,7 @@ def check_manifest(root: Path, manifest: Path) -> list[dict[str, object]]:
             if snapshot is not None:
                 relative = snapshot
                 path = root / snapshot
-                actual = sha256(path)
+                actual = digest(path)
         expected_size = entry.get("size")
         if expected_size is not None and (
             type(expected_size) is not int or expected_size != path.stat().st_size
@@ -210,11 +234,18 @@ def source_pages(root: Path, paths: Iterable[str] | None = None) -> list[Path]:
     return sorted(set(result))
 
 
-def check_source_page(root: Path, page: Path) -> list[dict[str, object]]:
+def check_source_page(root: Path, page: Path, checked_manifests: set[Path] | None = None, *, digest=sha256) -> list[dict[str, object]]:
     try:
         metadata = frontmatter(page)
     except (OSError, ValueError) as exc:
         return [{"kind": "source-metadata", "source": str(page), "error": str(exc)}]
+    def verify_manifest(path: Path):
+        if checked_manifests is not None:
+            if path in checked_manifests:
+                return []
+            checked_manifests.add(path)
+        return check_manifest(root, path, digest=digest)
+
     raw_file = metadata.get("raw_file")
     if not isinstance(raw_file, str) or not raw_file.strip():
         return [{
@@ -256,7 +287,7 @@ def check_source_page(root: Path, page: Path) -> list[dict[str, object]]:
             "error": "source requires a 64-character raw_sha256 for its file or manifest",
         })
     elif expected:
-        actual = sha256(raw_path)
+        actual = digest(raw_path)
         if not isinstance(expected, str) or actual.lower() != expected.lower():
             failures.append(
                 {
@@ -268,7 +299,7 @@ def check_source_page(root: Path, page: Path) -> list[dict[str, object]]:
                 }
             )
     if raw_path.name == "manifest.json":
-        failures.extend(check_manifest(root, raw_path))
+        failures.extend(verify_manifest(raw_path))
     for key, value in metadata.items():
         if key == "raw_file" or key in PROVENANCE_ONLY_FIELDS or not key.endswith("_file") or not value:
             continue
@@ -286,10 +317,10 @@ def check_source_page(root: Path, page: Path) -> list[dict[str, object]]:
             companion_hash = metadata.get(key[:-5] + "_sha256")
             if not isinstance(companion_hash, str) or not SHA256_RE.fullmatch(companion_hash):
                 raise ValueError("companion artifact requires a SHA-256")
-            if sha256(companion_path) != companion_hash.lower():
+            if digest(companion_path) != companion_hash.lower():
                 raise ValueError("companion artifact hash mismatch")
             if companion_path.name == "manifest.json":
-                failures.extend(check_manifest(root, companion_path))
+                failures.extend(verify_manifest(companion_path))
         except (OSError, ValueError) as exc:
             failures.append({"kind": "companion-archive", "source": str(page), "field": key,
                              "path": value, "error": str(exc)})
@@ -325,34 +356,21 @@ def manifests(root: Path) -> list[Path]:
 
 
 def changed_paths(root: Path) -> list[str]:
-    commands = [
-        ["diff", "--name-only", "--no-renames", "--diff-filter=ACMT", "-z"],
-        ["diff", "--cached", "--name-only", "--no-renames", "--diff-filter=ACMT", "-z"],
-        ["ls-files", "--others", "--exclude-standard", "-z"],
-    ]
-    paths: set[str] = set()
-    for command in commands:
-        result = subprocess.run(
-            ["git", "-C", str(root), *command, "--", *CHANGED_ARCHIVE_PATHSPECS],
-            capture_output=True, check=False, timeout=30,
-        )
-        if result.returncode:
-            raise ValueError("cannot determine changed archive scope: " + result.stderr.decode(errors="replace").strip())
-        paths.update(value.decode("utf-8") for value in result.stdout.split(b"\0") if value)
-    return sorted(paths)
+    return git_changes(root, CHANGED_ARCHIVE_PATHSPECS)
+
+
+def archive_paths(paths: Iterable[str]) -> list[str]:
+    return [name for name in paths if (
+        name.startswith("knowledge/sources/") and name.endswith(".md")
+        or name.startswith("raw/") and Path(name).name == "manifest.json"
+    )]
 
 
 def changed_archive_scope(root: Path) -> list[str]:
-    paths = set(changed_paths(root))
-    paths.update(str(path) for path in manifests(root))
-    for page in source_pages(root):
-        metadata = frontmatter(page)
-        if metadata.get("archive_required") is True:
-            paths.add(str(page))
-    return sorted(paths)
+    return archive_paths(changed_paths(root))
 
 
-def run_check(root: Path, paths: list[str] | None, full: bool) -> dict[str, object]:
+def run_check(root: Path, paths: list[str] | None, full: bool, *, digest=None) -> dict[str, object]:
     root = root.resolve()
     if not full and paths is None:
         raise ValueError("explicit paths are required for a bounded archive check")
@@ -370,20 +388,24 @@ def run_check(root: Path, paths: list[str] | None, full: bool) -> dict[str, obje
                 "failure_count": len(failures), "failures": failures}
     pages = source_pages(root, None if full else paths)
     checked_sources = []
+    digest = digest or batch_digest()
+    verified: set[Path] = set()
     for page in pages:
         checked_sources.append(str(page))
-        failures.extend(check_source_page(root, page))
+        failures.extend(check_source_page(root, page, verified, digest=digest))
 
     checked_manifests = manifests(root) if full else [
         root / Path(value) for value in (paths or []) if Path(value).name == "manifest.json"
     ]
     unique_manifests = sorted({path.resolve() for path in checked_manifests if path.is_file()})
     for manifest in unique_manifests:
+        if manifest in verified:
+            continue
         try:
             relative = safe_relative(root, str(manifest))
             if relative.parts[0] != "raw":
                 raise ValueError("archive manifest must be under raw/")
-            failures.extend(check_manifest(root, manifest))
+            failures.extend(check_manifest(root, manifest, digest=digest))
         except ValueError as exc:
             failures.append({"kind": "manifest-path", "path": str(manifest), "error": str(exc)})
 
@@ -391,7 +413,7 @@ def run_check(root: Path, paths: list[str] | None, full: bool) -> dict[str, obje
         "ok": not failures,
         "scope": "full" if full else "paths",
         "checked_sources": checked_sources,
-        "checked_manifests": [str(path) for path in unique_manifests],
+        "checked_manifests": [str(path) for path in sorted(verified.union(unique_manifests))],
         "failure_count": len(failures),
         "failures": failures,
     }
@@ -406,18 +428,27 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", default=None)
     scope = parser.add_mutually_exclusive_group()
     scope.add_argument("--full", action="store_true", help="check every source page and archived learning manifest")
-    scope.add_argument("--changed", action="store_true", help="check changed sources and all registered learning manifests")
+    scope.add_argument("--staged", action="store_true", help="check staged sources and manifests only")
+    scope.add_argument("--changed", action="store_true", help="check changed sources and raw manifests only")
     parser.add_argument("paths", nargs="*")
     args = parser.parse_intermixed_args(argv)
     root = repo_root(args.root)
-    if not args.full and not args.changed and not args.paths:
-        parser.error("provide explicit files, --changed, or --full")
+    if args.paths and (args.full or args.staged):
+        parser.error("choose --full, --staged or explicit paths")
+    if not args.full and not args.changed and not args.staged and not args.paths:
+        parser.error("provide explicit files, --staged, --changed, or --full")
     try:
         selected = args.paths
+        if args.staged:
+            selected = archive_paths(git_changes(root, CHANGED_ARCHIVE_PATHSPECS, staged=True))
         if args.changed:
             selected = sorted(set(selected + changed_archive_scope(root)))
         result = run_check(root, selected or [], args.full)
-        if args.changed or args.full:
+        if args.changed:
+            result["scope"] = "changed"
+        if args.staged:
+            result["scope"] = "staged"
+        if args.full:
             result["legacy_receipts_not_archive_validated"] = [
                 str(path) for path in all_manifests(root) if manifest_kind(path) == "legacy-receipt"
             ]

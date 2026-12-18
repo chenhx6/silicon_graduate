@@ -552,8 +552,12 @@ class DailyLearningRunnerTests(unittest.TestCase):
 
     def test_preflight_result_preserves_exit_and_tail(self) -> None:
         completed = type("Completed", (), {"returncode": 0, "stdout": '{"ok":true}', "stderr": ""})()
-        with patch.object(run_daily_learning.subprocess, "run", return_value=completed):
+        with patch.object(run_daily_learning.subprocess, "run", return_value=completed) as run:
             result = run_daily_learning.run_preflight(REPO_ROOT)
+            self.assertIn("--capabilities-only", run.call_args.args[0])
+            selected = ["knowledge/sources/task.md", "outputs/learning-daily/task.md"]
+            run_daily_learning.run_preflight(REPO_ROOT, selected)
+            self.assertEqual(run.call_args.args[0][-4:], ["--lint", "--", *selected])
         self.assertEqual(result["exit"], 0)
         self.assertIn("ok", result["stdout_tail"])
 
@@ -697,6 +701,11 @@ class SameSessionCloseoutIntegrationTests(unittest.TestCase):
         self.write(self.receipt_path,self.receipt)
         knowledge=self.root/"knowledge/fixture.md"
         knowledge.write_text("entry knowledge, before any new session\n")
+        git = ["git", "-C", str(self.root)]
+        run_daily_learning.subprocess.run([*git, "init", "-q"], check=True)
+        blobs = run_daily_learning.knowledge_blobs(self.root)
+        expected = run_daily_learning.subprocess.check_output(
+            [*git, "hash-object", "--", "knowledge/fixture.md"], text=True).strip()
         observed=[]
 
         def fake_exec(*args,**kwargs):
@@ -705,7 +714,10 @@ class SameSessionCloseoutIntegrationTests(unittest.TestCase):
             data=json.loads(baselines[0].read_text())
             self.assertEqual(data["kind"],"runner-entry-baseline")
             self.assertFalse(data["report_existed_before"])
-            self.assertEqual(data["knowledge_sha256_before"]["knowledge/fixture.md"],hashlib.sha256(knowledge.read_bytes()).hexdigest())
+            self.assertEqual(data["knowledge_git_blobs_before"]["knowledge/fixture.md"], expected)
+            restored, provenance = run_daily_learning.resolve_baseline_knowledge(baselines[0].parent, data, self.root)
+            self.assertEqual(restored, blobs)
+            self.assertTrue(provenance["git_blobs"])
             observed.append(data)
             raise RuntimeError("fixture stopped before any real Codex execution")
 
@@ -715,6 +727,7 @@ class SameSessionCloseoutIntegrationTests(unittest.TestCase):
              patch.object(run_daily_learning,"run_preflight",return_value={"exit":0}), \
              patch.object(run_daily_learning,"validate_codex_home",return_value=self.root), \
              patch.object(run_daily_learning,"render_prompt",return_value="fixture prompt"), \
+             patch.object(run_daily_learning,"knowledge_blobs",return_value=blobs), \
              patch.object(run_daily_learning.subprocess,"run",side_effect=fake_exec), \
              patch.object(sys,"argv",["runner","--root",str(self.root)]), \
              contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):

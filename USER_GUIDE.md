@@ -39,8 +39,7 @@ PDF 渲染图、OCR 文本及 worker 中间件统一落到本机的 `tmp/<task>/
 
 论文、学位论文、外部笔记、网页、图片和数据须保留可再次查看的 `raw/` 原件；
 图片及其配套快照归入 `raw/figures/gpt/learning-daily/`。来源页登记文件路径和
-SHA-256，多文件用 `manifest.json`。每日运行和发布预检自动检查本轮及已登记的归档，
-缺档或哈希不符会失败；全库旧缺口另行盘点。详见
+SHA-256，多文件用 `manifest.json`。日常预检核对本轮来源和清单引用的原件及附件，缺档或哈希不符会失败。历史归档由全库维护盘点。详见
 [研究材料留档](system/workflows/research-archive.md)。个人资料和未发表数据仍只保留本地。
 
 Agent 在找文献或获取原件前，按 [本地文献馆藏](system/workflows/local-literature-archive.md)
@@ -194,7 +193,7 @@ Codex 对每个主张按[证据政策](system/evidence-policy.md)独立定级。
 
 多篇文献仍逐篇摄入并优先在同一主题 rolling WIP 中连续完成，以减少 nucleus、concept、project、synthesis、index 等共享页重叠；不再逐篇等待人工审核。存在多个 pending WIP 时仍需按文件 overlap 处理：无重叠可独立；同一范围继续并 amend 原 WIP；依赖未 final 内容时记录 dependent WIP；共享文件无法安全隔离时暂缓修改。Codex 会把中断、未隔离 hard P0、未 push checkpoint 或 push 状态 uncertain 的短恢复索引记录到 `system/wip-queue.md`，Active handoff 只保留最近一次活动。
 
-写任务第一次修改文件前、创建 WIP/final commit 前及 push 前，Codex 会按 `check.md` 运行仅限 LF/CRLF 行尾格式差异的清理入口。用户也可手动运行：
+仅在专门处理行尾问题时运行清理工具，先用 `--dry-run` 查看范围。
 
 ```bash
 python3 system/scripts/clean_knowledge_eol_dirty.py
@@ -337,14 +336,15 @@ git push -u origin main
 
 ### Push 前检查
 
-提交或推送前运行跨平台预检并确认 staged 文件：
+显式暂存本轮文件后，核对完整的暂存清单，运行一次任务预检。
 
 ```bash
-python3 system/scripts/wiki_automation_preflight.py --root .
+git diff --cached --name-only
 git diff --cached --check
-git push --dry-run origin HEAD:main
-git push origin HEAD:main
+python3 system/scripts/wiki_automation_preflight.py --staged --lint
 ```
+
+如果还要检查 Git 忽略的归档清单，改用 `--lint -- PATH ...` 列齐任务路径。提交后核对实际提交文件，运行 `python3 system/scripts/git/git20260905.py --push-pending`。已有多个完成的本地提交时，工具从远端当前提交起按顺序逐个试推、正式推送并确认。中断后重跑同一命令，遇到未完成的 WIP 或历史分叉时停在已确认的位置。
 
 `raw/zotero/wiki-inbox.bib` 仍由 Zotero 管理，不要修改或暂存；认证失败时保留本地提交并记录 `final-not-pushed`。
 
@@ -354,7 +354,7 @@ git push origin HEAD:main
 
 同一工作区中，运行 `python3 system/scripts/documents_qa.py --render PATH` 后，`Stop` 会核对文件内容、检查规则和工具版本，复用仍然有效的结果。只做过静态检查的 Markdown 会补查公式渲染。回执的 `execution.reuse` 显示[各类复用次数](.agents/skills/documents-qa/references/qa-rules.md#增量入口)。
 
-归档编辑 hook 核验本轮指定或 Git 发现的相关变动。推送前的发布预检还会复核所有必归档来源和生效的归档清单。
+预检覆盖本轮直接关联的原件、清单和报告。日常摄入用 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...` 合并更新目标知识页、馆藏和书目。检查某一稿件的引用时指定 `--manuscript PATH`。
 
 整份报告使用 [报告生产流程](system/workflows/report-production.md)：先声明章节、节点、口径、证据和产物，再登记到 `system/report-contracts/registry.json`。生成物与授权的工作写作文件可以显式检查：
 
@@ -367,18 +367,7 @@ python3 system/scripts/report_qa.py verify outputs/reports/TOPIC/qa.json
 
 完整实例与字段说明见 [报告契约](.agents/skills/documents-qa/references/report-contracts.md)。重跑时用 `--previous` 获取定向返工清单；hook 的两轮修复预算耗尽仍保留原失败状态。最终 PDF 另做实际构建、全页渲染与 Agent 逐页核验，记录实际检查范围。
 
-在仓库根目录运行：
-
-```bash
-python system/scripts/wiki_lint.py --fail-on error
-```
-
-正常结果类似：
-
-```text
-GOVERNANCE page_unreviewed=48 source_unreviewed=0 claims=45 claim_needs_review=9 claim_missing_locator=0 claim_missing_kind=0 source_missing_raw_file=0 source_missing_citation_key=0
-SUMMARY pages=61 wikilinks=372 hashes=7 errors=0 warnings=0 info=9
-```
+需要单独排查时，`python3 system/scripts/wiki_lint.py -- PATH ...` 检查指定文件，`--staged` 选择暂存区，`--changed` 选择 Git 可见改动。日常已通过合并检查的文件可直接复用结果。查看 `SUMMARY` 中的范围、页面数、哈希数和错误数。完整检查用 `python3 system/scripts/wiki_automation_preflight.py --full --lint`。
 
 自动检查包括：
 
@@ -393,8 +382,8 @@ SUMMARY pages=61 wikilinks=372 hashes=7 errors=0 warnings=0 info=9
 需要更严格或机器可读输出时：
 
 ```bash
-python system/scripts/wiki_lint.py --fail-on warning
-python system/scripts/wiki_lint.py --format json --output outputs/lint-report.json
+python3 system/scripts/wiki_lint.py --staged --fail-on warning
+python3 system/scripts/wiki_lint.py --full --format json --output outputs/lint-report.json
 ```
 
 自动 lint 不判断“某带是否真的属于 wobbling/chiral”这类科学结论，也不会自动合并或改写页面。维护远端为 Gitee，GitHub 镜像不运行本库维护工作流；由于 PDF 不进入公开远端，云端缺少 PDF 时只报告 warning；完整哈希核验应在本机运行。

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Agent-internal, local-only literature catalogue. Never modifies originals.
 
-catalog.json preserves stable accessions; index.sqlite and extracted text are
-derived search aids. No network, ingestion or citation export runs implicitly.
+catalog.json is the last inventory snapshot. The matching SQLite generation
+also stores subsequent task updates and their stable accessions. No network, ingestion or citation export runs implicitly.
 """
 from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -350,6 +350,42 @@ def scan_files(root, roots):
         return set(scan_tree(root, roots, pool))
 
 
+def _binding_keys(work):
+    for key in work["identity_keys"]:
+        if not key.startswith(("doi:", "arxiv:", "file:")):
+            yield key
+    for source in work["sources"]:
+        if source.get("manifest"):
+            yield "manifest:" + source["manifest"]
+
+
+def _create_bindings(db):
+    db.execute("CREATE TABLE IF NOT EXISTS bindings(identity TEXT, work_id TEXT, PRIMARY KEY(identity,work_id))")
+
+
+def _insert_work(connection, home, work):
+    name = work["id"]
+    connection.execute("INSERT INTO work_records VALUES (?, ?)", (name, json.dumps(work, ensure_ascii=False)))
+    connection.executemany("INSERT INTO identities VALUES (?, ?)",
+                           [(key, name) for key in work["identity_keys"]
+                            if key.startswith(("doi:", "arxiv:", "file:"))])
+    connection.executemany("INSERT INTO bindings VALUES (?, ?)",
+                           [(key, name) for key in set(_binding_keys(work))])
+    _index_work(connection, home, work)
+
+
+def _index_work(connection, home, work):
+    name = work["id"]
+    text = work["search_text"]
+    if (home / "fulltext").is_dir():
+        for artifact in work["artifacts"]:
+            cache = home / "fulltext" / (artifact.get("sha256", "") + ".txt")
+            if cache.is_file():
+                text += "\n" + cache.read_text(encoding="utf-8")
+    rowid = connection.execute("SELECT rowid FROM work_records WHERE work_id=?", (name,)).fetchone()[0]
+    connection.execute("INSERT OR REPLACE INTO search(rowid,work_id,body) VALUES (?,?,?)", (rowid, name, text))
+
+
 def rebuild_sqlite(home, catalogue):
     fd, temporary = tempfile.mkstemp(prefix=".index-", suffix=".sqlite", dir=home)
     os.close(fd)
@@ -362,22 +398,12 @@ def rebuild_sqlite(home, catalogue):
         connection.execute("CREATE TABLE work_records(work_id TEXT PRIMARY KEY, data TEXT)")
         connection.execute("CREATE TABLE identities(identity TEXT, work_id TEXT)")
         connection.execute("CREATE INDEX identities_by_identity ON identities(identity)")
+        _create_bindings(connection)
         connection.execute("CREATE TABLE generation (value TEXT)")
         connection.execute("INSERT INTO generation VALUES (?)", (catalogue["generation"],))
         connection.execute("CREATE VIRTUAL TABLE search USING fts5(work_id UNINDEXED, body)")
-        has_text = (home / "fulltext").is_dir()
         for work in catalogue["works"]:
-            connection.execute("INSERT INTO work_records VALUES (?, ?)",
-                               (work["id"], json.dumps(work, ensure_ascii=False)))
-            connection.executemany("INSERT INTO identities VALUES (?, ?)",
-                                   [(key, work["id"]) for key in work["identity_keys"]
-                                    if key.startswith(("doi:", "arxiv:", "file:"))])
-            text = work["search_text"]
-            for artifact in work["artifacts"] if has_text else ():
-                cache = home / "fulltext" / (artifact.get("sha256", "") + ".txt")
-                if cache.is_file():
-                    text += "\n" + cache.read_text(encoding="utf-8")
-            connection.execute("INSERT INTO search VALUES (?, ?)", (work["id"], text))
+            _insert_work(connection, home, work)
         connection.commit()
         if connection.execute("PRAGMA quick_check").fetchone() != ("ok",):
             raise ValueError("invalid staged catalogue index")
@@ -421,9 +447,19 @@ def publish_catalog(home, catalogue):
 
 
 def inventory(root, roots=None, *, changed=(), validate=None):
+    """Explicit inventory consolidates any transactional updates into a new snapshot."""
     root = Path(root).resolve()
     with writer(root) as home:
-        old = load_json(home / "catalog.json", {})
+        old = load_catalog(root) or {}
+        catalogue = _build_catalog(root, home, old, roots, changed)
+        if validate is not None:
+            validate(old, catalogue)
+        publish_catalog(home, catalogue)
+        return catalogue
+
+
+def _build_catalog(root, home, old, roots, changed, *, selected=None):
+    with ThreadPoolExecutor(12) as pool:
         if roots is None:
             roots = DEFAULT_ROOTS
         roots = list(dict.fromkeys([*old.get("scan_roots", []), *roots]))
@@ -446,7 +482,10 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                 overrides.pop(name)
         groups = Groups()
         source_rows = []
-        paths = scan_files(root, roots)
+        if selected is None:
+            paths = scan_files(root, roots)
+        else:
+            paths = {p for p in selected if p.startswith("raw/")}
         paths.update(old_artifacts)
 
         # One safety check and stat per existing member, shared by all referring
@@ -460,8 +499,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
             except ValueError as exc:
                 return None, str(exc)
 
-        with ThreadPoolExecutor(12) as pool:
-            inspected = dict(zip(paths, pool.map(inspect_file, paths)))
+        inspected = dict(zip(paths, pool.map(inspect_file, paths)))
 
         def member_path(name):
             if name not in inspected:
@@ -475,18 +513,28 @@ def inventory(root, roots=None, *, changed=(), validate=None):
         expected = {}
         rejected_manifests = set()
         source_manifests = set()
+        manifest_cache = {}
+
+        def read_manifest(name):
+            if name not in manifest_cache:
+                manifest_cache[name] = load_json(safe_path(root, name), {})
+            return manifest_cache[name]
+
         source_dir = root / "knowledge/sources"
         if ((root / "knowledge").is_symlink() or source_dir.is_symlink() or
                 not source_dir.resolve().is_relative_to(root)):
             raise ValueError("source directory symlink or path escape")
-        pages = sorted(source_dir.glob("*.md"))
+        if selected is None:
+            pages = sorted(source_dir.glob("*.md"))
+        else:
+            pages = sorted(root / name for name in selected
+                           if name.startswith("knowledge/sources/") and (root / name).is_file())
         def read_source(page):
             if page.is_symlink() or page.resolve() != page:
                 return None
             return source_metadata(page)
 
-        with ThreadPoolExecutor(12) as pool:
-            sources = list(pool.map(read_source, pages))
+        sources = list(pool.map(read_source, pages))
         for page, parsed in zip(pages, sources):
             if parsed is None:
                 warnings.append({"source": page.name, "kind": "excluded-source-symlink"})
@@ -520,6 +568,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                 raw = rawpath.relative_to(root).as_posix()
                 if rawpath.name == "manifest.json":
                     source_manifests.add(raw)
+                    src["manifest"] = raw
                 expected[raw] = str(meta.get("raw_sha256", ""))
                 members = [{"path": raw, "role": "main", "sha256": expected[raw]}]
                 if rawpath.suffix.lower() == ".json" and rawpath.is_file():
@@ -527,7 +576,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                         warnings.append({"source": relative, "kind": "manifest-hash-mismatch"})
                         rejected_manifests.add(raw)
                         continue
-                    payload = load_json(safe_path(root, raw), {})
+                    payload = read_manifest(raw)
                     if isinstance(payload, dict) and isinstance(payload.get("files"), list):
                         members = payload["files"]
                 # A source may cite a collection of independent papers.
@@ -541,14 +590,18 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                     name = member.get("path") or member.get("raw_file")
                     if not name:
                         continue
-                    safe = member_path(name)
-                    name = safe.relative_to(root).as_posix()
-                    paths.add(name)
-                    expected[name] = str(member.get("sha256", ""))
                     belongs = (len(members) == 1 or typed_package or
                                member.get("source_page") == relative or
                                member.get("work_key") in {key, "doi:" + src["doi"]} or
                                bool(src["doi"] and doi_id(member.get("doi", "")) == src["doi"]))
+                    if selected is not None and not belongs and raw not in changed and name not in paths:
+                        # Unrelated works in a shared collection stay in their existing records.
+                        src.setdefault("candidate_artifact_paths", []).append(name)
+                        continue
+                    safe = member_path(name)
+                    name = safe.relative_to(root).as_posix()
+                    paths.add(name)
+                    expected[name] = str(member.get("sha256", ""))
                     if belongs:
                         src["artifact_paths"].append(name)
                         bindings.setdefault(name, []).append((src, str(member.get("role", "main"))))
@@ -565,7 +618,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
             if not name.endswith("manifest.json") or name in bindings or name in rejected_manifests:
                 continue
             try:
-                payload = load_json(safe_path(root, name), {})
+                payload = read_manifest(name)
                 for member in payload.get("files", []):
                     target = member.get("path")
                     if target:
@@ -584,7 +637,7 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                 warnings.append({"path": name, "kind": "manifest", "error": str(exc)})
         artifacts = {}
         reextracted = 0
-        for name in sorted(paths | set(overrides)):
+        for name in sorted(paths | set(overrides) if selected is None else paths):
             try:
                 path = member_path(name)
             except ValueError as exc:
@@ -723,9 +776,6 @@ def inventory(root, roots=None, *, changed=(), validate=None):
                      "refresh": {"files_reextracted": reextracted, "works_reused": reused},
                      "warnings": warnings,
                      "works": works}
-        if validate is not None:
-            validate(old, catalogue)
-        publish_catalog(home, catalogue)
         return catalogue
 
 
@@ -740,8 +790,150 @@ def is_usable(artifact):
             artifact.get("readability") not in {"missing", "unreadable"})
 
 
+def catalog_header(home):
+    """Read snapshot identity without loading the works or a large manifest list."""
+    path = home / "catalog.json"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8-sig") as stream:
+        prefix = stream.read(16384)
+    header = {}
+    for field in ("generation", "updated_at", "scan_roots", "next_accession"):
+        match = re.search(r'^\s*"' + field + r'":\s*', prefix, re.M)
+        if not match:
+            raise ValueError("incomplete catalogue header, run inventory")
+        header[field] = json.JSONDecoder().raw_decode(prefix[match.end():])[0]
+    return header
+
+
+def current_metadata(db, snapshot):
+    if db.execute("SELECT value FROM generation").fetchone() != (snapshot["generation"],):
+        raise ValueError("catalogue generation mismatch, run inventory")
+    if db.execute("SELECT 1 FROM sqlite_master WHERE name='catalog_updates'").fetchone():
+        row = db.execute("SELECT metadata FROM catalog_updates").fetchone()
+        if row:
+            return json.loads(row[0])
+    return snapshot
+
+
 def load_catalog(root):
-    return load_json(Path(root) / HOME / "catalog.json", None)
+    home = Path(root).resolve() / HOME
+    snapshot = load_json(home / "catalog.json", None)
+    index = home / "index.sqlite"
+    if not snapshot or not index.exists():
+        return snapshot
+    with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as db:
+        db.execute("BEGIN")
+        if db.execute("SELECT value FROM generation").fetchone() != (snapshot["generation"],):
+            return snapshot
+        current = current_metadata(db, snapshot)
+        if current is snapshot:
+            return snapshot
+        snapshot.update(current)
+        snapshot["works"] = [json.loads(row[0]) for row in
+                             db.execute("SELECT data FROM work_records ORDER BY work_id")]
+        snapshot["source_manifests"] = sorted(
+            {s["manifest"] for w in snapshot["works"] for s in w["sources"] if s.get("manifest")})
+        if db.execute("SELECT 1 FROM sqlite_master WHERE name='warning_updates'").fetchone():
+            updates = dict(db.execute("SELECT path, data FROM warning_updates"))
+            snapshot["warnings"] = [w for w in snapshot["warnings"]
+                                    if w.get("path", w.get("source")) not in updates]
+            for data in updates.values():
+                snapshot["warnings"].extend(json.loads(data))
+    return snapshot
+
+
+def _related_works(db, keys):
+    """Look up exact identities. Older indexes only stored file and publication keys."""
+    ids = {row[0] for row in db.execute(
+        "SELECT work_id FROM identities WHERE identity IN (SELECT value FROM json_each(?))",
+        (json.dumps(sorted(keys)),))}
+    ids.update(row[0] for row in db.execute(
+        "SELECT work_id FROM bindings WHERE identity IN (SELECT value FROM json_each(?))",
+        (json.dumps(sorted(keys)),)))
+    for key in keys:
+        if not key.startswith(("source:", "manifest:")):
+            continue
+        phrase = '"' + key.split(":", 1)[1].replace('"', '""') + '"'
+        for work_id, in db.execute("SELECT work_id FROM search WHERE search MATCH ?", (phrase,)):
+            ids.add(work_id)
+    for work_id in sorted(ids):
+        row = db.execute("SELECT data FROM work_records WHERE work_id=?", (work_id,)).fetchone()
+        if row:
+            work = json.loads(row[0])
+            if keys.intersection(work["identity_keys"]) or keys.intersection(_binding_keys(work)):
+                yield work
+
+
+def _replace_works(db, home, previous, result, selected):
+    for work in previous:
+        name = work["id"]
+        db.executemany("DELETE FROM bindings WHERE identity=? AND work_id=?",
+                       [(key, name) for key in _binding_keys(work)])
+        rowid = db.execute("SELECT rowid FROM work_records WHERE work_id=?", (name,)).fetchone()[0]
+        if db.execute("DELETE FROM search WHERE rowid=? AND work_id=?", (rowid, name)).rowcount != 1:
+            raise ValueError("catalogue search index mismatch, run inventory")
+        db.execute("DELETE FROM identities WHERE work_id=? AND identity IN (SELECT value FROM json_each(?))",
+                   (name, json.dumps(work["identity_keys"])))
+        db.execute("DELETE FROM work_records WHERE work_id=?", (name,))
+    for work in result["works"]:
+        _insert_work(db, home, work)
+    metadata = {key: result[key] for key in ("updated_at", "scan_roots", "next_accession", "refresh")}
+    db.execute("CREATE TABLE IF NOT EXISTS catalog_updates(metadata TEXT)")
+    db.execute("DELETE FROM catalog_updates")
+    db.execute("INSERT INTO catalog_updates VALUES (?)", (json.dumps(metadata),))
+    warnings = {name: [] for name in selected}
+    for warning in result["warnings"]:
+        name = warning.get("path", warning.get("source"))
+        if name:
+            warnings.setdefault(name, []).append(warning)
+    db.execute("CREATE TABLE IF NOT EXISTS warning_updates(path TEXT PRIMARY KEY, data TEXT)")
+    db.executemany("INSERT OR REPLACE INTO warning_updates VALUES (?, ?)",
+                   ((name, json.dumps(rows)) for name, rows in warnings.items()))
+
+
+def update_catalog(root, versions, validate=None):
+    """Rebuild only identity-connected records, publishing metadata and FTS atomically."""
+    root = Path(root).resolve()
+    with writer(root) as home:
+        snapshot = catalog_header(home)
+        index = home / "index.sqlite"
+        if not snapshot:
+            if index.exists():
+                raise ValueError("missing snapshot, run inventory")
+            initial = _build_catalog(root, home, {}, None, versions, selected=set(versions))
+            if validate:
+                validate({}, initial)
+            publish_catalog(home, initial)
+            return initial
+        if not index.is_file():
+            raise ValueError("missing catalogue index, run inventory")
+        with closing(sqlite3.connect(index, timeout=30)) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            metadata = current_metadata(db, snapshot)
+            _create_bindings(db)
+            selected = set(versions)
+            previous = {}
+            keys = set()
+            while True:
+                for name in selected:
+                    keys.add(("source:" if name.startswith("knowledge/") else "file:") + name)
+                    if Path(name).name == "manifest.json":
+                        keys.add("manifest:" + name)
+                for work in _related_works(db, keys):
+                    previous[work["id"]] = work
+                    selected.update(s["path"] for s in work["sources"])
+                    selected.update(a["path"] for a in work["artifacts"])
+                old = dict(metadata, works=list(previous.values()))
+                result = _build_catalog(root, home, old, None, versions, selected=selected)
+                new_keys = {k for w in result["works"] for k in w["identity_keys"]} - keys
+                if not new_keys or not any(w["id"] not in previous for w in _related_works(db, new_keys)):
+                    break
+                keys.update(new_keys)
+            if validate:
+                validate(old, result)
+            _replace_works(db, home, previous.values(), result, selected)
+            return result
 
 
 def find(root, query="", doi="", arxiv="", limit=10):
@@ -751,30 +943,40 @@ def find(root, query="", doi="", arxiv="", limit=10):
             doi, query = query, ""
         elif arxiv_id(query):
             arxiv, query = query, ""
-    catalogue = load_catalog(root)
-    if not catalogue:
+    home = root / HOME
+    index = home / "index.sqlite"
+    if not index.is_file() or not (home / "catalog.json").is_file():
         return {"status": "index-incomplete", "results": [], "reason": "inventory required"}
     exact = "doi:" + doi_id(doi) if doi else "arxiv:" + arxiv_id(arxiv) if arxiv else ""
-    tokens = re.findall(r"\w+", unicodedata.normalize("NFKC", query).casefold())
+    tokens = re.findall(r"\w+", unicodedata.normalize("NFKC", doi or arxiv or query).casefold())
     ranked = {}
-    fts_used = False
-    if tokens and not exact and (root / HOME / "index.sqlite").is_file():
-        try:
-            connection = sqlite3.connect((root / HOME / "index.sqlite").as_uri() + "?mode=ro", uri=True)
-            try:
-                generation = connection.execute("SELECT value FROM generation").fetchone()[0]
-                if generation == catalogue["generation"]:
-                    phrase = " AND ".join('"' + token.replace('"', '""') + '"' for token in tokens)
-                    ranked = {row[0]: -row[1] for row in connection.execute(
-                        "SELECT work_id, bm25(search) FROM search WHERE search MATCH ? ORDER BY bm25(search)",
-                        (phrase,))}
-                    fts_used = True
-            finally:
-                connection.close()
-        except sqlite3.Error:
-            pass
+    try:
+        with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as db:
+            db.execute("BEGIN")
+            catalogue = current_metadata(db, catalog_header(home))
+            if tokens:
+                phrase = " AND ".join('"' + token + '"' for token in tokens)
+                ranked = {row[0]: -row[1] for row in db.execute(
+                    "SELECT work_id,bm25(search) FROM search WHERE search MATCH ?", (phrase,))}
+            if exact:
+                ids = {row[0] for row in db.execute(
+                    "SELECT work_id FROM identities WHERE identity=?", (exact,))}
+                ids.update(ranked)
+            elif ranked:
+                ids = set(ranked)
+            elif tokens:
+                # FTS5 may tokenize an entire Chinese title as a single word.
+                ids = {row[0] for row in db.execute(
+                    "SELECT work_id FROM search WHERE instr(lower(body),?) > 0", (max(tokens, key=len),))}
+            else:
+                ids = {row[0] for row in db.execute("SELECT work_id FROM work_records")}
+            works = [json.loads(row[0]) for row in db.execute(
+                "SELECT data FROM work_records WHERE work_id IN (SELECT value FROM json_each(?))",
+                (json.dumps(sorted(ids)),))]
+    except (ValueError, sqlite3.Error) as exc:
+        return {"status": "index-incomplete", "results": [], "reason": str(exc)}
     results = []
-    for work in catalogue["works"]:
+    for work in works:
         identifier_candidate = False
         if exact and exact not in work["identity_keys"]:
             leads = []
@@ -786,17 +988,13 @@ def find(root, query="", doi="", arxiv="", limit=10):
             if exact not in leads:
                 continue
             identifier_candidate = True
-        if tokens and not exact:
-            if fts_used:
-                if (work["id"] not in ranked and
-                        not all(norm(t) in norm(work["search_text"]) for t in tokens)):
-                    continue
-            elif not all(norm(t) in norm(work["search_text"]) for t in tokens):
+        if tokens and not exact and work["id"] not in ranked:
+            if not all(norm(t) in norm(work["search_text"]) for t in tokens):
                 continue
         item = {k: v for k, v in work.items() if k != "search_text"}
         item["match_basis"] = ("unverified-identifier-mention" if identifier_candidate else
                                "registered-identifier" if exact else "metadata-or-indexed-text")
-        item["score"] = 0 if identifier_candidate else ranked.get(work["id"], 1)
+        item["score"] = 0 if identifier_candidate else 1 if exact else ranked.get(work["id"], 1)
         requested_paths = set()
         if exact:
             for source in item["sources"]:
@@ -882,13 +1080,17 @@ def stats(root):
 def index_text(root, relative):
     root = Path(root).resolve()
     with writer(root) as home:
-        catalogue = load_catalog(root)
-        if not catalogue:
+        snapshot = catalog_header(home)
+        if not snapshot or not (home / "index.sqlite").is_file():
             raise ValueError("inventory required")
-        artifact = next((a for w in catalogue["works"] for a in w["artifacts"]
-                         if a["path"] == relative), None)
-        if not artifact:
+        with closing(sqlite3.connect((home / "index.sqlite").as_uri() + "?mode=ro", uri=True)) as db:
+            current_metadata(db, snapshot)
+            row = db.execute("SELECT data FROM identities JOIN work_records USING(work_id) "
+                             "WHERE identity=?", ("file:" + relative,)).fetchone()
+        if not row:
             raise ValueError("path not present in the catalogue")
+        work = json.loads(row[0])
+        artifact = next(a for a in work["artifacts"] if a["path"] == relative)
         path = safe_path(root, relative)
         if digest(path) != artifact["sha256"]:
             raise ValueError("bytes changed; refresh and recheck identity")
@@ -907,7 +1109,8 @@ def index_text(root, relative):
             os.replace(temporary, cache)
         finally:
             Path(temporary).unlink(missing_ok=True)
-        rebuild_sqlite(home, catalogue)
+        with closing(sqlite3.connect(home / "index.sqlite")) as db, db:
+            _index_work(db, home, work)
         return {"path": relative, "sha256": artifact["sha256"],
                 "indexed_characters": len(text), "reading_credit": False}
 

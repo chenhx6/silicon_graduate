@@ -48,7 +48,7 @@ updated: 2026-12-16
 ## 1. 预检
 
 1. 按 `AGENTS.md` 完成会话启动。
-2. 运行 `python3 system/scripts/wiki_boundary_check.py --root .`；路径契约失败时 safe-suspend，不写入 `knowledge/`、`outputs/` 或其它目录。
+2. 按 `check.md` H1 核对本轮路径和已有改动。路径契约由 H2 合并检查验证。
 3. 确认目标位于 `raw/`；若不是，只读分析但不正式摄入。
 4. 计算 SHA-256，记录文件大小和修改时间。
 5. 查找 DOI、题名、作者、期刊、年份和已有 `canonical_source`，避免重复。
@@ -56,9 +56,7 @@ updated: 2026-12-16
 7. 检查 `system/vocabulary.md`、现有 aliases 和文件 slug。
 8. 判断来源类型，并按 `system/workflows/ingest-strategies.md` 确认 ingest strategy。
 9. 按 `system/workflows/research-archive.md` 归档实际取得的论文、学位论文、外部笔记、
-   图片、网页或配套数据；新来源登记 `archive_required: true`。运行
-   `python3 system/scripts/wiki_archive_gate.py check --root . --changed`；
-   没有原件时只可登记已保存的摘要/元数据和访问边界。
+   图片、网页或配套数据。新来源登记 `archive_required: true`，将原件清单列入本轮验证范围。只有已保存的摘要或元数据时，记录实际访问边界。
 
 citation key 只可在 DOI、题名或文件名能够唯一匹配 BibTeX 条目时写入；无法唯一匹配则留空并在复盘中列出，不得猜测或改写 `.bib`。
 
@@ -198,7 +196,7 @@ Codex 在 source ingest、L3/L4 和批次综合中自行核对以下内容：
 - 普通单篇摄入如果只是新增 source、少量 claims 或最小 project relation，overview update 可以 deferred；最终复盘写明 `overview update deferred`、原因和建议补跑时机。
 - 新建或显著更新 project/synthesis、批量摄入、主题知识地图结构性变化、paper evidence gate 或 major concept map 变化，或用户明确要求时，才更新 overview。
 - 若实际修改大型 project/synthesis 主体、添加 evidence row/source relation/evidence gap/next action，必须同步最小更新该页 `Agent active summary`；如果页面没有 active summary 且本轮实际修改该页，应创建短 summary。
-- QMD refresh 不是普通单篇摄入固定收尾成本；可只运行轻量状态检查，或写明 `QMD refresh deferred`、原因和建议补跑时机。批量摄入、多篇文献完成、用户明确要求或大型 project/synthesis 依赖最新检索时，再运行 `qmd update` / `qmd embed`。
+- 按任务路径增量更新本地检索。QMD 和向量工作默认排队，需集中刷新时明确运行 `wiki_refresh.py reconcile --qmd`。
 - 检查是否推进 `knowledge/questions.md` 中的开放问题；不为形式完整而新增重复问题。
 - 向 `system/log.md` 追加简短 ingest 记录，更新 `system/handoff.md` 的 Active handoff；用户不需要每次手动要求 handoff/log 收尾。
 - 普通摄入结束后由 Agent 完成全文、locator、claim kind、证据层、竞争解释和 P0/P1 self-audit；不存在来源身份、raw/哈希、权限、凭据、危险重叠或 Git 安全 hard P0 且检查通过时，可把 rolling WIP amend 为 final，并按用户已建立的持续 commit/push 授权进入 H3 与非 force push。Agent self-audit 不改变页面级 `human-reviewed` 事件含义，也不写入 Human Review Record/history。
@@ -212,12 +210,12 @@ Codex 在 source ingest、L3/L4 和批次综合中自行核对以下内容：
 
 摄入主体完成后：
 
-1. 运行 `git status --short`、`git diff --stat`、`git diff --check`；
-2. 运行 `python system/scripts/wiki_lint.py --fail-on error`；
+1. 执行 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...`，列出本轮实际增删改的知识页、原件与清单，核对增量结果。
+2. 对照任务清单运行 `git diff --check -- PATH ...`，检查本轮文档与直接依赖。
 3. 回查每篇全文与 source-specific triage，确认核心 claim 有可用 locator、事实/作者解释/模型/Agent synthesis 分层明确、竞争解释与反证未被抹平；P0 必须逐项处置，P1 保留为未来证据采用时的复核优先级；
-4. Agent self-audit 通过且不存在技术 hard P0 时，显式暂存本轮摄入相关文件，不使用 `git add .`；若 HEAD 是本任务 rolling WIP，则 amend 为与实际范围相符的 final commit，否则直接创建 final commit；
+4. 自审通过后显式暂存本轮文件。按 `check.md` H2 运行一次合并预检并确认通过，再创建 final commit。属于本任务的本地 rolling WIP 按既有授权收尾。
 5. 报告逐项核验依据、修正和限制。Codex 自审不得写入 Human Review Record 或 `system/review-history.md`。
-6. 用户的持续 commit/push 授权在普通 ingest 通过发布门后生效：完成 H3、fresh fetch、remote ancestry、精确 refspec dry-run，再以同一 refspec 非 force push；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布，认证、远端漂移或检查失败立即 safe suspend；
+6. 用户的持续 commit/push 授权在普通 ingest 通过发布门后生效。完成 H3 后用 `python3 system/scripts/git/git20260905.py --push-pending` 顺序发布。当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布，认证、远端漂移或检查失败时保留本地进度。
 7. 尚未完成、存在技术 hard P0、检查失败或远端异常时，创建/保留 `WIP ingest: <paper short name> for self-audit`，更新 pending queue，不 push；科学 partial/stopped 状态若已隔离且检查通过，不单独触发 WIP；
 8. 最终复盘列出 final/WIP hash、message、push 状态、关键文件、Agent self-audit 结果、剩余证据缺口与后续核验路径。
 

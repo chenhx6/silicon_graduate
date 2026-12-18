@@ -3,7 +3,13 @@ graph-excluded: true
 updated: 2026-12-18
 ---
 
-## Active handoff — 2026-12-18 PDG 概率与统计
+## Active handoff — 2026-12-18 Wiki 日常检查与顺序发布
+
+`main` 的「按任务范围合并 Wiki 检查与增量维护并逐个发布待推送提交」将日常检查限定在任务文件和直接依赖。按 [H1–H3](../check.md#h-git-write-entry--commit--push-preflight) 核对清单后运行一次 `wiki_automation_preflight.py --staged --lint`。含 Git 忽略的清单时改为显式列齐文件。授权摄入按路径合并更新检索与书目，完整维护使用 `--full`。
+
+核实已提交的路径和树后执行 `git20260905.py --push-pending`，可加 `--expected-head SHA` 绑定已核对的分支顶端。中断后以远端最后确认的提交为起点续推。
+
+## 2026-12-18 PDG 概率与统计
 
 `main` 的「精读 PDG 2025 概率与统计并核对在束 γ 谱推断条件」记录用户指定两章的精读。已核对[第 39 章](../knowledge/sources/pdg-2025-probability.md)和[第 40 章](../knowledge/sources/pdg-2025-statistics.md)全本，原件路径及校验值见来源页。第 40 章使用与官网逐字节相同的馆藏。实验问题从[符合计数与区间](../knowledge/methods/gamma-spectroscopy-counting-and-inference.md)进入。
 

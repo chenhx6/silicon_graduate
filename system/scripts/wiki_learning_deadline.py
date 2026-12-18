@@ -58,13 +58,14 @@ def _bound_object(run_dir: Path, name: Any, expected_hash: Any) -> tuple[dict[st
     return value, path, actual
 
 
-def _knowledge_map(value: Any) -> dict[str, str]:
+def _knowledge_map(value: Any, *, git_blobs=False) -> dict[str, str]:
     if not isinstance(value, dict) or not value:
         raise RuntimeError("baseline knowledge snapshot is missing")
+    pattern = r"(?:[0-9a-f]{40}|[0-9a-f]{64})" if git_blobs else r"[0-9a-fA-F]{64}"
     for name, digest in value.items():
         if (not isinstance(name, str) or not name.startswith("knowledge/") or not name.endswith(".md")
                 or ".." in Path(name).parts or Path(name).is_absolute()
-                or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", digest)):
+                or not isinstance(digest, str) or not re.fullmatch(pattern, digest)):
             raise RuntimeError("invalid baseline knowledge path/hash")
     return value
 
@@ -278,7 +279,10 @@ def resolve_baseline_knowledge(
             raise RuntimeError("baseline.json session does not match receipt")
         if baseline.get("report_existed_before") is not False:
             raise RuntimeError("baseline.json does not prove report absent at entry")
-        return _knowledge_map(baseline.get("knowledge_sha256_before")), {
+        git_blobs = "knowledge_git_blobs_before" in baseline
+        key = "knowledge_git_blobs_before" if git_blobs else "knowledge_sha256_before"
+        return _knowledge_map(baseline.get(key), git_blobs=git_blobs), {
+            "git_blobs": git_blobs,
             "kind": "standard-baseline", "path": str(std_path),
             "sha256": hashlib.sha256(std_path.read_bytes()).hexdigest(),
         }

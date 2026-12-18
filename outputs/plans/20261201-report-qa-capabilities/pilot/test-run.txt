@@ -26,7 +26,7 @@ test_optional_failed_pdf_cannot_satisfy_visual_gate (system.tests.test_report_qa
 test_visual_page_audit_and_changed_page_evidence (system.tests.test_report_qa.PDFDeliveryQA.test_visual_page_audit_and_changed_page_evidence) ... ok
 test_changed_criteria_invalidates_all_nodes (system.tests.test_report_qa.ReportQA.test_changed_criteria_invalidates_all_nodes) ... ok
 test_changed_external_tool_identity_invalidates_receipt (system.tests.test_report_qa.ReportQA.test_changed_external_tool_identity_invalidates_receipt) ... ok
-test_committed_failed_report_is_rejected_by_actual_preflight (system.tests.test_report_qa.ReportQA.test_committed_failed_report_is_rejected_by_actual_preflight) ... ok
+test_committed_failed_report_blocks_related_and_full_preflight (system.tests.test_report_qa.ReportQA.test_committed_failed_report_blocks_related_and_full_preflight) ... ok
 test_contract_explicitly_checks_working_source (system.tests.test_report_qa.ReportQA.test_contract_explicitly_checks_working_source) ... ok
 test_count_mismatch_and_cross_section_metric (system.tests.test_report_qa.ReportQA.test_count_mismatch_and_cross_section_metric) ... ok
 test_delivery_scope_for_working_raw_and_generated (system.tests.test_report_qa.ReportQA.test_delivery_scope_for_working_raw_and_generated) ... ok
@@ -111,6 +111,6 @@ test_text_only_edit_skips_rendering_of_old_formula_blocks (system.tests.test_doc
 test_worker_exit_and_invalid_output_record_tool_errors (system.tests.test_documents_qa_hook_paths.HookDocumentPaths.test_worker_exit_and_invalid_output_record_tool_errors) ... ok
 
 ----------------------------------------------------------------------
-Ran 111 tests in 13.587s
+Ran 111 tests in 33.568s
 
 OK

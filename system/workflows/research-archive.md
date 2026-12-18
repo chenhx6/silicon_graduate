@@ -36,9 +36,7 @@ updated: 2026-11-15
 历史暂存记录，均不作为已归档凭证
 或访问外部目录的授权；有效原件由 `raw_file` 校验。
 
-材料和清单核验后，向 `python3 system/scripts/wiki_refresh.py notify` 传入实际变更的
-仓库相对路径。Python 写入方可调用 `wiki_refresh.notify(root, paths)`。原件、清单和
-来源页分别通知。后续对账、检索和书目授权见[统一查询流程](query.md)。
+获准摄入时合并本轮变更的原件、清单及来源页，执行 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...`。只登记待办时用 `notify PATH ...`。见[查询流程](query.md)。
 
 ## 回答中的外部来源自动留档
 
@@ -75,27 +73,11 @@ updated: 2026-11-15
 
 正常开发的程序由 Git 管理版本，不把可编辑的工作源码误作不可变实验原件。历史计算清单应登记当时实际使用的固定代码快照；工作源码升级不要求回退，也不能把清单中的旧预期哈希改成当前哈希。迁移已有引用时，先保留原清单字节，再从可核验的原版本或发布包恢复精确字节；验证原大小和 SHA-256 后，只将条目路径改为固定快照，保留原工作路径、恢复来源及迁移记录。不能恢复原字节时仍如实保留版本缺口，不放宽归档门。PDM 的维护源码发布范围与本地证据范围见路径契约和 `.gitignore`。
 
-确定性检查：
+日常发布用 `python3 system/scripts/wiki_automation_preflight.py --staged --lint`。涉及 Git 忽略的清单时，改用 `--lint -- PATH ...`，同时列出本次变更文件及清单。预检会沿来源页验证原件、附件和清单成员，复用同批已核对的原件哈希。缺档、错哈希、空清单和路径越界会阻止发布。
 
-```bash
-python3 system/scripts/wiki_archive_gate.py check --root . --changed
-python3 system/scripts/wiki_archive_gate.py check --root . -- knowledge/sources/example.md raw/figures/gpt/learning-daily/example/manifest.json
-python3 system/scripts/wiki_archive_gate.py check --root . --full
-```
+单独排查材料时运行 `python3 system/scripts/wiki_archive_gate.py check -- knowledge/sources/example.md raw/papers/example/manifest.json`。`--staged` 只选暂存区，`--changed` 包括 Git 可见的暂存、未暂存及未跟踪来源和清单。两种模式均须注意忽略文件的归属。生命周期检查支持显式传入任务路径。
 
-`--changed` 检查所有已暂存、未暂存和未跟踪的来源页、当前清单，以及已设置
-`archive_required: true` 的来源。它还复核六类 `gpt/learning-daily/` 下的归档清单，
-因此被 Git 忽略的 raw 材料丢失也会失败。缺档、错哈希、空清单、外部路径或声明
-路径不存在均返回非零退出码；不自动修复、覆盖、删除或下载。
-
-`wiki_hook.py after-edit` 和 `session-summary` 定向核验编辑涉及的来源页与清单。
-省略路径时采用暂存、未暂存和未跟踪的归档相关变动。Git 忽略的清单可显式传入。
-每日 runner 和 Git 发布脚本通过 `wiki_automation_preflight.py` 复核整个 `--changed`
-范围，包括已有登记。未登记的下载仍需按技能入口 `.agents/skills/research-archive/SKILL.md`
-记录，任务路由见 `AGENTS.md`。
-
-`--full` 用于全库缺档盘点。历史缺口单列恢复队列，不自动降低检查标准、修改原件
-哈希或清除 review 状态；有界检查通过不等于全库已完成归档。
+`archive_required: true` 登记长期留档责任。本轮涉及该来源时验证直接依赖。明确全库审计才运行 `wiki_archive_gate.py check --full`，核对所有来源及六类学习目录清单。历史缺口单列恢复队列，原始哈希保留。
 
 旧下载器的 `results`/`sources` 回执与逐文件归档清单是不同格式。自动发现会把可识别
 的旧回执列入 `legacy_receipts_not_archive_validated`，不把其视为已通过归档核验；

@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-receipt-v1",
-  "run_id": "99ecaf1cd44c47438024642d4a7ee8cd",
-  "created_at": "2026-12-17T03:53:10.759724+00:00",
+  "run_id": "e3b1858dac9b4de18a77a8912a0462be",
+  "created_at": "2026-12-18T18:59:59.213401+00:00",
   "manifest": "outputs/plans/20261201-report-qa-capabilities/pilot/contract.json",
   "contract_id": "report-qa-capabilities",
   "contract_sha256": "b6e57e8e9d8739836acd480b62aeaffd9866fb5be6860d757fd491d99789ed58",
@@ -208,7 +208,7 @@
     "log": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/test-run.txt",
       "kind": "evidence",
-      "sha256": "18a470078606dd19e343d595400e3f33ab27e44bf5b304a43a20ecd163d70c04"
+      "sha256": "2d842a092ea1a5027b5ae977e8fdbde0e0e7e6ecd567d44377b8d3b7779fea9d"
     },
     "report": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/report.md",
@@ -228,7 +228,7 @@
     "audit": {
       "path": "outputs/plans/20261201-report-qa-capabilities/pilot/evidence-audit.json",
       "kind": "audit",
-      "sha256": "a82a65cb22a1f67b62ade228564bcfdfee967f8fa45f279292e3063c56e5d376"
+      "sha256": "9d2e5d3214213e7a018fdc2709e7654a64aac3d60ed836954ac7cce39833cccd"
     },
     "validator": {
       "path": "system/scripts/report_qa.py",
@@ -248,7 +248,7 @@
     "report-tests": {
       "path": "system/tests/test_report_qa.py",
       "kind": "code",
-      "sha256": "199e89eb1c569e22cfa56e7ecc81a45e63948d9a3ce8e2d599e7d6fb7455d335"
+      "sha256": "880ac3e27e4adb264c9295917dae40e2918958eec48d35cbd693d958e883ad86"
     },
     "document-tests": {
       "path": "system/tests/test_documents_qa.py",
@@ -279,19 +279,19 @@
   "tools": {},
   "input_artifacts": {
     "data": "b4dbb3b4da92ba26162eb96e3c8a683b53d13b4706e6ee15f8165118e335d65d",
-    "log": "18a470078606dd19e343d595400e3f33ab27e44bf5b304a43a20ecd163d70c04",
+    "log": "2d842a092ea1a5027b5ae977e8fdbde0e0e7e6ecd567d44377b8d3b7779fea9d",
     "validator": "b2d6776dc9fe7466dd2ca1d8b145a2c0d3314d07b45e27ed6209e8de29ab42bb",
     "pdf-validator": "74b71672fc3951d1736329529e07ef4079c56c45c9cf0feb47467223fcee2bf0",
     "syntax-validator": "844bfb46c80565da7adf79d9355ae7fd8532613d760a4fa82b7054a1153e1215",
-    "report-tests": "199e89eb1c569e22cfa56e7ecc81a45e63948d9a3ce8e2d599e7d6fb7455d335",
+    "report-tests": "880ac3e27e4adb264c9295917dae40e2918958eec48d35cbd693d958e883ad86",
     "document-tests": "a0e2aa27e95d9e62e9267bfbcbb8f3af2adb752e79a7c09b20e82c2d133adce5",
     "document-hook": "077f68b9c7956a1a8456faf71d6d4f4706e139aa3ca94176308b2ac048cb4e9f",
     "hook-tests": "643162d86d19c51dd868f90dbe486b52eb8d0c5376be71ef8e90303d3ba3acdc"
   },
   "changed_artifacts": [
     "audit",
-    "document-hook",
-    "log"
+    "log",
+    "report-tests"
   ],
   "criteria_changed": false,
   "observed_attachments": {},
@@ -380,5 +380,5 @@
       }
     }
   },
-  "elapsed_seconds": 0.014249
+  "elapsed_seconds": 11.495368
 }

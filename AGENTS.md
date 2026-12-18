@@ -21,15 +21,17 @@ Git 工作树可能包含用户或上一轮留下的修改。写入前先运行 
 
 无论从问答、研究、代码、调试、报告还是论文开始，首次需要物理判断时，先按[查询流程](system/workflows/query.md)运行 `python3 system/scripts/wiki_lookup.py find --query '具体科学问题'`。探索时加 `--mode research`，核对文献用 `--mode cite` 与 `--doi`、`--arxiv` 或 `--path`。已知确切证据可以直接回读。提示钩子给出的候选须打开核实。普通编程和闲聊跳过此流程。
 
-首次进入科研任务时，若没有自动提示且选择直接回读，运行 `python3 system/scripts/wiki_refresh.py wake` 补查手工变更。统一检索命令本身会唤醒观察器。
+统一检索会唤醒已登记的知识页更新。手工改动可按实际路径登记，`wake` 只处理待更新的知识索引。
 
 1. 查已有项目、方法、数据、程序、失败经验和竞争解释。说明哪项适用条件改变了本轮选择，或为何排除旧结论。精确主张沿来源页回到原件和定位。子任务与上下文续接传递已经核过的路径、版本、反例和证据缺口。
 2. 默认联网。识别缺口后定向补查，用户指定查新、勘误与运行环境要求的核验及时执行。发现具体候选时下载前再次查本地，核对作品、版本、勘误和附件，复用已核实的同版原件。索引空结果须回查实时来源、文件名和清单。
-3. 已知文件变化后运行 `python3 system/scripts/wiki_refresh.py notify` 并传入变化的仓库相对路径。授权研究、摄入和写作按证据流程沉淀有效增量，运行 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib`，核对分项状态和书目。普通问答只更新发现缓存并登记维护需求。
+3. 获准摄入、研究或写作时，完成证据核验后合并本轮知识页、原件和清单的仓库相对路径，一次运行 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...`。仅登记待办用 `notify PATH ...`。普通问答按需核对目标原件，稿件核引用 `wiki_citation_key.py check --manuscript PATH`。
 
 ## 任务边界
 
-- 普通问答默认只读；用户明确要求摄入、综合、修复或写作时，才写入相关文件。
+- 普通问答默认只读。用户明确要求摄入、综合、修复或写作时才写入相关文件。
+- 日常检查以本轮文件清单及直接依赖为限。入口已有的其它改动只按路径判断是否重叠。无关历史材料、报告和稿件留给明确的全库维护。空清单即结束，失败只修复并重检受影响项。
+- 全库归档审计、全量书目、馆藏重建、索引全量维护和行尾整理须有相应维护任务。按目的选用 `--full`、`inventory` 或 `index`，日常任务不自动升级。QMD 和向量更新按需集中处理。
 - 六类目录的唯一落点契约见 [`system/path-contract.md`](system/path-contract.md)：`raw/` 保存原始材料，`knowledge/` 保存长期知识大脑，`outputs/` 保存日报/周报/审计/回执/调度状态和 `outputs/plans/` 任务计划书，`system/` 保存规则/工作流/脚本/测试/交接，`tools/` 保存外部工具，`tmp/` 保存临时运行数据。
 - 任何输出、计划或运行记录中产生的可复用事实、方法、证据矩阵、竞争解释、开放问题或研究设计，都必须同步写入 `knowledge/`；`outputs/` 不是第二知识库，不能成为长期问答或论文事实源。
 - `docs/plans/` 已废止，不得重新创建；根目录 `PLAN.md` 仍由用户维护，不迁移到 `outputs/` 或 `knowledge/`。
@@ -87,16 +89,11 @@ L0–L4、P0/P1 和每周自测只在 `autonomous-research.md` 维护；其它�
 
 ## Git 与发布
 
-用户已为本 Wiki 建立持续自主 commit/push 授权。任务范围内完成且通过发布门的修改，Codex 可自行显式暂存、提交并推送；提交前仍必须检查 `git diff --check`、状态和 staged 文件，推送使用精确 refspec 和非 force 模式：
+用户已为本 Wiki 建立持续自主 commit/push 授权。按 [H1–H3](check.md#h-git-write-entry--commit--push-preflight) 核对任务路径、直接依赖和暂存区。先运行 `git diff --check -- PATH ...`，显式暂存后核对 `git diff --cached --name-only` 和 `git diff --cached --check`。仅含本任务文件时运行一次 `python3 system/scripts/wiki_automation_preflight.py --staged --lint`。需覆盖 Git 忽略的清单时改用 `--lint -- PATH ...`，列齐本轮文件。该入口合并路径、归档、关联报告和 lint 检查，复用本轮原件哈希。
 
 GitHub 仅作为由 Gitee 同步的镜像，不是本仓库的维护或 CI 入口；不要为本仓库恢复 GitHub remote、Actions 或其它 GitHub 维护链路。
 
-```bash
-git fetch origin main
-git merge-base --is-ancestor origin/main HEAD
-git push --dry-run origin HEAD:main
-git push origin HEAD:main
-```
+提交后核对实际提交树、路径和交接记录。用 `python3 system/scripts/git/git20260905.py --push-pending` 发布已完成且通过检查的提交。工具获取 `origin/main`，按线性历史从旧到新逐个对固定提交 SHA 做精确 refspec 的 dry-run 和非 force push，每步核对远端。遇 WIP、受保护内容、分叉或推送失败即停，恢复时从已确认的远端位置继续。
 
 认证由 Git 当前环境负责，禁止把 token 写入仓库、日志或脚本。网络或认证失败时保留本地提交并如实记录 `final-not-pushed`，不要改全局凭据、SSL 或 Git 配置。
 普通 final commit、治理/工具修改和已通过发布门的内容默认自动 push；当前指令中的“不要 push”“只 commit”“只修改”可覆盖本轮发布。已说明证据边界的科学 partial/stopped 状态可按发布门发布；来源身份、raw/哈希、权限、凭据、危险重叠或 Git 安全问题等未隔离 hard P0 仍必须停在本地。提交后执行 post-commit reconciliation，核对状态、提交文件和 handoff。
@@ -110,7 +107,7 @@ Force push、历史重写、已发布标签改写、递归删除、raw 覆盖和
 - `system/scripts/wiki_automation_preflight.py`：检查仓库根目录、配置和受保护 BibTeX 基线；
 - `system/scripts/wiki_boundary_check.py`：只读检查六类目录、`outputs/` 分类、已迁移知识页和 QMD collection 边界；
 - `system/scripts/update_nature_skills.py`：更新或回退 Nature Skills；
-- `system/scripts/git/git20260905.py`：按 manifest 显式暂存、提交并尝试发布批次内容；根目录 `script/` 已废弃并移除。
+- `system/scripts/git/git20260905.py` 支持显式 manifest 提交和 `--push-pending` 顺序发布。
 
 若提供 `.cmd` 启动器，它只是 Windows 便捷入口；Linux、macOS 和 WSL 可直接运行 `python3 <script>.py`。脚本不得修改用户未授权的 raw、凭据或其它项目。
 

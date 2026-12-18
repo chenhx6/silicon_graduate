@@ -10,8 +10,43 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 from pathlib import Path, PurePosixPath
 from typing import Any
+
+
+def knowledge_blobs(root: Path) -> dict[str, str]:
+    """Use the Git index for unchanged pages, and hash only unstaged or new ones."""
+    root = root.resolve()
+    git = ["git", "--no-optional-locks", "-C", str(root)]
+    snapshot = {}
+    paths = ["--", "knowledge"]
+    records = subprocess.check_output([*git, "ls-files", "--stage", "-z", *paths])
+    for entry in records.split(b"\0"):
+        if not entry:
+            continue
+        fields, name = entry.split(b"\t", 1)
+        mode, oid, stage = fields.split()
+        if stage != b"0":
+            raise ValueError("unmerged knowledge files at snapshot")
+        if name.endswith(b".md") and mode.startswith(b"100"):
+            snapshot[os.fsdecode(name)] = oid.decode("ascii")
+    dirty = set()
+    for command in (["diff", "--name-only", "--no-renames"], ["ls-files", "--others", "--exclude-standard"]):
+        names = subprocess.check_output([*git, *command, "-z", *paths])
+        dirty.update(os.fsdecode(name) for name in names.split(b"\0") if name.endswith(b".md"))
+    files = []
+    for name in sorted(dirty):
+        page = root / name
+        if page.resolve() != page or not page.is_file():
+            snapshot.pop(name, None)
+            continue
+        files.append(name)
+    for start in range(0, len(files), 100):
+        batch = files[start:start + 100]
+        hashes = subprocess.check_output([*git, "hash-object", "--", *batch], text=True).splitlines()
+        snapshot.update(zip(batch, hashes, strict=True))
+    return snapshot
 
 
 def snapshot_knowledge(root: Path) -> dict[str, str]:

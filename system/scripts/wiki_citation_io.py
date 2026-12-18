@@ -168,13 +168,18 @@ def read_manuscripts(files):
         yield from zip(files, workers.map(read_manuscript, files))
 
 
-def manuscript_keys(root, extra):
+def manuscript_keys(root, extra, *, full=True):
     cited, local = set(), set()
     documents = {}
     errors = Counter()
-    paths = [root / name for name in ('raw/writing', 'raw/proposal', 'outputs/reports', 'manuscripts')]
+    paths = []
+    files = set()
+    if full:
+        paths = [root / name for name in ('raw/writing', 'raw/proposal', 'outputs/reports', 'manuscripts')]
+        files.update(root.glob('*.tex'))
+        files.update(root.glob('*.md'))
+        files.update(root.glob('*.bib'))
     paths.extend(root / name for name in extra)
-    files = set(root.glob('*.tex')) | set(root.glob('*.md')) | set(root.glob('*.bib'))
     for path in paths:
         if path.is_file():
             files.add(path)

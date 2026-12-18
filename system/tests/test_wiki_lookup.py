@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import sqlite3
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -9,6 +10,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import local_literature_archive as archive
+import wiki_lookup
 from wiki_lookup import INDEX, discover, find, update_index
 
 
@@ -49,6 +51,24 @@ class LookupTests(unittest.TestCase):
         self.assertEqual(work['citation_status'], 'missing-key')
         pdf.write_bytes(pdf.read_bytes() + b'\nmodified')
         self.assertNotEqual(lookup()['status'], 'found-usable')
+
+    def test_live_git_query_reuses_clean_pages_and_sees_reverts(self):
+        git = ['git', '-C', str(self.root)]
+        subprocess.run([*git, 'init', '-q'], check=True)
+        method = self.write('knowledge/methods/one.md', 'Original signal')
+        other = self.write('knowledge/methods/other.md', 'Unrelated evidence')
+        subprocess.run([*git, 'add', 'knowledge'], check=True)
+        update_index(self.root)
+        method.write_text('Revised signal')
+        with patch('wiki_lookup._files', side_effect=AssertionError('full enumeration')), \
+                patch('wiki_lookup._signature', wraps=wiki_lookup._signature) as stat:
+            self.assertTrue(discover(self.root, query='Revised')['pages'])
+            method.write_text('Original signal')
+            self.assertFalse(discover(self.root, query='Revised')['pages'])
+            self.assertTrue(discover(self.root, query='Original')['pages'])
+            self.assertNotIn(other, [call.args[0] for call in stat.call_args_list])
+            method.unlink()
+            self.assertFalse(discover(self.root, query='Original')['pages'])
 
     def test_live_edits_links_filter_and_evidence_line(self):
         self.paper()

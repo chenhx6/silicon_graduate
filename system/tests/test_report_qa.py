@@ -308,7 +308,7 @@ class ReportQA(ReportFixture):
         (self.root/'outputs/to-private').symlink_to(self.root/'raw/personal',target_is_directory=True)
         self.assertFalse(syntax.eligible(self.root,'outputs/to-private/fixture.md',delivery=True))
 
-    def test_committed_failed_report_is_rejected_by_actual_preflight(self):
+    def test_committed_failed_report_blocks_related_and_full_preflight(self):
         import contextlib,io,subprocess
         import wiki_automation_preflight as preflight
         for name in ('raw','knowledge','outputs','system','tools','tmp'):(self.root/name).mkdir(exist_ok=True)
@@ -318,11 +318,13 @@ class ReportQA(ReportFixture):
         self.put(qa.REGISTRY,{'schema':'wiki-report-registry-v1','reports':[{'id':'demo','contract':'system/report.json','receipt':'outputs/qa.json'}]})
         for args in [('init','-q'),('add','--','system','outputs'),('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','failed report')]:
             subprocess.run(['git','-C',str(self.root),*args],check=True,capture_output=True)
-        out=io.StringIO()
-        with patch.object(sys,'argv',['preflight','--root',str(self.root)]),contextlib.redirect_stdout(out):
-            code=preflight.main()
-        result=json.loads(out.getvalue())
-        self.assertEqual(code,1);self.assertIn('report_gate',result,result);self.assertFalse(result['report_gate']['ok'])
+        for selection, expected in [([], 0), (['outputs/reports/demo.md'], 1), (['--full'], 1)]:
+            out = io.StringIO()
+            with patch.object(sys, 'argv', ['preflight', '--root', str(self.root), *selection]), contextlib.redirect_stdout(out):
+                code = preflight.main()
+            result = json.loads(out.getvalue())
+            self.assertEqual(code, expected, result)
+            self.assertEqual(result['report_gate']['ok'], expected == 0)
 
 
 

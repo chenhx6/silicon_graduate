@@ -17,6 +17,11 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Iterable
 
+if __package__:
+    from .wiki_scope import git_changes, task_paths
+else:
+    from wiki_scope import git_changes, task_paths
+
 try:
     from .documents_qa import table_row
 except ImportError:
@@ -78,6 +83,7 @@ class Report:
     source_hashes_checked: int
     governance: GovernanceMetrics
     issues: list[Issue]
+    scope: str = "full"
 
     @property
     def counts(self) -> Counter[str]:
@@ -317,7 +323,7 @@ def validate_page(page: Page, config: dict[str, Any], issues: list[Issue]) -> No
 
 
 def validate_source(
-    page: Page, root: Path, config: dict[str, Any], issues: list[Issue]
+    page: Page, root: Path, config: dict[str, Any], issues: list[Issue], *, digest=None
 ) -> int:
     checked = 0
     meta = page.meta
@@ -354,12 +360,13 @@ def validate_source(
         )
         return checked
 
-    digest = hashlib.sha256()
-    with raw_path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
+    if digest is None:
+        with raw_path.open("rb") as handle:
+            actual = hashlib.file_digest(handle, "sha256").hexdigest()
+    else:
+        actual = digest(raw_path)
     checked += 1
-    if digest.hexdigest().upper() != expected.upper():
+    if actual.upper() != expected.upper():
         add(
             issues,
             "error",
@@ -484,23 +491,28 @@ def check_channel(page: Page, reaction: str, element_z: dict[str, int], issues: 
 
 
 def validate_links(
-    root: Path, pages: list[Page], issues: list[Issue]
+    root: Path, pages: list[Page], issues: list[Issue], selected: set[str] | None = None
 ) -> tuple[int, dict[str, int]]:
+    if selected is not None and not any(p.startswith("knowledge/") for p in selected):
+        return 0, {}
     all_markdown = sorted((root / "knowledge").rglob("*.md"))
     slug_paths: dict[str, list[str]] = defaultdict(list)
     texts: dict[str, str] = {}
     for path in all_markdown:
         relative = path.relative_to(root).as_posix()
         slug_paths[path.stem.lower()].append(relative)
-        texts[relative] = path.read_text(encoding="utf-8-sig")
+        if selected is None or relative in selected or relative == "knowledge/index.md":
+            texts[relative] = path.read_text(encoding="utf-8-sig")
     for slug, paths in sorted(slug_paths.items()):
-        if len(paths) > 1:
+        if len(paths) > 1 and (selected is None or selected.intersection(paths)):
             add(issues, "error", "SLUG_DUPLICATE", ", ".join(paths), f"duplicate slug {slug!r}")
 
     known = set(slug_paths)
     incoming_without_index: Counter[str] = Counter()
     total = 0
     for relative, text in texts.items():
+        if selected is not None and relative not in selected:
+            continue
         for target in wikilinks(text):
             total += 1
             target_slug = Path(target.replace("\\", "/")).stem.lower()
@@ -516,7 +528,7 @@ def validate_links(
     for page in pages:
         if page.slug.lower() not in indexed:
             add(issues, "error", "INDEX_MISSING", page.relative, "not linked from knowledge/index.md")
-        if incoming_without_index[page.slug.lower()] == 0:
+        if selected is None and incoming_without_index[page.slug.lower()] == 0:
             add(issues, "warning", "ORPHAN_PAGE", page.relative, "no inbound knowledge link outside index")
     return total, dict(incoming_without_index)
 
@@ -673,20 +685,21 @@ def run_git(root: Path, args: list[str]) -> subprocess.CompletedProcess[str] | N
     )
 
 
-def validate_git(root: Path, pages: list[Page], issues: list[Issue]) -> None:
-    status = run_git(root, ["status", "--porcelain", "--untracked-files=all", "--", "raw"])
-    if status is None:
-        add(issues, "warning", "GIT_UNAVAILABLE", ".", "git unavailable; raw change check not executed")
-        return
-    if status.returncode != 0:
-        add(issues, "warning", "GIT_STATUS", ".", status.stderr.strip() or "git status failed")
-    elif status.stdout.strip():
-        changed = ", ".join(line[3:] for line in status.stdout.splitlines())
-        add(issues, "warning", "RAW_GIT_CHANGE", "raw", f"working tree contains raw changes: {changed}")
+def validate_git(root: Path, pages: list[Page], issues: list[Issue], selected=None) -> None:
+    raw = ["raw"] if selected is None else [p for p in selected if p.startswith("raw/")]
+    if raw:
+        status = run_git(root, ["--literal-pathspecs", "status", "--porcelain", "--untracked-files=all", "--", *raw])
+        if status is None:
+            add(issues, "warning", "GIT_UNAVAILABLE", ".", "raw change check not executed")
+        elif status.returncode:
+            add(issues, "warning", "GIT_STATUS", ".", status.stderr.strip() or "git status failed")
+        elif status.stdout.strip():
+            changed = ", ".join(line[3:] for line in status.stdout.splitlines())
+            add(issues, "warning", "RAW_GIT_CHANGE", "raw", f"working tree contains raw changes: {changed}")
 
     relative_paths = [page.relative for page in pages]
     git = find_git()
-    if git:
+    if git and relative_paths:
         ignored = subprocess.run(
             [git, "check-ignore", "--stdin"],
             cwd=root,
@@ -701,12 +714,18 @@ def validate_git(root: Path, pages: list[Page], issues: list[Issue]) -> None:
             add(issues, "error", "KNOWLEDGE_IGNORED", path, "formal knowledge page is gitignored")
 
 
-def validate_system(root: Path, config: dict[str, Any], issues: list[Issue]) -> None:
+def validate_system(root: Path, config: dict[str, Any], issues: list[Issue], selected=None) -> None:
     for relative in config["required_paths"]:
+        if selected is not None and relative not in selected:
+            continue
         if not (root / relative).is_file():
             add(issues, "error", "PATH_REQUIRED", relative, "required file missing")
     system_root = root / "system"
-    for path in sorted(system_root.rglob("*.md")):
+    files = system_root.rglob("*.md") if selected is None else (
+        root / name for name in selected if name.startswith("system/") and name.endswith(".md")
+        and (root / name).is_file()
+    )
+    for path in sorted(files):
         if "templates" in path.parts:
             continue
         relative = path.relative_to(root).as_posix()
@@ -722,26 +741,41 @@ def load_config(path: Path) -> dict[str, Any]:
         return json.load(handle)
 
 
-def run_lint(root: Path, config_path: Path, check_git: bool = True) -> Report:
+def run_lint(root: Path, config_path: Path, check_git: bool = True, *, paths=None, full=False,
+             digest=None) -> Report:
     root = root.resolve()
     config = load_config(config_path)
     issues: list[Issue] = []
     pages: list[Page] = []
     hashes_checked = 0
 
-    validate_system(root, config, issues)
+    if full and paths is not None:
+        raise ValueError("choose task files or full maintenance")
+    selected = None
+    if not full:
+        if paths is None:
+            paths = git_changes(root, ["knowledge", "system"], deleted=True)
+        selected = set(task_paths(root, paths))
+    validate_system(root, config, issues, selected)
     for directory, expected_type in config["knowledge_types"].items():
         folder = root / "knowledge" / directory
+        if selected is not None:
+            files = [root / name for name in selected
+                     if name.endswith(".md") and (root / name).parent == folder and (root / name).is_file()]
+            if not files:
+                continue
+        else:
+            files = folder.glob("*.md")
         if not folder.is_dir():
             add(issues, "error", "TYPE_DIRECTORY_MISSING", folder.as_posix(), "directory missing")
             continue
-        for path in sorted(folder.glob("*.md")):
+        for path in sorted(files):
             page, read_issues = read_page(path, root, expected_type)
             pages.append(page)
             issues.extend(read_issues)
             validate_page(page, config, issues)
             if expected_type == "source":
-                hashes_checked += validate_source(page, root, config, issues)
+                hashes_checked += validate_source(page, root, config, issues, digest=digest)
             elif expected_type == "nucleus":
                 validate_nucleus(page, config, issues)
             elif expected_type == "experiment":
@@ -750,15 +784,16 @@ def run_lint(root: Path, config_path: Path, check_git: bool = True) -> Report:
     validate_aliases(pages, issues)
     validate_unique_sources(pages, issues)
     governance = audit_governance(pages, config, issues)
-    link_count, _ = validate_links(root, pages, issues)
+    link_count, _ = validate_links(root, pages, issues, selected)
     if check_git:
-        validate_git(root, pages, issues)
+        validate_git(root, pages, issues, selected)
 
     issues.sort(
         key=lambda item: (-SEVERITY_ORDER[item.severity], item.path.casefold(), item.code)
     )
     return Report(
         root=str(root),
+        scope="full" if full else "paths",
         checked_at=date.today().isoformat(),
         pages=len(pages),
         wikilinks=link_count,
@@ -789,7 +824,7 @@ def report_as_text(report: Report) -> str:
     )
     lines.append(
         "SUMMARY "
-        f"pages={report.pages} wikilinks={report.wikilinks} "
+        f"scope={report.scope} pages={report.pages} wikilinks={report.wikilinks} "
         f"hashes={report.source_hashes_checked} "
         f"errors={counts['error']} warnings={counts['warning']} info={counts['info']}"
     )
@@ -799,6 +834,7 @@ def report_as_text(report: Report) -> str:
 def report_as_json(report: Report) -> str:
     payload = {
         "root": report.root,
+        "scope": report.scope,
         "checked_at": report.checked_at,
         "pages": report.pages,
         "wikilinks": report.wikilinks,
@@ -824,20 +860,34 @@ def build_parser() -> argparse.ArgumentParser:
         help="Exit nonzero at this severity (default: error)",
     )
     parser.add_argument("--no-git", action="store_true", help="Skip working-tree checks")
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--full", action="store_true", help="audit all pages, archives and cross-page identities")
+    scope.add_argument("--changed", action="store_true", help="check current Git changes (default)")
+    scope.add_argument("--staged", action="store_true", help="check staged paths only")
+    parser.add_argument("paths", nargs="*", help="explicit task files")
     return parser
 
 
 def main(argv: Iterable[str] | None = None) -> int:
-    args = build_parser().parse_args(argv)
+    parser = build_parser()
+    args = parser.parse_intermixed_args(argv)
+    if args.paths and (args.full or args.staged or args.changed):
+        parser.error("choose one selection mode or an explicit list of task paths")
     root = args.root.resolve()
     config = (args.config or root / "system" / "lint-config.json").resolve()
-    report = run_lint(root, config, check_git=not args.no_git)
+    try:
+        paths = git_changes(root, staged=True, deleted=True) if args.staged else args.paths or None
+        report = run_lint(root, config, check_git=not args.no_git, paths=paths, full=args.full)
+    except (ValueError, OSError, subprocess.TimeoutExpired) as exc:
+        parser.error(str(exc))
     rendered = report_as_json(report) if args.format == "json" else report_as_text(report)
     if args.output:
         output = args.output if args.output.is_absolute() else root / args.output
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(rendered + "\n", encoding="utf-8")
-    print(rendered)
+        print(report_as_text(report).splitlines()[-1])
+    else:
+        print(rendered)
     return report.exit_code(args.fail_on)
 
 
