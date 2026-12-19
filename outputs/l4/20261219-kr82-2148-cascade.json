@@ -1,0 +1,25 @@
+{
+  "input_sha256": "87938696ffe54bf43a64d5a1b4355701261cc53aae642afab0a01504adcc032e",
+  "observed_keV": {
+    "weak_214_8": 214.8,
+    "intermediate_1180_1": 1180.1,
+    "direct_1395_2": 1395.2,
+    "downstream_776_5": 776.5,
+    "level_2172": 2172.0
+  },
+  "alternatives": {
+    "direct_1395_to_776": {
+      "sum_keV": 2171.7,
+      "residual_keV": -0.3000000000001819
+    },
+    "214_8_plus_1180_1_to_776": {
+      "sum_keV": 2171.3999999999996,
+      "residual_keV": -0.6000000000003638
+    },
+    "214_8_plus_1180_1_vs_1395_2": {
+      "sum_keV": 1394.8999999999999,
+      "residual_keV": -0.3000000000001819
+    }
+  },
+  "scope": "energy closure only, no peak-area or coincidence-efficiency inference"
+}
