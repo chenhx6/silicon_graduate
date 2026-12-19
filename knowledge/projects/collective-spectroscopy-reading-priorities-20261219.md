@@ -69,6 +69,10 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 - [[eu143-same-spin-bound]] 将 ¹⁴³Eu `43/2` 两带的 `Delta B(M1)` 限制为不超过 2.45 μN²，单侧寿命界不足以证明额外质子顺排。
 - [[se79-e1-shared-moment]] 将 ⁷⁹Se `11/2−` 两条 E1 支路的共享内禀矩检验写成条件反证，中心比 0.891，印刷边际范围 0.671–1.154。
 
+## Cross-Nucleus Wobbling Calibration
+
+[[pd105-doublet-wobbling-boundary]] 提供了一个比 ⁸²Kr TW2 更完整但仍非闭合的邻核参照。¹⁰⁵Pd 的 Band 3→1 有三条偏振选择的大混合比和相对 E2 比，DCO 小根被偏振排斥；Band 4→2 的低能线没有独立偏振，Band 2→4 的必要连接未观测。这个案例支持把 `polarization-selected branch`、`absolute lifetime` 和 `missing-companion transitions` 分开作为多声子摆动证据门，不能把其相对强度直接迁移到 ⁸²Kr。
+
 ## Next Actions
 
 对 2172 keV 弱支和 7532.4 keV 双声子候选态，优先取得能改变分支排序的输入。若只能复用同一套边际误差，保留上述条件结论。¹³⁵Nd 的重点是独立多极性和第二个母态的完整衰变对，¹⁸⁷Au 则优先查逐门净峰和探测器响应。
