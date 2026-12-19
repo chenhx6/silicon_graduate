@@ -70,6 +70,10 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 - [[se79-e1-shared-moment]] 将 ⁷⁹Se `11/2−` 两条 E1 支路的共享内禀矩检验写成条件反证，中心比 0.891，印刷边际范围 0.671–1.154。
 
 ## Cross-Mass Octupole Calibration
+## Absolute E1 Boundary from 100Ru
+
+[[karmakar-2024-100ru-enhanced-e1-lifetimes]] 提供了比 ⁹⁸Mo、⁷⁹Se 更强的绝对强度对照：DSAM 测得 6 个高自旋能级的有限寿命和绝对 `B(E1)`，但两个高自旋端只有寿命上限，且没有高自旋 `B(E3)`。`D0` 从 `0.04(1)` 到 `0.07(2) e fm` 的分组差约为 1.34σ（仅边际误差条件），不足以确认静态八极跃迁。该案例强化了跨核证据合同：绝对 E1 是必要增量，E3 和完整协方差仍是静态解释的伴随条件。
+
 
 [[karmakar-2025-2026-98mo-octupole-preview]] 提供了 A≈100 区更完整的八极候选对照。⁹⁸Mo 发现三条 E3 候选线并给出 `B(E3)/B(E2)` 和 `B(E1)/B(E2)` 比，但没有直接寿命或绝对 `B(E3)`，两条新 E3 也没有独立 DCO/偏振，关键的高自旋交错 E1 网络未观测。这个案例与 [[se79-e1-shared-moment]]、[[kr82-rh26-d0-k-sensitivity]] 共同建立了边界：相对比值和偶极矩能支持八极关联候选，但静态反射不对称性仍需要绝对跃迁、独立多极性和宇称劈裂的伴随证据。
 
