@@ -1,0 +1,31 @@
+{
+  "source": "raw/papers/gpt/query/20261220-kr82-hrynkiewicz-1970/hrynkiewicz-1970-82rb-decay.pdf",
+  "source_sha256": "5a3fe48f3c27f801b48eee853308df25ac10ac929417b8f4c36a3fa256ee0d78",
+  "locators": [
+    "PDF p.505 Table I",
+    "PDF pp.505-506 Figs.4-5 and Sec.3.2.2"
+  ],
+  "inputs": {
+    "weak_696_9_keV": [
+      696.9,
+      2.2,
+      0.7
+    ],
+    "strong_1395_5_keV": [
+      1395.5,
+      37.8,
+      4.0
+    ],
+    "relative_698_1_component": [
+      10.0,
+      1.0
+    ]
+  },
+  "ratio_definition": "B(E2;2172->1475)/B(E2;2172->776) = (1395.5/696.9)^5 * I(696.9)/I(1395.5)",
+  "ratio": 1.8738195360844838,
+  "marginal_endpoint_sensitivity": [
+    1.1553454512395631,
+    2.762346658762522
+  ],
+  "interpretation_boundary": "The weak and strong components are assigned by coincidence gates. No joint covariance or raw peak-fit inputs are available."
+}

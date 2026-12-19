@@ -33,6 +33,12 @@ The 2022 XML table gives the 2171.7-keV row as $1.5^{+0.7}_{-0.9}$ ns with refer
 
 The 2005 E0 evaluation lists the same state as approximately 2 ps and cites Zemel 1985 and Tuli 2003. The public 2022 article does not expose a 2171.7-keV input card or worksheet that would explain the change by a factor of about 750. The 1.5 ns value is therefore retained as an unresolved evaluation output and excluded from lifetime-based physical inference.
 
+## Hrynkiewicz 1970 独立双峰控制
+
+[[hrynkiewicz-1970-82rb-decay]] 的 ⁸²Rb 基态衰变原始实验在表 I 和图 4–5 中明确显示 698.1 keV 双峰。门谱把两项分成相对强度 2.2(7) 与 10.0(10)：弱项与 2172.4→1475.5 的 696.9-keV支路相连，强项与 1475.5→776.9 的 698.1-keV支路相连。1395.5-keV主线相对 776.9 的强度为 37.8(4.0)。
+
+按同样的两支 E2 约化率公式，Hrynkiewicz 给出 $R=1.874$，印刷边际端点约 1.155–2.762。这个独立值接近 Nino 2016 的 1.487，并与 Meyer 1983 的 4.673 和 2021 在束的 0.162 形成第三种历史分支。它直接支持“698峰中包含两条物理线”的事实，不能单独恢复现代联合协方差。
+
 ## Grounded Evidence
 
 | 观测或评价 | 可独立使用的量 | 关联输入或反证 |
