@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "104Pd AMR full-primary cross-mass control audit",
+  "source_identity": {
+    "arxiv_full": {
+      "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-arxiv1402.3422v1.pdf",
+      "sha256": "b4a74c3f549860e857b83ba87e39a34a14ad2ed30c402a981e681826f01b7e3b",
+      "size": 151505
+    },
+    "journal_first_page": {
+      "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-prc.pdf",
+      "sha256": "873b08c05f041d702a2c82f6243e9d73768a902ed91782891353bc42dfb1025b",
+      "size": 52876
+    },
+    "source_page": {
+      "path": "knowledge/sources/rather-2014-104pd-antimagnetic-arxiv-full.md",
+      "sha256": "50f23e5518b117e2f091ebcfbeb7f1d13a01a25d2c482ca96089d640e4b0c6ee",
+      "size": 6161
+    },
+    "related_theory": {
+      "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/zhang-2019-104pd-pnc-amr-arxiv1912.11990v1.pdf",
+      "sha256": "d0938039dd5c75f223bac9eca1d75e3c3d55f406504c41dc9f816a11d439de91",
+      "size": 370918
+    }
+  },
+  "direct_results": {
+    "B_E2_eb2_by_spin": {
+      "16": 0.26,
+      "18": 0.22,
+      "20": 0.19,
+      "22": 0.13,
+      "24": 0.07,
+      "26": 0.02
+    },
+    "J2_over_B_by_spin": {
+      "16": 112.3,
+      "18": 140.9,
+      "20": 334.2,
+      "22": 282.3,
+      "24": 554.3
+    },
+    "model_inputs": {
+      "configuration": "pi g9/2^-2 x nu[h11/2^2,(g7/2,d5/2)^2]",
+      "j": 4.5,
+      "a": 3.55,
+      "V_pinu_MeV": 1.2,
+      "V_pipi_MeV": 0.2,
+      "n": 8,
+      "shears_max_hbar": 24,
+      "observed_max_hbar": 26,
+      "core_inertia_hbar2_per_MeV": 5.0,
+      "Qeff_eb": 1.3,
+      "beta2": 0.19
+    }
+  },
+  "interpretation_boundary": [
+    "The complete arXiv version provides direct Table 1 DSAM and B(E2) values for one 104Pd experiment.",
+    "The I=20 finite-difference J(2) peak remains visible after multiplying the printed J(2)/B(E2) by B(E2).",
+    "The semiclassical AMR interpretation depends on stopping, sidefeeding, effective quadrupole moment and model parameters.",
+    "The arXiv version and journal first-page excerpt are versions of one experiment, not independent campaigns.",
+    "The source does not provide event-level line-shape covariance or a complete raw fit package."
+  ],
+  "status": "full-source-read-cross-mass-control"
+}

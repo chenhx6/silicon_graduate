@@ -3,7 +3,7 @@ type: source
 title: "Rather et al. 2014 — 104Pd反磁转动（arXiv全文版）"
 aliases: [Rather 2014 104Pd AMR full arXiv, 1402.3422]
 created: 2026-10-29
-updated: 2026-11-22
+updated: 2026-12-20
 status: ai-draft
 review_status: unreviewed
 source_type: experimental-and-theoretical-research
@@ -72,6 +72,18 @@ Table 1的J(2)/B(E2)是作者列出的观测派生量；本页将其与B(E2)相�
 ## Knowledge Impact and Learning Decision
 
 为[[amr-j2-dynamic-inertia-endpoint-audit]]提供104Pd直接Table1数据和模型参数；修正“104Pd J(2)近似平坦”的过强说法，保留I=20附近峰值及高频比值上升。
+
+## 2026-12-20 full-source promotion audit
+
+本地 arXiv `1402.3422v1` 是该实验的完整 11 页原件，补足了既有期刊第一页节选。
+Table 1 的 DSAM 结果给出 (B(E2)) 从 (0.26(2)) 降至 (0.02(1),(e b)^2)，
+对应 (I=16) 至 (26\hbar)。作者列出的 (\mathcal J^{(2)}/B(E2)) 在
+16–24\(\hbar\) 为 112.3(8.6)、140.9(12.8)、334.2(17.6)、282.3(21.7)、
+554.3(79.2)，说明高频比值上升，同时 20\(\hbar\) 附近存在有限差分峰。
+
+该全文可作为 104Pd 的直接实验控制。期刊第一页与 arXiv 属同一实验版本，不能计为
+两次独立采集。绝对寿命仍依赖 DSAM stopping、side-feeding、顶端有效寿命和模型
+参数，原始逐事件线形协方差与完整拟合包未公开。
 
 ## Human Review
 
