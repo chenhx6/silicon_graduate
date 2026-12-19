@@ -8,7 +8,7 @@ status: active
 project_stage: evidence-comparison
 confidentiality: public
 nuclei: [82Kr, 79Se, 142Sm, 143Eu]
-sources: [rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rajbanshi-2014-142sm-article, rajbanshi-2014-143eu-article, rajbanshi-2021-79se-article]
+sources: [rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rajbanshi-2014-142sm-article, rajbanshi-2014-143eu-article, rajbanshi-2021-79se-article, sm142-cross-band-e2-bound, eu143-same-spin-bound, se79-e1-shared-moment]
 tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priorities]
 ---
 
@@ -62,6 +62,12 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 | 236 | [Urban 2020，¹⁸⁷Au](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf) | [[urban-2020-187au-thesis]] 图 3.14–3.15。316.5 与 400.2 同时门选出 462，376.7 与 318.9 同时门选出 465。可复查邻峰，其他阵列须另算混入率。 |
 | 239 | [Hamdy 1975，Rb 衰变](../../raw/papers/gpt/query/20261209-pado-fair-se/hamdy-1975-mcgill-thesis.pdf) | [[hamdy-1975-rb-thesis]] PDF 114–117。⁸⁰Br 的两处 0.16% 分属不同子核和归一分母。⁸⁰Se 的 1479 keV 直接布居可由电子俘获解释。 |
 | 305 | [Saha 等 2012，⁸⁹Zr](../../raw/papers/gpt/query/20261213-pado-se-sort-provenance/raw/saha-89zr-dae-2012.pdf) | [[saha-2012-89zr-dae]] 图 1。1558 keV 单门峰位只限定符合关系。另两核的偏振数据在该会议稿中属于预告。 |
+
+## New Cross-Nucleus Constraints
+
+- [[sm142-cross-band-e2-bound]] 将 ¹⁴²Sm IV 带 `20−` 的未观测 1121 keV 跨级 E2 限制到约 9.70 W.u.（寿命下端约 12.77 W.u.），远低于 I 带 `20+` 的 194 W.u.。该结果支持不同结构/重叠的竞争解释，不能单独证明形状共存。
+- [[eu143-same-spin-bound]] 将 ¹⁴³Eu `43/2` 两带的 `Delta B(M1)` 限制为不超过 2.45 μN²，单侧寿命界不足以证明额外质子顺排。
+- [[se79-e1-shared-moment]] 将 ⁷⁹Se `11/2−` 两条 E1 支路的共享内禀矩检验写成条件反证，中心比 0.891，印刷边际范围 0.671–1.154。
 
 ## Next Actions
 
