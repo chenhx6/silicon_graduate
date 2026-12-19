@@ -78,6 +78,10 @@ citation_key: "madiba_2008_directional-correlation-oriented"
   - 高斯取向模型：Eq 2.14 假定磁子态布居服从高斯分布，取向参数为高斯宽度 $\sigma$；
   - 参考曲线用途：Fig 5.1 给出 $\sigma/I = 0.33, 0.36, 0.29$ 三条 DCO 理论曲线（正文讨论取约 0.33）；Fig 5.8 采用 $I_{\text{initial}} = 12, \sigma/I = 0.3$ 展示 $P\text{-}\delta$ 多解示意，并非逐跃迁数值拟合程序。
 
+## Level-node correspondence
+
+Madiba Fig. 6.1 places the 1095-keV transition from the Band 2 negative-parity sequence into the Band 1 $11^-$ node. The endpoint energy is consistent with the approximately 572-keV Band 1 level used in Pal 2025. The independent disagreement is therefore the parent-state assignment and multipolarity, not a failure to identify the same final node.
+
 ## 1095 keV direct competition with Pal 2025
 
 Table 6.3 assigns the 1095.0-keV line to $12^-\to11^-$ and labels it M1/E2. The same row gives $R_{\mathrm{DCO}}(D)=1.01(6)$, no quadrupole-gate value because the line was too weak for that entry, and $A_P=-0.03(2)$. This is a direct result of the independent $^{175}$Lu($^{20}$Ne,5n)$^{190}$Tl AFRODITE campaign described in the thesis.

@@ -39,6 +39,12 @@ Madiba 2008 Table 6.3 directly reports 1095.0 keV as $12^-\to11^-$, M1/E2, with 
 
 The energy agreement and opposite parity/multipolarity assignments make Madiba a direct counter-source. The two analyses use different gate geometries, orientation assumptions, and polarization contracts. Madiba lacks a quadrupole-gate DCO for 1095, while Pal's assignment depends on the 272.1-keV mixed gate and a response curve with unresolved competing branches. The current state is therefore an unresolved two-source conflict.
 
+## 1095 keV 对象身份闭合
+
+Madiba Fig. 6.1/Table 6.3 与 Pal Fig. 2/Table 1 的级联端点可以对齐到同一 B1 末态。Pal 将母态列为 1667.0(5) keV、$11^+$，末态约 572.1 keV、$11^-$，因此 1667.0−572.1≈1094.9 keV。Madiba 的 1095.0 keV 线同样接入 Band 1 的 $11^-$ 节点，区别在于把母态标为 $12^-$。两篇的能量与末态闭合支持“同一候选节点”的映射，不能把差异解释成两条相邻但无关的 1095 keV 线。
+
+Madiba 的 944.4 keV 线接在同一 Band 2 负宇称序列的 $13^-	o12^-$ 路径上，Pal 的 943.3 keV 线则接到正宇称 B2 的 $12^+	o12^-$ 路径。944/943 的近能双线和带内 750/272/280 级联仍需逐门峰形与共同响应核验，但 1095 的主要争议对象已闭合。
+
 ## Grounded Evidence
 
 本页证据来自 Pal 2025 和 Madiba 2008 原件，计算输入固定于 Pal PDF 与 Fig. 7–8 的哈希。
