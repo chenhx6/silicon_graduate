@@ -10533,3 +10533,11 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 已按用户收窄的研究范围生成 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/article_20261220/article.pdf`。文章定位为当前四组确定中心注入的可行性分析，比较 Likelihood/Profile-RMI 与 PDM/Integral-HDI/ETI。只讨论 125/90、26/90、整数/半整数自旋和 sigma/I=0.3、0.6。文章没有把 26/90 写成普遍优势，也没有延伸到探测角优化、联合角组或连续 sigma/I 规律。
 
 文章数据由 `build_article_data.py` 从 `analysis/results/study_20261219/centers.csv` 生成 `article_results.csv` 和 `article_checks.json`。Parallel CLI 当前缺失，因此没有声称完成 research-lookup 规定的系统文献包。外部背景仅采用本地已核验来源和少量可核查基础文献。
+
+
+## 2026-12-20 · Brüssermann 1985 ⁸²Kr 库仑激发
+
+- 当前源页已完整核读并更新为 `deep-read`，关键文件为 `knowledge/sources/brussermann-1985-82kr-coulomb.md`。
+- 表 II 的 1395 keV 角组产额属于独立 Pb 靶库仑激发观测。表 III 的 2172 keV 697/1395 分支 `12.7(4)%/87.3(4)%` 与 2450 keV 975/1674 分支 `54(4)%/46(4)%` 复用 Meyer 1983。表 IV 矩阵元是带这些外部分支、去取向和相位选择的条件拟合。
+- 不能从公开 PDF 重建事件级似然。缺少逐峰计数、积分窗、效率/PPAC 响应、去取向协方差、完整输入卡、相位循环和 MCE 程序。
+- 本轮检查通过，未处理其它既有 dirty 文件。

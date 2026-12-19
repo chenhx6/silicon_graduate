@@ -8235,3 +8235,9 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [馆藏补读](../knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md)完成 12 项实验资料的逐篇核读，三篇学位论文按专题覆盖。新增 12 页，复核 Aoki、Hinohara、Petrík 的条件及两个 ¹³⁵Nd 版本。
 - [¹³⁵Nd 分支检验](../knowledge/research-notes/135nd-2025-tipped-precession-same-lineage-extension.md)给出同值振幅反例。[¹³⁶Nd 刊表](../knowledge/sources/lv-2018-136nd.md)解决学位表 22⁺ 母态异文，已同步至核素、能带、实验和相关项目。
+
+## [2026-12-20 05:31 UTC] ingest | Brüssermann 1985 ⁸²Kr 库仑激发证据审计
+
+- 完整核读 `raw/papers/gpt/query/20261219-kr82-2172/coulomb/prc32-1521.pdf` 的表 I–V、图 1–9、式 (1)–(8) 和相位/去取向段。
+- 更新 `knowledge/sources/brussermann-1985-82kr-coulomb.md` 为 `deep-read`。明确表 II 的 1395 keV 角组产额是独立库仑激发观测，697/1395 与 975/1674 分支是外部输入，其中 2172 与 2450 分支来自 Meyer 1983。
+- 保留事件级计数、峰形协方差、效率矩阵、去取向协方差、相位输入和原始 MCE 程序缺口。`documents_qa`、`wiki_boundary_check`、`git diff --check` 和 `wiki_refresh reconcile --maintain-bib` 通过。
