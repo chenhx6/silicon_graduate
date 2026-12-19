@@ -55,6 +55,7 @@ updated: 2026-12-19
 - [[rajbanshi-2024-82kr-antimagnetic-rotation]] — QB2 的有限寿命、末点限值和双剪刀解释。
 - [[roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation]] — 单刃夹角、核芯份额和绝对强度归一。
 - [[rajbanshi-2025-82kr-two-neutron-wobbling]] — QB1、TW1、SP、TW2 逐带对照及寿命量纲。
+- [[pd105-doublet-wobbling-boundary]] — ¹⁰⁵Pd 双重摆动候选的缺失支路与跨带 E2 证据边界。
 - [[ba133-wobbling-e2-kinematic-boundary]] — ¹³³Ba 多声子摆动跨带 E2 比的运动学放大边界。
 - [[rahaman-2026-82kr-negative-parity-octupole]] — DB1、DB2 和跨宇称 E1 的形状约束。
 - [[kr82-rh26-d0-k-sensitivity]] — 716 keV E1 偶极矩的 K 投影敏感性。
