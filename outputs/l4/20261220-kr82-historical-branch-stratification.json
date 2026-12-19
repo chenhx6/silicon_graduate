@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "82Kr 2172-keV historical branch stratification",
+  "script_path": "system/scripts/kr82_e2_branch_comparison.py",
+  "script_sha256": "4d224a5be73e2893631c834e836748aa2e74368d7f5c9e5db6c6674c345583c8",
+  "source_result": "outputs/l4/20261219-kr82-e2-branches.json",
+  "interval_definition": "printed marginal endpoints only, not confidence intervals and not a joint likelihood",
+  "ratios": {
+    "Meyer1983": {
+      "center": 4.673307189698222,
+      "marginal_interval": [
+        4.464600919603383,
+        4.884405508733976
+      ]
+    },
+    "Nino2016": {
+      "center": 1.486506763173866,
+      "marginal_interval": [
+        1.3837181989248548,
+        1.6000852872059224
+      ]
+    },
+    "Hrynkiewicz1970": {
+      "center": 1.8738195360844838,
+      "marginal_interval": [
+        1.1553454512395631,
+        2.762346658762522
+      ]
+    },
+    "Rajbanshi2021": {
+      "center": 0.16167116660079414,
+      "marginal_interval": [
+        0.0,
+        0.489937494724234
+      ]
+    }
+  },
+  "pairwise_interval_overlap": {
+    "Meyer1983__Nino2016": {
+      "overlap": false,
+      "intersection": null
+    },
+    "Meyer1983__Hrynkiewicz1970": {
+      "overlap": false,
+      "intersection": null
+    },
+    "Meyer1983__Rajbanshi2021": {
+      "overlap": false,
+      "intersection": null
+    },
+    "Nino2016__Hrynkiewicz1970": {
+      "overlap": true,
+      "intersection": [
+        1.3837181989248548,
+        1.6000852872059224
+      ]
+    },
+    "Nino2016__Rajbanshi2021": {
+      "overlap": false,
+      "intersection": null
+    },
+    "Hrynkiewicz1970__Rajbanshi2021": {
+      "overlap": false,
+      "intersection": null
+    }
+  },
+  "interpretation": [
+    "Hrynkiewicz 1970 and Nino 2016 have overlapping marginal intervals",
+    "Meyer 1983 has no marginal-interval overlap with Nino, Hrynkiewicz or Rajbanshi 2021",
+    "Rajbanshi 2021 has no marginal-interval overlap with the three earlier decay records",
+    "the stratification changes source-priority and acquisition order but does not establish statistical significance"
+  ],
+  "next_actions": [
+    "obtain joint peak-fit covariance and gate spectra for the 2172 branches",
+    "keep Hrynkiewicz/Nino as the early-decay control pair",
+    "treat Meyer and 2021 as separate unresolved branches until response and source-specific systematics are recovered"
+  ]
+}
