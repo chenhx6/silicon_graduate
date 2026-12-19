@@ -42,6 +42,7 @@ updated: 2026-12-20
 - 早期 ⁸²Kr 衰变谱学续读队列已建立并写入 `knowledge/research-notes/kr82-historical-decay-primary-queue.md`。下一批优先获取 Raman 1967、Hsu–Wu 1967，随后核对 Liukkonen 1969 与 Sooch 1980。它们分别覆盖弱峰、真符合求和、619–698/698–777 方向关联和早期独立强度。
 - Raman 1967 与 Hsu–Wu 1967 的 DOI、出版社题录和摘要已核对。两篇全文端点分别返回 403 与 401/429，当前保持 `blocked-needs-source` 候选，摘要事实不进入原始学习结论。
 - ⁸²Kr 2172 keV 四组历史分支的印刷边际区间已分层审计。Hrynkiewicz/Nino 区间相交，Meyer 与另外三条记录均不相交，2021 在束也不与早期三条记录相交。该结果仅用于取证排序，不是联合显著性检验。回执为 `outputs/l4/20261220-kr82-historical-branch-stratification.json`。
+- 进一步的面积尺度审计显示，Nino 到 2021 在束的分支翻转需要弱支/强支面积因子约 0.1088，Hrynkiewicz 到 2021 在束约 0.0863。Meyer 已发表的 1395 邻级修正只改变约 3.6%，不足以解释其与早期控制的差异。回执为 `outputs/l4/20261220-kr82-2172-branch-discrepancy-sensitivity.json`。
 
 ### ⁸²Kr TW2 补充材料门清单与寿命边界（2026-12-20）
 - 2025 补件第 5–6 页明确给出 `gatelist a/b/c`。1271.1 keV 被列入新观察跃迁，但原文没有把它唯一绑定到某一张双门图，不能恢复逐角净计数或门权重。
