@@ -26,6 +26,7 @@ updated: 2026-12-19
 - [[kr82-qb2-normalization]] — QB2 图 6(a) 归一化、核芯和 16⁺ 限号复算。
 - [[kr82-qb2-parallel-feeds]] — QB2 16⁺ 四条高能上馈线的并列馈入证据边界。
 - [[kr82-tw2-dco-constraints]] — TW2 1271.1 keV DCO 的混合比分支和强度反转条件。
+- [[kr82-wobbling-energy-audit]] — TW1、SP 与 TW2 能谱 wobbling energy 的非唯一性审计。
 - [[135nd-134pr-transition-identity-ledger-20261031]] — ¹³⁵Nd/¹³⁴Pr 逐线身份和勘误传播。
 - [[au187-462-gate-test]] — ¹⁸⁷Au 462 keV 同时门、负对照和 ¹⁸⁸Pt 污染上界。
 

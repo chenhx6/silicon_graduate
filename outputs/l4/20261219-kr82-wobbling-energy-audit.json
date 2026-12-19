@@ -1,0 +1,21 @@
+{
+  "input_sha256": "f2f4f7d0c0f4b38e7bb1f55f3e6675da4f3b581e1b2a5994bcd33f48648a7db3",
+  "TW1_Ewob_keV": {
+    "9": 860.4000000000001,
+    "11": 708.6999999999998,
+    "13": 602.0500000000002,
+    "15": 500.40000000000146
+  },
+  "SP_Ewob_keV": {
+    "9": 976.2000000000003,
+    "11": 959.8999999999996,
+    "13": 931.0500000000002,
+    "15": 963.5
+  },
+  "TW2_same_spin_offset_keV": {
+    "10": 1866.3999999999996,
+    "12": 1539.3999999999996,
+    "14": 1313.999999999999
+  },
+  "scope": "energy comparison only; different definitions for odd and even sequences are kept separate"
+}
