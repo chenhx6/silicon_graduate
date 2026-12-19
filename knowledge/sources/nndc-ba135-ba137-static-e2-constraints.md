@@ -3,7 +3,7 @@ type: source
 title: "135,137Ba 静态四极矩与 15/2− E2 分母：NNDC 定标依赖及可检验性"
 aliases: [Ba135 Ba137 static E2 constraints, "Ba R_stat^(1) denominator readiness"]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-20
 status: ai-draft
 review_status: unreviewed
 source_type: evaluated-nuclear-data-collection
@@ -74,6 +74,17 @@ Nomura 本地 PDF：`raw/papers/2017_Nomura et al_Shape-phase transitions in odd
 \(^{137}\)Ba \(11/2^-_1\) 的 adopted \(Q_s=+0.78(9)\) e b 与固定实现 \(+0.7729629\) e b 接近，但它正是 N17 明确用于调整中子有效电荷的目标态；这种一致只支持定标一致性。\(^{135}\)Ba 的固定值 \(+1.1769303\) e b 高于 N17 所列实验 \(+0.98(8)\) e b 和当前 archived adopted \(+0.96(8)\) e b，也不等于其印刷理论 \(+1.13\) e b。
 
 136Ba 定标矩包含同一实验的干涉多解，不能只挑有利解。提出的 \(R_{\rm stat}^{(1)}\) 是以第一个 \(15/2^-\) 态为分母目标的旋转不变可观测组合，与整个 \(J+2\) 通道求和的比值不同。当前核查仍不能给出两个核的实验分母：135Ba 的 tentative 目标缺少母态寿命；**137Ba 已有 Vogt2017 的 2229.8-keV \((15/2^-)\) 候选及约 1568-keV 支路，但该态的独立寿命/绝对 E2 强度未给出**。此前“没有已指认 \(15/2\)”只描述两个旧 ENSDF 对象，不再作为当前文献结论。
+
+## 2026-12-20 post-ENSDF version boundary
+
+旧 `137Ba` ENSDF 对象没有采用 (15/2^-) 目标，并保留 2047.4-keV 未定自旋能级及
+其 (T_{1/2}<10) ns 界。Vogt 2017 的完整原始论文随后给出 2229.8-keV
+tentative ((15/2^-)) 候选和 1568.2-keV 连接线，因此“没有 15/2⁻ 候选”只能作为
+2007 ENSDF 版本的历史描述。
+
+Vogt 的 589(20) ns 和 0.46(3) W.u. 属于上游 2349.9-keV ((19/2^-)) 状态及其
+((19/2^-)	o(15/2^-)) 跃迁。2229.8-keV 目标态仍缺独立寿命和绝对 (B(E2))，所以
+这项新来源改变了状态身份可用性，未闭合 (R_{\rm stat}^{(1)}) 的实验分母。
 
 ## Key Results
 
