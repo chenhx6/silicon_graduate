@@ -39,6 +39,7 @@ updated: 2026-12-20
 - Hoppes 的 NBS 谱系已继续核到 `NBS-SP626.pdf` 与 `NBS-SP305-Suppl12-1980.pdf`。前者是通用效率汇编，后者只含 CONF-780421 峰面积方法论文的目录条目，均不含 698 keV 局部谱、表 6 影像或 1985 峰拟合。Hoppes 698.3 峰区组成仍开放。
 - Goswamy 1994 XML 表 3 已补读。它给出 619–698、619–698–776、698–776 和 554–(619)–698 keV 的方向关联系数，但没有 214.8–1180.1 直接级联。因此 619/698/776 只能作为历史干扰控制，不能迁移成 214.8–1180.1 的直接符合证据。
 - Kibédi 2022 E0 评价的 ANU DSpace 公共 API 已核查。项目元数据存在，但 `ORIGINAL` bundle 当前没有 bitstream。该结果只确认机构记录没有公开输入卡或工作表，不证明作者内部文件不存在。访问回执和本地 JSON 证据见 `raw/papers/gpt/query/20261219-kr82-2172/e0/anu-kibedi2022-access-manifest.json`。
+- 早期 ⁸²Kr 衰变谱学续读队列已建立并写入 `knowledge/research-notes/kr82-historical-decay-primary-queue.md`。下一批优先获取 Raman 1967、Hsu–Wu 1967，随后核对 Liukkonen 1969 与 Sooch 1980。它们分别覆盖弱峰、真符合求和、619–698/698–777 方向关联和早期独立强度。
 
 ### ⁸²Kr TW2 补充材料门清单与寿命边界（2026-12-20）
 - 2025 补件第 5–6 页明确给出 `gatelist a/b/c`。1271.1 keV 被列入新观察跃迁，但原文没有把它唯一绑定到某一张双门图，不能恢复逐角净计数或门权重。
