@@ -48,6 +48,16 @@ The result supports the published level placement and the need to treat the four
 
 If the original triple-coincidence cube shows significant mutual peaks after efficiency and random corrections, the parallel-feeder interpretation must be revised. If the four lines share a common unresolved upper state, the sidefeeding model must be rebuilt.
 
+## 2026-12-20 GTT 与并列馈入边界
+
+Rajbanshi 2024 第 5 页和图 5 说明，只有 $10^+$、$12^+$ 有足够统计执行 GTT。
+$14^+$、$16^+$ 的侧馈时间由低能状态外推，1662.4 keV 的 $0.52$ ps 是线形拟合输入的
+有效寿命上限。它支持表 I 的界限，但不能提供独立的 $16^+$ 完整寿命。
+
+四条高能线互不符合且分别与低能 QB1 级联符合，这个拓扑支持并列馈入的能级放置。
+公开图表没有逐线事件数、随机窗、效率校正后的互符合上限或共同侧馈协方差，因而
+不能把四条线当作四次独立侧馈测量，也不能从当前材料构造 16⁺ 末点的联合寿命似然。
+
 ## Open Questions
 
 The original triple-coincidence cube and efficiency-corrected pairwise limits are missing.

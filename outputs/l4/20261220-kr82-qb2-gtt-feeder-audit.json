@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "82Kr QB2 GTT and parallel-feeder evidence boundary audit",
+  "source_identity": {
+    "article": {
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2024-82kr-antimagnetic-rotation.pdf",
+      "sha256": "636b96d52f8f6df7bf03f52b7c826ab34711d22478f5f77690d61f599b104159",
+      "size": 844918
+    },
+    "source_page": {
+      "path": "knowledge/sources/rajbanshi-2024-82kr-antimagnetic-rotation.md",
+      "sha256": "53d9e37444770989bc74a470f0fd3492b401ea8a2e6b9dbe9e704415b886cf99",
+      "size": 15876
+    },
+    "feeds_note": {
+      "path": "knowledge/research-notes/kr82-qb2-parallel-feeds.md",
+      "sha256": "7fb6459a7915830cd6d8c1e230aacf608cc15e7f132bb01dcd3056471e7e2925",
+      "size": 4413
+    },
+    "normalization_note": {
+      "path": "knowledge/research-notes/kr82-qb2-normalization.md",
+      "sha256": "cfaa169022648367ba32d4497599550443f6914fb566bde2f6539a7ad97dceb2",
+      "size": 12015
+    }
+  },
+  "locators": {
+    "feeder_topology": "PRC 109, 064308, pp.4-5, Fig.3 and Table I",
+    "GTT_statistics": "PRC 109, 064308, p.5, Fig.5 and lifetime discussion",
+    "lifetime_upper_limit": "PRC 109, 064308, Table I, 1662.4 keV row and footnotes"
+  },
+  "findings": [
+    "four high-energy lines 1173.0, 1354.0, 1740.0 and 1853.0 keV are reported mutually non-coincident and coincident with the lower QB1 cascade",
+    "the topology supports parallel placement into the 16+ level but does not establish four independent parent states",
+    "GTT statistics are sufficient only for 10+ and 12+ states",
+    "14+ and 16+ sidefeeding times are extrapolated from lower states",
+    "0.52 ps is an effective line-shape lifetime upper-limit input for 1662.4 keV, not an independent complete 16+ lifetime",
+    "no per-feeder event counts, random-window limits, efficiency-corrected mutual-coincidence limits or joint sidefeeding covariance are public"
+  ],
+  "limits": [
+    "the receipt does not reconstruct the event-level triple-coincidence cube",
+    "the receipt does not produce an independent B(E2) interval for the 16+ endpoint"
+  ],
+  "status": "partial-evidence-boundary"
+}
