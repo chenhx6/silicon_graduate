@@ -85,6 +85,22 @@ Table 1 的 DSAM 结果给出 (B(E2)) 从 (0.26(2)) 降至 (0.02(1),(e b)^2)，
 两次独立采集。绝对寿命仍依赖 DSAM stopping、side-feeding、顶端有效寿命和模型
 参数，原始逐事件线形协方差与完整拟合包未公开。
 
+## 2026-12-20 DSAM dependency audit
+
+全文第 3 页明确说明，104Pd 的线形分析使用 40°、90°、157° 三个角度的 Monte Carlo
+减速历史，时间步长 0.001 ps、每组 5000 条历史，并使用 Northcliffe–Schilling stopping
+power。侧馈强度固定为复现 yrast 相对强度的五步级联，侧馈四极矩和惯量共同产生有效
+side-feeding time。每条线的 in-band lifetime、side-feeding lifetime 和 contaminant
+peak intensity 通过 MINUIT 的全局 \(\chi^2\) 线形拟合处理。
+
+1468 keV 的 26⁺→24⁺ 顶线被假定为 100% sidefeed，得到 26⁺ 的有效寿命 0.66(3) ps。
+随后 24⁺ 的 1365 keV 拟合把 26⁺ 有效寿命和侧馈寿命作为输入，较低状态逐级加入全局
+拟合。这个过程使 26⁺ 数值成为整条级联的上端有效输入，不能称为独立的 26⁺ 寿命。
+
+这与 ⁸²Kr QB2 的 16⁺ 线形约束属于同一类证据边界。两者都能支持 DSAM 方法的内部流程，
+但都需要保留顶端 sidefeed 假设、stopping 系统项和共享拟合输入，不能用一个核的顶端
+有效寿命补足另一个核缺失的独立寿命。
+
 ## Human Review
 
 Codex source self-audit；保持`unreviewed`。
