@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "82Kr 2172-keV branch discrepancy peak-area sensitivity",
+  "source_result": "outputs/l4/20261219-kr82-e2-branches.json",
+  "script_path": "system/scripts/kr82_e2_branch_comparison.py",
+  "script_sha256": "4d224a5be73e2893631c834e836748aa2e74368d7f5c9e5db6c6674c345583c8",
+  "ratios": {
+    "Meyer1983": 4.673307189698222,
+    "Nino2016": 1.486506763173866,
+    "Rajbanshi2021": 0.16167116660079414,
+    "Hrynkiewicz1970": 1.8738195360844838
+  },
+  "pairwise_required_relative_scale": {
+    "Meyer1983_to_Nino2016": {
+      "target_over_source": 0.3180845390285283,
+      "required_weak_over_strong_scale": 0.3180845390285283,
+      "required_strong_over_weak_scale": 3.143818316520918
+    },
+    "Meyer1983_to_Rajbanshi2021": {
+      "target_over_source": 0.03459459437145069,
+      "required_weak_over_strong_scale": 0.03459459437145069,
+      "required_strong_over_weak_scale": 28.90625018645264
+    },
+    "Meyer1983_to_Hrynkiewicz1970": {
+      "target_over_source": 0.4009622008617596,
+      "required_weak_over_strong_scale": 0.4009622008617596,
+      "required_strong_over_weak_scale": 2.4940006760008075
+    },
+    "Nino2016_to_Meyer1983": {
+      "target_over_source": 3.143818316520918,
+      "required_weak_over_strong_scale": 3.143818316520918,
+      "required_strong_over_weak_scale": 0.3180845390285283
+    },
+    "Nino2016_to_Rajbanshi2021": {
+      "target_over_source": 0.10875911943757811,
+      "required_weak_over_strong_scale": 0.10875911943757811,
+      "required_strong_over_weak_scale": 9.1946312656011
+    },
+    "Nino2016_to_Hrynkiewicz1970": {
+      "target_over_source": 1.2605523113017392,
+      "required_weak_over_strong_scale": 1.2605523113017392,
+      "required_strong_over_weak_scale": 0.7933030553625547
+    },
+    "Rajbanshi2021_to_Meyer1983": {
+      "target_over_source": 28.90625018645264,
+      "required_weak_over_strong_scale": 28.90625018645264,
+      "required_strong_over_weak_scale": 0.03459459437145069
+    },
+    "Rajbanshi2021_to_Nino2016": {
+      "target_over_source": 9.1946312656011,
+      "required_weak_over_strong_scale": 9.1946312656011,
+      "required_strong_over_weak_scale": 0.10875911943757811
+    },
+    "Rajbanshi2021_to_Hrynkiewicz1970": {
+      "target_over_source": 11.5903136934207,
+      "required_weak_over_strong_scale": 11.5903136934207,
+      "required_strong_over_weak_scale": 0.08627894174837174
+    },
+    "Hrynkiewicz1970_to_Meyer1983": {
+      "target_over_source": 2.4940006760008075,
+      "required_weak_over_strong_scale": 2.4940006760008075,
+      "required_strong_over_weak_scale": 0.4009622008617596
+    },
+    "Hrynkiewicz1970_to_Nino2016": {
+      "target_over_source": 0.7933030553625547,
+      "required_weak_over_strong_scale": 0.7933030553625547,
+      "required_strong_over_weak_scale": 1.2605523113017392
+    },
+    "Hrynkiewicz1970_to_Rajbanshi2021": {
+      "target_over_source": 0.08627894174837174,
+      "required_weak_over_strong_scale": 0.08627894174837174,
+      "required_strong_over_weak_scale": 11.5903136934207
+    }
+  },
+  "interpretation": [
+    "For fixed energies and E2 assumptions, changing a measured weak/strong photon-area ratio by a multiplicative response factor changes the reduced-strength ratio by the same factor.",
+    "Nino to Rajbanshi requires the weak/strong measured-area factor to fall to about 0.1088, equivalently an 11.6-fold strong-to-weak relative change.",
+    "Hrynkiewicz to Rajbanshi requires a factor about 0.0863, equivalently an 11.6-fold strong-to-weak relative change.",
+    "Meyer to Hrynkiewicz requires a factor about 2.49 in weak/strong area.",
+    "Meyer published 1395-neighbor accounting changes the ratio by only about 3.6 percent and cannot supply the required factor.",
+    "These are deterministic scale requirements, not probabilities or significance tests."
+  ],
+  "next_tests": [
+    "recover 2021 696.9 and 1395.3 gated peak areas with common side windows and covariance",
+    "recover Nino 1072-gated and 776-gated peak definitions to test the weak/strong scale directly",
+    "test 698.32 plus 776.53 summing and 214.8 plus 1180.1 summing separately from true 1395.2 emission"
+  ],
+  "status": "conditional-sensitivity-audit"
+}
