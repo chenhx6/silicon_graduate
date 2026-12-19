@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "190Tl 1095 keV parity response-contract re-audit",
+  "direct_sources": {
+    "Madiba_2008": {
+      "locator": "PDF p.59 Table 6.3",
+      "line": "1095.0 keV, 12- -> 11-, M1/E2",
+      "RDCO_D": [
+        1.01,
+        0.06
+      ],
+      "AP": [
+        -0.03,
+        0.02
+      ],
+      "quadrupole_gate": "missing because the line was too weak"
+    },
+    "Pal_2025": {
+      "locator": "Table 1 and Fig. 8a",
+      "line": "1095.1(5) keV, 11+ -> 11-, E1",
+      "RDCO": [
+        1.39,
+        0.12
+      ],
+      "Delta_IPDCO": [
+        -0.05,
+        0.01
+      ],
+      "P_plot_approx": [
+        -0.395,
+        0.073
+      ],
+      "gate": "272.1 keV mixed transition"
+    }
+  },
+  "response_replay": {
+    "geometry": "157/90 with relative azimuth averaged",
+    "sigma_over_J": 0.3,
+    "delta_272": 0.078,
+    "11plus": {
+      "sqrt_chi2": 5.32919524271087,
+      "delta": -2.7778584363139656,
+      "R": 1.7933415989435315,
+      "P_model": -0.69689530179872
+    },
+    "11minus": {
+      "sqrt_chi2": 5.32919524271087,
+      "delta": -2.7778584363139656,
+      "R": 1.7933415989435315,
+      "P_model": -0.69689530179872
+    },
+    "exact_candidate_response_difference": 0.0,
+    "gate_delta_sensitivity": "tested at -0.078, 0, 0.03, 0.06, 0.078, 0.10 and 0.13, with identical 11+ and 11- outputs at each point"
+  },
+  "interpretation": "The local simplified response contract has no parity discrimination for 1095.1 keV.",
+  "limits": [
+    "Madiba and Pal use different campaigns, detector arrays, gates and polarization contracts",
+    "no event-level spectra, per-detector response matrices, common orientation distribution or joint covariance are available",
+    "the result is not an experimental parity likelihood and does not combine the two experiments"
+  ],
+  "source_identity": {
+    "pal_article": {
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Pal2025_190Tl.pdf",
+      "sha256": "8a67485232c573d5d33346d660020b1932f08548215c1fcbfc5a6bf6a2c7fede",
+      "size": 1223308
+    },
+    "pal_fig7": {
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Pal2025_190Tl_Fig7.png",
+      "sha256": "fcecd0f119a0d7aa6449fe24f18b394407c07bef35ed5be2a3bb795eb44db0d7",
+      "size": 125621
+    },
+    "pal_fig8": {
+      "path": "raw/papers/gpt/query/20261120-pdm-response-validation/Pal2025_190Tl_Fig8.png",
+      "sha256": "bccf12f58bcdc3161b9d63b45479d904b4693106b7f766a60fefe68f534c67fb",
+      "size": 155856
+    },
+    "madiba_thesis": {
+      "path": "raw/theses/gpt/query/20261119-international-nuclear-structure/W2152728397.pdf",
+      "sha256": "b61f03094ffa755ec68d0a22e1a55b8eb40c207570f8c89fe7818398f5030df0",
+      "size": 1655478
+    },
+    "response_script": {
+      "path": "system/scripts/tl190_parity_gates.py",
+      "sha256": "f682ae8dd61ea8239b90fbe522e716fde8a89181047b6e2125e93513fe60c4ce",
+      "size": 1464
+    },
+    "existing_receipt": {
+      "path": "outputs/l4/20261219-tl190-parity-gates.json",
+      "sha256": "c45e2006c758567dc0db45586266bfcab84625399a82cff280bd2baa219b5f62",
+      "size": 5401
+    }
+  },
+  "status": "verified-conditional-no-discrimination"
+}

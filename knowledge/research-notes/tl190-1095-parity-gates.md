@@ -3,7 +3,7 @@ type: research-note
 title: "¹⁹⁰Tl 1095.1 keV 连接线的宇称门检验与响应边界"
 aliases: [190Tl 1095 parity gates, TL190 parity response]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 status: active
 reasoning_status: provisional
 evidence_sources: [pal-2025-190tl, madiba-2008-190tl-dco-polarization-thesis]
@@ -137,6 +137,12 @@ Pal 的正宇称路径、Madiba 的负宇称路径以及响应合同失配是三
 ## Reproducibility
 
 从仓库根目录运行 `python3 -B system/scripts/tl190_parity_gates.py`，脚本校验 Pal 原件和 Fig. 7–8 哈希，并回放 `outputs/l4/20261219-tl190-parity-gates.json` 中的固定响应扫描结果。该入口明确标记为 `event_level_refit=false`。
+
+2026-12-20 重新回放并建立[响应合同审计回执](../../outputs/l4/20261220-tl190-1095-response-contract-audit.json)。在
+`\sigma/J=0.3`、157°/90°、相对方位平均和 `\delta_{272}=0.078` 条件下，
+`11+` 与 `11−` 候选的 `sqrt_chi2`、混合比、DCO 和模型偏振逐项相同。将混合门
+混合比扫描到 `-0.078, 0, 0.03, 0.06, 0.078, 0.10, 0.13` 仍保持相同响应。
+这验证了当前简化合同的条件退化，不能作为两种宇称的实验级联合似然。
 
 ## Agent Self-Audit Triage
 
