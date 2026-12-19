@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-19T15:00:27.309396+00:00",
+  "branch": "main",
+  "verified_remote_tip_after_research_commits": "56ce31bbf03487a388ac161fde32751c9a3e9629",
+  "commits": [
+    {
+      "commit": "f2d6a7d675763384353dd0f63e5b05e6ccb8e314",
+      "parent": "9cdf90a90161a9ae8fc9adeb530795aa79303c60",
+      "tree": "ffe5f2aace9717a5fa59b135c2272c8dae9228a1",
+      "subject": "精读 ⁸²Kr、¹⁴²Sm、¹⁴³Eu 与 ⁷⁹Se 并复核 E2 分支和摆动证据",
+      "status": "published",
+      "files": 27,
+      "checked_sources": 14,
+      "checked_manifests": 8,
+      "archive_failures": 0,
+      "lint_errors": 0,
+      "lint_warnings": 1,
+      "warning_scope": "raw/zotero/wiki-auto-generated.bib",
+      "qa_documents": 21
+    },
+    {
+      "commit": "56ce31bbf03487a388ac161fde32751c9a3e9629",
+      "parent": "f2d6a7d675763384353dd0f63e5b05e6ccb8e314",
+      "tree": "1f8dbdc6d44240b9bb0a584d75796d8733ade779",
+      "subject": "补读十二项实验材料并核对 Nd 分支、惯量与门选条件",
+      "status": "published",
+      "files": 34,
+      "checked_sources": 16,
+      "checked_manifests": 16,
+      "archive_failures": 0,
+      "lint_errors": 0,
+      "lint_warnings": 1,
+      "warning_scope": "raw/zotero/wiki-auto-generated.bib",
+      "qa_documents": 30
+    }
+  ],
+  "research_entry": "knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md",
+  "audit": "outputs/literature-acquisition/20261219-local-reading-audit.tsv",
+  "raw_paths_verified": 329,
+  "unique_hash_groups": 314,
+  "additional_experimental_candidates_checked": 14,
+  "new_sources": {
+    "deep-read": 15,
+    "read": 4,
+    "skimmed": 5
+  },
+  "new_bibtex_entries": 24,
+  "replay_identical": [
+    "outputs/l4/20261219-kr82-wobbling-branches.json",
+    "outputs/l4/20261219-kr82-e2-branches.json",
+    "outputs/l4/20261219-nd135-e2-projection.json"
+  ],
+  "lookup_catalog_bib": "completed",
+  "archive_correction": "The directory-level November 19 manifest covered four unrelated files. Verified the actual Se paper and supplement against the December 9 acquisition manifest and their source-page hashes."
+}
