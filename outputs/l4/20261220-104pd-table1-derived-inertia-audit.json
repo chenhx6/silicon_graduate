@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "104Pd Table 1 B(E2) and dynamic-inertia audit",
+  "source": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-arxiv1402.3422v1.pdf",
+  "source_sha256": "b4a74c3f549860e857b83ba87e39a34a14ad2ed30c402a981e681826f01b7e3b",
+  "table_locator": "PDF p.11 Table 1",
+  "rows": [
+    {
+      "I": 16,
+      "tau_ps": 0.45,
+      "dtau_ps": 0.03,
+      "B": 0.26,
+      "dB": 0.02,
+      "J2_over_B": 112.3,
+      "dJ2_over_B": 8.6,
+      "J2_derived": 29.198,
+      "J2_derived_uncertainty_linear": 3.169260481563483
+    },
+    {
+      "I": 18,
+      "tau_ps": 0.27,
+      "dtau_ps": 0.02,
+      "B": 0.22,
+      "dB": 0.02,
+      "J2_over_B": 140.9,
+      "dJ2_over_B": 12.8,
+      "J2_derived": 30.998,
+      "J2_derived_uncertainty_linear": 3.983839856219123
+    },
+    {
+      "I": 20,
+      "tau_ps": 0.18,
+      "dtau_ps": 0.01,
+      "B": 0.19,
+      "dB": 0.01,
+      "J2_over_B": 334.2,
+      "dJ2_over_B": 17.6,
+      "J2_derived": 63.498,
+      "J2_derived_uncertainty_linear": 4.727716150531883
+    },
+    {
+      "I": 22,
+      "tau_ps": 0.2,
+      "dtau_ps": 0.01,
+      "B": 0.13,
+      "dB": 0.01,
+      "J2_over_B": 282.3,
+      "dJ2_over_B": 21.7,
+      "J2_derived": 36.699000000000005,
+      "J2_derived_uncertainty_linear": 3.990910923586243
+    },
+    {
+      "I": 24,
+      "tau_ps": 0.24,
+      "dtau_ps": 0.02,
+      "B": 0.07,
+      "dB": 0.01,
+      "J2_over_B": 554.3,
+      "dJ2_over_B": 79.2,
+      "J2_derived": 38.801,
+      "J2_derived_uncertainty_linear": 7.839692914904257
+    },
+    {
+      "I": 26,
+      "tau_ps": 0.66,
+      "dtau_ps": 0.03,
+      "B": 0.02,
+      "dB": 0.01,
+      "J2_over_B": null,
+      "dJ2_over_B": null,
+      "J2_derived": null
+    }
+  ],
+  "interpretation": [
+    "B(E2) is direct DSAM-derived table output under the paper's stopping, sidefeeding and global-lineshape contract.",
+    "J2/B(E2) is a printed derived ratio. Multiplying the two printed columns gives a secondary J2 diagnostic, not a new direct observable.",
+    "The 26+ row has an effective lifetime and B(E2) but no printed J2/B(E2) value.",
+    "The product uncertainty shown here is linear propagation of printed marginal errors and is not the paper's joint covariance.",
+    "No energy-level finite-difference J2 was reconstructed in this audit because the full transition-energy covariance and level mapping were not independently re-fit."
+  ],
+  "status": "printed-table-reproduction-boundary"
+}
