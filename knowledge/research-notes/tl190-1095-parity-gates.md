@@ -1,0 +1,99 @@
+---
+type: research-note
+title: "¹⁹⁰Tl 1095.1 keV 连接线的宇称门检验与响应边界"
+aliases: [190Tl 1095 parity gates, TL190 parity response]
+created: 2026-12-19
+updated: 2026-12-19
+status: active
+reasoning_status: provisional
+evidence_sources: [pal-2025-190tl, madiba-2008-190tl-dco-polarization-thesis]
+created_from: "bounded conditional response check"
+promotion_target: collective-spectroscopy-reading-priorities-20261219
+nuclei: [190Tl]
+observables: [DCO, linear-polarization, mixing-ratio, gate-response]
+tags: [190tl, parity, dco, polarization, magnetic-rotation]
+---
+
+# 1095.1 keV 连接线能否单独确定 ¹⁹⁰Tl 的宇称？
+
+## Bibliographic Record
+
+本页回读 [[pal-2025-190tl]] 的 EPJ A 刊版和原图 7–8，并对照 [[madiba-2008-190tl-dco-polarization-thesis]] 的独立采集。两份数据的原始路径、哈希和阅读边界仍以对应 source 页为准。
+
+## Research Trigger
+
+Pal 2025 的 1095.1 keV 宇称指认与独立采集的负宇称路径存在竞争，需要检验当前响应合同是否具备区分力。
+
+## Summary
+
+在 Pal 2025 的 `157°/90°`、`sigma/J=0.3`、相对方位平均和 `delta_272=0.078` 条件下，1095.1 keV 的 `11+` 与 `11-` 候选得到完全相同的局部响应结果。两者均不能拟合刊载偏振中心，因此这个简化响应合同不能裁决宇称。
+
+## Scope and Reading Depth
+
+- Covered scope 为 Pal 2025 表 1、图 7–8、1095.1/272.1/943.3 门关系，及 Madiba 2008 表 6.3 的独立负宇称对照。
+- Not covered 为事件级门谱、逐探测器响应矩阵、共同取向分布、完整协方差、原始 PDM 输入和新实验拟合。
+
+## Grounded Evidence
+
+本页证据来自 Pal 2025 和 Madiba 2008 原件，计算输入固定于 Pal PDF 与 Fig. 7–8 的哈希。
+
+## Provisional Reasoning
+
+本轮把 1095 的候选宇称、272 门混合比和取向参数作为条件输入，检验响应模型能否形成稳定排序。
+
+## Assumptions
+
+假设 `sigma/J=0.3`、157°/90° 几何、相对方位平均，以及局部 PDM 的 M1/E2 振幅约定。
+
+## Key Results
+
+| ID | claim_kind | evidence_level | locator | direct result |
+| --- | --- | --- | --- | --- |
+| TL190-1 | experimental-fact | direct | Pal 2025 表 1、图 7–8 | 1095.1 keV `R_DCO=1.39(12)`, `P=-0.395(73)`，272.1 keV 门为 `R_DCO=0.59(3)`, `P=-0.35(4)`。 |
+| TL190-2 | experimental-fact | direct | Madiba 2008 表 6.3、图 6.1 | 1095.0 与 944.4 keV 在另一采集中的负宇称指认可作为竞争谱系，不能直接合并响应。 |
+| TL190-3 | our-inference | indirect | `system/scripts/tl190_parity_gates.py`、L4 JSON | 当前响应合同下，11+ 与 11− 的最佳局部解相同，均不能拟合 1095 偏振中心。 |
+
+## Conditional Calculation
+
+固定 Pal 论文和 Fig. 7–8 的 SHA-256，复用本轮已完成的局部 PDM response scan。1095 的两个候选均得到 `delta=-2.778`、`R_DCO=1.793`、模型 `P=-0.697`，相对观测的平方根残差约 `5.33`。改变 272 门混合比从 `-0.078` 到 `0.13` 后，两个宇称候选仍保持相同的响应值和排序。
+
+943 keV 的正负候选也共享约 `4.84` 的条件残差。12− 备选连接线约为 `4.70`。这些数字只衡量本轮简化响应合同，不能作为实验显著性或新的宇称指定。
+
+## Competing Explanations
+
+Pal 的正宇称路径、Madiba 的负宇称路径以及响应合同失配是三条竞争解释。
+
+## Transfer Conditions
+
+结果只可迁移到使用同一几何、门混合比和响应约定的局部分析。
+
+## Failure Conditions
+
+缺少事件级响应、逐探测器门谱和联合协方差时，不能把条件残差当作实验显著性。
+
+## Competing Interpretations and Limitations
+
+- Pal 的正宇称路径仍有作者给出的级联闭合、表格和模型背景支持。
+- Madiba 的负宇称路径属于独立采集和不同门合同，不能直接作为同一态的独立确认。
+- 本轮没有逐事件数据、完整响应矩阵、共同取向分布、`delta_272` 的联合误差或 1095 的原始门谱，因此没有执行实验级联合拟合。
+- 负偏振本身不能在当前约定下裁决宇称。模型对相位、E1/M1 符号和几何权重敏感。
+
+## Open Questions
+
+需要同一批事件的逐探测器、逐角组门谱和完整 nuisance profile。
+
+## Falsification or Reverse Tests
+
+最小区分检验是用同一批事件分别取 272、1095、943 的单门和双门谱，保存逐探测器、逐角组净峰及随机窗，联合拟合 `sigma/J`、`delta_272`、方位平均和电磁振幅相位。若两种宇称在共同 nuisance profile 下仍有显著不同的最小似然，才可把 1095 宇称排序提升到实验判断。
+
+## Promotion or Rejection History
+
+2026-12-19，保留为 provisional。当前响应合同未能裁决 1095.1 keV 宇称。
+
+## Reproducibility
+
+从仓库根目录运行 `python3 -B system/scripts/tl190_parity_gates.py`，脚本校验 Pal 原件和 Fig. 7–8 哈希，并回放 `outputs/l4/20261219-tl190-parity-gates.json` 中的固定响应扫描结果。该入口明确标记为 `event_level_refit=false`。
+
+## Agent Self-Audit Triage
+
+P0，响应合同不足以裁决 1095 宇称。当前结果排除了“只把负偏振代入简化模型就能完成宇称判定”的做法。下一步应取得事件级响应或至少逐角、逐探测器门谱。
