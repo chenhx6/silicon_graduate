@@ -11,6 +11,7 @@ updated: 2026-12-19
 
 - [ ] **ND135-E2**　另一个有独立组态约束的母态，是否也按同一强度比例馈入两个 13/2⁻ 态？先用共同门复核 751.8 keV 多极性，再比较第二组分支。见 [[135nd-2025-tipped-precession-same-lineage-extension]]。（2026-12-19，remains-open）
 
+- [ ] **TL190-1095-PARITY**　¹⁹⁰Tl 1095.1 keV 的简化响应在 `11+` 和 `11−` 候选间完全退化，且两者都不能拟合刊载偏振中心。需要逐探测器、逐角组门谱和联合 nuisance profile 才能裁决宇称。（2026-12-19，remains-open）
 - [ ] **KR82-HOPPES-WINDOW**　Hoppes 1987 的 698.37 keV `1.54(2)` 在 LNHB 评价中列为 698.37，696.86 为空，但原始积分窗、697–698 双峰拟合和协方差缺失。先取得 Hoppes 1985 原谱或表 6 影像，再判断 Meyer、Nino、Rajbanshi 的弱支差异能否由响应解释。（2026-12-19，remains-open）
 - [ ] **KR82-0PLUS**　⁸²Kr 的 2172 keV 态向 1475 与 777 keV 态的 E2 强度比为何在三组实验中跨过 1？优先回查 696.9 与 698.3 keV 近峰、下游门、级联求和及效率。对照 2450 keV 态。见 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
 - [ ] **KR82-TW2**　7532.4 keV 母态能否在全部允许的混合比分支上优先以 E2 馈入 TW1？核 1271.1 keV 的 DCO 与偏振、三支联合强度和绝对寿命。见 [[rajbanshi-2025-82kr-two-neutron-wobbling]] 和 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
