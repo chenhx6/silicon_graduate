@@ -55,6 +55,10 @@ tags: [experiment-ingest, doublet-wobbling, transverse-wobbling, one-neutron, tp
 | KAR25-4 | Band 4↔3 的 \(\Delta I=1\) 支路以 M1 为主。作者把 Band 4 解释为短轴投影约 \(7/2\) 的另一准中子构型，并将 Band 2 解释为其一声子摆动；Band 3 则配对 Band 1。 | author-interpretation | direct | PDF 7 Table II and discussion, PDF 12 Summary | false |
 | KAR25-5 | TPSM 用 \(\epsilon=0.26,\epsilon'=0.11\)，附录 A 用等效扇区重排量子化轴。附录 B 根据计算强度估计未见的 Band 2→4 连接。 | model-result | direct | PDF 7, Eqs. (1)–(3); PDF 12–13, Appendices A/B and Table III | false |
 
+## Data availability boundary
+
+论文数据可用性声明写明，支持研究结论的数据不公开，只能向作者合理请求取得。当前馆藏不含逐事件矩阵、逐角净峰、联合协方差或原始混合比拟合输出。因此 991/1034/994 keV 的大根选择、Band 4→2 低能线和缺失 Band 2→4 支路仍按刊文结果及其证据边界使用。
+
 ## Competing Interpretations and Limitations
 
 Band 4→2 两条线的大小解来自 DCO 曲线。作者以大解导致异常大的相对 E2 强度为由选用较小分支，这一处没有独立偏振裁决。两条比值也共享已选混合支和同母态带内参照。Band 2→4 的未观测支路及 Band 4→2 的绝对偏振仍限制第二组结构的实验判定。关于双组一声子和双声子的区分，应把跨带支路、相对 E2 强度和模型的短轴投影分别追溯。
