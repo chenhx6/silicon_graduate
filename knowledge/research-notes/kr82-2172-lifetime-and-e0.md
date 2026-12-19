@@ -27,6 +27,12 @@ Meyer 原刊表 I 把 $696.86(15)$ keV 列为 $2171\to1474$，把 $1395.14(3)$ k
 
 这项核验提高了早期分支记录的身份可信度，却没有恢复逐道计数、积分窗、双峰拟合协方差或门响应。因此它排除了一个过于简单的合峰解释，仍不能判断 Meyer、Nino 和 2021 在弱支面积上的差异来自哪一项系统效应。[[kemnitz-1984-82kr-collectivity-lifetimes]] 的独立在束实验则确认旧寿命分析曾显式处理侧馈和级联馈入，不能把全部寿命差异概括为“旧实验未处理馈入”。
 
+## 2022 E0 row source-chain audit
+
+The 2022 XML table gives the 2171.7-keV row as $1.5^{+0.7}_{-0.9}$ ns with references [132–134]. Those references are Zemel 1985, Tuli–Browne 2019, and Brüssermann 1985. None of the three directly reports a nanosecond lifetime for this state. Brüssermann supplies a Coulomb-excitation E2 input, Zemel supplies conversion-electron/E0 information, and Tuli–Browne supplies evaluated level and branching records.
+
+The 2005 E0 evaluation lists the same state as approximately 2 ps and cites Zemel 1985 and Tuli 2003. The public 2022 article does not expose a 2171.7-keV input card or worksheet that would explain the change by a factor of about 750. The 1.5 ns value is therefore retained as an unresolved evaluation output and excluded from lifetime-based physical inference.
+
 ## Grounded Evidence
 
 | 观测或评价 | 可独立使用的量 | 关联输入或反证 |
@@ -102,7 +108,7 @@ $$
 
 ## Open Questions
 
-KR82-E0 的下一项是查明 2022 年这行采用的寿命输入及其单位。Meyer 原件的 3.6% 邻级项不足以改变冲突方向，不能再把完整合峰作为主解释。KR82-214 的关键是原门内的 215 与 1180 是否真正符合。查新使用 82Kr、2171.7、214.8、E0、1985Br18、1994Go12、2011Kr06 和各 DOI，查了 NNDC 现行及历史发行包、APS、出版商 XML、Crossref 更新记录。2003 与 2019 两版及原始出版物均已参与选题。
+KR82-E0 的下一项仍是查明 2022 年这行的隐藏输入卡或状态匹配。公开 XML 的引用链已证实没有直接纳秒寿命来源，Meyer 原件的 3.6% 邻级项也不足以改变冲突方向，不能再把完整合峰作为主解释。KR82-214 的关键是原门内的 215 与 1180 是否真正符合。查新使用 82Kr、2171.7、214.8、E0、1985Br18、1994Go12、2011Kr06 和各 DOI，查了 NNDC 现行及历史发行包、APS、出版商 XML、Crossref 更新记录。2003 与 2019 两版及原始出版物均已参与选题。
 
 ## Codex Self-Audit
 

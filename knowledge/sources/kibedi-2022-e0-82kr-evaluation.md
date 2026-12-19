@@ -63,6 +63,12 @@ K22-T，评价数据，直接核表，multiple-dependent。文献 [132] 为 [[ze
 
 K22-X，式 (6)、(7)、(10)、(13)。K 壳电子强度比 $q_K^2=I_K(E0)/I_K(E2)$，$X=B(E0)/B(E2)$，$B(E0)=\rho^2e^2R^4$。可先核电子比，随后用独立的 E2 率检验绝对单极强度。作者对非线性量用蒙特卡洛传播，区间按 16% 和 84% 分位给出。不同边际中心值未必对应同一组联合输入。
 
+## 2026-12-20 citation-chain audit of the 1.5 ns row
+
+The 2171.7-keV row in the XML table cites only references [132–134], namely Zemel 1985, Tuli–Browne 2019, and Brüssermann 1985. The cited records establish conversion-electron/E0 information, evaluated level data, or Coulomb-excitation E2 input, but none directly reports the table's `1.5 ns` half-life. The same state is listed as approximately `2 ps` in the 2005 E0 evaluation, citing Zemel 1985 and Tuli 2003.
+
+The 2022 XML also states that its review re-evaluates reported values from raw input data, but the public article does not expose a 2171.7-keV input card, lifetime producer, or calculation worksheet. The nanosecond value therefore remains an evaluated table output with an unresolved source-to-number mapping. It is not promoted to an independent lifetime measurement.
+
 ## Competing Interpretations and Limitations
 
 [[kibedi-spear-2005-e0-evaluation]] 同一态写约 2 ps。出版商 XML 的数值和 ns 分开编码，排除了此次 OCR 将 ps 读成 ns 的解释。印刷、录入、状态匹配或计算输入问题都有待查。即便把单位换成 ps，也没有依据按千倍同步修改绝对强度列。
