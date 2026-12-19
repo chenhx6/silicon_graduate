@@ -1,5 +1,5 @@
 {
-  "script_sha256": "a19d2b396059ab867da457ac0d9456e6fb9f254b44be25b9fa42d24ade3918a5",
+  "script_sha256": "8b1c260c973d12f247461169e1064b6d097eeccd11b8f9ecfe2bbe85f1e36c6c",
   "input_root": "raw/papers/gpt/query",
   "inputs": {
     "Meyer1983": {
@@ -148,5 +148,14 @@
         ]
       }
     }
+  },
+  "Meyer1983_peak_accounting": {
+    "1395_total_relative_intensity": 36.4,
+    "2172_to_776_component": 35.1,
+    "2656_to_1474_neighbor_component": 1.3,
+    "neighbor_fraction_of_peak": 0.03571428571428572,
+    "ratio_using_2172_component": 4.673307189698222,
+    "ratio_if_total_peak_is_misattributed": 4.506403361494715,
+    "interpretation": "The 1.3 component is a published neighboring transition. It is excluded from the 2172 branch ratio and retained as a peak-accounting sensitivity check."
   }
 }

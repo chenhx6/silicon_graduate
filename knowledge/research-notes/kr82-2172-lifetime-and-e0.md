@@ -6,7 +6,7 @@ created: 2026-12-19
 updated: 2026-12-19
 status: active
 reasoning_status: provisional
-evidence_sources: [zemel-1985-82kr-e0, brussermann-1985-82kr-coulomb, goswamy-1994-82br-weak-lines, tuli-2003-82kr-ensdf, kibedi-spear-2005-e0-evaluation, krane-2011-82br-summing, nino-2016-82rb-82kr-angular-correlations, tuli-browne-2019-82kr-ensdf, rajbanshi-2021-82kr-critical-point, kibedi-2022-e0-82kr-evaluation]
+evidence_sources: [meyer-1983-82kr-spectroscopy, kemnitz-1984-82kr-collectivity-lifetimes, zemel-1985-82kr-e0, brussermann-1985-82kr-coulomb, goswamy-1994-82br-weak-lines, tuli-2003-82kr-ensdf, kibedi-spear-2005-e0-evaluation, krane-2011-82br-summing, nino-2016-82rb-82kr-angular-correlations, tuli-browne-2019-82kr-ensdf, rajbanshi-2021-82kr-critical-point, kibedi-2022-e0-82kr-evaluation]
 created_from: "L4 公开原表的部分宽度和强度平衡检验"
 promotion_target: kr82-critical-point-antimagnetic-rotation-and-wobbling
 nuclei: [82Kr, 82Rb, 82Br]
@@ -20,6 +20,12 @@ tags: [82kr, electric-monopole, intensity-balance, lifetime, branching-ratio]
 ## Research Trigger
 
 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 的 KR82-0PLUS 保留三组冲突分支。要用单极矩区分 1488 与 2172 两态，首先须知道其中哪部分约束依赖这些分支。对照 [[kibedi-spear-2005-e0-evaluation]] 和 [[kibedi-2022-e0-82kr-evaluation]] 表 1，2171.7 态的半衰期从约 2 ps 变为 $1.5^{+0.7}_{-0.9}$ ns，同时 $10^3\rho^2$ 从约 7 变为 0.013(8)。按能量、基态 E0 及通往 777 态的 1395 光子配对，避免按在束子谱的 $0_2^+$ 与全谱的 $0_3^+$ 混配。
+
+## Meyer 1983 原峰区核验
+
+Meyer 原刊表 I 把 $696.86(15)$ keV 列为 $2171\to1474$，把 $1395.14(3)$ keV 分为 $2171\to776$ 的 35.1(2) 和 $2656\to1474$ 的 1.3(1)。后者约占该峰总面积的 3.6%，将它全部错误并入 2172 分支时，约化 E2 比从 4.673 变为约 4.506。图 2(b) 的图注明确写有 GAMANAL 对 697 和 698 keV 光峰作峰形分离，图 2(c) 的 777-keV 门谱显示 698 与 711 keV 峰。
+
+这项核验提高了早期分支记录的身份可信度，却没有恢复逐道计数、积分窗、双峰拟合协方差或门响应。因此它排除了一个过于简单的合峰解释，仍不能判断 Meyer、Nino 和 2021 在弱支面积上的差异来自哪一项系统效应。[[kemnitz-1984-82kr-collectivity-lifetimes]] 的独立在束实验则确认旧寿命分析曾显式处理侧馈和级联馈入，不能把全部寿命差异概括为“旧实验未处理馈入”。
 
 ## Grounded Evidence
 
@@ -96,11 +102,11 @@ $$
 
 ## Open Questions
 
-KR82-E0 的下一项是查明 2022 年这行采用的寿命输入及其单位。KR82-214 的关键是原门内的 215 与 1180 是否真正符合。查新使用 82Kr、2171.7、214.8、E0、1985Br18、1994Go12、2011Kr06 和各 DOI，查了 NNDC 现行及历史发行包、APS、出版商 XML、Crossref 更新记录。2003 与 2019 两版及原始出版物均已参与选题。
+KR82-E0 的下一项是查明 2022 年这行采用的寿命输入及其单位。Meyer 原件的 3.6% 邻级项不足以改变冲突方向，不能再把完整合峰作为主解释。KR82-214 的关键是原门内的 215 与 1180 是否真正符合。查新使用 82Kr、2171.7、214.8、E0、1985Br18、1994Go12、2011Kr06 和各 DOI，查了 NNDC 现行及历史发行包、APS、出版商 XML、Crossref 更新记录。2003 与 2019 两版及原始出版物均已参与选题。
 
 ## Codex Self-Audit
 
-[复算程序](../../system/scripts/kr82_e0_lifetime.py)校验输入哈希，解析两张 XML 原表和历史固定列记录，输出[完整输入和数值](../../outputs/l4/20261219-kr82-e0-lifetime.json)。从仓库根运行 `python3 -B system/scripts/kr82_e0_lifetime.py`。独立复算取旧线能 1395.1 keV、率常数 $1.2252\times10^9$，弱端上限 8.92 ps。两种实现共用同一实验。P0 为时间量级和 214.8 关联，误差端点不相容的判断把握高，具体差异成因仍开放。P1 为 1395 的分峰、电子标定及侧馈。
+[复算程序](../../system/scripts/kr82_e0_lifetime.py)校验输入哈希，解析两张 XML 原表和历史固定列记录，输出[完整输入和数值](../../outputs/l4/20261219-kr82-e0-lifetime.json)。从仓库根运行 `python3 -B system/scripts/kr82_e0_lifetime.py`。独立复算取旧线能 1395.1 keV、率常数 $1.2252\times10^9$，弱端上限 8.92 ps。两种实现共用同一实验。P0 为时间量级和 214.8 关联，误差端点不相容的判断把握高，具体差异成因仍开放。P1 为 1395 的分峰、电子标定、门响应及侧馈。Meyer 原件已确认 697/698 做过分峰，剩余关键缺口是逐道拟合协方差和跨实验门选择。
 
 ## Promotion or Rejection History
 

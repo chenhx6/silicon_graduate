@@ -4,9 +4,9 @@ title: "⁸²Kr 的两条近 1073 keV 跃迁与角分布多解"
 aliases: ["Meyer 1983 82Kr spectroscopy", "⁸²Kr 1072.6 keV 混合比"]
 created: 2026-12-19
 updated: 2026-12-19
-status: ai-draft
+status: active
 source_type: journal-article-experimental
-reading_depth: skimmed
+reading_depth: read
 title_original: "Collective excitations of 82Kr observed by in-beam and decay spectroscopy and their characterization by the interacting boson model"
 authors: ["R. A. Meyer", "J. F. Wild", "K. Eskola", "M. E. Leino", "S. Väisälä", "K. Forssten", "U. Kaup", "A. Gelberg"]
 journal: "Physical Review C"
@@ -42,7 +42,9 @@ tags: [82kr, angular-distribution, mixing-ratio, gamma-spectroscopy, octupole-co
 
 ## Summary
 
-Meyer 等在表 V 分列两条近等能跃迁。**表 VI 的两组混合比属于 $2548\to1475$，后来 DB2 的 1072.8 keV E2 线对应 $4668\to3595$。** 前者的两解还伴随不同的磁子态分布宽度。另一个可独立检验 E(5) 的量是 2172 keV 态的两支强度比，旧衰变谱与新在束谱换算的约化跃迁几率排序相反，须回查分峰和比值方向。
+Meyer 等在表 I 中把 696.86 keV 明确列为 $2171\to1474$，把 1395.14 keV 拆成 $2171\to776$ 的 35.1(2) 和 $2656\to1474$ 的 1.3(1)。因此 1395 峰的邻级贡献约占该表总 1395 计数的 3.6%，不足以解释后续实验把 2172 keV 分支比改到接近零的幅度。原文图 2(b) 还给出 697 与 698 keV 光峰的 GAMANAL 分峰，图 2(c) 给出 777 keV 门谱中的 698 与 711 keV 峰。
+
+表 VI 的两组混合比属于 $2548\to1475$ 的 1072.6 keV 线，后来 DB2 的 1072.8 keV E2 线是另一条 $4668\to3595$ 跃迁，不能把两组解合并。2548 keV 线的 $3\to2$ 解为 $\delta=+0.8\pm0.10$ 和 $-5.7\pm2.4$，分别对应不同的取向宽度。2172 keV 态的旧衰变谱与新在束谱换算的约化跃迁几率排序仍相反，须回查共同分支、门响应和峰面积协方差。
 
 ## Bibliographic Record
 
@@ -50,8 +52,14 @@ R. A. Meyer 等，*Physical Review C* **27**(5), 2217–2238（1983 年 5 月）
 
 ## Scope and Reading Depth
 
-- **Covered scope**　定向核读 PDF 第 3、12–13 页的采集、表 I、表 VI 和脚注。回查第 1–2、4–7、9、11、16、18–22 页相关段落、表 II–V、VII、IX 及图 2、6、9–10、13、15。对照 Nino 2016 年 PDF 第 3–8、10 页的实验、表 I、图 4 与引文，2021 年主文第 2–4、6 页及刊补第 2、12 页，2026 年第 4–6、17 页。
-- **Not covered**　未逐节通读全部模型与弱线讨论。所核材料缺逐角净峰、双峰拟合协方差和完整 $\chi^2(\sigma,\delta)$ 面，保留原表分支。
+- **Covered scope**　逐页核读 PDF 第 3、12–13 页的采集、表 I、表 VI 和脚注，并目核图 2(b,c)。回查第 1–2、4–7、9、11、16、18–22 页相关段落、表 II–V、VII、IX 及图 2、6、9–10、13、15。对照 Nino 2016 年 PDF 第 3–8、10 页的实验、表 I、图 4 与引文，2021 年主文第 2–4、6 页及刊补第 2、12 页，2026 年第 4–6、17 页。
+- **Not covered**　未重建全部模型参数、逐角净峰和双峰拟合协方差，也没有完整 $\chi^2(\sigma,\delta)$ 面。原件提供了峰分离图和门谱图，但没有事件级计数，因此保留原表分支。
+
+## Newly verified 2172-keV peak accounting
+
+- 表 I 的 $696.86(15)$ keV 行为 $2171\to1474$，强度为 5.1（相对 776.52 keV 取 1000）。
+- 表 I 的 $1395.14(3)$ keV 峰分列为 $2656\to1474$ 的 1.3(1) 和 $2171\to776$ 的 35.1(2)，合计 36.4。按该表分支计算，$B(E2;2172\to1475)/B(E2;2172\to776)=4.673$。若误把整条 1395 峰都归给 2172，得到约 4.506，变化约 3.6%。
+- 图 2(b) 的 caption 明确写出 GAMANAL 对 697 和 698 keV 光峰作分峰，图 2(c) 的 777-keV 门谱同时显示 698 与 711 keV 峰。它证明 Meyer 组当时确实把邻近 697/698 keV 结构作为可分辨的峰区处理，但没有提供逐通道拟合参数或协方差。
 
 ## Key Results
 

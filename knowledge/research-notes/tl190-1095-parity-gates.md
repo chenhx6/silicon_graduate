@@ -33,6 +33,12 @@ Pal 2025 的 1095.1 keV 宇称指认与独立采集的负宇称路径存在竞�
 - Covered scope 为 Pal 2025 表 1、图 7–8、1095.1/272.1/943.3 门关系，及 Madiba 2008 表 6.3 的独立负宇称对照。
 - Not covered 为事件级门谱、逐探测器响应矩阵、共同取向分布、完整协方差、原始 PDM 输入和新实验拟合。
 
+## New direct source comparison
+
+Madiba 2008 Table 6.3 directly reports 1095.0 keV as $12^-\to11^-$, M1/E2, with $R_{\mathrm{DCO}}(D)=1.01(6)$ and $A_P=-0.03(2)$. Pal 2025 Table 1 reports 1095.1(5) keV as $11^+\to11^-$, E1, with $R_{\mathrm{DCO}}=1.39(12)$ and $\Delta_{\mathrm{IPDCO}}=-0.05(1)$. These are independent reaction and array lineages.
+
+The energy agreement and opposite parity/multipolarity assignments make Madiba a direct counter-source. The two analyses use different gate geometries, orientation assumptions, and polarization contracts. Madiba lacks a quadrupole-gate DCO for 1095, while Pal's assignment depends on the 272.1-keV mixed gate and a response curve with unresolved competing branches. The current state is therefore an unresolved two-source conflict.
+
 ## Grounded Evidence
 
 本页证据来自 Pal 2025 和 Madiba 2008 原件，计算输入固定于 Pal PDF 与 Fig. 7–8 的哈希。
@@ -96,4 +102,4 @@ Pal 的正宇称路径、Madiba 的负宇称路径以及响应合同失配是三
 
 ## Agent Self-Audit Triage
 
-P0，响应合同不足以裁决 1095 宇称。当前结果排除了“只把负偏振代入简化模型就能完成宇称判定”的做法。下一步应取得事件级响应或至少逐角、逐探测器门谱。
+P0，响应合同不足以裁决 1095 宇称。独立 Madiba 原始表格已把负宇称/M1-E2路径从推测性替代解释提升为直接报告的竞争指认。当前结果排除了“只把负偏振代入简化模型就能完成宇称判定”的做法。下一步应取得事件级响应或至少逐角、逐探测器门谱。

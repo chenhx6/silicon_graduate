@@ -3,6 +3,24 @@ graph-excluded: true
 updated: 2026-12-19
 ---
 
+## Active handoff — 2026-12-20 自主续研更新
+
+### 本轮已完成
+- ⁸²Kr Meyer 1983 原件逐表和图注核读完成。表 I 将 1395.14 keV 拆成 2171→776 的 35.1(2) 与 2656→1474 的 1.3(1)，邻级项约占 3.6%。图 2(b) 明确记录 GAMANAL 分离 697/698 keV 峰，图 2(c) 为 777-keV 门谱。已更新 [[meyer-1983-82kr-spectroscopy]]、[[kr82-critical-point-antimagnetic-rotation-and-wobbling]]、[[kr82-2172-lifetime-and-e0]] 和 `system/scripts/kr82_e2_branch_comparison.py`。
+- ¹³¹Xe Lönnroth 1983、Irving 1979、Kaya 2018 全文已合法取得、留档并通过 archive gate。Lönnroth 表 IV 给出 794.6 keV 的 `A2/A0=-0.71(2)`、`A4/A0=-0.09(4)`、`alpha_K×10^3=1.7(7)`、M1，图 8 接到 1600.6 keV `17/2−`。Kaya 2018 独立 AGATA/PRISMA 数据重复观察约 794 keV 弱线并按 `17/2−→15/2−` 放置。Irving 全文未覆盖目标线。已更新 [[lonnroth-1983-xe-quasiparticle-states]]、[[irving-1979-131xe-spectroscopy-scope]]、[[kaya-2018-131xe-high-spin]]、[[131xe-1601-parity-version-boundary]] 和 [[131xe-low-spin-partner-crosswalk]]。
+- ¹⁹⁰Tl Madiba 2008 原件复核完成。表 6.3 将 1095.0 keV 列为 `12−→11−`, M1/E2，`R_DCO(D)=1.01(6)`, `A_P=-0.03(2)`。这与 Pal 2025 不同 campaign 的 `11+→11−`, E1 直接冲突。已更新 [[madiba-2008-190tl-dco-polarization-thesis]] 和 [[tl190-1095-parity-gates]]，当前保留未裁决双来源状态。
+
+### 当前优先级
+- P0：¹³¹Xe 794.6/794.8 keV 的历史转换电子原始归一、2020 E1 版本来源和 2023 修订说明。
+- P0：¹⁹⁰Tl 1095 keV 的共同对象确认、门顺序和独立响应合同。
+- P0：⁸²Kr 2172 keV 逐门原始计数、214.8/1180/1395 共同符合及 2022 E0 逐核输入。
+- P1：⁸²Kr TW2 1271.1 keV 联合混合比和绝对寿命，QB2 16⁺ 真实侧馈与独立 DSAM/RDM。
+
+### 证据边界
+- ¹³¹Xe Lönnroth 794.6 keV 证据是独立原始转换电子/角分布记录，已有直接 M1 标签，但缺逐探测器协方差。Kaya 只增加能级身份和来源独立性。
+- ¹⁹⁰Tl Madiba 与 Pal 是不同实验的直接竞争指认，尚未统一响应和对象映射，不合并成单一结论。
+- ⁸²Kr Meyer 的邻级修正只改变约 3.6%，不能解释全部分支方向翻转。
+
 ## Active handoff — 2026-12-19 集体运动补读与复算
 
 ### 2026-12-20 自主续研增量

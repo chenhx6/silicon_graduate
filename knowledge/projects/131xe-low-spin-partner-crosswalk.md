@@ -16,7 +16,7 @@ tags: [a130, l3, band-identity, signature-partner, wobbling, mixing-ratio]
 
 ## Agent active summary
 
-2020 B5 的部分低自旋成员与2023 yrare 单链可以对应，但 B5 有其它分支，B1(a) 又是高自旋网络，两者均不能整带改名为2023新链。2023新增的 yrast 835-keV 13/2− 序列与1601-keV态的宇称修订必须单列。原作者偏好 yrare signature partner 的解释保持；当前没有全局 δ likelihood 或独立 partner-resolved 电磁矩阵，不能升级为对所有候选的排他否证。
+2020 B5 的部分低自旋成员与2023 yrare 单链可以对应，但 B5 有其它分支，B1(a) 又是高自旋网络，两者均不能整带改名为2023新链。2023新增的 yrast 835-keV 13/2− 序列与1601-keV态的宇称修订必须单列。Lönnroth 1983 的原始 794.6-keV M1/1600.6-keV 17/2−记录和 Kaya 2018 的独立弱线复现已加入证据层。原作者偏好 yrare signature partner 的解释保持；当前没有全局 δ likelihood 或独立 partner-resolved 电磁矩阵，不能升级为对所有候选的排他否证。
 
 ## Research Question
 
@@ -29,6 +29,14 @@ tags: [a130, l3, band-identity, signature-partner, wobbling, mixing-ratio]
 | H1：低自旋 yrare 链是 νh11/2 unfavored signature partner | 2023作者首选；小δ、能量与模型比较支持，但不是独立新采集 | 对两个δ解同时拟合的角分布/偏振与同母态强度 |
 | H2：某一低自旋链含显著集体带间E2成分 | 未由本轮确立；不能仅凭RDCO小解标签认为全部大解已排除 | 完整 δ profile、E2 out/in 与对应波函数预测 |
 | H3：yrast13/2−属另一组态或粒子—芯耦合 | 作者保持开放；不能从比值偏离直接选定某机制 | 组态敏感量、g因子/转移约束及伙伴分辨寿命 |
+
+## New independent evidence recovered on 2026-12-20
+
+- [[lonnroth-1983-xe-quasiparticle-states]] Table IV gives the 794.6-keV line with $A_2/A_0=-0.71(2)$, $A_4/A_0=-0.09(4)$, $\alpha_K\times10^3=1.7(7)$ and an M1 label. Fig. 8 places it on the 1600.6-keV $17/2^-$ to 806.0-keV $15/2^-$ link.
+- [[kaya-2018-131xe-high-spin]] independently observes a weak 794-keV line in AGATA and maps 1600→805.9 keV as $17/2^-\to15/2^-$. The target line has no independent DCO/polarization fit in that paper.
+- [[irving-1979-131xe-spectroscopy-scope]] is now full-text read and remains a low-energy positive-parity and method reference. It does not contain the target 794.6-keV line.
+
+These sources raise the negative-parity/M1 branch from an evaluation-only clue to a primary historical measurement plus an independent later level-identity control. They do not provide a joint likelihood or a second target-line multipolarity measurement.
 
 ## Evidence Available
 

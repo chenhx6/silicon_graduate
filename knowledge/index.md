@@ -1052,8 +1052,9 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[131xe-low-spin-partner-crosswalk]] — 2020 B1(a)/B5与2023 yrast/yrare逐态对照、794.8-keV宇称版本差异、小δ/负δ分支与同母态比值误差合同；来源为 [[chakraborty-2023-131xe-wobbling-origin]] C23-D28-1至6 和 [[banik-2020-131xe-multiple-band-structures]] BNK20-D28-1/2。旧Day19排他性“零对照/γ软必无wobbling”断言在两source内明确撤回，新增内容保持self-audit/needs_review。
 - [[131xe-same-parent-strength-identifiability]] — 同母态M1/E2两个B商、共享协方差和模型δ的能量约定；来源为 [[rose-brink-1967-phase-defined-angular-distributions]] RB67-D28-001及Chakraborty C23-D28-6/7，条件推导保持provisional。
 - [[131xe-1601-parity-version-boundary]] — 795-keV E1多处标签、766-keV无偏振的宇称判别限制及外部档案待摄入路线；来源为 [[banik-2020-131xe-multiple-band-structures]] BNK20-D28-3和Chakraborty C23-D28-8，不把再观测γ线当作独立重定宇称。
-- [[irving-1979-131xe-spectroscopy-scope]] — `1979IR01` DOI/摘要确认 `129,131Xe` 的反应与 γ角分布/线偏振实验范围，但未提供 `794.6-keV` 逐线 AD/ICC 原表；保留 primary 全文访问边界。
-- [[lonnroth-1983-xe-quasiparticle-states]] — `1983Lo08` DOI/摘要确认 Xe 转换电子谱学及 `131Xe` 自旋宇称研究范围，但未提供 `794.6-keV` 逐线转换系数或联合响应；保留 primary 全文访问边界。
+- [[irving-1979-131xe-spectroscopy-scope]] — `1979IR01` 全文核读，确认 `129,131Xe` 低能正宇称与角分布/线偏振方法范围，未覆盖 `794.6-keV` 目标线。
+- [[lonnroth-1983-xe-quasiparticle-states]] — 表 IV 直接给 `794.6 keV` 的转换系数、角分布和 M1 标签，图 8 将其接到 `1600.6 keV, 17/2−`。
+- [[kaya-2018-131xe-high-spin]] — 独立 AGATA/PRISMA 与 HORUS 实验重复观察约 `794 keV` 弱线，并按 `1600→805.9 keV, 17/2−→15/2−` 放置，未测目标线多极性。
 - [[133ce-southafrica-l4-data-contract-20261101]] — 用户提供的 South Africa `133Ce` 数据合同：`133Ce_iThemba2019` acquisition/calibration/matrix 层与 `133Ce` derived/systematics 层；已完成 workbook/ROOT 可读性审计，当前为 partial-L4-readiness。
 - [[userdata-133ce-southafrica-dataset]] — 用户提供的 South Africa `133Ce` 数据 source identity、目录分层和 workbook/ROOT 可读性边界；raw hash 与 L4 数据合同已分开记录。
 - [[133ce-triaxial-core-collective-mode-route-20261101]] — 以 NuclearMap 的 `132Ce/134Ce` 邻近偶偶核 PES 为核心先验，连接私有 `133Ce` ADO/DCO/PDCO、wobbling 工作簿和三轴/签名伙伴/倾斜进动竞争假设；`133Ce` 直接 PES 尚未获得。

@@ -3,8 +3,8 @@ type: source
 title: Madiba 2008 - 190Tl DCO and linear-polarization thesis
 aliases: ["Madiba 2008 190Tl", "190Tl DCO polarization MSc"]
 created: '2026-11-19'
-updated: '2026-11-19'
-status: ai-draft
+updated: '2026-12-20'
+status: active
 review_status: unreviewed
 source_type: masters-thesis-experiment-and-method
 reading_depth: read
@@ -77,6 +77,12 @@ citation_key: "madiba_2008_directional-correlation-oriented"
 - **核取向理论分布参数**：
   - 高斯取向模型：Eq 2.14 假定磁子态布居服从高斯分布，取向参数为高斯宽度 $\sigma$；
   - 参考曲线用途：Fig 5.1 给出 $\sigma/I = 0.33, 0.36, 0.29$ 三条 DCO 理论曲线（正文讨论取约 0.33）；Fig 5.8 采用 $I_{\text{initial}} = 12, \sigma/I = 0.3$ 展示 $P\text{-}\delta$ 多解示意，并非逐跃迁数值拟合程序。
+
+## 1095 keV direct competition with Pal 2025
+
+Table 6.3 assigns the 1095.0-keV line to $12^-\to11^-$ and labels it M1/E2. The same row gives $R_{\mathrm{DCO}}(D)=1.01(6)$, no quadrupole-gate value because the line was too weak for that entry, and $A_P=-0.03(2)$. This is a direct result of the independent $^{175}$Lu($^{20}$Ne,5n)$^{190}$Tl AFRODITE campaign described in the thesis.
+
+Pal 2025, using a different $^{165}$Ho($^{30}$Si,5n)$^{190}$Tl INGA campaign, assigns 1095.1(5) keV to $11^+\to11^-$ E1. The two energies overlap within the printed uncertainties. The conflict is therefore a line-identity and parity/multipolarity issue, not a small numerical disagreement. Madiba's 1095 row lacks a quadrupole-gate DCO and relies on the thesis polarization reference contract, so it is strong counter-evidence without being a standalone final parity measurement.
 
 ## Key Results
 | ID | claim_kind | evidence_level | locator | 结果陈述与审计说明 |

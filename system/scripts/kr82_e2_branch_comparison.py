@@ -71,6 +71,15 @@ def run():
         "input_root": "raw/papers/gpt/query",
         "inputs": INPUTS,
         "results": result,
+        "Meyer1983_peak_accounting": {
+            "1395_total_relative_intensity": 36.4,
+            "2172_to_776_component": 35.1,
+            "2656_to_1474_neighbor_component": 1.3,
+            "neighbor_fraction_of_peak": 1.3 / 36.4,
+            "ratio_using_2172_component": result["Meyer1983"]["2172"]["strength_ratio"],
+            "ratio_if_total_peak_is_misattributed": ((1395.14 / 696.86) ** 5) * 5.1 / 36.4,
+            "interpretation": "The 1.3 component is a published neighboring transition. It is excluded from the 2172 branch ratio and retained as a peak-accounting sensitivity check.",
+        },
     }
 
 

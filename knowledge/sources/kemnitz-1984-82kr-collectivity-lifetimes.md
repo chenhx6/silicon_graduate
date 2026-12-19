@@ -6,7 +6,7 @@ created: 2026-12-19
 updated: 2026-12-19
 status: active
 source_type: experimental-paper
-reading_depth: skimmed
+reading_depth: read
 title_original: "Collectivity and the role of two-proton and two-neutron excitations in 82Kr"
 authors: ["P. Kemnitz", "P. Ojeda", "J. Döring", "L. Funke", "L. K. Kostov", "H. Rotter", "E. Will", "G. Winter"]
 journal: Nuclear Physics A
@@ -45,12 +45,12 @@ P. Kemnitz 等，*Nuclear Physics A* **425**, 493–520 (1984)。[影印件](../
 
 ## Scope and Reading Depth
 
-- Covered scope 为首页反应栏和摘要、印刷第 501–504 页寿命段与表 2、图 3–4 周围文字，按原文段落和页眉定位。
+- Covered scope 为首页反应栏和摘要、印刷第 501–504 页寿命段与表 2、图 3–4 周围文字，按原文段落和页眉定位。另以出版商 XML 的表 2 文本核对 5992.3 和 6011.5 keV 行。
 - Not covered 包括全篇图表、表 2 原始版面、单个弱支的归属及逐态拟合输入。OCR 对上下标、限号和跨列误差有明显损坏。
 
 ## Summary
 
-该组通过 ⁸⁰Se(α,2n) 独立布居 ⁸²Kr。原文明确描述了侧馈和级联馈入的处理。后续研究若将全部寿命差异归因于旧实验忽略馈入，必须逐态证明。
+该组通过 ⁸⁰Se(α,2n) 独立布居 ⁸²Kr。出版商 XML 的正文明确描述了 DSA、RD plunger 和脉冲束 γ-r.f. 三种寿命方法，也明确给出侧馈和级联馈入的处理。它支持“旧结果完全忽略馈入”这一解释不成立，但 XML 缺少完整图表影像，不能量化某一具体能级的馈入修正。
 
 ## Key Results
 

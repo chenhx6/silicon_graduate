@@ -3,11 +3,11 @@ type: research-note
 title: "131Xe 1601-keV态的宇称版本与独立性边界"
 aliases: [131Xe 794-keV parity version boundary]
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-20
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
-evidence_sources: [banik-2020-131xe-multiple-band-structures, chakraborty-2023-131xe-wobbling-origin, irving-1979-131xe-spectroscopy-scope, lonnroth-1983-xe-quasiparticle-states]
+evidence_sources: [banik-2020-131xe-multiple-band-structures, chakraborty-2023-131xe-wobbling-origin, irving-1979-131xe-spectroscopy-scope, lonnroth-1983-xe-quasiparticle-states, kaya-2018-131xe-high-spin]
 created_from: "Day28 parity-provenance worker and parent primary-figure check"
 promotion_target: "131xe-low-spin-partner-crosswalk"
 tags: [131xe, parity, source-lineage, polarization, spectroscopy]
@@ -27,6 +27,22 @@ tags: [131xe, parity, source-lineage, polarization, spectroscopy]
 | 795-keV E1还见于Fig.4图注、Table I脚注k和B3讨论 | 同source BNK20-D28-3 | printed044306-4/-6/-8 | 多处重复不等于多个独立测量，也不保证指认正确 |
 | 2023同能量/观测值行配17/2−→15/2−；Table I无单独多极性列 | [[chakraborty-2023-131xe-wobbling-origin]] C23-D28-2、C23-D28-8 | printed064318-3 Table I | 已知线的部分观测量采用2020，不能叫新的M1实测 |
 | 新766.5线为quadrupole指认，偏振栏空；766门中见671、无795 | 同source C23-D28-8 | Table I、Fig.3及Sec.III | 支持级联放置；单靠quadrupole不能区分E2/M2并重新确定宇称 |
+
+## 2026-12-20 原始来源回收结果
+
+### Lönnroth 1983 的直接线级证据
+
+取得出版商全文后，表 IV 给出 794.6 keV 行：强度 14，$A_2/A_0=-0.71(2)$，$A_4/A_0=-0.09(4)$，$\alpha_K\times10^3=1.7(7)$，多极性列为 M1。图 8 把该线放在 1600.6 keV、$17/2^-$ 节点与 806.0 keV、$15/2^-$ 节点之间。原文还说明 ¹³¹Xe 能级图综合使用 γγ 符合、激发函数、角分布和转换系数。
+
+这是一条独立于 2020/2023 VECC INGA 重分析的早期原始实验记录。它直接削弱“794.8 keV 的 E1/17/2+ 解释是唯一历史依据”的表述，但表 IV 没有逐探测器协方差或完整联合拟合，因此不把它转成新的排除显著性。
+
+### Kaya 2018 的独立谱系控制
+
+Kaya 等使用 AGATA+PRISMA 的多核子转移和 HORUS 的独立反应，在 AGATA 图谱中重新观察到约 794 keV 弱线。表 I 将 1600→805.9 keV 节点列为 $17/2^-\to15/2^-$，AGATA 794 keV 行标为 weak。该文没有给目标 794 keV 线的独立角关联、偏振或转换系数，因此它支持能级身份和来源独立性，不能单独裁决目标线是 E1 还是 M1/E2。
+
+### Irving 1979 的位置
+
+Irving 全文已回读，主要覆盖 ¹³¹Xe 的低能正宇称参考和早期角分布/线偏振方法。它没有给出 794.6 keV 目标行，因此保留为方法和低能级背景来源，不把它计入该线的直接独立证据。
 
 ## Provisional Reasoning
 
@@ -105,7 +121,7 @@ parity-conversion worker对官方归档副本的逐行检查显示，`794.6(2)`�
 
 ## Open Questions
 
-为何同一观测值配不同宇称？是否有明确erratum或重指认说明？历史794.6-keV转换记录的逐行实验出处、壳层定义与误差如何闭合？1983原件仍未取得；2018同题/相邻实验不能补成该目标AD的已核原件。
+为何同一观测值配不同宇称？是否有明确erratum或重指认说明？历史794.6-keV转换记录的逐行实验出处、壳层定义与误差如何闭合？1983原件已取得并核到表 IV 与图 8。剩余问题是 794.6 keV 转换系数的原始电子/γ归一和误差口径、2020 版本为何改为 E1/17/2+、以及 2023 修订是否提供了新的目标线多极性证据。Kaya 2018 只闭合独立能级身份，不补成目标线 AD。
 
 ## 2026-10-31 Source-Recovery Recheck
 
