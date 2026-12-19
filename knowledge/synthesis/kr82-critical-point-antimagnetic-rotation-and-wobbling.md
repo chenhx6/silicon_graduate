@@ -7,7 +7,7 @@ updated: 2026-12-19
 status: active
 scope: 82Kr-positive-and-negative-parity-spectroscopy
 confidence: medium
-sources: [rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rahaman-2026-82kr-negative-parity-octupole, karakatsanis-nomura-2022-krypton-shape-transitions, kemnitz-1984-82kr-collectivity-lifetimes, roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation, roy-2011-cd110-systematics-antimagnetic, nino-2016-82rb-82kr-angular-correlations, meyer-1983-82kr-spectroscopy, brussermann-1985-82kr-coulomb, tuli-2003-82kr-ensdf, tuli-browne-2019-82kr-ensdf, zemel-1985-82kr-e0, goswamy-1994-82br-weak-lines, krane-2011-82br-summing, hoppes-1987-82rb-photon-window, judge-1987-82rb-normalization, kibedi-spear-2005-e0-evaluation, kibedi-2022-e0-82kr-evaluation]
+sources: [hrynkiewicz-1970-82rb-decay, rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rahaman-2026-82kr-negative-parity-octupole, karakatsanis-nomura-2022-krypton-shape-transitions, kemnitz-1984-82kr-collectivity-lifetimes, roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation, roy-2011-cd110-systematics-antimagnetic, nino-2016-82rb-82kr-angular-correlations, meyer-1983-82kr-spectroscopy, brussermann-1985-82kr-coulomb, tuli-2003-82kr-ensdf, tuli-browne-2019-82kr-ensdf, zemel-1985-82kr-e0, goswamy-1994-82br-weak-lines, krane-2011-82br-summing, hoppes-1987-82rb-photon-window, judge-1987-82rb-normalization, kibedi-spear-2005-e0-evaluation, kibedi-2022-e0-82kr-evaluation]
 tags: [82kr, critical-point, antimagnetic-rotation, wobbling, branching-ratio, octupole-correlation]
 ---
 
@@ -65,8 +65,9 @@ tags: [82kr, critical-point, antimagnetic-rotation, wobbling, branching-ratio, o
 | [[meyer-1983-82kr-spectroscopy]] 印刷 2219 表 I，⁸²Rb 衰变 | 5.1(2)、35.1(2) | 4.673，4.465–4.884 | 0.47(3)、0.56(7) | 0.0564，0.0469–0.0686 |
 | [[nino-2016-82rb-82kr-angular-correlations]] PDF 5 表 I，本次衰变测量列 | 0.176(4)、3.81(19) | 1.487，1.384–1.600 | 0.045(3)、0.056(2) | 0.0540，0.0486–0.0597 |
 | [[rajbanshi-2021-82kr-critical-point]] 主表 I，INGA 在束 | 0.5(10)、99.5(10) | 0.162，0–0.490 | 48.4(22)、51.6(22) | 0.0630，0.0577–0.0688 |
+| [[hrynkiewicz-1970-82rb-decay]] 表 I、图 4–5，⁸²Rb 基态衰变 | 696.9 双峰项 2.2(7)、1395.5 37.8(4.0) | 1.874，1.155–2.762 | — | — |
 
-Nino 表 I 末列为 Meyer 的重标度转引，已排除重复。固定光子能量，强度各移一个所报误差并取反向端点，百分比保持互补和非负。该范围只用于灵敏度检查。2450 态三者存在共同区间，2172 态三者两两分离。完整协方差和系统误差模型缺失，不据此计算合并均值或排除显著性。光子分支按表头使用。若为内转换修正后的总强度须先恢复光子率。
+Nino 表 I 末列为 Meyer 的重标度转引，已排除重复。Hrynkiewicz 1970 是独立的早期 ⁸²Rb 基态衰变实验，论文没有 2450 keV 控制态，因此只加入 2172 行。固定光子能量，强度各移一个所报误差并取反向端点，百分比保持互补和非负。该范围只用于灵敏度检查。2450 态三者存在共同区间，2172 态的四条记录显示早期衰变实验中 Hrynkiewicz 与 Nino 接近，Meyer 偏高，而 2021 在束结果偏低。完整协方差和系统误差模型缺失，不据此计算合并均值或排除显著性。光子分支按表头使用。若为内转换修正后的总强度须先恢复光子率。
 
 **区分性预测。** 两支约化 E2 强度相等要求 696.9 keV 光子占两支合计约 3.01%。三次测量依次为 12.69%、4.42%、0.50%。共同寿命、共同归一或仅改变布居总量均不能产生方向翻转。在 Nino 的归一尺度上固定 1395.26 keV 强度，若要复现在束中心值，696.85 keV 需从 0.176 降至约 0.019，相差约为邻近 698.32 keV 强度 0.95 的 16.5%。这是所需偏移的量级估算，未从原峰扣除任何计数。
 

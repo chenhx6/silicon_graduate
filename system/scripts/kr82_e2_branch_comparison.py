@@ -10,7 +10,9 @@ ARCHIVE = ROOT / "raw/papers/gpt/query"
 # Each pair lists (energy, relative photon intensity or Br%, printed error).
 # The 2172 ratio is to 1475 over to 777. The 2450 ratio uses the reverse order.
 # Source order: Meyer Table I (p. 2219), Nino Table I (BNL PDF p. 5),
-# Rajbanshi 2021 Table I (p. L031302-3). Use the new-intensity column in Nino.
+# Rajbanshi 2021 Table I (p. L031302-3), Hrynkiewicz 1970 Table I and
+# Figs. 4-5. Use the new-intensity column in Nino. Hrynkiewicz has no
+# 2450-keV control state in this paper, so its record contains only 2172.
 INPUTS = {
     "Meyer1983": {
         "path": "20261213-pado-se-gate-window-audit/sources/meyer-1983-82kr-aps.pdf",
@@ -29,6 +31,11 @@ INPUTS = {
         "sha256": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4",
         "2172": ((696.9, 0.5, 1.0), (1395.3, 99.5, 1.0)),
         "2450": ((1673.7, 48.4, 2.2), (975.2, 51.6, 2.2)),
+    },
+    "Hrynkiewicz1970": {
+        "path": "20261220-kr82-hrynkiewicz-1970/hrynkiewicz-1970-82rb-decay.pdf",
+        "sha256": "5a3fe48f3c27f801b48eee853308df25ac10ac929417b8f4c36a3fa256ee0d78",
+        "2172": ((696.9, 2.2, 0.7), (1395.5, 37.8, 4.0)),
     },
 }
 
@@ -59,12 +66,14 @@ def run():
         if digest != record["sha256"]:
             raise ValueError(f"Input version changed for {label}")
         result[label] = {state: compare(record[state], label == "Rajbanshi2021")
-                         for state in ("2172", "2450")}
+                         for state in ("2172", "2450") if state in record}
     # The 2450 control is a different parent. Never pool these two sets of lines.
-    for state in ("2172", "2450"):
-        intervals = [row[state]["endpoint_range"] for row in result.values()]
+    # Hrynkiewicz 1970 has no 2450 control state in the recovered article.
+    for state, expected_overlap in (("2172", False), ("2450", True)):
+        intervals = [row[state]["endpoint_range"] for row in result.values()
+                     if state in row]
         overlap = max(a for a, b in intervals) <= min(b for a, b in intervals)
-        if overlap != (state == "2450"):
+        if overlap != expected_overlap:
             raise ValueError(f"Unexpected sensitivity result for {state}")
     return {
         "script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),

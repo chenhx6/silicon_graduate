@@ -1,5 +1,5 @@
 {
-  "script_sha256": "8b1c260c973d12f247461169e1064b6d097eeccd11b8f9ecfe2bbe85f1e36c6c",
+  "script_sha256": "4d224a5be73e2893631c834e836748aa2e74368d7f5c9e5db6c6674c345583c8",
   "input_root": "raw/papers/gpt/query",
   "inputs": {
     "Meyer1983": {
@@ -85,6 +85,22 @@
           2.2
         ]
       ]
+    },
+    "Hrynkiewicz1970": {
+      "path": "20261220-kr82-hrynkiewicz-1970/hrynkiewicz-1970-82rb-decay.pdf",
+      "sha256": "5a3fe48f3c27f801b48eee853308df25ac10ac929417b8f4c36a3fa256ee0d78",
+      "2172": [
+        [
+          696.9,
+          2.2,
+          0.7
+        ],
+        [
+          1395.5,
+          37.8,
+          4.0
+        ]
+      ]
     }
   },
   "results": {
@@ -145,6 +161,17 @@
         "endpoint_range": [
           0.05766868949367415,
           0.06878661690714519
+        ]
+      }
+    },
+    "Hrynkiewicz1970": {
+      "2172": {
+        "photon_fraction": 0.05500000000000001,
+        "equal_strength_fraction": 0.030124450211971403,
+        "strength_ratio": 1.8738195360844838,
+        "endpoint_range": [
+          1.1553454512395631,
+          2.762346658762522
         ]
       }
     }

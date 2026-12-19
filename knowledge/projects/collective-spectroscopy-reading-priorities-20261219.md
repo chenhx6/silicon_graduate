@@ -87,7 +87,7 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 
 ## Next Actions
 
-⁸²Kr 2172 keV 已确认 Meyer 原表对 697/698 keV 做过分峰，1395.14 keV 还含 3.6% 的邻级项。下一步仍需逐门计数和协方差，不能再把完整合峰作为主解释。TW2 与 QB2 继续保持原有条件边界。
+⁸²Kr 2172 keV 已确认 Meyer 原表对 697/698 keV 做过分峰，1395.14 keV 还含 3.6% 的邻级项。Hrynkiewicz 1970 的独立 ⁸²Rb 实验又把 698.1 keV 明确拆成 2.2(7) 与 10.0(10) 两项，给出约化比 1.874。早期衰变结果内部相近，2021 在束结果仍单独冲突。下一步仍需逐门计数和协方差，不能再把完整合峰作为主解释。TW2 与 QB2 继续保持原有条件边界。
 
 新优先级转为 ¹³¹Xe 794.6/794.8 keV 的原始多极性链和 ¹⁹⁰Tl 1095 keV 的独立宇称冲突。Lönnroth 1983 已给出 ¹³¹Xe 794.6 keV 的转换电子、角分布和 M1 记录，Kaya 2018 提供独立弱线身份控制。Madiba 2008 则把 ¹⁹⁰Tl 1095.0 keV 直接指认为负宇称 M1/E2，与 Pal 2025 的正宇称 E1 形成待裁决的双来源问题。
 
