@@ -1,0 +1,20 @@
+{
+  "input_sha256": "d531e93c3a7aa434c26095d053fb4372131f6dfbc15e7da1be9bfff42c624a65",
+  "E_gamma_MeV": 1.121,
+  "rate_contract": "B(E2) <= 0.0816/(E^5 tau_ps) e2b2",
+  "B_Wu_e2b2": 0.0044005224148650195,
+  "bounds": [
+    {
+      "tau_ps": 1.08,
+      "B_E2_e2b2": 0.04268136893815087,
+      "B_E2_Wu": 9.699159534779932
+    },
+    {
+      "tau_ps": 0.82,
+      "B_E2_e2b2": 0.05621448591854017,
+      "B_E2_Wu": 12.774502801905276
+    }
+  ],
+  "reference_I_band_B_E2_Wu": 194,
+  "scope": "conditional upper bound, no branch detection significance"
+}
