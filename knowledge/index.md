@@ -59,6 +59,7 @@ updated: 2026-12-19
 - [[rajbanshi-2014-143eu-article]] — ¹⁴³Eu 两条磁转动带的质子顺排检验。
 - [[eu143-same-spin-bound]] — ¹⁴³Eu 43/2 两带磁强度差的条件上界。
 - [[rajbanshi-2021-79se-article]] — ⁷⁹Se 八极关联、E1 限值和弱支求和。
+- [[se79-e1-shared-moment]] — ⁷⁹Se 691.0 与 1626.6 keV E1 支路的共享偶极矩条件检验。
 
 ## 实验核物理中的概率与统计
 

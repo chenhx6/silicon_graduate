@@ -1,0 +1,18 @@
+{
+  "input_sha256": "f5fcc015a9aa8eaab31f248694214336e28722c8284e8c56e69070001f250da7",
+  "I_691": [
+    1.1,
+    0.2
+  ],
+  "I_1626": [
+    16.1,
+    1.4
+  ],
+  "center_B_E1_ratio": 0.891199575359378,
+  "marginal_endpoint_range": [
+    0.6708302258159682,
+    1.1535440391015326
+  ],
+  "expected_angular_factor_ratio": 1.2692307692307692,
+  "scope": "conditional pure-E1, common K and shared intrinsic dipole. Marginal endpoints do not include covariance."
+}
