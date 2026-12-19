@@ -54,7 +54,12 @@ Irving 全文已回读，主要覆盖 ¹³¹Xe 的低能正宇称参考和早期
 
 ### 外部核验线索与正式证据的区别
 
-parity worker实际取得DAE2018短文、官方ENSDF档案及Kaya2018全文，已有逐URL回执、文件签名与哈希。这些材料尚在`tmp/`，没有在本轮改动受保护raw或建立缺raw的source stub。其原始数值与图表目前是待正式摄入的线索，不能凭本页晋升为已入库primary测量。
+2026-12-20 已将 Irving 1979、Lönnroth 1983 和 Kaya 2018 的完整 PDF 归档到
+`raw/papers/gpt/query/20261220-131xe-source-recovery/`，每份材料都有独立
+manifest、URL、SHA-256 和 `archive_required: true`。Lönnroth 与 Kaya 的逐线结果
+已经分别写入对应 source 页，因此可以作为已归档的 primary evidence 使用，仍需保留
+各自的观测范围和响应缺口。DAE2018 短文、官方 ENSDF 档案及其它只在临时目录出现的
+材料仍属于线索层，不能凭本页晋升为新的入库 primary 测量。
 
 可复用的追查账本如下；来源身份、覆盖和依赖应随正式摄入保留：
 

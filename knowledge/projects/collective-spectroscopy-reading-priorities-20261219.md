@@ -3,7 +3,7 @@ type: project
 title: "从馆藏原件检验集体运动的谱学判据"
 aliases: [集体运动补读顺序, 82Kr 和 A140 实验论文补读]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 status: active
 project_stage: evidence-comparison
 confidentiality: public
@@ -86,6 +86,12 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 
 
 ## Next Actions
+
+### 2026-12-20 继续补读后的优先级修正
+
+- **⁸²Kr 698 keV 峰区**：Hoppes 1987 的 XML 和 NIST 转录确认表 6 有 `698.3 keV`、`0.0154` 的单行发射率，但没有局部窗口、峰重心、双峰拟合、分峰面积或协方差。其 1985 年分辨率约 `1.48 keV`，与 696.86/698.37 keV 间隔约 `1.51 keV` 同量级。因此“单行身份已确认，峰区组成未确认”成为当前边界。下一步转向 Goswamy 1994 的 214.8/1180.1/1395.2 符合关系，再处理 Brüssermann 1985 的松分支耦合道约束。
+- **¹³¹Xe 794 keV 版本冲突**：Lönnroth 1983 的表 IV 给出 794.6 keV、`A₂/A₀=-0.71(2)`、`A₄/A₀=-0.09(4)`、`α_K×10³=1.7(7)` 和 M1 标注，并将其接到 1600.6 keV 的 `17/2−` 态。Kaya 2018 在独立 AGATA/PRISMA 与 HORUS 实验中再次看到约 794 keV 弱线并采用负宇称路径。该组来源优先级下降到“联合响应比较”，不再是“先找原件”。
+- **馆藏候选扫描**：在现有未充分学习材料中，⁸²Kr 的 Hoppes、Goswamy、Brüssermann、Gupta 四项仍是直接增益最高的历史链。跨核下一组按原件可读性排序为 ¹⁰⁴Pd Rather 2014、¹³⁷Ba/¹³⁵Xe Vogt 2017、¹⁰⁶Cd Diwanshu 2025 和 Juutinen 1994 的 Cd/Pd 高自旋实验。只有元数据的条目继续保持候选身份，不能采用其具体数值。
 
 ⁸²Kr 2172 keV 已确认 Meyer 原表对 697/698 keV 做过分峰，1395.14 keV 还含 3.6% 的邻级项。Hrynkiewicz 1970 的独立 ⁸²Rb 实验又把 698.1 keV 明确拆成 2.2(7) 与 10.0(10) 两项，给出约化比 1.874。早期衰变结果内部相近，2021 在束结果仍单独冲突。下一步仍需逐门计数和协方差，不能再把完整合峰作为主解释。TW2 与 QB2 继续保持原有条件边界。
 
