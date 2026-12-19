@@ -7,15 +7,47 @@ updated: 2026-12-20
 status: active
 reasoning_status: provisional
 created_from: "autonomous literature-priority scan"
+evidence_sources: [gupta-1968-82br-directional-correlations, goswamy-1994-82br-weak-lines, meyer-1983-82kr-spectroscopy, krane-2011-82br-summing]
 nuclei: [82Kr, 82Br, 82Rb]
 tags: [82kr, historical-spectroscopy, decay, directional-correlation, coincidence-summing, primary-literature]
 ---
 
 # ⁸²Kr 历史衰变谱学原始文献续读队列
 
+## Research Trigger
+
+Hoppes 1987 的 698.3 keV 单行仍缺局部峰区和双峰拟合。现有 Goswamy、Gupta、Meyer 和 Krane 材料已经显示 698、619、776、1395 和真符合求和之间存在交叉影响，需要回到更早的独立实验，寻找能改变峰区解释的原始控制。
+
 ## Research Question
 
 哪些早期独立实验可以区分 698–777 keV 峰区的真实跃迁、相邻峰、真符合求和和门响应混入？优先选择直接包含弱峰、共同符合、方向关联或峰区求和诊断的原始实验。
+
+## Grounded Evidence
+
+- [[gupta-1968-82br-directional-correlations]] 已确认 698–777 和 619–698 方向关联的历史范围，但完整刊版未归档。
+- [[goswamy-1994-82br-weak-lines]] 表 3 已确认 619–698、619–698–776、698–776 和 554–(619)–698 级联，没有 214.8–1180.1 直接级联。
+- [[meyer-1983-82kr-spectroscopy]] 直接核到 697/698 GAMANAL 分峰，但没有事件级峰拟合协方差。
+- [[krane-2011-82br-summing]] 通过变源距测量控制 1395.2 keV 真符合求和，不能恢复 1985 年 Hoppes 的局部双峰谱。
+
+## Provisional Reasoning
+
+Raman 1967 和 Hsu–Wu 1967 对早期弱峰和真符合求和的直接相关性最高。Liukkonen 1969 与 Sooch 1980 可用于独立强度和方向关联交叉表。未取得全文前，不改变已有分支排序。
+
+## Assumptions
+
+候选作品的优先级依据原始实验直接性、与当前缺口的对应关系、独立采集价值和合法全文可得性排序。题录、摘要和评价记录不承担原始峰面积证据。
+
+## Competing Explanations
+
+698 keV 行可能来自已分峰的 698.3 keV、包含 696.9 keV 的窗口积分、弱支未独立报告，或受到邻线和真符合求和影响。早期方向关联还可能受 Compton 干扰、随机符合和门宽影响。
+
+## Transfer Conditions
+
+只有在同一原始作品中取得能量、强度、门关系、方向关联或峰形定位时，才把候选材料用于 Hoppes/Meyer/Nino 分支比较。不同母核、不同 ⁸²Br 异构态和不同评价表不能直接合并。
+
+## Failure Conditions
+
+若获取到的材料只有摘要、题录、索引转录或评价表，保留为访问边界，不创建新的原始实验 claim。若新原件与已有能级身份不一致，先建立版本和母态对账，再决定是否更新分支判断。
 
 ## Candidate primary works
 
@@ -37,3 +69,15 @@ tags: [82kr, historical-spectroscopy, decay, directional-correlation, coincidenc
 ## Next action
 
 沿 DOI、出版社、NNDC reference record 和机构馆藏逐项检查本地可用性。下载前再次运行本地文献预查，取得原件后按 `research-archive` 保存哈希和 manifest，再逐篇回读 698–777、619–698、1395–776 及真符合求和相关段落。
+
+## Falsification or Reverse Tests
+
+若 Raman、Hsu–Wu、Liukkonen 或 Sooch 的原始表格显示 698 keV 已被可靠分峰，且 696.9 keV 弱支在独立门中稳定出现，则 Hoppes 单行合峰解释的可行域应收窄。若早期谱显示 698–777 或 619–698 的方向关联受未修正干扰主导，则这些早期结果只能作为方法史背景。
+
+## Open Questions
+
+上述四篇原始论文的全文、图表、门宽、峰面积和方向关联拟合是否可在合法机构入口取得仍未确定。当前没有足够证据将任何一篇计入新的独立分支权重。
+
+## Promotion or Rejection History
+
+2026-12-20，建立为未学习原始文献候选队列。未取得全文前保持 provisional，不把摘要、书目记录或评价转录升级为 source claim。

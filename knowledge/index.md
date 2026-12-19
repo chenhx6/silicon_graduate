@@ -25,6 +25,7 @@ updated: 2026-12-19
 - [[kr82-2172-lifetime-and-e0]] — 2172 keV 的 E0、寿命和 214.8 keV 同母态平衡。
 - [[gupta-1968-82br-directional-correlations]] — 早期 ⁸²Br 方向关联实验，覆盖 698–777 与 619–698 keV 级联；保留全文访问边界。
 - [[hrynkiewicz-1970-82rb-decay]] — ⁸²Rb 基态衰变中的 698.1 keV 双峰、1395.5/776.9 符合与 2172.4-keV 0⁺方向关联控制。
+- [[kr82-historical-decay-primary-queue]] — Raman、Hsu–Wu、Liukkonen 与 Sooch 的 ⁸²Kr 历史衰变原始文献续读队列。
 - [[kr82-qb2-normalization]] — QB2 图 6(a) 归一化、核芯和 16⁺ 限号复算。
 - [[kr82-qb2-parallel-feeds]] — QB2 16⁺ 四条高能上馈线的并列馈入证据边界。
 - [[kr82-tw2-dco-constraints]] — TW2 1271.1 keV DCO 的混合比分支和强度反转条件。
