@@ -1,0 +1,12 @@
+{
+  "input_sha256": "4cc410dfadea231ad55d94b35a247e91006a58b876d31cc69ae82ecc80f7931d",
+  "same_spin": "43/2",
+  "DBII_BM1_center_muN2": 2.93,
+  "DBII_BM1_low_endpoint_muN2": 2.48,
+  "DBI_BM1_lower_muN2": 0.48,
+  "DBI_tau_upper_ps": 1.22,
+  "conditional_delta_B_upper_muN2": 2.45,
+  "DBI_B_tau_product_muN2_ps": 0.5856,
+  "tau_DB1_for_delta_2_muN2_ps": 0.6296774193548386,
+  "scope": "conditional bound under the published branch, mixing and side-feeding contract. No new lifetime fit."
+}

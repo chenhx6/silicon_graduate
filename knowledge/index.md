@@ -57,6 +57,7 @@ updated: 2026-12-19
 - [[rahaman-2026-82kr-negative-parity-octupole]] — DB1、DB2 和跨宇称 E1 的形状约束。
 - [[rajbanshi-2014-142sm-article]] — ¹⁴²Sm 四极带、磁转动与形状共存。
 - [[rajbanshi-2014-143eu-article]] — ¹⁴³Eu 两条磁转动带的质子顺排检验。
+- [[eu143-same-spin-bound]] — ¹⁴³Eu 43/2 两带磁强度差的条件上界。
 - [[rajbanshi-2021-79se-article]] — ⁷⁹Se 八极关联、E1 限值和弱支求和。
 
 ## 实验核物理中的概率与统计
