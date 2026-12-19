@@ -3,11 +3,11 @@ type: source
 title: "Vogt 等（2017）：137Ba 的 tentative 15/2− 指认、上游 isomer 寿命与独立 E2 检验范围"
 aliases: [Vogt2017PRC95_024316, 137Ba post-ENSDF 15/2 assignment]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-20
 status: ai-draft
 review_status: unreviewed
 source_type: journal-article-experiment-and-theory
-reading_depth: skimmed
+reading_depth: read
 title_original: "Isomers and high-spin structures in the N=81 isotones 135Xe and 137Ba"
 authors: [A. Vogt, B. Birkenbach, P. Reiter, A. Blazhev, M. Siciliano, K. Hadyńska-Klęk, J. J. Valiente-Dobón, C. Wheldon, E. Teruya, N. Yoshinaga]
 authors_abbreviated: true
@@ -56,13 +56,37 @@ A. Vogt **et al.**（89 位作者），*Isomers and high-spin structures in the 
 
 **Covered scope:** 实际读取作者页/封面、实验方法相关段、137Ba 的 Section III B、Fig.6/7、Table II，Section IV 的 E2/有效电荷及态排序讨论、Table III，相关结论和 references [26]/[69]。视觉核查 Fig.6、Fig.7/Table II、Table III；检查目标表格的空强度格及跨稿件对应数值。
 
-**Not covered:** 未重新分析实验事件或重做衰变曲线拟合；未逐条验证所有高自旋新 γ 的放置；未重算 PQM130/SN100PN，也未计算新的 IBFM 高自旋预测；没有继续搜寻本文以外的新实验或原参考文献全文。因此按有界精读位置记录 `skimmed`，不标全文 deep-read。
+**Not covered:** 未重新分析实验事件或重做衰变曲线拟合；未逐条验证所有高自旋新 γ 的放置；未重算 PQM130/SN100PN，也未计算新的 IBFM 高自旋预测；没有继续搜寻本文以外的新实验或原参考文献全文。本文当前保持 `read` 级别，限定为目标能级、关键表格、寿命归属和 E2 分母边界的有界原件核读。
 
 ## Summary
 
 本文已经在 **2229.8 keV** 标出 tentative **\((15/2^-)\)**，通过约 **1568-keV** γ 衰变到 **661.7-keV \(11/2^-\)** isomer。因此，“137Ba 没有已指认 \(15/2^-\) 目标”只能作为此前 **2007 ENSDF 对象**的历史检查结果，不能继续充当当前文献结论。
 
 但本文没有给出该 **2229.8-keV 态的独立寿命或绝对 \(B(E2;15/2^-\to11/2^-)\)**。经 1568-keV γ 加门得到的 **589(20) ns 是上游 2349.9-keV \((19/2^-)\) 态的半衰期**。本文给出的 **0.46(3) W.u.** 属于 **\((19/2^-)\to(15/2^-)\)**，可以另列为 EM 检验，不能替代 \(R_{\rm stat}^{(1)}\) 的分母，也不直接进入初态 \(J=11/2\) 的三阶电荷矩。
+
+## 2026-12-20 bounded full-source promotion
+
+两份本地完整接受稿均已逐页核对关键实验和表格。Vogt 2017 现在提升为有界 `read`。
+直接实验事实包括 2229.8-keV tentative \((15/2^-)\) 指认、1568.2-keV 向
+661.7-keV \(11/2^-\) 的目标路径、2349.9-keV 上游态的 589(20) ns 延迟寿命，
+以及该上游 \((19/2^-)\to(15/2^-)\) 跃迁的 0.46(3) W.u.。
+
+Table II 的 120.1 和 1568.2-keV 两行没有独立 (I_\gamma) 数值，274.5-keV 行的
+`≡100` 不能转移给目标线。本文没有给出 2229.8-keV \(15/2^-to11/2^-\) 的独立
+寿命或绝对 (B(E2))，也没有提供事件级符合数据和完整拟合包。因此该来源能补足
+后 ENSDF 的状态身份和上游 isomer 控制，仍不能闭合目标状态的绝对 E2 分母。
+
+## 2026-12-20 bounded full-source promotion
+
+两份本地完整接受稿均已逐页核对关键实验和表格。Vogt 2017 现在提升为有界 `read`。
+直接实验事实包括 2229.8-keV tentative \((15/2^-)\) 指认、1568.2-keV 向
+661.7-keV \(11/2^-\) 的目标路径、2349.9-keV 上游态的 589(20) ns 延迟寿命，
+以及该上游 \((19/2^-)\to(15/2^-)\) 跃迁的 0.46(3) W.u.。
+
+Table II 的 120.1 和 1568.2-keV 两行没有独立 (I_\gamma) 数值，274.5-keV 行的
+`≡100` 不能转移给目标线。本文没有给出 2229.8-keV \(15/2^-to11/2^-\) 的独立
+寿命或绝对 (B(E2))，也没有提供事件级符合数据和完整拟合包。因此该来源能补足
+后 ENSDF 的状态身份和上游 isomer 控制，仍不能闭合目标状态的绝对 E2 分母。
 
 ## Key Results
 
