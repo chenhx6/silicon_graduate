@@ -112,6 +112,21 @@ $$
 
 2026-12-19，回读 [[meyer-1983-82kr-spectroscopy]] 印刷 2219 页表 I 与 [[nino-2016-82rb-82kr-angular-correlations]] PDF 5 表 I，两套 ⁸²Rb 衰变数据给相同方向的 E2 强度比分别为 4.673、1.487，均大于 1，和本篇 0.162 的偏好相反。共同寿命无法消除这一分歧。两篇另列 1488 keV 的 0⁺，本篇使用的“第二族”是模型配态。引用 K1 时限于本实验，暂停用 696.9 keV 支路作为跨实验一致的选择定则证据。2450 keV 对照和检验路径见 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。
 
+## 2026-12-20 2172-keV gate and lineshape audit
+
+补充材料图 6 的代表性门谱分别使用 776.6、698.4 和 1474.8 keV。表 II 将
+2172-keV 态的 1395.3-keV 支列为 99.5(10)%、平均寿命 0.6(1) ps、
+`B(E2)=12.1(20) W.u.`，696.9-keV 支列为 0.5(10)%、`B(E2)=2.0(40) W.u.`。
+
+补充材料图 8(a) 对 1395.3-keV 线给出 GTB 多普勒线形拟合，并分别画出目标线形、
+污染峰和总线形。这个图和表格说明弱支没有被作者简单删除，而是进入了分支和强度表。
+公开材料仍没有逐门净峰计数、污染峰参数、积分窗、峰间协方差或完整 LINESHAPE 输入，
+因此不能从图 8(a) 恢复 696.9/1395.3 的联合面积，也不能解释该在束弱支为何与
+Meyer、Nino 和 Hrynkiewicz 的衰变结果相差一个数量级。
+
+该边界与主文第 3 页关于旁馈模拟和约 5% 阻止本领系统项的说明共同适用。当前在束结果
+可以作为同一采集内的分支表和线形拟合记录，不能单独作为跨实验分支排序的裁决。
+
 ## Knowledge Impact and Learning Decision
 
 本页按 [[interband-e2-strengths]] 和 [[multipole-mixing-ratio]] 的同初态条件消去寿命，保留 [[doppler-shift-attenuation-method]] 所列旁馈限制。沿用 [[gamma-soft-deformation]] 对单一能谱判据的限制，增加 K6 的分支检验和第二族的能量劈裂作为反例。[[pado-se-coincidence-provenance-20261210-source]] 已用同一刊补核查分选，证据只计一次。[[karakatsanis-nomura-2022-krypton-shape-transitions]] 表 I 复用这些实验结果，[[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 对照其微观预言。

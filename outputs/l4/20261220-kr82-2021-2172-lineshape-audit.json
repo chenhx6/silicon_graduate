@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "82Kr 2021 in-beam 2172-keV gate and lineshape boundary audit",
+  "source_identity": {
+    "article": {
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2021-82kr-critical-point.pdf",
+      "sha256": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4",
+      "size": 999037
+    },
+    "supplement": {
+      "path": "raw/papers/gpt/query/20261210-pado-se-coincidence-provenance/rajbanshi-2021-kr82-aps-supplement.pdf",
+      "sha256": "5b3a95c5a6d41efb7ec812aa53aa9615f8811de484628209ad6413154f3e1492",
+      "size": 754227
+    },
+    "source_page": {
+      "path": "knowledge/sources/rajbanshi-2021-82kr-critical-point.md",
+      "sha256": "a1c3d0a6ac28bd15bb6094bf8ade4c1f182cec8535fa3054aee53de944cc93ab",
+      "size": 14064
+    }
+  },
+  "locators": {
+    "gate_spectra": "supplement PDF Fig.6, pp.10-11",
+    "lineshape": "supplement PDF Fig.8(a), p.12",
+    "branch_table": "supplement PDF Table II, p.13",
+    "main_uncertainty": "main paper p.3 and supplement pp.10-13"
+  },
+  "findings": [
+    "representative gated spectra use 776.6, 698.4 and 1474.8 keV",
+    "Table II lists the 1395.3-keV branch as 99.5(10)% and the 696.9-keV branch as 0.5(10)%",
+    "Figure 8(a) fits the 1395.3-keV GTB lineshape and separates desired, contaminant and total curves",
+    "the public article does not expose per-gate net counts, contaminant parameters, integration windows, peak-area covariance or complete LINESHAPE input",
+    "the weak branch entered the published branch and strength table, but its cross-experiment discrepancy remains unresolved"
+  ],
+  "interpretation": "The in-beam result is a source-specific branch and lineshape record with an unresolved event-level response boundary.",
+  "limits": [
+    "No event-level re-fit was performed.",
+    "The result is not merged with Meyer, Nino or Hrynkiewicz."
+  ],
+  "status": "source-lineshape-boundary-audit"
+}
