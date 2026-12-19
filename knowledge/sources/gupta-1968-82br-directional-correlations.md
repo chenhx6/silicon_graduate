@@ -13,7 +13,8 @@ journal: "Australian Journal of Physics"
 year: 1968
 volume: "21"
 pages: "649–660"
-canonical_source: "Australian Journal of Physics 21, 649–660 (1968)"
+doi: "10.1071/PH680649"
+canonical_source: "Australian Journal of Physics 21, 649–660 (1968), doi:10.1071/PH680649"
 public: true
 identity_verified: true
 bibliography_verified: true
@@ -24,6 +25,7 @@ raw_storage_status: archived-local
 archive_required: true
 source_url: "https://scispace.com/pdf/directional-correlations-of-gamma-rays-in-the-decay-of-36-hr-rz0oy0xhtx.pdf"
 secondary_source_url: "https://www.nndc.bnl.gov/ensdf/getrefs.jsp?dsid=82BR+B-+DECAY+%2835.282+H%29&recid=82036003"
+publisher_source_url: "https://connectsci.au/ph/article/21/5/649/198201/Directional-Correlations-of-Gamma-Rays-in-the"
 nuclei: [82br, 82kr]
 reactions: ["81Br(n,gamma)82Br"]
 experiments: [gamma-gamma-directional-correlation]
@@ -67,6 +69,10 @@ S. L. Gupta 与 M. M. Bajaj，*Directional Correlations of Gamma Rays in the Dec
 ## Access Boundary
 
 实际归档文件为 `raw/papers/gpt/query/20261220-kr82-gupta-1968/manifest.json`。清单记录了搜索页响应、HTTP 403 访问失败和获取边界。目录或搜索摘录不表示完整原始文献已归档。
+
+2026-12-20 的身份复核将正式 DOI 固定为 `10.1071/PH680649`，出版社记录确认刊名、
+卷 21、页 649–660 和本文的十组方向关联级联。该身份信息改善后续馆际互借或机构访问
+的检索路径，但没有改变全文未归档和逐表数据不可用的状态。
 
 ## Extracted Pages
 
