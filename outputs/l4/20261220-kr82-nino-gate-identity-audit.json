@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "Nino 2016 82Kr 2172 branch gate identity audit",
+  "source_identity": {
+    "article": {
+      "path": "raw/papers/gpt/query/20261209-pado-fair-se/nino-2016-82rb-osti-bnl.pdf",
+      "sha256": "811f330dfe4ba4380bdbf1c28e35e9ea15ed3b1d89670208e91d5c947f09e22d",
+      "size": 346066
+    },
+    "source_page": {
+      "path": "knowledge/sources/nino-2016-82rb-82kr-angular-correlations.md",
+      "sha256": "875b957d4157ca75117f6dba5511ac4a23a605f93f4a9164c62845d095213e36",
+      "size": 9883
+    }
+  },
+  "locators": {
+    "table": "PDF p.5 Table I",
+    "1072_gate": "PDF p.6 Fig.4 and p.8-9 discussion",
+    "2172_angular_correlation": "PDF p.9 Fig.6(a) and p.8-9 section IV.B"
+  },
+  "findings": [
+    "Table I lists 696.85(7) keV with I_gamma 0.176(4) and 1395.26(7) keV with I_gamma 3.81(19) for 2171.77 keV",
+    "Table I lists 698.32(7) keV with I_gamma 0.95(3) from 1474.89 keV and 776.53(7) keV with I_gamma 100(2)",
+    "The 1072.49-keV gate belongs to the 2547-keV to 1474.89-keV path and its gated spectrum shows 698, 776 and 1475 keV strong lines",
+    "The 1072-keV gate therefore controls the 1475-keV downstream cascade but does not directly validate the 696.85-keV weak peak area",
+    "The published article does not provide per-gate net counts, integration windows, tail models or joint covariance for the 696.85/1395.26 branch areas"
+  ],
+  "interpretation": "Nino provides a direct Table I intensity input and a 2172 angular-correlation identity, while the weak-branch peak-area response remains unresolved.",
+  "limits": [
+    "No event-level matrices or gate-specific fit covariance were recovered.",
+    "The result does not merge Nino with Meyer, Hrynkiewicz or the 2021 in-beam dataset."
+  ],
+  "status": "source-gate-boundary-audit"
+}
