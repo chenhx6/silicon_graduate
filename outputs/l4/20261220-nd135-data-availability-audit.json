@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "135Nd public data and supplementary-material availability audit",
+  "source_identity": {
+    "datacite_nd135": {
+      "path": "raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/nd135-datacite-linked.json",
+      "sha256": "b779160bcc8707600b89ccd4c4003d56f48816ec7ca1b93662c463ce8473a7ed",
+      "size": 207
+    },
+    "manifest": {
+      "path": "raw/papers/gpt/query/20261209-pr135-gate-calibration/manifest.json",
+      "sha256": "63c4bddabb17ca2d928dd3ed02c7533d9792a0b2b92e97cd0b8bca4eb4e87c1e",
+      "size": 11959
+    },
+    "author_manuscript": {
+      "path": "raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf",
+      "sha256": "a547df2ecb34e72658fb7bde038f405726869d4767263a5f1dddff21f7e226c4",
+      "size": 389826
+    },
+    "accepted_manuscript": {
+      "path": "raw/papers/gpt/query/20261219-nd135-versions/lv-2025-nd135-jyvaskyla-accepted.pdf",
+      "sha256": "d1cfd0c1336f19b8ff18161be0ba6ff123fcb1c273b2dc780bb38ee0d0012dec",
+      "size": 1292881
+    },
+    "erratum": {
+      "path": "raw/papers/gpt/query/20261219-nd135-erratum/lv-2021-019901.pdf",
+      "sha256": "ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8",
+      "size": 157433
+    }
+  },
+  "queries": {
+    "DataCite_related_DOI_10.1103/PhysRevC.111.054833": "raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/nd135-datacite-linked.json",
+    "CORDIS_project_reporting": "raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/ensar2-cordis-reporting.html",
+    "Liverpool_repository": "raw/papers/gpt/query/20261209-pr135-gate-calibration/manifest.json"
+  },
+  "findings": [
+    "DataCite related-object query for the 2025 135Nd DOI returned no linked dataset record",
+    "the local acquisition contains author and accepted manuscripts, erratum and project/conference records but no event-level coincidence cube, per-detector spectra or ANGCOR input",
+    "the 2025 article source states that the 751.8/907.9 ratio is conditional on transition identity and comparable response",
+    "no public gate-width, peak-shape covariance or transfer-weight table was found in the checked local materials"
+  ],
+  "interpretation": "The 566/709 gate-mixing issue is source-data limited after the checked public-material audit.",
+  "next_actions": [
+    "request or recover event-level gates from the same JUROGAM II campaign",
+    "otherwise keep the 751.8/907.9 ratio as a conditional same-lineage result",
+    "do not create contamination fractions from printed energy closure"
+  ],
+  "status": "public-data-not-found"
+}
