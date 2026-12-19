@@ -117,6 +117,19 @@ The previous residual-area reconstruction therefore remains conditional. The XML
 
 因此本页继续只使用已归档的出版商 XML、首页影印和独立评价转录，并明确保留 698.3 行的峰区定义缺口。
 
+## 2026-12-20 NBS report-lineage audit
+
+本地的 `NBS-SP626.pdf` 是 Ge 效率校准汇编，记录一般性的发射概率和效率不确定度，
+没有 ⁸²Rb 的 698.3 keV 局部谱、Hoppes 表 6 原始影像或 1985 年通道数据。
+
+`NBS-SP305-Suppl12-1980.pdf` 在目录第 189 页（印刷第 177 页）只登记了
+Schima、Hoppes 和 Hirshfeld 的 CONF-780421 会议论文
+*An accurate on-line method for the evaluation of peak areas in pulse-height-analyzer data*。
+该文件没有会议论文正文、峰面积算法参数、697–698 keV 实例或协方差。
+
+因此 NBS 资料链目前只能支持 Hoppes 的方法谱系和标尺背景。它没有增加 698.3 行的
+峰区组成证据，也没有改变本页对 696.9/698.3 分峰问题的 `metadata-only` 实验边界。
+
 ## Knowledge Impact and Learning Decision
 
 对 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 的 KR82-0PLUS，优先复查原谱的总面积、重心和宽度。完整合峰假设的重心约 697.85 keV，若沿用 776 处的宽度并取同宽高斯，两峰合成方差对应的高斯宽度约 2.19 keV。此为二阶矩等效值，实际非高斯峰的半高全宽须另测。表头的 698.3 可能只是线名。若确认它是实测重心且远离预言，则反驳完整合峰解释。
