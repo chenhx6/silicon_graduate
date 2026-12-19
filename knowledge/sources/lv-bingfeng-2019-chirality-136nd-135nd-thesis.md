@@ -3,7 +3,7 @@ type: source
 title: "Bingfeng Lv 2019 博士论文：136Nd 与 135Nd 中的手征"
 aliases: [Bingfeng Lv chirality thesis, 136Nd 135Nd chirality thesis]
 created: 2026-09-11
-updated: 2026-10-26
+updated: 2026-12-19
 status: ai-draft
 review_status: unreviewed
 source_type: phd-thesis-experiment
@@ -12,6 +12,11 @@ title_original: "Chirality in the 136Nd and 135Nd nuclei"
 authors: [Bingfeng Lv]
 advisor: [Costel Petrache]
 journal: "Université Paris-Saclay doctoral thesis"
+school: "Université Paris-Saclay"
+public: true
+identity_verified: true
+bibliography_verified: true
+bibliography_basis: "HAL 封面第 1 页 tel-02347000 和博士论文题名页第 2 页 NNT 2019SACLS353，核对题名、授予学校、作者及年份。"
 year: 2019
 volume:
 pages: 164
@@ -24,6 +29,8 @@ citation_key: "lv_2019_136nd-chirality-nuclei"
 library_file: "raw/theses/degree-dissertation/吕冰峰.pdf"
 raw_file: "raw/theses/degree-dissertation/吕冰峰.pdf"
 raw_sha256: "84e8b934fda9a97ea79527a8b1456f40e534bc67be847d61b1a1219002d85749"
+raw_storage_status: archived-local
+archive_required: true
 nuclei: [136nd, 135nd, 138nd, 134ce, 137pr, 136pr]
 reactions: ["100Mo(40Ar,xn)135,136Nd"]
 experiments: [jurogam2-136nd-ar40-152mev, jurogam2-135nd-ar40-152mev]
@@ -78,7 +85,7 @@ Bingfeng Lv，*Chirality in the 136Nd and 135Nd nuclei*，Université Paris-Sacl
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DD-20260910-136ND-01 | P0 | 152 MeV `100Mo(40Ar,xn)` 在 JUROGAM II+RITU+GREAT 上获得高统计 `135,136Nd` γ 谱学数据；论文记录约 `5.1×10^10` 个 fold≥3 prompt γ coincidence events。 | experimental-fact | direct | single, dependent campaign | PDF pp.65–70、Fig.4.1、Table 5.1/6.1 | completed | 实验装置、反应和数据处理链已从正文核对。 | 新知识 | 原始文件级事件质量、产额和所有标定常数未回读。 | 回读实验日志/校准输入，并把同一 campaign 的期刊 source 做 claim crosswalk。 | true |
 | DD-20260910-136ND-02 | P0 | `136Nd` 能级图包含 D1–D6 及五条对应 partner bands，另有 L/T/HD 结构；作者将其作为 even-even MχD 候选集合。 | experimental-fact + author-interpretation | indirect | dependent with [[petrache-2018-chiral-bands-even-even-136nd]] | PDF pp.71–84、98–122、Figs.5.6–5.15、5.20–5.25 | partially-researched | 观察到的带和连接已核对；“五对均为手征”仍是作者/模型解释，D3/D4 的弱 in-band dipoles 限制证据。 | 总结知识 | partner-resolved lifetimes、绝对 `B(E2)/B(M1)` 和所有连接跃迁未闭合。 | 对 D1–D5 逐 pair 建立 transition/strength matrix，优先 D5/D5-C。 | true |
-| DD-20260910-136ND-03 | P0 | `135Nd` 新识别 D3/D4 pair 加上已知 D5/D6 pair，被论文称为两对 MχD；D4 的宇称在 thesis 实验结果与讨论文字中出现冲突。 | experimental-fact + source-text conflict + author-interpretation | direct cross-source | dependent with [[lv-2021-tilted-precession-135nd]] and [[lv-2019-chirality-135nd-reexamined]] | thesis PDF physical p.127 (printed p.126)、physical p.130 (printed p.129)、Table 6.1 physical p.136 (printed p.135)；2019 PRC PDF pp.2–3、6、8–9 | completed | thesis 的 D4 正/负句子冲突已由后续 2019 PRC 原始论文的正文、IPDCO、D4↔D3 E2、D4→D1 E1 及 Table I 正宇称行外部支持为 source-text error；D3/D4 总体正宇称不再是来源不足的 stopped 项。 | 纠正知识 | 2019 PRC Table I 的 D3 `334.4 keV` 行仍写 `27/2−→25/2+`，与该文其它 D3 正宇称记录不一致；D3/D4 的 MχD 仍是作者/模型解释，绝对 partner strengths/lifetimes 不完整。 | completed | 保留 thesis 原文冲突和 PRC 局部表格异常；后续若用于论文，只需按具体表格行回到 2019 PRC 做 claim-level paper gate，不再等待缺失勘误。 | false |
+| DD-20260910-136ND-03 | P0 | `135Nd` 新识别 D3/D4 pair 加上已知 D5/D6 pair，被论文称为两对 MχD；D4 的宇称在 thesis 实验结果与讨论文字中出现冲突。 | experimental-fact + source-text conflict + author-interpretation | direct cross-source | dependent with [[lv-2021-tilted-precession-135nd]] and [[lv-2019-chirality-135nd-reexamined]] | thesis PDF physical p.127 (printed p.126)、physical p.130 (printed p.129)、Table 6.1 physical p.136 (printed p.135)；2019 PRC PDF pp.2–3、6、8–9 | completed | thesis 的 D4 正/负句子冲突已由后续 2019 PRC 原始论文的正文、IPDCO、D4↔D3 E2、D4→D1 E1 及 Table I 正宇称行外部支持为 source-text error；D3/D4 总体正宇称不再是来源不足的 stopped 项。 | 纠正知识 | 2019 PRC Table I 的 D3 `334.4 keV` 行仍写 `27/2−→25/2+`，与该文其它 D3 正宇称记录不一致；D3/D4 的 MχD 仍是作者/模型解释，绝对 partner strengths/lifetimes 不完整。 | 保留 thesis 原文冲突和 PRC 局部表格异常；后续若用于论文，只需按具体表格行回到 2019 PRC 做 claim-level paper gate，不再等待缺失勘误。 | false |
 | DD-20260910-136ND-04 | P1 | RDT γ–time 分析在同一实验中复现 `138Nd` 370 ns、`134Ce` 308 ns、`137Pr` 2.7 μs、`136Pr` 90 ns 等已知异能态，但 `135,136Nd` 未发现新的长寿命异能态。 | experimental-fact + negative-result | direct | single, dependent campaign | PDF pp.139–144、Figs.7.1–7.3 | completed | 负结果的适用范围是本实验的 RDT 时间/产额灵敏度，不能推成异能态不存在。 | 边界/失败知识 | 未给出对 `135,136Nd` 的统一半衰期灵敏度上限。 | 用 flight-time、时间窗、效率和已知 isomer control 建立 sensitivity bound。 | true |
 
 ## Nuclear Structure Information
@@ -172,7 +179,7 @@ TAC-CDFT 给出形变、准粒子 alignment 和 `B(M1)/B(E2)` 计算；PRM 给�
 
 本轮028直接复用164页raw，SHA `84e8b934fda9a97ea79527a8b1456f40e534bc67be847d61b1a1219002d85749`相符。worker scoped连续读physicalPDF66–71（Ch4全部）、76–81（dipole段）、93–95/97（D5/C表/footnotes），另定向59–60/153–154几何、102–103比值讨论；不冒164页或全Table5.1新读。root读Ch4文本、Table93–95/97、几何与ratio关键段并视觉94/95/97/154及Fig5.6旋转crop核两条E2的parent/带内外端点。原DD-03等已有reviewflags保持，新增needs_review:true。
 
-同campaign不是新独立测量；这是真实thesis文档的细节补充，不用它冒充未取得的PRC98,044304正文，更不恢复[[petrache-2018-chiral-bands-even-even-136nd]]旧假SI的δ/absoluteB认证。
+同campaign不是新独立测量；这是真实thesis文档的细节补充，当时尚缺的 PRC 98, 044304 正文已在 [[lv-2018-136nd]] 单独核读，更不恢复[[petrache-2018-chiral-bands-even-even-136nd]]旧假SI的δ/absoluteB认证。
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
@@ -183,7 +190,7 @@ TAC-CDFT 给出形变、准粒子 alignment 和 `B(M1)/B(E2)` 计算；PRM 给�
 | TH19-D25P-005 | D5-C20+/7543.0的1021.2(.6(1))跨D5-18+与611.4(.21(10))带内E2，在源赋值/同parent可比photonresponse条件下，Bout/Bin=(.6/.21)(611.4/1021.2)^5=.21978857。τ/commonreference/E2常数消，不需完整totalBR；未得gate/Cov/coverage，非absoluteB/phase/CI或mode排他认证。 | actual-input-conditional-same-XL-ratio | source-values-plus-bounded-rate-arithmetic | physicalPDF94–95 Table5.1; physicalPDF77 Fig5.6; physicalPDF97 footnoteb | true |
 | TH19-D25P-006 | 同母态D5-C21+/7927.1的714.1(.18(4))带内到C19+/7213.0与1060.7(.8(4))跨D5到19+/6866.4均为E2；同赋值/响应条件下R21=(.8/.18)(714.1/1060.7)^5=.61468102。R21/R20中心2.79669只是描述，无Cov/coverage不报CI/显著spin变化；同campaign不同母态也不计两个独立实验。 | actual-second-parent-conditional-E2-ratio | direct-table-plus-rate-arithmetic | physicalPDF94–95 Table5.1; physicalPDF97 footnoteb | true |
 | TH19-D25P-007 | 20+打印两E2之外330为M1，不能凑第三E2；18+所选515.6/764.6/826.9三E2子集只给至多两个代数独立相对比，第三比/乘法cycle为同输入重表达，不是physical closure。951.8 E2、1330.5上限及其它出口仍在完整打印库存中；20与21的不同spin块不能拼同一2×2 EM块或补missingγ。 | subset-information-and-closure-boundary | direct-inventory-plus-labelled-algebra | physicalPDF93–95 Table5.1 | true |
-| TH19-D25P-008 | D5-C22+两E2行的Ei字面不同：812.1为8355.1，1100.5为8355.9keV；暂不合母态、不擅修表或添加R22。近能量/同spin不代替same-parent核验。 | literal-parent-identity-boundary | direct-original-visual | physicalPDF94–95 Table5.1 | true |
+| TH19-D25P-008 | D5-C22+两E2行的Ei字面不同：812.1为8355.1，1100.5为8355.9keV；当时仅据学位表搁置合并。2026-12-19 依据刊版表 I 和图 2 解决，见下文。近能量/同spin不代替same-parent核验。 | literal-parent-identity-boundary | direct-original-visual | physicalPDF94–95 Table5.1 | true |
 | TH19-D25P-009 | 以已核四线(o20,i20,o21,i21)作任务响应分析，lnR20/lnR21/lnD的方向分别(1,−1,0,0)/(0,0,1,−1)/(−1,1,1,−1)；真正共有的normalizer/scale消，逐线gate/加性背景不消。共同效率f=(E/E*)^s子模型中lnD斜率为−.117320938；不拟合s，不排一般系统学，不是thesis报告的新实验结果。 | explicitly-task-derived-joint-response-contract | verified-source-input-plus-continuous-inference | physicalPDF94–95 Table5.1; physicalPDF97 footnoteb; task040 | true |
 
 ### 逐母态打印行：没有把未知列填成零
@@ -224,3 +231,7 @@ Fig5.11给D5的230/284/345/388/463组合doublegate谱，但Tablefootnote称Iγ�
 - Table 5.1（PDF 88，印刷 p. 87）中 750.7 keV、\(17^+\to16^+\) 行给四极门 \(R_{\rm DCO}=0.46(6)\)，指认为 M1。[[lv-2022-transverse-wobbling-136nd]] 的 751 keV 为同一能级路径的后续分析，给出 \(R_{\rm ac}=0.55(5)\) 与 \(P,\delta\)。按两种矩阵定义各自记录这两个比值。
 - §7.3 的 Fig. 7.4（PDF 144）以 \(^{138}\mathrm{Nd}\) 的 521、729、884、973 keV 延迟门合谱得到 \(T_{1/2}=374(15)\) ns，原文与 NNDC 的 \(370(5)\) ns 比较。论文在这次延迟搜索中未见新的 \(^{135,136}\mathrm{Nd}\) 长寿命异能态。此结果补充焦平面方法，并限定了未观察到的范围。
 - 馆藏 `吕冰峰.pdf` 与 `80424_LV_2019_diffusion.pdf` 均为 164 页，同属 HAL `tel-02347000`。PDF 2–164 的规整文本逐页相同，封面文字编码和链接版本不同，两个原件各自保留哈希，文献学分计一次。
+
+## 2026-12-19 复核 TH19-D25P-008
+
+学位表 5.1 的 8355.1、8355.9 keV 两个原值保留。[[lv-2018-136nd]] 表 I 第 9–10 页的 812.1 和 1100.5 keV 两行均列 8355.1，图 2 的 7543.0、7254.6 两个末态分别闭合。按两支均为 E2、效率修正可比，跨带除以带内的中心比为 0.0706。P0 的同母态疑点由期刊表解决，弱支强度 0.2(1) 和门间协方差仍限制其解释。同一组数据按一次采集计。

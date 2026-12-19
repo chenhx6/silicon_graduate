@@ -36,33 +36,33 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 
 ## Analysis Status
 
-按任务开始时的馆藏索引，在缺少直接来源关联的作品中选取 raw/papers 下存在且标为主文的 PDF 路径，去掉已有来源的同哈希文件。329 个路径的实际 SHA-256 都与索引相符，折叠为 314 个哈希组。历史与当次哈希集合一致。该数包含 92 组图表、15 组非 PDF 响应、1 组截断件和多种版本与集合材料。首批七篇实验文章已建页，其余材料筛出 14 项有明确补读问题的实验资料。前两项 Meyer、Nino 已核读。[逐项核查记录](../../outputs/literature-acquisition/20261219-local-reading-audit.tsv)保留原编号、原件、哈希、旧记录和本轮处理结果。
+按任务开始时的馆藏索引，在缺少直接来源关联的作品中选取 raw/papers 下存在且标为主文的 PDF 路径，去掉已有来源的同哈希文件。329 个路径的实际 SHA-256 都与索引相符，折叠为 314 个哈希组。历史与当次哈希集合一致。该数包含 92 组图表、15 组非 PDF 响应、1 组截断件和多种版本与集合材料。首批七篇实验文章已建页，其余材料筛出 14 项有明确补读问题的实验资料。14 项现已各建来源页，其中 9 篇精读、1 篇通读、4 篇定向选读。[逐项核查记录](../../outputs/literature-acquisition/20261219-local-reading-audit.tsv)保留原编号、原件、哈希、旧记录和本轮处理结果。
 
-按来源页文件头准确匹配，起始的 77 个 skimmed 记录中，28 个主路径指向 PDF、23 个指向 JSON，另有 26 个数据、网页、文本或程序等载体。JSON 中还可能登记全文，PDF 也可能只有首页。依据可检验的问题选读了上列两篇方法文献。后续优先衔接 [[aoki-1979-linear-polarization-coefficients]] 的系数分支和 [[petrik-kortelainen-2018-rotational-tv-inertia]] 的惯量定义，各按原件覆盖更新。
+按来源页文件头准确匹配，起始的 77 个 skimmed 记录中，28 个主路径指向 PDF、23 个指向 JSON，另有 26 个数据、网页、文本或程序等载体。JSON 中还可能登记全文，PDF 也可能只有首页。依据可检验的问题选读了上列两篇方法文献。第二批续读 [[hinohara-2015-nambu-goldstone-inertia-response]] 的两条质量路径、[[petrik-kortelainen-2018-rotational-tv-inertia]] 的惯量定义与 [[aoki-1979-linear-polarization-coefficients]] 的系数分支。后者仅有首页影印和 OCR，仍按选读。最初 77 页中本轮补读 5 页，4 页更新了阅读深度。
 
 ## Risks and Blockers
 
 原刊的边际误差无法恢复逐门峰面积的联合似然。⁸²Kr 低自旋分支冲突和 QB2 归一化差异、¹⁴²Sm 的 III 带宇称以及 ⁷⁹Se 的弱 E1 仍须独立测量或原分析输入。不同模型曲线的吻合度不能代替这些输入。原文仅有首页或识别文本时，以原始影像可辨程度限定置信度。
 
+## 第二批补读结果
+
+编号 280 的 Meyer 与 240 的 Nino 已用于三组分支检验。下表为其余 12 项，包含 9 篇期刊论文或会议稿的精读，以及 3 篇学位论文的定向核读。已有局部阅读和同一实验的延伸分析按来源页追溯。
+
+| 编号 | 原件 | 来源页、核验结果和复用条件 |
+|---:|---|---|
+| 248 | [Lv 等 2025，¹³⁵Nd](../../raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf) | [[lv-2025-135nd]] 表 I、图 4。按两支 E2 复得 2.055。[[135nd-2025-tipped-precession-same-lineage-extension]] 的四组同值振幅说明单一强度比无法唯一确定投影。 |
+| 217 | [Lv 等 2018，¹³⁶Nd](../../raw/papers/gpt/query/20261208-pado-au-pr-response/lv-2018-136nd-aps.pdf) | [[lv-2018-136nd]] 表 I、图 2、11。D5-C 的 812.1 与 1100.5 keV 已确认同一 22⁺ 母态。按两支 E2 取跨带与带内比为 0.0706。弱支误差和混合机制仍限制手征指认。 |
+| 119 | [Karmakar 等 2025，¹⁰³Pd](../../raw/papers/gpt/query/20261107-round2-mo98-e3/dae2025-103pd-octupole.pdf) | [[karmakar-2025-103pd-dae]] 图 1–3。与重 Pd 同位素比较的是 E1/E2 比，绝对 E1 的比较对象是 ¹⁰⁰Ru。单侧限值和缺失的逐态表限制倍数比较。 |
+| 225 | [Li 等 2016，¹⁶⁶Re](../../raw/papers/gpt/query/20261208-pado-se-response/li-2016-166re-jurogam-ii-jyx.pdf) | [[li-2016-166re]] 表 I、图 6–7。331、398 keV 来自同一母态。假设独立误差作权重，得 480(77) ps。两支共用 212 门，缺失强度仍可影响多极性判断。 |
+| 187 | [Pal 等 2025，¹⁹⁰Tl](../../raw/papers/gpt/query/20261120-pdm-response-validation/Pal2025_190Tl.pdf) | [[pal-2025-190tl]] 表 1、图 7–8。1095.1 keV 的反演用 272.1 keV 混合门。门本身的两次估计共用 DCO，须保留相关性及旧论文中的竞争宇称。 |
+| 253 | [Litzinger 等 2018，⁸⁰,⁸²Se](../../raw/papers/gpt/query/20261209-se419-multipole-provenance/litzinger-irb.pdf) | [[litzinger-2018-80se-82se]] 表 I–II。⁸⁰Se 的 419 keV 母态寿命至少 105 ps。强度只依赖混合比平方，不能由寿命解出符号。⁸²Se 的 1940 keV 保留寿命上限。 |
+| 235 | [Bourgeois 等 1989，¹⁸⁷Au](../../raw/papers/gpt/query/20261209-pado-au-response/bourgeois-1989-au187-springer.pdf) | [[bourgeois-1989-187au]] 表 1。462 keV 的 0.20(5) 是 DCO 比，偏振栏空白。−0.25(10) 属于高自旋 464 keV。 |
+| 260 | [Biswas 等 2024，⁷⁶Se](../../raw/papers/gpt/query/20261211-pado-se-ordered-gate-trace/biswas-2024-se76-dae.pdf) | [[biswas-2024-76se-dae]] 图 1–2、表 I–II。517.1、602.3、1160 keV 的能差可闭合，按图示自旋将分别要求 E8、M3、M9。优先重核初态标注，保留候选放置。 |
+| 209 | [Gerst 2017，⁹⁵Kr](../../raw/papers/gpt/query/20261202-li-course-timing/gerst-2017-95Kr-thesis.pdf) | [[gerst-2017-95kr-thesis]] §5.3。两道拟合强度比 0.440 与 1.449 受布居和响应影响。非弹道 565 keV 光子与敲出道暂定的 565 keV 能级须分别核实。 |
+| 236 | [Urban 2020，¹⁸⁷Au](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf) | [[urban-2020-187au-thesis]] 图 3.14–3.15。316.5 与 400.2 同时门选出 462，376.7 与 318.9 同时门选出 465。可复查邻峰，其他阵列须另算混入率。 |
+| 239 | [Hamdy 1975，Rb 衰变](../../raw/papers/gpt/query/20261209-pado-fair-se/hamdy-1975-mcgill-thesis.pdf) | [[hamdy-1975-rb-thesis]] PDF 114–117。⁸⁰Br 的两处 0.16% 分属不同子核和归一分母。⁸⁰Se 的 1479 keV 直接布居可由电子俘获解释。 |
+| 305 | [Saha 等 2012，⁸⁹Zr](../../raw/papers/gpt/query/20261213-pado-se-sort-provenance/raw/saha-89zr-dae-2012.pdf) | [[saha-2012-89zr-dae]] 图 1。1558 keV 单门峰位只限定符合关系。另两核的偏振数据在该会议稿中属于预告。 |
+
 ## Next Actions
 
-按检验价值排序。以下是原件定位和待查问题，尚未逐篇完成科学核验。编号对应核查记录，下一批先检查 A≈130 的角关联与摆动竞争解释。
-
-| 编号 | 原件 | 先查的位置与问题 |
-|---:|---|---|
-| 248 | [Lv 等 2025，¹³⁵Nd](../../raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf) | PDF 2–5，图 1、4，表 I。核实 1468 keV 态、双门和新旧混合比的采集关系。 |
-| 217 | [Lv 等 2018，¹³⁶Nd](../../raw/papers/gpt/query/20261208-pado-au-pr-response/lv-2018-136nd-aps.pdf) | 第 2–3、11、18 页。核 DCO 门、角组和表 I 脚注，再约束组态。 |
-| 119 | [Karmakar 等 2025，¹⁰³Pd](../../raw/papers/gpt/query/20261107-round2-mo98-e3/dae2025-103pd-octupole.pdf) | 印刷 193–194，图 1–3。查 DSAM 线形，辨别绝对 E1 和比值证据。 |
-| 225 | [Li 等 2016，¹⁶⁶Re](../../raw/papers/gpt/query/20261208-pado-se-response/li-2016-166re-jurogam-ii-jyx.pdf) | PDF 2–7，表 I–II，图 7。核 RDDS 分量和未见分支假设。 |
-| 187 | [Pal 等 2025，¹⁹⁰Tl](../../raw/papers/gpt/query/20261120-pdm-response-validation/Pal2025_190Tl.pdf) | PDF 3–6，表 1、图 7–8。核 272 keV 线的门及 1095 keV 线的竞争解。 |
-| 253 | [Litzinger 等 2018，⁸⁰,⁸²Se](../../raw/papers/gpt/query/20261209-se419-multipole-provenance/litzinger-irb.pdf) | PDF 2–11，表 I–IV。核 RDDS、DSAM 的新旧寿命和限值。 |
-| 235 | [Bourgeois 等 1989，¹⁸⁷Au](../../raw/papers/gpt/query/20261209-pado-au-response/bourgeois-1989-au187-springer.pdf) | PDF 3–4，表 1、图 3。核 462–465 keV 复峰的偏振与角比列。 |
-| 260 | [Biswas 等 2024，⁷⁶Se](../../raw/papers/gpt/query/20261211-pado-se-ordered-gate-trace/biswas-2024-se76-dae.pdf) | 印刷 119–120。核 558.8 keV 门及 Z(5) 对照数据的来源。 |
-| 209 | [Gerst 2017，⁹⁵Kr](../../raw/papers/gpt/query/20261202-li-course-timing/gerst-2017-95Kr-thesis.pdf) | §5.3、PDF 53–56 和 60–61。分开检查反应道和 DALI2 响应。 |
-| 236 | [Urban 2020，¹⁸⁷Au](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf) | PDF 47–49、57、59、68–70、77–78。与 235 比较单门和同时门。 |
-| 239 | [Hamdy 1975，Rb 衰变](../../raw/papers/gpt/query/20261209-pado-fair-se/hamdy-1975-mcgill-thesis.pdf) | 扫描件 PDF 114–115。核母体、符合与旧限值的引用路径。 |
-| 305 | [Saha 等 2012，⁸⁹Zr](../../raw/papers/gpt/query/20261213-pado-se-sort-provenance/raw/saha-89zr-dae-2012.pdf) | 印刷 360–361，图 1。区分 1558 keV 门谱的结果与预告分析。 |
-
-## Decisions
-
-对 2172 keV 弱支和 7532.4 keV 双声子候选态，优先取得能改变分支排序的输入。若只能复用同一套边际误差，保留上述条件结论，转入表列的独立谱学问题。
+对 2172 keV 弱支和 7532.4 keV 双声子候选态，优先取得能改变分支排序的输入。若只能复用同一套边际误差，保留上述条件结论。¹³⁵Nd 的重点是独立多极性和第二个母态的完整衰变对，¹⁸⁷Au 则优先查逐门净峰和探测器响应。

@@ -7,6 +7,21 @@ updated: 2026-12-19
 
 # Wiki Index
 
+## 从符合门和寿命复查能带指认
+
+- [[lv-2025-135nd]] — 1468.4 keV 态的两条 E2 分支、TiP1 与 T 带版本差异。
+- [[lv-2018-136nd]] — 五对候选带、D5-C 的 22⁺ 母态和中子占据数。
+- [[bourgeois-1989-187au]] — 462、464、465 keV 三条线的偏振与角比。
+- [[urban-2020-187au-thesis]] — AFRODITE 同时门与 ¹⁸⁸Pt 污染候选。
+- [[pal-2025-190tl]] — 1095 keV 的竞争宇称、混合门和磁转动。
+- [[li-2016-166re]] — 反冲距离寿命与未观测分支的限制。
+- [[litzinger-2018-80se-82se]] — 419 keV 线的寿命界和 ⁸²Se 的有效寿命。
+- [[gerst-2017-95kr-thesis]] — 反应道、DALI2 响应与异能态延迟门。
+- [[hamdy-1975-rb-thesis]] — ⁸⁰Br 衰变到两个子核的弱线限值。
+- [[karmakar-2025-103pd-dae]] — Pd 同位素相对强度与绝对 E1 的比较范围。
+- [[biswas-2024-76se-dae]] — Z(5) 比较、558.8 keV 门和初态自旋疑点。
+- [[saha-2012-89zr-dae]] — 1558 keV 门谱、负宇称级联和壳模型对照。
+
 ## ⁸²Kr 与相邻质量区的集体运动
 
 - [[collective-spectroscopy-reading-priorities-20261219]] — 跨核素的谱学检验、馆藏核查与补读次序。

@@ -8230,3 +8230,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 新增 12 个来源页，更新两篇方法阅读记录。[研究入口](../knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md)给出馆藏核查和后续精读顺序。
 - [⁸²Kr 综合](../knowledge/synthesis/kr82-critical-point-antimagnetic-rotation-and-wobbling.md)核对三次采集的 2172、2450 keV 分支，保留 QB2 定标疑点、TW2 竞争分支和寿命单位校核。
+
+## [2026-12-19 14:51 UTC] ingest | 续读实验原件与三份方法记录
+
+- [馆藏补读](../knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md)完成 12 项实验资料的逐篇核读，三篇学位论文按专题覆盖。新增 12 页，复核 Aoki、Hinohara、Petrík 的条件及两个 ¹³⁵Nd 版本。
+- [¹³⁵Nd 分支检验](../knowledge/research-notes/135nd-2025-tipped-precession-same-lineage-extension.md)给出同值振幅反例。[¹³⁶Nd 刊表](../knowledge/sources/lv-2018-136nd.md)解决学位表 22⁺ 母态异文，已同步至核素、能带、实验和相关项目。

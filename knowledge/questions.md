@@ -9,6 +9,8 @@ updated: 2026-12-19
 
 ## Open
 
+- [ ] **ND135-E2**　另一个有独立组态约束的母态，是否也按同一强度比例馈入两个 13/2⁻ 态？先用共同门复核 751.8 keV 多极性，再比较第二组分支。见 [[135nd-2025-tipped-precession-same-lineage-extension]]。（2026-12-19，remains-open）
+
 - [ ] **KR82-0PLUS**　⁸²Kr 的 2172 keV 态向 1475 与 777 keV 态的 E2 强度比为何在三组实验中跨过 1？优先回查 696.9 与 698.3 keV 近峰、下游门、级联求和及效率。对照 2450 keV 态。见 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
 - [ ] **KR82-TW2**　7532.4 keV 母态能否在全部允许的混合比分支上优先以 E2 馈入 TW1？核 1271.1 keV 的 DCO 与偏振、三支联合强度和绝对寿命。见 [[rajbanshi-2025-82kr-two-neutron-wobbling]] 和 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
 - [ ] **KR82-QB2**　2024 年图 6(a) 实际使用哪一个有效四极矩和归一化系数？第 8 页与两篇被引原式的系数相差三倍。核查逐自旋角度、16⁺ 侧馈与四条平行上馈线。见 [[rajbanshi-2024-82kr-antimagnetic-rotation]]。（2026-12-19，remains-open）

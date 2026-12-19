@@ -3,7 +3,13 @@ graph-excluded: true
 updated: 2026-12-19
 ---
 
-## Active handoff — 2026-12-19 集体运动文献研学
+## Active handoff — 2026-12-19 集体运动补读与复算
+
+第一批 27 个文件已在 Gitee main 核对发布。续批稳定指针为 main 的「补读十二项实验材料并核对 Nd 分支、惯量与门选条件」。两批合计新增 24 个来源页，最初 77 个略读来源中补读了 5 个。[[collective-spectroscopy-reading-priorities-20261219]] 的 14 项候选均已按范围核读，三篇学位论文和 Meyer 1983 保留选读层级。逐项页码、原件哈希和来源页见[核查表](../outputs/literature-acquisition/20261219-local-reading-audit.tsv)。
+
+P0 仍是 ⁸²Kr 的 2172 keV 分支冲突、QB2 定标与 TW2 分支选择性。新增 [[135nd-2025-tipped-precession-same-lineage-extension]] 的两态混合反例和 [[lv-2018-136nd]] 的 22⁺ 母态修正。P1 先复核 ¹³⁵Nd 的第二组分支、¹⁸⁷Au 的逐门混入和 ¹⁹⁰Tl 混合门。新材料不足时从上述开放问题接续。计算脚本为 system/scripts/nd135_e2_projection_check.py，第二版原件留在 raw/papers/gpt/query/20261219-nd135-versions/。各批次实际提交和远端结果见本次发布回执。
+
+## 2026-12-19 集体运动文献研学首批
 
 main 的「精读 ⁸²Kr、¹⁴²Sm、¹⁴³Eu 与 ⁷⁹Se 并复核 E2 分支和摆动证据」对应 [[collective-spectroscopy-reading-priorities-20261219]] 和 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。本轮新增 12 个来源页，补读 2 个方法来源，314 个候选哈希组已逐项核查。发布结果以本次顺序发布回执为准。
 

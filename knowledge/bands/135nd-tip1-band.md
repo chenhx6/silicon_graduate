@@ -3,7 +3,7 @@ type: band
 title: 135Nd TiP1 band
 aliases: [135Nd TiP1, 135Nd first tilted-precession candidate]
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-12-19
 status: ai-draft
 review_status: unreviewed
 nucleus: 135nd
@@ -28,7 +28,7 @@ Bandhead 为 716.9 keV `13/2-`；Table I 列出至 3525.1 keV `27/2-` 的成员�
 
 ## Spin-Parity Evidence
 
-518.1 keV `13/2-→11/2-` 的 `R_DCO`/polarization，以及 717.1、811.6 keV E2 links 用于固定 bandhead spin/parity。相关数值与 locator 仍需人工核对。
+518.1 keV `13/2-→11/2-` 的 `R_DCO`/polarization，以及 717.1、811.6 keV E2 links 用于固定 bandhead spin/parity。2021 年表 I、II 对 518.1 给出四极门 DCO 比 0.69(8)、偏振不对称度 −0.024(10)、混合比 −0.11(5)。518.3 属 TiP2 至 TiP1。
 
 ## Configuration Assignment
 
@@ -52,6 +52,8 @@ QTR 将低自旋主要联系到 `[Ω_l,K_l]=[9/2,13/2]`、`R_l≈2`；`I>19/2` w
 Predominant-M1 links 不满足作者采用的 wobbling necessary criterion，但不单独证明 TiP；高自旋 mixing 和 energy discrepancy 限制纯 band-character assignment。
 
 ## Sources
+
+- [[lv-2025-135nd]] 表 I、图 4 和 §III.A。1468.4 keV 态的 751.8 keV 分支馈入本带带头，比较同母态 907.9 keV 至 D1，按 E2 指认得 2.0(5)。见 [[135nd-2025-tipped-precession-same-lineage-extension]] 的反例。单个分支比保留多种末态混合与相位方案。
 
 - [[lv-2021-tilted-precession-135nd]]
 

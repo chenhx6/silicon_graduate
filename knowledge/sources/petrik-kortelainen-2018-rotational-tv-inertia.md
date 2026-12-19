@@ -3,11 +3,11 @@ type: source
 title: "Petrík & Kortelainen 2018：零频 FAM 的空间转动 TV 惯量"
 aliases: [Petrik Kortelainen 2018 rotational inertia, FAM rotational NG]
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-19
 status: active
 review_status: unreviewed
 source_type: journal-article-theory
-reading_depth: skimmed
+reading_depth: read
 title_original: "Thouless-Valatin rotational moment of inertia from linear response theory"
 authors: [Kristian Petrík, Markus Kortelainen]
 journal: Physical Review C
@@ -23,7 +23,7 @@ raw_file: raw/papers/gpt/query/20261108-r2-g39-fam-ng/petrik-2018-thouless-valat
 raw_sha256: 6036ed6c1ccaae0800ce1632ecae0a51e4424613ab93d272f10dab5d5d61bb74
 raw_storage_status: archived-local
 archive_required: true
-nuclei: [166er, 168yb]
+nuclei: [166er, 168yb, 238u, 240pu]
 reactions: []
 experiments: []
 models: [skm-star, hfb, fam-qrpa]
@@ -46,17 +46,15 @@ Crossref 核题名和 DOI，发表记录为 2018-03-22。
 
 ## Scope and Reading Depth
 
-- Completed reading_depth: skimmed。
-- Covered scope: 摘要与 PDF pp. 4–8 的 FAM 方程、NG 惯量、设置、稀土结果、
-  自洽推转对照及诱导电流讨论。
-- Not covered: 全文全部方法推导、锕系逐核结果、作者提及的补充计算表、
-  原代码和全部电流图数字化。
+- Completed reading_depth 为 read。2026-12-19 从原来的选读扩展到作者稿正文主线。
+- Covered scope 为 PDF 第 1–9 页的 TDHFB、式 (1)–(18) 的响应构造、图 1–5 的配对和形变对照、稀土与锕系讨论及结论，第 10 页为文献。
+- Not covered 包括作者提及的补充计算表、原代码、全部电流图数字化及对每个核的独立求解。
 
 ## Paper Question and Scientific Motivation
 
 把零频 FAM 的 NG 响应用于空间转动惯量，
 并考察配对对稀土和锕系惯量/诱导电流的影响。
-本项目重点学习 Er/Yb；其它质量区作为原文范围记录，不扩展本任务主线。
+本轮用 Er、Yb、U、Pu 四条同位素链核查配对标定与跨核外推。
 
 ## Method and Design Logic
 
@@ -100,7 +98,17 @@ methodological-bridge：[[moments-of-inertia]]。
 
 P0：零频、诱导场、轴对称条件和 cranked-HFB/IB 区别已回原文。
 P1：不采用 worker 的“配对塌缩必然刚体化 2–3 倍”、固定 δ 或百分比阈值。
-P2/P3：当前只读目标范围，citation key 不猜测；补充材料仍未取得。
+P2/P3　作者稿、题录和清单版本已核实，补充计算表仍缺。
+
+## 2026-12-19 配对标定、显示变换与可复核量
+
+本节的模型结果和比较均依赖该作者稿的一套自洽计算。标定核、图轴及式 (18) 的定位明确，迁移至阻塞态的可信度受参考态限制。
+
+- **PK18-6**　第 5–7 页图 1、2。Er、Yb、U、Pu 链分别以 ¹⁶⁶Er、¹⁶⁸Yb、²³⁸U、²⁴⁰Pu 的经验质子和中子能隙调节体配对强度。²³⁸U 和 ²⁴⁰Pu 的符合程度带有标定依赖。作者把无配对惯量的图示纵坐标除以二。若从图读取，恢复物理量要乘二，有配对曲线与实验参照按原轴读取。
+- **PK18-7**　第 7 页的 16 壳 ¹⁶⁶Er 比较给 $\lvert34.511-34.533\rvert/34.533=0.0637\%$。分母是同泛函、同配对参数的 HFODD 推转外推值。主链计算用 20 壳。该差异仅测试数值实现的相容性，无法给出实验误差或三轴奇核的预测精度。
+- **PK18-8**　第 7–9 页图 3–5。作者按 QRPA 块分解等标量诱导流，无配对时第 6、7 块的贡献增强。分图各自归一到最大值，颜色不能用作跨块的绝对强度。¹⁶⁶Er 约束形变从 −0.5 扫到 +0.5，球形点的转动响应消失，两侧局部凹陷与配对变化有关。
+
+[[hinohara-2015-nambu-goldstone-inertia-response]] 的零频生成元方法提供理论起点。[[rajbanshi-2024-82kr-antimagnetic-rotation]] 表 I 的动力学惯量来自相邻跃迁能差。若要与这里的静态响应比较，应另算同一组态、同一转轴和相应频率的响应，不能把图 1、2 的显示倍率当成换算因子。
 
 ## Extracted Pages
 

@@ -3,7 +3,7 @@ type: experiment
 title: "JYFL JUROGAM II 136Nd 40Ar 152-MeV experiment"
 aliases: [Petrache 2018 136Nd experiment]
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-12-19
 status: active
 review_status: unreviewed
 experiment_id: jyfl-jurogam2-136nd-ar40-152mev
@@ -15,8 +15,8 @@ reaction: 100Mo(40Ar,4n)136Nd
 evaporation_channel: 4n
 residual_nuclei: [136nd]
 detector_array: JUROGAM II
-data_status: published-partial-level-scheme
-sources: [petrache-2018-chiral-bands-even-even-136nd]
+data_status: published
+sources: [petrache-2018-chiral-bands-even-even-136nd, lv-2018-136nd]
 tags: [fusion-evaporation, gamma-gamma-coincidence, dco, polarization, a130]
 ---
 
@@ -40,8 +40,10 @@ Coincidence links, relative band populations, DCO, `R_ac`, angular distributions
 
 ## Known Limitations
 
-High-energy quadrupole links dominate weak low-energy in-band dipoles, leaving many dipoles unobserved. Four weak partners lack experimental `B(M1)/B(E2)`. Detailed angular-correlation and complete-scheme results are absent from this paper.
+High-energy quadrupole links dominate weak low-energy in-band dipoles, leaving many dipoles unobserved. Four weak partners lack experimental `B(M1)/B(E2)`. The 2018 short report omits the detailed angular analysis. The companion article supplies the transition table and gate conventions. Individual peak counts and joint uncertainties remain unavailable.
 
 ## Sources
+
+- [[lv-2018-136nd]] pp. 2–3, 11 and Table I. The DCO gates use exchanged angular groups. The anisotropy ratios use the same all-angle gate. See [[jurogam2-135nd-ar40-152mev]] for the 5n channel of this acquisition.
 
 - [[petrache-2018-chiral-bands-even-even-136nd]] PE18-1 to PE18-6; PDF pp.2-4; Figs.1-3.

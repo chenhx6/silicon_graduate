@@ -3,7 +3,7 @@ type: band
 title: "136Nd D5/D5-chiral even-even chiral-doublet candidate"
 aliases: [136Nd D5 pair, 136Nd clearest even-even chiral pair]
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-12-19
 status: active
 review_status: unreviewed
 nucleus: 136nd
@@ -28,7 +28,7 @@ Figure 1 shows D5 relative population `8.43%` and D5-chiral `1.9%` relative to t
 
 ## Spin-Parity Evidence
 
-Spin/parity relies on the paper's combined DCO, `R_ac`, angular-distribution and polarization program; its detailed transition-by-transition audit is deferred.
+Lv et al. report the 812.1 keV anisotropy ratio as 1.4(3) and the 1100.5 keV DCO ratio as 2.1(6) with a dipole gate. Both rows carry the same 22⁺ parent and an E2 assignment. The angular observables use different gates.
 
 ## Configuration Assignment
 
@@ -47,5 +47,7 @@ Absolute partner-resolved matrix elements and a D5-specific 3D dynamical calcula
 Common multiquasiparticle rotation or configuration mixing may imitate related ratios. The 3D TAC result shown for D3 cannot be transferred directly to D5.
 
 ## Sources
+
+- [[lv-2018-136nd]] Table I, pp. 9–10 and Fig. 2. At 8355.1 keV the interband to intraband E2 ratio is 0.0706 under the published multipolarities. The authors report 0.2(1) for the weak line and 0.62(20) for the stronger line. The 26⁺ intraband intensity is an upper limit.
 
 - [[petrache-2018-chiral-bands-even-even-136nd]] PE18-2, PE18-5 to PE18-7, PE18-10, PE18-12/14.

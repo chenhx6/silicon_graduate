@@ -3,11 +3,11 @@ type: research-note
 title: "`135Nd` 2025 TiP 扩展：新 `17/2−` 态与同谱系边界"
 aliases: [135Nd 2025 tilted precession extension, same-lineage TiP extension]
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-19
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
-evidence_sources: [lv-2021-tilted-precession-135nd, 135nd-134pr-transition-identity-ledger-20261031, partner-em-interval-loso-audit]
+evidence_sources: [lv-2025-135nd, lv-2021-tilted-precession-135nd, book-casten-nuclear-structure-simple-perspective, 135nd-134pr-transition-identity-ledger-20261031, partner-em-interval-loso-audit]
 created_from: "2026-10-31 primary discovery and full-text reading"
 promotion_target: "post-30-day-nuclear-structure-paper-prospectus"
 scope: 135nd/tilted-precession/same-lineage/transition-identity
@@ -36,8 +36,7 @@ band T。该来源对 P3 有价值，但其反应、阵列和事件谱系与 Lv 
 
 The primary identity is B. F. Lv et al., “Triaxiality and confirmation of low-spin tilted
 precession in `135Nd`,” *Physical Review C* **111**, 054304 (2025), DOI
-`10.1103/PhysRevC.111.054304`. The readable institutional copy is staged at
-`tmp/day31-135nd-2025-lv-extension.pdf`, SHA-256
+`10.1103/PhysRevC.111.054304`. The [accepted manuscript](../../raw/papers/gpt/query/20261219-nd135-versions/lv-2025-nd135-jyvaskyla-accepted.pdf) is archived with [[lv-2025-135nd]]. Its SHA-256 matches the 2026-10-31 copy,
 `d1cfd0c1336f19b8ff18161be0ba6ff123fcb1c273b2dc780bb38ee0d0012dec`.
 
 ## Provisional Reasoning
@@ -52,6 +51,27 @@ The new `17/2−_3` state's apparent decay speed is explained in the paper throu
 non-K-forbidden `752-keV` path; it must not be recorded as a newly measured lifetime. Band T's
 CNS comparison adds a high-spin shape/configuration model layer, not an experimental
 measurement of `γ` or a new independent band structure.
+
+### ND135-E2 两支 E2 能否单独确定投影权重？
+
+**本库推断，2026-12-19。** [[lv-2025-135nd]] 作者稿第 4 页表 I、图 4 和第 5 页 §III.A，接受稿第 5–6 页。新态向 TiP1 与 D1 的光子强度为 1.2(1)、1.5(2)。采用两支均为纯 E2 的假设，得 $R=(1.2/1.5)(907.9/751.8)^5=2.0548$。在两个强度和两个能量的印刷误差相反端点得 1.656–2.578。作者给 2.0(5)。前者仅为敏感性计算，不能替代原误差。751.8 keV 表中缺单列角比和多极性。
+
+用 [[book-casten-nuclear-structure-simple-perspective]] 第一版印刷第 18 页图 1.6 和第 26 页式 (1.15)–(1.17) 的正交混合与幅度相加方法，构造只有两个末态的检验。将到两个基矢的实约化振幅记为 $a,b$，取 $c=\cos\theta,\ s=\sin\theta$，定义 $T=ca-sb$、$D=sa+cb$，依次表示到 TiP1 和 D1 的振幅。两个末态同自旋、同宇称，且来自同一初态。这里的基矢只定义了代数检验，没有按 QTR 逐组态拟合。
+
+取 $D=1$ 作单位，$T=\pm\sqrt R$。由逆变换 $a=cT+sD$、$b=-sT+cD$，任给混合角都会得到两套候选振幅。固定同一基矢相位和旋转矩阵时，不同的相对符号会给出不同的内禀强度分配。
+
+| 假定 $s^2$ | $T/D$ 符号 | 恢复的 $b/a$ | $a^2/(a^2+b^2)$ |
+|---|---|---:|---:|
+| 0.20 | 正 | 0.147 | 0.979 |
+| 0.20 | 负 | −1.839 | 0.228 |
+| 0.30 | 正 | 0.029 | 0.999 |
+| 0.30 | 负 | −2.489 | 0.139 |
+
+四组都恢复原比值且保持 $T^2+D^2=a^2+b^2$。只有另加 $b=0$，才得到 $s^2=1/(1+R)=0.327$。这些是反例中的假设量。[[lv-2021-tilted-precession-135nd]] 第 10 页图 9–10 具有多个投影分量，不能把上述 $s^2$ 当成实验测得的组态概率。单测母态寿命可恢复绝对尺度，仍不能从强度平方得到相对相位。
+
+**可证伪检验。** 先用相同上馈门重取两个分支与协方差，并验证 751.8 keV 的多极性。再从独立观测约束混合角，检验单振幅假设的 $R=\cot^2\theta$。若第二个母态也只耦合同一基矢，两母态修正后的比值必须相同。差异超出联合误差时，该共同选择规则失效。若只给相符的第二个比值，仍需相敏的多步跃迁或独立模型矩阵元来约束相对符号。
+
+[复算脚本](../../system/scripts/nd135_e2_projection_check.py)校验两个版本的原件、刊载比值、回代值及振幅平方和。[计算记录](../../outputs/l4/20261219-nd135-e2-projection.json)保留输入版本和四组条件算例。作者稿与接受稿按一次实验计。
 
 ## Assumptions
 
@@ -110,7 +130,8 @@ or unique static-chirality/wobbling verdict.
 | Date | event | previous state | new state | reason / triggering evidence | target or successor |
 |---|---|---|---|---|---|
 | 2026-10-31 | Lv 2025 primary extension audit | none | provisional same-lineage extension | full institutional PDF read; same JUROGAM II reaction/array as 2021, no new lifetime/Cov | [[post-30-day-nuclear-structure-paper-prospectus]] |
+| 2026-12-19 | 分支与投影反演复核 | provisional | provisional | 两版表 I 及四个条件算例支持衰变偏好，投影权重仍依赖附加假设 | [[lv-2025-135nd]] |
 
-## Human Review
+## Codex Self-Audit
 
-Codex self-audit; `review_status: unreviewed`, `reasoning_status: provisional`.
+P0 为同一母态和 751.8 keV 的 E2 假设。P1 为相位、上门和共同归一的误差。旧记录采用含机构封面的接受稿，正文页码比该 PDF 物理页少 1。查新范围为本库、APS 题录及两版作者稿，未以相同数据验证唯一的微观机制。

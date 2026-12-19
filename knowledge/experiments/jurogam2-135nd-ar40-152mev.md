@@ -3,7 +3,7 @@ type: experiment
 title: "JUROGAM II 135Nd TiP experiment"
 aliases: [135Nd five-neutron JUROGAM II dataset, Lv 2021 135Nd dataset]
 created: 2026-07-04
-updated: 2026-10-15
+updated: 2026-12-19
 status: ai-draft
 review_status: unreviewed
 experiment_id: jurogam2-135nd-ar40-152mev
@@ -16,7 +16,7 @@ evaporation_channel: 5n
 residual_nuclei: [135nd]
 detector_array: JUROGAM II
 data_status: published
-sources: [lv-2021-tilted-precession-135nd, lv-2019-chirality-135nd-reexamined, lv-2025-136pr-tac-covariant-density-functional]
+sources: [lv-2025-135nd, lv-2018-136nd, lv-2021-tilted-precession-135nd, lv-2019-chirality-135nd-reexamined, lv-2025-136pr-tac-covariant-density-functional]
 tags: [fusion-evaporation, jurogam, tilted-precession, a130]
 ---
 
@@ -59,6 +59,9 @@ Triggerless Total Data Readout，100 MHz timestamps；记录约 `5.1×10^10` 个
 - 同一 `5.1×10^10` event pool 也服务相邻 Nd 研究，不能按论文数重复计为独立实验。
 
 ## Sources
+
+- [[lv-2025-135nd]] 第 2–5 页。121 与 613 keV 双门保留 752 与 908 两支，362 与 738 keV 双门选择经 D1 的路径。不能用后一门的两峰面积直接求分支。
+- [[lv-2018-136nd]] 第 2、11 页和 [[lv-bingfeng-2019-chirality-136nd-135nd-thesis]] 第 66 页。[[jyfl-jurogam2-136nd-ar40-152mev]] 记录同次采集的 4n 道，目标线角分布须分道处理。
 
 - [[lv-2021-tilted-precession-135nd]]
 

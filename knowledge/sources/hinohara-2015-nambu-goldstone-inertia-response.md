@@ -3,11 +3,11 @@ type: source
 title: "Hinohara 2015：NG 惯量、零频响应及出版版本核查"
 aliases: [Hinohara 2015 Nambu Goldstone inertia, pairing rotational FAM]
 created: 2026-11-08
-updated: 2026-11-27
+updated: 2026-12-19
 status: active
 review_status: unreviewed
 source_type: journal-article-theory
-reading_depth: skimmed
+reading_depth: read
 title_original: "Collective inertia of the Nambu-Goldstone mode from linear response theory"
 authors: [Nobuo Hinohara]
 journal: Physical Review C
@@ -54,10 +54,8 @@ Eq.(66)字面将B称binding energy并写正曲率，而Fig.4图注比较−Bexp�
 详见[[a130-rewrite-bcs-convention-and-model-hamiltonian-boundaries-20261108]]。
 此单元不扩大其它因子/混合曲率的旧核查范围。
 
-- Completed reading_depth: skimmed，有界公式、版本与数值核查。
-- Covered scope: APS pp. 3,5–10 的实/虚 QRPA 分块、NG 零频响应、
-  共轭坐标、IB、平移和配对应用；与 arXiv v1 的相应公式对读。
-  总控直接核出版 pp. 3,5–6,8–10，Terra 独立推导定义与因子。
+- Completed reading_depth 为 read。初次为选段核对，2026-11-27 已记录刊本通读，本轮核对出版原件、公式和下述算例后同步状态。
+- Covered scope 包括 APS 全文主线和第 3–11 页的实、虚 QRPA 分块、NG 零频响应、共轭坐标、IB、平移和配对应用。与 arXiv v1 的相应公式对读，使用刊本编号。
 - Not covered: 全文全部 PQ 展开重推、作者生产代码、全部基底收敛、
   130Xe 参考态和约束族的独立再计算、所有历史引用与完整勘误库穷尽搜索。
 
@@ -156,6 +154,16 @@ P2/P3：没有用户逐项审核事件；citation key 不猜测；原件不进�
 - 路径 `raw/papers/gpt/query/20261108-r2-t05-response-definitions/aps-publication.pdf`
 - SHA-256 `764d644a2349235027e15c320d78f15fcd7d8fd264ebe6412fd2b80e1a625f86`
 - 实读 通读 PDF 第 1–13 页所给文本，覆盖 §§I–VIII、式 (1)–(82) 的正文脉络、表 I、图 1–6 图注、致谢和参考文献 [1]–[73]。关键定义与数值已按页定位。排版字符、曲线和完整推导未逐项核验。
+
+## 2026-12-19 零频取值和两条质量路径的校核
+
+本节为原刊式 (51)–(60)、(76)–(82) 及表 I 的条件复算。正负号沿原刊，所有比较共享原作者的 HFB 参考态。
+
+1. **零频和展宽。** 第 5 页式 (52) 把守恒生成元的严格零频值与非零频值分列。对近似对称的有限伪能量 $\Omega$，第 6 页式 (59) 在 $\omega=i\gamma$ 给 $-S(P,i\gamma)/M\simeq\Omega^2/(\Omega^2+\gamma^2)$。只看该单模项，取表 I 的 20 壳 $\Omega=0.146$ MeV，若人为令 $\gamma=\Omega$，只余零频值的一半。这个条件算例说明为什么不能以展宽谱中心读静态惯量。
+2. **平移检验。** 第 8 页表 I 的 ²⁶Mg、20 壳结果按表头比较 $1/(2m)$，动量路线 20.73666 与精确参照 20.73553 的相对差约 0.00545%。伪模能量仍为 0.146 MeV。静态值接近与伪模严格归零是两项不同检验。
+3. **¹³⁰Xe 的交叉项。** 以第 10 页印出的 $J_{nn},J_{np},J_{pp}$ 构造 $C_{ij}=1/J_{ij}$。固定 $A$ 时 $(\Delta N,\Delta Z)=(d,-d)$，故 $d^2$ 系数为 $(C_{nn}-2C_{np}+C_{pp})/2=0.4497$ MeV。固定 $T_z$ 时两增量均为 $\Delta A/2$，对应 $(\Delta A)^2/4$ 的系数为 $-0.02248$ MeV。第 10 页式 (81)、(82) 下文字分别报 0.44、−0.02 MeV，第一项有约 0.010 MeV 的印值差，保留原文和复算值。去掉交叉项会把两个系数都改成约 0.214 MeV，故不能在两个方向上套用相同的标量惯量。
+
+这些比较只检验刊表和局域二次型。第 11 页图 6 的参照来自同一模型与外部质量数据。向空间转轴迁移时改用 [[petrik-kortelainen-2018-rotational-tv-inertia]] 的角动量生成元，不能把配对规范角的曲率代入 ⁸²Kr 高自旋带的能量差。
 
 ## 相关研究与核验线索
 

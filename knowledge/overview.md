@@ -9,7 +9,7 @@ updated: 2026-12-19
 
 ## 2026-12-19 集体运动的竞争解释
 
-[[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 对照同次采集的不同能带、独立衰变数据及混合比误差。查 ¹⁴²Sm、¹⁴³Eu、⁷⁹Se 的寿命界限与后续原件，见 [[collective-spectroscopy-reading-priorities-20261219]]。
+[[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 对照同次采集的不同能带、独立衰变数据及混合比误差。查 ¹⁴²Sm、¹⁴³Eu、⁷⁹Se 的寿命界限及 14 项补读材料，见 [[collective-spectroscopy-reading-priorities-20261219]]。¹³⁵Nd 的同母态分支反演见 [[135nd-2025-tipped-precession-same-lineage-extension]]，¹³⁶Nd 的 22⁺ 母态核验见 [[lv-2018-136nd]]。
 
 ## 2026-12-18 实验统计
 

@@ -1,0 +1,45 @@
+{
+  "doi": "10.1103/PhysRevC.111.054304",
+  "pdf_sha256_relative_to_query": {
+    "20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf": "a547df2ecb34e72658fb7bde038f405726869d4767263a5f1dddff21f7e226c4",
+    "20261219-nd135-versions/lv-2025-nd135-jyvaskyla-accepted.pdf": "d1cfd0c1336f19b8ff18161be0ba6ff123fcb1c273b2dc780bb38ee0d0012dec"
+  },
+  "script_sha256": "ce5ca9df8bc35b603ed8a94dd5ae6fdc9f5885d1f02fa3d7cb630f82d0560345",
+  "B_E2_TiP1_over_D1": 2.054794812279669,
+  "opposite_marginal_endpoints": [
+    1.6559158245887482,
+    2.577879205064151
+  ],
+  "intensity_ratio_at_equal_B_E2": 0.3893332780573108,
+  "single_amplitude_required_sin_squared": 0.3273542288274808,
+  "examples": [
+    {
+      "assumed_sin_squared": 0.2,
+      "relative_sign": 1,
+      "amplitude_to_B_over_A": 0.14651085480018675,
+      "fraction_of_intrinsic_strength_to_A": 0.978985651465255,
+      "recovered_ratio": 2.054794812279669
+    },
+    {
+      "assumed_sin_squared": 0.2,
+      "relative_sign": -1,
+      "amplitude_to_B_over_A": -1.8391103633399428,
+      "fraction_of_intrinsic_strength_to_A": 0.2281892739417681,
+      "recovered_ratio": 2.054794812279669
+    },
+    {
+      "assumed_sin_squared": 0.3,
+      "relative_sign": 1,
+      "amplitude_to_B_over_A": 0.02949226130224156,
+      "fraction_of_intrinsic_strength_to_A": 0.9991309624065102,
+      "recovered_ratio": 2.0547948122796695
+    },
+    {
+      "assumed_sin_squared": 0.3,
+      "relative_sign": -1,
+      "amplitude_to_B_over_A": -2.4889731138753954,
+      "fraction_of_intrinsic_strength_to_A": 0.13898565453150521,
+      "recovered_ratio": 2.054794812279668
+    }
+  ]
+}

@@ -3,7 +3,7 @@ type: project
 title: "手征与形状共存：134Pr/135Nd/136Nd逐伙伴竞争解释矩阵"
 aliases: [chirality shape-coexistence companion matrix]
 created: 2026-10-26
-updated: 2026-10-27
+updated: 2026-12-19
 status: active
 review_status: unreviewed
 confidentiality: public
@@ -30,7 +30,7 @@ tags: [chirality, shape-coexistence, band-mixing, companion-observables]
 
 以两能级混合为条件例：
 
-$$\Delta E_{\rm obs}=\sqrt{(E_1-E_2)^2+4|V|^2}\ge2|V|.$$
+$$\Delta E_{\mathrm{obs}}=\sqrt{(E_1-E_2)^2+4|V|^2}\ge2|V|.$$
 
 固定未扰动能差下，level repulsion使间隙增加；不能把斥力本身说成压缩能隙。随spin接近的未扰动轨迹可形成窄gap，测一个gap仅给条件|V|上界，不独立确定V或混合角。
 
@@ -129,7 +129,7 @@ $$B(M1; I \to I-1) = \frac{0.05632 \times I_\gamma}{E_\gamma^3 \tau (1+\alpha)} 
 当实验缺乏线偏振或多角度角关联而粗糙假定 $\delta = 0$ 时，$B(M1)$ 被系统性虚假高估 $\Delta B(M1)/B(M1) = \delta^2$，而带间 $B(E2)$ 被强制归零；若角分布分析由于二次方程双解误选大模值根（如 $^{135}\text{Pr}$ 中 $\delta_1 = -1.54$ 对决 $\delta_2 = -0.37$），比值 $B(M1)/B(E2) \propto 1/(\delta^2 E_\gamma^2)$ 将发生高达 $(1.54/0.37)^2 = 17.3$ 倍的人为畸变，直接将普通的单粒子磁偶极跃迁误判为集体声子摆动（Wobbling）或伪造手征对称带间电磁交错。
 
 吸收 raw/writing/pado/（Chen et al., 2026）的概率密度映射法（PDM / P-ADO，详见研究笔记 [[pado-probability-density-mapping-mixing-ratios]]）：
-1. **消除预设自旋取向度 $\sigma/I \approx 0.3$ 的人为偏差**：通过参数空间 $(\xi, \sigma/I)$（其中 $\xi = \arctan\delta \in (-90^\circ, +90^\circ)$）向可观测量空间 $(R_{\rm ADO}, P)$ 的响应函数映射，结合变换雅可比行列式 $J(\xi, \sigma/I) = \det [\partial(R_{\rm ADO}, P)/\partial(\xi, \sigma/I)]$ 严格实现局部测度守恒变换 $f_{\mathcal P}(\xi, \sigma/I) = f_{\mathcal O}[F(\xi, \sigma/I)] \cdot |J|$；
+1. **消除预设自旋取向度 $\sigma/I \approx 0.3$ 的人为偏差**：通过参数空间 $(\xi, \sigma/I)$（其中 $\xi = \arctan\delta \in (-90^\circ, +90^\circ)$）向可观测量空间 $(R_{\mathrm{ADO}}, P)$ 的响应函数映射，结合变换雅可比行列式 $J(\xi, \sigma/I) = \det [\partial(R_{\mathrm{ADO}}, P)/\partial(\xi, \sigma/I)]$ 严格实现局部测度守恒变换 $f_{\mathcal P}(\xi, \sigma/I) = f_{\mathcal O}[F(\xi, \sigma/I)] \cdot |J|$；
 2. **辨识 Outside 构型与全局折叠多解**：当各向同性点 $\mathbf{o}_0 = (1, 0)$ 位于响应曲线外部时，曲面在投影面发生全局折叠，同一对实验可观测量对应两个合法的参数解分支；通过对 $\sigma/I$ 连续边缘化积分，输出包含完整多峰结构的 68% 最高密度区间（HDI）与等尾区间；
 3. **对手征双重带与共存带的裁决要求**：在 $^{134}\text{Pr}$、$^{135}\text{Nd}$、$^{136}\text{Nd}$ 与 $^{133}\text{Ce}$ 等候选体系中，必须使用 P-ADO 或联合康普顿散射线偏振度明确排除大模值 $E2$ 污染分支，严格分离纯 $M1$ 磁偶极与集体 $E2$ 成分，否则无论能级多么近简并，其带间电磁跃迁几率均断裂于 Rung 1，无法用于支持或否定手征双重带对称性。
 
@@ -173,7 +173,7 @@ $$\sigma_\pm^2=\frac{A+B\pm\sqrt{(A-B)^2+4ABc^2}}2,
 
 D5-C20+、Ei7543.0的带内611.4与跨D5的1021.2两E2可作条件同parent比：
 
-$$\frac{B(E2)_{\rm out}}{B(E2)_{\rm in}}
+$$\frac{B(E2)_{\mathrm{out}}}{B(E2)_{\mathrm{in}}}
 =\frac{0.6}{0.21}\left(\frac{611.4}{1021.2}\right)^5\simeq0.21979.$$
 
 源Fig5.6/Table5.1支持其parent/端点与E2赋值，计算仍要求相对photonresponse可比/已正确修正。τ、commonreference和E2常数消去，完整totalBR不是此比的必要输入；gate/Cov未知则不报CI/absoluteB或phase，不用该数独断模式。其它混合行如672.5不能擅当E2crossover，未知出口也不删掉后重归一。
@@ -182,7 +182,9 @@ $$\frac{B(E2)_{\rm out}}{B(E2)_{\rm in}}
 
 033沿同一原表补一个实际相邻母态：[[lv-bingfeng-2019-chirality-136nd-135nd-thesis]] TH19-D25P-006–008，D5-C21+/7927.1的714.1(.18(4))与1060.7(.8(4))分别到C19+/D519+，两路E2给条件R21=.61468102。与R20=.21978857的中心双比2.79669未含Cov/响应或coverage，不是显著性、确定trend或模式排他；仍是同campaign。它提供向同一冻结模型索取四条指定E2输出的理由，当前PRM未交这两个比的预测。
 
-20+没有第三条打印E2可作冗余，330是M1。18+所选三个E2仅为子集，951.8 E2及1330.5上限等仍须保；同输入算出的第三比/cycle只是代数冗余。20与21属于不同Ji/Jf块，不能拼成同spin的完整2×2矩阵或sum rule。22+的812.1/1100.5行Ei印8355.1/8355.9不一，先隔离而不合并或推造R22。root原表视觉和Fraction复算见thesis-e2-paired-ratios-root-033.json，连续逻辑及输入已在本页/源页，不只在output。
+20+没有第三条打印E2可作冗余，330是M1。18+所选三个E2仅为子集，951.8 E2及1330.5上限等仍须保；同输入算出的第三比/cycle只是代数冗余。20与21属于不同Ji/Jf块，不能拼成同spin的完整2×2矩阵或sum rule。此前因学位表 22⁺ 的 812.1、1100.5 两行初态能量印为 8355.1、8355.9 而搁置。root原表视觉和Fraction复算见thesis-e2-paired-ratios-root-033.json，连续逻辑及输入已在本页/源页，不只在output。
+
+2026-12-19 回读 [[lv-2018-136nd]] 表 I 第 9–10 页及图 2，两行均为 8355.1 keV，两末态能差闭合。现在可按同母态、纯 E2 条件取 R22 = (0.2/0.62)(812.1/1100.5)⁵ = 0.0706。跨带强度 0.2(1)，协方差未知。数据仍与学位论文同源，20⁺、21⁺、22⁺ 代表三个初态，不能由三个比值拼合完整矩阵。
 
 ### 四条真实线的联合响应合同
 
