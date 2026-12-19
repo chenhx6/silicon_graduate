@@ -1,0 +1,87 @@
+{
+  "question": "135Nd near-line gate identity and erratum propagation",
+  "script_sha256": "cad2c67785aae9213a5ef6276960601d5acd4fb18ad16fb972fc0ffca731c940",
+  "input_sha256": {
+    "lv2019_vor": "450a3032d7fecfdbc16f5a848be3d63842a536b0508dda73f3de55270fbf2066",
+    "lv2021_tip": "e28bc232617af4d6ee83d95d267b2e7acd24eddb0d03cc1592124d31e9871150",
+    "erratum": "ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8",
+    "lv2025_author": "a547df2ecb34e72658fb7bde038f405726869d4767263a5f1dddff21f7e226c4",
+    "lv2025_accepted": "d1cfd0c1336f19b8ff18161be0ba6ff123fcb1c273b2dc780bb38ee0d0012dec"
+  },
+  "near_line_separations_keV": {
+    "566.8_vs_566.0": 0.8,
+    "709.3_vs_708.9": 0.4
+  },
+  "same_parent_gate_sum_keV": {
+    "566.0_plus_709.3": 1275.3,
+    "566.8_plus_708.9": 1275.7
+  },
+  "erratum_facts": {
+    "D1_709_3_keV": "unchanged",
+    "D3_566_2_to_566_0_keV": true,
+    "D6_841_4_to_841_2_keV": true,
+    "D6_998_1_to_997_5_keV": true,
+    "D6_new_lines_keV": [
+      558.9,
+      953.2
+    ]
+  },
+  "rows": [
+    {
+      "label": "2021 TiP1 15/2- -> 13/2- TiP1",
+      "parent": 1127.1,
+      "gamma": 410.2,
+      "daughter": 716.9,
+      "closure_residual_keV": -1.1368683772161603e-13
+    },
+    {
+      "label": "2021 TiP1 15/2- -> 13/2- D1",
+      "parent": 1127.1,
+      "gamma": 566.8,
+      "daughter": 560.3,
+      "closure_residual_keV": 0.0
+    },
+    {
+      "label": "2021 alternate 1836 -> 1270",
+      "parent": 1836.0,
+      "gamma": 566.0,
+      "daughter": 1270.0,
+      "closure_residual_keV": 0.0
+    },
+    {
+      "label": "2019/erratum D1 1269.8 -> 560.5",
+      "parent": 1269.8,
+      "gamma": 709.3,
+      "daughter": 560.5,
+      "closure_residual_keV": 0.0
+    },
+    {
+      "label": "2019/2021 alternate 1269.3 -> 560.4",
+      "parent": 1269.3,
+      "gamma": 708.9,
+      "daughter": 560.4,
+      "closure_residual_keV": 0.0
+    },
+    {
+      "label": "2025 new state -> TiP1",
+      "parent": 1468.4,
+      "gamma": 751.8,
+      "daughter": 716.6,
+      "closure_residual_keV": 1.1368683772161603e-13
+    },
+    {
+      "label": "2025 new state -> D1",
+      "parent": 1468.4,
+      "gamma": 907.9,
+      "daughter": 560.5,
+      "closure_residual_keV": 1.1368683772161603e-13
+    }
+  ],
+  "interpretation_boundary": [
+    "All listed energy closures are consistent at printed precision.",
+    "The 566.0/566.8 and 708.9/709.3 pairs are distinct printed lines with separations below or near typical unresolved gate-scale concerns.",
+    "No public gate widths, peak-shape covariance, or transfer weights were used, so contamination fractions are not inferred.",
+    "The 751.8/907.9 ratio remains conditional on comparable response and pure-E2 assignments.",
+    "The DOI fetch for the 2025 final publication reused the archived author manuscript, so it added no independent final-layout evidence."
+  ]
+}

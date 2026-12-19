@@ -136,6 +136,22 @@ $$
 
 [第二母态复算脚本](../../system/scripts/nd135_second_parent.py)与[数值回执](../../outputs/l4/20261219-nd135-second-parent.json)记录输入哈希、回代、负对照和端点检验。
 
+## 2026-12-20 近能门线身份审计
+
+新增脚本 `system/scripts/nd135_gate_identity_audit.py` 固定 2019 VoR、2021 TiP、2021 勘误、2025 作者稿和接受稿五个输入哈希，并复算近能路径。
+
+- 2021 表 I 的 TiP1 15/2− 母态为 1127.1→716.9 的 410.2 keV 和 1127.1→560.3 的 566.8 keV。
+- 同一 2021 表还列出 1836.0→1270.0 的 566.0 keV。
+- 2019/勘误路径保留 1269.8→560.5 的 709.3 keV。2021 表另列 1836.0→1127.1 的 708.9 keV。
+- 566.0/566.8 相差 0.8 keV，709.3/708.9 相差 0.4 keV。四条路径的印刷能量均各自闭合，不能以能量闭合消除近线混入。
+- 勘误明确 709.3 保持不变，566.2 改为 566.0，D6 的 841.4→841.2、998.1→997.5，并新增 558.9 与 953.2。
+
+公开论文没有给出这两组近线的门宽、峰形协方差或响应转移权重。因而 709 门可能同时响应两条不同路径的判断仍是风险边界，不能估计污染比例，也不能直接改写 751.8/907.9 的作者比值。2025 DOI 获取器复用了已归档作者稿，未新增 APS 最终排版的独立证据。
+
+## Reproducibility
+
+复算入口为 `python3 -B system/scripts/nd135_gate_identity_audit.py`，回执为 `outputs/l4/20261220-nd135-gate-identity-audit.json`。
+
 ## Assumptions
 
 The `752/908` ratio is kept as the paper's reduced-transition-probability ratio under its

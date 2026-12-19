@@ -10,6 +10,11 @@ updated: 2026-12-19
 - ¹³¹Xe Lönnroth 1983、Irving 1979、Kaya 2018 全文已合法取得、留档并通过 archive gate。Lönnroth 表 IV 给出 794.6 keV 的 `A2/A0=-0.71(2)`、`A4/A0=-0.09(4)`、`alpha_K×10^3=1.7(7)`、M1，图 8 接到 1600.6 keV `17/2−`。Kaya 2018 独立 AGATA/PRISMA 数据重复观察约 794 keV 弱线并按 `17/2−→15/2−` 放置。Irving 全文未覆盖目标线。已更新 [[lonnroth-1983-xe-quasiparticle-states]]、[[irving-1979-131xe-spectroscopy-scope]]、[[kaya-2018-131xe-high-spin]]、[[131xe-1601-parity-version-boundary]] 和 [[131xe-low-spin-partner-crosswalk]]。
 - ¹⁹⁰Tl Madiba 2008 原件复核完成。表 6.3 将 1095.0 keV 列为 `12−→11−`, M1/E2，`R_DCO(D)=1.01(6)`, `A_P=-0.03(2)`。这与 Pal 2025 不同 campaign 的 `11+→11−`, E1 直接冲突。已更新 [[madiba-2008-190tl-dco-polarization-thesis]] 和 [[tl190-1095-parity-gates]]，当前保留未裁决双来源状态。
 
+### ¹³⁵Nd 近能门身份审计（2026-12-20）
+- `system/scripts/nd135_gate_identity_audit.py` 固定 2019 VoR、2021 TiP、2021 Erratum、2025 作者稿和接受稿 SHA-256，回执 `outputs/l4/20261220-nd135-gate-identity-audit.json`。
+- 确认 566.0/566.8 相差 0.8 keV，708.9/709.3 相差 0.4 keV，且各自能量闭合。勘误确认 709.3 不变、566.2→566.0。
+- 公开材料缺门宽、峰形协方差和转移权重，不能估算门混入比例，也不能把 751.8/907.9 比值升格为无条件绝对电磁矩阵。
+
 ### 当前优先级
 - P0：¹³¹Xe 794.6/794.8 keV 的历史转换电子原始归一、2020 E1 版本来源和 2023 修订说明。
 - P0：¹⁹⁰Tl 1095 keV 的共同对象确认、门顺序和独立响应合同。
