@@ -10478,3 +10478,9 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 发布preflight全库归档零失败；旧0.1.1清单五项工作路径已以原哈希一致的HEAD字节快照修复，原清单／期望哈希未改。软件与知识已发布稳定指针为 `main + pdm: finalize 0.1.2 and two-geometry deterministic recovery`；Git精确身份及最终结果写任务回执。
 
 - 主体48个源码／知识／计划／验收文件已非force推送origin/main，提交后核对范围与状态通过；G00–G08全部完成。交付回执 `outputs/plans/20261120-pdm-three-mode-rewrite/delivery/0.1.2/acceptance.json`，收尾主题 `main + pdm: reconcile 0.1.2 delivery and final report`；精确身份只写任务回执。
+
+## 2026-12-20 · P–ADO 中文期刊文章初稿
+
+已按用户收窄的研究范围生成 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/article_20261220/article.pdf`。文章定位为当前四组确定中心注入的可行性分析，比较 Likelihood/Profile-RMI 与 PDM/Integral-HDI/ETI。只讨论 125/90、26/90、整数/半整数自旋和 sigma/I=0.3、0.6。文章没有把 26/90 写成普遍优势，也没有延伸到探测角优化、联合角组或连续 sigma/I 规律。
+
+文章数据由 `build_article_data.py` 从 `analysis/results/study_20261219/centers.csv` 生成 `article_results.csv` 和 `article_checks.json`。Parallel CLI 当前缺失，因此没有声称完成 research-lookup 规定的系统文献包。外部背景仅采用本地已核验来源和少量可核查基础文献。
