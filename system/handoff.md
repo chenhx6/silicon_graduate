@@ -9,6 +9,7 @@ updated: 2026-12-20
 - ⁸²Kr Meyer 1983 原件逐表和图注核读完成。表 I 将 1395.14 keV 拆成 2171→776 的 35.1(2) 与 2656→1474 的 1.3(1)，邻级项约占 3.6%。图 2(b) 明确记录 GAMANAL 分离 697/698 keV 峰，图 2(c) 为 777-keV 门谱。已更新 [[meyer-1983-82kr-spectroscopy]]、[[kr82-critical-point-antimagnetic-rotation-and-wobbling]]、[[kr82-2172-lifetime-and-e0]] 和 `system/scripts/kr82_e2_branch_comparison.py`。
 - ¹³¹Xe Lönnroth 1983、Irving 1979、Kaya 2018 全文已合法取得、留档并通过 archive gate。Lönnroth 表 IV 给出 794.6 keV 的 `A2/A0=-0.71(2)`、`A4/A0=-0.09(4)`、`alpha_K×10^3=1.7(7)`、M1，图 8 接到 1600.6 keV `17/2−`。Kaya 2018 独立 AGATA/PRISMA 数据重复观察约 794 keV 弱线并按 `17/2−→15/2−` 放置。Irving 全文未覆盖目标线。已更新 [[lonnroth-1983-xe-quasiparticle-states]]、[[irving-1979-131xe-spectroscopy-scope]]、[[kaya-2018-131xe-high-spin]]、[[131xe-1601-parity-version-boundary]] 和 [[131xe-low-spin-partner-crosswalk]]。
 - ¹⁹⁰Tl Madiba 2008 原件复核完成。表 6.3 将 1095.0 keV 列为 `12−→11−`, M1/E2，`R_DCO(D)=1.01(6)`, `A_P=-0.03(2)`。这与 Pal 2025 不同 campaign 的 `11+→11−`, E1 直接冲突。已更新 [[madiba-2008-190tl-dco-polarization-thesis]] 和 [[tl190-1095-parity-gates]]，当前保留未裁决双来源状态。
+- ¹⁹⁰Tl 1095 keV 响应合同于 2026-12-20 重新回放。固定 `sigma/J=0.3`、157°/90°、相对方位平均和 `delta_272=0.078` 时，`11+` 与 `11−` 候选的 `sqrt_chi2`、混合比、DCO 和模型偏振逐项相同。扫描混合门 `delta_272` 从 −0.078 至 0.13 仍保持退化。回执为 `outputs/l4/20261220-tl190-1095-response-contract-audit.json`，这验证了简化响应合同没有宇称区分力。
 
 ### ¹³⁵Nd 近能门身份审计（2026-12-20）
 - `system/scripts/nd135_gate_identity_audit.py` 固定 2019 VoR、2021 TiP、2021 Erratum、2025 作者稿和接受稿 SHA-256，回执 `outputs/l4/20261220-nd135-gate-identity-audit.json`。
