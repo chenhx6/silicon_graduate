@@ -1,0 +1,28 @@
+{
+  "input_sha256": "636b96d52f8f6df7bf03f52b7c826ab34711d22478f5f77690d61f599b104159",
+  "feeders_keV": [
+    1173.0,
+    1354.0,
+    1740.0,
+    1853.0
+  ],
+  "relative_intensity_percent": [
+    3.2,
+    2.9,
+    2.4,
+    1.9
+  ],
+  "RDCO": [
+    0.9,
+    0.88,
+    0.96,
+    0.86
+  ],
+  "published_relation": "four feeders are reported mutually non-coincident and coincident with the lower QB1 cascade",
+  "inference_boundary": [
+    "placement supports parallel feeding into the 16+ level",
+    "absence of mutual coincidence does not prove independent parent states",
+    "no per-feeder sidefeeding covariance or event counts are published"
+  ],
+  "scope": "published coincidence statement and table audit only"
+}
