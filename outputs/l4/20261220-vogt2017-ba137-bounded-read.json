@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "Vogt 2017 137Ba bounded full-source promotion",
+  "source_identity": {
+    "osti": {
+      "path": "raw/papers/gpt/query/20261106-vogt2017-ba137-rstat/vogt2017-osti.pdf",
+      "sha256": "1cd82bd29db800728593c181bf8e720576ec5fc113d1e354dc7d4c388e0f6c1c",
+      "size": 999851
+    },
+    "accepted": {
+      "path": "raw/papers/gpt/query/20261106-vogt2017-ba137-rstat/vogt2017-accepted.pdf",
+      "sha256": "5a17b3fdd5c08c4e27284bc59f1d3e6e7ef9821746069057caf8b2745a12680b",
+      "size": 927517
+    },
+    "source": {
+      "path": "knowledge/sources/vogt-2017-135xe-137ba-isomers-high-spin.md",
+      "sha256": "61d2759f57166d7dbf4ac3bba3e4e06a4d043189fa026d35ca8db58948407f69",
+      "size": 14262
+    }
+  },
+  "locators": {
+    "state_identity": "accepted manuscript PDF pp.8-9 Fig.6/Table II",
+    "isomer_lifetime": "accepted manuscript PDF p.9 Fig.7 and Sec.III B",
+    "E2_table": "accepted manuscript PDF pp.13-14 Table III"
+  },
+  "findings": [
+    "2229.8-keV tentative 15/2- candidate decays through 1568.2 keV to 661.7-keV 11/2- isomer",
+    "589(20) ns belongs to the upstream 2349.9-keV 19/2- state",
+    "0.46(3) W.u. belongs to the 19/2- -> 15/2- E2 transition",
+    "Table II has no independent I_gamma for 120.1 or 1568.2 keV and the 274.5-keV equals-100 normalization cannot be transferred to the target line",
+    "the target 2229.8-keV 15/2- -> 11/2- absolute E2 denominator remains unavailable"
+  ],
+  "limits": [
+    "accepted manuscripts are one publication lineage, not independent experiments",
+    "no event-level data or full fit package was recovered"
+  ],
+  "status": "bounded-read-source-promotion"
+}
