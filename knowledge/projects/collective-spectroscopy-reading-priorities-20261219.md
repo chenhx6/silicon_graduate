@@ -69,6 +69,10 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 - [[eu143-same-spin-bound]] 将 ¹⁴³Eu `43/2` 两带的 `Delta B(M1)` 限制为不超过 2.45 μN²，单侧寿命界不足以证明额外质子顺排。
 - [[se79-e1-shared-moment]] 将 ⁷⁹Se `11/2−` 两条 E1 支路的共享内禀矩检验写成条件反证，中心比 0.891，印刷边际范围 0.671–1.154。
 
+## Cross-Mass Octupole Calibration
+
+[[karmakar-2025-2026-98mo-octupole-preview]] 提供了 A≈100 区更完整的八极候选对照。⁹⁸Mo 发现三条 E3 候选线并给出 `B(E3)/B(E2)` 和 `B(E1)/B(E2)` 比，但没有直接寿命或绝对 `B(E3)`，两条新 E3 也没有独立 DCO/偏振，关键的高自旋交错 E1 网络未观测。这个案例与 [[se79-e1-shared-moment]]、[[kr82-rh26-d0-k-sensitivity]] 共同建立了边界：相对比值和偶极矩能支持八极关联候选，但静态反射不对称性仍需要绝对跃迁、独立多极性和宇称劈裂的伴随证据。
+
 ## Cross-Nucleus Wobbling Calibration
 
 - [[ba133-wobbling-e2-kinematic-boundary]] 显示 ¹³³Ba 的跨带 E2 比会被 `(E_in/E_out)^5` 运动学因子显著放大，且低能连接未完成多极性测量。该边界直接限制 ⁸²Kr TW2 的相对 E2 解读。
