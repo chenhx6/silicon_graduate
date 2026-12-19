@@ -58,3 +58,7 @@ The decisive missing input is the original gated spectrum and its detection limi
 ## Promotion or Rejection History
 
 2026-12-19，保留为 provisional 条件上界，不把它提升为形状共存的独立证明。
+
+## 2026-12-19 继续核对
+
+表 III/IV 的单侧寿命和强度方向已再次核对。该界只使用 `20−` 的寿命，不把未观测 1121 keV 峰当作零强度测量；它是一个总速率上界。最小实验复核仍是 408.0/385.2 双门重取 1121 keV 区域并报告覆盖定义。
