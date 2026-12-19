@@ -1,0 +1,13 @@
+{
+  "input_sha256": "fb6ea8474676875752ca83399e8f27aa792aa07643c5fa962fe44cab1ae0697b",
+  "factors": {
+    "457.6_vs_646.6": 5.633112470818352,
+    "743.4_vs_600.0": 0.34248650852108387,
+    "812.0_vs_650.0": 0.32869011020740124
+  },
+  "unmeasured_links_keV": [
+    146.3,
+    219.2
+  ],
+  "scope": "kinematic E^5 factor only; no claim about intrinsic matrix elements"
+}
