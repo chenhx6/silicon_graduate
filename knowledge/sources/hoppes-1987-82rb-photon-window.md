@@ -75,6 +75,10 @@ D. D. Hoppes 等，*Applied Radiation and Isotopes* **38**，195–203（1987）
 
 允许弱支按比例 $p$ 计入并加上净偏移 $C$，则 $A=rG+pI_{697}+C$。即使 $p=1$，若采用 Nino 或 INGA 中心分支，分别需 $C=0.335$ 或 0.480。另一项反证是 710.6 行 0.470 高于 Meyer 的 0.38(2) 及 Nino 的 0.358(8)。用 1475 一行作锚时，还须查 698 加 777 的同晶求和。现有数据不足以分解 $p$ 与 $C$。
 
+## Method lineage check
+
+[[schima-hoppes-1979-peak-area-method]] 记录了 Hoppes 所引 CONF-780421 方法论文的在线峰面积评估谱系。它确认方法来源，但没有给出本次 697–698 keV 处理的实际积分窗、双峰拟合参数或协方差。
+
 ## Independent evaluation check
 
 [[lnhb-2015-rb82-evaluation]] independently places Hoppes `1.54(2)` in the 698.37 keV column and leaves 696.86 keV blank. Its `(o)` footnote only records exclusion from the statistical adoption and does not disclose the peak-area reason. This fixes the evaluation-table identity while leaving the 1985 peak integration unresolved. [[pibida-2009-sr82-half-life]] confirms the NIST 776.517 keV monitoring route, but contains no 697/698 keV table or peak fit.

@@ -44,6 +44,7 @@ updated: 2026-12-19
 - [[krane-2011-82br-summing]] — 1395.2 真符合求和和 214.8 上限。
 - [[hoppes-1987-82rb-photon-window]] — 698.3 表行的原始访问边界和峰区缺口。
 - [[lnhb-2015-rb82-evaluation]] — LNHB 对 Hoppes 698.37 keV 数据身份的独立标注。
+- [[schima-hoppes-1979-peak-area-method]] — Hoppes 1987 所引在线峰面积评估方法谱系。
 - [[judge-1987-82rb-normalization]] — 776 keV 绝对发射概率标尺。
 - [[pibida-2009-sr82-half-life]] — NIST 776.517 keV HPGe 监测路线。
 - [[kibedi-spear-2005-e0-evaluation]] — 2171.7 keV 约 2 ps 的旧 E0 汇编。
