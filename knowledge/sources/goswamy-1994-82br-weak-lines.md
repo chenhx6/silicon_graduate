@@ -84,3 +84,19 @@ P0，G94-I、G、P。原表强度的交叉转录可信，新增的 1180.1 强度
 - **Coincidence correction**　§2.2 states that the four-angle coincidence spectra were corrected for miscentering below 1%, chance contributions, and Compton contributions. The same section says that the long-duration spectra were assembled from the directional-correlation spectra gated on 554.4, 698.4, 776.5, and 1044.0 keV.
 - **Gate-list discrepancy**　§3.3.1 adds 619 keV to the list of negative gates, while the preceding gate recipe omits it. Table 3 contains 619–698 and 554–(619)–698 directional-correlation cascades, but the paper does not state which event sort produced the 619 negative gate. This is a reproducibility limitation, not evidence that the negative gate was absent.
 - **Judgment**　The raw XML strengthens the numerical plausibility of the `214.8 + 1180.1` cascade because 1180.1 is directly measured and much stronger than 214.8. It does not establish a direct 214.8–1180.1 coincidence or a true 1395.2 peak area. The source remains a conditional counter-evidence source with low confidence for the absolute placement.
+
+## 2026-12-20 Table III directional-correlation audit
+
+XML 表 3 明确列出的是 619–698、619–698–776、698–776 和 554–(619)–698 keV
+级联，而不是 214.8–1180.1 keV 直接级联。对应的本次方向关联系数为：
+
+| cascade | (A_{22}) | (A_{44}) |
+|---|---:|---:|
+| 619–698 | 0.094(61) | 0.049(84) |
+| 619–698–776 | 0.0001(149) | 0.004(21) |
+| 698–776 | −0.321(33) | 0.254(15) |
+| 554–(619)–698 | −0.020(17) | −0.009(23) |
+
+这些数据可以作为 619/698/776 历史级联和干扰修正的直接控制。表 3 没有给出
+214.8–1180.1 或 214.8–1395.2 的方向关联系数，因而不能从该表推出 214.8 与
+1180.1 的直接符合，也不能把 619–698 的相关性转移到 214.8–1180.1。
