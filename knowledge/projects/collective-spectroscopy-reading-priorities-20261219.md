@@ -71,7 +71,9 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 
 ## Cross-Nucleus Wobbling Calibration
 
-[[pd105-doublet-wobbling-boundary]] 提供了一个比 ⁸²Kr TW2 更完整但仍非闭合的邻核参照。¹⁰⁵Pd 的 Band 3→1 有三条偏振选择的大混合比和相对 E2 比，DCO 小根被偏振排斥；Band 4→2 的低能线没有独立偏振，Band 2→4 的必要连接未观测。这个案例支持把 `polarization-selected branch`、`absolute lifetime` 和 `missing-companion transitions` 分开作为多声子摆动证据门，不能把其相对强度直接迁移到 ⁸²Kr。
+- [[ba133-wobbling-e2-kinematic-boundary]] 显示 ¹³³Ba 的跨带 E2 比会被 `(E_in/E_out)^5` 运动学因子显著放大，且低能连接未完成多极性测量。该边界直接限制 ⁸²Kr TW2 的相对 E2 解读。
+- [[pd105-doublet-wobbling-boundary]] 显示 ¹⁰⁵Pd 的 DCO 小根由联合偏振 `chi²` 选出，但论文没有给出把小根实验上严格排除的联合置信域。该案例限制将 ⁸²Kr 1271.1 keV DCO 反演当作唯一选根。
+- ⁸²Kr TW2 仍需本核的逐角门谱、邻线分峰、混合比和绝对寿命，邻核只能提供证据合同和反例设计。
 
 ## Next Actions
 
