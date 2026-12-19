@@ -82,6 +82,8 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 - [[ba133-wobbling-e2-kinematic-boundary]] 显示 ¹³³Ba 的跨带 E2 比会被 `(E_in/E_out)^5` 运动学因子显著放大，且低能连接未完成多极性测量。该边界直接限制 ⁸²Kr TW2 的相对 E2 解读。
 - [[pd105-doublet-wobbling-boundary]] 显示 ¹⁰⁵Pd 的 DCO 小根由联合偏振 `chi²` 选出，但论文没有给出把小根实验上严格排除的联合置信域。该案例限制将 ⁸²Kr 1271.1 keV DCO 反演当作唯一选根。
 - ⁸²Kr TW2 仍需本核的逐角门谱、邻线分峰、混合比和绝对寿命，邻核只能提供证据合同和反例设计。
+- [[nomura-2022-questioning-wobbling-ibfm]] 提供 ¹⁰⁵Pd 的 γ-soft IBFM 竞争模型。模型给出的混合比不等同于 Timár/Karmakar 的偏振选大根，且作者保留 wobbling 与 IBFM 替代解释的开放性。该结果限制把邻核偏振选根直接迁移到 ⁸²Kr。
+
 
 ## Next Actions
 
