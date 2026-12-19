@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "AMR cross-mass transfer contract 104Pd versus 82Kr QB2",
+  "source_identity": {
+    "pd_source": {
+      "path": "knowledge/sources/rather-2014-104pd-antimagnetic-arxiv-full.md",
+      "sha256": "71e521c1f5a7b54417b18ab493c56fde77fd5ddf320ae0dcb7d98807799cdad5",
+      "size": 6916
+    },
+    "pd_raw": {
+      "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-arxiv1402.3422v1.pdf",
+      "sha256": "b4a74c3f549860e857b83ba87e39a34a14ad2ed30c402a981e681826f01b7e3b",
+      "size": 151505
+    },
+    "kr_source": {
+      "path": "knowledge/sources/rajbanshi-2024-82kr-antimagnetic-rotation.md",
+      "sha256": "53d9e37444770989bc74a470f0fd3492b401ea8a2e6b9dbe9e704415b886cf99",
+      "size": 15876
+    },
+    "kr_raw": {
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2024-82kr-antimagnetic-rotation.pdf",
+      "sha256": "636b96d52f8f6df7bf03f52b7c826ab34711d22478f5f77690d61f599b104159",
+      "size": 844918
+    }
+  },
+  "shared_observable_layer": [
+    "both experiments use DSAM/lineshape information and report E2 collectivity through B(E2)",
+    "both compare the evolution of electromagnetic strength with angular momentum"
+  ],
+  "pd104_direct_layer": [
+    "Rather 2014 Table 1 gives B(E2) at I=16,18,20,22,24,26",
+    "Rather 2014 gives J(2)/B(E2) through I=24 and a finite-difference peak near I=20",
+    "the 26+ point includes a top-state effective-lifetime/feeding condition"
+  ],
+  "kr82_direct_layer": [
+    "Rajbanshi 2024 gives finite B(E2) only for 10+,12+,14+",
+    "16+ has a lifetime upper limit and B(E2) lower limit",
+    "GTT statistics are sufficient only for 10+,12+ and 14+,16+ sidefeeding is extrapolated",
+    "four high-energy feeders lack per-line counts and joint sidefeeding covariance"
+  ],
+  "transferable": [
+    "DSAM stopping, sidefeeding and line-shape sensitivity must be part of the evidence contract",
+    "a falling B(E2) trend can be described as an observed trend when the state-level lifetime input is direct"
+  ],
+  "not_transferable": [
+    "Rather 104Pd absolute B(E2) values cannot fill the missing 82Kr 16+ lifetime",
+    "effective quadrupole moments, configurations, core inertia and sidefeeding parameters cannot be moved between nuclei",
+    "the 104Pd 26+ point does not supply an independent 82Kr 16+ endpoint test"
+  ],
+  "status": "method-control-only"
+}
