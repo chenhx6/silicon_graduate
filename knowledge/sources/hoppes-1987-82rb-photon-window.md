@@ -83,6 +83,12 @@ D. D. Hoppes 等，*Applied Radiation and Isotopes* **38**，195–203（1987）
 
 [[lnhb-2015-rb82-evaluation]] independently places Hoppes `1.54(2)` in the 698.37 keV column and leaves 696.86 keV blank. Its `(o)` footnote only records exclusion from the statistical adoption and does not disclose the peak-area reason. This fixes the evaluation-table identity while leaving the 1985 peak integration unresolved. [[pibida-2009-sr82-half-life]] confirms the NIST 776.517 keV monitoring route, but contains no 697/698 keV table or peak fit.
 
+## 2026-12-20 full-text recovery recheck
+
+按 DOI `10.1016/0883-2889(87)90088-8` 重新尝试出版社全文获取。合法获取到题录/元数据响应，ScienceDirect PDF 端点返回 HTTP 403，未取得完整刊版、Table 6 原始页影像、697–698 keV 通道谱或峰拟合协方差。实际响应和 SHA-256 保存在 `raw/papers/gpt/query/20261220-kr82-hoppes-full/manifest.json`。NBS 报告号 PB89-161558 的目录记录只确认作品身份和 NBS 报告存在，不能替代原始表格。
+
+因此本页继续只使用已归档的出版商 XML、首页影印和独立评价转录，并明确保留 698.3 行的峰区定义缺口。
+
 ## Knowledge Impact and Learning Decision
 
 对 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 的 KR82-0PLUS，优先复查原谱的总面积、重心和宽度。完整合峰假设的重心约 697.85 keV，若沿用 776 处的宽度并取同宽高斯，两峰合成方差对应的高斯宽度约 2.19 keV。此为二阶矩等效值，实际非高斯峰的半高全宽须另测。表头的 698.3 可能只是线名。若确认它是实测重心且远离预言，则反驳完整合峰解释。
