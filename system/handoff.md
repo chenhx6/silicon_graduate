@@ -3,6 +3,12 @@ graph-excluded: true
 updated: 2026-12-19
 ---
 
+## Active handoff — 2026-12-19 集体运动文献研学
+
+main 的「精读 ⁸²Kr、¹⁴²Sm、¹⁴³Eu 与 ⁷⁹Se 并复核 E2 分支和摆动证据」对应 [[collective-spectroscopy-reading-priorities-20261219]] 和 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。本轮新增 12 个来源页，补读 2 个方法来源，314 个候选哈希组已逐项核查。发布结果以本次顺序发布回执为准。
+
+P0 先看 ⁸²Kr 的 2172 keV 分支冲突、QB2 的强度系数和 TW2 的 1271.1 keV 竞争分支。两份复算入口为 system/scripts/kr82_e2_branch_comparison.py 与 system/scripts/kr82_wobbling_branches.py。P1 包括旧刊表格的 OCR、门响应和侧馈协方差。新谱缺失时保留现有条件界，续读队列从 ¹³⁵Nd 和 ¹³⁶Nd 开始。原件按各来源页定位，三份新归档清单位于 raw/papers/gpt/query/20261219-kr82-*。
+
 ## 2026-12-19 · P–ADO 四组注入
 
 见 [[pado-rmi-20261219-source]] 和本地 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261219-plan.md`。80 例完成，报告 report-v1.1.pdf 共 165 页，第 14–16 页为双坐标复现分析，PPT 用图 300 张。125 度组 28 例找到第二中心。半整数 26 度在高取向处变号，原 5 到 4 的结论不宜直接外推。后续实测须核对角组、取向和误差。工作入口为 `analysis/study_20261219/study.ipynb`。

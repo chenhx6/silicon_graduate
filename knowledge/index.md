@@ -7,6 +7,23 @@ updated: 2026-12-19
 
 # Wiki Index
 
+## ⁸²Kr 与相邻质量区的集体运动
+
+- [[collective-spectroscopy-reading-priorities-20261219]] — 跨核素的谱学检验、馆藏核查与补读次序。
+- [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
+- [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
+- [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。
+- [[nino-2016-82rb-82kr-angular-correlations]] — Gammasphere 对 2172 和 2450 keV 态的角关联复核。
+- [[kemnitz-1984-82kr-collectivity-lifetimes]] — α 诱发反应的旧寿命表和侧馈处理。
+- [[karakatsanis-nomura-2022-krypton-shape-transitions]] — DD-ME2 和 E(5) 的能量比与分支检验。
+- [[rajbanshi-2024-82kr-antimagnetic-rotation]] — QB2 的有限寿命、末点限值和双剪刀解释。
+- [[roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation]] — 单刃夹角、核芯份额和绝对强度归一。
+- [[rajbanshi-2025-82kr-two-neutron-wobbling]] — QB1、TW1、SP、TW2 逐带对照及寿命量纲。
+- [[rahaman-2026-82kr-negative-parity-octupole]] — DB1、DB2 和跨宇称 E1 的形状约束。
+- [[rajbanshi-2014-142sm-article]] — ¹⁴²Sm 四极带、磁转动与形状共存。
+- [[rajbanshi-2014-143eu-article]] — ¹⁴³Eu 两条磁转动带的质子顺排检验。
+- [[rajbanshi-2021-79se-article]] — ⁷⁹Se 八极关联、E1 限值和弱支求和。
+
 ## 实验核物理中的概率与统计
 
 - [[gamma-spectroscopy-counting-and-inference]] — 从符合门和侧窗计数到峰强、寿命与混合比分支，含弱峰、覆盖率和二维误差椭圆算例。

@@ -1,0 +1,152 @@
+{
+  "script_sha256": "a19d2b396059ab867da457ac0d9456e6fb9f254b44be25b9fa42d24ade3918a5",
+  "input_root": "raw/papers/gpt/query",
+  "inputs": {
+    "Meyer1983": {
+      "path": "20261213-pado-se-gate-window-audit/sources/meyer-1983-82kr-aps.pdf",
+      "sha256": "bf927b993d22a83089c84d77256c7fc265c92a7fdc1fa47346d8c9126e074efd",
+      "2172": [
+        [
+          696.86,
+          5.1,
+          0.2
+        ],
+        [
+          1395.14,
+          35.1,
+          0.2
+        ]
+      ],
+      "2450": [
+        [
+          1673.5,
+          0.47,
+          0.03
+        ],
+        [
+          975.2,
+          0.56,
+          0.07
+        ]
+      ]
+    },
+    "Nino2016": {
+      "path": "20261209-pado-fair-se/nino-2016-82rb-osti-bnl.pdf",
+      "sha256": "811f330dfe4ba4380bdbf1c28e35e9ea15ed3b1d89670208e91d5c947f09e22d",
+      "2172": [
+        [
+          696.85,
+          0.176,
+          0.004
+        ],
+        [
+          1395.26,
+          3.81,
+          0.19
+        ]
+      ],
+      "2450": [
+        [
+          1673.7,
+          0.045,
+          0.003
+        ],
+        [
+          975.22,
+          0.056,
+          0.002
+        ]
+      ]
+    },
+    "Rajbanshi2021": {
+      "path": "20261208-pado-se-response/rajbanshi-2021-82kr-critical-point.pdf",
+      "sha256": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4",
+      "2172": [
+        [
+          696.9,
+          0.5,
+          1.0
+        ],
+        [
+          1395.3,
+          99.5,
+          1.0
+        ]
+      ],
+      "2450": [
+        [
+          1673.7,
+          48.4,
+          2.2
+        ],
+        [
+          975.2,
+          51.6,
+          2.2
+        ]
+      ]
+    }
+  },
+  "results": {
+    "Meyer1983": {
+      "2172": {
+        "photon_fraction": 0.12686567164179102,
+        "equal_strength_fraction": 0.030153769616713184,
+        "strength_ratio": 4.673307189698222,
+        "endpoint_range": [
+          4.464600919603383,
+          4.884405508733976
+        ]
+      },
+      "2450": {
+        "photon_fraction": 0.45631067961165045,
+        "equal_strength_fraction": 0.9370354775525477,
+        "strength_ratio": 0.05639618292254619,
+        "endpoint_range": [
+          0.04693015694736704,
+          0.06856678774777654
+        ]
+      }
+    },
+    "Nino2016": {
+      "2172": {
+        "photon_fraction": 0.04415454089312593,
+        "equal_strength_fraction": 0.03013909826930357,
+        "strength_ratio": 1.486506763173866,
+        "endpoint_range": [
+          1.3837181989248548,
+          1.6000852872059224
+        ]
+      },
+      "2450": {
+        "photon_fraction": 0.4455445544554455,
+        "equal_strength_fraction": 0.9370646745988997,
+        "strength_ratio": 0.05396962526819945,
+        "endpoint_range": [
+          0.04863469679341191,
+          0.05969973363000828
+        ]
+      }
+    },
+    "Rajbanshi2021": {
+      "2172": {
+        "photon_fraction": 0.005,
+        "equal_strength_fraction": 0.030145395323126756,
+        "strength_ratio": 0.16167116660079414,
+        "endpoint_range": [
+          0.0,
+          0.489937494724234
+        ]
+      },
+      "2450": {
+        "photon_fraction": 0.484,
+        "equal_strength_fraction": 0.9370707216889828,
+        "strength_ratio": 0.06299064311988993,
+        "endpoint_range": [
+          0.05766868949367415,
+          0.06878661690714519
+        ]
+      }
+    }
+  }
+}

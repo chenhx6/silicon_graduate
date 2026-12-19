@@ -8225,3 +8225,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [日常检查](../check.md#h-git-write-entry--commit--push-preflight)合并路径、来源归档、关联报告和 lint，按文件版本复用哈希。全库审计与馆藏重建改为显式触发。
 - 检索和书目按路径增量更新，定时学习按 Git 文件标识核对写回。发布工具逐个推送已完成的提交，按远端确认位置恢复。
+
+## [2026-12-19 14:09 UTC] ingest | 集体运动来源与独立分支检验
+
+- 新增 12 个来源页，更新两篇方法阅读记录。[研究入口](../knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md)给出馆藏核查和后续精读顺序。
+- [⁸²Kr 综合](../knowledge/synthesis/kr82-critical-point-antimagnetic-rotation-and-wobbling.md)核对三次采集的 2172、2450 keV 分支，保留 QB2 定标疑点、TW2 竞争分支和寿命单位校核。

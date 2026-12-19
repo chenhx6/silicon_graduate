@@ -2,12 +2,16 @@
 type: system-questions
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-11-07
+updated: 2026-12-19
 ---
 
 # Research Questions
 
 ## Open
+
+- [ ] **KR82-0PLUS**　⁸²Kr 的 2172 keV 态向 1475 与 777 keV 态的 E2 强度比为何在三组实验中跨过 1？优先回查 696.9 与 698.3 keV 近峰、下游门、级联求和及效率。对照 2450 keV 态。见 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
+- [ ] **KR82-TW2**　7532.4 keV 母态能否在全部允许的混合比分支上优先以 E2 馈入 TW1？核 1271.1 keV 的 DCO 与偏振、三支联合强度和绝对寿命。见 [[rajbanshi-2025-82kr-two-neutron-wobbling]] 和 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。（2026-12-19，remains-open）
+- [ ] **KR82-QB2**　2024 年图 6(a) 实际使用哪一个有效四极矩和归一化系数？第 8 页与两篇被引原式的系数相差三倍。核查逐自旋角度、16⁺ 侧馈与四条平行上馈线。见 [[rajbanshi-2024-82kr-antimagnetic-rotation]]。（2026-12-19，remains-open）
 
 - [ ] **ISOMER-20261107-SENIORITY**：真实多轨道空间中，弱E2能否区分粒子—空穴选择、seniority混合、有效算符与三体？第二轮单j纯三体已解除所跟踪节点，B起始为λ²；全部两体通道的PH质心恒等式已核。136Sn多轨道有效两体计算仍能接近实验，故非零B不能唯一反演基本3N；下一步需要联合支路与共同算符。见[[seniority-node-three-body-breaking-round2-20261107]]、[[sn136-seniority-anomaly-and-three-body-identifiability-round2-20261107]]。（opened2026-11-07；scope:seniority/particle-hole/cross-region；project:[[isomer-six-region-transfer-research]]）
 - [ ] **ISOMER-20261107-OS**：Os多分支能否区分组态/K混合与形状变化？第二轮192Os原表两E2强度比约220，光子率比0.217、计入原表ICC的总跃迁率比0.806；τ在同母态比中消去。尚不能据此唯一反演γ/重叠，2013预测态还须核对后续发现状态。见[[os192-branch-rates-and-shape-identifiability-round2-20261107]]、[[dracoulis-2013-192os-isomers-gamma-soft]]。（opened2026-11-07；scope:isomer/k-mixing/shape/a190；project:[[isomer-six-region-transfer-research]]）

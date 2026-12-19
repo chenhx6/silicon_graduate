@@ -1,0 +1,69 @@
+{
+  "doi": "10.1103/PhysRevC.111.L061301",
+  "archive": "raw/papers/gpt/query/20261208-pado-se-response",
+  "pdf_sha256": {
+    "rajbanshi-2025-82kr-article.pdf": "f2f4f7d0c0f4b38e7bb1f55f3e6675da4f3b581e1b2a5994bcd33f48648a7db3",
+    "rajbanshi-2025-82kr-supplement.pdf": "155a31894ca99620e11734af05f00b565c255a184ae075ec30e5e3354575d25f"
+  },
+  "script_sha256": "a76541b6aea0d9a50a89e001ea895e413cc689f6e85074f61b075a0340c40a20",
+  "odd_spin_energy_gap_keV": {
+    "TW1": {
+      "9": 860.4,
+      "11": 708.7,
+      "13": 602.05,
+      "15": 500.4
+    },
+    "SP": {
+      "9": 976.2,
+      "11": 959.9,
+      "13": 931.05,
+      "15": 963.5
+    }
+  },
+  "TW2_same_spin_gap_keV": {
+    "10": 1866.4,
+    "12": 1539.4,
+    "14": 1314.0
+  },
+  "TW2_branch_comparison": {
+    "10": {
+      "level_minus_gamma_residuals_keV": [
+        0.1,
+        -0.1
+      ],
+      "pure_E2_factor": 0.9139948000285075,
+      "factor_times_f_TW1": 0.7450493656424617
+    },
+    "12": {
+      "level_minus_gamma_residuals_keV": [
+        -0.0,
+        -0.1,
+        0.1
+      ],
+      "pure_E2_factor": 1.5214335617273471,
+      "factor_times_f_TW1": 1.311580656661506
+    },
+    "14": {
+      "level_minus_gamma_residuals_keV": [
+        0.1,
+        0.1,
+        -0.1
+      ],
+      "pure_E2_factor": 0.5126978601997395,
+      "factor_times_f_TW1": null
+    }
+  },
+  "spin12_R1_muN2_per_e2b2": 0.17934910615620495,
+  "spin12_R2": 0.6942930827984962,
+  "spin12_R1_to_SP_pure_M1_ceiling_muN2_per_e2b2": 0.5959368391492731,
+  "spin12_R2_to_SP_pure_E2_ceiling": 0.529355994442422,
+  "spin12_stress_factor_times_f_TW1": 0.7604554563338931,
+  "spin12_stress_equal_strength_abs_delta_SP": 1.781737615093211,
+  "spin12_stress_ratio_at_abs_delta_SP_2": 0.9505693204173663,
+  "QB1_1147_8_strength_Wu": 18.246593985744198,
+  "TW2_1522_2_strength_times_mean_life_Wu_fs": 2774.572591548716,
+  "spin12_mean_life_fs_at_16_and_32_Wu": [
+    173.41078697179475,
+    86.70539348589737
+  ]
+}
