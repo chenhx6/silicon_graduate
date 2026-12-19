@@ -55,6 +55,7 @@ updated: 2026-12-19
 - [[roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation]] — 单刃夹角、核芯份额和绝对强度归一。
 - [[rajbanshi-2025-82kr-two-neutron-wobbling]] — QB1、TW1、SP、TW2 逐带对照及寿命量纲。
 - [[rahaman-2026-82kr-negative-parity-octupole]] — DB1、DB2 和跨宇称 E1 的形状约束。
+- [[kr82-rh26-d0-k-sensitivity]] — 716 keV E1 偶极矩的 K 投影敏感性。
 - [[rajbanshi-2014-142sm-article]] — ¹⁴²Sm 四极带、磁转动与形状共存。
 - [[sm142-cross-band-e2-bound]] — ¹⁴²Sm IV 带 1121 keV 跨级 E2 的条件强度上界。
 - [[rajbanshi-2014-143eu-article]] — ¹⁴³Eu 两条磁转动带的质子顺排检验。

@@ -1,0 +1,15 @@
+{
+  "input_sha256": "a6fc184d77757abb26204817ea8bde8e335051176e34e5425c29887bbbcbb906",
+  "published_D0_e_fm": 0.0683,
+  "published_projection": {
+    "I": 10,
+    "K": 4
+  },
+  "K_sensitivity": {
+    "3": 0.09106666666666667,
+    "4": 0.0683,
+    "5": 0.05464
+  },
+  "B_E1_Wu_times_1e4": 1.33,
+  "scope": "projection sensitivity only; no re-fit of B(E1) or K assignment"
+}
