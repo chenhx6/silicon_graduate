@@ -60,7 +60,7 @@ ENSDF 是评价层证据，不能替代 2021 年 INGA 原始门谱。13(5) ps �
 
 ## Knowledge Impact and Learning Decision
 
-[[se79-e1-shared-moment]] 的共享偶极矩检验现在有一条独立评价背景，但其关键 11/2− 两支仍来自 2021 年在束实验。ENSDF 的 790.38 keV 低态 E1 记录支持保留 E1 强度谱系，同时不改变 691/1626 条件反证的 provisional 状态。
+[[ensdf-79se-kudoyarov-dsa-references]] 补充了 1988/1991 年旧寿命的来源身份。[[se79-e1-shared-moment]] 的共享偶极矩检验现在有一条独立评价背景，但其关键 11/2− 两支仍来自 2021 年在束实验。ENSDF 的 790.38 keV 低态 E1 记录支持保留 E1 强度谱系，同时不改变 691/1626 条件反证的 provisional 状态。
 
 ## Extracted Pages
 

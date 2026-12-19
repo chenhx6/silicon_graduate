@@ -61,6 +61,7 @@ updated: 2026-12-19
 - [[eu143-same-spin-bound]] — ¹⁴³Eu 43/2 两带磁强度差的条件上界。
 - [[rajbanshi-2021-79se-article]] — ⁷⁹Se 八极关联、E1 限值和弱支求和。
 - [[ensdf-2016-79se-adopted]] — 790.38 keV 态寿命和 653.4/790.5 keV E1 评价。
+- [[ensdf-79se-kudoyarov-dsa-references]] — 790.38 keV 旧 DSA 与 RDM 寿命的 NNDC 来源谱系。
 - [[se79-e1-shared-moment]] — ⁷⁹Se 691.0 与 1626.6 keV E1 支路的共享偶极矩条件检验。
 
 ## 实验核物理中的概率与统计
