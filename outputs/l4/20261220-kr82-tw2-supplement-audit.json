@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "82Kr TW2 supplementary gate-list and lifetime-boundary audit",
+  "source_identity": {
+    "article": {
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-article.pdf",
+      "sha256": "f2f4f7d0c0f4b38e7bb1f55f3e6675da4f3b581e1b2a5994bcd33f48648a7db3",
+      "size": 610394
+    },
+    "supplement": {
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-supplement.pdf",
+      "sha256": "155a31894ca99620e11734af05f00b565c255a184ae075ec30e5e3354575d25f",
+      "size": 1237260
+    },
+    "source_page": {
+      "path": "knowledge/sources/rajbanshi-2025-82kr-two-neutron-wobbling.md",
+      "sha256": "1f3485c7fe79d05517eff846df88e35bacce37532ed77f208cbd8e371dbab178",
+      "size": 13502
+    },
+    "research_note": {
+      "path": "knowledge/research-notes/kr82-tw2-dco-constraints.md",
+      "sha256": "717b403439d913fe245adec3fb359a7232ac93842a2a822b7342998cc623062d",
+      "size": 16358
+    }
+  },
+  "locators": {
+    "gate_lists": "supplement PDF pp.5-6",
+    "new_transition_list": "supplement PDF p.6",
+    "lifetime_method_and_GTT_limit": "supplement PDF pp.7-8",
+    "lifetime_fit_summary": "supplement PDF pp.10-22"
+  },
+  "findings": [
+    "gatelist a contains 776.6, 1044.2, 1099.3 and 542.1 keV",
+    "gatelist b adds 1147.8 and 1383.0 keV",
+    "gatelist c adds 1147.8 keV",
+    "the supplement lists 1271.1 keV among newly observed transitions but does not uniquely bind it to one displayed double gate",
+    "GTT spectra were unavailable for the QB1 18+, TW1 15+, TW2 14+ and SP 15+ top states because of limited statistics",
+    "the TW2 14+ lifetime therefore relies on GTB, five-step sidefeeding and extrapolated sidefeeding time",
+    "the reported sidefeeding-intensity variation changes evaluated lifetimes by less than 10 percent, without a joint covariance for the GTT-missing state"
+  ],
+  "limits": [
+    "no event-level matrices, per-angle net counts, gate widths, detector-pair weights or ANGCOR input were recovered",
+    "the audit does not select the 1271.1 keV DCO root or produce an independent absolute lifetime"
+  ],
+  "status": "partial-evidence-boundary"
+}
