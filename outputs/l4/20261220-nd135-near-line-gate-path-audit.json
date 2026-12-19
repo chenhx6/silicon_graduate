@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "question": "135Nd near-energy gate path audit for 751.8/907.9 and 566/709 lines",
+  "source_identity": {
+    "lv2021": {
+      "path": "raw/papers/2021_Lv et al_Tilted precession bands in Nd 135.pdf",
+      "sha256": "e28bc232617af4d6ee83d95d267b2e7acd24eddb0d03cc1592124d31e9871150",
+      "size": 1106631
+    },
+    "lv2019": {
+      "path": "raw/papers/gpt/query/20261121-135nd-chirality-version/lv-2019-135nd-024314-vor.pdf",
+      "sha256": "450a3032d7fecfdbc16f5a848be3d63842a536b0508dda73f3de55270fbf2066",
+      "size": 548795
+    },
+    "erratum": {
+      "path": "raw/papers/gpt/query/20261219-nd135-erratum/lv-2021-019901.pdf",
+      "sha256": "ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8",
+      "size": 157433
+    },
+    "lv2025": {
+      "path": "raw/papers/gpt/query/20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf",
+      "sha256": "a547df2ecb34e72658fb7bde038f405726869d4767263a5f1dddff21f7e226c4",
+      "size": 389826
+    },
+    "audit_script": {
+      "path": "system/scripts/nd135_gate_identity_audit.py",
+      "sha256": "cad2c67785aae9213a5ef6276960601d5acd4fb18ad16fb972fc0ffca731c940",
+      "size": 3316
+    }
+  },
+  "locators": {
+    "TiP1_table": "Lv 2021 Table I-II and Fig.6",
+    "near_line_paths": "Lv 2021 Table I-II; 2019 VoR Fig.1/Table I; 2021 erratum Table I",
+    "new_state": "Lv 2025 Table I and Fig.4"
+  },
+  "findings": [
+    "518.1 and 518.3 keV are distinct transitions in different cascade roles and must not be merged into one gate control",
+    "566.8 and 566.0 keV are distinct printed lines separated by 0.8 keV and each closes its own level path",
+    "708.9 and 709.3 keV are distinct printed lines separated by 0.4 keV and each closes its own level path",
+    "566.0+709.3=1275.3 keV and 566.8+708.9=1275.7 keV are both compatible with printed energy closure",
+    "the 751.8/907.9 ratio for the 1468.4-keV state remains conditional on pure-E2 assignments, comparable response and unresolved near-line gate transfer weights"
+  ],
+  "limits": [
+    "no gate widths, peak-shape covariance or line-transfer weights are public",
+    "no contamination fraction is inferred from energy closure"
+  ],
+  "status": "identity-resolved-response-unresolved"
+}
