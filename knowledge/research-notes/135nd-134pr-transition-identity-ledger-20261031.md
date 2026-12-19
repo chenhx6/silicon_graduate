@@ -3,11 +3,11 @@ type: research-note
 title: "`135Nd/134Pr` 伙伴带逐线身份与绝对电磁量 ledger"
 aliases: [135Nd 134Pr transition identity ledger, partner-resolved EM identity ledger]
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-19
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
-evidence_sources: [mukhopadhyay-2007-135nd-chiral-vibration-static, zhu-2003-135nd-composite-chiral-pair, lv-2019-chirality-135nd-reexamined, tonev-2007-134pr-dynamic-chirality, petrache-1996-rotational-bands-134pr]
+evidence_sources: [mukhopadhyay-2007-135nd-chiral-vibration-static, zhu-2003-135nd-composite-chiral-pair, lv-2019-chirality-135nd-reexamined, lv-2021-erratum-135nd-second-parent, tonev-2007-134pr-dynamic-chirality, petrache-1996-rotational-bands-134pr]
 created_from: "2026-10-31 P3 transition-identity audit"
 promotion_target: "post-30-day-nuclear-structure-paper-prospectus"
 scope: 135nd/134pr/transition-identity/absolute-electromagnetic-strength
@@ -27,6 +27,8 @@ tags: [135nd, 134pr, transition-identity, partner-bands, covariance, l3-readines
 ## Grounded Evidence
 
 本页使用 MU07、ZH03、LV19、Petrache96 和 Tonev07 的具体表格与图谱系。
+
+¹³⁵Nd 的 D6 跃迁按下文 ND6 更新段使用。原 LV19 对照表保留 2019 年刊值，校正能量取自 [[lv-2021-erratum-135nd-second-parent]] 的表 I，末态另核两版图 1。
 
 ## Purpose
 
@@ -108,6 +110,41 @@ The `591.4` and `591.8 keV` lines have different final states and must remain se
 LV19's absolute strengths refer back to the MU07 campaign; they are not a new absolute
 `B(M1)/B(E2)` measurement. See [[zhu-2003-135nd-composite-chiral-pair]]
 `ZH03-1`–`ZH03-8` and [[lv-2019-chirality-135nd-reexamined]] `LV19-*`.
+
+## ND6 勘误后的逐线身份
+
+2026-12-19（本地日期）核对两份刊版。[[lv-2019-chirality-135nd-reexamined]] 的 [024314-2 图 1、-3 至 -5 表 I、-6 左栏及 -8 左栏](../../raw/papers/gpt/query/20261121-135nd-chirality-version/lv-2019-135nd-024314-vor.pdf) 对应 SHA-256 `450a3032d7fecfdbc16f5a848be3d63842a536b0508dda73f3de55270fbf2066`。[[lv-2021-erratum-135nd-second-parent]] 的 [019901-1 正文和图 1、-2 表 I](../../raw/papers/gpt/query/20261219-nd135-erratum/lv-2021-019901.pdf) 对应 SHA-256 `ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8`。两份 PDF 的大小和哈希均与各自目录的清单相符。
+
+勘误首段说明，旧分析以强线固定能级，较弱线和跨越跃迁曾由能级差算出，因而旧闭合近乎完美。第二段把跃迁能量改为直接拟合原谱所得。表 I 只列光子能量，原刊的初态能量、相对强度、角比和多极性各有独立列。除正文明确修改的 841 行外，下文引用这些列时均指 2019 年印值。两版来自同一批 JUROGAM II 事例。
+
+### 019901-2 表 I 的 D6 栏
+
+下表按原刊四组列自左向右抄录，单位 keV。题注给更正与新增分别规定星号和圆点，实际 558.9、953.2 两侧均印粗体星号。两项按 019901-1 第二段认作新增表项。2019 年 D6 段共 26 行，25 行与此表相接，其中 16 行改值、9 行同值。另有旧 966.3 一行在勘误 D6 段缺席。
+
+| Original 1 | New 1 | Original 2 | New 2 | Original 3 | New 3 | Original 4 | New 4 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 173.0 | 173.0 | 512.4 | 512.4 | 668.4 | 668.4 | 934.9 | 934.9 |
+| 225.8 | 225.8 | **558.9∗** | **558.9∗** | 671.0 | 671.2∗ | 949.6 | 950.5∗ |
+| 282.4 | 282.4 | 591.4 | 591.5∗ | 681.0 | 681.2∗ | **953.2∗** | **953.2∗** |
+| 309.4 | 309.4 | 591.8 | 592.3∗ | 812.0 | 812.4∗ | 963.0 | 963.5∗ |
+| 371.6 | 371.6 | 608.8 | 608.5∗ | 841.4 | 841.2∗ | 998.1 | 997.5∗ |
+| 440.4 | 440.4 | 640.2 | 640.4∗ | 896.8 | 897.4∗ | 1071.3 | 1071.1∗ |
+| 463.0 | 462.5∗ | 648.9 | 649.2∗ | 931.3 | 931.5∗ | | |
+
+### 原表、正文与图 1 的冲突
+
+下列自旋均为负宇称，括号沿用原刊。024314-5 表 I 注 b 的 $I_\gamma$ 已作效率修正，以 198.8 keV 线为 100，来源包括总投影和门谱。注 c、d 分列 $R_{\mathrm{DCO}}$ 与 $R_{\mathrm{ac}}$，注 e 表示伸展四极门。
+
+| 校正能量（keV） | 024314-5 的原始行或空缺 | 019901-1、-2 与两版图 1 复核 |
+|---|---|---|
+| 841.2 | 841.4，$E_i=3782.0$，$I_\gamma=1.58(17)$，$R_{\mathrm{DCO}}=0.55(9)$（e），M1/E2，29/2→27/2 | 旧图的 841 箭头已落在 D5 25/2。勘误正文沿用 841.4 识别旧行，明确 D6 29/2→D5 25/2、$R_{\mathrm{DCO}}=0.84(28)$、E2。新表取 841.2。新比值的门注未重列，E2 是作者结合指认给出的结论。 |
+| 997.5 | 998.1，$E_i=5412.6$，$I_\gamma=0.85(6)$，$R_{\mathrm{ac}}=1.42(16)$，E2。440.4 与 812.0 两行的 39/2 母态均印 5411.6 | 024314-6 与两图标 997，D6 39/2→D5 35/2。校正表直接给 997.5。旧末态 4414.5 与两个旧母态相减分别得 998.1、997.1，勘误没有重列 $E_i$。两候选的数值检验见 [[day21-135nd-same-input-falsification-design]] 的 ND6 段。 |
+| 558.9 | 旧表缺行。024314-2 右栏末段写 557 改为 559，两版图中红色 559 与 997 同起于 D6 39/2 | 图中 559 止于 D5 37/2。[[zhu-2003-135nd-composite-chiral-pair]] 本地 PDF 第 4 页图 2 的 (556) 是 B 37/2→A 35/2。跨文献保留两套端点，不能沿用旧 (556) 的强度身份。 |
+| 953.2 | 旧表缺行。两版图右侧均画出黑色 953 | D6 内 (41/2)→37/2，跨过 39/2。勘误把 558.9、953.2 称为新增，旧图中的整数箭头表明二者已有图示。两行均缺独立的强度、角比和多极性栏。 |
+| 591.5、592.3 | 同一 4599.6 母态，591.4 的 $I_\gamma=0.8(2)$，591.8 的 $I_\gamma=0.6(2)$。两行角比和多极性均空 | D6 35/2 分别到 D5 33/2 和 D6 31/2。间隔从 0.4 增至 0.8 keV，分峰能力还取决于响应和门。带内 681.2、812.4 的旧多极性栏也为空。 |
+| 934.9、缺列的 966.3 | 934.9 的 D5、D6 两行同印 5787.6、41/2→37/2、$R_{\mathrm{ac}}=1.46(23)$、E2，强度却分别为 0.91(15)、0.70(20)。966.3 两行同印 6281.5、43/2→39/2、0.68(10)、$R_{\mathrm{ac}}=1.39(17)$、E2 | 勘误 D5 两项改为 935.0、966.5，D6 第四组首行仍印 934.9→934.9。图中 935、966 都沿 D5。保留 D6 两行疑义，避免多计母态或将 D5 校正移到 D6。 |
+
+同能量检索还会撞上 D4 的 649.3→649.0、D5 的 649.3→649.1 和 D6 的 648.9→649.2。D5 中 31/2→29/2 的 291.1 改为 291.4，另有 27/2→23/2 的 291.4 原值保留。定位键至少要含版本、带、初末态和原行。逐行数据与空栏见[计算回执](../../outputs/l4/20261219-nd135-d6-erratum.json)，其中 `Original` 是勘误左栏，`old_D6` 才是 2019 年原表数据。
 
 ## `134Pr`: Rows That Can Be Used Line by Line
 

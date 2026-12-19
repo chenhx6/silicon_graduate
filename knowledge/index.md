@@ -21,6 +21,12 @@ updated: 2026-12-19
 - [[karmakar-2025-103pd-dae]] — Pd 同位素相对强度与绝对 E1 的比较范围。
 - [[biswas-2024-76se-dae]] — Z(5) 比较、558.8 keV 门和初态自旋疑点。
 - [[saha-2012-89zr-dae]] — 1558 keV 门谱、负宇称级联和壳模型对照。
+- [[kr82-2172-lifetime-and-e0]] — 2172 keV 的 E0、寿命和 214.8 keV 同母态平衡。
+- [[kr82-qb2-normalization]] — QB2 图 6(a) 归一化、核芯和 16⁺ 限号复算。
+- [[kr82-tw2-dco-constraints]] — TW2 1271.1 keV DCO 的混合比分支和强度反转条件。
+- [[135nd-134pr-transition-identity-ledger-20261031]] — ¹³⁵Nd/¹³⁴Pr 逐线身份和勘误传播。
+- [[au187-462-gate-test]] — ¹⁸⁷Au 462 keV 同时门、负对照和 ¹⁸⁸Pt 污染上界。
+
 
 ## ⁸²Kr 与相邻质量区的集体运动
 
@@ -29,6 +35,18 @@ updated: 2026-12-19
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。
 - [[nino-2016-82rb-82kr-angular-correlations]] — Gammasphere 对 2172 和 2450 keV 态的角关联复核。
+- [[brussermann-1985-82kr-coulomb]] — 多步库仑激发的 2172 分支输入与绝对 E2 条件值。
+- [[tuli-2003-82kr-ensdf]] — 约 2 ps 的历史来源和 214.8 keV 旧弱支。
+- [[tuli-browne-2019-82kr-ensdf]] — 2019 推荐表的来源谱系、转换系数和限号。
+- [[zemel-1985-82kr-e0]] — 2172 keV 转换电子与 E0 相对强度。
+- [[goswamy-1994-82br-weak-lines]] — 214.8、1395.2 与 776.5 符合的早期弱线证据。
+- [[krane-2011-82br-summing]] — 1395.2 真符合求和和 214.8 上限。
+- [[hoppes-1987-82rb-photon-window]] — 698.3 表行的原始访问边界和峰区缺口。
+- [[lnhb-2015-rb82-evaluation]] — LNHB 对 Hoppes 698.37 keV 数据身份的独立标注。
+- [[judge-1987-82rb-normalization]] — 776 keV 绝对发射概率标尺。
+- [[pibida-2009-sr82-half-life]] — NIST 776.517 keV HPGe 监测路线。
+- [[kibedi-spear-2005-e0-evaluation]] — 2171.7 keV 约 2 ps 的旧 E0 汇编。
+- [[kibedi-2022-e0-82kr-evaluation]] — 2022 E0 表的纳秒时间与相对强度风险。
 - [[kemnitz-1984-82kr-collectivity-lifetimes]] — α 诱发反应的旧寿命表和侧馈处理。
 - [[karakatsanis-nomura-2022-krypton-shape-transitions]] — DD-ME2 和 E(5) 的能量比与分支检验。
 - [[rajbanshi-2024-82kr-antimagnetic-rotation]] — QB2 的有限寿命、末点限值和双剪刀解释。
@@ -1009,6 +1027,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[uio-2026-133i-thesis-announcement]] — UiO/NVA 二手公告报告 `133I` upbend/PDR，但 handle API 未暴露 thesis PDF；保留 secondary-report 与 access boundary。
 - [[135nd-134pr-transition-identity-ledger-20261031]] — 冻结 `135Nd` 状态级 `τ/B` 与 ZH03/LV19 逐线身份、`134Pr` Tonev07 逐线 EM ledger 及谱系/版本陷阱。
 - [[135nd-2025-tipped-precession-same-lineage-extension]] — `135Nd` 2025 新 `17/2−` 态、band T 与 `B(E2,752)/B(E2,908)=2.0(5)`；标记为 2021 JUROGAM II 同谱系扩展。
+- [[lv-2021-erratum-135nd-second-parent]] — 2019 ¹³⁵Nd 能量、D6 841.2 keV 末态和 997.5 keV 修正。
 - [[pado-shared-alignment-null-profile]] — 基于Zobel 1983十行真实表格的共享`σ/J`、共同`rho`与`tau` profile；`tau=1`无共同区间，作为P-ADO跨反应alignment迁移的条件性falsifier。
 - [[pado-alignment-response-dependence-paper]] — P-ADO 公开表格方法学论文候选：比较 shared、projectile-family 和 energy-dependent alignment response，并用 pseudo-experiment coverage 校准 maximum-row 统计量。
 - [[a130-model-runtime-and-code-route-audit-20261105]] — HFODD、BIGSTICK、DIRHB、ROOT、Geant4 及本地 PTRM/TPSM/TAC scaffold 的可运行性、适用域和论文证据边界；明确模型代码存在不等于目标核素生产结果。

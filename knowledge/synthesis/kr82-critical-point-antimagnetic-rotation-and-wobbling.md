@@ -7,7 +7,7 @@ updated: 2026-12-19
 status: active
 scope: 82Kr-positive-and-negative-parity-spectroscopy
 confidence: medium
-sources: [rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rahaman-2026-82kr-negative-parity-octupole, karakatsanis-nomura-2022-krypton-shape-transitions, kemnitz-1984-82kr-collectivity-lifetimes, roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation, roy-2011-cd110-systematics-antimagnetic, nino-2016-82rb-82kr-angular-correlations, meyer-1983-82kr-spectroscopy]
+sources: [rajbanshi-2021-82kr-critical-point, rajbanshi-2024-82kr-antimagnetic-rotation, rajbanshi-2025-82kr-two-neutron-wobbling, rahaman-2026-82kr-negative-parity-octupole, karakatsanis-nomura-2022-krypton-shape-transitions, kemnitz-1984-82kr-collectivity-lifetimes, roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation, roy-2011-cd110-systematics-antimagnetic, nino-2016-82rb-82kr-angular-correlations, meyer-1983-82kr-spectroscopy, brussermann-1985-82kr-coulomb, tuli-2003-82kr-ensdf, tuli-browne-2019-82kr-ensdf, zemel-1985-82kr-e0, goswamy-1994-82br-weak-lines, krane-2011-82br-summing, hoppes-1987-82rb-photon-window, judge-1987-82rb-normalization, kibedi-spear-2005-e0-evaluation, kibedi-2022-e0-82kr-evaluation]
 tags: [82kr, critical-point, antimagnetic-rotation, wobbling, branching-ratio, octupole-correlation]
 ---
 
@@ -76,6 +76,14 @@ Nino 表 I 末列为 Meyer 的重标度转引，已排除重复。固定光子�
 
 2024 年第 8 页把半经典公式写为 $B(E2)=5(eQ_{\mathrm{eff}})^2\sin^4\theta/(32\pi)$。在作者的 1.0 eb 下，上限为 0.0497 e²b²。所引 [[roy-2011-cd110-systematics-antimagnetic]] 第 323 页式 (1) 和 [[roy-chattopadhyay-2011-odd-cd-antimagnetic-rotation]] 第 4 页式 (9) 都给 $15/(32\pi)$，同一四极矩下上限升至 0.1492 e²b²。前两点由此可达。仅从强度无法区分三倍系数和 $\sqrt{3}$ 倍有效四极矩，须取得图 6(a) 的计算角度、矩定义或原程序。核查结果只限制模型定标，实验表值照录。
 
+### 2172 keV 态的 E0、寿命和旧弱支
+
+2172 keV 态的 `0+` 指认和 E0 观察有独立转换电子依据。[[zemel-1985-82kr-e0]] 报告 `I_K(2172)/I_K(2168)=4.1(1.0)`、`X(E0/E2)=0.097(24)`，但 2168–2172 keV 双峰未充分分开，绝对量依赖电子透射和 E2 标尺。[[tuli-2003-82kr-ensdf]] 明确把约 2 ps 半衰期归于库仑激发，[[kibedi-spear-2005-e0-evaluation]] 复录同一量级。
+
+[[kibedi-2022-e0-82kr-evaluation]] 表 1 将同一行列为 `1.5+0.7/-0.9 ns` 和 `10^3 rho^2=0.013(8)`。这个时间与 1395 keV E2 支的公开强度不相容。以 [[brussermann-1985-82kr-coulomb]] 表 IV 的 `B(E2)=45(+55/-33) e2 fm4`，1395 keV 单支给出的总半衰期上界为 2.38 ps，取刊表下端仍为 8.92 ps。2021 在束 DSAM 的平均寿命 0.6(1) ps 与 12.1(20) W.u. 互相闭合，给出的半衰期约 0.416 ps。现阶段保留 2022 表中的相对 `X` 作为条件量，暂停采用纳秒半衰期和对应绝对 `rho^2`。
+
+2003 年评价同时采用 214.8、696.86 和 1395.14 keV 分支，给出旧的 1.2 W.u. 标度。[[krane-2011-82br-summing]] 在 82Br 基态衰变中把 1395.2 峰至少 80% 归于真符合求和，并给 214.8、1395.2 上限。[[goswamy-1994-82br-weak-lines]] 则报告两条弱线在 776.5 门中出现，说明单谱求和尚不能解释全部早期符合现象。以 Nino 2016 的 1957 keV 进出支路做条件平衡，214.8/1395 光子比中心上界约 0.0066，印刷端点放宽后约 0.0109，远低于 2003 表的中心比 0.90。这个结论依赖母态、末态和未列支路的完整性，不能替代逐门原谱。
+
 ## KR82-TW2 同母态分支检验
 
 ### 输入与预期
@@ -131,10 +139,11 @@ E(5) 讨论低能态的对称性和选择定则。反磁转动依赖质子刃、
 - P0，KR82-0PLUS。三个原表的分支差异可复算，置信度高。解释差异的实验机制尚未确定。优先核查同一母态的原始符合谱，再决定 2172 keV 选择性可否进入模型检验。
 - P0，KR82-TW2。公式及刊表复算置信度高，对二声子唯一归属置信度低。固定取向和强度误差条件尚未解除。中间量均为本库计算。
 - P0，QB2 的高自旋趋势及归一化。有限值的下降有支持，16⁺ 末点开放，原作者计算定标仍待核。P1，旧文 OCR 损坏、不同模型的态排序和跨核投影差异均按各来源页限定。
+- P0，KR82-E0。转换电子支持 0+ 和相对 E0 量，2022 年纳秒时间与公开 E2 支不相容。需要逐核输入或独立寿命来确定是表格、单位、状态匹配还是分支标度问题。
 
 ## Limitations and Missing Evidence
 
-复核停在可公开重算的输入。优先获得 7532.4 keV 态的三支联合峰面积、1271.1 keV 混合比和寿命。若能排除上面的逆转条件，再检验 1579.8、1459.0 两端的对应分支及独立组态混合计算。QB2 的 1662.4 keV 线宜分别以四条上馈线开门。现有数据缺少逐事例谱与完整误差矩阵，继续用同一组边际误差拟合无法得到唯一的分支显著性。
+复核停在可公开重算的输入。优先获得 2172 keV 原始逐门谱、214.8/1180/1395 的共同符合和 2022 E0 汇编的逐核计算输入。随后再处理 7532.4 keV 态的三支联合峰面积、1271.1 keV 混合比和寿命。若能排除上面的逆转条件，再检验 1579.8、1459.0 两端的对应分支及独立组态混合计算。QB2 的 1662.4 keV 线宜分别以四条上馈线开门。现有数据缺少逐事例谱与完整误差矩阵，继续用同一组边际误差拟合无法得到唯一的分支显著性。
 
 ## Sources
 
@@ -142,4 +151,4 @@ E(5) 讨论低能态的对称性和选择定则。反磁转动依赖质子刃、
 
 ## Evolution Log
 
-2026-12-19，先前这批资料主要用于 P–ADO 响应核验。核对主文、刊补和不同反应后，区分同次采集内的不同序列。由 TW2 的带间相对强度继续检验竞争分支，发现结论依赖未测的 SP 混合比及分支相关，优先级从继续比较能谱转向复测同母态的完整衰变。
+2026-12-19，先前这批资料主要用于 P–ADO 响应核验。补查 2172 keV 的历史评价、转换电子和 E0 汇编后，确认旧 2 ps 来源于库仑激发，发现 2022 ns 数值与公开 E2 支不相容，并把 214.8 弱支的同母态平衡列为新的最小检验。核对主文、刊补和不同反应后，区分同次采集内的不同序列。由 TW2 的带间相对强度继续检验竞争分支，发现结论依赖未测的 SP 混合比及分支相关，优先级从继续比较能谱转向复测同母态的完整衰变。

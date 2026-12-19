@@ -1,0 +1,361 @@
+{
+  "case": "ND135-E2 / second parent, 2026-12-19",
+  "script_sha256": "76dc7c1877d06effe6f3cd1ebcb9018a3d354ea4e83498b6ad5a0154a92f4184",
+  "sha256_repo_relative": {
+    "system/scripts/nd135_e2_projection_check.py": "ce5ca9df8bc35b603ed8a94dd5ae6fdc9f5885d1f02fa3d7cb630f82d0560345",
+    "raw/papers/2021_Lv et al_Tilted precession bands in Nd 135.pdf": "e28bc232617af4d6ee83d95d267b2e7acd24eddb0d03cc1592124d31e9871150",
+    "raw/papers/gpt/query/20261121-135nd-chirality-version/lv-2019-135nd-024314-vor.pdf": "450a3032d7fecfdbc16f5a848be3d63842a536b0508dda73f3de55270fbf2066",
+    "raw/papers/gpt/query/20261219-nd135-erratum/lv-2021-019901.pdf": "ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8",
+    "raw/theses/degree-dissertation/吕冰峰.pdf": "84e8b934fda9a97ea79527a8b1456f40e534bc67be847d61b1a1219002d85749",
+    "raw/books/Nuclear Structure From A Simple Perspective Casten.pdf": "9028649fb9fad55d6d624b88ef8bf8487e8462c07596d9a42bd6117552fa3ea9"
+  },
+  "sha256_relative_to_raw_papers_gpt_query": {
+    "20261209-pr135-gate-calibration/evidence/lv-2025-nd135-author-manuscript.pdf": "a547df2ecb34e72658fb7bde038f405726869d4767263a5f1dddff21f7e226c4",
+    "20261219-nd135-versions/lv-2025-nd135-jyvaskyla-accepted.pdf": "d1cfd0c1336f19b8ff18161be0ba6ff123fcb1c273b2dc780bb38ee0d0012dec"
+  },
+  "quantity": "B(XL, parent -> 13/2- TiP1) / B(XL, same parent -> 13/2- D1)",
+  "inputs_15": {
+    "doi": "10.1103/PhysRevC.103.044308",
+    "locator": "pp. 4-8, Figs. 3-6, Tables I-II",
+    "parent_keV": 1127.1,
+    "spin_parity": "15/2-",
+    "E_unit": "keV",
+    "I_unit": "efficiency-corrected photons relative to 198.8 keV",
+    "value_printed_error": {
+      "I_T": [
+        2.9,
+        0.3
+      ],
+      "I_D": [
+        3.2,
+        0.5
+      ],
+      "E_T": [
+        410.2,
+        0.2
+      ],
+      "E_D": [
+        566.8,
+        0.2
+      ],
+      "delta_T": [
+        -0.21,
+        0.05
+      ],
+      "delta_D": [
+        -0.48,
+        0.14
+      ]
+    },
+    "delta": "E2/M1, published solutions",
+    "angular_distribution_gates_keV_T_D": [
+      518,
+      709
+    ],
+    "final_energies_from_subtraction_keV": [
+      716.9,
+      560.3
+    ]
+  },
+  "inputs_17": {
+    "doi": "10.1103/PhysRevC.111.054304",
+    "locator": "Liverpool pp. 3-5, Table I, Figs. 1,4, III.A",
+    "parent_keV": 1468.4,
+    "spin_parity": "17/2-",
+    "I_T_D": [
+      [
+        1.2,
+        0.1
+      ],
+      [
+        1.5,
+        0.2
+      ]
+    ],
+    "E_T_D_keV": [
+      [
+        751.8,
+        0.3
+      ],
+      [
+        907.9,
+        0.3
+      ]
+    ],
+    "final_energies_from_subtraction_keV": [
+      716.6,
+      560.5
+    ],
+    "reported_R17_and_error_for_boxes": [
+      2.0,
+      0.5
+    ],
+    "assumed_both_E2": true
+  },
+  "gate_audit": {
+    "locator": "2021 Table I, Fig. 3; PRC 100, 024314 p. 3 Table I; PRC 103, 019901(E) Table I, D1; Lv thesis PDF 66,134",
+    "ordered_cascades_keV": [
+      [
+        708.9,
+        566.8
+      ],
+      [
+        566.0,
+        709.3
+      ]
+    ],
+    "gate_and_target_separations_keV": [
+      0.4,
+      0.8
+    ],
+    "alternative_common_feeder_keV": 1051.8,
+    "boundary": "The erratum confirms D1 at 709.3 keV. Gate widths, peak shapes and transfer weights are missing."
+  },
+  "derived": {
+    "fractions_T_D": [
+      0.0422373335887367,
+      0.18725617685305593
+    ],
+    "R15_E2": 1.0296254971906662,
+    "R15_M1": 2.817440822541773,
+    "R15_E2_from_rounded_fractions": 1.0252425712876088,
+    "R15_wrong_pure_E2_control": 4.564770495971019,
+    "signed_E2_over_M1_cross_ratio": 0.6045221843003412,
+    "E2_M1_overlap_squared": 0.9431263850958627,
+    "one_delta_sign_flip_control": {
+      "signed_cross_ratio": -0.6045221843003412,
+      "E2_M1_overlap_squared": 0.06382286117839958
+    },
+    "R17_E2_from_printed_lines": 2.054794812279669,
+    "R15_over_R17": 0.5010843374907881,
+    "R15_times_R17": 2.1156691302182558,
+    "overlap_squared_by_loop_sign": {
+      "1": 0.9717177744456879,
+      "-1": 0.03332228522633661
+    }
+  },
+  "conditional_witnesses_at_recomputed_R17": {
+    "same_basis_axis": {
+      "delta_T": -0.2453958688513842,
+      "delta_D": -0.38,
+      "R15": 2.0547948122796695,
+      "R17": 2.054794812279669,
+      "loop_sign": 1,
+      "overlap_squared": 1.0
+    },
+    "orthogonal_basis_axes": {
+      "delta_T": -0.1660631364789447,
+      "delta_D": -0.58,
+      "R15": 0.48666659757163844,
+      "R17": 2.054794812279669,
+      "loop_sign": -1,
+      "overlap_squared": 0.0
+    }
+  },
+  "free_couplings_common_rotation": [
+    {
+      "sin_squared": 0.2,
+      "loop_sign": 1,
+      "parent_15": {
+        "assumed_sin_squared": 0.2,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.32524339778886835,
+        "fraction_of_intrinsic_strength_to_A": 0.9043363461130987,
+        "recovered_ratio": 1.0296254971906662
+      },
+      "parent_17": {
+        "assumed_sin_squared": 0.2,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.14651085480018675,
+        "fraction_of_intrinsic_strength_to_A": 0.978985651465255,
+        "recovered_ratio": 2.054794812279669
+      }
+    },
+    {
+      "sin_squared": 0.2,
+      "loop_sign": -1,
+      "parent_15": {
+        "assumed_sin_squared": 0.2,
+        "relative_sign": -1,
+        "amplitude_to_B_over_A": -2.9285773119621483,
+        "fraction_of_intrinsic_strength_to_A": 0.1044215741726899,
+        "recovered_ratio": 1.0296254971906662
+      },
+      "parent_17": {
+        "assumed_sin_squared": 0.2,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.14651085480018675,
+        "fraction_of_intrinsic_strength_to_A": 0.978985651465255,
+        "recovered_ratio": 2.054794812279669
+      }
+    },
+    {
+      "sin_squared": 0.3,
+      "loop_sign": 1,
+      "parent_15": {
+        "assumed_sin_squared": 0.3,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.20110714667147728,
+        "fraction_of_intrinsic_strength_to_A": 0.9611280557532121,
+        "recovered_ratio": 1.0296254971906662
+      },
+      "parent_17": {
+        "assumed_sin_squared": 0.3,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.02949226130224156,
+        "fraction_of_intrinsic_strength_to_A": 0.9991309624065102,
+        "recovered_ratio": 2.0547948122796695
+      }
+    },
+    {
+      "sin_squared": 0.3,
+      "loop_sign": -1,
+      "parent_15": {
+        "assumed_sin_squared": 0.3,
+        "relative_sign": -1,
+        "amplitude_to_B_over_A": -4.622345937886094,
+        "fraction_of_intrinsic_strength_to_A": 0.044710557770646926,
+        "recovered_ratio": 1.0296254971906662
+      },
+      "parent_17": {
+        "assumed_sin_squared": 0.3,
+        "relative_sign": 1,
+        "amplitude_to_B_over_A": 0.02949226130224156,
+        "fraction_of_intrinsic_strength_to_A": 0.9991309624065102,
+        "recovered_ratio": 2.0547948122796695
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "printed_error_scale": 1,
+      "extra_fractional_bound_per_E2_ratio": 0,
+      "R15_E2": [
+        0.31685304059378844,
+        3.6632876966482826
+      ],
+      "R17_E2": [
+        1.5,
+        2.5
+      ],
+      "R15_M1_before_extra_response": [
+        1.9323207549089996,
+        4.2312374619782736
+      ],
+      "E2_over_M1_amplitude_cross_ratio_before_extra_response": [
+        0.35628497767716777,
+        1.057532281205165
+      ],
+      "E2_M1_overlap_squared_floor_from_signed_deltas_and_energies": 0.7747393226517622,
+      "R15_over_R17": [
+        0.1267412162375154,
+        2.442191797765522
+      ],
+      "R15_times_R17": [
+        0.4752795608906827,
+        9.158219241620706
+      ],
+      "same_axis_magnitude_possible": true,
+      "orthogonal_axes_magnitude_possible": true
+    },
+    {
+      "printed_error_scale": 0.4,
+      "extra_fractional_bound_per_E2_ratio": 0,
+      "R15_E2": [
+        0.6418908881816785,
+        1.6746459750287215
+      ],
+      "R17_E2": [
+        1.8,
+        2.2
+      ],
+      "R15_M1_before_extra_response": [
+        2.41458716812166,
+        3.302957557978101
+      ],
+      "E2_over_M1_amplitude_cross_ratio_before_extra_response": [
+        0.48964012927465617,
+        0.7497943537924473
+      ],
+      "E2_M1_overlap_squared_floor_from_signed_deltas_and_energies": 0.8826210254536307,
+      "R15_over_R17": [
+        0.2917685855371266,
+        0.9303588750159564
+      ],
+      "R15_times_R17": [
+        1.1554035987270213,
+        3.6842211450631877
+      ],
+      "same_axis_magnitude_possible": false,
+      "orthogonal_axes_magnitude_possible": false
+    },
+    {
+      "printed_error_scale": 0.4,
+      "extra_fractional_bound_per_E2_ratio": 0.03,
+      "R15_E2": [
+        0.6226341615362281,
+        1.7248853542795832
+      ],
+      "R17_E2": [
+        1.746,
+        2.2660000000000005
+      ],
+      "R15_M1_before_extra_response": [
+        2.41458716812166,
+        3.302957557978101
+      ],
+      "E2_over_M1_amplitude_cross_ratio_before_extra_response": [
+        0.48964012927465617,
+        0.7497943537924473
+      ],
+      "E2_M1_overlap_squared_floor_from_signed_deltas_and_energies": 0.8826210254536307,
+      "R15_over_R17": [
+        0.27477235725341037,
+        0.9879068466664279
+      ],
+      "R15_times_R17": [
+        1.0871192460422543,
+        3.9085902127975363
+      ],
+      "same_axis_magnitude_possible": false,
+      "orthogonal_axes_magnitude_possible": false
+    },
+    {
+      "printed_error_scale": 0.4,
+      "extra_fractional_bound_per_E2_ratio": 0.04,
+      "R15_E2": [
+        0.6162152526544113,
+        1.7416318140298703
+      ],
+      "R17_E2": [
+        1.728,
+        2.2880000000000003
+      ],
+      "R15_M1_before_extra_response": [
+        2.41458716812166,
+        3.302957557978101
+      ],
+      "E2_over_M1_amplitude_cross_ratio_before_extra_response": [
+        0.48964012927465617,
+        0.7497943537924473
+      ],
+      "E2_M1_overlap_squared_floor_from_signed_deltas_and_energies": 0.8826210254536307,
+      "R15_over_R17": [
+        0.2693248481881168,
+        1.007888781267286
+      ],
+      "R15_times_R17": [
+        1.0648199565868228,
+        3.984853590500344
+      ],
+      "same_axis_magnitude_possible": true,
+      "orthogonal_axes_magnitude_possible": false
+    }
+  ],
+  "limits": [
+    "Same JUROGAM II lineage. Distinct parents, unknown joint gate and efficiency covariance.",
+    "Use comparable photon yields and selected delta branches. No relative E2 loop phase was measured.",
+    "Boxes and witnesses are conditional, with no confidence level or measured residual bias.",
+    "The two pure-axis restrictions are stronger than a common final-state rotation."
+  ]
+}

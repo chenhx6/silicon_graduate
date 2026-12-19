@@ -53,7 +53,7 @@ S. Roy 和 S. Chattopadhyay，*Physical Review C* **83**, 024305 (2011)。实际
 
 | ID | 主张 | claim_kind | evidence_level | locator | source_independence | confidence |
 |---|---|---|---|---|---|---|
-| RC11-1 | 两个质子空穴相对转轴各成角 $\theta$，两刃夹角为 $2\theta$。由能量极小条件求总角动量，核芯可以分担增量。 | model-result | direct | 第 3–4 页式 (1)–(8) | single | high |
+| RC11-1 | 两个质子空穴相对转轴各成角 $\theta$，两刃夹角为 $2\theta$。由能量极小条件求总角动量，核芯可以分担增量。 | model-result | direct | 第 2 页角度定义，第 3–4 页式 (1)–(8) | single | high |
 | RC11-2 | $B(E2)=15(eQ_{\mathrm{eff}})^2\sin^4\theta/(32\pi)$。作者对 Cd 取 $eQ_{\mathrm{eff}}\sim1.1$ eb。 | model-result | direct | 第 4 页式 (9) | single | high |
 | RC11-3 | ¹⁰⁹Cd 的实验强度约为该模型值的两倍，作者据能量和强度质疑该带的 AMR 起源。¹⁰⁵Cd 的 31/2、35/2、39/2 预测约为 0.15、0.12、0.07 e²b²。 | author-interpretation | direct | 第 5–7 页 §§III A–C、IV | single | medium |
 
@@ -76,4 +76,4 @@ S. Roy 和 S. Chattopadhyay，*Physical Review C* **83**, 024305 (2011)。实际
 
 ## Extracted Pages
 
-第 3 页角度定义，第 4 页式 (9)，第 5–7 页模型检验与限制。
+第 2 页角度定义，第 3 页动力学方程，第 4 页式 (9)，第 5–7 页模型检验与限制。复核 [[kr82-qb2-normalization]] 时按原页将原先第 3 页的角度定位前移一页。

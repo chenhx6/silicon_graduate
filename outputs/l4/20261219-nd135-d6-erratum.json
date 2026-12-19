@@ -1,0 +1,1021 @@
+{
+  "task": "ND6",
+  "task_date_utc": "2026-12-19",
+  "sources": {
+    "2019": {
+      "path": "raw/papers/gpt/query/20261121-135nd-chirality-version/lv-2019-135nd-024314-vor.pdf",
+      "sha256": "450a3032d7fecfdbc16f5a848be3d63842a536b0508dda73f3de55270fbf2066",
+      "bytes": 548795,
+      "doi": "10.1103/PhysRevC.100.024314",
+      "locator": "024314-2 Fig. 1, -3 to -5 Table I (D6 on -5, notes a-f), -6 and -8 text",
+      "manifest": "raw/papers/gpt/query/20261121-135nd-chirality-version/manifest.json",
+      "manifest_sha256": "fbfba359dce60748c24d37591446d73c29783a567df38f1a6d499e8f5afce436"
+    },
+    "2021": {
+      "path": "raw/papers/gpt/query/20261219-nd135-erratum/lv-2021-019901.pdf",
+      "sha256": "ce91007f161223aa7fff6c54e93650db8ca95c6019b9d1bef4ac8e4c889edff8",
+      "bytes": 157433,
+      "doi": "10.1103/PhysRevC.103.019901",
+      "locator": "019901-1 text and Fig. 1, 019901-2 Table I, D5 and D6",
+      "manifest": "raw/papers/gpt/query/20261219-nd135-erratum/manifest.json",
+      "manifest_sha256": "0e27af8903c5b553580f831a13a575a08c9f66c9ec94b9f925f4c899b1a07427"
+    }
+  },
+  "script_sha256": "550944a0986f1c16725c25a6b99079e4482c4271eb696bbcf9e2e3883e72dd08",
+  "units": "keV, twice-spins (all negative parity), dimensionless relative photon intensities",
+  "transcription": "2019 Table I columns and 2021 Table I pairs read manually. Null means blank or absent.",
+  "figure_key": "Band:2J, parentheses tentative. The old and corrected figures both show 559 and 953.",
+  "D6": [
+    {
+      "column_pair": 1,
+      "row_in_pair": 1,
+      "Original": "173.0",
+      "New": "173.0",
+      "old_D6": {
+        "gamma": 173.0,
+        "Ei": 3782.0,
+        "I_gamma": "2.3(2)",
+        "R_DCO": "0.7(2)e",
+        "R_ac": null,
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          29,
+          27
+        ]
+      },
+      "energy": 173.0,
+      "figure_endpoints": [
+        "D6:29",
+        "D6:27"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 2,
+      "Original": "225.8",
+      "New": "225.8",
+      "old_D6": {
+        "gamma": 225.8,
+        "Ei": 4007.8,
+        "I_gamma": "3.8(4)",
+        "R_DCO": "0.85(9)e",
+        "R_ac": null,
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          31,
+          29
+        ]
+      },
+      "energy": 225.8,
+      "figure_endpoints": [
+        "D6:31",
+        "D6:29"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 3,
+      "Original": "282.4",
+      "New": "282.4",
+      "old_D6": {
+        "gamma": 282.4,
+        "Ei": 4290.2,
+        "I_gamma": "4.5(3)",
+        "R_DCO": null,
+        "R_ac": "0.61(9)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          33,
+          31
+        ]
+      },
+      "energy": 282.4,
+      "figure_endpoints": [
+        "D6:33",
+        "D6:31"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 4,
+      "Original": "309.4",
+      "New": "309.4",
+      "old_D6": {
+        "gamma": 309.4,
+        "Ei": 4599.6,
+        "I_gamma": "3.1(2)",
+        "R_DCO": null,
+        "R_ac": "0.66(7)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          35,
+          33
+        ]
+      },
+      "energy": 309.4,
+      "figure_endpoints": [
+        "D6:35",
+        "D6:33"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 5,
+      "Original": "371.6",
+      "New": "371.6",
+      "old_D6": {
+        "gamma": 371.6,
+        "Ei": 4971.2,
+        "I_gamma": "2.5(5)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          37,
+          35
+        ]
+      },
+      "energy": 371.6,
+      "figure_endpoints": [
+        "D6:37",
+        "D6:35"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 6,
+      "Original": "440.4",
+      "New": "440.4",
+      "old_D6": {
+        "gamma": 440.4,
+        "Ei": 5411.6,
+        "I_gamma": "0.95(17)",
+        "R_DCO": null,
+        "R_ac": "1.09(22)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          39,
+          37
+        ]
+      },
+      "energy": 440.4,
+      "figure_endpoints": [
+        "D6:39",
+        "D6:37"
+      ]
+    },
+    {
+      "column_pair": 1,
+      "row_in_pair": 7,
+      "Original": "463.0",
+      "New": "462.5∗",
+      "old_D6": {
+        "gamma": 463.0,
+        "Ei": 3782.0,
+        "I_gamma": "1.12(13)",
+        "R_DCO": null,
+        "R_ac": "0.67(8)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          29,
+          27
+        ]
+      },
+      "energy": 462.5,
+      "figure_endpoints": [
+        "D6:29",
+        "D1:27"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 1,
+      "Original": "512.4",
+      "New": "512.4",
+      "old_D6": {
+        "gamma": 512.4,
+        "Ei": 5924.0,
+        "I_gamma": "0.20(6)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          "(41)",
+          39
+        ]
+      },
+      "energy": 512.4,
+      "figure_endpoints": [
+        "D6:(41)",
+        "D6:39"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 2,
+      "Original": "558.9∗",
+      "New": "558.9∗",
+      "old_D6": null,
+      "energy": 558.9,
+      "figure_endpoints": [
+        "D6:39",
+        "D5:37"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 3,
+      "Original": "591.4",
+      "New": "591.5∗",
+      "old_D6": {
+        "gamma": 591.4,
+        "Ei": 4599.6,
+        "I_gamma": "0.8(2)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          35,
+          33
+        ]
+      },
+      "energy": 591.5,
+      "figure_endpoints": [
+        "D6:35",
+        "D5:33"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 4,
+      "Original": "591.8",
+      "New": "592.3∗",
+      "old_D6": {
+        "gamma": 591.8,
+        "Ei": 4599.6,
+        "I_gamma": "0.6(2)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          35,
+          31
+        ]
+      },
+      "energy": 592.3,
+      "figure_endpoints": [
+        "D6:35",
+        "D6:31"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 5,
+      "Original": "608.8",
+      "New": "608.5∗",
+      "old_D6": {
+        "gamma": 608.8,
+        "Ei": 5924.0,
+        "I_gamma": "0.25(4)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          "(41)",
+          39
+        ]
+      },
+      "energy": 608.5,
+      "figure_endpoints": [
+        "D6:(41)",
+        "D5:39"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 6,
+      "Original": "640.2",
+      "New": "640.4∗",
+      "old_D6": {
+        "gamma": 640.2,
+        "Ei": 4290.2,
+        "I_gamma": "0.57(3)",
+        "R_DCO": null,
+        "R_ac": "1.38(23)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          33,
+          31
+        ]
+      },
+      "energy": 640.4,
+      "figure_endpoints": [
+        "D6:33",
+        "D5:31"
+      ]
+    },
+    {
+      "column_pair": 2,
+      "row_in_pair": 7,
+      "Original": "648.9",
+      "New": "649.2∗",
+      "old_D6": {
+        "gamma": 648.9,
+        "Ei": 4007.8,
+        "I_gamma": "1.8(2)",
+        "R_DCO": null,
+        "R_ac": "0.22(3)",
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          31,
+          29
+        ]
+      },
+      "energy": 649.2,
+      "figure_endpoints": [
+        "D6:31",
+        "D5:29"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 1,
+      "Original": "668.4",
+      "New": "668.4",
+      "old_D6": {
+        "gamma": 668.4,
+        "Ei": 3609.0,
+        "I_gamma": "2.5(2)",
+        "R_DCO": "0.66(12)e",
+        "R_ac": null,
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          27,
+          25
+        ]
+      },
+      "energy": 668.4,
+      "figure_endpoints": [
+        "D6:27",
+        "D5:25"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 2,
+      "Original": "671.0",
+      "New": "671.2∗",
+      "old_D6": {
+        "gamma": 671.0,
+        "Ei": 3782.0,
+        "I_gamma": "2.1(2)",
+        "R_DCO": "0.73(16)e",
+        "R_ac": null,
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          29,
+          27
+        ]
+      },
+      "energy": 671.2,
+      "figure_endpoints": [
+        "D6:29",
+        "D5:27"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 3,
+      "Original": "681.0",
+      "New": "681.2∗",
+      "old_D6": {
+        "gamma": 681.0,
+        "Ei": 4971.2,
+        "I_gamma": "0.55(10)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          37,
+          33
+        ]
+      },
+      "energy": 681.2,
+      "figure_endpoints": [
+        "D6:37",
+        "D6:33"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 4,
+      "Original": "812.0",
+      "New": "812.4∗",
+      "old_D6": {
+        "gamma": 812.0,
+        "Ei": 5411.6,
+        "I_gamma": "0.18(5)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          39,
+          35
+        ]
+      },
+      "energy": 812.4,
+      "figure_endpoints": [
+        "D6:39",
+        "D6:35"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 5,
+      "Original": "841.4",
+      "New": "841.2∗",
+      "old_D6": {
+        "gamma": 841.4,
+        "Ei": 3782.0,
+        "I_gamma": "1.58(17)",
+        "R_DCO": "0.55(9)e",
+        "R_ac": null,
+        "multipolarity": "M1/E2",
+        "twice_spin": [
+          29,
+          27
+        ]
+      },
+      "energy": 841.2,
+      "figure_endpoints": [
+        "D6:29",
+        "D5:25"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 6,
+      "Original": "896.8",
+      "New": "897.4∗",
+      "old_D6": {
+        "gamma": 896.8,
+        "Ei": 4007.8,
+        "I_gamma": "0.79(6)",
+        "R_DCO": "1.02(16)e",
+        "R_ac": null,
+        "multipolarity": "E2",
+        "twice_spin": [
+          31,
+          27
+        ]
+      },
+      "energy": 897.4,
+      "figure_endpoints": [
+        "D6:31",
+        "D5:27"
+      ]
+    },
+    {
+      "column_pair": 3,
+      "row_in_pair": 7,
+      "Original": "931.3",
+      "New": "931.5∗",
+      "old_D6": {
+        "gamma": 931.3,
+        "Ei": 4290.2,
+        "I_gamma": "0.50(3)",
+        "R_DCO": null,
+        "R_ac": "1.53(17)",
+        "multipolarity": "E2",
+        "twice_spin": [
+          33,
+          29
+        ]
+      },
+      "energy": 931.5,
+      "figure_endpoints": [
+        "D6:33",
+        "D5:29"
+      ]
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 1,
+      "Original": "934.9",
+      "New": "934.9",
+      "old_D6": {
+        "gamma": 934.9,
+        "Ei": 5787.6,
+        "I_gamma": "0.70(20)",
+        "R_DCO": null,
+        "R_ac": "1.46(23)",
+        "multipolarity": "E2",
+        "twice_spin": [
+          41,
+          37
+        ]
+      },
+      "energy": 934.9,
+      "figure_endpoints": null
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 2,
+      "Original": "949.6",
+      "New": "950.5∗",
+      "old_D6": {
+        "gamma": 949.6,
+        "Ei": 4599.6,
+        "I_gamma": "0.69(8)",
+        "R_DCO": null,
+        "R_ac": "1.51(27)",
+        "multipolarity": "E2",
+        "twice_spin": [
+          35,
+          31
+        ]
+      },
+      "energy": 950.5,
+      "figure_endpoints": [
+        "D6:35",
+        "D5:31"
+      ]
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 3,
+      "Original": "953.2∗",
+      "New": "953.2∗",
+      "old_D6": null,
+      "energy": 953.2,
+      "figure_endpoints": [
+        "D6:(41)",
+        "D6:37"
+      ]
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 4,
+      "Original": "963.0",
+      "New": "963.5∗",
+      "old_D6": {
+        "gamma": 963.0,
+        "Ei": 4971.2,
+        "I_gamma": "0.53(5)",
+        "R_DCO": null,
+        "R_ac": "1.47(14)",
+        "multipolarity": "E2",
+        "twice_spin": [
+          37,
+          33
+        ]
+      },
+      "energy": 963.5,
+      "figure_endpoints": [
+        "D6:37",
+        "D5:33"
+      ]
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 5,
+      "Original": "998.1",
+      "New": "997.5∗",
+      "old_D6": {
+        "gamma": 998.1,
+        "Ei": 5412.6,
+        "I_gamma": "0.85(6)",
+        "R_DCO": null,
+        "R_ac": "1.42(16)",
+        "multipolarity": "E2",
+        "twice_spin": [
+          39,
+          35
+        ]
+      },
+      "energy": 997.5,
+      "figure_endpoints": [
+        "D6:39",
+        "D5:35"
+      ]
+    },
+    {
+      "column_pair": 4,
+      "row_in_pair": 6,
+      "Original": "1071.3",
+      "New": "1071.1∗",
+      "old_D6": {
+        "gamma": 1071.3,
+        "Ei": 5924.0,
+        "I_gamma": "0.22(3)",
+        "R_DCO": null,
+        "R_ac": null,
+        "multipolarity": null,
+        "twice_spin": [
+          "(41)",
+          37
+        ]
+      },
+      "energy": 1071.1,
+      "figure_endpoints": [
+        "D6:(41)",
+        "D5:37"
+      ]
+    }
+  ],
+  "D5_old_new_2Ji_2Jf": [
+    [
+      170.4,
+      170.4,
+      27,
+      25
+    ],
+    [
+      247.9,
+      247.9,
+      29,
+      27
+    ],
+    [
+      291.1,
+      291.4,
+      31,
+      29
+    ],
+    [
+      358.2,
+      358.2,
+      33,
+      31
+    ],
+    [
+      406.3,
+      406.3,
+      35,
+      33
+    ],
+    [
+      418.3,
+      418.1,
+      29,
+      25
+    ],
+    [
+      438.2,
+      438.2,
+      37,
+      35
+    ],
+    [
+      462.4,
+      462.4,
+      39,
+      37
+    ],
+    [
+      539.0,
+      538.9,
+      31,
+      27
+    ],
+    [
+      649.3,
+      649.1,
+      33,
+      29
+    ],
+    [
+      764.5,
+      764.4,
+      35,
+      31
+    ],
+    [
+      844.5,
+      844.9,
+      37,
+      33
+    ],
+    [
+      900.7,
+      901.2,
+      39,
+      35
+    ]
+  ],
+  "printed_exceptions": {
+    "841.2": {
+      "R_DCO": "0.84(28)",
+      "multipolarity": "E2",
+      "gate_note_reprinted": false
+    },
+    "both_columns_starred_without_2019_table_row": [
+      558.9,
+      953.2
+    ],
+    "D6_966.3_omitted_in_erratum": {
+      "Ei": 6281.5,
+      "I_gamma": "0.68(10)",
+      "R_ac": "1.39(17)",
+      "multipolarity": "E2",
+      "twice_spin": [
+        43,
+        39
+      ],
+      "new_energy": null
+    },
+    "D5_namesakes_only_old_new_Ei_I_ac": [
+      [
+        934.9,
+        935.0,
+        5787.6,
+        "0.91(15)",
+        "1.46(23)"
+      ],
+      [
+        966.3,
+        966.5,
+        6281.5,
+        "0.68(10)",
+        "1.39(17)"
+      ]
+    ]
+  },
+  "closure_keV": [
+    {
+      "direct": 841.2,
+      "signed_path": [
+        173.0,
+        668.4
+      ],
+      "sum": 841.4,
+      "direct_minus_path": -0.2
+    },
+    {
+      "direct": 841.2,
+      "signed_path": [
+        671.2,
+        170.4
+      ],
+      "sum": 841.6,
+      "direct_minus_path": -0.4
+    },
+    {
+      "direct": 897.4,
+      "signed_path": [
+        225.8,
+        671.2
+      ],
+      "sum": 897.0,
+      "direct_minus_path": 0.4
+    },
+    {
+      "direct": 897.4,
+      "signed_path": [
+        649.2,
+        247.9
+      ],
+      "sum": 897.1,
+      "direct_minus_path": 0.3
+    },
+    {
+      "direct": 649.2,
+      "signed_path": [
+        225.8,
+        671.2,
+        -247.9
+      ],
+      "sum": 649.1,
+      "direct_minus_path": 0.1
+    },
+    {
+      "direct": 841.2,
+      "signed_path": [
+        -225.8,
+        897.4,
+        170.4
+      ],
+      "sum": 842.0,
+      "direct_minus_path": -0.8
+    },
+    {
+      "direct": 591.5,
+      "signed_path": [
+        950.5,
+        -358.2
+      ],
+      "sum": 592.3,
+      "direct_minus_path": -0.8
+    },
+    {
+      "direct": 592.3,
+      "signed_path": [
+        309.4,
+        282.4
+      ],
+      "sum": 591.8,
+      "direct_minus_path": 0.5
+    },
+    {
+      "direct": 950.5,
+      "signed_path": [
+        591.5,
+        649.1,
+        -291.4
+      ],
+      "sum": 949.2,
+      "direct_minus_path": 1.3
+    },
+    {
+      "direct": 953.2,
+      "signed_path": [
+        512.4,
+        440.4
+      ],
+      "sum": 952.8,
+      "direct_minus_path": 0.4
+    },
+    {
+      "direct": 558.9,
+      "signed_path": [
+        -512.4,
+        608.5,
+        462.4
+      ],
+      "sum": 558.5,
+      "direct_minus_path": 0.4
+    },
+    {
+      "direct": 997.5,
+      "signed_path": [
+        558.9,
+        438.2
+      ],
+      "sum": 997.1,
+      "direct_minus_path": 0.4
+    },
+    {
+      "direct": 997.5,
+      "signed_path": [
+        812.4,
+        591.5,
+        -406.3
+      ],
+      "sum": 997.6,
+      "direct_minus_path": -0.1
+    },
+    {
+      "direct": 997.5,
+      "signed_path": [
+        -512.4,
+        608.5,
+        901.2
+      ],
+      "sum": 997.3,
+      "direct_minus_path": 0.2
+    },
+    {
+      "direct": 997.5,
+      "signed_path": [
+        812.4,
+        950.5,
+        -764.4
+      ],
+      "sum": 998.5,
+      "direct_minus_path": -1.0
+    },
+    {
+      "direct": 997.5,
+      "signed_path": [
+        440.4,
+        963.5,
+        -406.3
+      ],
+      "sum": 997.6,
+      "direct_minus_path": -0.1
+    }
+  ],
+  "same_parent_31": {
+    "C_E2": {
+      "power": 5,
+      "old": 0.00021037066736895584,
+      "new": 0.00020966833992801584,
+      "change_percent": -0.3338523615120881,
+      "conditional_sd_log_independent": 0.12988261572961834,
+      "conditional_sd_log_any_correlation": [
+        0.023770762555833103,
+        0.1867555532336406
+      ],
+      "d_log_d_common_energy_offset_per_keV": 0.01657183837650861
+    },
+    "D_M1": {
+      "power": 3,
+      "old": 0.01995847704092121,
+      "new": 0.019930820956579057,
+      "change_percent": -0.13856810960800603,
+      "conditional_sd_log_independent": 0.15308143717067854,
+      "conditional_sd_log_any_correlation": [
+        0.002266520020949986,
+        0.21995570220127225
+      ],
+      "d_log_d_common_energy_offset_per_keV": 0.008665021799672226
+    },
+    "conditions": "Matched photon response, pure 897.4 E2, M1/E2 truncation on the mixed lines",
+    "ratios": [
+      "C/f225",
+      "D*(1-f649)/(1-f225)"
+    ],
+    "f": "delta^2/(1+delta^2)",
+    "experimental_fractions": null,
+    "joint_covariance": null,
+    "absolute_B": null
+  },
+  "scale_definition": "max absolute mismatch / old 0.2 or 0.5 keV error scale, minimized over node energies",
+  "network_scope": "D5 25..39 and D6 27..(41) in 2J. Exclude D1, unresolved 934.9 and missing D6 966.3.",
+  "offset_definition": "Energy of emitter of 997.5 minus D6 39/2, with the D5 35/2 final state fixed.",
+  "conditional_network": {
+    "as_drawn": {
+      "common": 1.625,
+      "higher_by_1_keV": 2.5
+    },
+    "swap_591.5_and_592.3": {
+      "common": 1.5,
+      "higher_by_1_keV": 2.5
+    },
+    "move_558.9_to_37_to_35": {
+      "common": 3.0,
+      "higher_by_1_keV": 4.6666666667
+    },
+    "return_841.2_to_D5_27": {
+      "common": 425.0,
+      "higher_by_1_keV": 425.0
+    },
+    "without_997.5": 1.625,
+    "held_out_projections": [
+      {
+        "scale": 1.625,
+        "spacing_without_997.5": [
+          997.525,
+          997.75
+        ],
+        "allowed_parent_offset": [
+          -0.575,
+          0.3
+        ]
+      },
+      {
+        "scale": 2,
+        "spacing_without_997.5": [
+          997.3,
+          997.9
+        ],
+        "allowed_parent_offset": [
+          -0.8,
+          0.6
+        ]
+      },
+      {
+        "scale": 2.5,
+        "spacing_without_997.5": [
+          997.0,
+          998.1
+        ],
+        "allowed_parent_offset": [
+          -1.1,
+          1.0
+        ]
+      }
+    ],
+    "omit_812.4_and_953.2": {
+      "common": 1.625,
+      "higher_by_1_keV": 1.6666666667
+    },
+    "omit_one": {
+      "558.9": {
+        "common": 1.625,
+        "higher_by_1_keV": 2.5
+      },
+      "591.5": {
+        "common": 1.4,
+        "higher_by_1_keV": 2.5
+      },
+      "764.4": {
+        "common": 1.625,
+        "higher_by_1_keV": 2.0
+      },
+      "812.4": {
+        "common": 1.625,
+        "higher_by_1_keV": 1.7142857143
+      },
+      "950.5": {
+        "common": 1.3333333333,
+        "higher_by_1_keV": 1.9166666667
+      },
+      "953.2": {
+        "common": 1.625,
+        "higher_by_1_keV": 2.5
+      }
+    }
+  },
+  "scope": "Same spectra. No event refit, revised level energies, confidence interval or independent lifetime."
+}
