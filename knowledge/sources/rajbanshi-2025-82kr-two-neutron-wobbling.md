@@ -111,6 +111,10 @@ TW2 只有 1579.8、1522.2 keV 两条至 TW1 的线给出混合比，前者为 �
 
 以往 [[pado-se-response-20261208-source]] 使用这批数据校验响应。本轮将逐带证据、寿命单位和 TW2 分支灵敏度并入 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]]。主文第 2 页和文献 [41–44] 中，[[rajbanshi-2014-142sm-article]]、[[rajbanshi-2014-143eu-article]] 提供方法先例，[[rajbanshi-2021-82kr-critical-point]] 和 [[rajbanshi-2024-82kr-antimagnetic-rotation]] 与本研究共用采集。
 
+## Data availability boundary
+
+APS 全文的数据可用性声明写明，支持该论文发现的数据不公开，只能向作者合理请求取得。当前补充材料不含逐事件矩阵、逐角净峰、联合协方差或 ANGCOR 输入。因此 1271.1/1269.0 的分峰、选根和三支联合强度不能从公开附件进一步重拟合。
+
 ## Agent Self-Audit Triage
 
 - P0，KR25-3、KR25-4。主表 I 与补表 II 的 12⁺ 衰变分支支持一个相对强度比。将该比直接写成绝对二声子增强会遗漏竞争分支与寿命。按综合页的同初态比较限制措辞，待 1271.1 keV 混合比及 7532.4 keV 态寿命核实。
