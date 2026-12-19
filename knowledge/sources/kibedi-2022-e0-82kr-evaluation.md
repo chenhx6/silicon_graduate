@@ -3,7 +3,7 @@ type: source
 title: "Kibédi 等 2022 年 E0 汇编中 ⁸²Kr 的时间单位与强度风险"
 aliases: ["Kibédi Garnsworthy Wood 2022","82Kr E0 2171.7"]
 created: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-20"
 status: active
 source_type: review
 reading_depth: skimmed
@@ -68,6 +68,19 @@ K22-X，式 (6)、(7)、(10)、(13)。K 壳电子强度比 $q_K^2=I_K(E0)/I_K(E2
 The 2171.7-keV row in the XML table cites only references [132–134], namely Zemel 1985, Tuli–Browne 2019, and Brüssermann 1985. The cited records establish conversion-electron/E0 information, evaluated level data, or Coulomb-excitation E2 input, but none directly reports the table's `1.5 ns` half-life. The same state is listed as approximately `2 ps` in the 2005 E0 evaluation, citing Zemel 1985 and Tuli 2003.
 
 The 2022 XML also states that its review re-evaluates reported values from raw input data, but the public article does not expose a 2171.7-keV input card, lifetime producer, or calculation worksheet. The nanosecond value therefore remains an evaluated table output with an unresolved source-to-number mapping. It is not promoted to an independent lifetime measurement.
+
+## 2026-12-20 ANU repository access audit
+
+The ANU institutional repository record for this review was queried through its public DSpace
+API. The item metadata identifies the three authors, 2022 publication, DOI
+`10.1016/j.ppnp.2021.103930` and the review abstract. Its `ORIGINAL` bundle currently lists
+zero bitstreams. The API response and an access manifest are archived in
+`raw/papers/gpt/query/20261219-kr82-2172/e0/anu-kibedi2022-item.json` and
+`anu-kibedi2022-access-manifest.json`.
+
+This closes one public-repository check. It shows that the institutional record does not expose
+the review's input card or worksheet through a listed bitstream. It does not establish whether
+the authors' internal evaluation files exist elsewhere or whether they are available on request.
 
 ## Competing Interpretations and Limitations
 
