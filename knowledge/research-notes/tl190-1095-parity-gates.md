@@ -45,6 +45,12 @@ Madiba Fig. 6.1/Table 6.3 与 Pal Fig. 2/Table 1 的级联端点可以对齐到�
 
 Madiba 的 944.4 keV 线接在同一 Band 2 负宇称序列的 $13^-	o12^-$ 路径上，Pal 的 943.3 keV 线则接到正宇称 B2 的 $12^+	o12^-$ 路径。944/943 的近能双线和带内 750/272/280 级联仍需逐门峰形与共同响应核验，但 1095 的主要争议对象已闭合。
 
+## Cross-nucleus response calibration control from 135Pr
+
+[[garg-2015-135pr-magnetic-rotation]] 与 [[garg-2019-135pr-polarization-erratum]] 提供同一类 Clover 偏振响应的直接警示。原始 2015 表将 813.3 keV 的不对称度列为 $-0.20(8)$，2019 勘误在能量相关几何不对称校正后改为 $+0.04(3)$，747.5 keV 也由 $-0.05(3)$ 改为 $+0.03(3)$。两条线仍标为 M1+E2。
+
+这项反例说明，1095 keV 的负偏振或正负号不能脱离 $a(E_\gamma)$、Compton 灵敏度 $Q$、门纯度、取向和混合多极性解释。它没有替代 Madiba/Pal 的直接证据，也没有给出 ¹⁹⁰Tl 的新计数或协方差。它把下一步最小响应合同具体化为：同时保留无偏振源的能量相关几何校正、目标线与参考线的逐门净计数、混合门的共同 nuisance，以及每条线的电/磁多极性分支。
+
 ## Grounded Evidence
 
 本页证据来自 Pal 2025 和 Madiba 2008 原件，计算输入固定于 Pal PDF 与 Fig. 7–8 的哈希。
