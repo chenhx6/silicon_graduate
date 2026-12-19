@@ -12,7 +12,7 @@ canonical_source: "P-ADO four-group injection study, 2026-12-19"
 year: 2026
 citation_key: PADORmi20261219
 raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/manifest.json"
-raw_sha256: "598f13257fca8c58ae1b8a3cc62a24adc5246c50d33960e07096fdc58b92c4a9"
+raw_sha256: "1436a7c64ad7c4cf08df22a4d76ccea6ed9c71a5bbf0fad1bb157228db8f509a"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-inject-virtual-20261216-source, pdg-2025-statistics]
@@ -23,7 +23,7 @@ tags: [pado, mixing-ratio, likelihood, uncertainty]
 
 ## Bibliographic Record
 
-[报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report.pdf) · [分组计数](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/counts.csv) · [独立正算核对](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/solutions.csv) · [分析入口](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/study.ipynb)
+[报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report-v1.1.pdf) · [分组计数](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/counts.csv) · [独立正算核对](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/solutions.csv) · [分析入口](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/study.ipynb)
 
 ## Scope and Reading Depth
 
@@ -41,6 +41,8 @@ tags: [pado, mixing-ratio, likelihood, uncertainty]
 | RMI2 | 125 度 28/40 例找到第二中心，26 度未检出。半整数 26 度的变号在网格上从 1.166 出现，两个注入切片均未变号。 | model-result | direct | 第 5、8 页，geometry.csv、solutions.csv |
 | RMI3 | 更换混合坐标时，似然剖面和积分的 RMI 纳入判断在 400 对中一致，PDM 的 ETI 也在 400 对中一致。PDM 积分 HDI 有 32/200 对改变。 | model-result | direct | 第 7 页，paired.csv |
 | RMI4 | 半整数 125 度、取向 0.30、混合比负一，沿混合比积分后低于 0.1 的取向段占归一化似然曲线面积的 33.96%。 | model-result | direct | 第 9 页，summary.csv 的 below_01 列 |
+| RMI5 | 全域似然剖面网格峰的绝对误差均低于 0.000087 rad 和 0.0011。125 度组 28 个竞争中心中 8 个与注入取向相差不超过 0.10，匹配门下仍满足 RMI 阈值。 | model-result | direct | 第 14–16 页，centers.csv、solutions.csv |
+| RMI6 | 将角估计转回混合比，与直接混合比估计各算绝对误差再取较大值。全域 PDM 积分中位数在 26、125 度组的该误差中位数分别为 0.017 和 0.470。半整数 26 度、取向 0.60、负十注入时两种中位数均折合约负 1.07。 | model-result | direct | 第 14–16 页，centers.csv 的 worst_d、d_from_x、d 列 |
 
 ## Competing Interpretations and Limitations
 
@@ -48,4 +50,4 @@ tags: [pado, mixing-ratio, likelihood, uncertainty]
 
 ## Extracted Pages
 
-第 10–13 页分别核对异号解、高取向尾部、近简并根与雅可比抑制。第 15–162 页为四组完整图册。原始全网格在本地 grid_20261219，清单内 full_grids_verified_on_read 存 80 份压缩表在生成与回读时核对的哈希。全部一维统计均保留原始案例键。
+第 10–13 页分别核对异号解、高取向尾部、近简并根与雅可比抑制。第 14–16 页比较双坐标复现。第 18–165 页为四组完整图册。原始全网格在本地 grid_20261219，清单内 full_grids_verified_on_read 存 80 份压缩表在生成与回读时核对的哈希。全部一维统计均保留原始案例键。

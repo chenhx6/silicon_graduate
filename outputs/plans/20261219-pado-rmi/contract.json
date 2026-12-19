@@ -2,7 +2,7 @@
   "schema": "wiki-report-contract-v1",
   "id": "pado-rmi-20261219",
   "title": "P-ADO 四组确定中心注入的反演与区间检验",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "artifacts": [
     {
       "id": "plan",
@@ -17,6 +17,11 @@
     {
       "id": "core",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/YAnalysis.py",
+      "kind": "data"
+    },
+    {
+      "id": "centers",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/centers.py",
       "kind": "data"
     },
     {
@@ -72,6 +77,11 @@
     {
       "id": "sensitivity",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/sensitivity.py",
+      "kind": "data"
+    },
+    {
+      "id": "data-centers",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/centers.csv",
       "kind": "data"
     },
     {
@@ -1656,7 +1666,7 @@
     },
     {
       "id": "pdf",
-      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report.pdf",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report-v1.1.pdf",
       "kind": "pdf"
     },
     {
@@ -1720,12 +1730,13 @@
   "nodes": [
     {
       "id": "analysis",
-      "reader_question": "剖面似然与 PDM 在多解和坐标变换下分别保留什么信息？",
+      "reader_question": "哪种方法能同时复现混合角与混合比，哪些中心仍有竞争解？",
       "metric_ids": [],
       "evidence_ids": [
         "plan",
         "inject",
         "core",
+        "centers",
         "grids",
         "crosscheck",
         "project",
@@ -1737,6 +1748,7 @@
         "examples",
         "write_report",
         "sensitivity",
+        "data-centers",
         "data-point_check",
         "data-fold_check",
         "data-verification",
@@ -1754,6 +1766,7 @@
       ],
       "presentation": "全网格、分支和成对统计及 A4 图版",
       "acceptance": [
+        "paired-centers",
         "design",
         "sign",
         "level",
@@ -1768,6 +1781,7 @@
         "plan",
         "inject",
         "core",
+        "centers",
         "grids",
         "crosscheck",
         "project",
@@ -1779,6 +1793,7 @@
         "examples",
         "write_report",
         "sensitivity",
+        "data-centers",
         "data-point_check",
         "data-fold_check",
         "data-verification",
@@ -2442,6 +2457,7 @@
         "plan",
         "inject",
         "core",
+        "centers",
         "grids",
         "crosscheck",
         "project",
@@ -2453,6 +2469,7 @@
         "examples",
         "write_report",
         "sensitivity",
+        "data-centers",
         "data-point_check",
         "data-fold_check",
         "data-verification",
@@ -2771,6 +2788,7 @@
         "fig299"
       ],
       "claim_ids": [
+        "paired-centers",
         "design",
         "sign",
         "level",
@@ -2778,6 +2796,23 @@
         "recovery",
         "competitor"
       ]
+    },
+    {
+      "id": "paired-centers",
+      "type": "claim",
+      "kind": "model-result",
+      "artifact": "tex",
+      "needle": "混合角和混合比能否同时复现",
+      "sources": [
+        {
+          "artifact": "data-centers",
+          "locator": "双坐标峰位、中位数、最差误差与联合纳入",
+          "lineage": "同批模拟输入及处理"
+        }
+      ],
+      "limitations": "有限网格、无扰动中心。多峰时保留解集。",
+      "alternative": "两种坐标、两个角组和匹配与错配取向门对照",
+      "audit_id": "sci"
     },
     {
       "id": "design",
@@ -3191,7 +3226,7 @@
         "fig299",
         "pdf"
       ],
-      "pages": 162
+      "pages": 165
     },
     {
       "id": "build-check",
@@ -3510,7 +3545,7 @@
       "id": "pdf-check",
       "type": "pdf",
       "artifact": "pdf",
-      "pages": 162
+      "pages": 165
     }
   ],
   "view_artifact": "sop"

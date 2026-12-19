@@ -5,7 +5,7 @@ updated: 2026-12-19
 
 ## 2026-12-19 · P–ADO 四组注入
 
-见 [[pado-rmi-20261219-source]] 和本地 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261219-plan.md`。80 例完成，报告 162 页，PPT 用图 300 张。125 度组 28 例找到第二中心。半整数 26 度在高取向处变号，原 5 到 4 的结论不宜直接外推。后续实测须核对角组、取向和误差。工作入口为 `analysis/study_20261219/study.ipynb`。
+见 [[pado-rmi-20261219-source]] 和本地 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261219-plan.md`。80 例完成，报告 report-v1.1.pdf 共 165 页，第 14–16 页为双坐标复现分析，PPT 用图 300 张。125 度组 28 例找到第二中心。半整数 26 度在高取向处变号，原 5 到 4 的结论不宜直接外推。后续实测须核对角组、取向和误差。工作入口为 `analysis/study_20261219/study.ipynb`。
 
 ## Active handoff — 2026-12-18 Wiki 日常检查与顺序发布
 
