@@ -94,6 +94,17 @@ This closes one public-repository check. It shows that the institutional record 
 the review's input card or worksheet through a listed bitstream. It does not establish whether
 the authors' internal evaluation files exist elsewhere or whether they are available on request.
 
+## 2026-12-20 public-table internal consistency audit
+
+The new deterministic check [`kr82_e0_internal_consistency.py`](../../system/scripts/kr82_e0_internal_consistency.py) compares the table's (X=0.083), (10^3\rho^2=0.013), 1.5 ns half-life, and two plausible photon-branch inputs. It uses the public E0 formulas and the 1395.1-keV E2 rate without introducing a new covariance model.
+
+- (X) and (\rhoho^2) imply (B(E2)=0.1157 e^2\mathrm{fm}^4).
+- 1.5 ns with a 0.873 photon branch implies (B(E2)=0.0623 e^2\mathrm{fm}^4).
+- 1.5 ns with the 2021 in-beam 0.995 branch implies (B(E2)=0.0710 e^2\mathrm{fm}^4).
+- Conversely, the (X,\rhoho^2)-implied (B(E2)) gives a half-life of about 808–921 ps for those two branch choices.
+
+The public row therefore does not explain itself through a simple unit conversion or a single consistent combination of the printed (X), (\rhoho^2), half-life and branch values. The result is an internal consistency diagnostic. It does not replace the evaluation or identify the hidden input card.
+
 ## Competing Interpretations and Limitations
 
 [[kibedi-spear-2005-e0-evaluation]] 同一态写约 2 ps。出版商 XML 的数值和 ns 分开编码，排除了此次 OCR 将 ps 读成 ns 的解释。印刷、录入、状态匹配或计算输入问题都有待查。即便把单位换成 ps，也没有依据按千倍同步修改绝对强度列。

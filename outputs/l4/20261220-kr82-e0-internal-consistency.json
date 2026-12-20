@@ -1,0 +1,44 @@
+{
+  "source_hashes": {
+    "kibedi_2022_xml": "7fe70344b9d0e01bd8f9b5d036843be4bb12ff21e0911c2f122957b6d5eee51d",
+    "rajbanshi_2021_pdf": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4"
+  },
+  "inputs": {
+    "evaluation": {
+      "half_life_ps": 1500.0,
+      "half_life_minus_ps": 900.0,
+      "half_life_plus_ps": 700.0,
+      "X": 0.083,
+      "dX": 0.021,
+      "milli_rho2": 0.013,
+      "d_milli_rho2": 0.008
+    },
+    "R4_fm4": 738.7147783289627,
+    "E2_keV": 1395.1,
+    "rate": 1225000000.0
+  },
+  "scenarios": {
+    "Brussermann_input": {
+      "photon_branch": 0.873,
+      "B_E2_from_1_5_ns_e2_fm4": 0.06231400480094995,
+      "B_E2_from_X_and_rho2_e2_fm4": 0.11570231467803029,
+      "ratio_tabulated_over_tau_derived": 1.8567626177713819,
+      "half_life_ps_implied_by_X_rho_B_E2": 807.8577119354151,
+      "X_implied_by_1_5_ns_and_rho2": 0.1541112972750247
+    },
+    "Rajbanshi2021_in_beam": {
+      "photon_branch": 0.995,
+      "B_E2_from_1_5_ns_e2_fm4": 0.07102226205835648,
+      "B_E2_from_X_and_rho2_e2_fm4": 0.11570231467803029,
+      "ratio_tabulated_over_tau_derived": 1.6290992616225288,
+      "half_life_ps_implied_by_X_rho_B_E2": 920.7542077614411,
+      "X_implied_by_1_5_ns_and_rho2": 0.13521523871466992
+    }
+  },
+  "decision": "The 2022 row is not self-explaining from the public table. X/rho2 and half-life/branch inputs imply different B(E2) scales, so the hidden evaluation input or state mapping remains unresolved.",
+  "scope": [
+    "Deterministic internal consistency check only",
+    "No covariance or Monte Carlo re-evaluation",
+    "No replacement of the published evaluation value"
+  ]
+}
