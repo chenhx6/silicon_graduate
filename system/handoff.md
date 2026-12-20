@@ -5,6 +5,11 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### Lawrie–Orce 2025 E2 比值方法
+- 完整回读出版社 PDF 5 页正文和 Table 1。新 source 为 `knowledge/sources/lawrie-orce-2025-simple-e2-ratios.md`。
+- 方法用 `R22/02` 和 `R22γ/22` 两个 E2 矩阵元比值提取偶偶转动核的 γ，依赖相关 2+ 态具有转动性质、`R4/2>2.4` 和经验 `Γ(γ)` 关系。
+- 该方法适合稀疏 E2 数据的条件诊断，不能直接迁移到 odd-A Ba、A≈130 粒子—芯混合态或形状共存体系。
+
 ### Rouoof 2025 E2 矩阵元网络完整续读
 - 完整回读本地 24 页原件，新增 source `knowledge/sources/rouoof-2025-e2-matrix-elements.md`。
 - 论文为八个核素计算每核到 I=10 的 187 个 E2 矩阵元，并用实验可达子集重算形状不变量。三阶不变量依赖带符号矩阵元和 6j 加权路径，有限覆盖会改变高阶涨落。

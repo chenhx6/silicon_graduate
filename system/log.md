@@ -8284,3 +8284,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读 arXiv:2502.18076 24 页原件，核对 TPSM 方法、E2 矩阵元表、形状不变量公式、Sec.IV C 实验子集比较、图 11–14 和结论。
 - 新建 `knowledge/sources/rouoof-2025-e2-matrix-elements.md`，原件 SHA-256 `58cd93b84996ece2564c3da472f30e64c7403d5e15592bebb7e28459f41a447e`。
 - 新建 `knowledge/research-notes/quadrupole-invariant-network-coverage-boundary.md`，明确完整网络、实验子集、有限 q-invariant、符号合同和组态混合的适用边界。
+
+
+## [2026-12-20 00:48 UTC] ingest | Lawrie–Orce 2025 E2比值与三轴形状
+
+- 完整回读出版社 PDF 5 页正文、图1–3、表1和适用性结论。
+- 新建 `knowledge/sources/lawrie-orce-2025-simple-e2-ratios.md`，原件 SHA-256 `683ad9af035a6d7860a5beaffc0f5d395d34963916be08907df437803c644305`。
+- 核对 `R22/02`、`R22gamma/22`、经验 `Gamma(gamma)` 关系和 `R4/2>2.4` 假设，明确不能直接迁移到 odd-A 粒子—芯体系。
