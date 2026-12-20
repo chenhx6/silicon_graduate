@@ -5,6 +5,11 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### Nomura 2016 奇质量核 q-invariant 原始论文
+- 完整回读本地 arXiv v2 原件 15 页，新增 source `knowledge/sources/nomura-2016-odd-mass-shape-phase-transitions.md`。
+- Eq.(8) 将 q-invariant 定义为带头到最低五个 `J0+ΔJ` 态的平均 `B(E2)`，`ΔJ=1/2`。作者明确指出其趋势依赖弱耦合或强耦合带结构，不能直接当作普适内禀形状坐标。
+- 图 8–13 和结论显示，形变、方差、q-invariant、激发能与分离能的差分可共同定位模型中的相变区域。迁移到 odd-Ba 或 A≈130 前必须重建自旋通道、算符标定和实验覆盖。
+
 ### Afanasjev–Abusara 2010 时间奇场完整续读
 - 完整回读 22 页原始理论论文的正文、图 1–16、式 (18)–(33) 和结论。source `knowledge/sources/afanasjev-abusara-2010-time-odd-rotating-systems.md` 已从 `skimmed` 提升为 `read`。
 - 论文明确区分 NM/WNM、Coriolis 诱导电流和磁势诱导电流。含配对计算中 NM 会加快高-j 配对削弱，band crossing、J(1)、J(2) 和对齐均出现组态/频率依赖。

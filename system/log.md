@@ -8270,3 +8270,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读 22 页 PDF、图 1–16、式 (18)–(33) 和结论。
 - 核对 NM/WNM 干预定义、Coriolis/磁势诱导电流、配对削弱、band crossing、J(1)/J(2) 和终止态边界。
 - 更新 `knowledge/sources/afanasjev-abusara-2010-time-odd-rotating-systems.md` 为 `read`，新建 `knowledge/research-notes/time-odd-fields-dynamic-inertia-amr-boundary.md`。
+
+
+## [2026-12-20 00:38 UTC] ingest | Nomura 2016 奇质量核形状相变
+
+- 完整回读 arXiv:1610.00469v2 15 页原件，核对模型 Hamiltonian、E2 算符、Eq.(8) q-invariant、图 8–13 与结论。
+- 新建 `knowledge/sources/nomura-2016-odd-mass-shape-phase-transitions.md`，原件 SHA-256 `817ed7f1fcfe43861bff8fe96929eb22536a0dd1833cfcefc08675585edf711f`。
+- 明确有限五态平均 B(E2) 受弱/强耦合带结构影响，不能直接迁移为 odd-Ba 的普适形状坐标。
