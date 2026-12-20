@@ -1,0 +1,82 @@
+{
+  "source_sha256": "87938696ffe54bf43a64d5a1b4355701261cc53aae642afab0a01504adcc032e",
+  "source": "Goswamy 1994 Table I intensity scale I(776.5)=100(1)",
+  "observed_intensities": {
+    "weak_214_8": [
+      0.013,
+      0.005
+    ],
+    "intermediate_1180_1": [
+      0.129,
+      0.005
+    ],
+    "peak_1395_2": [
+      0.014,
+      0.002
+    ]
+  },
+  "energy_closure_keV": {
+    "214.8_plus_1180.1_minus_1395.2": -0.3000000000001819,
+    "214.8_plus_1180.1_plus_776.5_minus_2172": -0.6000000000003638
+  },
+  "conditional_summing_fraction_grid": [
+    {
+      "summing_fraction_of_observed_1395": 0.0,
+      "direct_1395_2_intensity": 0.014,
+      "summing_component_intensity": 0.0,
+      "I214_8_over_direct_I1395_2": 0.9285714285714285
+    },
+    {
+      "summing_fraction_of_observed_1395": 0.25,
+      "direct_1395_2_intensity": 0.0105,
+      "summing_component_intensity": 0.0034999999999999996,
+      "I214_8_over_direct_I1395_2": 1.238095238095238
+    },
+    {
+      "summing_fraction_of_observed_1395": 0.5,
+      "direct_1395_2_intensity": 0.007,
+      "summing_component_intensity": 0.007,
+      "I214_8_over_direct_I1395_2": 1.857142857142857
+    },
+    {
+      "summing_fraction_of_observed_1395": 0.75,
+      "direct_1395_2_intensity": 0.0035,
+      "summing_component_intensity": 0.0105,
+      "I214_8_over_direct_I1395_2": 3.714285714285714
+    },
+    {
+      "summing_fraction_of_observed_1395": 0.9,
+      "direct_1395_2_intensity": 0.0013999999999999998,
+      "summing_component_intensity": 0.0126,
+      "I214_8_over_direct_I1395_2": 9.285714285714286
+    },
+    {
+      "summing_fraction_of_observed_1395": 0.99,
+      "direct_1395_2_intensity": 0.00014000000000000012,
+      "summing_component_intensity": 0.01386,
+      "I214_8_over_direct_I1395_2": 92.85714285714278
+    }
+  ],
+  "marginal_identifiability": {
+    "observed_1395_range_from_printed_error": [
+      0.012,
+      0.016
+    ],
+    "nonnegative_direct_1395_range_with_unknown_summing": [
+      0.0,
+      0.016
+    ],
+    "weak_214_8_range_from_printed_error": [
+      0.008,
+      0.018
+    ],
+    "conditional_lower_bound_I214_8_over_direct_I1395_2": 0.5,
+    "upper_bound_I214_8_over_direct_I1395_2": "unbounded as direct_1395_2 -> 0"
+  },
+  "scope": [
+    "Energy closure and marginal-area identifiability only",
+    "No coincidence efficiency, gate width, event count or peak fit is inferred",
+    "The summing fraction is a nuisance parameter, not an estimated result"
+  ],
+  "decision": "The published marginal intensities do not identify the direct 1395.2-keV area or a unique branch ratio."
+}
