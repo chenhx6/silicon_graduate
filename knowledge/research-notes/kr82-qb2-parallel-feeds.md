@@ -58,6 +58,10 @@ $14^+$、$16^+$ 的侧馈时间由低能状态外推，1662.4 keV 的 $0.52$ ps 
 公开图表没有逐线事件数、随机窗、效率校正后的互符合上限或共同侧馈协方差，因而
 不能把四条线当作四次独立侧馈测量，也不能从当前材料构造 16⁺ 末点的联合寿命似然。
 
+正文 Figure 3 的 gate list d 还给出一个门条件例外。1173.0、1354.0、1740.0 和
+1853.0 keV 四条线与下方 QB1 级联共同出现，但 1383.0-keV 线被排除在该共同符合
+集合之外。这个细节支持更精确的门拓扑记录，不能用“所有 QB1 线均共同符合”概括。
+
 ## Open Questions
 
 The original triple-coincidence cube and efficiency-corrected pairwise limits are missing.
