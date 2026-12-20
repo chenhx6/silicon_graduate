@@ -3,10 +3,10 @@ type: source
 title: "Gerst（2017）⁹⁵Kr 的瞬发与延迟符合、分反应道门谱和 DALI2 响应"
 aliases: ["Gerst 2017 95Kr", "In-Beam and Decay Spectroscopy of 95Kr"]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 status: ai-draft
 source_type: masters-thesis-experiment
-reading_depth: skimmed
+reading_depth: read
 title_original: "In-Beam and Decay Spectroscopy of 95Kr"
 authors: ["Rosa-Belle Gerst"]
 school: "University of Cologne"
@@ -40,12 +40,23 @@ Rosa-Belle Gerst，*In-Beam and Decay Spectroscopy of ⁹⁵Kr*，University of 
 
 ## Scope and Reading Depth
 
-- **Covered scope**　定向核读。PDF 1、3、5–10、21、27–30、38–49 核题名、动机、装置、粒子鉴别与异能态门，重点读完 §5.3 和总结（PDF 50–61，印 48–59），核图 5.11–5.21 及 PDF 62–63 引文。下文页码均为 PDF 页。
-- **Not covered**　第 2 章理论和第 3–4 章其余细节未通读。馆藏缺逐事件记录、响应库与拟合协方差，复算限于图表值。
+- **Covered scope**　PDF 7–59 主文本已核读，覆盖第 2 章 A≈100 质量区背景、第 3 章装置、第 4 章 PID/触发/DAQ 合并、第 5 章 EURICA、prompt-delayed 分析、分反应道门谱、DALI2 Geant4 响应和 γγ 符合，以及第 6 章总结。重点回看图 3.5、3.7–3.10、4.8–4.9、5.1–5.21。
+- **Not covered**　未取得逐事件数据、完整 DALI2/EURICA 响应库、原始 LUPO 匹配输出、Geant4 job 和拟合协方差。图表中的若干数值仍按作者报告或图表转录使用，未重建完整 likelihood。
 
 ## Summary
 
 在 $N=59$ 的 ⁹⁵Kr，Gerst 以早先 ILL 实验的 195.5(3) keV $(7/2^+)$ 异能态为标记，寻找其上方的激发和与它并行的衰变路径（第 9 页，引文 [8] 见第 62 页）。**⁹⁷Rb 敲出道的 520–580 keV 瞬发门清楚显示两条延迟线，220–280 keV 门缺少同样的成对信号。** 作者将前者与异能态联系，判断后者以旁路为主。图 5.13 的宽门只能约束整个能区，逐条归属仍需分峰。
+
+## 2026-12-20 full main-text coverage
+
+原文方法段进一步确认了四项可迁移边界。
+
+- SEASTAR 与 EURICA 使用不同 DAQ。LUPO 时间戳用于事件匹配，但原文记录了时钟重置和运行中断造成的 timestamp jump。合并算法先定位重置后的 EURICA 事件，再在定义的时间窗内寻找 DALI2 事件（PDF pp.37–38）。
+- EURICA 背景谱由植入前的能量–时间区域构造并按比例扣除，随后从植入后 100 ns 开始取时间窗以压低 prompt flash（PDF pp.39–40）。延迟门使用 112.5–115.1 和 80.4–83.0 keV 的已知异能态跃迁（PDF p.40）。
+- 反应道先按 PID 分为 (^{95}\mathrm{Kr}(p,p'))、(^{96}\mathrm{Kr}(p,pn)) 和 (^{97}\mathrm{Rb}(p,2pn))，各自建立 DALI2 谱和门谱（PDF pp.36–37、41–47）。不同反应道的相对强度和伙伴线不能直接混入同一分析量。
+- DALI2 全谱以 Geant4 响应分量和双指数本底拟合。γγ 门谱显示了部分未进入全谱拟合模型的弱符合线，作者将这些线保留为后续分析问题（PDF pp.48–57）。
+
+这些边界可迁移到 ⁸²Kr 门谱审计的记录结构，但不能迁移装置效率、分辨率或时间窗数值。
 
 ## Key Results
 

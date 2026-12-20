@@ -10616,3 +10616,4 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - TW2 补充材料核读新增直接证据。Figure 5(a)、(c)、(d) 在部分双门谱中以 `1269.0+1271.1` 合并标签显示邻线共同出现，Table II 仍把它们列为不同跃迁。1271.1 的双根和邻线混入比例继续保持未裁决。
 - QB2 原文门条件进一步收紧。四条上馈线与下方 QB1 级联共同符合时，1383.0 keV 是原文排除的例外。该细节已写入 QB2 source 和 parallel-feeds research note。GTT 仍只覆盖 10⁺、12⁺，16⁺ 顶端继续保持 GTB、侧馈外推和 stopping 系统项依赖。
 - 已开始下一项方法学补读 Gerst 2017 ⁹⁵Kr 学位论文。新增 `knowledge/research-notes/gerst-2017-95kr-prompt-delayed-method-transfer.md`，记录反应道分离、LUPO 时间戳、prompt/delayed 门、DALI2 Geant4 响应和 γγ 门谱的迁移边界。原 source 仍保持 `skimmed`，本轮没有把 ⁹⁵Kr 的装置数值迁移为 ⁸²Kr 实验事实。
+- Gerst 2017 的 PDF 7–59 主文本已完成核读，source 从 `skimmed` 提升为有界 `read`。事件级数据、完整响应库、LUPO 匹配输出、Geant4 job 和拟合协方差仍缺失，保留为方法学证据和 ⁸²Kr 门谱审计的迁移边界。
