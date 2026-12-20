@@ -12,7 +12,7 @@ authors: ["J. K. Tuli", "E. Browne"]
 journal: "Nuclear Data Sheets"
 year: 2006
 volume: "107"
-pages: "345–?"
+pages: "2715–2930"
 doi: "10.1016/j.nds.2006.10.001"
 canonical_source: "https://www.nndc.bnl.gov/ensnds/131/Xe/adopted.pdf"
 citation_key: nndc_2006_131xe_adopted
