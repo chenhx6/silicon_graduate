@@ -10666,3 +10666,15 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 
 - Gupta–Bajaj 1968 的出版 PDF 仍未取得，但公开文字代理补充了同一历史响应链的具体方法和数值。代理记录约 30 ns 符合分辨率、90°–270° 每 30° 扫描、每角约 15000 符合计数、真符合/随机符合约 100:1，以及 698–777 和 619–698 级联的邻级联校正。
 - 文本代理给出 698–777 的 (A_2=-0.247(66))、(A_4=+0.191(64))、698 keV E2 成分 (86(11)\%\)，以及 619–698 的 (A_2=+0.0688(206))、(A_4=+0.0975(464))、698 keV E2 成分 (82(8)\%\)。这些值只作为 `web-readable-text-only` 历史响应线索，不替代本地原始 PDF，也不重加权 2172 keV 分支。
+
+## 2026-12-20 · NNDC XUNDL-9 2026RA03 实际数据集补读
+
+- 通过 NNDC `EnsdfDispatcherServlet` 真实获取 `82Kr 76Ge(9Be,3n):XUNDL-9` 的 ENSDF 文本和 PDF，修复此前本地 400 错误占位文件。新增 source `knowledge/sources/nndc-2026-82kr-xundl9-rahman.md`，实际原件归档于 `raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/`。
+- XUNDL-9 逐线转录确认 776.6、698.4、1474.8 keV 下游控制线的 DCO、偏振和强度，并列出同批 6010.2-keV 11⁺和 5993.0-keV 12⁺节点。
+- 该数据集没有 2172 keV、TW2 1269/1271 keV 或 QB2 1662.4 keV 目标行。它补充同批反应谱系和下游控制，不提供新的独立实验数，也不改变当前分支、选根或寿命判断。
+
+## 2026-12-20 · NNDC XUNDL-9 2026RA03 实际数据集补读
+
+- 通过 NNDC `EnsdfDispatcherServlet` 真实获取 `82Kr 76Ge(9Be,3n):XUNDL-9` 的 ENSDF 文本和 PDF，修复此前本地 400 错误占位文件。新增 source `knowledge/sources/nndc-2026-82kr-xundl9-rahman.md`，实际原件归档于 `raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/`。
+- XUNDL-9 逐线转录确认 776.6、698.4、1474.8 keV 下游控制线的 DCO、偏振和强度，并列出同批 6010.2-keV 11⁺和 5993.0-keV 12⁺节点。
+- 该数据集没有 2172 keV、TW2 1269/1271 keV 或 QB2 1662.4 keV 目标行。它补充同批反应谱系和下游控制，不提供新的独立实验数，也不改变当前分支、选根或寿命判断。

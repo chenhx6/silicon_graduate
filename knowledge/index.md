@@ -54,6 +54,7 @@ updated: 2026-12-19
 - [[cd110-lifetime-source-lineage-and-spin-domain]] — 110Cd 低自旋 INS/DSAM、NORDBALL 与高自旋 INGA 寿命来源谱系。
 - [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
+- [[nndc-2026-82kr-xundl9-rahman]] — NNDC XUNDL-9 对 2026RA03 ⁸²Kr 同批反应的逐线编译和目标覆盖边界。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。
 - [[nino-2016-82rb-82kr-angular-correlations]] — Gammasphere 对 2172 和 2450 keV 态的角关联复核。
 - [[brussermann-1985-82kr-coulomb]] — 多步库仑激发的 2172 分支输入与绝对 E2 条件值。
