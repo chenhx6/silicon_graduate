@@ -8312,3 +8312,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整文本回读 Urban 2020 博士论文，更新 source 为 `read`。
 - 核对 PR235 反应、AFRODITE DAQ、0–20 ns prompt、60–80 ns random、DCO、近峰门谱和 188Au/188Pt/187Pt/185Ir/181Ta 污染章节。
 - 作者直接报告污染无法完全移除，新带不能确认属于 187Au。更新 `au187-462-gate-test` 的污染边界。
+
+
+## [2026-12-20 01:31 UTC] ingest | Poves 2020 形状涨落竞争来源
+
+- 完整回读 arXiv:1906.07542v2 6 页，核对 doorway/Lanczos、高阶不变量、Table I、76Ge/76Se、68Ni 与双幻核讨论。
+- 新建 `knowledge/sources/poves-2020-shape-fluctuation-limits.md`，原件 SHA-256 `ca188d5b2ac257edb8f616b2a055d2bd488f29d5d136baf540753ea049edf21a`。
+- 将 Poves 的 CI 竞争解释接入 `e2-shape-diagnostics-experimental-model-layering`，保留实验矩阵元与模型形状涨落的证据层分离。
