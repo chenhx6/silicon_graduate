@@ -1,0 +1,42 @@
+{
+  "audit_type": "82Kr 2171.7-keV E0 evaluation-only audit",
+  "date": "2026-12-20",
+  "rows": [
+    {
+      "source": "Kibedi-Spear 2005",
+      "state_keV": 2171.7,
+      "half_life": "approximately 2 ps",
+      "rho2_x1000": "approximately 7",
+      "e2_reference_keV": 1395.1,
+      "evidence_type": "evaluation",
+      "independence": "multiple-dependent",
+      "status": "compatible with Coulomb-excitation scale but not an independent lifetime"
+    },
+    {
+      "source": "Kibedi-Garnsworthy-Wood 2022",
+      "state_keV": 2171.7,
+      "half_life": "1.5 +0.7/-0.9 ns",
+      "rho2_x1000": "0.013(8)",
+      "e2_reference_keV": 1395.1,
+      "evidence_type": "evaluation output",
+      "independence": "multiple-dependent",
+      "status": "source-to-number mapping unresolved"
+    }
+  ],
+  "source_chain_2022": [
+    "Zemel 1985",
+    "Tuli-Browne 2019",
+    "Brussermann 1985"
+  ],
+  "source_chain_2005": [
+    "Zemel 1985",
+    "Tuli 2003"
+  ],
+  "direct_checks": [
+    "none of the 2022 cited sources directly reports a nanosecond lifetime for 2171.7 keV",
+    "2022 public XML exposes no input card, lifetime producer or worksheet",
+    "published 1395-keV E2 strength implies a ps-scale upper bound under the stated branch contract"
+  ],
+  "decision": "Treat the 1.5 ns and 0.013 E0 row as evaluation-only and blocked for physical inference. Retain the 2 ps row as an older evaluation tied to Coulomb-excitation evidence, with the same multiple-dependence caveat.",
+  "next_action": "Only revise if a source worksheet, author input, or direct lifetime measurement is recovered."
+}
