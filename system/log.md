@@ -8298,3 +8298,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读 arXiv:2609.10431v1 6 页，核对 TPSM 基底、图1–11、E2不变量、组态混合和结论。
 - 新建 `knowledge/sources/frauendorf-2026-tpsm-e2-matrix-elements.md`，原件 SHA-256 `6e1b9034a069db91c888369e616c5740bdf0352390df8be1f57c2724c72c853e`。
 - 标记其与 Rouoof 2025 的 dependent source lineage，保留 γ-rigid 输入、γ-soft输出和γ-band staggering之间的诊断差异。
+
+
+## [2026-12-20 00:58 UTC] synthesis | E2形状判据实验/模型分层
+
+- 基于 Ayangeakaa 2023 完整后续矩阵元论文、2019短文、Nomura 2016、Rouoof 2025、Frauendorf 2026 和 Lawrie–Orce 2025，建立 `knowledge/research-notes/e2-shape-diagnostics-experimental-model-layering.md`。
+- 明确直接 Coulomb-excitation 矩阵元、实验派生不变量、有限 q-invariant、TPSM/CI 输出和形状标签的证据层级。
+- 保留完整 jointCov、GOSIA producer、矩阵元覆盖与同采集来源依赖缺口。

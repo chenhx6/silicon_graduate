@@ -5,6 +5,11 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### 76Ge 实验矩阵元与形状诊断分层
+- Ayangeakaa 2023 的 76Ge 后续长文作为当前实验层锚点接入 `knowledge/research-notes/e2-shape-diagnostics-experimental-model-layering.md`。该文公开 81 个 E1/E2/E3/M1 reduced matrix elements、GOSIA 拟合约束和实验不变量图。
+- 实验矩阵元、派生不变量、TPSM/CI 模型结果和 γ-soft/γ-rigid 标签已明确分层。同一采集的 2019 短文与 2023 长文按同一 source lineage，不重复计数。
+- 完整 joint covariance、原始 GOSIA job 和 producer 文件仍缺失，因此实验不变量图的宽度不当作完整联合置信区间。
+
 ### Frauendorf 2026 TPSM E2 矩阵元原始预印本
 - 完整回读 6 页 arXiv:2609.10431v1，新增 source `knowledge/sources/frauendorf-2026-tpsm-e2-matrix-elements.md`。
 - 该稿与 Rouoof 2025 属同一 TPSM 研究链，不能计作独立重复理论证据。
