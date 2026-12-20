@@ -98,6 +98,14 @@ Raman 1967 和 Hsu–Wu 1967 对早期弱峰和真符合求和的直接相关性
 
 Raman 摘要的“高能峰非求和”适用于其论文报告的已识别高能峰集合，不能直接迁移成 Hoppes 1985 的 696.9/698.3 keV 局部峰已经完成分峰。
 
+## 2026-12-20 Raman thesis-origin access audit
+
+本轮从 MeetSci 获取并归档了 Raman 1967 的摘要级记录，同时保存了 ScienceDirect 当前返回的 HTTP 403 页面。摘要再次确认该工作使用 220 mm³ Ge(Li)、反符合 NaI(Tl) 和二维符合装置，报告 8 条已知与 11 条弱 γ 线，并通过半衰期检验把新线归于 ⁸²Br 衰变。摘要还明确写出高能峰不是由真符合求和造成。
+
+出版社条目说明这篇文章基于 1966 年 6 月提交于 Pennsylvania State University 的博士论文。该线索提高了追查学位论文原件的优先级，但当前没有取得论文或学位论文全文，因此不改变 `blocked-needs-source` 状态，也不把摘要级结论转成 697–698 keV 局部峰分峰证据。
+
+本次实际访问物和哈希见 `raw/papers/gpt/query/20261220-kr82-history-access/manifest.json`。摘要页作为 metadata/abstract-level 证据保留，不能替代出版原件。
+
 ## 2026-12-20 原件续读：Goswamy、Brüssermann、Hoppes 与 Gupta
 
 本轮对库内可用的 Goswamy 1994 XML、Brüssermann 1985 完整 PDF、Hoppes 1987 XML/转录和 Gupta 1968 的访问边界做了独立核读。结果与现有 source 页一致，但把机制优先级进一步收敛。

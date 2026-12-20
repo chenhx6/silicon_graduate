@@ -10655,3 +10655,9 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 
 - 精读本地开放获取的 Palit–Raut 2024 *AAPPS Bulletin* 寿命综述，新增 source `knowledge/sources/palit-raut-2024-inga-lifetime-review.md`。原文直接给出 48-bit 时间戳、16-bit CFD、全局时钟同步、50 ps–2 μs 快时序范围、几十 fs–几 ps DSAM 范围、TRIM 轨迹、SRIM stopping powers 和 Doppler 线形最小二乘拟合。
 - 该综述专门回顾 ⁸²Kr 低自旋 DSAM/ (B(E2)) 方法，确认 Digital INGA 的设施级寿命链与当前 QB2/TW2 方法相容，但没有提供 2024/2025 运行的逐门谱、速度剖面、TRIM 输入、LINESHAPE 输出或联合协方差。
+
+## 2026-12-20 · Raman 1967 摘要级访问边界
+
+- Raman 1967 的出版社全文仍返回 HTTP 403。本轮取得并归档了 MeetSci 摘要页和实际 403 响应，清单为 `raw/papers/gpt/query/20261220-kr82-history-access/manifest.json`。
+- 摘要确认 220 mm³ Ge(Li)、反符合 NaI(Tl)、二维 γγ 符合、8 条已知线和 11 条弱线，并称高能峰不是由真符合求和造成。出版社条目还指出论文基于 1966 年 6 月 Pennsylvania State University 博士论文。
+- 该信息保持为摘要级访问线索，不能替代 Raman 原始全文或学位论文，也不能直接改变 Hoppes 698.3 keV 局部峰分解边界。Raman 继续保持 `blocked-needs-source`，但学位论文追查优先级上调。
