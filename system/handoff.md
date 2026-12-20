@@ -10620,3 +10620,4 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - NBS SP 305 Supplement 12 的 CONF-780421 条目补足了 Hoppes 峰面积方法谱系。条目摘要写明二阶差分寻峰、线性本底校正、近高斯区归一高斯拟合，以及由拟合峰位和宽度定义一致积分窗。该信息已写入 Schima/Hoppes source 和 ⁸²Kr 历史衰变队列，仍不能证明 696.9/698.3 keV 区域实际采用了何种双峰模型。
 - 2022 E0 XML 的相邻表行已逐字核对。1487.6-keV 行明确为 `10(3) ps`，2171.7-keV 行明确为 `1.5^{+0.7}_{-0.9} ns`，2005 版本同一状态为约 `2 ps`。因此全表 ps/ns 误读被排除，缺口收敛到 2171.7-keV 的评价输入卡、状态映射或未公开计算链。
 - 新增 `system/scripts/kr82_e0_internal_consistency.py` 和 `outputs/l4/20261220-kr82-e0-internal-consistency.json`。表列 (X,\rho^2) 反推的 (B(E2)=0.1157 e^2\mathrm{fm}^4) 与 1.5 ns 加已发表分支得到的 0.0623–0.0710 (e^2\mathrm{fm}^4) 不一致，反推半衰期约 808–921 ps。该结果把 2022 行的缺口定位到隐藏输入或状态映射，未替换原评价值。
+- Kibédi 2022 XML 的 attachment metadata 已给出 canonical publisher PDF object key `6b3e22c79a5c13a3f797a8704b01488e/main.pdf`。当前直接取回返回 HTTP 403，实际 PDF 和 worksheet 仍不可用，XML 保持为可核结构化来源。

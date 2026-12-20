@@ -105,6 +105,15 @@ The new deterministic check [`kr82_e0_internal_consistency.py`](../../system/scr
 
 The public row therefore does not explain itself through a simple unit conversion or a single consistent combination of the printed (X), (\rhoho^2), half-life and branch values. The result is an internal consistency diagnostic. It does not replace the evaluation or identify the hidden input card.
 
+## 2026-12-20 publisher PDF object audit
+
+The archived Elsevier XML attachment metadata exposes a canonical publisher PDF object for this
+review under the object key ending in
+`6b3e22c79a5c13a3f797a8704b01488e/main.pdf`. A direct retrieval of that object returned HTTP
+403 in the current environment, and the response was not archived as a research source. The XML
+remains the usable structured source. This closes the identity of the publisher PDF object while
+leaving the actual PDF, input card, and worksheet unavailable.
+
 ## Competing Interpretations and Limitations
 
 [[kibedi-spear-2005-e0-evaluation]] 同一态写约 2 ps。出版商 XML 的数值和 ns 分开编码，排除了此次 OCR 将 ps 读成 ns 的解释。印刷、录入、状态匹配或计算输入问题都有待查。即便把单位换成 ps，也没有依据按千倍同步修改绝对强度列。
