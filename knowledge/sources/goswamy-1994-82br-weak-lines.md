@@ -6,7 +6,7 @@ created: "2026-12-19"
 updated: "2026-12-20"
 status: active
 source_type: journal-article
-reading_depth: skimmed
+reading_depth: read
 title_original: "Study of 82Br decay"
 authors: ["J. Goswamy","A. Sharma","D. Mehta","B. Chand","N. Singh","P. N. Trehan"]
 journal: "Applied Radiation and Isotopes"

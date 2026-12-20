@@ -3,10 +3,10 @@ type: source
 title: "2019 年 A=82 核数据评价中的 ⁸²Kr 布居和分支谱系"
 aliases: ["Tuli Browne 2019 A=82","82Kr ENSDF 2019"]
 created: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-20"
 status: active
 source_type: evaluated-nuclear-data
-reading_depth: skimmed
+reading_depth: read
 title_original: "Nuclear Data Sheets for A=82"
 authors: ["J. K. Tuli","E. Browne"]
 journal: "Nuclear Data Sheets"
@@ -80,6 +80,18 @@ T19-R 中 $100(0.176/3.81)=4.619$，舍入得到 T19-A 的 4.6。T19-A 表内若
 ## Extracted Pages
 
 七份分表的直接链接和页码见上表。归档中的电子表格数字仍以相应 PDF 列头、符号与脚注为准。
+
+## 2026-12-20 direct PDF replay
+
+本轮对 `adopted.pdf`、`ec.pdf`、`ec6h.pdf`、`br35.pdf` 和 `coulex.pdf` 的文本层逐页回读，核对了评价转录与 source 页的关键行。
+
+- `adopted.pdf` 将 2171.81(5) keV 列为 $0^+$，但半衰期栏留空。其 696.85(7) 和 1395.26(7) 相对强度 4.6(1) 与 100(5) 来自采用表，不能单独视为新的实验测量。
+- `ec.pdf` 的 ⁸²Rb 基态衰变表直接列出 696.85 keV 为 0.176(4)、1395.26 keV 为 3.81(19)，并将 2171.81 keV 的 K 转换电子产额列为每百次衰变 $1.4(3)\times10^{-5}$。表头注明默认数据来自 2016Ni03，转换电子项沿用 1985Ze03。
+- `br35.pdf` 的 ⁸²Br 基态表把 214.8 和 1395.2 keV 分别列为 $<0.004$ 与 $<0.003$，并保留 `#` 和 `c` 标记。该表同时给出 698.361 和 1474.895 keV 的独立强度，说明弱线限值与 1475 keV 支路来自同一评价表中的不同证据栏。
+- `ec6h.pdf` 的 6.472 h ⁸²Rb 异能态表列出 698.37 和 1474.88 keV，母态为 3951.5 keV 的高自旋结构。该条目不能与 1.2575 min 基态衰变的 2171.81 keV 分支合并。
+- `coulex.pdf` 对 777 keV 归一为 100，列出 1395 keV 产额 0.42(9)，但对 2172 keV 半衰期没有给出直接值。该表支持库仑激发中 1395 支存在，不能补足 696.9 keV 的库仑激发产额。
+
+直接 PDF 回读进一步确认，2019 评价是一个多表、多来源的汇合层。它能追溯每一栏的来源和限号，却不能把 Nino、Krane、Zemel 与库仑激发视为同一独立实验，也不能为 2021 在束的 0.5(10)% 弱支提供新的原始峰面积证据。
 
 ## Competing Interpretations and Limitations
 

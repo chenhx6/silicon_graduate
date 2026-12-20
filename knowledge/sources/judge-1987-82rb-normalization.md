@@ -3,10 +3,10 @@ type: source
 title: "Judge 等 1987 年的 ⁸²Rb 正电子计数与 776 keV 绝对标尺"
 aliases: ["1987Ju01","Judge 1987 Rb-82"]
 created: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-20"
 status: active
 source_type: journal-article
-reading_depth: skimmed
+reading_depth: read
 title_original: "A partial decay scheme study of 82Rb and consequences for radiation dose measurements"
 authors: ["S. M. Judge","M. J. Woods","S. L. Waters","K. R. Butler"]
 journal: "International Journal of Radiation Applications and Instrumentation. Part A. Applied Radiation and Isotopes"

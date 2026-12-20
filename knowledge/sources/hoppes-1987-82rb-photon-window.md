@@ -6,7 +6,7 @@ created: "2026-12-19"
 updated: "2026-12-20"
 status: active
 source_type: journal-article
-reading_depth: skimmed
+reading_depth: read
 title_original: "National Bureau of Standards decay-scheme investigations of strontium-82-rubidium-82"
 authors: ["Dale D. Hoppes","Bert M. Coursey","Francis J. Schima","Dongliang Yang"]
 journal: "International Journal of Radiation Applications and Instrumentation. Part A. Applied Radiation and Isotopes"
