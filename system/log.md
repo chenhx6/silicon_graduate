@@ -8319,3 +8319,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读 arXiv:1906.07542v2 6 页，核对 doorway/Lanczos、高阶不变量、Table I、76Ge/76Se、68Ni 与双幻核讨论。
 - 新建 `knowledge/sources/poves-2020-shape-fluctuation-limits.md`，原件 SHA-256 `ca188d5b2ac257edb8f616b2a055d2bd488f29d5d136baf540753ea049edf21a`。
 - 将 Poves 的 CI 竞争解释接入 `e2-shape-diagnostics-experimental-model-layering`，保留实验矩阵元与模型形状涨落的证据层分离。
+
+
+## [2026-12-20 01:45 UTC] method | GOSIA产额与误差合同
+
+- 补读 GOSIA 2012 手册的 OP,YIEL、OP,INTI、OP,CORR、OP,SELE、误差估计和灵敏度矩阵章节。
+- 新建 `knowledge/research-notes/gosia-yield-covariance-error-contract.md`。
+- 明确 point/integrated/corrected yield、最大相关路径 full error 与完整 joint covariance 的区别。

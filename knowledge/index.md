@@ -48,6 +48,7 @@ updated: 2026-12-19
 - [[frauendorf-2026-tpsm-e2-matrix-elements]] — TPSM 组态混合、E2 不变量与 γ-rigid/γ-soft 诊断差异及来源依赖。
 - [[e2-shape-diagnostics-experimental-model-layering]] — 直接 Coulomb-excitation 矩阵元、E2 不变量和模型形状标签的证据分层。
 - [[poves-2020-shape-fluctuation-limits]] — 76Ge/76Se 壳模型形状涨落、有效形状和刚性三轴竞争解释。
+- [[gosia-yield-covariance-error-contract]] — GOSIA 产额积分、误差、最大相关路径和矩阵元协方差审计合同。
 - [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。
