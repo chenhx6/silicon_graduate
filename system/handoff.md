@@ -10622,3 +10622,4 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 新增 `system/scripts/kr82_e0_internal_consistency.py` 和 `outputs/l4/20261220-kr82-e0-internal-consistency.json`。表列 (X,\rho^2) 反推的 (B(E2)=0.1157 e^2\mathrm{fm}^4) 与 1.5 ns 加已发表分支得到的 0.0623–0.0710 (e^2\mathrm{fm}^4) 不一致，反推半衰期约 808–921 ps。该结果把 2022 行的缺口定位到隐藏输入或状态映射，未替换原评价值。
 - Kibédi 2022 XML 的 attachment metadata 已给出 canonical publisher PDF object key `6b3e22c79a5c13a3f797a8704b01488e/main.pdf`。当前直接取回返回 HTTP 403，实际 PDF 和 worksheet 仍不可用，XML 保持为可核结构化来源。
 - 2021 ⁸²Kr 补充材料 Table II 注释 b 已核到。2172-keV 弱支的 0.5(10)% 分支误差约为 200%，而 2.0(40) W.u. 的 B(E2) 误差只包含寿命项。1395.3-keV 强支给出 (R_{\mathrm{DCO}}=0.92(13))、(P=+0.41(15))，弱支没有独立 DCO/偏振量。该限制已写入 2021 source 和 synthesis。
+- 同一补充 Fig. 8(a) 把 1395.3-keV GTB 线形分成 desired、contaminant 和 total 三条曲线，但没有公开三者面积、积分窗或协方差。它确认污染模板进入分析，仍不能提供弱支联合峰面积。

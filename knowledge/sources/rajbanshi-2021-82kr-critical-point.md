@@ -141,6 +141,11 @@ W.u.，696.9-keV 弱支列为 (0.5(10)\%)、(B(E2)=2.0(40)) W.u.。弱支的分�
 因此，2021 年的 696.9-keV (B(E2)=2.0(40)) 应保留为“寿命误差合同下的表列值”。
 它不能直接充当包含分支、门纯度、污染峰和线形协方差的联合弱支强度区间。
 
+补充材料 Fig. 8(a) 的公开线形图仍提供了一个有限的响应层控制。它把 1395.3-keV
+谱线分成 desired、contaminant 和 total 三条曲线，并在 GTB 条件下同时使用五个角度。
+图中没有给出各曲线的峰面积、污染参数、积分窗或协方差，因此只能确认弱支相关的污染模板
+进入了可视化线形分析，不能从图面恢复 696.9/1395.3 的联合 likelihood。
+
 ## Knowledge Impact and Learning Decision
 
 本页按 [[interband-e2-strengths]] 和 [[multipole-mixing-ratio]] 的同初态条件消去寿命，保留 [[doppler-shift-attenuation-method]] 所列旁馈限制。沿用 [[gamma-soft-deformation]] 对单一能谱判据的限制，增加 K6 的分支检验和第二族的能量劈裂作为反例。[[pado-se-coincidence-provenance-20261210-source]] 已用同一刊补核查分选，证据只计一次。[[karakatsanis-nomura-2022-krypton-shape-transitions]] 表 I 复用这些实验结果，[[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 对照其微观预言。
