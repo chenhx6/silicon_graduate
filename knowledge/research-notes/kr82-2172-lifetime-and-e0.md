@@ -175,3 +175,9 @@ R=\left(\frac{E_{\rm strong}}{E_{\rm weak}}\right)^5\frac{I_{\rm weak}}{I_{\rm s
 前提是两条线来自同一母态、同一末态网络且都按 E2 处理。Meyer 1983 给出约 4.673，Hrynkiewicz 1970 由 2.2(7)/37.8(4.0) 得 1.874，Nino 2016 约 1.487，2021 在束 GTB 线形给出的支路约 0.162。Hrynkiewicz 的直接双峰分解使早期非零弱支得到独立支持，但四组来源没有共同的逐峰联合似然。
 
 比较表和证据层级见 [`20261220-kr82-2172-cross-source-normalization-contract.json`](../../outputs/l4/20261220-kr82-2172-cross-source-normalization-contract.json)。该回执不执行 meta-analysis，也不把边际误差端点转成联合显著性。
+
+## 2026-12-20 Evidence-layer matrix
+
+本轮将 2172 keV 争议压缩为三个证据层级。Hrynkiewicz 双峰、Meyer 分峰、Hamdy 619 门污染控制和 Rajbanshi 2021 GTB 线形事实可进入长期知识；Hrynkiewicz/Meyer/Nino 比值与 Rajbanshi 线形比值只能在明确母态、归一、E2、sidefeeding 和误差合同后条件使用；共同 meta-analysis、Hoppes 峰区组成、2021 与早期实验的数量级差异以及 2022 E0 纳秒输入卡继续保持 blocked-needs-source。
+
+分层回执为 [`20261220-kr82-evidence-layer-matrix.json`](../../outputs/l4/20261220-kr82-evidence-layer-matrix.json)。

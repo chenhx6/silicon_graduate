@@ -1,0 +1,55 @@
+{
+  "audit_type": "82Kr 2172 keV evidence-layer matrix",
+  "date": "2026-12-20",
+  "scope": "Meyer 1983, Hrynkiewicz 1970, Nino 2016, Rajbanshi 2021, Hamdy 1975, Goswamy 1994, Brüssermann 1985",
+  "layers": [
+    {
+      "status": "accepted-for-long-term-knowledge",
+      "claims": [
+        "Hrynkiewicz 1970 directly resolves a 698.1-keV doublet and connects the two components to 1475.5->776.9 and 2172.4->1475.5 paths.",
+        "Meyer 1983 explicitly separates the 696.86-keV branch and the 1395.14-keV peak contribution from the 2656->1474 neighbor.",
+        "Hamdy 1975 provides a 619.1-keV gate contamination control containing 698.3, 776.5 and 1474.8 keV lines in an 82Br-related spectrum.",
+        "The 2021 in-beam supplement contains a GTB lineshape fit for 1395.3 keV and tabulates the weak/strong branch values."
+      ],
+      "evidence": [
+        "knowledge/sources/hrynkiewicz-1970-82rb-decay.md",
+        "knowledge/sources/meyer-1983-82kr-spectroscopy.md",
+        "knowledge/sources/hamdy-1975-rb-thesis.md",
+        "knowledge/sources/rajbanshi-2021-82kr-critical-point.md"
+      ]
+    },
+    {
+      "status": "conditional-use",
+      "claims": [
+        "Hrynkiewicz, Meyer and Nino reduced E2 ratios can be compared after explicitly aligning parent state, daughter state, normalization and E2 assumptions.",
+        "Rajbanshi 2021 weak/strong branch ratio is a lineshape-derived result under the published GTB and sidefeeding contract.",
+        "Goswamy 1994 supports 776.5-keV common coincidence and an energy-compatible 214.8+1180.1 path, but does not directly close that cascade."
+      ],
+      "required_conditions": [
+        "Keep marginal errors separate from joint likelihood.",
+        "Preserve source lineage and shared-campaign dependence.",
+        "Do not equate energy closure with measured coincidence probability.",
+        "Do not treat a fitted ratio as a raw peak-area ratio without the fit contract."
+      ]
+    },
+    {
+      "status": "blocked-needs-source-or-input",
+      "claims": [
+        "A common meta-analytic branch ratio with a joint confidence interval across all experiments.",
+        "The exact 696.9/698.3 peak composition in Hoppes 1987.",
+        "A reproducible explanation for the order-of-magnitude difference between the 2021 in-beam ratio and early decay experiments.",
+        "The hidden 2022 E0 evaluation worksheet or input card for the 1.5-ns 2171.7-keV value."
+      ],
+      "missing_evidence": [
+        "event-level or peak-level counts",
+        "gate widths and side windows",
+        "full lineshape/GTB input cards",
+        "contaminant templates and covariance",
+        "Hoppes local spectrum or doublet-fit record",
+        "evaluation worksheet for the 2022 E0 row"
+      ]
+    }
+  ],
+  "decision": "Keep the historical branch conflict active. Use the accepted claims for source-grounded knowledge, use conditional ratios only with their contracts, and stop quantitative expansion until one of the blocked input classes becomes available.",
+  "next_action": "Continue only if a lawful original source or fit-level artifact becomes available. Otherwise shift the next learning slot to a non-overlapping experimental primary source."
+}
