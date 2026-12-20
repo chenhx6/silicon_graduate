@@ -1,0 +1,304 @@
+{
+  "sources": {
+    "raw/papers/gpt/query/20261219-kr82-2172/decay/krane.xml": "fe562dddaf204104fa9dfb6b650abbc022da53fc8413f231570d283104568ab6",
+    "raw/papers/gpt/query/20261219-kr82-2172/coulomb/prc32-1521.pdf": "532985eae4338769952f208b9f0afcc4a20e2365b1a9a68f8bbfb83199050d2f",
+    "raw/papers/gpt/query/20261219-kr82-2172/e0/zemel.pdf": "d55b9209e22bcba889b364d7bad6b61a387f45d04bad6dceabd14bec04fcc69b",
+    "raw/papers/gpt/query/20261219-kr82-2172/e0/kibedi-2005.xml": "5fd8cac923a96522b2bc7471ace544277697ecb062a3ef8902a09a12239a6ee0",
+    "raw/papers/gpt/query/20261219-kr82-2172/e0/kibedi-2022.xml": "7fe70344b9d0e01bd8f9b5d036843be4bb12ff21e0911c2f122957b6d5eee51d",
+    "raw/papers/gpt/query/20261219-kr82-2172/ensdf/adopted.pdf": "1eb67e73dd097830d8d078dfa38b2e223bfea0e4bc98007fc000ddce8330e41d",
+    "raw/papers/gpt/query/20261219-kr82-2172/ensdf/ec.pdf": "2ff16faed22af3b1a6832f052630ab7e73ef4e04a25349a79da16068aac8d718",
+    "raw/papers/gpt/query/20261219-kr82-2172/history/ensdf.082": "7a7b46cf6c894b007e858a5a4a41fb3cb4e96a608493b7612448d9dec30ef256",
+    "raw/papers/gpt/query/20261219-kr82-2172/history/goswamy.xml": "87938696ffe54bf43a64d5a1b4355701261cc53aae642afab0a01504adcc032e",
+    "raw/papers/gpt/query/20261213-pado-se-gate-window-audit/sources/meyer-1983-82kr-aps.pdf": "bf927b993d22a83089c84d77256c7fc265c92a7fdc1fa47346d8c9126e074efd",
+    "raw/papers/gpt/query/20261209-pado-fair-se/nino-2016-82rb-osti-bnl.pdf": "811f330dfe4ba4380bdbf1c28e35e9ea15ed3b1d89670208e91d5c947f09e22d",
+    "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2021-82kr-critical-point.pdf": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4",
+    "raw/papers/gpt/query/20261220-kr82-hrynkiewicz-1970/hrynkiewicz-1970-82rb-decay.pdf": "5a3fe48f3c27f801b48eee853308df25ac10ac929417b8f4c36a3fa256ee0d78"
+  },
+  "historical_214_sensitivity": {
+    "adopted_2003": {
+      "214": 90,
+      "697": 14.5,
+      "1395": 100,
+      "E0_total": 0.011
+    },
+    "alpha_2019": {
+      "214": 0.0556,
+      "697": 0.00123,
+      "1395": 0.00029
+    },
+    "vary_I214": {
+      "0": {
+        "photon_fraction_1395": 0.8729215247477399,
+        "B_1395_Wu_if_half_2ps": 2.2078837469590527
+      },
+      "50": {
+        "photon_fraction_1395": 0.5975934850597296,
+        "B_1395_Wu_if_half_2ps": 1.51149548446899
+      },
+      "90": {
+        "photon_fraction_1395": 0.47718612504037294,
+        "B_1395_Wu_if_half_2ps": 1.2069486888360035
+      },
+      "130": {
+        "photon_fraction_1395": 0.39716293015451004,
+        "B_1395_Wu_if_half_2ps": 1.0045457163359364
+      }
+    }
+  },
+  "1957_balance": {
+    "incoming": {
+      "523.24": [
+        0.062,
+        0.002
+      ],
+      "699.41": [
+        0.0042,
+        0.0006
+      ],
+      "987.60": [
+        0.0031,
+        0.0005
+      ],
+      "1230.35": [
+        0.0134,
+        0.0007
+      ],
+      "1276.93": [
+        0.0048,
+        0.0008
+      ],
+      "1399.31": [
+        0.001,
+        0.0002
+      ],
+      "1608.21": [
+        0.0194,
+        0.001
+      ],
+      "1759.25": [
+        0.0026,
+        0.0004
+      ],
+      "1785.85": [
+        0.018,
+        0.001
+      ]
+    },
+    "outgoing": {
+      "1180.31": [
+        0.112,
+        0.006,
+        0.000336
+      ],
+      "1956.97": [
+        0.043,
+        0.002,
+        0.000411
+      ]
+    },
+    "results": {
+      "central": {
+        "detected_exit_total": 0.15505530499999998,
+        "incoming_photons": 0.1285,
+        "max_214_to_1395_if_all_other_feeds_ignored": 0.03855336343898656,
+        "max_214_to_1395_with_listed_feeds": 0.006602781664891351,
+        "old_214_to_1395_test": 0.9,
+        "required_feed_214_including_conversion": 3.6196524000000005,
+        "minimum_missing_exit_if_old_ratio": 3.5930970950000005,
+        "minimum_missing_fraction_if_old_ratio": 0.9586315367005889
+      },
+      "relaxed_endpoints": {
+        "detected_exit_total": 0.163058143,
+        "incoming_photons": 0.12129999999999999,
+        "max_214_to_1395_if_all_other_feeds_ignored": 0.04267116891966863,
+        "max_214_to_1395_with_listed_feeds": 0.010927812257279772,
+        "old_214_to_1395_test": 0.4975124378109453,
+        "required_feed_214_including_conversion": 1.9011303482587067,
+        "minimum_missing_exit_if_old_ratio": 1.8593722052587067,
+        "minimum_missing_fraction_if_old_ratio": 0.919375150229331
+      }
+    }
+  },
+  "script_sha256": "880cb55da1e35f1c2f120145648948c84aefbd4b2e8480d54dc6b0ae756868cd",
+  "branch_script_sha256": "4d224a5be73e2893631c834e836748aa2e74368d7f5c9e5db6c6674c345583c8",
+  "constants": {
+    "R4_fm4": 738.7147783289627,
+    "one_Wu_e2_fm4": 21.162619531095864,
+    "photon_rate_prefactor": 1225000000.0
+  },
+  "xml_table1_rows": {
+    "2005": [
+      [
+        "36 82 Kr 46",
+        "1487.6",
+        "10 (3)ps",
+        "0 2 + – 0 1 +",
+        "1488",
+        "711.2",
+        "0.087 (8)",
+        "E",
+        "0.0174 (16)",
+        "7.3 (23)",
+        "[182,339]"
+      ],
+      [
+        "",
+        "2171.7",
+        "≈2ps",
+        "0 3 + – 0 1 +",
+        "2172",
+        "1395.1",
+        "0.14 (4)",
+        "E",
+        "0.10 (3)",
+        "≈7",
+        "[182,339]"
+      ]
+    ],
+    "2022": [
+      [
+        "36 82 Kr 46",
+        "1487.6",
+        "10(3) ps",
+        "0 2 + – 0 1 +",
+        "1488",
+        "711.1",
+        "0.100(11)",
+        "",
+        "0.0195(23)",
+        "9.1 − 30 + 27",
+        "[132,133]"
+      ],
+      [
+        "",
+        "2171.7",
+        "1.5 − 9 + 7 ns",
+        "0 3 + – 0 1 +",
+        "2172",
+        "1395.1",
+        "0.121(30)",
+        "",
+        "0.083(21)",
+        "0.013(8)",
+        "[132–134]"
+      ]
+    ]
+  },
+  "inputs": {
+    "evaluations": {
+      "2005": {
+        "1488": {
+          "half_ps": 10,
+          "X": 0.0174,
+          "milli_rho2": 7.3
+        },
+        "2172": {
+          "half_ps": 2,
+          "X": 0.1,
+          "milli_rho2": 7,
+          "approximate": true
+        }
+      },
+      "2022": {
+        "1488": {
+          "half_ps": 10,
+          "X": 0.0195,
+          "milli_rho2": 9.1
+        },
+        "2172": {
+          "half_ps": 1500,
+          "minus_ps": 900,
+          "plus_ps": 700,
+          "X": 0.083,
+          "dX": 0.021,
+          "milli_rho2": 0.013,
+          "d_milli_rho2": 0.008
+        }
+      }
+    },
+    "coulex_Tables_III_IV": {
+      "1488": {
+        "energy_keV": 711.09,
+        "B": 324,
+        "minus": 108,
+        "plus": 108,
+        "input_pct": 100
+      },
+      "2172": {
+        "energy_keV": 1395.26,
+        "B": 45,
+        "minus": 33,
+        "plus": 55,
+        "input_pct": 87.3
+      }
+    },
+    "INGA_Table_I": {
+      "energy_keV": 1395.3,
+      "tau_ps": 0.6,
+      "dtau_ps": 0.1,
+      "photon_branch_pct": 99.5,
+      "B_Wu": 12.1,
+      "dB_Wu": 2.0
+    }
+  },
+  "constraints": {
+    "1488": {
+      "single_photon_upper_ps_at_B_high_central_low": [
+        7.204150373559866,
+        9.605533831413155,
+        14.408300747119732
+      ],
+      "with_1985_photon_fraction_ps": 9.605533831413155,
+      "milli_rho2_given_1985_B": {
+        "2005": 7.631632891862192,
+        "2022": 8.552692033983492
+      }
+    },
+    "2172": {
+      "single_photon_upper_ps_at_B_high_central_low": [
+        1.0700736086519878,
+        2.377941352559973,
+        8.917280072099897
+      ],
+      "with_1985_photon_fraction_ps": 2.0759428007848566,
+      "milli_rho2_given_1985_B": {
+        "2005": 6.091660992865735,
+        "2022": 5.05607862407856
+      }
+    }
+  },
+  "T2022_low_over_1985_upper": 67.28509087398308,
+  "max_B_1395_at_T2022_low": 0.17834560144199796,
+  "min_1985_B_printed_endpoint": 12,
+  "half_ps_from_INGA_tau": 0.4158883083359672,
+  "B_1395_check_from_tau": 255.97512898247993,
+  "B_1395_from_Wu": 256.0676963262599,
+  "milli_rho2_given_INGA_B_and_X2022": 28.77107568249428,
+  "milli_rho2_same_sign_endpoints": [
+    17.939308565546074,
+    42.00926553899196
+  ],
+  "branch_sensitivity_fixed_tau_and_X": {
+    "Meyer1983": {
+      "fraction_1395_among_two": 0.8731343283582089,
+      "B_1395_given_tau_0.6": 224.62379127690804,
+      "milli_rho2_given_tau_0.6_and_X2022": 25.23812332299242
+    },
+    "Nino2016": {
+      "fraction_1395_among_two": 0.955845459106874,
+      "B_1395_given_tau_0.6": 245.90217555999982,
+      "milli_rho2_given_tau_0.6_and_X2022": 27.628905188073965
+    },
+    "Rajbanshi2021": {
+      "fraction_1395_among_two": 0.995,
+      "B_1395_given_tau_0.6": 255.97512898247993,
+      "milli_rho2_given_tau_0.6_and_X2022": 28.760675065423758
+    },
+    "Hrynkiewicz1970": {
+      "fraction_1395_among_two": 0.945,
+      "B_1395_given_tau_0.6": 243.1120571743151,
+      "milli_rho2_given_tau_0.6_and_X2022": 27.315415011884873
+    }
+  },
+  "scope": "Conditional scale checks only. No unit replacement, joint fit or E0 re-evaluation."
+}
