@@ -50,6 +50,7 @@ updated: 2026-12-19
 - [[poves-2020-shape-fluctuation-limits]] — 76Ge/76Se 壳模型形状涨落、有效形状和刚性三轴竞争解释。
 - [[gosia-yield-covariance-error-contract]] — GOSIA 产额积分、误差、最大相关路径和矩阵元协方差审计合同。
 - [[corminboeuf-2000-110cd-structures-lifetimes]] — 110Cd INS/DSAM 寿命、三声子、intruder 与 octupole 结构的完整公开原件。
+- [[cd110-lifetime-source-lineage-and-spin-domain]] — 110Cd 低自旋 INS/DSAM、NORDBALL 与高自旋 INGA 寿命来源谱系。
 - [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。

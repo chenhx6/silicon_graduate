@@ -8333,3 +8333,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 合法取得并归档公开机构镜像的 83 页 PDF，SHA-256 `ed25598dfc86aafd4ee272ee48e5b0a5cb2bd8c7c0fb69364c5933bacd038447`。
 - 核读 110Cd INS/DSAM 方法、三声子附印论文、Table II–IV 和结论。
 - 新建 `knowledge/sources/corminboeuf-2000-110cd-structures-lifetimes.md`，保留低自旋/中低激发与高自旋 Piiparinen 证据边界。
+
+
+## [2026-12-20 01:55 UTC] synthesis | 110Cd 寿命来源谱系
+
+- 建立 `knowledge/research-notes/cd110-lifetime-source-lineage-and-spin-domain.md`。
+- 分开 Corminboeuf 2000 INS/DSAM 低自旋、Piiparinen/Juutinen NORDBALL 早期高自旋、Roy 2011 INGA/DSAM AMR 三个来源域。
+- 暂不拼接为连续实验轨迹，保留带身份和 feeding/sidefeeding 缺口。
