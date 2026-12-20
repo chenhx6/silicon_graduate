@@ -114,6 +114,21 @@ review under the object key ending in
 remains the usable structured source. This closes the identity of the publisher PDF object while
 leaving the actual PDF, input card, and worksheet unavailable.
 
+## 2026-12-20 evaluation algorithm contract
+
+The public XML method section states that the review searched ENSDF and XUNDL for level,
+spin-parity, half-life, branching, multipolarity and mixing-ratio inputs. Where original
+intensities were available, the authors recalculated (q_K^2), (X), and (\rhoho^2) using
+BrIcc conversion coefficients and E0 electronic factors. The uncertainty procedure samples
+normal, split-normal, or rectangular input distributions and uses 100,000 Monte Carlo trials,
+with the recommended value taken as the output mean and the quoted interval based on the 16th
+and 84th percentiles.
+
+This makes the evaluation algorithm auditable at the method level. The public XML still does
+not expose the 2171.7-keV input vector, branch selection, producer output, or random seed. A
+known Monte Carlo procedure therefore cannot reconstruct the isolated nanosecond row without
+the row-specific inputs.
+
 ## Competing Interpretations and Limitations
 
 [[kibedi-spear-2005-e0-evaluation]] 同一态写约 2 ps。出版商 XML 的数值和 ns 分开编码，排除了此次 OCR 将 ps 读成 ns 的解释。印刷、录入、状态匹配或计算输入问题都有待查。即便把单位换成 ps，也没有依据按千倍同步修改绝对强度列。
