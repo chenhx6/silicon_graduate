@@ -10618,3 +10618,4 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 已开始下一项方法学补读 Gerst 2017 ⁹⁵Kr 学位论文。新增 `knowledge/research-notes/gerst-2017-95kr-prompt-delayed-method-transfer.md`，记录反应道分离、LUPO 时间戳、prompt/delayed 门、DALI2 Geant4 响应和 γγ 门谱的迁移边界。原 source 仍保持 `skimmed`，本轮没有把 ⁹⁵Kr 的装置数值迁移为 ⁸²Kr 实验事实。
 - Gerst 2017 的 PDF 7–59 主文本已完成核读，source 从 `skimmed` 提升为有界 `read`。事件级数据、完整响应库、LUPO 匹配输出、Geant4 job 和拟合协方差仍缺失，保留为方法学证据和 ⁸²Kr 门谱审计的迁移边界。
 - NBS SP 305 Supplement 12 的 CONF-780421 条目补足了 Hoppes 峰面积方法谱系。条目摘要写明二阶差分寻峰、线性本底校正、近高斯区归一高斯拟合，以及由拟合峰位和宽度定义一致积分窗。该信息已写入 Schima/Hoppes source 和 ⁸²Kr 历史衰变队列，仍不能证明 696.9/698.3 keV 区域实际采用了何种双峰模型。
+- 2022 E0 XML 的相邻表行已逐字核对。1487.6-keV 行明确为 `10(3) ps`，2171.7-keV 行明确为 `1.5^{+0.7}_{-0.9} ns`，2005 版本同一状态为约 `2 ps`。因此全表 ps/ns 误读被排除，缺口收敛到 2171.7-keV 的评价输入卡、状态映射或未公开计算链。

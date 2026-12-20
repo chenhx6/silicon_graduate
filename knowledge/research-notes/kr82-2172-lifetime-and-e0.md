@@ -43,6 +43,13 @@ The 2022 XML table gives the 2171.7-keV row as $1.5^{+0.7}_{-0.9}$ ns with refer
 
 The 2005 E0 evaluation lists the same state as approximately 2 ps and cites Zemel 1985 and Tuli 2003. The public 2022 article does not expose a 2171.7-keV input card or worksheet that would explain the change by a factor of about 750. The 1.5 ns value is therefore retained as an unresolved evaluation output and excluded from lifetime-based physical inference.
 
+The literal XML audit adds a unit-level control. The neighboring 1487.6-keV row is printed as
+`10(3) ps`, while the 2171.7-keV row is printed as
+`1.5^{+0.7}_{-0.9} ns`. The 2005 evaluation prints the same 2171.7-keV state as
+approximately `2 ps`. A global ps/ns table transcription cannot account for the isolated row.
+The unresolved defect is therefore localized to the 2171.7-keV evaluation input or source
+mapping rather than the table-wide unit convention.
+
 ## Hrynkiewicz 1970 独立双峰控制
 
 [[hrynkiewicz-1970-82rb-decay]] 的 ⁸²Rb 基态衰变原始实验在表 I 和图 4–5 中明确显示 698.1 keV 双峰。门谱把两项分成相对强度 2.2(7) 与 10.0(10)：弱项与 2172.4→1475.5 的 696.9-keV支路相连，强项与 1475.5→776.9 的 698.1-keV支路相连。1395.5-keV主线相对 776.9 的强度为 37.8(4.0)。

@@ -69,6 +69,18 @@ The 2171.7-keV row in the XML table cites only references [132–134], namely Ze
 
 The 2022 XML also states that its review re-evaluates reported values from raw input data, but the public article does not expose a 2171.7-keV input card, lifetime producer, or calculation worksheet. The nanosecond value therefore remains an evaluated table output with an unresolved source-to-number mapping. It is not promoted to an independent lifetime measurement.
 
+## 2026-12-20 literal unit and neighboring-row audit
+
+The structured Table 1 text uses `ps` for the adjacent 1487.6-keV row, written as
+`10(3) ps`, and `ns` for the 2171.7-keV row, written as
+`1.5^{+0.7}_{-0.9} ns`. The 2005 evaluation lists the same 2171.7-keV state as
+approximately `2 ps`. The table therefore contains an explicit row-level unit difference,
+while the neighboring entry remains internally consistent with its printed unit.
+
+This rules out a blanket table-unit transcription error as the explanation for the 2022 value.
+The unresolved possibilities are a state/input-card mismatch, an unpublished evaluation
+calculation, or a source-to-row mapping problem.
+
 ## 2026-12-20 ANU repository access audit
 
 The ANU institutional repository record for this review was queried through its public DSpace
