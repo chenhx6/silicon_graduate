@@ -1,0 +1,49 @@
+{
+  "audit_type": "82Kr Rajbanshi 2021 GTB lineshape readiness audit",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "citation_key": "rajbanshi_2021_82kr-exact-symmetry",
+      "path": "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2021-82kr-critical-point.pdf",
+      "sha256": "8d5b5141396cc82b519d570354eb597883a4259a3278cb321f8290c929f512c4",
+      "locator": "main PDF pp.1-6, Table I, Fig.1"
+    },
+    {
+      "citation_key": "rajbanshi_2021_82kr-supplement",
+      "path": "raw/papers/gpt/query/20261210-pado-se-coincidence-provenance/rajbanshi-2021-kr82-aps-supplement.pdf",
+      "sha256": "5b3a95c5a6d41efb7ec812aa53aa9615f8811de484628209ad6413154f3e1492",
+      "locator": "supplement pp.1-13, Figs.1-8, Tables I-III"
+    }
+  ],
+  "direct_reported": {
+    "state_keV": 2172,
+    "line_keV": 1395.3,
+    "branch_percent": {
+      "strong": 99.5,
+      "weak": 0.5
+    },
+    "lifetime_ps": 0.6,
+    "B_E2_WU": 12.1,
+    "fit_type": "GTB Doppler lineshape",
+    "locator": "supplement Fig.8(a), Table II"
+  },
+  "available_controls": [
+    "776.6-keV gate",
+    "698.4-keV gate",
+    "1474.8-keV gate",
+    "target line shape",
+    "contaminant line shape",
+    "total line shape"
+  ],
+  "missing_inputs": [
+    "gate-level net counts",
+    "contaminant peak parameters",
+    "integration windows",
+    "peak-shape covariance",
+    "complete LINESHAPE/GTB input card",
+    "per-angle raw spectra"
+  ],
+  "readiness": "partial",
+  "judgment": "The published supplement supports that the 1395.3-keV line entered a GTB lineshape fit and that the weak branch was tabulated. It does not expose enough inputs to reconstruct the joint weak/strong branch likelihood or explain the discrepancy with historical decay measurements.",
+  "next_check": "Obtain event-level or fit-level inputs, or a digitizable per-angle spectrum with contaminant and response model."
+}
