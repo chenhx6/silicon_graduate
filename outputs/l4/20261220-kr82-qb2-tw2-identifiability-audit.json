@@ -1,0 +1,46 @@
+{
+  "audit_type": "82Kr QB2/TW2 same-campaign evidence and identifiability audit",
+  "date": "2026-12-20",
+  "source_lineage": {
+    "qb2_2024": "Rajbanshi PRC 109 064308, 76Ge(9Be,3n)82Kr, INGA TIFR",
+    "tw2_2025": "Rajbanshi PRC 111 L061301, same campaign lineage and shared QB1 context",
+    "supplement": "2025 supplement with gate lists, GTT/GTB and lineshape details",
+    "independence": "same-campaign dependence retained; no double counting as independent experiments"
+  },
+  "qb2": {
+    "finite_lifetimes": "10+ to 14+ have finite values",
+    "endpoint": "16+ has an upper-limit/effective-lineshape input, not an independent complete lifetime",
+    "parallel_feeds": [
+      "1173.0",
+      "1354.0",
+      "1740.0",
+      "1853.0"
+    ],
+    "topology": "four lines reported mutually non-coincident and compatible with parallel placement into 16+",
+    "missing": [
+      "per-feeder counts",
+      "random-window limits",
+      "efficiency-corrected mutual-coincidence bounds",
+      "joint sidefeeding covariance"
+    ]
+  },
+  "tw2": {
+    "1271_1": "distinct from 1269.0 by level placement, but appears in some double-gated spectra with 1269.0",
+    "dco": "R_DCO=0.41(7) has two response roots, with a large-negative-root branch capable of reversing intensity ordering under the audited conditional response",
+    "absolute_strength": "TW2 top state lacks independent GTT statistics and relies on GTB, five-step sidefeeding and extrapolated sidefeeding time",
+    "missing": [
+      "gate widths",
+      "per-angle net counts",
+      "detector-pair weights",
+      "ANGCOR input",
+      "joint covariance",
+      "absolute lifetime for 7532.4 or 8801.3 top state"
+    ]
+  },
+  "decision": {
+    "accepted": "same-campaign lineage, feeder topology, distinction between 1269.0 and 1271.1, GTT/GTB boundary, DCO double-root existence",
+    "conditional": "TW2 preference for TW1 and relative E2 strength under the published response and branch contract",
+    "blocked": "experimental root selection, absolute TW2 B(E2), independent endpoint lifetime, four-feeder sidefeeding likelihood"
+  },
+  "next_action": "Require author data or event-level/gate-level spectra before upgrading the TW2 mode assignment or endpoint strength."
+}
