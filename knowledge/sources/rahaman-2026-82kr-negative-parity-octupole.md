@@ -81,6 +81,12 @@ $$
 
 [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 中的实验依赖关系可由 RH26-1 直接核对。采用负宇称带限定 E1 和形状结论，正宇称带的声子数仍要回到 [[rajbanshi-2025-82kr-two-neutron-wobbling]]。
 
+## 2026-12-20 XUNDL-9 cross-check and target coverage
+
+NNDC XUNDL-9 的逐线编译与本篇表格一致地记录 776.6 keV 的归一强度 1000.0、698.4 keV 为 99.4(57)、1474.8 keV 为 60.7(35)，并给出相应 DCO/偏振量。这些线构成同批反应的下游 1475-keV 控制级联，可用于核对 ⁸²Kr 的低能响应和 698 keV 线身份。
+
+本篇及其 XUNDL-9 编译的目标是 DB1/DB2 负宇称结构。两者都没有 2172 keV、TW2 1269/1271 keV 或 QB2 1662.4 keV 的目标行。因此它们支持同一 INGA 采集的响应和来源谱系，不能为 2172 分支、TW2 选根或 QB2 16⁺寿命增加独立观测。
+
 ## Agent Self-Audit Triage
 
 - P0，RH26-1。已回查数据复用声明及共同标定，多篇论文合计为一条采集谱系。
