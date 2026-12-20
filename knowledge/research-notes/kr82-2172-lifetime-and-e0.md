@@ -163,3 +163,15 @@ Hamdy 1975 的表 III 2-2(c) 和相关门谱显示，619.1 keV 门下同时出�
 这条路径必须与 2172 keV 的目标支路分开。Meyer 1983 将 696.86 keV 放在 2172→1474，将 1395.14 keV 放在 2172→776。Hamdy 的 619.1 门没有给出 2172 态的逐门计数、696.86 峰面积或 1395.14 分支，因此不能作为新的 2172 分支比。它只收紧了后续峰区分析中的污染、门纯度和母态归属审计。
 
 复核回执为 [`20261220-kr82-hamdy-619-gate-contamination-control.json`](../../outputs/l4/20261220-kr82-hamdy-619-gate-contamination-control.json)。
+
+## 2026-12-20 Cross-source branch normalization contract
+
+当前四组 2172 keV 分支记录已统一保留为同一公式下的条件比较：
+
+\[
+R=\left(\frac{E_{\rm strong}}{E_{\rm weak}}\right)^5\frac{I_{\rm weak}}{I_{\rm strong}},
+\]
+
+前提是两条线来自同一母态、同一末态网络且都按 E2 处理。Meyer 1983 给出约 4.673，Hrynkiewicz 1970 由 2.2(7)/37.8(4.0) 得 1.874，Nino 2016 约 1.487，2021 在束 GTB 线形给出的支路约 0.162。Hrynkiewicz 的直接双峰分解使早期非零弱支得到独立支持，但四组来源没有共同的逐峰联合似然。
+
+比较表和证据层级见 [`20261220-kr82-2172-cross-source-normalization-contract.json`](../../outputs/l4/20261220-kr82-2172-cross-source-normalization-contract.json)。该回执不执行 meta-analysis，也不把边际误差端点转成联合显著性。

@@ -1,0 +1,67 @@
+{
+  "audit_type": "82Kr 2172-keV branch cross-source normalization contract",
+  "date": "2026-12-20",
+  "formula": "R = (E_strong/E_weak)^5 * (I_weak/I_strong) when both are same-state E2 branches",
+  "records": [
+    {
+      "source": "Meyer 1983",
+      "source_key": "meyer-1983-82kr-spectroscopy",
+      "parent": "2171/2172",
+      "weak_keV": 696.86,
+      "strong_keV": 1395.14,
+      "weak_rel": null,
+      "strong_rel": 35.1,
+      "normalizer": "776 line; weak/strong ratio reported from angular-correlation intensities",
+      "ratio": 4.673,
+      "ratio_kind": "published reduced B(E2) ratio",
+      "uncertainty_note": "published source table; full joint covariance unavailable"
+    },
+    {
+      "source": "Hrynkiewicz 1970",
+      "source_key": "hrynkiewicz-1970-82rb-decay",
+      "parent": "2172.4",
+      "weak_keV": 696.9,
+      "strong_keV": 1395.5,
+      "weak_rel": 2.2,
+      "strong_rel": 37.8,
+      "normalizer": "776.9=1000",
+      "ratio": 1.874,
+      "ratio_kind": "derived reduced B(E2) ratio",
+      "uncertainty_note": "marginal endpoint only, no joint covariance"
+    },
+    {
+      "source": "Nino 2016",
+      "source_key": "nino-2016-82rb-82kr-angular-correlations",
+      "parent": "2172",
+      "weak_keV": 696.85,
+      "strong_keV": 1395.26,
+      "weak_rel": null,
+      "strong_rel": null,
+      "normalizer": "same-state angular-correlation intensity contract",
+      "ratio": 1.487,
+      "ratio_kind": "published/derived reduced B(E2) ratio",
+      "uncertainty_note": "gate identity audited, peak covariance unavailable"
+    },
+    {
+      "source": "Rajbanshi 2021 in-beam",
+      "source_key": "rajbanshi-2021-82kr-critical-point",
+      "parent": "1395.3 line fit",
+      "weak_keV": 696.9,
+      "strong_keV": 1395.3,
+      "weak_rel": 0.5,
+      "strong_rel": 99.5,
+      "normalizer": "GTB fitted total line",
+      "ratio": 0.162,
+      "ratio_kind": "derived reduced B(E2) ratio",
+      "uncertainty_note": "line-shape fit, gate-level net counts and covariance unavailable"
+    }
+  ],
+  "interpretation": "Hrynkiewicz directly resolves the historical 698-keV doublet and gives an early ratio near Nino. Meyer remains high, while the 2021 in-beam fit remains low. The table deliberately separates direct intensity records, fitted line-shape ratios, and literature/derived ratios.",
+  "limits": [
+    "No source supplies a common peak-level joint likelihood across all four campaigns",
+    "Meyer and Nino intensity contracts are not reconstructed from event-level counts here",
+    "Hrynkiewicz endpoint range is marginal sensitivity only",
+    "2021 fitted branch is based on GTB line-shape output and lacks public gate-level covariance"
+  ],
+  "next_check": "Obtain Raman/Hsu-Wu/Liukkonen/Sooch full primary tables or modern event-level data before treating the ratios as a common meta-analysis."
+}
