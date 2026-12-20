@@ -104,3 +104,13 @@ U20-1 至 U20-3 的高置信限于表列和谱图标识。强度以带 1 的 413
 ## Extracted Pages
 
 [图 3.1](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf#page=57) · [表 3.1](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf#page=59) · [单门](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf#page=68) · [同时门](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf#page=70) · [带 1 控制表](../../raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf#page=78)
+
+## 2026-12-20 Full PR235 contamination continuation
+
+本轮回读 PDF pp.46–50、55–79 和 87–105 的实验合同、门谱、DCO、污染物章节和结论。PR235 使用 `175Lu(16O,4n)` 77 MeV 与 `181Ta(12C,6n)` 89 MeV 两条反应链，AFRODITE 配备 8 台 Clover 与 6 台 LEPS。采集写入至少两个 Ge 晶体符合的事件，BGO 符合事件在线丢弃。离线 prompt 窗为 0–20 ns，random 窗为 60–80 ns。
+
+作者明确记录 188Au、188Pt、187Pt、185Ir 和 181Ta 污染。污染在采集完成后才充分暴露，缩短符合窗和 γγγ 立方体只能部分降低，不能完全去除。论文还说明双门谱计数下降约三个数量级，能提高路径选择性，但不能由图上峰存在或缺失得到污染分数。
+
+对 462/465 keV 近峰，Urban 的直接线路是 187Au 462.01 keV 由 316.50/400.15 路径选择，187Au 464.68 keV 由 376.70/318.93 路径选择。独立的 188Pt 417.19→464.3 路径与 187Au 416.79/464.68 能量高度接近。DCO 参照表中高端 E2 行出现明显离散，论文将污染和峰面积拟合作为可能原因之一。
+
+该续读加强了 `au187-462-gate-test` 的门纯度边界，但没有给出 188Pt 泄漏比例、原始事件立方体、门宽、侧窗净计数或共享峰形协方差。审计回执为 [`20261220-187au-urban-pr235-contamination-audit.json`](../../outputs/l4/20261220-187au-urban-pr235-contamination-audit.json)。

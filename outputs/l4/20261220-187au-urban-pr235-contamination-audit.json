@@ -1,0 +1,75 @@
+{
+  "audit_type": "187Au Urban 2020 PR235 contamination and gate-contract audit",
+  "date": "2026-12-20",
+  "source": {
+    "citation_key": "urban_2020_187au_afrodite",
+    "path": "raw/papers/gpt/query/20261209-pado-au-response/urban-2020-au187-afrodite-thesis.pdf",
+    "sha256": "50f732b0abdaa3a4a63ea95de9132fcd85beb2f626cf925e80596dacc525e55e",
+    "locator": "PDF pp.46-50, 55-79, 87-105"
+  },
+  "experiment": {
+    "reactions": [
+      "175Lu(16O,4n)187Au at 77 MeV",
+      "181Ta(12C,6n)187Au at 89 MeV"
+    ],
+    "array": "AFRODITE, 8 Clover and 6 LEPS",
+    "daq_contract": "events with at least two Ge crystals, BGO-coincident events rejected",
+    "prompt_window_ns": [
+      0,
+      20
+    ],
+    "random_window_ns": [
+      60,
+      80
+    ],
+    "analysis": "ROOT-derived spectra, RadWare, EFFIT, ESCL8R, LEVIT8R"
+  },
+  "contaminants": [
+    "188Au",
+    "188Pt",
+    "187Pt",
+    "185Ir",
+    "181Ta"
+  ],
+  "near_peak_paths": [
+    {
+      "line": "187Au 462.01",
+      "gates": [
+        "316.50",
+        "400.15"
+      ],
+      "status": "target path, gate-specific"
+    },
+    {
+      "line": "187Au 464.68",
+      "gates": [
+        "376.70",
+        "318.93"
+      ],
+      "status": "target path, gate-specific"
+    },
+    {
+      "line": "188Pt 464.3",
+      "upstream": "417.19",
+      "downstream_candidates": [
+        "598.0",
+        "513.62",
+        "405.50"
+      ],
+      "status": "energy-overlap contaminant path"
+    },
+    {
+      "line": "187Au 463.04",
+      "status": "additional nearby 187Au transition, separate from 462.01/464.68"
+    }
+  ],
+  "direct_conclusion": "Urban reports that contamination was discovered after data collection and could not be removed completely. Double-gated spectra reduce counts but improve path selectivity. The thesis cannot provide a contamination fraction or joint peak-fit covariance for 462/465 keV.",
+  "evidence_limits": [
+    "No event-level cube",
+    "No gate-width/side-window net counts",
+    "No per-reaction weights",
+    "No quantified 188Pt leakage into each 416.8/462/465 gate",
+    "DCO calibration rows themselves show contamination-sensitive dispersion"
+  ],
+  "next_check": "Use explicit 187Au and 188Pt companion gates with shared response and net-peak covariance before interpreting 462/465 intensities or DCO."
+}
