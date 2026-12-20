@@ -97,3 +97,9 @@ Raman 1967 和 Hsu–Wu 1967 对早期弱峰和真符合求和的直接相关性
 - ScienceDirect 端点当前返回 HTTP 403，未取得 Raman 或 Hsu–Wu 的合法完整 PDF。两篇继续保持 `blocked-needs-source`，摘要事实不进入逐峰分支重加权。
 
 Raman 摘要的“高能峰非求和”适用于其论文报告的已识别高能峰集合，不能直接迁移成 Hoppes 1985 的 696.9/698.3 keV 局部峰已经完成分峰。
+
+## 2026-12-20 Hamdy 1975 negative-control reading
+
+Hamdy 1975 的 80Br 章节提供了一个与 2172 keV 分支不同的污染控制。PDF pp.110–114 的表 III 2-2(c) 将 619.1 keV 门下的 698.3、776.5 和 1474.8 keV 线标为来自 82Br 衰变一侧的符合路径。它说明 619/698/776/1475 能区可以在相邻核素或混合源分析中共同出现，门谱不能只按能量邻近解释。
+
+这不是 82Rb→82Kr 2172 keV 的直接分支测量，也不能改变 Meyer、Nino、Hrynkiewicz 或 Rajbanshi 的比值。它作为负对照支持后续检查混合源、反应道、门纯度和 619 keV 负门来源。
