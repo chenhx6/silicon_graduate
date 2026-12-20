@@ -1,0 +1,35 @@
+{
+  "audit_type": "82Kr historical gate contamination control",
+  "date": "2026-12-20",
+  "source": {
+    "citation_key": "hamdy_1975_neutron-deficient-rubidium",
+    "path": "raw/papers/gpt/query/20261209-pado-fair-se/hamdy-1975-mcgill-thesis.pdf",
+    "sha256": "3ba56c6a90e7ae7e88dcc549c25c7d2e08dee0087f37f8bb49f4770dc92b8ccc",
+    "locator": "PDF pp.110-114, Table III 2-2(c), text around printed pp.70-71"
+  },
+  "direct_observation": {
+    "gate_keV": 619.1,
+    "coincident_lines_keV": [
+      554.3,
+      698.3,
+      776.5,
+      1474.8
+    ],
+    "source_scope": "Hamdy thesis table marks this as a 82Br-related contribution in the 80Br/80Kr decay-spectroscopy study",
+    "evidence_status": "direct visual/table reading"
+  },
+  "target_2172_lines": {
+    "weak_branch_keV": 696.86,
+    "strong_branch_keV": 1395.14,
+    "weak_branch_path": "2172 -> 1475",
+    "strong_branch_path": "2172 -> 776",
+    "status": "from Meyer 1983 source chain, separate from Hamdy gate"
+  },
+  "control_conclusion": "The 619.1-keV gate provides a concrete historical contamination/lineage control for the 698.3-776.5-1474.8 region. It does not measure the 2172-keV 696.86-keV branch and cannot be used as a new branch ratio.",
+  "limits": [
+    "No event-level gate matrix",
+    "No peak windows or covariance",
+    "No direct mapping of Hamdy counts to the 2172-keV weak branch"
+  ],
+  "next_check": "Keep 619.1-gated 698.3/776.5/1474.8 paths separate when interpreting 696.86/1395.14 in 82Kr branch comparisons."
+}
