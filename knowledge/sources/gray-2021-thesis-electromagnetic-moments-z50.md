@@ -3,11 +3,11 @@ type: source
 title: "Gray 2021 - Electromagnetic moments and emerging nuclear collectivity near Z=50"
 aliases: [Timothy Gray ANU thesis, 130Sn core B(E2) re-tabulation]
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-20
 status: active
 review_status: unreviewed
 source_type: doctoral-thesis
-reading_depth: skimmed
+reading_depth: read
 citation_key: Gray2021ANU
 title_original: "Electromagnetic Moments and Emerging Nuclear Collectivity near Z=50"
 authors: [Timothy J. Gray]
@@ -36,11 +36,11 @@ Timothy J. Gray, Electromagnetic Moments and Emerging Nuclear Collectivity near 
 
 ## Scope and Reading Depth
 
-Targeted source check of Chapter 3 Table 3.13 and its References [20] and [28], not a full-thesis review. The thesis studies Coulomb excitation of 129Sb and related Z=50-region structure; Table 3.13 cites prior experimental core B(E2) strengths for 128Sn and 130Sn.
+The full 270-page thesis has now been reconciled against the existing reading ledger. Coverage includes the introduction and methods (PDF pp.1–68), the 129Sb Coulomb-excitation chapter (pp.69–108), 138Xe beta-delayed spectroscopy (pp.109–170), 130Sn TDPAD and electromagnetic moments (pp.171–200), Cd/Sn experiments (pp.201–236), conclusions and appendices (pp.237–270). Raw event data, original GOSIA/TDPAD producer files and independent reanalysis inputs remain unavailable.
 
 ## Summary
 
-Gray’s Table 3.13 lists the experimental 130Sn core B(E2) as 5.9(1.3) W.u. The table note points to references [20] and [28]; the reference list identifies [28] as Radford et al., European Physical Journal A 25, Supplement 1, 383–387 (2005), DOI 10.1140/epjad/i2005-06-205-y. This is a dependent re-tabulation of the Radford 130Sn result, not an independent Coulomb-excitation experiment. The 5.9(1.3) W.u. entry agrees with conversion of Radford’s 0.023(5) e2b2 using the standard Weisskopf E2 unit at A=130.
+Gray’s Table 3.13 lists the experimental 130Sn core B(E2) as 5.9(1.3) W.u. The thesis full-coverage audit also confirms that this value is used as a dependent Z=50 core input in the surrounding spectroscopy discussion. The table note points to references [20] and [28]; the reference list identifies [28] as Radford et al., European Physical Journal A 25, Supplement 1, 383–387 (2005), DOI 10.1140/epjad/i2005-06-205-y. This is a dependent re-tabulation of the Radford 130Sn result, not an independent Coulomb-excitation experiment. The 5.9(1.3) W.u. entry agrees with conversion of Radford’s 0.023(5) e2b2 using the standard Weisskopf E2 unit at A=130.
 
 ## Key Results
 
@@ -82,3 +82,10 @@ This thesis cross-check supports the numerical conversion to 5.9(1.3) W.u.; it d
 - PDF 237–242 总结各采集。PDF 243–251 含 Kumar–Cline 附录，PDF 247（印 221）列两阶求和的角动量重耦合。PDF 252–261 和 262–270 是两篇附印作者稿，分别讨论 Cd 的时差超精细校准及 Ge/Ga 在 Fe、Gd 中的场。附印稿的物理页与页眉单独定位，作者所述的相关数据、场假设及再分析沿用各自的实验谱系。
 
 原件题名页印 2020。DOI 题录登记 2021，接受与可用日期均为 2021-02-22。两者记录不同环节。
+
+
+## 2026-12-20 Full-thesis coverage reconciliation
+
+The prior reading ledger covers PDF pp.1–270. The thesis provides a dependent synthesis of the 130Sn and 128Sn electromagnetic core inputs, 130Sn TDPAD g-factor analysis, and 129Sb Coulomb-excitation context. It does not introduce an independent 130Sn Coulomb-excitation dataset. The 130Sn 5.9(1.3) W.u. value remains traceable to Radford et al. 2005 and is retained as a source-lineage cross-check.
+
+The thesis also records preliminary status and low-count/statistical limitations for the 130Sn TDPAD work. These limitations remain attached to the corresponding claims and are not removed by the full-reading status.
