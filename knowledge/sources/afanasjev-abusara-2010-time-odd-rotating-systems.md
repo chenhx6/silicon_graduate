@@ -3,11 +3,11 @@ type: source
 title: "Afanasjev & Abusara 2010：转动核的时间奇场与核磁性"
 aliases: [Afanasjev Abusara 2010 nuclear magnetism, rotating time-odd CDFT]
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-20
 status: active
 review_status: unreviewed
 source_type: journal-article-theory
-reading_depth: skimmed
+reading_depth: read
 title_original: "Time-odd mean fields in covariant density functional theory: Rotating systems"
 authors: [A. V. Afanasjev, H. Abusara]
 journal: Physical Review C
@@ -87,9 +87,25 @@ Lorentz 约束联系同一矢量通道的时间/空间耦合，不表示 σ、ω
 用带交叉约束时间奇场，还须同时处理配对、组态、形变和态跟踪。
 禁止把 Eq. (18) 的贡献份额直接叫作相对 WNM 的同数值增长率。
 
+## 2026-12-20 Full-source continuation
+
+本轮回读 PDF 1–22 页的完整正文、图 1–16、式 (18)–(33) 和结论。新增核对了时间奇场对 band crossing、配对削弱、动态/运动学惯量、形变和终止态的条件依赖。
+
+| ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
+|---|---|---|---|---|---|
+| AA10-FULL-01 | NM/WNM 是同一组态下的理论干预比较。WNM 仍保留 Coriolis 诱导电流，NM-WNM 差值包含自洽重排，不能解释为纯实验可分离的磁场贡献。 | model-definition | direct-original | PDF pp.3–4, Eqs. (18)–(20) | false |
+| AA10-FULL-02 | 194Pb 未配对质子交叉在模型中由 0.465 MeV 降至 0.345 MeV，含配对的中子交叉由 0.485 降至 0.415 MeV。两者属于不同计算方案和交叉对象。 | model-result | direct-original | PDF pp.4–6, Figs.1–2 | true |
+| AA10-FULL-03 | 在含配对计算中，NM 使高-j 配对随频率增加而更快削弱，作者称为 anti-pairing effect。 | model-result | direct-original | PDF pp.5–6, Fig.2 and discussion | true |
+| AA10-FULL-04 | 60Zn 多组态计算中，NM 对低频运动学惯量的贡献可超过约 20%，动态惯量呈更复杂且依赖组态的曲线。 | model-result | direct-original | PDF pp.11–13, Fig.10 | true |
+| AA10-FULL-05 | 特定高形变/超形变组态中，NM 与 WNM 的 β2 差异通常小于 3%，γ 差异小于约 1.5°，但惯量和能量仍可发生明显变化。 | model-result | direct-original | PDF pp.13–14, Fig.11 | true |
+| AA10-FULL-06 | 终止态中的 NM 影响包含时间奇场和时间偶极化的共同贡献，作者把终止态视为潜在的时间奇场探针，但要求可靠分离其它效应。 | author-interpretation | direct-original | PDF pp.16–18, Table I and Sec.VIII | true |
+| AA10-FULL-07 | 作者结论把 NM 对运动学/动态惯量的平均影响概括为约 20%，并强调其随组态、核子数和频率变化。该百分比是模型调查结果，不是跨核素实验常数。 | author-summary | direct-original | PDF pp.20–21, Sec.X | true |
+
+该续读没有把模型输出转成实验测量，也没有把 194Pb/60Zn 的数值迁移到 104Pd、106Cd 或 110Cd。
+
 ## Knowledge Impact and Learning Decision
 
-methodological-bridge：[[doctoral-r2-collective-inertia-response-crosswalk-20261108]]；
+methodological-bridge：[[doctoral-r2-collective-inertia-response-crosswalk-20261108]]；[[time-odd-fields-dynamic-inertia-amr-boundary]]；
 limits：配对消失必然产生理想刚体流、一个固定增强系数适用于所有组态的设想。
 没有重新宣称某个绝对 M1/δ 数字已经唯一判定了时间奇耦合。
 

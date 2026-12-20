@@ -5,6 +5,11 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### Afanasjev–Abusara 2010 时间奇场完整续读
+- 完整回读 22 页原始理论论文的正文、图 1–16、式 (18)–(33) 和结论。source `knowledge/sources/afanasjev-abusara-2010-time-odd-rotating-systems.md` 已从 `skimmed` 提升为 `read`。
+- 论文明确区分 NM/WNM、Coriolis 诱导电流和磁势诱导电流。含配对计算中 NM 会加快高-j 配对削弱，band crossing、J(1)、J(2) 和对齐均出现组态/频率依赖。
+- 新研究笔记 `knowledge/research-notes/time-odd-fields-dynamic-inertia-amr-boundary.md` 已建立。它收紧了 AMR/MR 解释措辞，不能把单一 J(2) 峰或约 20% NM 模型影响写成唯一实验模式指纹或跨核素修正系数。
+
 ### ¹⁰⁴Pd Sohler 2012 原始全文补读
 - 已从 University of Debrecen 机构仓储取得并归档完整 13 页 PDF：`raw/papers/gpt/query/20261220-104pd-sohler-2012/sohler-2012-104pd-high-spin-structure.pdf`，SHA-256 `bb44a50d84df56513d5100da2aa2383e1bb22e7aeb7c77497cbb8e077add30b8`，manifest 同目录。
 - 新 source 页为 `knowledge/sources/sohler-2012-104pd-high-spin-structure.md`，研究笔记为 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md`。

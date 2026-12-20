@@ -40,6 +40,7 @@ updated: 2026-12-19
 - [[104pd-sohler-rather-band2-identity-audit]] — Sohler 2012 与 Rather 2014 的 104Pd band 2 逐线身份、1468 keV 顶端与 sidefeed 边界。
 - [[sohler-2012-104pd-high-spin-structure]] — 104Pd 高自旋原始能级图、DCO/偏振、多极性和 TRS/对齐证据。
 - [[ensdf-2007-104pd-adopted-topline]] — ENSDF 对 12707 keV `(26+)`、1470 keV 顶线和 Macchiavelli XREF 的评价层记录。
+- [[time-odd-fields-dynamic-inertia-amr-boundary]] — 时间奇场、配对削弱、组态交叉与 AMR/MR 动态惯量解释边界。
 - [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。

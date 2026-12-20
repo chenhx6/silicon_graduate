@@ -8263,3 +8263,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 归档 NNDC `104Pd Adopted Levels, Gammas` 16 页 PDF，SHA-256 `abcc7527750b3a08d50e6685d7360a5063aa364e8ff80627d682520c6f29050a`。
 - 评价表列出 12707 keV `(26+)`、11237 keV `(24+)` 和 1470 keV 顶端转移，XREF `M` 关联 Macchiavelli 1988。多极性栏为空，仍不升级为 E2。
 - 更新 `ensdf-2007-104pd-adopted-topline.md`、`104pd-sohler-rather-band2-identity-audit.md` 和交接记录。
+
+
+## [2026-12-20 00:29 UTC] ingest | Afanasjev–Abusara 2010 时间奇场与动态惯量
+
+- 完整回读 22 页 PDF、图 1–16、式 (18)–(33) 和结论。
+- 核对 NM/WNM 干预定义、Coriolis/磁势诱导电流、配对削弱、band crossing、J(1)/J(2) 和终止态边界。
+- 更新 `knowledge/sources/afanasjev-abusara-2010-time-odd-rotating-systems.md` 为 `read`，新建 `knowledge/research-notes/time-odd-fields-dynamic-inertia-amr-boundary.md`。
