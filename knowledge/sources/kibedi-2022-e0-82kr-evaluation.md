@@ -96,14 +96,14 @@ the authors' internal evaluation files exist elsewhere or whether they are avail
 
 ## 2026-12-20 public-table internal consistency audit
 
-The new deterministic check [`kr82_e0_internal_consistency.py`](../../system/scripts/kr82_e0_internal_consistency.py) compares the table's (X=0.083), (10^3\rho^2=0.013), 1.5 ns half-life, and two plausible photon-branch inputs. It uses the public E0 formulas and the 1395.1-keV E2 rate without introducing a new covariance model.
+The new deterministic check [`kr82_e0_internal_consistency.py`](../../system/scripts/kr82_e0_internal_consistency.py) compares the table's $X=0.083$, $10^3\rho^2=0.013$, 1.5 ns half-life, and two plausible photon-branch inputs. It uses the public E0 formulas and the 1395.1-keV E2 rate without introducing a new covariance model.
 
-- (X) and (\rhoho^2) imply (B(E2)=0.1157 e^2\mathrm{fm}^4).
-- 1.5 ns with a 0.873 photon branch implies (B(E2)=0.0623 e^2\mathrm{fm}^4).
-- 1.5 ns with the 2021 in-beam 0.995 branch implies (B(E2)=0.0710 e^2\mathrm{fm}^4).
-- Conversely, the (X,\rhoho^2)-implied (B(E2)) gives a half-life of about 808–921 ps for those two branch choices.
+- $X$ and $\rho^2$ imply $B(E2)=0.1157\ e^2\mathrm{fm}^4$.
+- 1.5 ns with a 0.873 photon branch implies $B(E2)=0.0623\ e^2\mathrm{fm}^4$.
+- 1.5 ns with the 2021 in-beam 0.995 branch implies $B(E2)=0.0710\ e^2\mathrm{fm}^4$.
+- Conversely, the $X,\rho^2$-implied $B(E2)$ gives a half-life of about 808–921 ps for those two branch choices.
 
-The public row therefore does not explain itself through a simple unit conversion or a single consistent combination of the printed (X), (\rhoho^2), half-life and branch values. The result is an internal consistency diagnostic. It does not replace the evaluation or identify the hidden input card.
+The public row therefore does not explain itself through a simple unit conversion or a single consistent combination of the printed $X$, $\rho^2$, half-life and branch values. The result is an internal consistency diagnostic. It does not replace the evaluation or identify the hidden input card.
 
 ## 2026-12-20 publisher PDF object audit
 
