@@ -153,7 +153,7 @@ KR82-E0 的下一项仍是查明 2022 年这行的隐藏输入卡或状态匹配
 
 ## 2026-12-20 2022 表行内部一致性审计
 
-新增回执 [`20261220-kr82-e0-internal-consistency.json`](../../outputs/l4/20261220-kr82-e0-internal-consistency.json) 固定 Kibédi 2022 XML 与 Rajbanshi 2021 原件哈希。表列 (X) 与 (10^3\rho^2) 反推 (B(E2)=0.1157 e^2\mathrm{fm}^4)。将 1.5 ns 和 Brüssermann 0.873 或在束 0.995 的光子分支代入，则 (B(E2)) 只有 0.0623 或 0.0710 (e^2\mathrm{fm}^4)。反过来，采用表列 (X,\rhoho^2) 所需半衰期约为 808–921 ps。
+新增回执 [`20261220-kr82-e0-internal-consistency.json`](../../outputs/l4/20261220-kr82-e0-internal-consistency.json) 固定 Kibédi 2022 XML 与 Rajbanshi 2021 原件哈希。表列 $X$ 与 $10^3\rho^2$ 反推 $B(E2)=0.1157\ e^2\mathrm{fm}^4$。将 1.5 ns 和 Brüssermann 0.873 或在束 0.995 的光子分支代入，则 $B(E2)$ 只有 0.0623 或 0.0710 $e^2\mathrm{fm}^4$。反过来，采用表列 $X,\rho^2$ 所需半衰期约为 808–921 ps。
 
 这进一步排除了“只需把 ps 写成 ns”或“只需选择一个已发表分支”即可恢复 2022 行的解释。它仍然是内部一致性诊断，不是对汇编值的新替代，也不能恢复隐藏的评价输入卡。
 
