@@ -10636,3 +10636,10 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - ¹³¹Xe P0 并行调查确认 Lönnroth 1983 的 794.6 keV 转换电子、角分布和 M1/负宇称路径是独立历史原始证据。Banik 2020 的 E1/正宇称来自同一 INGA 采集，Chakraborty 2023 是依赖重分析，Kaya 2018 只提供独立弱线和负宇称节点，当前没有新的目标线转换电子或联合响应输入。
 - ¹⁹⁰Tl P0 并行调查形成 `outputs/reports/20261220-tl190-1095-independent-response-report.md`。Madiba 2008 与 Pal 2025 的 1095.0/1095.1 keV 能量和末态节点可作为同一候选峰区审计对象，母态、宇称和多极性仍冲突。现有简化响应合同对正负宇称完全退化，不能建立跨实验联合似然。
 - 本轮下一项最高信息增益保持为获取 ⁸²Kr 四篇历史原始全文。若外部合法入口仍不可得，则继续沿 ¹³¹Xe 评价/XUNDL 谱系和 ¹⁹⁰Tl 原始门谱包推进，不重复下载已核读版本。
+
+## 2026-12-20 · Digital INGA 响应迁移与 TW2 邻线边界
+
+- 发现并定向核读馆藏中的 Palit–Dey–Kundu 2025 *Digital INGA* 原始综述，新增 source `knowledge/sources/palit-2025-digital-inga.md` 和研究页 `knowledge/research-notes/kr82-digital-inga-response-transfer.md`。原件直接给出 24 台 Clover、25 cm 探测器距离、约 5%（1 MeV）总峰效率、约 2.2 keV 源谱分辨率、约 2.4 keV 典型在束分辨率、96 通道时间戳 DAQ、MARCoS 事件构建和 Geant4 几何响应。
+- 该方法源确认 ⁸²Kr 论文使用 `9Be + 76Ge` 约 31 MeV 的同台反应谱系，并把 1269.0/1271.1 keV 邻线间隔约 2.1 keV 与典型在束 FWHM 约 2.4 keV 的数量级关系固定下来。当前判断从“邻线混入风险存在”修正为“邻线部分响应混合与装置性能相容，必须用本次采集的局部峰形和协方差检验”。
+- 新增 `system/scripts/kr82_digital_inga_resolution_boundary.py` 和 `outputs/l4/20261220-kr82-digital-inga-resolution-boundary.json`。在等宽高斯条件性代理下，间距/FWHM 为 0.875，重叠代理约 0.346。该代理明确标为 `conditional-proxy`，不是 1271.1 混入比例，也不替代实际峰形。
+- ⁸²Kr 综合页已把 Digital INGA 方法边界并入 TW2/QB2 证据矩阵。QB2 仍受数字时间门、Geant4 几何、效率/add-back、侧馈和 GTT/GTB 协方差共同约束，16⁺寿命没有被提升为独立测量。

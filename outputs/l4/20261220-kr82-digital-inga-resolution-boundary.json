@@ -1,0 +1,42 @@
+{
+  "analysis_type": "response-scale-boundary",
+  "status": "conditional-proxy",
+  "inputs": {
+    "line_1_kev": 1269.0,
+    "line_2_kev": 1271.1,
+    "line_separation_kev": 2.1,
+    "digital_inga_typical_in_beam_fwhm_kev": 2.4,
+    "fwhm_cases_kev": [
+      2.2,
+      2.4,
+      2.8,
+      3.0
+    ]
+  },
+  "derived": {
+    "separation_over_reference_fwhm": 0.8750000000000001,
+    "equal_gaussian_overlap_proxy_at_reference_fwhm": 0.345977470490958,
+    "equal_gaussian_overlap_proxy_by_fwhm": {
+      "2.2": 0.28276705554764764,
+      "2.4": 0.345977470490958,
+      "2.8": 0.4585020216023356,
+      "3.0": 0.5069797398950145
+    }
+  },
+  "interpretation": {
+    "supports": [
+      "The line spacing is of the same order as the cited typical in-beam resolution.",
+      "A local two-peak response model is required before assigning 1271.1-keV area."
+    ],
+    "does_not_establish": [
+      "The Gaussian overlap proxy is not a measured contamination fraction.",
+      "The cited typical resolution is not the 82Kr run-specific local FWHM.",
+      "No TW2 gate weight or peak-area covariance is inferred."
+    ]
+  },
+  "sources": {
+    "raw/papers/gpt/query/20261208-pado-se-response/palit-dey-kundu-2025-digital-inga.pdf": "cb6b4bd177285199c88cd51ceb89b78b05c2235f2717985f59bc45e24a63b37d",
+    "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-article.pdf": "f2f4f7d0c0f4b38e7bb1f55f3e6675da4f3b581e1b2a5994bcd33f48648a7db3",
+    "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-supplement.pdf": "155a31894ca99620e11734af05f00b565c255a184ae075ec30e5e3354575d25f"
+  }
+}
