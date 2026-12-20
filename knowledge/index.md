@@ -18,6 +18,7 @@ updated: 2026-12-19
 - [[li-2016-166re]] — 反冲距离寿命与未观测分支的限制。
 - [[litzinger-2018-80se-82se]] — 419 keV 线的寿命界和 ⁸²Se 的有效寿命。
 - [[gerst-2017-95kr-thesis]] — 反应道、DALI2 响应与异能态延迟门。
+- [[gerst-2017-95kr-prompt-delayed-method-transfer]] — 瞬发–延迟符合、反应道响应和门谱方法迁移到 ⁸²Kr 的边界。
 - [[hamdy-1975-rb-thesis]] — ⁸⁰Br 衰变到两个子核的弱线限值。
 - [[karmakar-2025-103pd-dae]] — Pd 同位素相对强度与绝对 E1 的比较范围。
 - [[biswas-2024-76se-dae]] — Z(5) 比较、558.8 keV 门和初态自旋疑点。

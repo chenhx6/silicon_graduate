@@ -10615,3 +10615,4 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 新增 `system/scripts/kr82_2148_summing_identifiability.py` 和 `outputs/l4/20261220-kr82-2148-summing-identifiability.json`。该审计把 Goswamy 1395.2 keV 峰的真符合求和分数显式作为 nuisance 参数，证明仅凭表列边际强度无法识别直接 1395.2 面积或唯一分支比。下一步应优先恢复 776.5、1180.1、1395.2 门的局部净峰、门宽、随机窗、效率和共同协方差。
 - TW2 补充材料核读新增直接证据。Figure 5(a)、(c)、(d) 在部分双门谱中以 `1269.0+1271.1` 合并标签显示邻线共同出现，Table II 仍把它们列为不同跃迁。1271.1 的双根和邻线混入比例继续保持未裁决。
 - QB2 原文门条件进一步收紧。四条上馈线与下方 QB1 级联共同符合时，1383.0 keV 是原文排除的例外。该细节已写入 QB2 source 和 parallel-feeds research note。GTT 仍只覆盖 10⁺、12⁺，16⁺ 顶端继续保持 GTB、侧馈外推和 stopping 系统项依赖。
+- 已开始下一项方法学补读 Gerst 2017 ⁹⁵Kr 学位论文。新增 `knowledge/research-notes/gerst-2017-95kr-prompt-delayed-method-transfer.md`，记录反应道分离、LUPO 时间戳、prompt/delayed 门、DALI2 Geant4 响应和 γγ 门谱的迁移边界。原 source 仍保持 `skimmed`，本轮没有把 ⁹⁵Kr 的装置数值迁移为 ⁸²Kr 实验事实。
