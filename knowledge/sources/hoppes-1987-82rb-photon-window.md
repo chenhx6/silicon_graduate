@@ -79,6 +79,8 @@ D. D. Hoppes 等，*Applied Radiation and Isotopes* **38**，195–203（1987）
 
 [[schima-hoppes-1979-peak-area-method]] 记录了 Hoppes 所引 CONF-780421 方法论文的在线峰面积评估谱系。它确认方法来源，但没有给出本次 697–698 keV 处理的实际积分窗、双峰拟合参数或协方差。
 
+NBS 目录条目的方法摘要进一步说明，该方法使用二阶差分寻峰、线性本底校正、近高斯区的归一高斯拟合，并根据拟合峰位和宽度定义一致求和窗。这提高了方法链的可解释性，但仍然不能把该通用方法步骤转成 Hoppes 1985 年 697–698 keV 峰区的实际处理记录。
+
 ## Independent evaluation check
 
 [[lnhb-2015-rb82-evaluation]] independently places Hoppes `1.54(2)` in the 698.37 keV column and leaves 696.86 keV blank. Its `(o)` footnote only records exclusion from the statistical adoption and does not disclose the peak-area reason. This fixes the evaluation-table identity while leaving the 1985 peak integration unresolved. [[pibida-2009-sr82-half-life]] confirms the NIST 776.517 keV monitoring route, but contains no 697/698 keV table or peak fit.
