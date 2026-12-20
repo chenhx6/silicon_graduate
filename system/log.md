@@ -8241,3 +8241,11 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整核读 `raw/papers/gpt/query/20261219-kr82-2172/coulomb/prc32-1521.pdf` 的表 I–V、图 1–9、式 (1)–(8) 和相位/去取向段。
 - 更新 `knowledge/sources/brussermann-1985-82kr-coulomb.md` 为 `deep-read`。明确表 II 的 1395 keV 角组产额是独立库仑激发观测，697/1395 与 975/1674 分支是外部输入，其中 2172 与 2450 分支来自 Meyer 1983。
 - 保留事件级计数、峰形协方差、效率矩阵、去取向协方差、相位输入和原始 MCE 程序缺口。`documents_qa`、`wiki_boundary_check`、`git diff --check` 和 `wiki_refresh reconcile --maintain-bib` 通过。
+
+
+## [2026-12-20 00:00 UTC] ingest | Sohler 2012 ¹⁰⁴Pd 原始全文与 band 2 身份审计
+
+- 合法取得并归档 University of Debrecen 机构仓储的完整 13 页原件，SHA-256 `bb44a50d84df56513d5100da2aa2383e1bb22e7aeb7c77497cbb8e077add30b8`。
+- 新建 `knowledge/sources/sohler-2012-104pd-high-spin-structure.md` 和 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md`。
+- 逐线核对 Sohler 2012 与 Rather 2014 的 927、1064、1193、1256、1365、1468 keV 级联。1193/1256 为 E2，1365 为 quadrupole，1468 多极性未定，(26+) 为 tentative。
+- 更新 `knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md`，将 104Pd 顶端多极性/sidefeed 依赖列为下一步核验点。

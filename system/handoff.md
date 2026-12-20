@@ -5,6 +5,16 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### ¹⁰⁴Pd Sohler 2012 原始全文补读
+- 已从 University of Debrecen 机构仓储取得并归档完整 13 页 PDF：`raw/papers/gpt/query/20261220-104pd-sohler-2012/sohler-2012-104pd-high-spin-structure.pdf`，SHA-256 `bb44a50d84df56513d5100da2aa2383e1bb22e7aeb7c77497cbb8e077add30b8`，manifest 同目录。
+- 新 source 页为 `knowledge/sources/sohler-2012-104pd-high-spin-structure.md`，研究笔记为 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md`。
+- Sohler 2012 的 band 2 与 Rather 2014 DSAM 级联逐线对应。14+–24+ 的 927、1064、1193、1256、1365 keV 线路已由能级图和 DCO/偏振/四极性证据支持，1468 keV 多极性未定，(26+) 仍是 tentative。
+- 这项补读把 Rather 2014 的 26+ 顶端 100% sidefeed 假设列为独立核验点。AMR 解释仍归 Rather 2014 的寿命层，不能倒灌为 Sohler 2012 的原作者结论。
+
+### 访问边界与下一候选
+- ¹⁰⁶Cd Diwanshu 2025、Juutinen 1994 和 Pohl 1996 均已完成定向合法入口核查。当前分别只有 Crossref/官方摘要级证据，没有可确认的公开全文，不能提取正文数值。
+- ¹¹⁰Cd Piiparinen 1993 本地只有期刊首页和摘要节录，Elsevier API 返回 401、ScienceDirect PDF 端点返回 403。它仍是 Cd/Pd 早期寿命系统学的高价值候选，但下一步需要机构访问或合法购买取得完整表格。
+
 ### 本轮已完成
 - ⁸²Kr Meyer 1983 原件逐表和图注核读完成。表 I 将 1395.14 keV 拆成 2171→776 的 35.1(2) 与 2656→1474 的 1.3(1)，邻级项约占 3.6%。图 2(b) 明确记录 GAMANAL 分离 697/698 keV 峰，图 2(c) 为 777-keV 门谱。已更新 [[meyer-1983-82kr-spectroscopy]]、[[kr82-critical-point-antimagnetic-rotation-and-wobbling]]、[[kr82-2172-lifetime-and-e0]] 和 `system/scripts/kr82_e2_branch_comparison.py`。
 - ¹³¹Xe Lönnroth 1983、Irving 1979、Kaya 2018 全文已合法取得、留档并通过 archive gate。Lönnroth 表 IV 给出 794.6 keV 的 `A2/A0=-0.71(2)`、`A4/A0=-0.09(4)`、`alpha_K×10^3=1.7(7)`、M1，图 8 接到 1600.6 keV `17/2−`。Kaya 2018 独立 AGATA/PRISMA 数据重复观察约 794 keV 弱线并按 `17/2−→15/2−` 放置。Irving 全文未覆盖目标线。已更新 [[lonnroth-1983-xe-quasiparticle-states]]、[[irving-1979-131xe-spectroscopy-scope]]、[[kaya-2018-131xe-high-spin]]、[[131xe-1601-parity-version-boundary]] 和 [[131xe-low-spin-partner-crosswalk]]。

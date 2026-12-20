@@ -1,0 +1,97 @@
+{
+  "audit_type": "104Pd band-2 cross-source identity audit",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "citation_key": "Sohler2012_104Pd_HighSpin",
+      "path": "raw/papers/gpt/query/20261220-104pd-sohler-2012/sohler-2012-104pd-high-spin-structure.pdf",
+      "sha256": "bb44a50d84df56513d5100da2aa2383e1bb22e7aeb7c77497cbb8e077add30b8",
+      "locator": "PDF pp.5-7, Fig.2, Table I"
+    },
+    {
+      "citation_key": "Rather2014_104Pd_AMR_full",
+      "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-arxiv1402.3422v1.pdf",
+      "sha256": "b4a74c3f549860e857b83ba87e39a34a14ad2ed30c402a981e681826f01b7e3b",
+      "locator": "arXiv PDF pp.2-5, Fig.1, Fig.2, Table 1"
+    }
+  ],
+  "energy_chain": [
+    {
+      "from_level_keV": 6360,
+      "to_level_keV": 5433,
+      "rounded_difference_keV": 927,
+      "sohler_transition_keV": 927,
+      "absolute_difference_keV": 0,
+      "identity_status": "matched_with_rounding"
+    },
+    {
+      "from_level_keV": 7424,
+      "to_level_keV": 6360,
+      "rounded_difference_keV": 1064,
+      "sohler_transition_keV": 1064,
+      "absolute_difference_keV": 0,
+      "identity_status": "matched_with_rounding"
+    },
+    {
+      "from_level_keV": 8617,
+      "to_level_keV": 7424,
+      "rounded_difference_keV": 1193,
+      "sohler_transition_keV": 1193,
+      "absolute_difference_keV": 0,
+      "identity_status": "matched_with_rounding"
+    },
+    {
+      "from_level_keV": 9873,
+      "to_level_keV": 8617,
+      "rounded_difference_keV": 1256,
+      "sohler_transition_keV": 1256,
+      "absolute_difference_keV": 0,
+      "identity_status": "matched_with_rounding"
+    },
+    {
+      "from_level_keV": 11239,
+      "to_level_keV": 9873,
+      "rounded_difference_keV": 1366,
+      "sohler_transition_keV": 1365,
+      "absolute_difference_keV": 1,
+      "identity_status": "matched_with_rounding"
+    },
+    {
+      "from_level_keV": 12707,
+      "to_level_keV": 11239,
+      "rounded_difference_keV": 1468,
+      "sohler_transition_keV": 1468,
+      "absolute_difference_keV": 0,
+      "identity_status": "matched_with_rounding"
+    }
+  ],
+  "multipolarity_evidence": [
+    {
+      "transition_keV": 1193,
+      "sohler_claim": "E2",
+      "locator": "PDF p.4 Table I and p.5 text",
+      "status": "direct"
+    },
+    {
+      "transition_keV": 1256,
+      "sohler_claim": "E2",
+      "locator": "PDF p.4 Table I and p.5 text",
+      "status": "direct"
+    },
+    {
+      "transition_keV": 1365,
+      "sohler_claim": "quadrupole",
+      "locator": "PDF p.4 Table I and p.5 text",
+      "status": "direct"
+    },
+    {
+      "transition_keV": 1468,
+      "sohler_claim": "not determined due to insufficient intensity",
+      "locator": "PDF p.5 text",
+      "status": "unresolved"
+    }
+  ],
+  "identity_conclusion": "The 927, 1064, 1193, 1256, 1365 and 1468 keV lines used by Rather 2014 map continuously onto Sohler 2012 band 2. The 14+–24+ chain is supported by the earlier level-scheme and multipolarity evidence. The 1468 keV top line and (26+) assignment remain conditional.",
+  "amr_boundary": "Sohler 2012 does not claim AMR. AMR is a later interpretation in Rather 2014 based on DSAM lifetimes and B(E2).",
+  "next_check": "Obtain independent multipolarity/line-shape evidence or Rather 2014 raw fit inputs for the 1468 keV top line and its 100% sidefeed assumption."
+}
