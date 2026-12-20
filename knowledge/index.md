@@ -1127,6 +1127,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[rainovski-2003-cs132-chiral-twin-bands]] — Candidate chiral twin bands in the odd-odd nucleus ¹³²Cs: Exploring the limits of chirality in the mass A≈130 region。
 - [[turcotte-taras-1972-nai-polarimeter-analysis]] — Analysis of gamma-ray linear polarization spectra obtained with a NaI Compton polarimeter。
 - [[rikovska-1985-oriented-nuclei-seven-page-scan]] — Gamma-ray linear polarization measurement on oriented nuclei。
+- [[rikovska-1985-polarization-response-boundary]] — 线偏振实验中的相对效率、偏振效率、符合效率和混合比迁移边界。
 - [[eichler-djadali-1970-cl36-y90-k40-polarization]] — Beitrag zur Kernspektroskopie an ³⁶Cl, ⁹⁰Y und ⁴⁰K durch Messung der Polarisation von γ-Strahlung nach Neutroneneinfang。
 - [[coulier-2001-beta-level-mixing-resonance]] — β-level mixing resonance: A method to study the spin alignment and spin polarization of projectile fragments。
 - [[timar-2001-rh101-three-quasiparticle-bands]] — Three-quasiparticle rotational bands in ¹⁰¹Rh: IBFBPM description and signature inversion of the πg₉/₂ orbital。

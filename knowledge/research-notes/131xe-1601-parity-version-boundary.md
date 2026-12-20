@@ -79,7 +79,7 @@ NNDC官方selected-dataset reference page确认`1979IR01`为Irving、Forsyth、H
 
 ### ENSDF转换记录的语义边界
 
-parity-conversion worker对官方归档副本的逐行检查显示，`794.6(2)`行被记录为`M1,E2`，并带有`A2=-0.71(2)`、`A4=-0.09(4)`和`EKC=0.0017(7)`。[[tuli-2001-ensdf-format-manual]]原件printed36（PDF42）把`EKC`定义为实测K壳转换系数，`KC`才是理论系数；但当前Xe记录只有`tmp/day28-workers/parity/`归档副本，没有正式`raw/`原件和原始实验表。因此这里只保存“评估文件中的实验量记录”及其来源链，不把它写成本任务亲验的早期primary测量。
+历史评价文件的逐行检查显示，`794.6(2)`行被记录为`M1,E2`，并带有`A2=-0.71(2)`、`A4=-0.09(4)`和`EKC=0.0017(7)`。[[tuli-2001-ensdf-format-manual]]原件printed36（PDF42）把`EKC`定义为实测K壳转换系数，`KC`才是理论系数。当前已取得的 Lönnroth 1983 原始 PDF 直接给出 Table IV 的 M1 标记和上述角分布/转换量，因此评价转录应作为来源谱系对照，不能替代原始表，也不能把它们拼成完整联合似然。
 
 该数据集的全局说明把E、RI、M、Jπ和转换/角分布判据分配到1983Lo08、1979Ir01、1971Ke13等来源链；没有行级脚注，不能把同一`EKC`拆成多篇独立证据。`M1,E2`为非唯一候选标签，MR/DMR为空，不能从它生成已测δ。原先缺少的理论系数边界已由官方BrIcc查询补齐，但能量误差和实验—理论协方差仍未闭合。[[kibedi-2008-evaluation-theoretical-conversion-coefficients-bricc]] KB08-2给出混合式α=(α1+δ²α2)/(1+δ²)，KB08-3/5规定误差与原子空位处理；缺这些输入时不能用历史EKC挑选一个方便的δ、再排除整族候选。完整字段和行号回执见[转换语义审计](../../outputs/learning-daily/20261030-DAY28-independent-l3-research-week-four-exam-run-01/workers/parity-conversion/findings.zh.md)；本页保持needs_review。
 

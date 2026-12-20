@@ -10603,3 +10603,12 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 表 II 的 1395 keV 角组产额属于独立 Pb 靶库仑激发观测。表 III 的 2172 keV 697/1395 分支 `12.7(4)%/87.3(4)%` 与 2450 keV 975/1674 分支 `54(4)%/46(4)%` 复用 Meyer 1983。表 IV 矩阵元是带这些外部分支、去取向和相位选择的条件拟合。
 - 不能从公开 PDF 重建事件级似然。缺少逐峰计数、积分窗、效率/PPAC 响应、去取向协方差、完整输入卡、相位循环和 MCE 程序。
 - 本轮检查通过，未处理其它既有 dirty 文件。
+
+## 2026-12-20 · 续读 ⁸²Kr、¹⁰⁴Pd 与线偏振响应原件
+
+- Goswamy 1994、Brüssermann 1985、Hoppes 1987 和 Gupta 1968 的并行核读已完成。Goswamy 的 214.8、1180.1、1395.2 keV 表列强度和 776.5 门符合使 (214.8+1180.1\to1395.2) 真符合求和成为具体候选，但没有直接 214.8–1180.1 符合谱或求和分量。Brüssermann 的 1395/1180 产额仍受 Meyer 分支输入约束，Hoppes 的 698.3 单行仍不能分解 696.9/698.3 峰区。结果已写入 `knowledge/research-notes/kr82-historical-decay-primary-queue.md`。
+- ¹⁰⁴Pd Rather 2014 的独立复核确认 1468 keV 顶线没有直接多极性证据，26⁺的 (0.66(3)) ps 是固定 100% sidefeed 后的有效寿命。Sohler 2012 与 ENSDF 的顶端线路身份支持条件连续性，不能提供独立 E2 或纯寿命确认。现有 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md` 保持该边界。
+- Rikovska 1985 原始偏振论文的本地 7 个物理页已逐页核读并视觉核对公式、图 1–3 和表 1。source 已从 `skimmed` 提升为 `read`，新增 `knowledge/research-notes/rikovska-1985-polarization-response-boundary.md`。该文把 Δ、(P_{\mathrm{exp}})、(Q)、(\varepsilon_c) 和 (F) 分开，支持 ¹⁹⁰Tl 响应合同的分层要求，但不提供 ¹⁹⁰Tl 新物理证据。
+- Rikovska source/research-note 的 documents QA、archive gate、boundary check 和定向 `git diff --check` 已通过。QMD/catalog 已按 `wiki_refresh reconcile --maintain-bib` 更新，待本轮暂存后统一执行发布前检查。
+- ¹³¹Xe/¹⁹⁰Tl 并行核读已完成。Lönnroth 1983 的 794.6 keV 原始 Table IV/Fig. 8 直接给出 (A_2/A_0=-0.71(2))、(A_4/A_0=-0.09(4))、(alpha_K\times10^3=1.7(7))、M1 和 (17/2^-\to15/2^-) 放置。Kaya 2018 独立复现约 794 keV 弱线和负宇称节点，但没有目标线的第二次多极性测量。已修正 `knowledge/projects/131xe-low-spin-partner-crosswalk.md` 和 `knowledge/research-notes/131xe-1601-parity-version-boundary.md` 中关于“1983 原件未取得”的过时表述。
+- ¹⁹⁰Tl 的 Madiba 2008 与 Pal 2025 仍是独立 campaign 的未裁决冲突。两者都闭合到 B1 的 (11^-) 末态，冲突集中于母态、自旋宇称和多极性。Madiba 的 (R_{\mathrm{DCO}}(D)=1.01(6))、(A_P=-0.03(2))、M1/E2 与 Pal 的 (R_{\mathrm{DCO}}=1.39(12))、IPDCO (-0.05(1))、E1 不能在缺少共同门纯度、响应和联合协方差时加权合并。

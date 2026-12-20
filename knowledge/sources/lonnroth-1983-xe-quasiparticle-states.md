@@ -24,7 +24,7 @@ nuclei: [127xe, 129xe, 131xe, 133xe]
 experiments: [conversion-electron-spectroscopy, in-beam-gamma-spectroscopy]
 observables: [conversion-electron, spin, parity, level-energy, band-structure]
 methods: [conversion-electron-spectroscopy, quasiparticle-interpretation]
-tags: [131xe, source-access-boundary, conversion-electron, metadata-only]
+tags: [131xe, source-access-boundary, conversion-electron, conversion-coefficient, in-beam-spectroscopy]
 ---
 
 # Lönnroth 1983 Xe quasiparticle-state scope
