@@ -5,6 +5,12 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### Frauendorf 2026 TPSM E2 矩阵元原始预印本
+- 完整回读 6 页 arXiv:2609.10431v1，新增 source `knowledge/sources/frauendorf-2026-tpsm-e2-matrix-elements.md`。
+- 该稿与 Rouoof 2025 属同一 TPSM 研究链，不能计作独立重复理论证据。
+- 论文明确区分固定平均场的 γ-rigid 输入、准粒子组态混合后的 γ-soft E2 不变量，以及 γ-band staggering。三者可能给出不同形状标签。
+- 这一边界已接入 `quadrupole-invariant-network-coverage-boundary`，用于限制 odd-A 和 A≈130 的形状判据迁移。
+
 ### Lawrie–Orce 2025 E2 比值方法
 - 完整回读出版社 PDF 5 页正文和 Table 1。新 source 为 `knowledge/sources/lawrie-orce-2025-simple-e2-ratios.md`。
 - 方法用 `R22/02` 和 `R22γ/22` 两个 E2 矩阵元比值提取偶偶转动核的 γ，依赖相关 2+ 态具有转动性质、`R4/2>2.4` 和经验 `Γ(γ)` 关系。

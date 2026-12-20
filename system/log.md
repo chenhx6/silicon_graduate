@@ -8291,3 +8291,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读出版社 PDF 5 页正文、图1–3、表1和适用性结论。
 - 新建 `knowledge/sources/lawrie-orce-2025-simple-e2-ratios.md`，原件 SHA-256 `683ad9af035a6d7860a5beaffc0f5d395d34963916be08907df437803c644305`。
 - 核对 `R22/02`、`R22gamma/22`、经验 `Gamma(gamma)` 关系和 `R4/2>2.4` 假设，明确不能直接迁移到 odd-A 粒子—芯体系。
+
+
+## [2026-12-20 00:54 UTC] ingest | Frauendorf 2026 TPSM E2不变量预印本
+
+- 完整回读 arXiv:2609.10431v1 6 页，核对 TPSM 基底、图1–11、E2不变量、组态混合和结论。
+- 新建 `knowledge/sources/frauendorf-2026-tpsm-e2-matrix-elements.md`，原件 SHA-256 `6e1b9034a069db91c888369e616c5740bdf0352390df8be1f57c2724c72c853e`。
+- 标记其与 Rouoof 2025 的 dependent source lineage，保留 γ-rigid 输入、γ-soft输出和γ-band staggering之间的诊断差异。
