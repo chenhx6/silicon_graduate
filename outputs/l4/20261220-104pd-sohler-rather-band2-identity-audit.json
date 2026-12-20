@@ -13,6 +13,13 @@
       "path": "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/rather-2014-104pd-antimagnetic-arxiv1402.3422v1.pdf",
       "sha256": "b4a74c3f549860e857b83ba87e39a34a14ad2ed30c402a981e681826f01b7e3b",
       "locator": "arXiv PDF pp.2-5, Fig.1, Fig.2, Table 1"
+    },
+    {
+      "citation_key": "ENSDF2007_104Pd_AdoptedTopline",
+      "path": "raw/papers/gpt/query/20261220-104pd-ensdf-topline/104pd-adopted-levels-gammas.pdf",
+      "sha256": "abcc7527750b3a08d50e6685d7360a5063aa364e8ff80627d682520c6f29050a",
+      "locator": "PDF p.4 adopted levels/gammas and pp.1,4 XREF legend",
+      "source_type": "evaluated-data"
     }
   ],
   "energy_chain": [
@@ -91,7 +98,12 @@
       "status": "unresolved"
     }
   ],
-  "identity_conclusion": "The 927, 1064, 1193, 1256, 1365 and 1468 keV lines used by Rather 2014 map continuously onto Sohler 2012 band 2. The 14+–24+ chain is supported by the earlier level-scheme and multipolarity evidence. The 1468 keV top line and (26+) assignment remain conditional.",
+  "identity_conclusion": "The 927, 1064, 1193, 1256, 1365 and 1468 keV lines used by Rather 2014 map continuously onto Sohler 2012 band 2. ENSDF additionally records an approximately 1470 keV 12707-to-11237 transition and maps it to an independent Macchiavelli 1988 source, but leaves the multipolarity blank and retains (26+). The 14+–24+ chain is supported, while the top 1468/1470 keV line and (26+) assignment remain conditional.",
   "amr_boundary": "Sohler 2012 does not claim AMR. AMR is a later interpretation in Rather 2014 based on DSAM lifetimes and B(E2).",
-  "next_check": "Obtain independent multipolarity/line-shape evidence or Rather 2014 raw fit inputs for the 1468 keV top line and its 100% sidefeed assumption."
+  "next_check": "Obtain independent multipolarity/line-shape evidence or Rather 2014 raw fit inputs for the 1468 keV top line and its 100% sidefeed assumption.",
+  "independent_lineage": {
+    "evaluation": "ENSDF 2007 records 12707/(26+) and 1470-keV transition with XREF M to Macchiavelli 1988",
+    "boundary": "evaluation-layer source mapping does not provide Macchiavelli raw DCO, angular-correlation or polarization evidence",
+    "effect": "supports independent top-line source lineage, leaves multipolarity and 26+ certainty conditional"
+  }
 }

@@ -87,7 +87,7 @@ tags: [collective-modes, spectroscopy, branching-ratio, lifetime, reading-priori
 
 ## Agent active summary
 
-2026-12-20 读取 Sohler 2012 完整原始 PDF 后，104Pd 进入当前补读主线。该文把 Rather 2014 使用的 band 2 高自旋能量链与 14+–24+ 的 E2/quadrupole 证据固定下来，但 1468 keV 顶线仍无独立多极性，(26+) 仍是 tentative。由此把 Rather 的 26+ 顶端寿命和 100% sidefeed 假设列为独立核验点。
+2026-12-20 读取 Sohler 2012 完整原始 PDF 后，104Pd 进入当前补读主线。该文把 Rather 2014 使用的 band 2 高自旋能量链与 14+–24+ 的 E2/quadrupole 证据固定下来，但 1468 keV 顶线仍无独立多极性，(26+) 仍是 tentative。由此把 Rather 的 26+ 顶端寿命和 100% sidefeed 假设列为独立核验点。 ENSDF 2007 又以 XREF M 关联 Macchiavelli 1988 的约 1470 keV 顶端转移，但评价仍保留空多极性栏和 `(26+)`。
 
 ## Next Actions
 

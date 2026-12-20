@@ -8256,3 +8256,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 核对 DOI `10.1016/0375-9474(93)90052-Y` 的官方与机构入口。当前本地文件只有 1 页，OpenAlex 为 closed，Unpaywall 无 OA location。
 - 记录 ScienceDirect 403、Elsevier 文本接口未授权和 PDF 请求 429，未把摘要或访问响应当作正文。
 - 更新 `knowledge/sources/piiparinen-1993-110cd-yrast-lifetimes-extract.md`，继续限定逐态寿命、B(E2) 和拟合细节为缺失证据。
+
+
+## [2026-12-20 00:23 UTC] ingest | ENSDF 104Pd 顶端线路与 Macchiavelli XREF
+
+- 归档 NNDC `104Pd Adopted Levels, Gammas` 16 页 PDF，SHA-256 `abcc7527750b3a08d50e6685d7360a5063aa364e8ff80627d682520c6f29050a`。
+- 评价表列出 12707 keV `(26+)`、11237 keV `(24+)` 和 1470 keV 顶端转移，XREF `M` 关联 Macchiavelli 1988。多极性栏为空，仍不升级为 E2。
+- 更新 `ensdf-2007-104pd-adopted-topline.md`、`104pd-sohler-rather-band2-identity-audit.md` 和交接记录。

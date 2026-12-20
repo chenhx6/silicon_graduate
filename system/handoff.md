@@ -9,7 +9,7 @@ updated: 2026-12-20
 - 已从 University of Debrecen 机构仓储取得并归档完整 13 页 PDF：`raw/papers/gpt/query/20261220-104pd-sohler-2012/sohler-2012-104pd-high-spin-structure.pdf`，SHA-256 `bb44a50d84df56513d5100da2aa2383e1bb22e7aeb7c77497cbb8e077add30b8`，manifest 同目录。
 - 新 source 页为 `knowledge/sources/sohler-2012-104pd-high-spin-structure.md`，研究笔记为 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md`。
 - Sohler 2012 的 band 2 与 Rather 2014 DSAM 级联逐线对应。14+–24+ 的 927、1064、1193、1256、1365 keV 线路已由能级图和 DCO/偏振/四极性证据支持，1468 keV 多极性未定，(26+) 仍是 tentative。
-- 这项补读把 Rather 2014 的 26+ 顶端 100% sidefeed 假设列为独立核验点。AMR 解释仍归 Rather 2014 的寿命层，不能倒灌为 Sohler 2012 的原作者结论。
+- 这项补读把 Rather 2014 的 26+ 顶端 100% sidefeed 假设列为独立核验点。AMR 解释仍归 Rather 2014 的寿命层，不能倒灌为 Sohler 2012 的原作者结论。 ENSDF 2007 的 XREF M 还把约 1470 keV 顶端转移关联到 Macchiavelli 1988，但多极性仍为空、`(26+)` 仍为 tentative。
 
 ### 访问边界与下一候选
 - ¹⁰⁶Cd Diwanshu 2025、Juutinen 1994 和 Pohl 1996 均已完成定向合法入口核查。当前分别只有 Crossref/官方摘要级证据，没有可确认的公开全文，不能提取正文数值。

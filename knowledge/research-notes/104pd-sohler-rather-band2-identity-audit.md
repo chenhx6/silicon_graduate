@@ -33,11 +33,16 @@ Rather 2014 的 Fig. 1 使用相同的 927、1064、1193、1256、1365 和 1468 
 | 1365 keV | band 2，24+→22+，quadrupole | 24+→22+ | 线路连续，Sohler多极性为 quadrupole |
 | 1468 keV | `(26+)`→24+，多极性未定 | 26+→24+，100% sidefeed 顶线 | 顶端为条件连续，不能视为独立 E2确认 |
 
+
+### ENSDF 与 Macchiavelli 1988 的独立线路来源
+
+NNDC ENSDF 2007 adopted record 的 band D 记录列出 11237 keV `(24+)`、12707 keV `(26+)`，以及 12707→11237 的 1470 keV γ 线。XREF `M` 将该线路关联到 `64Ni(48Ca,6n2pγ)` 的 Macchiavelli 1988 实验。评价表没有填写 1470 keV 多极性，12707 keV 自旋仍带括号。该证据增加了 Sohler 之外的顶端线路来源谱系，但属于评价层转录，不能替代 Macchiavelli 原始 DCO、角关联或偏振数据。
+
 ## Provisional Reasoning
 
 能量链连续支持两篇论文研究的是同一 104Pd 正宇称高自旋级联。它不把 Rather 的 AMR 解释倒灌为 Sohler 的结论。Sohler 2012 只给出带身份、DCO/偏振、多极性和 TRS/对齐解释。AMR 解释需要 Rather 2014 的绝对寿命和 B(E2)，而 Rather 的 26+ 顶端有效寿命又依赖 100% sidefeed 假设。
 
-最小结论是，Sohler 2012 已足以支撑 104Pd AMR 级联的 14+–24+ 线路身份，但不能单独闭合 26+ 顶端多极性和绝对寿命的独立性。
+最小结论是，Sohler 2012 已足以支撑 104Pd AMR 级联的 14+–24+ 线路身份。ENSDF 的 Macchiavelli XREF 增加了约 1470 keV 顶端转移的独立来源谱系，但仍不能闭合 26+ 顶端多极性和绝对寿命的独立性。
 
 ## Assumptions
 
@@ -76,7 +81,7 @@ Rather 2014 的 Fig. 1 使用相同的 927、1064、1193、1256、1365 和 1468 
 
 ## Research Decision
 
-这项检查产生了实质信息增益，修正了“Rather 2014 高自旋级联身份已完全由前置谱学固定”的过强表述。下一步优先级为获取或重建 1468 keV 顶端的独立多极性/线形证据。J(2) 在 20+ 附近的峰值仍须和上述线路身份、DSAM 共享输入分开讨论。
+这项检查产生了实质信息增益，修正了“Rather 2014 高自旋级联身份已完全由前置谱学固定”的过强表述。下一步优先级为获取 Macchiavelli 1988 原始图表，或重建 1468/1470 keV 顶端的独立多极性/线形证据。J(2) 在 20+ 附近的峰值仍须和上述线路身份、DSAM 共享输入分开讨论。
 
 ## Promotion or Rejection History
 
