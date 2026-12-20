@@ -169,4 +169,10 @@ second independent acquisition or closing the line-level response contract.
 |---|---|---|---|---|---|
 | 2026-10-30 | 固化版本与独立性边界 | worker output | provisional research-note | 两入库原件支持版本冲突与多处E1标签；外部资料保留待摄入层 | [[131xe-low-spin-partner-crosswalk]] |
 
+## 2026-12-20 XUNDL-10 version-lineage update
+
+NNDC XUNDL-10 的真实数据集已归档到 `raw/papers/gpt/query/20261220-131xe-xundl10-2023ch27/`，并建立 source [[nndc-2024-131xe-xundl10-chakraborty]]。它把 1600.9 keV 列为 (17/2^-)，794.8 keV 列为 M1，保留 (R_{DCO}=0.55(1)) 和 (Delta_{mathrm{asym}}=+0.03(1))。
+
+该 XUNDL 编译与 Chakraborty 2023 论文一致，增强了 2023 负宇称/M1 版本的评价谱系连续性。它来自同一 VECC INGA 采集和同一论文，不能作为独立复测，也没有解释 Banik 2020 的 E1/正宇称版本。
+
 获取与核验回执：[parity findings](../../outputs/learning-daily/20261030-DAY28-independent-l3-research-week-four-exam-run-01/workers/parity/findings.zh.md)、[source manifest](../../outputs/learning-daily/20261030-DAY28-independent-l3-research-week-four-exam-run-01/workers/parity/source-manifest.json)、[1983获取边界](../../outputs/learning-daily/20261030-DAY28-independent-l3-research-week-four-exam-run-01/workers/1983-ad/result.json)。科学版本边界的长期副本在本页；临时下载不当作永久原件归档。

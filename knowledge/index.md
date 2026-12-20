@@ -1079,6 +1079,7 @@ u$ 与三轴形变 hBcmixing 破缺指纹，以及在束实验中反冲飞出靶
 - [[irving-1979-131xe-spectroscopy-scope]] — `1979IR01` 全文核读，确认 `129,131Xe` 低能正宇称与角分布/线偏振方法范围，未覆盖 `794.6-keV` 目标线。
 - [[lonnroth-1983-xe-quasiparticle-states]] — 表 IV 直接给 `794.6 keV` 的转换系数、角分布和 M1 标签，图 8 将其接到 `1600.6 keV, 17/2−`。
 - [[nndc-2006-131xe-adopted]] — 官方评价对 1600.6 keV (17/2^-) 和 794.6 keV M1,E2 行的记录。
+- [[nndc-2024-131xe-xundl10-chakraborty]] — XUNDL-10 对 2023Ch27 的 794.8 keV M1/17/2− 编译记录。
 - [[kaya-2018-131xe-high-spin]] — 独立 AGATA/PRISMA 与 HORUS 实验重复观察约 `794 keV` 弱线，并按 `1600→805.9 keV, 17/2−→15/2−` 放置，未测目标线多极性。
 - [[133ce-southafrica-l4-data-contract-20261101]] — 用户提供的 South Africa `133Ce` 数据合同：`133Ce_iThemba2019` acquisition/calibration/matrix 层与 `133Ce` derived/systematics 层；已完成 workbook/ROOT 可读性审计，当前为 partial-L4-readiness。
 - [[userdata-133ce-southafrica-dataset]] — 用户提供的 South Africa `133Ce` 数据 source identity、目录分层和 workbook/ROOT 可读性边界；raw hash 与 L4 数据合同已分开记录。
