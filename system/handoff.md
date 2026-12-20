@@ -10673,6 +10673,12 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - XUNDL-9 逐线转录确认 776.6、698.4、1474.8 keV 下游控制线的 DCO、偏振和强度，并列出同批 6010.2-keV 11⁺和 5993.0-keV 12⁺节点。
 - 该数据集没有 2172 keV、TW2 1269/1271 keV 或 QB2 1662.4 keV 目标行。它补充同批反应谱系和下游控制，不提供新的独立实验数，也不改变当前分支、选根或寿命判断。
 
+## 2026-12-20 · ¹³¹Xe NNDC adopted 评价补读
+
+- 获取并归档官方 `131Xe Adopted Levels, Gammas` PDF，新增 source `knowledge/sources/nndc-2006-131xe-adopted.md`。
+- 评价表在 printed p.2 列出 1600.6 keV (17/2^-)，在 printed p.4 将 794.6 keV 列为 (17/2^-	o15/2^-)、M1,E2，且 `#` 注释把自旋宇称来源归于 γ(θ)、实验 K 转换系数和衰变模式。
+- 该评价层记录与 Lönnroth 1983 原始 M1/负宇称路径一致，但属于同一来源谱系的 adopted 汇合物，不增加独立实验数，也没有解释 Banik 2020 的 E1/正宇称版本。
+
 ## 2026-12-20 · NNDC XUNDL-9 2026RA03 实际数据集补读
 
 - 通过 NNDC `EnsdfDispatcherServlet` 真实获取 `82Kr 76Ge(9Be,3n):XUNDL-9` 的 ENSDF 文本和 PDF，修复此前本地 400 错误占位文件。新增 source `knowledge/sources/nndc-2026-82kr-xundl9-rahman.md`，实际原件归档于 `raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/`。

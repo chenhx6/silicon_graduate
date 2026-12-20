@@ -73,7 +73,7 @@ Kaya的Fig.2不含1600-keV节点/794支路，应以Table I该行定位。其Ref3
 
 ### 官方NNDC adopted PDF的评估支持
 
-NNDC公开的`131Xe Adopted Levels, Gammas` PDF（官方评估副本，July 2006）在printed p.3列出`1600.6 17/2−`和`794.6 2 100 805.93 15/2− M1,E2`；同页注释说明`#`类Jπ来自`γ(θ)`、`α(K)exp`和衰变模式，另说明总转换系数由BrIcc Frozen-Orbitals按能量、多极性和混合比计算。这个来源加强“负宇称/M1,E2已经进入评估谱系”的事实层，但仍是评估文件，不能替代1979/1983原始实验表，也不能消除2020期刊版本的正宇称/E1冲突。官方PDF定位：[NNDC adopted PDF](https://www.nndc.bnl.gov/ensnds/131/Xe/adopted.pdf)，printed p.3及p.4注释。
+NNDC公开的`131Xe Adopted Levels, Gammas` PDF（官方评估副本，July 2006）已于 2026-12-20 归档到 `raw/papers/gpt/query/20261220-131xe-ensdf/`，并建立 source [[nndc-2006-131xe-adopted]]。它在 printed p.2 列出 `1600.6 17/2−`，在 printed p.4 列出 `794.6 2 100 805.93 15/2− M1,E2`。同页注释说明 `#` 类 Jπ 来自 `γ(θ)`、`α(K)exp` 和衰变模式，另说明总转换系数由 BrIcc Frozen-Orbitals 按能量、多极性和混合比计算。这个来源加强“负宇称/M1,E2 已经进入评估谱系”的事实层，但仍是评估文件，不能替代 1979/1983 原始实验表，也不能消除 2020 期刊版本的正宇称/E1 冲突。
 
 NNDC官方selected-dataset reference page确认`1979IR01`为Irving、Forsyth、Hall和Martin，J. Phys. G 5, 1595 (1979)，DOI `10.1088/0305-4616/5/11/015`；来源描述包含`126,128Te(α,nγ)`、16 MeV、γ能量/强度、γ(θ)、线偏振，并称对`129,131Xe`给出levels、J、π、δ、B(E2)、B(M1)和branching ratios。该页面闭合了来源身份和实验覆盖层，但没有提供794.6-keV逐行原始表，不能把reference metadata当primary数值。定位：[NNDC reference page](https://www.nndc.bnl.gov/ensdf/getrefs.jsp?dsid=126TE%28A%2CNG%29&recid=129054022)，`1979IR01`段落。
 
