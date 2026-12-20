@@ -13,7 +13,7 @@ updated: 2026-12-20
 
 ### 访问边界与下一候选
 - ¹⁰⁶Cd Diwanshu 2025、Juutinen 1994 和 Pohl 1996 均已完成定向合法入口核查。当前分别只有 Crossref/官方摘要级证据，没有可确认的公开全文，不能提取正文数值。
-- ¹¹⁰Cd Piiparinen 1993 本地只有期刊首页和摘要节录，Elsevier API 返回 401、ScienceDirect PDF 端点返回 403。它仍是 Cd/Pd 早期寿命系统学的高价值候选，但下一步需要机构访问或合法购买取得完整表格。
+- ¹¹⁰Cd Piiparinen 1993 本地只有期刊首页和摘要节录，Elsevier API 返回 401、ScienceDirect PDF 端点返回 403。它仍是 Cd/Pd 早期寿命系统学的高价值候选，但下一步需要机构访问或合法购买取得完整表格。 OpenAlex/Unpaywall 均未发现 OA 版本，当前继续保持摘要级边界。
 
 ### 本轮已完成
 - ⁸²Kr Meyer 1983 原件逐表和图注核读完成。表 I 将 1395.14 keV 拆成 2171→776 的 35.1(2) 与 2656→1474 的 1.3(1)，邻级项约占 3.6%。图 2(b) 明确记录 GAMANAL 分离 697/698 keV 峰，图 2(c) 为 777-keV 门谱。已更新 [[meyer-1983-82kr-spectroscopy]]、[[kr82-critical-point-antimagnetic-rotation-and-wobbling]]、[[kr82-2172-lifetime-and-e0]] 和 `system/scripts/kr82_e2_branch_comparison.py`。

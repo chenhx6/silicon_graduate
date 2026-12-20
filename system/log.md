@@ -8249,3 +8249,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 新建 `knowledge/sources/sohler-2012-104pd-high-spin-structure.md` 和 `knowledge/research-notes/104pd-sohler-rather-band2-identity-audit.md`。
 - 逐线核对 Sohler 2012 与 Rather 2014 的 927、1064、1193、1256、1365、1468 keV 级联。1193/1256 为 E2，1365 为 quadrupole，1468 多极性未定，(26+) 为 tentative。
 - 更新 `knowledge/projects/collective-spectroscopy-reading-priorities-20261219.md`，将 104Pd 顶端多极性/sidefeed 依赖列为下一步核验点。
+
+
+## [2026-12-20 00:18 UTC] access-audit | Piiparinen 1993 ¹¹⁰Cd 全文边界
+
+- 核对 DOI `10.1016/0375-9474(93)90052-Y` 的官方与机构入口。当前本地文件只有 1 页，OpenAlex 为 closed，Unpaywall 无 OA location。
+- 记录 ScienceDirect 403、Elsevier 文本接口未授权和 PDF 请求 429，未把摘要或访问响应当作正文。
+- 更新 `knowledge/sources/piiparinen-1993-110cd-yrast-lifetimes-extract.md`，继续限定逐态寿命、B(E2) 和拟合细节为缺失证据。

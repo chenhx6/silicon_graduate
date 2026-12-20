@@ -5,7 +5,7 @@ title_original: "Lifetimes of yrast states in ¹¹⁰Cd"
 authors: ["M. Piiparinen", "R. Julin", "S. Juutinen", "A. Virtanen", "P. Ahonen", "C. Fahlander", "J. Hattula", "A. Lampinen", "T. Lönnroth", "A. Maj", "S. Mitarai", "D. Müller", "J. Nyberg", "A. Pakkanen", "M. Sugawara", "I. Thorslund", "S. Törmänen"]
 aliases: ["piiparinen-1993-110cd-yrast-lifetimes-extract"]
 created: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-12-20"
 status: "ai-draft"
 review_status: "unreviewed"
 source_type: "journal-article"
@@ -53,6 +53,12 @@ NORDBALL 反冲距离法测得的 ¹¹⁰Cd yrast 寿命与限值。
 印 672–686 未见于现有本地馆藏检索结果。
 
 与 [[juutinen-1994-110cd-gamma-spectroscopy-extract]] 共用部分作者、NORDBALL 和 44 MeV 的 ¹⁰⁰Mo(¹³C,3n) 反应，实际采集是否重叠待核。
+
+## 2026-12-20 Access Boundary Audit
+
+本轮定向核查确认，当前本地 PDF 只有 1 页，覆盖首页、摘要和引言开头，印刷第 672–686 页缺失。Elsevier ScienceDirect 只读入口返回 HTTP 403，Elsevier 文本接口未授权，PDF 请求返回 HTTP 429。OpenAlex 将该作品标为 `is_oa=false`、`oa_status=closed`，Unpaywall 未发现 OA location。Åbo Akademi 作者目录和 NNDC 记录只提供书目信息或摘要级实验范围。
+
+因此本页继续限定为 `skimmed` 和摘要级证据。可采用 100Mo(13C,3n) 44 MeV、NORDBALL/plunger、约 20 个 yrast 态寿命或限值等范围信息，不能采用逐态寿命、B(E2) 表、误差、sidefeeding、拟合细节或完整能带终点。
 
 ## Extracted Pages
 
