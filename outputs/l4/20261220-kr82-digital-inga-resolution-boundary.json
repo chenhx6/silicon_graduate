@@ -21,7 +21,11 @@
       "2.4": 0.345977470490958,
       "2.8": 0.4585020216023356,
       "3.0": 0.5069797398950145
-    }
+    },
+    "saha_2016_sigma_model_a_keV_minus_half": 27.7,
+    "saha_2016_sigma_model_at_mid_energy_kev": 1.2865617643473988,
+    "saha_2016_sigma_model_fwhm_at_mid_energy_kev": 3.0296214318556394,
+    "equal_gaussian_overlap_proxy_at_saha_2016_sigma_model": 0.5137255630843228
   },
   "interpretation": {
     "supports": [
@@ -31,12 +35,14 @@
     "does_not_establish": [
       "The Gaussian overlap proxy is not a measured contamination fraction.",
       "The cited typical resolution is not the 82Kr run-specific local FWHM.",
+      "The Saha 2016 sigma(E) model is a detector-simulation proxy, not a TW2 run fit.",
       "No TW2 gate weight or peak-area covariance is inferred."
     ]
   },
   "sources": {
     "raw/papers/gpt/query/20261208-pado-se-response/palit-dey-kundu-2025-digital-inga.pdf": "cb6b4bd177285199c88cd51ceb89b78b05c2235f2717985f59bc45e24a63b37d",
     "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-article.pdf": "f2f4f7d0c0f4b38e7bb1f55f3e6675da4f3b581e1b2a5994bcd33f48648a7db3",
-    "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-supplement.pdf": "155a31894ca99620e11734af05f00b565c255a184ae075ec30e5e3354575d25f"
+    "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-supplement.pdf": "155a31894ca99620e11734af05f00b565c255a184ae075ec30e5e3354575d25f",
+    "raw/papers/gpt/query/20261212-se-inga-angle-acceptance/saha-2016-iop.pdf": "890c157c62b320aea18d591520720f5eed290162a6295f8cbeba1ee793e1c618"
   }
 }

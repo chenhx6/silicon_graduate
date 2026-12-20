@@ -28,6 +28,8 @@ TW2 的 1269.0/1271.1 keV 两线相差约 2.1 keV，QB2 的 1662.4 keV 寿命又
 
 Digital INGA 2025 综述直接给出 24 台 Clover、25 cm 探测器距离、约 5%（1 MeV）总峰效率、约 2.2 keV 源谱分辨率和约 2.4 keV 典型在束分辨率，并说明 96 通道数字 DAQ 通过时间戳和 MARCoS 构建符合事件，Geant4 响应包含精确几何和周围材料。该文还列出 9Be+76Ge 约 31 MeV 的 82Kr 融合蒸发道，并概述 RDCO、IPDCO 与 DSAM 的方法范围。
 
+本轮又完成两篇同台原始方法论文的定向回读。[[palit-2012-digital-inga-daq]] 直接给出 48-bit、100 MHz 时间戳、MARCOS 事件构建、prompt/random/delayed 时间差、BGO veto、add-back 和 multiplicity 触发。[[saha-2016-inga-geant4-response]] 直接给出 Geant4 4.10.01 的完整 24 台阵列几何，包含 BGO、靶室、束流管、铁支架和钨准直器，并将 cross-talk、角分布修正、效率、peak-to-total 和能量分辨率纳入响应验证。
+
 ## Provisional Reasoning
 
 同台装置的典型在束分辨率与 1269/1271 keV 线间距同量级，因此邻线混合应进入 TW2 的竞争解释和响应模型。该结论是条件性方法迁移推断，不是对本次采集局部峰形的测量。
@@ -58,6 +60,8 @@ Digital INGA 2025 综述直接给出 24 台 Clover、25 cm 探测器距离、约
 
 QB2 的四条上馈线不能只按能量和共同下游符合解释。数字 DAQ 的时间差事件构建和 Geant4 几何响应提示需要逐线保留时间门、随机窗、Clover 接受度、效率和共同线形参数。16⁺寿命的联合分析还必须把 sidefeeding、stopping power 和 GTT/GTB 选择一起剖面化。
 
+两篇原始方法论文进一步收紧了这条合同。不同 add-back、BGO veto 和 Compton-suppressed 模式不能自动共享同一个效率或本底模板。1662.4 keV 的五角度线形必须保留靶室、束流管、支架和准直器造成的散射响应，以及时间差事件构建对门谱样本的选择作用。
+
 ## Counter-evidence and limits
 
 - 综述的 2.4 keV 是典型在束分辨率，未必等于 1269/1271 keV 这次采集的局部 FWHM。
@@ -79,7 +83,7 @@ QB2 的四条上馈线不能只按能量和共同下游符合解释。数字 DAQ
 
 ## Reproducibility
 
-脚本 [kr82_digital_inga_resolution_boundary.py](../../system/scripts/kr82_digital_inga_resolution_boundary.py) 使用 Digital INGA 综述的典型在束 FWHM 2.4 keV 和 1269.0/1271.1 keV 的中心间隔，计算间距/FWHM 比以及等宽高斯重叠的条件性代理。回执为 [20261220-kr82-digital-inga-resolution-boundary.json](../../outputs/l4/20261220-kr82-digital-inga-resolution-boundary.json)。参考 FWHM 下间距/FWHM 为 0.875，等宽高斯重叠代理约 0.346。该数值不是混入比例，不能替代实际峰形拟合。
+脚本 [kr82_digital_inga_resolution_boundary.py](../../system/scripts/kr82_digital_inga_resolution_boundary.py) 使用 Digital INGA 综述的典型在束 FWHM 2.4 keV、Saha 2016 的 σ(E)=E^{1/2}/27.7 分辨率模型和 1269.0/1271.1 keV 的中心间隔，计算间距/FWHM 比以及等宽高斯重叠的条件性代理。回执为 [20261220-kr82-digital-inga-resolution-boundary.json](../../outputs/l4/20261220-kr82-digital-inga-resolution-boundary.json)。参考 FWHM 下间距/FWHM 为 0.875，等宽高斯重叠代理约 0.346。Saha 模型在 1270 keV 给出条件性 FWHM 约 3.03 keV，重叠代理约 0.514。该数值不是混入比例，不能替代实际峰形拟合或本次运行的局部响应。
 
 ## Next action
 
@@ -90,6 +94,8 @@ QB2 的四条上馈线不能只按能量和共同下游符合解释。数字 DAQ
 1. 1269/1271 keV 在实际 ⁸²Kr 采集中的局部 FWHM、峰尾和门依赖面积。
 2. QB2 四条高能线的逐门事件数、随机窗和共同侧馈协方差。
 3. MARCoS 时间门和 Digital INGA Geant4 输入是否公开。
+
+4. 2024/2025 ⁸²Kr 运行实际采用的 add-back、BGO veto、准直器和 MARCoS 时间窗是否与 2012/2016 方法论文一致。
 
 ## Promotion or Rejection History
 

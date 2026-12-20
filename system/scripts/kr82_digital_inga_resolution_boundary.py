@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 REVIEW = ROOT / "raw/papers/gpt/query/20261208-pado-se-response/palit-dey-kundu-2025-digital-inga.pdf"
 TW2 = ROOT / "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-article.pdf"
 TW2_SUPPLEMENT = ROOT / "raw/papers/gpt/query/20261208-pado-se-response/rajbanshi-2025-82kr-supplement.pdf"
+SAHA = ROOT / "raw/papers/gpt/query/20261212-se-inga-angle-acceptance/saha-2016-iop.pdf"
 OUTPUT = ROOT / "outputs/l4/20261220-kr82-digital-inga-resolution-boundary.json"
 
 
@@ -40,6 +41,9 @@ def main() -> None:
     separation_kev = round(upper_kev - lower_kev, 1)
     reference_fwhm_kev = 2.4
     fwhm_cases = [2.2, 2.4, 2.8, 3.0]
+    saha_a = 27.7
+    saha_sigma_kev = math.sqrt((lower_kev + upper_kev) / 2.0) / saha_a
+    saha_fwhm_kev = 2.0 * math.sqrt(2.0 * math.log(2.0)) * saha_sigma_kev
 
     result = {
         "analysis_type": "response-scale-boundary",
@@ -60,6 +64,12 @@ def main() -> None:
                 str(fwhm): gaussian_overlap(separation_kev, fwhm)
                 for fwhm in fwhm_cases
             },
+            "saha_2016_sigma_model_a_keV_minus_half": saha_a,
+            "saha_2016_sigma_model_at_mid_energy_kev": saha_sigma_kev,
+            "saha_2016_sigma_model_fwhm_at_mid_energy_kev": saha_fwhm_kev,
+            "equal_gaussian_overlap_proxy_at_saha_2016_sigma_model": gaussian_overlap(
+                separation_kev, saha_fwhm_kev
+            ),
         },
         "interpretation": {
             "supports": [
@@ -69,6 +79,7 @@ def main() -> None:
             "does_not_establish": [
                 "The Gaussian overlap proxy is not a measured contamination fraction.",
                 "The cited typical resolution is not the 82Kr run-specific local FWHM.",
+                "The Saha 2016 sigma(E) model is a detector-simulation proxy, not a TW2 run fit.",
                 "No TW2 gate weight or peak-area covariance is inferred.",
             ],
         },
@@ -76,6 +87,7 @@ def main() -> None:
             str(REVIEW.relative_to(ROOT)): sha256(REVIEW),
             str(TW2.relative_to(ROOT)): sha256(TW2),
             str(TW2_SUPPLEMENT.relative_to(ROOT)): sha256(TW2_SUPPLEMENT),
+            str(SAHA.relative_to(ROOT)): sha256(SAHA),
         },
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)

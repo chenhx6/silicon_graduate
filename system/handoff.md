@@ -10643,3 +10643,10 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 该方法源确认 ⁸²Kr 论文使用 `9Be + 76Ge` 约 31 MeV 的同台反应谱系，并把 1269.0/1271.1 keV 邻线间隔约 2.1 keV 与典型在束 FWHM 约 2.4 keV 的数量级关系固定下来。当前判断从“邻线混入风险存在”修正为“邻线部分响应混合与装置性能相容，必须用本次采集的局部峰形和协方差检验”。
 - 新增 `system/scripts/kr82_digital_inga_resolution_boundary.py` 和 `outputs/l4/20261220-kr82-digital-inga-resolution-boundary.json`。在等宽高斯条件性代理下，间距/FWHM 为 0.875，重叠代理约 0.346。该代理明确标为 `conditional-proxy`，不是 1271.1 混入比例，也不替代实际峰形。
 - ⁸²Kr 综合页已把 Digital INGA 方法边界并入 TW2/QB2 证据矩阵。QB2 仍受数字时间门、Geant4 几何、效率/add-back、侧馈和 GTT/GTB 协方差共同约束，16⁺寿命没有被提升为独立测量。
+
+## 2026-12-20 · INGA 原始 DAQ 与 Geant4 方法源补读
+
+- 发现并精读两份此前已在 raw 中但没有 source 页的同台方法原件，新增 `knowledge/sources/palit-2012-digital-inga-daq.md` 和 `knowledge/sources/saha-2016-inga-geant4-response.md`。
+- Palit 2012 直接给出 96 通道、12-bit 100 MHz Pixie-16、48-bit/100 MHz 时间戳、MARCOS 事件构建、prompt/random/delayed 时间差、BGO veto、add-back 和 multiplicity 触发。它把 TW2/QB2 的时间窗、随机窗、add-back 和 veto 变量从综述级方法背景提升为原始 DAQ 证据。
+- Saha 2016 直接给出 Geant4 4.10.01 的 24 台完整 INGA 几何，包含 Clover、BGO、靶室、束流管、铁支架和钨准直器，并验证效率、peak-to-total、cross-talk、角分布修正和分辨率模型。它强化了 QB2 线形和 TW2 邻线响应必须保留材料与几何层的判断。
+- `kr82_digital_inga_resolution_boundary.py` 已加入 Saha 的 σ(E)=E^{1/2}/27.7 方法代理。在 1270 keV 条件下得到 FWHM 约 3.03 keV，等宽高斯重叠代理约 0.514。该结果仍标为条件性响应尺度，不能作为实测混入比例。
