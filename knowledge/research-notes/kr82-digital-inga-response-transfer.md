@@ -6,7 +6,7 @@ created: "2026-12-20"
 updated: "2026-12-20"
 status: active
 reasoning_status: provisional
-evidence_sources: [palit-2025-digital-inga, rajbanshi-2025-82kr-two-neutron-wobbling, rajbanshi-2024-82kr-antimagnetic-rotation]
+evidence_sources: [palit-2025-digital-inga, palit-2012-digital-inga-daq, saha-2016-inga-geant4-response, palit-raut-2024-inga-lifetime-review, rajbanshi-2025-82kr-two-neutron-wobbling, rajbanshi-2024-82kr-antimagnetic-rotation]
 created_from: "targeted reread of an unlearned Digital INGA review in the local archive"
 promotion_target: kr82-critical-point-antimagnetic-rotation-and-wobbling
 nuclei: [82Kr]
@@ -29,6 +29,8 @@ TW2 的 1269.0/1271.1 keV 两线相差约 2.1 keV，QB2 的 1662.4 keV 寿命又
 Digital INGA 2025 综述直接给出 24 台 Clover、25 cm 探测器距离、约 5%（1 MeV）总峰效率、约 2.2 keV 源谱分辨率和约 2.4 keV 典型在束分辨率，并说明 96 通道数字 DAQ 通过时间戳和 MARCoS 构建符合事件，Geant4 响应包含精确几何和周围材料。该文还列出 9Be+76Ge 约 31 MeV 的 82Kr 融合蒸发道，并概述 RDCO、IPDCO 与 DSAM 的方法范围。
 
 本轮又完成两篇同台原始方法论文的定向回读。[[palit-2012-digital-inga-daq]] 直接给出 48-bit、100 MHz 时间戳、MARCOS 事件构建、prompt/random/delayed 时间差、BGO veto、add-back 和 multiplicity 触发。[[saha-2016-inga-geant4-response]] 直接给出 Geant4 4.10.01 的完整 24 台阵列几何，包含 BGO、靶室、束流管、铁支架和钨准直器，并将 cross-talk、角分布修正、效率、peak-to-total 和能量分辨率纳入响应验证。
+
+[[palit-raut-2024-inga-lifetime-review]] 进一步确认 48-bit 时间戳与 16-bit CFD 的寿命关联、50 ps–2 μs 的快时序范围、几十 fs–几 ps 的 DSAM 范围，以及 ⁸²Kr 低自旋寿命分析使用 TRIM 轨迹、SRIM stopping powers 和 Doppler 线形最小二乘拟合。该设施级综述没有提供 2024/2025 运行的逐门输入或联合协方差。
 
 ## Provisional Reasoning
 

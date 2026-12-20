@@ -10650,3 +10650,8 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - Palit 2012 直接给出 96 通道、12-bit 100 MHz Pixie-16、48-bit/100 MHz 时间戳、MARCOS 事件构建、prompt/random/delayed 时间差、BGO veto、add-back 和 multiplicity 触发。它把 TW2/QB2 的时间窗、随机窗、add-back 和 veto 变量从综述级方法背景提升为原始 DAQ 证据。
 - Saha 2016 直接给出 Geant4 4.10.01 的 24 台完整 INGA 几何，包含 Clover、BGO、靶室、束流管、铁支架和钨准直器，并验证效率、peak-to-total、cross-talk、角分布修正和分辨率模型。它强化了 QB2 线形和 TW2 邻线响应必须保留材料与几何层的判断。
 - `kr82_digital_inga_resolution_boundary.py` 已加入 Saha 的 σ(E)=E^{1/2}/27.7 方法代理。在 1270 keV 条件下得到 FWHM 约 3.03 keV，等宽高斯重叠代理约 0.514。该结果仍标为条件性响应尺度，不能作为实测混入比例。
+
+## 2026-12-20 · Digital INGA 寿命综述补读
+
+- 精读本地开放获取的 Palit–Raut 2024 *AAPPS Bulletin* 寿命综述，新增 source `knowledge/sources/palit-raut-2024-inga-lifetime-review.md`。原文直接给出 48-bit 时间戳、16-bit CFD、全局时钟同步、50 ps–2 μs 快时序范围、几十 fs–几 ps DSAM 范围、TRIM 轨迹、SRIM stopping powers 和 Doppler 线形最小二乘拟合。
+- 该综述专门回顾 ⁸²Kr 低自旋 DSAM/ (B(E2)) 方法，确认 Digital INGA 的设施级寿命链与当前 QB2/TW2 方法相容，但没有提供 2024/2025 运行的逐门谱、速度剖面、TRIM 输入、LINESHAPE 输出或联合协方差。

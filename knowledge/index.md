@@ -78,6 +78,7 @@ updated: 2026-12-19
 - [[kr82-digital-inga-response-transfer]] — Digital INGA 典型分辨率、时间戳事件构建向 TW2/QB2 门响应审计的迁移边界。
 - [[palit-2012-digital-inga-daq]] — 96 通道数字采集、MARCOS 事件构建、时间窗、BGO veto 和 add-back。
 - [[saha-2016-inga-geant4-response]] — INGA 全阵列 Geant4 几何、效率、cross-talk、准直器和角分布修正。
+- [[palit-raut-2024-inga-lifetime-review]] — Digital INGA 的时间戳、DSAM、TRIM/SRIM、Doppler 线形和 ⁸²Kr 寿命方法谱系。
 - [[pd105-doublet-wobbling-boundary]] — ¹⁰⁵Pd 双重摆动候选的缺失支路与跨带 E2 证据边界。
 - [[ba133-wobbling-e2-kinematic-boundary]] — ¹³³Ba 多声子摆动跨带 E2 比的运动学放大边界。
 - [[rahaman-2026-82kr-negative-parity-octupole]] — DB1、DB2 和跨宇称 E1 的形状约束。
