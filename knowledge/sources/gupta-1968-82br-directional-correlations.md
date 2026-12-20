@@ -15,6 +15,7 @@ volume: "21"
 pages: "649–660"
 doi: "10.1071/PH680649"
 canonical_source: "Australian Journal of Physics 21, 649–660 (1968), doi:10.1071/PH680649"
+citation_key: gupta_1968_82br_directional_correlations
 public: true
 identity_verified: true
 bibliography_verified: true
@@ -73,6 +74,16 @@ S. L. Gupta 与 M. M. Bajaj，*Directional Correlations of Gamma Rays in the Dec
 2026-12-20 的身份复核将正式 DOI 固定为 `10.1071/PH680649`，出版社记录确认刊名、
 卷 21、页 649–660 和本文的十组方向关联级联。该身份信息改善后续馆际互借或机构访问
 的检索路径，但没有改变全文未归档和逐表数据不可用的状态。
+
+## 2026-12-20 web-readable text proxy
+
+公开文字代理补充了若干实验级信息，但这些内容没有对应的本地出版版页码或原始 PDF 字节，故仍标为 `web-readable-text-only`：
+
+- ⁸²Br 源由天然溴化钠中子照射制备，约 30 ns 有效符合分辨率，90°–270° 每 30° 扫描，每角约 15000 个符合计数，真符合与随机符合约 100:1。
+- 698–777 keV 级联给出 (A_2=-0.247(66))、(A_4=+0.191(64))，698 keV E2 成分 (86(11)\%\)。
+- 619–698 keV 级联给出 (A_2=+0.0688(206))、(A_4=+0.0975(464))，698 keV E2 成分 (82(8)\%\)。
+
+这些文本值可以作为早期 698 keV 方向关联和邻级联修正的检索线索，不能承担逐角复算、峰面积协方差或当前 Hoppes 698.3 keV 双峰分解。
 
 ## Extracted Pages
 
