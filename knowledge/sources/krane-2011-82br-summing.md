@@ -73,6 +73,21 @@ K. S. Krane，*Applied Radiation and Isotopes* **69**，201–204（2011）。[�
 
 按表 2 的初末态，619.105 馈入 1474.9，经过 698.361 才到 776.5。首尾光子在同晶体相加，中间光子未向该晶体贡献可辨能量时，$619.105+776.511=1395.616$ keV，距候选峰约 0.42 keV。该路径可用第三台探测器的 698 门检验。[[nino-2016-82rb-82kr-angular-correlations]] 表 I 的 619 线在同样以 776 为 100 的尺度上仅为 0.0103(8)，还需另查 696.85 与 698.32 的求和。直接使用 80% 去校正 ⁸²Rb 会混淆布居和几何。
 
+## 2026-12-20 source-distance response boundary
+
+Krane's direct summing test varied the source-to-detector distance over 25, 20, 15, 10,
+and 7.5 cm, with approximately 36 h at each distance. The 1395.2-keV peak changed by at
+least 80% as a summing contribution, while the corrected photon intensity was only
+`<0.003` on the 776.5-keV = 100 scale. The 698.361/1474.895 control ratio was
+34.0(3)/19.6(2), giving 1.7347 with printed marginal sensitivity endpoints 1.7020–1.7680.
+
+This is a direct response-layer counterexample for a 1395-keV peak. It does not provide a
+universal correction factor for Goswamy, Hoppes, Meyer, Nino or the 2021 INGA data. Source
+distance, detector geometry, cascade population, angular correlation, total/full-energy
+efficiency and gate topology differ between those experiments. The Krane result should
+therefore enter the 82Kr forward model as a geometry-specific response control, not as a
+fixed subtraction.
+
 ## Knowledge Impact and Learning Decision
 
 本实验的 698/1475 可作为 [[hoppes-1987-82rb-photon-window]] 的控制量。[[hamdy-1975-rb-thesis]] 所涉 ⁸⁰Br 的弱线须先对齐强度参照，再同 K11-Se 比较。关于跨源距的定量预言，应使用 [[in-beam-true-coincidence-summing-tcs-correction]] 的峰效率和总效率区分。
