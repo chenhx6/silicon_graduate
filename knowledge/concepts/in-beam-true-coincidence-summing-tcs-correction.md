@@ -50,6 +50,19 @@ In typical HPGe crystals, $P/T \approx 0.20 - 0.30$ at $1\text{ MeV}$, meaning t
 ### 3. Virtual Summing-In Peak Count Rate
 $$N_{\text{sum-in}}(E_1 + E_2) = N_0 \cdot b_1 b_2 \cdot \varepsilon_p(E_1) \varepsilon_p(E_2) \cdot W(\theta=0)$$
 
+### Source-distance control from a ⁸²Br decay experiment
+
+Krane 2011 measured the same ⁸²Br decay spectrum at source-to-detector distances of
+25, 20, 15, 10 and 7.5 cm. The 1395.2-keV peak changed by at least 80% as a summing
+contribution, while the corrected intensity was below 0.003 on the 776.5-keV = 100
+scale. This is a direct source-distance response control.
+
+The result does not define a transferable 80% correction for another ⁸²Kr experiment.
+The summing probability depends on source distance, detector geometry, total and photopeak
+efficiencies, cascade population, angular correlation, source activity, gate topology and
+same-crystal versus cross-crystal event handling. The transferable object is the response
+contract and the required nuisance fields. The numerical correction remains source-specific.
+
 ---
 
 ## Canonical Experimental Benchmarks
