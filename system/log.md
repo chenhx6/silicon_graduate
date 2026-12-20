@@ -8305,3 +8305,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 基于 Ayangeakaa 2023 完整后续矩阵元论文、2019短文、Nomura 2016、Rouoof 2025、Frauendorf 2026 和 Lawrie–Orce 2025，建立 `knowledge/research-notes/e2-shape-diagnostics-experimental-model-layering.md`。
 - 明确直接 Coulomb-excitation 矩阵元、实验派生不变量、有限 q-invariant、TPSM/CI 输出和形状标签的证据层级。
 - 保留完整 jointCov、GOSIA producer、矩阵元覆盖与同采集来源依赖缺口。
+
+
+## [2026-12-20 01:27 UTC] ingest | Urban 2020 ¹⁸⁷Au 全文实验限制
+
+- 完整文本回读 Urban 2020 博士论文，更新 source 为 `read`。
+- 核对 PR235 反应、AFRODITE DAQ、0–20 ns prompt、60–80 ns random、DCO、近峰门谱和 188Au/188Pt/187Pt/185Ir/181Ta 污染章节。
+- 作者直接报告污染无法完全移除，新带不能确认属于 187Au。更新 `au187-462-gate-test` 的污染边界。

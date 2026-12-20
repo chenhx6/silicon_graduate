@@ -3,10 +3,10 @@ type: source
 title: "Urban 2020 年博士论文中的 ¹⁸⁷Au 近峰、AFRODITE 同时门与 DCO 对照"
 aliases: ["Róbert Urban 2020 187Au", "AFRODITE PR235", "Urban 187Au thesis"]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 status: active
 source_type: doctoral-thesis
-reading_depth: skimmed
+reading_depth: read
 title_original: "In-beam gamma-ray spectroscopy of 187Au at the AFRODITE array"
 authors: ["Róbert Urban"]
 year: 2020
@@ -42,8 +42,8 @@ Róbert Urban，Comenius University in Bratislava 数学、物理与信息学院
 
 ## Scope and Reading Depth
 
-- Covered scope 为定向选读。PDF 页与正文页同号。核读第 1–2、7–10、16–17、37–38、44–56 页相关书证、实验及分析方法，第 57–79 页图 3.1、表 3.1、§§3.1.1–3.1.5 的相关带、门谱和标定，重点复查第 68–71、77–78 页原图表。另查第 87–89、92、97–105 页污染物、候选新带与结论及第 108、113 页引文。
-- Not covered 包括理论章全篇、污染核与弱线的全面核验、附录和原始事件分析。早先 P–ADO 专题选读见 AUGP-3，本文按学位论文整体覆盖记为 skimmed。
+- Covered scope 为完整文本回读 PDF 1–114 页，并视觉重点核对第 44–79、87–105 页的实验装置、门谱、近峰、DCO、污染物、候选新带和结论。
+- Not covered 包括原始事件树、最终 EFFIT 输入、逐门净峰计数、逐探测器响应和完整联合协方差。图谱以论文印刷图为直接证据，不把图上峰高转为统计量。
 
 ## Summary
 
@@ -90,6 +90,14 @@ U20-1 至 U20-3 的高置信限于表列和谱图标识。强度以带 1 的 413
 
 - **近峰反例（本页推断）。** 第 87–88 页图 3.33、表 3.6 的 ¹⁸⁸Pt 有 417.19(9)→464.3(2) 级联。与 ¹⁸⁷Au 的 416.79、464.68 分别相差 0.40、0.38 keV，两步和为 881.49 与 881.47 keV。若 416.8 门接收该支，能量闭合本身难以区分。可查同路径下游 598.0、513.62 和 405.50 是否伴随，实际混入量待原谱核验。第 92 页表 3.7 的 ¹⁸⁷Pt 也列 463.0(1)、465.5(1)，仅凭能量相近不能指派到上述门内。
 - **历史范围。** 第 97 页图 3.40 转引 Sensharma 等 [62]，其中带 3 是旋称伙伴候选。第 100–105 页图 3.47 的 404.5 ∩ 265.3 门可容纳 ¹⁸⁸Pt 的 405.50、265.70 级联。Urban 对该新带的结论止于 PR235 未能确认，仍允许 ¹⁸⁷Au 存在相近跃迁。此质疑与已列入表 3.1 的 462.01 分属不同证据。
+
+## 2026-12-20 Full-thesis continuation
+
+全文实验章节明确写出，PR235 的污染在数据采集完成后才充分发现，缩短 coincidence window、使用 γγγ 立方体和金 X 射线门只能部分降低污染，无法完全移除。作者最终因此没有把新的 intruder-band transitions 加入 187Au level scheme，并指出 188Pt、188Au、187Pt、185Ir 和 181Ta 均在数据中出现。
+
+作者还说明，双门谱计数下降约三个数量级但路径选择性提高。DCO 参照表中的高能 E2 行出现明显离散，峰面积污染被列为可能原因。对新带的 404.5、265.3、412.3 和 548.6 keV 路径，作者逐一比较 188Pt 的 265.7、405.5、513.6、583.8、411.6、523.5 和 548.6 keV 旁路，最后不能确认新带属于 187Au。
+
+这些是作者直接报告的实验限制。它们支持当前近峰门身份审计的污染边界，不提供 188Pt 泄漏比例，也不替代逐事件响应和联合拟合输入。
 
 ## Knowledge Impact and Learning Decision
 
