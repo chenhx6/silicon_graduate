@@ -10661,3 +10661,8 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - Raman 1967 的出版社全文仍返回 HTTP 403。本轮取得并归档了 MeetSci 摘要页和实际 403 响应，清单为 `raw/papers/gpt/query/20261220-kr82-history-access/manifest.json`。
 - 摘要确认 220 mm³ Ge(Li)、反符合 NaI(Tl)、二维 γγ 符合、8 条已知线和 11 条弱线，并称高能峰不是由真符合求和造成。出版社条目还指出论文基于 1966 年 6 月 Pennsylvania State University 博士论文。
 - 该信息保持为摘要级访问线索，不能替代 Raman 原始全文或学位论文，也不能直接改变 Hoppes 698.3 keV 局部峰分解边界。Raman 继续保持 `blocked-needs-source`，但学位论文追查优先级上调。
+
+## 2026-12-20 · Gupta–Bajaj 1968 文本代理补充
+
+- Gupta–Bajaj 1968 的出版 PDF 仍未取得，但公开文字代理补充了同一历史响应链的具体方法和数值。代理记录约 30 ns 符合分辨率、90°–270° 每 30° 扫描、每角约 15000 符合计数、真符合/随机符合约 100:1，以及 698–777 和 619–698 级联的邻级联校正。
+- 文本代理给出 698–777 的 (A_2=-0.247(66))、(A_4=+0.191(64))、698 keV E2 成分 (86(11)\%\)，以及 619–698 的 (A_2=+0.0688(206))、(A_4=+0.0975(464))、698 keV E2 成分 (82(8)\%\)。这些值只作为 `web-readable-text-only` 历史响应线索，不替代本地原始 PDF，也不重加权 2172 keV 分支。
