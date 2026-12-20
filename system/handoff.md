@@ -10690,6 +10690,14 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - NNDC A=131 当前 ENSDF index 仍将 `131Xe ADOPTED LEVELS, GAMMAS` 标为 2006-12。未发现新的 2020/2023 adopted 评价条目。
 - 这支持公开评价层尚未吸收 Banik 2020 与 Chakraborty 2023 的版本差异。该结果是公开索引状态，不能推断作者内部或未公开数据库存在与否。
 
+## 2026-12-20 · 自主研学收束审计
+
+- 五条当前主线已完成公开原件、版本谱系、竞争解释、方法迁移和可复算边界的收束检查。继续泛搜公开综述的边际收益较低，下一步真正可能改变判断的材料是逐门原始计数、局部峰形、真实响应矩阵、完整 LINESHAPE 输入、评价工作表或四篇尚未取得的 ⁸²Kr 历史原件。
+- ⁸²Kr 2172 keV 的直接 1395.2 keV 面积、真符合求和和邻峰贡献仍不可由边际表列唯一分解。TW2 1269/1271 keV 仍需 run-specific 峰形与协方差，QB2 16⁺仍是有效寿命上限和侧馈外推边界。
+- ¹³¹Xe 794.6/794.8 keV 保留负宇称/M1 与 E1/正宇称版本冲突。¹⁹⁰Tl 1095 keV 保留 Madiba 与 Pal 的竞争指认，简化响应不能裁决宇称。
+- 当前库内通用方法知识已足够支撑阅读和边界判断，剩余高价值学习项是响应感知多峰/门谱联合拟合、DCO/IPDCO/角分布联合剖面、DSAM/LINESHAPE 侧馈协方差、真符合求和事件模型、转换电子联合多极性反演和 experiment-lineage 去重规则。这些应在新原始数据到手时按需学习，不再作为无边界泛读任务。
+- 收束回执为 `outputs/self-tests/2026-12-20-autonomous-research-closure.md`。本轮脚本回放通过，Wiki boundary check 通过，969 个系统测试通过。用户已有 A130 两个未暂存文件保持原样。
+
 ## 2026-12-20 · NNDC XUNDL-9 2026RA03 实际数据集补读
 
 - 通过 NNDC `EnsdfDispatcherServlet` 真实获取 `82Kr 76Ge(9Be,3n):XUNDL-9` 的 ENSDF 文本和 PDF，修复此前本地 400 错误占位文件。新增 source `knowledge/sources/nndc-2026-82kr-xundl9-rahman.md`，实际原件归档于 `raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/`。
