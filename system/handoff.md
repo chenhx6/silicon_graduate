@@ -10685,6 +10685,11 @@ The result and raw toy CSV are now in the PADO package and public-release manife
 - 评价表在 printed p.2 列出 1600.6 keV (17/2^-)，在 printed p.4 将 794.6 keV 列为 (17/2^-	o15/2^-)、M1,E2，且 `#` 注释把自旋宇称来源归于 γ(θ)、实验 K 转换系数和衰变模式。
 - 该评价层记录与 Lönnroth 1983 原始 M1/负宇称路径一致，但属于同一来源谱系的 adopted 汇合物，不增加独立实验数，也没有解释 Banik 2020 的 E1/正宇称版本。
 
+## 2026-12-20 · ¹³¹Xe ENSDF 当前索引复核
+
+- NNDC A=131 当前 ENSDF index 仍将 `131Xe ADOPTED LEVELS, GAMMAS` 标为 2006-12。未发现新的 2020/2023 adopted 评价条目。
+- 这支持公开评价层尚未吸收 Banik 2020 与 Chakraborty 2023 的版本差异。该结果是公开索引状态，不能推断作者内部或未公开数据库存在与否。
+
 ## 2026-12-20 · NNDC XUNDL-9 2026RA03 实际数据集补读
 
 - 通过 NNDC `EnsdfDispatcherServlet` 真实获取 `82Kr 76Ge(9Be,3n):XUNDL-9` 的 ENSDF 文本和 PDF，修复此前本地 400 错误占位文件。新增 source `knowledge/sources/nndc-2026-82kr-xundl9-rahman.md`，实际原件归档于 `raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/`。

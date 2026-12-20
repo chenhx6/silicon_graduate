@@ -24,7 +24,7 @@ bibliography_basis: "NNDC official adopted PDF header and source-page identity, 
 raw_file: "raw/papers/gpt/query/20261220-131xe-ensdf/131xe-adopted.pdf"
 raw_sha256: "109065deffd9d0ba6ffb1f53b01562c1370b87e7961d3c0e0bb28b5dcdb5e301"
 manifest_file: "raw/papers/gpt/query/20261220-131xe-ensdf/manifest.json"
-manifest_sha256: "358e1cb85eac1a9c4358e189aa041f271d4d046538b7d1b6d4f21c3937dc3e63"
+manifest_sha256: "4fad5148dd0bb1ef192d9e4112cc85618f0bdf6a57cc0338aafd6d2f139b0064"
 raw_storage_status: archived-local
 archive_required: true
 nuclei: [131Xe]
@@ -67,6 +67,8 @@ NNDC *131Xe Adopted Levels, Gammas*，2006 年 A=131 评价副本，DOI `10.1016
 ## Competing Interpretations and Limitations
 
 ENSDF adopted 表是评价层汇合物。它可能继承早期来源的能量、强度、角分布和转换系数，重复列出同一实验不能增加独立性。它也没有解释 2020 版本为何把同一约 795 keV 线用于 E1/17/2+。因此它提高负宇称/M1,E2 版本的来源稳定性，但不能单独完成宇称裁决。
+
+2026-12-20 的 NNDC A=131 ENSDF index 仍将 131Xe adopted levels/gammas 数据集标为 2006-12，未发现新的 2020/2023 ¹³¹Xe adopted 评价条目。这个索引状态支持“公开评价层尚未吸收后续版本冲突”的访问判断，不能被解读为后续私人修订不存在。
 
 ## Knowledge Impact and Learning Decision
 
