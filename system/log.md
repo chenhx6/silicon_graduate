@@ -8326,3 +8326,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 补读 GOSIA 2012 手册的 OP,YIEL、OP,INTI、OP,CORR、OP,SELE、误差估计和灵敏度矩阵章节。
 - 新建 `knowledge/research-notes/gosia-yield-covariance-error-contract.md`。
 - 明确 point/integrated/corrected yield、最大相关路径 full error 与完整 joint covariance 的区别。
+
+
+## [2026-12-20 01:52 UTC] ingest | Corminboeuf 2000 ¹¹⁰Cd INS/DSAM
+
+- 合法取得并归档公开机构镜像的 83 页 PDF，SHA-256 `ed25598dfc86aafd4ee272ee48e5b0a5cb2bd8c7c0fb69364c5933bacd038447`。
+- 核读 110Cd INS/DSAM 方法、三声子附印论文、Table II–IV 和结论。
+- 新建 `knowledge/sources/corminboeuf-2000-110cd-structures-lifetimes.md`，保留低自旋/中低激发与高自旋 Piiparinen 证据边界。
