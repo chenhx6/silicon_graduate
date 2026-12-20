@@ -42,6 +42,8 @@ updated: 2026-12-19
 - [[ensdf-2007-104pd-adopted-topline]] — ENSDF 对 12707 keV `(26+)`、1470 keV 顶线和 Macchiavelli XREF 的评价层记录。
 - [[time-odd-fields-dynamic-inertia-amr-boundary]] — 时间奇场、配对削弱、组态交叉与 AMR/MR 动态惯量解释边界。
 - [[nomura-2016-odd-mass-shape-phase-transitions]] — 奇质量 Eu/Sm 的 q-invariant、弱/强耦合通道和形状相变适用边界。
+- [[rouoof-2025-e2-matrix-elements]] — TPSM 大规模 E2 矩阵元网络、实验可达子集和组态混合对形状不变量的影响。
+- [[quadrupole-invariant-network-coverage-boundary]] — 完整 E2 网络、实验子集和有限通道 q-invariant 的覆盖与迁移边界。
 - [[kr82-critical-point-antimagnetic-rotation-and-wobbling]] — 三组实验的 2172 keV 分支差异、QB2 定标和 TW2 的竞争衰变。
 - [[rajbanshi-2021-82kr-critical-point]] — 低自旋 E(5) 族指认、近简并和零强度反例。
 - [[meyer-1983-82kr-spectroscopy]] — ⁸²Rb 衰变与在束角分布，1072.6 keV 混合比分支。

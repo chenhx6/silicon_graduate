@@ -5,6 +5,11 @@ updated: 2026-12-20
 
 ## Active handoff — 2026-12-20 自主续研更新
 
+### Rouoof 2025 E2 矩阵元网络完整续读
+- 完整回读本地 24 页原件，新增 source `knowledge/sources/rouoof-2025-e2-matrix-elements.md`。
+- 论文为八个核素计算每核到 I=10 的 187 个 E2 矩阵元，并用实验可达子集重算形状不变量。三阶不变量依赖带符号矩阵元和 6j 加权路径，有限覆盖会改变高阶涨落。
+- 多准粒子组态混合可以使固定平均场的 γ-rigid 输入产生 γ-soft 的最终不变量特征。新研究笔记 `knowledge/research-notes/quadrupole-invariant-network-coverage-boundary.md` 已将这一边界接入 Nomura q-invariant 和 odd-Ba 有限通道研究。
+
 ### Nomura 2016 奇质量核 q-invariant 原始论文
 - 完整回读本地 arXiv v2 原件 15 页，新增 source `knowledge/sources/nomura-2016-odd-mass-shape-phase-transitions.md`。
 - Eq.(8) 将 q-invariant 定义为带头到最低五个 `J0+ΔJ` 态的平均 `B(E2)`，`ΔJ=1/2`。作者明确指出其趋势依赖弱耦合或强耦合带结构，不能直接当作普适内禀形状坐标。

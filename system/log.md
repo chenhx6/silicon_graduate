@@ -8277,3 +8277,10 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 完整回读 arXiv:1610.00469v2 15 页原件，核对模型 Hamiltonian、E2 算符、Eq.(8) q-invariant、图 8–13 与结论。
 - 新建 `knowledge/sources/nomura-2016-odd-mass-shape-phase-transitions.md`，原件 SHA-256 `817ed7f1fcfe43861bff8fe96929eb22536a0dd1833cfcefc08675585edf711f`。
 - 明确有限五态平均 B(E2) 受弱/强耦合带结构影响，不能直接迁移为 odd-Ba 的普适形状坐标。
+
+
+## [2026-12-20 00:44 UTC] ingest | Rouoof 2025 E2矩阵元网络
+
+- 完整回读 arXiv:2502.18076 24 页原件，核对 TPSM 方法、E2 矩阵元表、形状不变量公式、Sec.IV C 实验子集比较、图 11–14 和结论。
+- 新建 `knowledge/sources/rouoof-2025-e2-matrix-elements.md`，原件 SHA-256 `58cd93b84996ece2564c3da472f30e64c7403d5e15592bebb7e28459f41a447e`。
+- 新建 `knowledge/research-notes/quadrupole-invariant-network-coverage-boundary.md`，明确完整网络、实验子集、有限 q-invariant、符号合同和组态混合的适用边界。
