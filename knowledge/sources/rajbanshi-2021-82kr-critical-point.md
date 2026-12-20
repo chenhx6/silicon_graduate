@@ -127,6 +127,20 @@ Meyer、Nino 和 Hrynkiewicz 的衰变结果相差一个数量级。
 该边界与主文第 3 页关于旁馈模拟和约 5% 阻止本领系统项的说明共同适用。当前在束结果
 可以作为同一采集内的分支表和线形拟合记录，不能单独作为跨实验分支排序的裁决。
 
+## 2026-12-20 Table II uncertainty contract
+
+补充材料第 13 页 Table II 的注释 b 明确写出，表中 (B(E2)) 的不确定度只包含寿命
+不确定度。对 2172-keV 态，1395.3-keV 强支列为 (99.5(10)\%)、(B(E2)=12.1(20))
+W.u.，696.9-keV 弱支列为 (0.5(10)\%)、(B(E2)=2.0(40)) W.u.。弱支的分支误差约为
+200%，而表列 (B(E2)) 误差并没有把这项分支不确定度纳入。
+
+同一 Table II 还给出 1395.3-keV 线的 (R_{\mathrm{DCO}}=0.92(13)) 和
+(P=+0.41(15))，696.9-keV 线没有对应的 DCO 或偏振栏。该信息支持强支的 E2 归类，
+不能为弱支面积提供独立响应约束。
+
+因此，2021 年的 696.9-keV (B(E2)=2.0(40)) 应保留为“寿命误差合同下的表列值”。
+它不能直接充当包含分支、门纯度、污染峰和线形协方差的联合弱支强度区间。
+
 ## Knowledge Impact and Learning Decision
 
 本页按 [[interband-e2-strengths]] 和 [[multipole-mixing-ratio]] 的同初态条件消去寿命，保留 [[doppler-shift-attenuation-method]] 所列旁馈限制。沿用 [[gamma-soft-deformation]] 对单一能谱判据的限制，增加 K6 的分支检验和第二族的能量劈裂作为反例。[[pado-se-coincidence-provenance-20261210-source]] 已用同一刊补核查分选，证据只计一次。[[karakatsanis-nomura-2022-krypton-shape-transitions]] 表 I 复用这些实验结果，[[kr82-critical-point-antimagnetic-rotation-and-wobbling]] 对照其微观预言。
