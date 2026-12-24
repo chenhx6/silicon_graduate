@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-20
+updated: 2026-12-24
 ---
+
+## 2026-12-24 · P–ADO 实验重评
+
+见 [[pado-experiment-20261224-source]]。30 条实验跃迁和 3 条虚拟对照的全域与加门结果见 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/experiment/results.md`。80Se 文献对照注意区分 Rθ 与 DCO。换门可在 analysis.ipynb 中直接读现有压缩网格。
 
 ## Active handoff — 2026-12-20 自主续研更新
 
