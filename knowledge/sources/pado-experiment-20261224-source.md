@@ -12,7 +12,7 @@ canonical_source: "P-ADO experimental profile RMI comparison, 2026-12-24"
 year: 2026
 citation_key: PADOExperiment20261224
 raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/experiment/manifest.json"
-raw_sha256: "b5506013ec5db3a088b68fcbad1a8cb5b51e3e8bc12a731a5d68fa9d9c20d0cb"
+raw_sha256: "a9ae42ebcced22373890719a21f3386f37a1b8a6772128cdd04342cfb9220bc9"
 archive_required: true
 raw_storage_status: archived-local
 evidence_sources: [pado-rmi-20261219-source, biswas-2026-o6-like-80se-polarization-mixing, lv-2022-evidence-against-wobbling-135pr, lv-2022-transverse-wobbling-136nd, guo-2024-chiral-wobbler-74br, guo-2022-low-spin-wobbling-187au]
@@ -50,4 +50,4 @@ tags: [pado, mixing-ratio, likelihood, spectroscopy]
 
 结果页的三个表按跃迁列出峰位、端点和图链接。工作簿的混合比与混合角分支页各 67 行，summary.csv 有 132 行。原始输入和旧版对照数据分别见 inputs.csv 与 sample_check.csv。
 
-2026-12-24 重绘后共有 349 张 450 dpi PNG。观测散点取自已有二维显示缓存，横轴为角比、纵轴为偏振，按全域最大似然归一化着色。并列误差棒与散点对照均读取同一份 branches.csv。线性补图按两组 RMI 并集和参考区间取景，原 asinh 版保留长尾。全部统计表的哈希与重绘前一致。
+2026-12-24 重绘后共有 448 张 450 dpi PNG。观测散点取自已有二维显示缓存，横轴为角比、纵轴为偏振，按全域最大似然归一化着色。并列误差棒与散点对照均读取同一份 branches.csv。线性补图按两组 RMI 并集和参考区间取景，原 asinh 版保留长尾。每条跃迁增加一幅 08_map_grid.png。固定混合角线、固定取向线和雅可比变号边界通过显示网格插值映射到观测平面。二维似然图仅保留参考线和误差带。两种坐标的对照图、雅可比图及最优取向曲线分文件保存。全部统计表的哈希与重绘前一致。
