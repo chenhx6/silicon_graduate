@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-25
 ---
 
+## 2026-12-25 · 补充下游 E2 门
+
+[[pdm-downstream-injection-20261225-source]] 的预览表第一张为上下游配对，见 `raw/code/PDM/analysis/benchmarks/20261225_likelihood_injection_downstream/inputs/injection_preview.xlsx`。下游 D 系列 160 个观测，参考态 5 或 5.5。两门序合计 320 个观测。
+
 ## 2026-12-25 · 上游 E2 门注入
 
 [[pdm-upstream-injection-20261225-source]] 对应 `raw/code/PDM/analysis/benchmarks/20261225_likelihood_injection/inputs/injection_preview.xlsx`。当前交付为 8 份完整响应和 160 份注入似然，取向参考态为 7 或 7.5。后续反演按观测编号读入，真值只用于对照。
