@@ -9,6 +9,7 @@ import pandas as pd
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import patheffects
 from matplotlib.colors import SymLogNorm
 from matplotlib.lines import Line2D
 from run import OUT, THRESHOLD, Path, inputs
@@ -221,7 +222,7 @@ def boundaries(values, block):
     return np.r_[values[0], (values[indices] + values[indices - 1]) / 2, values[-1]]
 
 
-def panels(task):
+def panels(task, kinds=("likelihood", "profile")):
     stage, group = task
     row = group.iloc[0]
     target = OUT / "figures" / stage
@@ -249,7 +250,7 @@ def panels(task):
             series.append(dict(file))
     for coord in ["angle", "delta"]:
         label = "arctan(δ)" if coord == "angle" else "δ"
-        for kind in ["likelihood", "profile"]:
+        for kind in kinds:
             fig, axes = plt.subplots(4, 5, figsize=(16, 10))
             fig.subplots_adjust(
                 left=0.065,
@@ -279,12 +280,37 @@ def panels(task):
                     fontsize=10,
                 )
             else:
+                star = {
+                    "marker": "*",
+                    "markersize": 10.5,
+                    "markerfacecolor": "#ed1740",
+                    "markeredgecolor": "white",
+                    "markeredgewidth": 0.85,
+                    "linestyle": "none",
+                }
+                contour = Line2D(
+                    [],
+                    [],
+                    color="white",
+                    lw=1.2,
+                    path_effects=[
+                        patheffects.withStroke(linewidth=3.2, foreground="#38445a")
+                    ],
+                )
+                fig.legend(
+                    [Line2D([], [], **star), contour],
+                    ["Injected value", "Relative likelihood = exp(−1/2)"],
+                    loc="center right",
+                    bbox_to_anchor=(0.476, 0.936),
+                    ncol=2,
+                    fontsize=10,
+                )
                 fig.text(
-                    0.5,
-                    0.934,
-                    "Rows 1 & 3: Global      /      Rows 2 & 4: Gaussian gate (0.3, 0.1)      /      White contour: exp(−1/2)",
-                    ha="center",
-                    fontsize=11,
+                    0.50,
+                    0.936,
+                    "Rows 1 & 3: Global     /     Rows 2 & 4: Gaussian gate (0.3, 0.1)",
+                    va="center",
+                    fontsize=10,
                 )
             for k, (q, data) in enumerate(zip(group.itertuples(), series)):
                 x, s = data["x"], data["s"]
@@ -295,14 +321,10 @@ def panels(task):
                 for line in range(2):
                     ax = axes[2 * (k // 5) + line, k % 5]
                     if line == 0:
-                        ax.set_title(
-                            f"{q.case_id}     {label} = "
-                            + (
-                                f"{truth / PI:+.3f}π"
-                                if coord == "angle"
-                                else f"{truth:+g}"
-                            )
-                        )
+                        caption = f"δ = {q.delta:+g}"
+                        if kind == "profile" and coord == "angle":
+                            caption = f"{label} = {truth / PI:+.3f}π"
+                        ax.set_title(f"{q.case_id}     {caption}")
                     if kind == "likelihood":
                         xe = boundaries(x, 25)
                         if coord == "delta":
@@ -320,6 +342,7 @@ def panels(task):
                             colors="white",
                             linewidths=0.6,
                         )
+                        ax.plot(truth, q.sigma_over_I, zorder=5, clip_on=False, **star)
                         if k % 5 == 0:
                             ax.set_ylabel(["Global   σ/I_ref", "Gate   σ/I_ref"][line])
                     else:
