@@ -12,7 +12,7 @@ canonical_source: "DCO RMI two-stage injection study 20261225"
 year: 2026
 citation_key: DCORMI20261225
 raw_file: "raw/code/PDM/analysis/benchmarks/20261225_dco_rmi/manifest.json"
-raw_sha256: "134fccc88359a362a566ac2247a5c56a5ae7a4d0937fc2028fcc6e4db9a5cd49"
+raw_sha256: "0c541b32352de0595b3330a1ce57e17eda0598c04c58e5aa543bf0bf798fa387"
 archive_required: true
 raw_storage_status: archived-local
 evidence_sources: [pdm-upstream-injection-20261225-source, pdm-downstream-injection-20261225-source]
@@ -86,4 +86,4 @@ tags: [dco, pdco, likelihood, mixing-ratio]
 
 ## Extracted Pages
 
-完整评估见 summary.csv，全部 1786 个分支见 branches.csv，按观测配对的结果见 paired.csv。audit.csv 记录 640 组曲线与 320 个交叉似然文件的核验，figures.csv 索引 400 幅 450 dpi PNG。图册只对二维显示抽取块内最大值，投影按完整网格计算。
+完整评估见 summary.csv，全部 1786 个分支见 branches.csv，按观测配对的结果见 paired.csv。audit.csv 记录 640 组曲线与 320 个交叉似然文件的核验，figures.csv 索引 432 幅 450 dpi PNG。观测图按同模型与交叉模型分别绘制 32 幅，每幅 10 个注入观测共用坐标范围。散点位置取反演模型完整网格的角关联比和偏振，着色采用独立高斯误差模型，每个显示像素保留最高似然，按每个子图的全域峰值归一化。红点和双向误差棒标明注入观测。二维参数图仅在显示时取网格块内最大值，投影按完整网格计算。

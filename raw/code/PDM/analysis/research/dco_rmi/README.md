@@ -9,7 +9,7 @@
 ```bash
 python3 run.py
 python3 audit.py
-python3 figures.py geometry same cross
+python3 figures.py observations geometry same cross
 python3 compare.py
 python3 results.py
 python3 archive.py
@@ -25,7 +25,8 @@ Global 在每个 x 上取似然沿 s 的最大值。G03 先乘以 exp[−(s−0.
 
 ## 读图和复核
 
-- index.html 从本地加载 450 dpi PNG。按注入模型选择，交叉阶段自动切换反演模型。观测图使用给定中心及误差的连续高斯函数。几何图采用反演模型，符号约定为 ∂(P,R_DCO)/∂(x,s) 或 ∂(P,R_DCO)/∂(δ,s)。
+- index.html 从本地加载 450 dpi PNG。按注入模型选择，交叉阶段自动切换反演模型。观测图按 same 和 cross 分组，用反演模型全部响应点的 R_DCO、P 作散点坐标。按两个独立标准差 0.10 计算每个响应点的高斯密度，同一显示像素保留最高值。每个子图按全域峰值归一化，逐例核对 summary.csv 的 peak_value。红点与双向误差棒为注入值。每张图的十个子图共享坐标范围。几何图采用反演模型，符号约定为 ∂(P,R_DCO)/∂(x,s) 或 ∂(P,R_DCO)/∂(δ,s)。
+- geometry、same、cross 目录平铺 PNG。Up 和 Down 标明 E2 门序，交叉文件名中 to 左侧为注入模型，右侧为反演模型。C、D 案例号用于定位具体子图和原始数据。
 - 似然图按 4 行、25 列网格块取最大值以便显示，剖面与统计使用全部网格。δ 图按任一剖面相对高度至少 0.05 的范围及真值选取显示范围。并列图横轴按注入顺序等距展示，散点图使用数值坐标。
 - DCO_RMI.xlsx、summary.csv 与 branches.csv 给出总体、单例及分支统计。x 为弧度，height 是相对全局峰高。contains 逐段或逐例判断真值是否落在 RMI。edge 指混合角截断。single_interior_hit 同时要求单段、未截断、含真值。分支数和触边可重叠。
 - paired.csv 以同一个注入观测配对，变化量为交叉结果减同模型结果。curves.npz 包含两种剖面、s_best、坐标及显示数组，cross 下的 likelihood.npz 存储完整交叉密度。density_path 相对 benchmarks。

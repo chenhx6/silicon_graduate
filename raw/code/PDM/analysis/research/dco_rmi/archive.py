@@ -20,7 +20,19 @@ def digest(path):
 
 def verify_images():
     files = sorted((OUT / "figures").rglob("*.png"))
-    assert len(files) == 400
+    expected = {
+        "geometry": 48,
+        "same": 128,
+        "cross": 128,
+        "observations/same": 32,
+        "observations/cross": 32,
+    }
+    assert len(files) == sum(expected.values()) + 64
+    for directory, count in expected.items():
+        names = list((OUT / "figures" / directory).glob("*.png"))
+        assert len(names) == count
+        assert sum(f.name.startswith("Up_") for f in names) == count // 2
+        assert sum(f.name.startswith("Down_") for f in names) == count // 2
     records = []
     for f in files:
         with Image.open(f) as img:

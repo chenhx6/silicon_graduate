@@ -3,6 +3,7 @@
 import json
 
 import pandas as pd
+from figures import figure_name
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 from run import OUT
@@ -119,7 +120,10 @@ def gallery(data, stats):
                 "s": row.s,
                 "first": row.case_id,
                 "fit": row.fit,
-                "response": row.response_id,
+                "response": figure_name(row.order, row.fit, row.Ii, row.If, row.A),
+                "name": figure_name(
+                    row.order, row.injected, row.Ii, row.If, row.A, row.s, row.fit
+                ),
                 "compare": prefix,
             }
         )
@@ -143,7 +147,7 @@ summary{cursor:pointer;font-weight:bold}p{max-width:84ch}details{overflow:auto}
 <a id="link" target="_blank"><img id="plot" alt="点击查看原始 PNG"></a>
 <details><summary>统计口径与汇总</summary>
 <p>每一组含 10 个确定中心注入，P 与 R_DCO 各取独立标准差 0.10。上游的取向参考态为 7 或 7.5，下游为 5 或 5.5。s 表示 σ/I_ref。G03 表示剖面前乘以 G(0.3, 0.1)。</p>
-<p>RMI 取相对剖面至少为 exp(−1/2) 的全部连通段。single_interior 表示单段且未触及混合角扫描边界，single_interior_hit 还要求包含注入值。多段与触边可以重合。分支下方数字为相对峰高。曲线和区间来自全网格，二维图按网格块保留最大值。点击图片查看原图。</p>
+<p>RMI 取相对剖面至少为 exp(−1/2) 的全部连通段。single_interior 表示单段且未触及混合角扫描边界，single_interior_hit 还要求包含注入值。多段与触边可以重合。分支下方数字为相对峰高。曲线和区间来自全网格，二维图按网格块保留最大值。观测散点取反演模型的完整网格，按子图峰值归一化，红点和误差棒表示注入观测。点击图片查看原图。</p>
 {{stats}}</details>
 <script>
 const rows={{choices}};
@@ -164,7 +168,7 @@ select('model','注入模型',[['P_DCO','P-DCO'],['PDCO','PDCO']]);
 select('Ii','目标跃迁',[[5,'5 → 4'],[5.5,'11/2 → 9/2']]);
 select('A','角组',[[125,'125/90'],[26,'26/90']]);
 select('s','注入 σ/I_ref',[[0.3,'0.3'],[0.6,'0.6']]);
-select('kind','图组',[['branches','分支与误差棒'],['scatter','真值与估计值'],['profile','剖面与 s_best'],['likelihood','二维似然'],['obs','观测点'],['map','参数网格'],['jacobian','Jacobian']]);
+select('kind','图组',[['branches','分支与误差棒'],['scatter','真值与估计值'],['profile','剖面与 s_best'],['likelihood','二维似然'],['obs','观测空间散点图'],['map','参数网格'],['jacobian','Jacobian']]);
 select('coord','坐标',[['angle','arctan(δ)'],['delta','δ']]);
 function update(){
  const k=controls.kind.value, c=controls.coord.value;
@@ -173,12 +177,11 @@ function update(){
  controls.coord.disabled=['obs','map'].includes(k);
  controls.order.disabled=controls.model.disabled=compare;
  controls.s.disabled=grid;
- controls.stage.disabled=k==='obs';
- let path=row.stage+'/'+row.first+'/'+k+'_'+c;
+ let path=row.stage+'/'+row.name+'_'+k+'_'+c;
  if(compare) path='compare/'+row.compare+'/'+k+'_'+c;
- if(grid) path='geometry/'+row.response+'/'+(k==='map'?'map':'jacobian_'+c);
- if(k==='obs') path='observations/'+row.first;
- document.getElementById('caption').textContent=compare?'四幅子图按门序分行、注入模型分列。':k==='obs'?'注入观测量及其双向误差棒':grid?'反演响应网格　'+row.response:'注入 '+row.model.replace('_','-')+' → 反演 '+row.fit.replace('_','-')+'　首例 '+row.first;
+ if(grid) path='geometry/'+row.response+'_'+(k==='map'?'map':'jacobian_'+c);
+ if(k==='obs') path='observations/'+row.stage+'/'+row.name;
+ document.getElementById('caption').textContent=compare?'四幅子图按门序分行、注入模型分列。':grid?'反演响应网格　'+row.response:'注入 '+row.model.replace('_','-')+' → 反演 '+row.fit.replace('_','-')+'　首例 '+row.first;
  document.getElementById('link').href=document.getElementById('plot').src='figures/'+path+'.png';
 }
 update();
