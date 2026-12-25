@@ -110,6 +110,7 @@ updated: 2026-12-19
 - [[pado-whole-20261216-source]] — 完整区间联合校准与选择后覆盖。
 - [[pado-opponent-20261216-source]] — 同自旋候选误收与完整区间精度。
 - [[pdm-downstream-injection-20261225-source]] — 下游纯拉伸 E2 门的 160 个观测及上下游偏振差异。
+- [[dco-rmi-injection-20261225-source]] — 上下游 E2 门的同模型与双向交叉反演，取向加权、分支改变与注入真值。
 - [[pdm-upstream-injection-20261225-source]] — 上游拉伸 E2 门的 160 个 P-DCO 与 PDCO 虚拟观测。
 - [[pado-experiment-20261224-source]] — 30 条实验跃迁和 3 条虚拟对照的全域与加门剖面反演。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。

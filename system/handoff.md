@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-25
 ---
 
+## 2026-12-25 · DCO 两阶段注入反演完成
+
+[[dco-rmi-injection-20261225-source]] 记录 1280 份评估和 1786 个分支。打开 `raw/code/PDM/analysis/benchmarks/20261225_dco_rmi/index.html` 切换 400 幅图，统计见同目录 DCO_RMI.xlsx。复现入口为 `raw/code/PDM/analysis/research/dco_rmi/README.md`。C039、D038 和 D118 分别展示小偏振差下的分支变化及交叉方向差异。
+
 ## 2026-12-25 · 补充下游 E2 门
 
 [[pdm-downstream-injection-20261225-source]] 的预览表第一张为上下游配对，见 `raw/code/PDM/analysis/benchmarks/20261225_likelihood_injection_downstream/inputs/injection_preview.xlsx`。下游 D 系列 160 个观测，参考态 5 或 5.5。两门序合计 320 个观测。
