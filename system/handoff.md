@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-24
+updated: 2026-12-25
 ---
+
+## 2026-12-25 · 上游 E2 门注入
+
+[[pdm-upstream-injection-20261225-source]] 对应 `raw/code/PDM/analysis/benchmarks/20261225_likelihood_injection/inputs/injection_preview.xlsx`。当前交付为 8 份完整响应和 160 份注入似然，取向参考态为 7 或 7.5。后续反演按观测编号读入，真值只用于对照。
 
 ## 2026-12-24 · P–ADO 实验重评
 

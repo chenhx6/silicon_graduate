@@ -109,6 +109,7 @@ updated: 2026-12-19
 - [[pado-mean-20261216-source]] — 单点幅比的端点修正、局部标准差与有偏估计误差界。
 - [[pado-whole-20261216-source]] — 完整区间联合校准与选择后覆盖。
 - [[pado-opponent-20261216-source]] — 同自旋候选误收与完整区间精度。
+- [[pdm-upstream-injection-20261225-source]] — 上游拉伸 E2 门的 160 个 P-DCO 与 PDCO 虚拟观测。
 - [[pado-experiment-20261224-source]] — 30 条实验跃迁和 3 条虚拟对照的全域与加门剖面反演。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。
