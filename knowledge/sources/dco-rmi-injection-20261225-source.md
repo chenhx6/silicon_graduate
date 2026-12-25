@@ -12,7 +12,7 @@ canonical_source: "DCO RMI two-stage injection study 20261225"
 year: 2026
 citation_key: DCORMI20261225
 raw_file: "raw/code/PDM/analysis/benchmarks/20261225_dco_rmi/manifest.json"
-raw_sha256: "c2db6d890dcb2f9fa66c22a5c72e2445a327a6c5d4e44874f3e3ff1be68c6d27"
+raw_sha256: "723b077de9ed1598b73047ac18b6e85d7144067c86b0424c7a376c3ad8170d18"
 archive_required: true
 raw_storage_status: archived-local
 evidence_sources: [pdm-upstream-injection-20261225-source, pdm-downstream-injection-20261225-source]

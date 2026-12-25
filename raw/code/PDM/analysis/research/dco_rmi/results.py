@@ -178,7 +178,7 @@ function update(){
  controls.order.disabled=controls.model.disabled=compare;
  controls.s.disabled=grid;
  let path=row.stage+'/'+row.name+'_'+k+'_'+c;
- if(compare) path='compare/'+row.compare+'/'+k+'_'+c;
+ if(compare) path='compare/'+row.stage+'/'+row.compare+'_'+k+'_'+c;
  if(grid) path='geometry/'+row.response+'_'+(k==='map'?'map':'jacobian_'+c);
  if(k==='obs') path='observations/'+row.stage+'/'+row.name;
  document.getElementById('caption').textContent=compare?'四幅子图按门序分行、注入模型分列。':grid?'反演响应网格　'+row.response:'注入 '+row.model.replace('_','-')+' → 反演 '+row.fit.replace('_','-')+'　首例 '+row.first;

@@ -131,7 +131,7 @@ def panel_grid(task):
                 )
             else:
                 fig.supxlabel("Injected " + symbol, y=0.025)
-            save(fig, OUT / "figures" / "compare" / name / f"{style}_{coord}.png")
+            save(fig, OUT / "figures" / "compare" / stage / f"{name}_{style}_{coord}.png")
 
 
 if __name__ == "__main__":

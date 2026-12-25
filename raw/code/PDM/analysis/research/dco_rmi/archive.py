@@ -26,11 +26,16 @@ def verify_images():
         "cross": 128,
         "observations/same": 32,
         "observations/cross": 32,
+        "compare/same": 32,
+        "compare/cross": 32,
     }
-    assert len(files) == sum(expected.values()) + 64
+    assert len(files) == sum(expected.values())
     for directory, count in expected.items():
         names = list((OUT / "figures" / directory).glob("*.png"))
         assert len(names) == count
+        if directory.startswith("compare/"):
+            assert all(f.name.startswith(f.parent.name + "_") for f in names)
+            continue
         assert sum(f.name.startswith("Up_") for f in names) == count // 2
         assert sum(f.name.startswith("Down_") for f in names) == count // 2
     records = []
