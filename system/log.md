@@ -8359,3 +8359,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-27] research | 三模型角度自旋分界图
 
 - [[pado-three-boundaries-20261227-source]] 登记 40600 个首次折叠高度。恢复旧图判据并保留 Outside 置零的显示对照。角组上限切片、三维图及俯视图与交互入口位于 multipara 目录。
+
+## [2026-12-27] figure | 取向上限等高线
+
+- [[pado-three-boundaries-20261227-source]] 增记 contours.pdf 三页投影和旧虚线含义。核对两份输入哈希、格点值、零及右删失掩膜，逐页渲染检查。
