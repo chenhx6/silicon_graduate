@@ -778,6 +778,12 @@
       "contract": "outputs/plans/20261219-pado-rmi/contract.json",
       "receipt": "outputs/plans/20261219-pado-rmi/qa.local.json",
       "active": true
+    },
+    {
+      "id": "multipolelm-formula",
+      "contract": "outputs/plans/20261226-multipolelm-formula/contract.json",
+      "receipt": "outputs/plans/20261226-multipolelm-formula/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -101,6 +101,7 @@ updated: 2026-12-19
 
 ## PDM 三模式软件与验证
 
+- [[multipolelm-formula-20261226-source]] — 三种观测的物理推导、取向传播、零强度边界与 multipoleLM 0.1.0 的 600 点复算。
 - [[pado-cap-20261217-source]] — 取向与误差相关性未知时的单点反演、三核实测与中文论文。
 - [[pado-lipschitz-20261217-source]] — 取向曲线带、端点割线界和 814 项区间对照。
 - [[pado-pieces-20261217-source]] — 取向分段校准、负五注入及独立中心检验。

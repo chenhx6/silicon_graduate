@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-26
 ---
 
+## 2026-12-26 · 取向核公式综述与 multipoleLM 0.1.0
+
+main 的「核对三种偏振与角比响应并登记 multipoleLM 0.1.0 复算」对应 [[multipolelm-formula-20261226-source]]。中文综述位于 `raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf`。软件在 `raw/code/likelihood/`，PyPI 下载的两个制品与本地逐字节相同。Linux/Python 3.12 的回装测试通过 185 项。Qt 采用离屏检查，Windows、macOS 原生窗口待实际环境验证。旧版的共线零点、极窄纯 E2 问题及四行刊表差异见来源页。GUI 默认勾选 Profile + RMI，CLI 用 `--profile`。选择目录计算后后台写入数据，图像按需另存。
+
 ## 2026-12-26 · 45/90 P-ADO 注入
 
 [[pado-45-injection-20261226-source]] 汇总 40 个新中心及 80 个旧中心。沿用 Upload/p_ado 和 Likelihood_estimation 目录。原始网格位于 Upload/outputs/inject_virtual/grid_20261226，入口为 analysis/study_20261226/study.ipynb、analysis/results/study_20261226/PADO_45_90.xlsx 和 slide_figure/20261226/index.html。详见同目录研究记录中的双向错配对照。

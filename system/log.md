@@ -8340,3 +8340,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - 建立 `knowledge/research-notes/cd110-lifetime-source-lineage-and-spin-domain.md`。
 - 分开 Corminboeuf 2000 INS/DSAM 低自旋、Piiparinen/Juutinen NORDBALL 早期高自旋、Roy 2011 INGA/DSAM AMR 三个来源域。
 - 暂不拼接为连续实验轨迹，保留带身份和 feeding/sidefeeding 缺口。
+
+## [2026-12-26 14:59 UTC] writing | 三模式公式与 multipoleLM 0.1.0
+
+- 完成 25 页中文物理综述并核对 8 篇（章）原文。生产振幅与统计张量展开复核共 600 点，另查共线节点、极窄纯 E2 和刊表十行。逐项限制见 [[multipolelm-formula-20261226-source]]。
+- 按原 GUI 流程发布 PyPI 0.1.0，无缓存回装后 185 项通过。验收记录见 `outputs/plans/20261226-multipolelm-formula/qa.local.json`，物理复算和发布校验在 `raw/code/likelihood/validation/20261226/`。

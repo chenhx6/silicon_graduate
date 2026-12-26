@@ -1,0 +1,490 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "multipolelm-formula",
+  "version": "1.1.0",
+  "title": "取向核的 γ 射线角分布、方向关联与线偏振",
+  "artifacts": [
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/main.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "droste",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1996_Droste et al_PDCO Polarizational-directional correlation from oriented nuclei.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "starosta",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1999_Starosta et al_Experimental test of the polarization direction correlation method (PDCO).pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "log",
+      "path": "tmp/multipolelm-20261226/build/main.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "render",
+      "path": "tmp/multipolelm-20261226/render.json",
+      "kind": "record"
+    },
+    {
+      "id": "outline",
+      "path": "outputs/plans/20261226-multipolelm-formula/readback.local.md",
+      "kind": "generated"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261226-multipolelm-formula/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261226-multipolelm-formula/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261226-multipolelm-formula/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261226-multipolelm-formula/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "kramer",
+      "path": "raw/papers/1989_Krämer-Flecken et al_Use of DCO ratios for spin determination in γ-γ coincidence measurements.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "yamazaki",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/ADO/1967_Yamazaki_Tables of coefficients for angular distribution of gamma rays from aligned.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "krane",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1970_Krane et al_Determination of the E2M1 Multipole Mixing Ratios of the Gamma Transitions in Cd110.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "dermateosian",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/ADO/1974_Der Mateosian_Sunyar_Tables of attenuation coefficients for angular distribution of gamma rays from.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "steffen",
+      "path": "raw/books/The Electromagnetic Interaction In Nuclear Spectroscopy.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "ksw",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/DCO/1973_Krane et al_Directional correlations of gamma radiations emitted from nuclear states.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "alignment",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/alignment.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "comparison",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/comparison.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "azimuth",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/azimuth.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "diagrams",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/scripts/figures.py",
+      "kind": "data"
+    },
+    {
+      "id": "comparison-data",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/comparison.csv",
+      "kind": "data"
+    },
+    {
+      "id": "azimuth-data",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/azimuth.csv",
+      "kind": "data"
+    }
+  ],
+  "view_artifact": "sop",
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "write",
+      "reader_question": "三种观测模式如何定义和比较？",
+      "owner": "作者",
+      "presentation": "单份 TeX 正文、附录、参考文献和源码目录",
+      "inputs": [
+        "droste",
+        "starosta",
+        "kramer",
+        "yamazaki",
+        "krane",
+        "dermateosian",
+        "steffen",
+        "ksw"
+      ],
+      "outputs": [
+        "tex",
+        "outline",
+        "alignment",
+        "comparison",
+        "azimuth",
+        "diagrams",
+        "comparison-data",
+        "azimuth-data"
+      ],
+      "depends_on": [],
+      "metric_ids": [],
+      "evidence_ids": [
+        "droste",
+        "starosta",
+        "kramer",
+        "yamazaki",
+        "krane",
+        "dermateosian",
+        "steffen",
+        "ksw"
+      ],
+      "acceptance": [
+        "artifact.tex",
+        "structure"
+      ]
+    },
+    {
+      "id": "sources",
+      "reader_question": "门方向在哪些条件下影响线偏振度？",
+      "owner": "原文核对者",
+      "presentation": "逐项核对理论、实验几何、勘误及适用边界",
+      "inputs": [
+        "tex",
+        "outline",
+        "droste",
+        "starosta",
+        "kramer",
+        "yamazaki",
+        "krane",
+        "dermateosian",
+        "steffen",
+        "ksw"
+      ],
+      "outputs": [
+        "science"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "droste",
+        "starosta",
+        "kramer",
+        "yamazaki",
+        "krane",
+        "dermateosian",
+        "steffen",
+        "ksw"
+      ],
+      "acceptance": [
+        "gate-direction",
+        "source-check"
+      ]
+    },
+    {
+      "id": "compile",
+      "reader_question": "本版源码、日志和 PDF 是否对应同一次构建？",
+      "owner": "编译者",
+      "presentation": "实际命令、退出码和文件摘要",
+      "inputs": [
+        "tex",
+        "alignment",
+        "comparison",
+        "azimuth",
+        "diagrams",
+        "comparison-data",
+        "azimuth-data"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build"
+      ],
+      "depends_on": [
+        "write"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [],
+      "acceptance": [
+        "bound-build",
+        "pdf-pages"
+      ]
+    },
+    {
+      "id": "pages",
+      "reader_question": "逐页检查是否覆盖最终 PDF 的公式、图表和分页？",
+      "owner": "逐页核对者",
+      "presentation": "渲染清单及各页 PNG 的核对记录",
+      "inputs": [
+        "tex",
+        "pdf",
+        "build"
+      ],
+      "outputs": [
+        "render",
+        "visual"
+      ],
+      "depends_on": [
+        "compile"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [],
+      "acceptance": [
+        "page-check"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "structure",
+      "type": "headings",
+      "artifact": "outline",
+      "headings": [
+        "引言",
+        "取向核与电磁跃迁",
+        "角分布与单线偏振",
+        "级联跃迁与方向关联",
+        "单线偏振与方向关联比",
+        "偏振方向关联",
+        "三种观测模式的比较",
+        "结语",
+        "附录",
+        "参考文献"
+      ]
+    },
+    {
+      "id": "gate-direction",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "在偏振方向关联测量中，改变门方向可以改变所测跃迁的线偏振度。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "droste",
+          "locator": "1996, pp. 519–521, Eqs. (1), (12)–(15), pp. 522–523, PDCO geometry",
+          "lineage": "Droste 等的取向核级联理论"
+        },
+        {
+          "artifact": "starosta",
+          "locator": "1999, p. 17 n. 1, pp. 21–23, §§5–6, Table 2",
+          "lineage": "Starosta 等的 EUROGAM-II 探测器配对，沿用 Droste 理论并勘正其式 (4)"
+        }
+      ],
+      "limitations": "限定级联次序、取向、偏振分析轴和有限门接受度。对称等价的门可给出相同结果。",
+      "alternative": "比较门组时还须考虑效率、立体角及偏振灵敏度差异对计数不对称度的影响。"
+    },
+    {
+      "id": "source-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "claim_ids": [
+        "gate-direction"
+      ],
+      "targets": [
+        "tex",
+        "outline",
+        "droste",
+        "starosta",
+        "kramer",
+        "yamazaki",
+        "krane",
+        "dermateosian",
+        "steffen",
+        "ksw"
+      ]
+    },
+    {
+      "id": "bound-build",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "log",
+        "pdf",
+        "alignment",
+        "comparison",
+        "azimuth",
+        "diagrams",
+        "comparison-data",
+        "azimuth-data"
+      ]
+    },
+    {
+      "id": "pdf-pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 25
+    },
+    {
+      "id": "page-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "tex",
+        "pdf",
+        "render"
+      ],
+      "pages": 25
+    }
+  ],
+  "sections": [
+    {
+      "id": "part-1",
+      "parent": null,
+      "title": "引言",
+      "artifact": "outline",
+      "heading": "引言",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-2",
+      "parent": null,
+      "title": "取向核与电磁跃迁",
+      "artifact": "outline",
+      "heading": "取向核与电磁跃迁",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-3",
+      "parent": null,
+      "title": "角分布与单线偏振",
+      "artifact": "outline",
+      "heading": "角分布与单线偏振",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-4",
+      "parent": null,
+      "title": "级联跃迁与方向关联",
+      "artifact": "outline",
+      "heading": "级联跃迁与方向关联",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-5",
+      "parent": null,
+      "title": "单线偏振与方向关联比",
+      "artifact": "outline",
+      "heading": "单线偏振与方向关联比",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-6",
+      "parent": null,
+      "title": "偏振方向关联",
+      "artifact": "outline",
+      "heading": "偏振方向关联",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-7",
+      "parent": null,
+      "title": "三种观测模式的比较",
+      "artifact": "outline",
+      "heading": "三种观测模式的比较",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-8",
+      "parent": null,
+      "title": "结语",
+      "artifact": "outline",
+      "heading": "结语",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-9",
+      "parent": null,
+      "title": "附录",
+      "artifact": "outline",
+      "heading": "附录",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "part-10",
+      "parent": null,
+      "title": "参考文献",
+      "artifact": "outline",
+      "heading": "参考文献",
+      "node_ids": [
+        "write",
+        "sources",
+        "compile",
+        "pages"
+      ]
+    }
+  ]
+}
