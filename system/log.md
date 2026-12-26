@@ -8355,3 +8355,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[pado-multipara-20261227-source]] 登记了单例有理证书、2016 个点角设计的数值核验与 24 个组合的异号和跨占优检验。图 5 按两列全体点调整共用纵轴，逐点核验。实际角权和符合门协方差待具体装置提供。
 - 报告及五图在 multipara 本地目录，验收回执见 `outputs/plans/20261227-multipara/qa.local.json`。复算包在临时目录解开后，核心证书、传播复核和类型表与交付字节一致。
+
+## [2026-12-27] research | 三模型角度自旋分界图
+
+- [[pado-three-boundaries-20261227-source]] 登记 40600 个首次折叠高度。恢复旧图判据并保留 Outside 置零的显示对照。角组上限切片、三维图及俯视图与交互入口位于 multipara 目录。
