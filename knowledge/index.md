@@ -101,6 +101,7 @@ updated: 2026-12-19
 
 ## PDM 三模式软件与验证
 
+- [[multipolelm-illustrated-20261227]] — 34 幅随文图，覆盖投影干涉、换门与偏振、精确同角比双根和文献原表核对。
 - [[multipolelm-physical-response-20261227]] — 单线、条件偏振及方向比终式，十行刊表的共同布居约束与纯门检验。
 - [[kramer-flecken-1989-juelich-dco]] — 于利希年报中的同源十行 DCO 计算表及图线条件。
 - [[gorgen-1999-hg200-dco]] — ²⁰⁰Hg 的交换角组与同角组比，含三条级联的计算表。

@@ -7,6 +7,10 @@ updated: 2026-12-27
 
 main 的「补绘三种偏振角比响应的自旋分界与首次折叠高度」见 [[pado-three-boundaries-20261227-source]]。在 multipara 内打开 boundary_explorer.html 切换门序与上限，height_legacy.pdf 比较首次折叠与原图 Outside 置零。九张独立图及数据入口为 boundary_guide.md。
 
+## 2026-12-27 · 三模式图解讲义
+
+main 的「为三模式公式讲义补入二十八幅物理图解与读图算例」对应 [[multipolelm-illustrated-20261227]]。第 1.3.0 版位于 `raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf`，63 页、34 图、18 表，首页按公式定位，第 2 页可按问题跳转到图。第 27、29、31 页比较交换角组和偏振选择，第 34 页给出 ¹⁶⁴Yb 文献数据，第 36 与 41 页对照同一角比双根和偏振分析次序。第 1.2.0 版 47 页快照在 `verification/20261227/previous-1.2.0/`，旧页码随该快照定位。当前 `figures/` 目录含新增的 28 个独立 PDF。
+
 ## 2026-12-27 · 角比选角与首次折叠
 
 main 的「核验 P–ADO 与 P–DCO 首次折叠及双解选角条件」对应 [[pado-multipara-20261227-source]]。本地交付在 `raw/writing/pado/20261224_submitted_v2/material/multipara/report.pdf`，图 1 解释首次折叠，图 2–5 比较自旋、门序、共同角、双解类型和局部灵敏度。解包同目录 reproduce.zip 可复算，图 4 未决格和实际装置权重留待专门检验。

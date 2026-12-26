@@ -6,15 +6,17 @@
     }
   },
   "raw/writing/pado/20261224_submitted_v2/material/formula/main.tex": {
-    "current_sha256": "0d1f575e78c36dd9e519dd35cdca030ceafa97337f0f72decba10672ca9a5877",
+    "current_sha256": "2f8d561d7aee44f9ea065a3c23f686e86c5d55ca29a00482131ae7212bc046f8",
     "snapshots": {
-      "cdf7671a6b03cf510baaffa3fe81044ed1dea4c8651be8792a20007493dafe4a": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/previous-1.1.0/main.tex"
+      "cdf7671a6b03cf510baaffa3fe81044ed1dea4c8651be8792a20007493dafe4a": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/previous-1.1.0/main.tex",
+      "0d1f575e78c36dd9e519dd35cdca030ceafa97337f0f72decba10672ca9a5877": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/previous-1.2.0/main.tex"
     }
   },
   "raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf": {
-    "current_sha256": "d525fe969570190cd588f8d55326214112012fcc2b7af83501195d1aa4338239",
+    "current_sha256": "2080e662bbc4166559d777af515c3a08189e40fc247fa605f0afb94b136aa990",
     "snapshots": {
-      "eabeed0defe5a38e02d2de92a171f25f0ee5b660fbe3e736db131caa5c69b87e": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/previous-1.1.0/main.pdf"
+      "eabeed0defe5a38e02d2de92a171f25f0ee5b660fbe3e736db131caa5c69b87e": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/previous-1.1.0/main.pdf",
+      "d525fe969570190cd588f8d55326214112012fcc2b7af83501195d1aa4338239": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/previous-1.2.0/main.pdf"
     }
   }
 }

@@ -8363,3 +8363,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## [2026-12-27] figure | 取向上限等高线
 
 - [[pado-three-boundaries-20261227-source]] 增记 contours.pdf 三页投影和旧虚线含义。核对两份输入哈希、格点值、零及右删失掩膜，逐页渲染检查。
+
+## [2026-12-26 22:24 UTC] writing | 取向核公式图解讲义
+
+- [[multipolelm-illustrated-20261227]] 以既有级联补入 28 幅图和读图推导，核查 8 个标定点、4 组镱核偏振、方位积分及同一角比的两个精确混合根。第 1.3.0 版共 63 页。原有编号公式和 18 张表逐项比对。
+- 34 幅图均可由第 2 页跳转。两次重算的 44 组数组相同，28 幅独立 PDF 的重绘字节相同。逐页核验与 95 项验收见 `outputs/plans/20261226-multipolelm-formula/qa.local.json`。旧版两组固定快照由输入版本登记定位。

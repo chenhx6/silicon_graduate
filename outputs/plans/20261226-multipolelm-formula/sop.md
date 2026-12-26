@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # 取向核的 γ 射线角分布、方向关联与线偏振
 
-Contract: multipolelm-formula / 1.2.0
+Contract: multipolelm-formula / 1.3.0
 
 ## Report structure
 
@@ -24,15 +24,15 @@ Contract: multipolelm-formula / 1.2.0
 
 | Field | Value |
 | --- | --- |
-| reader_question | 如何从磁子态逐项计算三种响应、两种门序和偏振终式？ |
+| reader_question | 如何从磁子态逐项计算三种响应并从图上读出干涉、取向和门序效应？ |
 | metric_ids |  |
-| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code |
-| presentation | 单份 TeX 正文、附录、参考文献和源码目录 |
+| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| presentation | 中文单栏讲义、校核附录、图示索引及34幅随文图 |
 | acceptance | artifact.tex, structure |
 | depends_on |  |
 | owner | 作者 |
-| inputs | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code |
-| outputs | tex, outline, alignment, comparison, azimuth, kf-azimuth, diagrams, comparison-data, azimuth-data |
+| inputs | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| outputs | tex, outline, alignment, comparison, azimuth, kf-azimuth, gate-view, same-b2, mix-sign, projection, legendre, aperture, analyzer, compton, field-directions, transfer, coherence, detector-swap, joint-map, kf-angle, upstream, polar-map, radiation-010, yb490, two-solutions, droste-loci, two-path, rotation, coupling, phase, vanish, green-example, kf-bounds, gate-proof, diagrams, comparison-data, azimuth-data |
 
 ### Node sources
 
@@ -40,12 +40,12 @@ Contract: multipolelm-formula / 1.2.0
 | --- | --- |
 | reader_question | 偏振的相位如何确定？角比表的差异能否归于取向和几何？ |
 | metric_ids |  |
-| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code |
-| presentation | 原页与数表、独立磁子态和、射线次序、符号、共同布居及正性检验 |
-| acceptance | gate-direction, polarization, kf-rows, positivity, tables, source-check |
+| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| presentation | 核验原图条件、原表数值、正交分量、角序、方位平均、混合比双根及门轴正性 |
+| acceptance | gate-direction, polarization, kf-rows, positivity, tables, same-angle, matrix, calibration, source-check |
 | depends_on | write |
 | owner | 原文核对者 |
-| inputs | tex, outline, droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code |
+| inputs | tex, outline, droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
 | outputs | science |
 
 ### Node compile
@@ -59,7 +59,7 @@ Contract: multipolelm-formula / 1.2.0
 | acceptance | bound-build, pdf-pages |
 | depends_on | write |
 | owner | 编译者 |
-| inputs | tex, alignment, comparison, azimuth, kf-azimuth, diagrams, comparison-data, azimuth-data |
+| inputs | tex, alignment, comparison, azimuth, kf-azimuth, gate-view, same-b2, mix-sign, projection, legendre, aperture, analyzer, compton, field-directions, transfer, coherence, detector-swap, joint-map, kf-angle, upstream, polar-map, radiation-010, yb490, two-solutions, droste-loci, two-path, rotation, coupling, phase, vanish, green-example, kf-bounds, gate-proof, diagrams, comparison-data, azimuth-data |
 | outputs | pdf, log, build |
 
 ### Node pages
@@ -262,6 +262,87 @@ Contract: multipolelm-formula / 1.2.0
 }
 ```
 
+### Check same-angle
+
+```json
+{
+  "alternative": "初态宇称改变时纯电偶极也可给出同一角比。",
+  "artifact": "tex",
+  "audit_id": "source-check",
+  "id": "same-angle",
+  "kind": "task-inference",
+  "limitations": "只在所示宽度、角序及点几何下比较。",
+  "needle": "两个混合比给出同一个方向关联比。",
+  "sources": [
+    {
+      "artifact": "droste",
+      "lineage": "同级联第一条和第二条的偏振分析",
+      "locator": "第523–524页图7和相邻讨论"
+    },
+    {
+      "artifact": "lecture-checks",
+      "lineage": "给定几何下的正算核对",
+      "locator": "双根代回及角序检验"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check matrix
+
+```json
+{
+  "alternative": "全空间平均与只取固定方位各有不同的结果。",
+  "artifact": "tex",
+  "audit_id": "source-check",
+  "id": "matrix",
+  "kind": "task-inference",
+  "limitations": "初态布居轴对称，沿束轴量子化。",
+  "needle": "固定极角的方位平均保留中间态的对角布居。",
+  "sources": [
+    {
+      "artifact": "calculation-code",
+      "lineage": "单步发射和整圈积分",
+      "locator": "对方向条件作独立振幅求和"
+    },
+    {
+      "artifact": "lecture-values",
+      "lineage": "归一化中间态供比较",
+      "locator": "coherence、transfer 所用矩阵"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check calibration
+
+```json
+{
+  "alternative": "不同装置和阈值需要各自的灵敏度。",
+  "artifact": "tex",
+  "audit_id": "source-check",
+  "id": "calibration",
+  "kind": "task-inference",
+  "limitations": "保留原表的标定几何及能区。",
+  "needle": "偏振灵敏度随光子能量改变。",
+  "sources": [
+    {
+      "artifact": "starosta",
+      "lineage": "实验数据、标定与核结构候选",
+      "locator": "第17至19页表1及图3，第23页表2及图7"
+    },
+    {
+      "artifact": "lecture-literature",
+      "lineage": "原表不确定度与理论栏分列",
+      "locator": "Starosta 1999"
+    }
+  ],
+  "type": "claim"
+}
+```
+
 ### Check source-check
 
 ```json
@@ -272,7 +353,10 @@ Contract: multipolelm-formula / 1.2.0
     "polarization",
     "kf-rows",
     "positivity",
-    "tables"
+    "tables",
+    "same-angle",
+    "matrix",
+    "calibration"
   ],
   "id": "source-check",
   "scope": "scientific",
@@ -297,7 +381,12 @@ Contract: multipolelm-formula / 1.2.0
     "verify",
     "calculation",
     "magnetic",
-    "figure-code"
+    "figure-code",
+    "lecture-literature",
+    "lecture-values",
+    "lecture-checks",
+    "calculation-code",
+    "illustration-code"
   ],
   "type": "audit"
 }
@@ -319,6 +408,34 @@ Contract: multipolelm-formula / 1.2.0
     "comparison",
     "azimuth",
     "kf-azimuth",
+    "gate-view",
+    "same-b2",
+    "mix-sign",
+    "projection",
+    "legendre",
+    "aperture",
+    "analyzer",
+    "compton",
+    "field-directions",
+    "transfer",
+    "coherence",
+    "detector-swap",
+    "joint-map",
+    "kf-angle",
+    "upstream",
+    "polar-map",
+    "radiation-010",
+    "yb490",
+    "two-solutions",
+    "droste-loci",
+    "two-path",
+    "rotation",
+    "coupling",
+    "phase",
+    "vanish",
+    "green-example",
+    "kf-bounds",
+    "gate-proof",
     "diagrams",
     "comparison-data",
     "azimuth-data"
@@ -333,7 +450,7 @@ Contract: multipolelm-formula / 1.2.0
 {
   "artifact": "pdf",
   "id": "pdf-pages",
-  "pages": 47,
+  "pages": 63,
   "type": "pdf"
 }
 ```
@@ -344,7 +461,7 @@ Contract: multipolelm-formula / 1.2.0
 {
   "artifact": "visual",
   "id": "page-check",
-  "pages": 47,
+  "pages": 63,
   "scope": "visual",
   "targets": [
     "tex",

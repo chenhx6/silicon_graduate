@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "multipolelm-formula",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "title": "取向核的 γ 射线角分布、方向关联与线偏振",
   "artifacts": [
     {
@@ -26,12 +26,12 @@
     },
     {
       "id": "log",
-      "path": "tmp/multipolelm-formula-recheck/build/main.log",
+      "path": "tmp/pado-lecture-20261227/build/main.log",
       "kind": "build-log"
     },
     {
       "id": "render",
-      "path": "tmp/multipolelm-formula-recheck/render.json",
+      "path": "tmp/pado-lecture-20261227/render.json",
       "kind": "record"
     },
     {
@@ -145,6 +145,31 @@
       "kind": "evidence"
     },
     {
+      "id": "lecture-literature",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/literature.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "lecture-values",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/values.npz",
+      "kind": "evidence"
+    },
+    {
+      "id": "lecture-checks",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/checks.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "calculation-code",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/scripts/lecture_values.py",
+      "kind": "evidence"
+    },
+    {
+      "id": "illustration-code",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/scripts/lecture_figures.py",
+      "kind": "evidence"
+    },
+    {
       "id": "alignment",
       "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/alignment.pdf",
       "kind": "figure"
@@ -162,6 +187,146 @@
     {
       "id": "kf-azimuth",
       "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/kf-azimuth.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "gate-view",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/gate-view.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "same-b2",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/same-b2.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "mix-sign",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/mix-sign.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "projection",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/projection.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "legendre",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/legendre.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "aperture",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/aperture.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "analyzer",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/analyzer.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "compton",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/compton.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "field-directions",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/field-directions.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "transfer",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/transfer.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "coherence",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/coherence.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "detector-swap",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/detector-swap.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "joint-map",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/joint-map.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "kf-angle",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/kf-angle.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "upstream",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/upstream.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "polar-map",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/polar-map.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "radiation-010",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/radiation-010.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "yb490",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/yb490.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "two-solutions",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/two-solutions.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "droste-loci",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/droste-loci.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "two-path",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/two-path.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "rotation",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/rotation.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "coupling",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/coupling.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "phase",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/phase.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "vanish",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/vanish.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "green-example",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/green-example.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "kf-bounds",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/kf-bounds.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "gate-proof",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/gate-proof.pdf",
       "kind": "figure"
     },
     {
@@ -185,9 +350,9 @@
   "nodes": [
     {
       "id": "write",
-      "reader_question": "如何从磁子态逐项计算三种响应、两种门序和偏振终式？",
+      "reader_question": "如何从磁子态逐项计算三种响应并从图上读出干涉、取向和门序效应？",
       "owner": "作者",
-      "presentation": "单份 TeX 正文、附录、参考文献和源码目录",
+      "presentation": "中文单栏讲义、校核附录、图示索引及34幅随文图",
       "inputs": [
         "droste",
         "starosta",
@@ -207,7 +372,12 @@
         "verify",
         "calculation",
         "magnetic",
-        "figure-code"
+        "figure-code",
+        "lecture-literature",
+        "lecture-values",
+        "lecture-checks",
+        "calculation-code",
+        "illustration-code"
       ],
       "outputs": [
         "tex",
@@ -216,6 +386,34 @@
         "comparison",
         "azimuth",
         "kf-azimuth",
+        "gate-view",
+        "same-b2",
+        "mix-sign",
+        "projection",
+        "legendre",
+        "aperture",
+        "analyzer",
+        "compton",
+        "field-directions",
+        "transfer",
+        "coherence",
+        "detector-swap",
+        "joint-map",
+        "kf-angle",
+        "upstream",
+        "polar-map",
+        "radiation-010",
+        "yb490",
+        "two-solutions",
+        "droste-loci",
+        "two-path",
+        "rotation",
+        "coupling",
+        "phase",
+        "vanish",
+        "green-example",
+        "kf-bounds",
+        "gate-proof",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -241,7 +439,12 @@
         "verify",
         "calculation",
         "magnetic",
-        "figure-code"
+        "figure-code",
+        "lecture-literature",
+        "lecture-values",
+        "lecture-checks",
+        "calculation-code",
+        "illustration-code"
       ],
       "acceptance": [
         "artifact.tex",
@@ -252,7 +455,7 @@
       "id": "sources",
       "reader_question": "偏振的相位如何确定？角比表的差异能否归于取向和几何？",
       "owner": "原文核对者",
-      "presentation": "原页与数表、独立磁子态和、射线次序、符号、共同布居及正性检验",
+      "presentation": "核验原图条件、原表数值、正交分量、角序、方位平均、混合比双根及门轴正性",
       "inputs": [
         "tex",
         "outline",
@@ -274,7 +477,12 @@
         "verify",
         "calculation",
         "magnetic",
-        "figure-code"
+        "figure-code",
+        "lecture-literature",
+        "lecture-values",
+        "lecture-checks",
+        "calculation-code",
+        "illustration-code"
       ],
       "outputs": [
         "science"
@@ -302,7 +510,12 @@
         "verify",
         "calculation",
         "magnetic",
-        "figure-code"
+        "figure-code",
+        "lecture-literature",
+        "lecture-values",
+        "lecture-checks",
+        "calculation-code",
+        "illustration-code"
       ],
       "acceptance": [
         "gate-direction",
@@ -310,6 +523,9 @@
         "kf-rows",
         "positivity",
         "tables",
+        "same-angle",
+        "matrix",
+        "calibration",
         "source-check"
       ]
     },
@@ -324,6 +540,34 @@
         "comparison",
         "azimuth",
         "kf-azimuth",
+        "gate-view",
+        "same-b2",
+        "mix-sign",
+        "projection",
+        "legendre",
+        "aperture",
+        "analyzer",
+        "compton",
+        "field-directions",
+        "transfer",
+        "coherence",
+        "detector-swap",
+        "joint-map",
+        "kf-angle",
+        "upstream",
+        "polar-map",
+        "radiation-010",
+        "yb490",
+        "two-solutions",
+        "droste-loci",
+        "two-path",
+        "rotation",
+        "coupling",
+        "phase",
+        "vanish",
+        "green-example",
+        "kf-bounds",
+        "gate-proof",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -521,6 +765,72 @@
       "alternative": "有限立体角、配对、效率或保留不同有效位数会改变结果。"
     },
     {
+      "id": "same-angle",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "两个混合比给出同一个方向关联比。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "droste",
+          "locator": "第523–524页图7和相邻讨论",
+          "lineage": "同级联第一条和第二条的偏振分析"
+        },
+        {
+          "artifact": "lecture-checks",
+          "locator": "双根代回及角序检验",
+          "lineage": "给定几何下的正算核对"
+        }
+      ],
+      "limitations": "只在所示宽度、角序及点几何下比较。",
+      "alternative": "初态宇称改变时纯电偶极也可给出同一角比。"
+    },
+    {
+      "id": "matrix",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "固定极角的方位平均保留中间态的对角布居。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "calculation-code",
+          "locator": "对方向条件作独立振幅求和",
+          "lineage": "单步发射和整圈积分"
+        },
+        {
+          "artifact": "lecture-values",
+          "locator": "coherence、transfer 所用矩阵",
+          "lineage": "归一化中间态供比较"
+        }
+      ],
+      "limitations": "初态布居轴对称，沿束轴量子化。",
+      "alternative": "全空间平均与只取固定方位各有不同的结果。"
+    },
+    {
+      "id": "calibration",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "偏振灵敏度随光子能量改变。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "starosta",
+          "locator": "第17至19页表1及图3，第23页表2及图7",
+          "lineage": "实验数据、标定与核结构候选"
+        },
+        {
+          "artifact": "lecture-literature",
+          "locator": "Starosta 1999",
+          "lineage": "原表不确定度与理论栏分列"
+        }
+      ],
+      "limitations": "保留原表的标定几何及能区。",
+      "alternative": "不同装置和阈值需要各自的灵敏度。"
+    },
+    {
       "id": "source-check",
       "type": "audit",
       "artifact": "science",
@@ -530,7 +840,10 @@
         "polarization",
         "kf-rows",
         "positivity",
-        "tables"
+        "tables",
+        "same-angle",
+        "matrix",
+        "calibration"
       ],
       "targets": [
         "tex",
@@ -553,7 +866,12 @@
         "verify",
         "calculation",
         "magnetic",
-        "figure-code"
+        "figure-code",
+        "lecture-literature",
+        "lecture-values",
+        "lecture-checks",
+        "calculation-code",
+        "illustration-code"
       ]
     },
     {
@@ -570,6 +888,34 @@
         "comparison",
         "azimuth",
         "kf-azimuth",
+        "gate-view",
+        "same-b2",
+        "mix-sign",
+        "projection",
+        "legendre",
+        "aperture",
+        "analyzer",
+        "compton",
+        "field-directions",
+        "transfer",
+        "coherence",
+        "detector-swap",
+        "joint-map",
+        "kf-angle",
+        "upstream",
+        "polar-map",
+        "radiation-010",
+        "yb490",
+        "two-solutions",
+        "droste-loci",
+        "two-path",
+        "rotation",
+        "coupling",
+        "phase",
+        "vanish",
+        "green-example",
+        "kf-bounds",
+        "gate-proof",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -579,7 +925,7 @@
       "id": "pdf-pages",
       "type": "pdf",
       "artifact": "pdf",
-      "pages": 47
+      "pages": 63
     },
     {
       "id": "page-check",
@@ -591,7 +937,7 @@
         "pdf",
         "render"
       ],
-      "pages": 47
+      "pages": 63
     }
   ],
   "sections": [

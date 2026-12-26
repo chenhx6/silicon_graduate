@@ -24,7 +24,9 @@ tags: [pdco, dco, ado, mixing-ratio, polarization]
 
 ## Bibliographic Record
 
-[中文单栏综述](../../raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf)共 47 页。首页给出计算式和书签入口。初稿和 0.1.0 软件发布链见 [[multipolelm-formula-20261226-source]]。本版的[原始数表输入](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/tables.json)、[逐项结果](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/results.json)及[归档清单](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/manifest.json)与正文同目录。
+[第 1.2.0 版中文单栏综述](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/previous-1.2.0/main.pdf)共 47 页。本页页码及图号均以该快照为准。初稿和 0.1.0 软件发布链见 [[multipolelm-formula-20261226-source]]。本版的[原始数表输入](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/tables.json)、[逐项结果](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/results.json)及[归档清单](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/manifest.json)按原路径保存。
+
+[[multipolelm-illustrated-20261227]] 为第 1.3.0 版，增补 28 幅图与读图算例。[图解讲义](../../raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf)的第 1 页按公式定位，第 2 页按物理问题找图。
 
 ## Scope and Reading Depth
 
