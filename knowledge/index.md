@@ -114,6 +114,7 @@ updated: 2026-12-19
 - [[pdm-upstream-injection-20261225-source]] — 上游拉伸 E2 门的 160 个 P-DCO 与 PDCO 虚拟观测。
 - [[pado-experiment-20261224-source]] — 30 条实验跃迁和 3 条虚拟对照的全域与加门剖面反演。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。
+- [[pado-45-injection-20261226-source]] — 45/90 新增 40 例，三角组的双向取向门与 RMI、HDI、ETI 结果。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。
 - [[pado-bowflat-20261216-source]] — 同自旋平滑补偿的第二次冻结检验。
 - [[pado-bow-20261216-source]] — 高自旋弯曲带的迁移失败与低自旋独立核验。

@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-25
+updated: 2026-12-26
 ---
+
+## 2026-12-26 · 45/90 P-ADO 注入
+
+[[pado-45-injection-20261226-source]] 汇总 40 个新中心及 80 个旧中心。沿用 Upload/p_ado 和 Likelihood_estimation 目录。原始网格位于 Upload/outputs/inject_virtual/grid_20261226，入口为 analysis/study_20261226/study.ipynb、analysis/results/study_20261226/PADO_45_90.xlsx 和 slide_figure/20261226/index.html。详见同目录研究记录中的双向错配对照。
 
 ## 2026-12-25 · DCO 两阶段注入反演完成
 
