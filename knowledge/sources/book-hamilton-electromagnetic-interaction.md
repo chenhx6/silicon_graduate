@@ -3,7 +3,7 @@ type: source
 title: "W. D. Hamilton 1975 - The Electromagnetic Interaction in Nuclear Spectroscopy"
 aliases: [Hamilton1975, Hamilton电磁相互作用, 电磁跃迁核谱学圣经]
 created: 2026-11-01
-updated: 2026-11-27
+updated: 2026-12-27
 status: ai-draft
 review_status: unreviewed
 source_type: book
@@ -151,3 +151,9 @@ PDF 2–3 起页明确 North-Holland 及 American Elsevier 印记。各章作者
 ## 后续研究笔记（暂定推理）
 
 - [[a130-rewrite-sec-5-7-angular-distribution-dco-polarization-reconciliation-20261114|A130博士论文第5.7节角分布、DCO与线偏振理论一致性核查与对齐]]
+
+## 2026-12-27 第十五章线偏振系数的符号
+
+回查第 12 章 Steffen 与 Alder 印刷第 539、544–545 页和第 15 章 P. J. Twin 第 716–718 页，分别为 PDF 第 550、555–556 和 727–729 页。采用式 (12.168) 的取向自旋放在最右、式 (12.192) 用第二振幅的磁项相位、电场平行减垂直。对实 M1+E2 混合，将式 (12.198) 的两个正交分析分量作差，在二阶的 11、12、21、22 项依次得到 1/2、−1/6、−1/6、1/2。四阶 22 项为 −1/12。第 15 章上标 2 表示偏振系数，关联勒让德函数上标也取 2。
+
+式 (15.12) 印作干涉项正三分之一和纯四极项负二分之一。干涉项的符号受混合比约定影响，纯四极项在相同的普通方向系数下与 (15.15) 的纯极限冲突。式 (15.12)–(15.14) 还须避免内外重复取电磁号。取 2→0 纯 E2、正负 1 投影各半，在 90 度直接得到电场平行与垂直相对强度 1.25 与 0，式 (15.15) 给出偏振 1。沿用负的二阶四极项只能得到 1/7。推导、原印式和实际计算式见 [[multipolelm-physical-response-20261227]] 第 10–12 页。用 [[green-1971-polarization-isotropic-angular-distributions]] 第 330 页的 49 个偶极四极算例校核了混合项。上述判断是按统一约定进行的自洽性检查，未取得第 15 章的正式勘误。

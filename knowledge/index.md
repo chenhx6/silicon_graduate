@@ -101,6 +101,9 @@ updated: 2026-12-19
 
 ## PDM 三模式软件与验证
 
+- [[multipolelm-physical-response-20261227]] — 单线、条件偏振及方向比终式，十行刊表的共同布居约束与纯门检验。
+- [[kramer-flecken-1989-juelich-dco]] — 于利希年报中的同源十行 DCO 计算表及图线条件。
+- [[gorgen-1999-hg200-dco]] — ²⁰⁰Hg 的交换角组与同角组比，含三条级联的计算表。
 - [[multipolelm-formula-20261226-source]] — 三种观测的物理推导、取向传播、零强度边界与 multipoleLM 0.1.0 的 600 点复算。
 - [[pado-cap-20261217-source]] — 取向与误差相关性未知时的单点反演、三核实测与中文论文。
 - [[pado-lipschitz-20261217-source]] — 取向曲线带、端点割线界和 814 项区间对照。

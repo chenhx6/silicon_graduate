@@ -3,7 +3,7 @@ type: source
 title: "Use of DCO Ratios for Spin Determination in gamma-gamma Coincidence Measurements"
 aliases: [Kramer-Flecken 1989 DCO, Kramer-Flecken 1989 use of DCO ratios, DCO spin determination OSIRIS]
 created: 2026-07-12
-updated: 2026-10-18
+updated: 2026-12-27
 status: ai-draft
 review_status: human-reviewed
 source_type: experiment-method-article
@@ -29,6 +29,12 @@ tags: [dco, angular-correlation, spin-assignment, geometry, alignment, gamma-spe
 ---
 
 # Kramer-Flecken et al. (1989): Use of DCO Ratios
+
+## 2026-12-27 表 1 的可复算边界
+
+原件印刷第 334 页表 1 的十行按第二条开门、目标在 90 度为分子、交换角为 38 度、相对方位 18 度核对。以 0.005 为末位界，六行一致，超差的是第 3、4、7、10 行。这四行全部为非伸展门，另两行非伸展门第 5、9 行一致。表中 0.66、1.07、0.92、1.12 在 [[kramer-flecken-1989-juelich-dco]] 第 177 页原样出现。期刊第 335 页图 4(a) 和第 336 页纯门极限的说明也支持第 4 行曾采用接近 1.07 的数。
+
+此前 KF89-13 保留了 half width 原文措辞。[[multipolelm-physical-response-20261227]] 第 44 页表 18 表明，允许任意非负磁子态布居仍无法在原点几何下同时重现超差行及其同初态的对照行。第 45–46 页式 (E5)–(E9) 还表明，第 6 至 10 行如共享两组门轴权重、纯门及第一跃迁，其舍入范围互不相容。由此排除了只改共同宽度定义或只改共同角组的解释。历史 DCOMAP 的输入、程序和制表阶段仍待原件。表值保留原读数，未向作者归因。
 
 ## 2026-10-17使用更正：实验DCO分式
 

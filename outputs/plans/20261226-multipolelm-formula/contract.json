@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "multipolelm-formula",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "取向核的 γ 射线角分布、方向关联与线偏振",
   "artifacts": [
     {
@@ -26,12 +26,12 @@
     },
     {
       "id": "log",
-      "path": "tmp/multipolelm-20261226/build/main.log",
+      "path": "tmp/multipolelm-formula-recheck/build/main.log",
       "kind": "build-log"
     },
     {
       "id": "render",
-      "path": "tmp/multipolelm-20261226/render.json",
+      "path": "tmp/multipolelm-formula-recheck/render.json",
       "kind": "record"
     },
     {
@@ -90,6 +90,61 @@
       "kind": "evidence"
     },
     {
+      "id": "klein",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/angular distribution/polarizaiton/1929_Über die Streuung von Strahlung durch freie Elektronen nach der neuen relativistischen Quantendynami.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "green",
+      "path": "raw/papers/gpt/query/20261119-polarization-delta-collection/10.1016_0029-554x_71_90405-8.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "vt",
+      "path": "raw/papers/gpt/learning-daily/20260920-PREPLAN-high-spin-library/multipolarity/mixing ratio/1974_Vaillancourt et al_Gamma-ray linear-polarization and angular-distribution formulas for mixtures of three multipoles.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "smith",
+      "path": "raw/papers/gpt/learning-daily/20261016-DAY15-ado-angular-distribution-geometry/smith-2018-griffin-angular-correlation-arxiv1807.07570v1.pdf",
+      "kind": "evidence"
+    },
+    {
+      "id": "juelich",
+      "path": "raw/papers/gpt/query/20261226-dco-benchmarks/juelich-499-table1.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "gorgen",
+      "path": "raw/papers/gpt/query/20261226-dco-benchmarks/gorgen-1999-table2.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "evidence-tables",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/tables.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "verify",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/verify.py",
+      "kind": "evidence"
+    },
+    {
+      "id": "calculation",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/results.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "magnetic",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/magnetic_sum.py",
+      "kind": "evidence"
+    },
+    {
+      "id": "figure-code",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/azimuth_check.py",
+      "kind": "evidence"
+    },
+    {
       "id": "alignment",
       "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/alignment.pdf",
       "kind": "figure"
@@ -102,6 +157,11 @@
     {
       "id": "azimuth",
       "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/azimuth.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "kf-azimuth",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/formula/figures/kf-azimuth.pdf",
       "kind": "figure"
     },
     {
@@ -125,7 +185,7 @@
   "nodes": [
     {
       "id": "write",
-      "reader_question": "三种观测模式如何定义和比较？",
+      "reader_question": "如何从磁子态逐项计算三种响应、两种门序和偏振终式？",
       "owner": "作者",
       "presentation": "单份 TeX 正文、附录、参考文献和源码目录",
       "inputs": [
@@ -136,7 +196,18 @@
         "krane",
         "dermateosian",
         "steffen",
-        "ksw"
+        "ksw",
+        "klein",
+        "green",
+        "vt",
+        "smith",
+        "juelich",
+        "gorgen",
+        "evidence-tables",
+        "verify",
+        "calculation",
+        "magnetic",
+        "figure-code"
       ],
       "outputs": [
         "tex",
@@ -144,6 +215,7 @@
         "alignment",
         "comparison",
         "azimuth",
+        "kf-azimuth",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -158,7 +230,18 @@
         "krane",
         "dermateosian",
         "steffen",
-        "ksw"
+        "ksw",
+        "klein",
+        "green",
+        "vt",
+        "smith",
+        "juelich",
+        "gorgen",
+        "evidence-tables",
+        "verify",
+        "calculation",
+        "magnetic",
+        "figure-code"
       ],
       "acceptance": [
         "artifact.tex",
@@ -167,9 +250,9 @@
     },
     {
       "id": "sources",
-      "reader_question": "门方向在哪些条件下影响线偏振度？",
+      "reader_question": "偏振的相位如何确定？角比表的差异能否归于取向和几何？",
       "owner": "原文核对者",
-      "presentation": "逐项核对理论、实验几何、勘误及适用边界",
+      "presentation": "原页与数表、独立磁子态和、射线次序、符号、共同布居及正性检验",
       "inputs": [
         "tex",
         "outline",
@@ -180,7 +263,18 @@
         "krane",
         "dermateosian",
         "steffen",
-        "ksw"
+        "ksw",
+        "klein",
+        "green",
+        "vt",
+        "smith",
+        "juelich",
+        "gorgen",
+        "evidence-tables",
+        "verify",
+        "calculation",
+        "magnetic",
+        "figure-code"
       ],
       "outputs": [
         "science"
@@ -197,10 +291,25 @@
         "krane",
         "dermateosian",
         "steffen",
-        "ksw"
+        "ksw",
+        "klein",
+        "green",
+        "vt",
+        "smith",
+        "juelich",
+        "gorgen",
+        "evidence-tables",
+        "verify",
+        "calculation",
+        "magnetic",
+        "figure-code"
       ],
       "acceptance": [
         "gate-direction",
+        "polarization",
+        "kf-rows",
+        "positivity",
+        "tables",
         "source-check"
       ]
     },
@@ -214,6 +323,7 @@
         "alignment",
         "comparison",
         "azimuth",
+        "kf-azimuth",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -298,12 +408,129 @@
       "alternative": "比较门组时还须考虑效率、立体角及偏振灵敏度差异对计数不对称度的影响。"
     },
     {
+      "id": "polarization",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "纯偶极与纯四极的二阶项同号。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "steffen",
+          "locator": "第12章式(12.168)、(12.192)、(12.198)与第15章式(15.10)至(15.15)",
+          "lineage": "第12章与第15章作内在一致性检验"
+        },
+        {
+          "artifact": "vt",
+          "locator": "第336至337页式(26)、(32)",
+          "lineage": "Vaillancourt 与 Taras 的偏振代换"
+        },
+        {
+          "artifact": "green",
+          "locator": "第330页表1",
+          "lineage": "Green 等的零二阶角分布系数算例"
+        },
+        {
+          "artifact": "calculation",
+          "locator": "green、single_grid",
+          "lineage": "程序计算与多极展开"
+        }
+      ],
+      "limitations": "固定电场轴、同一 M1 与 E2 的混合比和辐射系数。",
+      "alternative": "不同相位或电磁类型需按对应约定变换。"
+    },
+    {
+      "id": "kf-rows",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "按原表的两位小数，六行相符，四行超出舍入范围。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "kramer",
+          "locator": "第334页表1、第335至336页图4及说明",
+          "lineage": "1989 年期刊数据"
+        },
+        {
+          "artifact": "juelich",
+          "locator": "第176至177页表1的文字层数值抄录",
+          "lineage": "同一作者组的研究所年报"
+        },
+        {
+          "artifact": "calculation",
+          "locator": "kf.rows 和 kf.population_constraints",
+          "lineage": "独立磁子态求和与共同布居可行区间"
+        }
+      ],
+      "limitations": "点几何、纯多极、各组共用初态，线宽采用标准差参数。",
+      "alternative": "改变未列出的逐行条件、转录或历史程序的近似仍待原始输入区分。"
+    },
+    {
+      "id": "positivity",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "后五行无法同时来自这两组非负权重。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "magnetic",
+          "locator": "coupling、fixed_m",
+          "lineage": "直接求和的角动量归一化"
+        },
+        {
+          "artifact": "verify",
+          "locator": "gate_certificate",
+          "lineage": "纯门沿自身传播轴的有理数检验"
+        },
+        {
+          "artifact": "calculation",
+          "locator": "kf.gate_test",
+          "lineage": "逐投影核对两个严格正的多项式"
+        }
+      ],
+      "limitations": "同一第一跃迁，第二条纯门，共同配对和角权重。",
+      "alternative": "逐门不同的选择、不同初态或额外扰动会改变前提。"
+    },
+    {
+      "id": "tables",
+      "type": "claim",
+      "artifact": "tex",
+      "kind": "task-inference",
+      "needle": "十三个方向关联比均在末位舍入范围内。",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "starosta",
+          "locator": "第17页、第19至25页、表2至4",
+          "lineage": "同一实验的13组候选理论量"
+        },
+        {
+          "artifact": "gorgen",
+          "locator": "第142至143页式(1)、式(2)与表2的文字层数值抄录",
+          "lineage": "独立的汞核计算表"
+        },
+        {
+          "artifact": "calculation",
+          "locator": "starosta、gorgen、zinc",
+          "lineage": "统一代表方向、圆环近似和方向关联系数"
+        }
+      ],
+      "limitations": "代表方向为论文所给环中心的模型重建。",
+      "alternative": "有限立体角、配对、效率或保留不同有效位数会改变结果。"
+    },
+    {
       "id": "source-check",
       "type": "audit",
       "artifact": "science",
       "scope": "scientific",
       "claim_ids": [
-        "gate-direction"
+        "gate-direction",
+        "polarization",
+        "kf-rows",
+        "positivity",
+        "tables"
       ],
       "targets": [
         "tex",
@@ -315,7 +542,18 @@
         "krane",
         "dermateosian",
         "steffen",
-        "ksw"
+        "ksw",
+        "klein",
+        "green",
+        "vt",
+        "smith",
+        "juelich",
+        "gorgen",
+        "evidence-tables",
+        "verify",
+        "calculation",
+        "magnetic",
+        "figure-code"
       ]
     },
     {
@@ -331,6 +569,7 @@
         "alignment",
         "comparison",
         "azimuth",
+        "kf-azimuth",
         "diagrams",
         "comparison-data",
         "azimuth-data"
@@ -340,7 +579,7 @@
       "id": "pdf-pages",
       "type": "pdf",
       "artifact": "pdf",
-      "pages": 25
+      "pages": 47
     },
     {
       "id": "page-check",
@@ -352,7 +591,7 @@
         "pdf",
         "render"
       ],
-      "pages": 25
+      "pages": 47
     }
   ],
   "sections": [

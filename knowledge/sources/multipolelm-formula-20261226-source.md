@@ -4,7 +4,7 @@ title: "取向核三种观测的公式核对与 multipoleLM 0.1.0 复算"
 title_original: "Angular distributions, directional correlations and linear polarization of oriented nuclei"
 aliases: [multipoleLM 0.1.0, P-ADO P-DCO PDCO 公式综述]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 status: active
 source_type: reproducible-local-research
 reading_depth: read
@@ -23,7 +23,9 @@ tags: [dco, pdco, angular-distribution, polarization, multipole-mixing-ratio, li
 
 ## Bibliographic Record
 
-[中文综述](../../raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf)及[原始复算记录](../../raw/code/likelihood/validation/20261226/physics_test.json)按同一[归档清单](../../raw/code/likelihood/validation/20261226/manifest.json)定位。清单包括旧版源码发行包、两组历史注入清单、新版公开源码包及 wheel。理论章节由八项文献和本地正算支撑。
+[第 1.1.0 版中文综述](../../raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261226/previous-1.1.0/main.pdf)及[原始复算记录](../../raw/code/likelihood/validation/20261226/physics_test.json)按同一[归档清单](../../raw/code/likelihood/validation/20261226/manifest.json)定位。清单包括旧版源码发行包、两组历史注入清单、新版公开源码包及 wheel。理论章节由八项文献和本地正算支撑。
+
+本页所有页码与公式号均指上述 25 页快照。2026-12-27 的 [[multipolelm-physical-response-20261227]] 补全了物理量终式与相位换算，逐行给出共同布居界和门线正性约束。沿用原工作路径可读[第 1.2.0 版](../../raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf)。
 
 ## Scope and Reading Depth
 

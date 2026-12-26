@@ -3,7 +3,7 @@ type: source
 title: "Starosta et al. 1999 - Experimental test of the polarization direction correlation method"
 aliases: [Starosta 1999 PDCO]
 created: 2026-09-20
-updated: 2026-10-26
+updated: 2026-12-27
 status: ai-draft
 review_status: unreviewed
 source_type: method-paper-and-application
@@ -65,7 +65,7 @@ tags: [PDCO, CLOVER, EUROGAM-II, polarization, DCO, multipolarity]
 | ST99-8 | 脚注1更正D96 Eq4广义polarization系数的磁项相位：应为(-1)^(delta_(Tprime,M))，非印刷的(-1)^(delta_(T,M))。作者称其程序无此错误；本session未取得程序，不能将声明写成代码验证，也不能与delta基底坐标换号合并。 | published-print-correction | direct | printed17 footnote1 (PDF2) | true |
 | ST99-9 | Eq7对四个P与一个RDCO组成的五点作对角reduced chi²：固定sigma/I时NDF为pure5/mixed4；浮动sigma/I时Table3为pure4/mixed3、Table4全为3。integrated P非第六独立点；.26(5)由647同一DCO在先验已知E1路径下求得，再移用于490，不是独立新alignment测量。 | fit-definition-and-dependence | direct | printed20 Sec4 Fig4；printed23 Eq7；printed24 Table3 footnote Sec7 | true |
 | ST99-10 | 字面重算13行印刷理论/观测/误差时，Table2 15+→14+为108.91145，与原表79.5不同；在明确的每个mean/theory/sigma末位±.005模型下rowwise包络92.2430–132.7572仍不含79.5±.05。保留原表值；unrounded theory、fit minimum/program与误差预算未得，只立replay boundary，不判作者计算错误。 | bounded-table-replay | task-calculation-from-source | printed23 Table2 Eq7 | true |
-| ST99-11 | Table4的11−→10+和9−→10+分别报score.6/1.2及sigma/I .27/.11；支持的共同类别为|ΔI|=1 E1，非仅凭该表唯一固定初态11−。.26(5)先前从已知647路径校准，不能作独立prior再次计数。 | assignment-and-calibration-boundary | direct-and-self-audit | printed25 Table4；printed20 Fig4 Sec4 | true |
+| ST99-11 | Table4的11−→10+和9−→10+分别报score.6/1.2及sigma/I .27/.11；支持的共同类别为 $\lvert\Delta I\rvert=1$ E1，非仅凭该表唯一固定初态11−。.26(5)先前从已知647路径校准，不能作独立prior再次计数。 | assignment-and-calibration-boundary | direct-and-self-audit | printed25 Table4；printed20 Fig4 Sec4 | true |
 | ST99-12 | 原文为490keV两候选预测写alpha_κ=.012/.033（保留其下标，不补成总ICC或在未核定义前指定壳层），不是测得转换系数。E1/M2排除还用Weisskopf/强度上限推得≥4ns、无预期Doppler偏移/展宽及约400ps飞行比较；不是独立直接寿命测量。 | companion-observable-and-model-boundary | direct | printed20–21 Sec4；printed26 conclusion (PDF11) | true |
 | ST99-13 | integrated PDCO缺失立体角/效率修正时作者只主张定性使用；它与四组PDCO、RDCO复用同一主采集而非新增独立实验。Q标定另采集但仍与核polarization模型输入相依；full event/correction covariance未给。 | evidence-independence-boundary | direct-and-self-audit | printed21 Sec5；printed25 conclusion | true |
 | ST99-14 | 原Eq3/4的a来自无偏振散射计数、Q来自参考A/P；同一a若用于参考与target，会使两A及target A与Q有共同校准依赖。原文未给完整Σ；本任务以明确design counts联合传播，不把a与Q当同一物理量或独立误差。 | calibration-dependency-design | direct-and-task-derivation | printed17 Eq2；printed18 Eq3/Eq4；printed19 Table1 | true |
@@ -136,3 +136,9 @@ Starosta *et al.* provide a practical validation of PDCO for modern CLOVER array
 
 - Tables 2–3 (printed pp. 23–24) apply both treatments to the 490 keV line in \(^{164}\mathrm{Yb}\). Table 2 fixes \(\sigma/I=0.26\), with the estimate \(0.26(5)\) traced to the 647→530 keV cascade in the Table 3 footnote. Table 3 varies the width and reports best values of 0.19 for stretched \(16^+\to14^+\) E2 and 0.22 for \(14^+\to14^+\) M1/E2. The two assignments remain possible. The mixed solution's \(\arctan\delta=-21^\circ\) is conditional on its spin assignment.
 - Section 7 and Table 4 examine the 647 keV E1 line. A mixed hypothesis can vary both alignment and \(\delta\). This test and the 490-keV fits share calibration and cascade information, so the fixed and varied passes are two treatments of linked experimental inputs.
+
+## 2026-12-27 对理论列的逐项核对
+
+印刷第 17、19–25 页，图 1、6、7 与表 2–4 的 13 个候选按同一组环心代表方向复算。取偏振计 75.5 度。A、B 组的门极角同为 75.5 度、相对方位分别为 0、90 度。C、D 取 22.4、46.4 度的门，相对方位为零。方向比分子取目标在 22.4 度、门在 75.5 度。方法及全部逐格值见 [[multipolelm-physical-response-20261227]] 第 40–41 页表 14。环心与相对方位是点方向重建，逐晶体接受和全部门权重仍待原始资料。
+
+13 个理论方向比全部在刊表半末位内，52 个理论偏振中有 50 个相符。表 3 的 14→14 D 组为 0.5647875，对照 0.57，输入宽度在原表末位内的变化即可跨过 0.565。表 2 的 15→14 C 组为 −0.148621，对照 −0.51。固定中心角时改变全部门方位可得的区间约为 −0.148621 至 −0.138663，均明显高于刊值。−0.15 与 −0.51 可能存在数字转置。此前 ST99-10 记录的原表统计量也存在差异，单独改一格仍不足以复原该统计量。此处保留原表及该证据缺口。

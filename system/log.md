@@ -8345,3 +8345,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - 完成 25 页中文物理综述并核对 8 篇（章）原文。生产振幅与统计张量展开复核共 600 点，另查共线节点、极窄纯 E2 和刊表十行。逐项限制见 [[multipolelm-formula-20261226-source]]。
 - 按原 GUI 流程发布 PyPI 0.1.0，无缓存回装后 185 项通过。验收记录见 `outputs/plans/20261226-multipolelm-formula/qa.local.json`，物理复算和发布校验在 `raw/code/likelihood/validation/20261226/`。
+
+## [2026-12-26 16:31 UTC] writing | 三模式正算终式与 DCO 刊表复核
+
+- [[multipolelm-physical-response-20261227]] 记录 47 页第 1.2.0 版综述、两门序实数求和及四处超差的共同条件检验。保留了旧版 25 页的原始字节和清单。
+- 旧包 0.1.2、新包 0.1.0 与高精度磁子态求和逐项检查，固定代表方向比对 Starosta、Görgen 等的理论表。年报与期刊属同一组的计算记录。原计算差异的历史原因仍待 DCOMAP 原始资料。验收回执在 `outputs/plans/20261226-multipolelm-formula/qa.local.json`。
