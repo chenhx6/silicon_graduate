@@ -8350,3 +8350,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[multipolelm-physical-response-20261227]] 记录 47 页第 1.2.0 版综述、两门序实数求和及四处超差的共同条件检验。保留了旧版 25 页的原始字节和清单。
 - 旧包 0.1.2、新包 0.1.0 与高精度磁子态求和逐项检查，固定代表方向比对 Starosta、Görgen 等的理论表。年报与期刊属同一组的计算记录。原计算差异的历史原因仍待 DCOMAP 原始资料。验收回执在 `outputs/plans/20261226-multipolelm-formula/qa.local.json`。
+
+## [2026-12-27] research | 偏振与角比首次折叠
+
+- [[pado-multipara-20261227-source]] 登记了单例有理证书、2016 个点角设计的数值核验与 24 个组合的异号和跨占优检验。图 5 按两列全体点调整共用纵轴，逐点核验。实际角权和符合门协方差待具体装置提供。
+- 报告及五图在 multipara 本地目录，验收回执见 `outputs/plans/20261227-multipara/qa.local.json`。复算包在临时目录解开后，核心证书、传播复核和类型表与交付字节一致。

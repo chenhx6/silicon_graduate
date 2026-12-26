@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-27
 ---
 
+## 2026-12-27 · 角比选角与首次折叠
+
+main 的「核验 P–ADO 与 P–DCO 首次折叠及双解选角条件」对应 [[pado-multipara-20261227-source]]。本地交付在 `raw/writing/pado/20261224_submitted_v2/material/multipara/report.pdf`，图 1 解释首次折叠，图 2–5 比较自旋、门序、共同角、双解类型和局部灵敏度。解包同目录 reproduce.zip 可复算，图 4 未决格和实际装置权重留待专门检验。
+
 ## 2026-12-27 · 三模式计算终式与十行角比复核
 
 main 的「补全偏振与角比终式并检验十行 DCO 刊表」对应 [[multipolelm-physical-response-20261227]]。工作稿为 `raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf`，47 页，首页有页内跳转。第 11–12 页校核 Twin 式 (15.10) 至 (15.15)，第 27–29 页给出两门序的完整数值计算，第 37–41 页比对外部理论表，第 41–46 页附录 E 核对十行、共同布居与门轴约束。复算材料在同级 `verification/20261226/`。第 1.1.0 版的 25 页 PDF 和 TeX 已按原清单哈希保存在其中的 `previous-1.1.0/`。

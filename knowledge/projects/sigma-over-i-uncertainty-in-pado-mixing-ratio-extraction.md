@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-17
+updated: 2026-12-27
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -15,6 +15,10 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 # Sigma-over-I Uncertainty in P-ADO Mixing-Ratio Extraction
 
 ## Active Summary for Agents
+
+### 2026-12-27 · 从允许取向域反推选角
+
+[[pado-multipara-20261227-source]] 的 MP1–MP5 把内禀双解、异号、跨占优和有限误差灵敏度分别核验。11/2→9/2 的 26°/90° 单线 P–ADO 在 s 上限 1 时全域单射，上限超过约 1.163965 后存在不同幅比同点。各向同性中心在强取向椭圆内仍会发生内部折叠。取向与门序先按级联首态对齐。若短臂固定 26°、上限 1，11/2 的同自旋和降一跃迁在五个测试共同角中均可先考察 80°。实测选择还需真实角权、方位及误差相关。图 4 的存在性上界不能当作精确临界值。 [九页报告](../../raw/writing/pado/20261224_submitted_v2/material/multipara/report.pdf)
 
 ### 2026-12-14 用户指定的长期研究优先级
 

@@ -784,6 +784,12 @@
       "contract": "outputs/plans/20261226-multipolelm-formula/contract.json",
       "receipt": "outputs/plans/20261226-multipolelm-formula/qa.local.json",
       "active": true
+    },
+    {
+      "id": "multipara",
+      "contract": "outputs/plans/20261227-multipara/contract.json",
+      "receipt": "outputs/plans/20261227-multipara/qa.local.json",
+      "active": true
     }
   ]
 }

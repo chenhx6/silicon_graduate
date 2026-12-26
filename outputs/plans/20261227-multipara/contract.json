@@ -1,0 +1,490 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "multipara",
+  "version": "1.0.0",
+  "title": "P–ADO 与 P–DCO 联合反演双解的临界取向宽度比 s = σ/I",
+  "artifacts": [
+    {
+      "id": "joint",
+      "path": "raw/code/PDM/GUI/src/multipolepdm/physics/joint.py",
+      "kind": "code"
+    },
+    {
+      "id": "plot",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/plot.py",
+      "kind": "code"
+    },
+    {
+      "id": "angles",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/angles.csv",
+      "kind": "data"
+    },
+    {
+      "id": "pado",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/pado.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "compare",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/compare.py",
+      "kind": "code"
+    },
+    {
+      "id": "rows",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/comparison.csv",
+      "kind": "data"
+    },
+    {
+      "id": "comparison",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/comparison.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "proof",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/proof.py",
+      "kind": "code"
+    },
+    {
+      "id": "results",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/proof.json",
+      "kind": "data"
+    },
+    {
+      "id": "derivation",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/proof.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261227-multipara/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261227-multipara/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261227-multipara/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "render",
+      "path": "outputs/plans/20261227-multipara/render.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "outline",
+      "path": "outputs/plans/20261227-multipara/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261227-multipara/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "extra-checks.json",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "extra-comparison.png",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/comparison.png",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-extension.pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/extension.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-extension.png",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/extension.png",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-figures.py",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/figures.py",
+      "kind": "code"
+    },
+    {
+      "id": "extra-pado.png",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/pado.png",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-sensitivity.pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/sensitivity.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-sensitivity.png",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/sensitivity.png",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-slice.csv",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/slice.csv",
+      "kind": "data"
+    },
+    {
+      "id": "extra-types_bounds.csv",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_bounds.csv",
+      "kind": "data"
+    },
+    {
+      "id": "extra-types_map.pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_map.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-types_map.png",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_map.png",
+      "kind": "figure"
+    },
+    {
+      "id": "extra-types_plot.py",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_plot.py",
+      "kind": "code"
+    },
+    {
+      "id": "extra-types_test.py",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_test.py",
+      "kind": "code"
+    },
+    {
+      "id": "extra-types_tests.csv",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/types_tests.csv",
+      "kind": "data"
+    },
+    {
+      "id": "extra-validate.py",
+      "path": "raw/writing/pado/20261224_submitted_v2/material/multipara/validate.py",
+      "kind": "code"
+    }
+  ],
+  "view_artifact": "sop",
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "science",
+      "reader_question": "P–ADO 与 P–DCO 的首次折叠如何随角度和门序改变？",
+      "owner": "科学审阅者",
+      "presentation": "核对多项式判据、数值来源、开域和反例，排除二维笨枚举和双解对搜集。",
+      "inputs": [
+        "joint",
+        "plot",
+        "angles",
+        "pado",
+        "compare",
+        "rows",
+        "comparison",
+        "proof",
+        "results",
+        "derivation",
+        "tex",
+        "extra-checks.json",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-figures.py",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-slice.csv",
+        "extra-types_bounds.csv",
+        "extra-types_map.pdf",
+        "extra-types_map.png",
+        "extra-types_plot.py",
+        "extra-types_test.py",
+        "extra-types_tests.csv",
+        "extra-validate.py"
+      ],
+      "outputs": [
+        "outline",
+        "science"
+      ],
+      "depends_on": [],
+      "metric_ids": [],
+      "evidence_ids": [
+        "joint",
+        "plot",
+        "angles",
+        "pado",
+        "compare",
+        "rows",
+        "comparison",
+        "proof",
+        "results",
+        "derivation",
+        "tex",
+        "extra-checks.json",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-figures.py",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-slice.csv",
+        "extra-types_bounds.csv",
+        "extra-types_map.pdf",
+        "extra-types_map.png",
+        "extra-types_plot.py",
+        "extra-types_test.py",
+        "extra-types_tests.csv",
+        "extra-validate.py"
+      ],
+      "acceptance": [
+        "structure",
+        "figures",
+        "critical",
+        "source-check"
+      ]
+    },
+    {
+      "id": "compile",
+      "reader_question": "编译日志与报告是否对应同一版源码和图件？",
+      "owner": "编译者",
+      "presentation": "实际构建命令、退出码和文件摘要",
+      "inputs": [
+        "tex",
+        "derivation",
+        "pado",
+        "comparison",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-types_map.pdf",
+        "extra-types_map.png"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build"
+      ],
+      "depends_on": [
+        "science"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "tex",
+        "derivation",
+        "pado",
+        "comparison",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-types_map.pdf",
+        "extra-types_map.png"
+      ],
+      "acceptance": [
+        "bound-build",
+        "pdf-pages"
+      ]
+    },
+    {
+      "id": "pages",
+      "reader_question": "逐页核对是否覆盖公式、图例、裁切与分页？",
+      "owner": "目视审阅者",
+      "presentation": "按最终 PDF 绑定渲染清单及逐页检查记录",
+      "inputs": [
+        "tex",
+        "pdf",
+        "build"
+      ],
+      "outputs": [
+        "render",
+        "visual"
+      ],
+      "depends_on": [
+        "compile"
+      ],
+      "metric_ids": [],
+      "evidence_ids": [
+        "tex",
+        "pdf",
+        "build"
+      ],
+      "acceptance": [
+        "page-check"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "structure",
+      "type": "headings",
+      "artifact": "outline",
+      "headings": [
+        "首次折叠与选角"
+      ]
+    },
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "tex",
+      "figures": [
+        {
+          "artifact": "pado",
+          "label": "pado.pdf"
+        },
+        {
+          "artifact": "comparison",
+          "label": "comparison.pdf"
+        },
+        {
+          "artifact": "extra-extension.pdf",
+          "label": "extension.pdf"
+        },
+        {
+          "artifact": "extra-sensitivity.pdf",
+          "label": "sensitivity.pdf"
+        },
+        {
+          "artifact": "extra-types_map.pdf",
+          "label": "types_map.pdf"
+        }
+      ]
+    },
+    {
+      "id": "critical",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "1.163965",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "plot",
+          "locator": "critical = brentq(lambda s:local_limit(s)-z26,1,1.3)",
+          "lineage": "角度边界求根"
+        },
+        {
+          "artifact": "angles",
+          "locator": "s 列中对应 critical 的采样行",
+          "lineage": "plot.py 同次导出，非独立证据"
+        }
+      ],
+      "limitations": "单线 P，同宇称 M1/E2，d 为 0 或 1。按级联首态定义 s，0 < s < 2，混合角在正负 90 度之间，端点除外。P–DCO 分上下游纯拉伸 E2 门并作方位平均。核对该数值对应的角度、跃迁和门序。",
+      "alternative": "区分局部奇异、边界接触与域内首次折叠，核对退化根及显示截断。"
+    },
+    {
+      "id": "source-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "claim_ids": [
+        "critical"
+      ],
+      "targets": [
+        "joint",
+        "plot",
+        "angles",
+        "pado",
+        "compare",
+        "rows",
+        "comparison",
+        "proof",
+        "results",
+        "derivation",
+        "tex",
+        "outline",
+        "extra-checks.json",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-figures.py",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-slice.csv",
+        "extra-types_bounds.csv",
+        "extra-types_map.pdf",
+        "extra-types_map.png",
+        "extra-types_plot.py",
+        "extra-types_test.py",
+        "extra-types_tests.csv",
+        "extra-validate.py"
+      ]
+    },
+    {
+      "id": "bound-build",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "derivation",
+        "pado",
+        "comparison",
+        "log",
+        "pdf",
+        "extra-comparison.png",
+        "extra-extension.pdf",
+        "extra-extension.png",
+        "extra-pado.png",
+        "extra-sensitivity.pdf",
+        "extra-sensitivity.png",
+        "extra-types_map.pdf",
+        "extra-types_map.png"
+      ]
+    },
+    {
+      "id": "pdf-pages",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 9
+    },
+    {
+      "id": "page-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "tex",
+        "pdf",
+        "render"
+      ],
+      "pages": 9
+    }
+  ],
+  "sections": [
+    {
+      "id": "fold",
+      "parent": null,
+      "title": "首次折叠与选角",
+      "artifact": "outline",
+      "heading": "首次折叠与选角",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    }
+  ]
+}
