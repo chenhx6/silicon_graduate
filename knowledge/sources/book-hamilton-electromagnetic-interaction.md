@@ -3,7 +3,7 @@ type: source
 title: "W. D. Hamilton 1975 - The Electromagnetic Interaction in Nuclear Spectroscopy"
 aliases: [Hamilton1975, Hamilton电磁相互作用, 电磁跃迁核谱学圣经]
 created: 2026-11-01
-updated: 2026-12-27
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 source_type: book
@@ -34,7 +34,7 @@ tags: [bk-parameters, ak-coefficients, f-coefficients, u-coefficients, mixing-ra
 |---|---|---|---|---|---|
 | HAM-1 | 定向核态张量与光子角分布展开：定向核态发射光子的角分布表象为 $W(\theta) = 1 + A_2 P_2(\cos\theta) + A_4 P_4(\cos\theta)$，其中各向异性展开系数分解为初态统计取向张量 $B_k(I_i)$ 与跃迁多极几何因子 $R_k(L L' I_i I_f)$ 的乘积。 | model-result | direct | Ch. 12, pp. 505–550 | false |
 | HAM-2 | 未观测中间辐射以去取向系数 U_k 传递统计张量；混合辐射按各多极辐射强度加权，U_0=1，多步传播为各步 U_k 连乘。U_k 不是直接修改 Gaussian 宽度 sigma 的函数，也不能笼统断言所有张量/角分布都逐步变弱；理想伸展级联有各射线角分布相同的条件结果。 | model-result | direct-original-page-check | Ch.12 §5.2.2, printed552/PDF563 Eqs12.209–12.213; printed553/PDF564 Eq12.219 | false |
-| HAM-3 | 康普顿线偏振度 $P(\theta)$ 宇称符号法则：线偏振不对称度符号在电多极（$E\lambda$）与磁多极（$M\lambda$）辐射下严格相反，为实验直接判定能级跃迁宇称提供排他性判据。 | model-result | direct | Ch. 14, pp. 626–660 | false |
+| HAM-3 | 固定自旋序列、布居、方向和电场参考轴，将相同阶数的电、磁成分互换并保持同一有符号幅比时，两个正交分量互换，线偏振度反号。对称等布居可给出零偏振。 | model-result | direct-original-page-check | 第 12 章式 (12.192)、(12.198)，第 15 章式 (15.9) 和 (15.15) | false |
 | HAM-4 | 多极混合比 $\delta(E2/M1)$ 有理二次方程双实数根退化：单角分布测量中 $A_k(\delta)$ 是关于 $\delta$ 的二次有理函数，数学上必然产生两个实数根，唯有联合线偏振或内转换测量方可打破退化。 | model-result | direct | Ch. 14, pp. 600–615 | false |
 | HAM-5 | 在束反应取向度参数 $\sigma/I$ 校准与多极混合比 $\delta$ 联合自洽提取：阐明高斯子状态分布 $P(m) \propto \exp(-m^2/2\sigma^2)$ 衰减因子 $\alpha_k(I, \sigma) = \rho_{k0}(I, \sigma)/\rho_{k0}(I, \sigma=0)$；基于同级联已知纯 $E2$ 跃迁先期标定 $\sigma/I \approx 0.30 - 0.45$，再反演未知跃迁角分布系数 $a_k = \alpha_k Q_k A_k(\delta)$，彻底消除假设经验取向度导致的 $30\%$ 混合比系统偏差。 | method/formalism | direct | Ch. 12, pp. 520–545; Ch. 14, pp. 580–605 | false |
 
@@ -53,10 +53,14 @@ tags: [bk-parameters, ak-coefficients, f-coefficients, u-coefficients, mixing-ra
   若级联经过未观测跃迁 $I_1 \to I_2$，则取向衰减为 $B_k(I_2) = B_k(I_1) U_k(I_1 I_2 L)$。
 
 ### Chapter 14 & 15: Linear Polarization & Correlation Formulae（线偏振与相关公式）
-- **线偏振灵敏度 $P(\theta)$**：
-  康普顿偏振仪测得垂直与平行散射不对称度：
-  $$P(\theta) = \frac{W(\theta, \psi=90^\circ) - W(\theta, \psi=0^\circ)}{W(\theta, \psi=90^\circ) + W(\theta, \psi=0^\circ)} = \pm \frac{P_2 \cdot \dots}{W(\theta)}$$
-  线偏振的符号直接区分了辐射的电性还是磁性（电多极 $E$ 与磁多极 $M$ 线偏振符号恰好相反！）。
+
+- **线偏振度与分析轴**。Twin 在第 716 页式 (15.9) 取 $\psi=0^\circ$ 的电场强度减去 $\psi=90^\circ$ 的电场强度。第 718 页式 (15.16) 中 $N$ 的下标指散射方向，康普顿散射优先发生在垂直于电场的方向。对两方向探测效率相同的偏振计，灵敏度为 $Q$。
+
+$$
+P(\theta)=\frac{W_\parallel-W_\perp}{W_\parallel+W_\perp}
+=\frac{N_\perp-N_\parallel}{Q(N_\perp+N_\parallel)}.
+$$
+
 - **混合比 $\delta$ 的数学双根退化（Dual Root Degeneracy）**：
   由于 $A_2$ 是关于 $\delta$ 的二次有理分式：
   $$A_2(\delta) = \frac{F_2(L L I_f I_i) + 2\delta F_2(L L' I_f I_i) + \delta^2 F_2(L' L' I_f I_i)}{1 + \delta^2}$$
@@ -157,3 +161,17 @@ PDF 2–3 起页明确 North-Holland 及 American Elsevier 印记。各章作者
 回查第 12 章 Steffen 与 Alder 印刷第 539、544–545 页和第 15 章 P. J. Twin 第 716–718 页，分别为 PDF 第 550、555–556 和 727–729 页。采用式 (12.168) 的取向自旋放在最右、式 (12.192) 用第二振幅的磁项相位、电场平行减垂直。对实 M1+E2 混合，将式 (12.198) 的两个正交分析分量作差，在二阶的 11、12、21、22 项依次得到 1/2、−1/6、−1/6、1/2。四阶 22 项为 −1/12。第 15 章上标 2 表示偏振系数，关联勒让德函数上标也取 2。
 
 式 (15.12) 印作干涉项正三分之一和纯四极项负二分之一。干涉项的符号受混合比约定影响，纯四极项在相同的普通方向系数下与 (15.15) 的纯极限冲突。式 (15.12)–(15.14) 还须避免内外重复取电磁号。取 2→0 纯 E2、正负 1 投影各半，在 90 度直接得到电场平行与垂直相对强度 1.25 与 0，式 (15.15) 给出偏振 1。沿用负的二阶四极项只能得到 1/7。推导、原印式和实际计算式见 [[multipolelm-physical-response-20261227]] 第 10–12 页。用 [[green-1971-polarization-isotropic-angular-distributions]] 第 330 页的 49 个偶极四极算例校核了混合项。上述判断是按统一约定进行的自洽性检查，未取得第 15 章的正式勘误。
+
+## 2026-12-28 式 (15.12) 的相对符号与总符号
+
+此前本页摘要在电场强度中把 $90^\circ$ 写在减号前，混入了散射计数的次序。回查 Twin 第 716、718 页式 (15.9)、(15.16)，已改为电场平行减垂直、散射计数垂直减平行。$P$ 为偏振度，$Q$ 为偏振计灵敏度。
+
+第 702 页图 15.1 中 $I_1$ 为发射初态，原印式 (15.12) 却把它放在 $I_2$ 前。统一为第 539 页式 (12.168) 的 $F_k(LL';I_f,I_i)$，按第 542 页式 (12.184)–(12.185) 取 $\delta=\gamma(E2)/\gamma(M1)$，未分析偏振时含 $+2\delta F_2(12)$。由第 544–545 页式 (12.192)、(12.198) 和 $F_2(12)=F_2(21)$ 得
+
+$$
+a'_2=\frac{\eta B_2}{1+\delta^2}
+\left[\frac12 F_2(11)-\frac13\delta F_2(12)+\frac12\delta^2 F_2(22)\right],
+\qquad a'_4=-\frac{\eta a_4}{12}.
+$$
+
+原书第 717 页指定 $M1+E2$ 取 $\eta=+1$、$E1+M2$ 取 $\eta=-1$。若系数已含 $\eta$，代入 (15.14) 时去掉式前的 $\pm$。对 $1\to0$、只布居 $M=0$，在 $90^\circ$ 处，纯 M1 与 E1 应分别给 −1 和 +1，重复乘号会给出两个 −1。直接从分量检验三项乘数与纯多极极限的算例见 [[multipolelm-illustrated-20261227]] 第 15–16 页。

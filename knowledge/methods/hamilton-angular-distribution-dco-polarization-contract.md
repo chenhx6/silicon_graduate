@@ -3,7 +3,7 @@ type: method
 title: "Hamilton 核谱学角分布、DCO、去取向与 Compton 线偏振方法合同"
 aliases: [Hamilton-angular-distribution-contract, DCO-polarization-contract, gamma-correlation-Hamilton-contract]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-28
 status: active
 review_status: unreviewed
 method_type: nuclear-spectroscopy-angular-correlation
@@ -32,7 +32,7 @@ sources: [book-hamilton-electromagnetic-interaction, book-wu-nuclear-experiment-
 ## What It Can Establish
 
 1. **DCO 角关联的几何化表达**：当某一探测器方向固定在 $90^\circ$、$180^\circ$ 或特定环角时，广义方向角关联可化为剩余角度的 Legendre 展开，为 ADO/DCO 比值建立可复核的几何输入。
-2. **线偏振与电磁多极性的独立约束**：Hamilton Eq. (15.9) 的偏振角分布含有依赖电/磁辐射的相位因子；在固定相位、极性和几何约定下，偏振可与 DCO 联合区分 $M1$ 与 $E2$ 候选。
+2. **线偏振与电磁多极性**。Twin 式 (15.9) 以电场平行减垂直定义偏振度。按第 12 章的发射约定，角分布取 $+2\delta F_2(12)$，则 (15.12) 括号内三项的乘数应为 $+1/2,-1/3,+1/2$。若已在两阶偏振系数内取电磁号，求偏振度时只用式 (15.14) 的分式。推导和原印式见 [[book-hamilton-electromagnetic-interaction]] 及 [[multipolelm-illustrated-20261227]] 第 15–16 页。
 3. **Compton 极化测量的响应公式**：
    $$P_\mathrm{exp}(\theta)=\frac{N_\perp-a_\mathrm{geom}N_\parallel}{Q(E_\gamma)[N_\perp+a_\mathrm{geom}N_\parallel]},$$
    其中 $a_\mathrm{geom}$ 由无偏振标准线校准，$Q$ 不能被默认设为理想值。

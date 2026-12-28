@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # 取向核的 γ 射线角分布、方向关联与线偏振
 
-Contract: multipolelm-formula / 1.3.0
+Contract: multipolelm-formula / 1.3.1
 
 ## Report structure
 
@@ -26,12 +26,12 @@ Contract: multipolelm-formula / 1.3.0
 | --- | --- |
 | reader_question | 如何从磁子态逐项计算三种响应并从图上读出干涉、取向和门序效应？ |
 | metric_ids |  |
-| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code, signs, sign-checks |
 | presentation | 中文单栏讲义、校核附录、图示索引及34幅随文图 |
 | acceptance | artifact.tex, structure |
 | depends_on |  |
 | owner | 作者 |
-| inputs | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| inputs | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code, signs, sign-checks |
 | outputs | tex, outline, alignment, comparison, azimuth, kf-azimuth, gate-view, same-b2, mix-sign, projection, legendre, aperture, analyzer, compton, field-directions, transfer, coherence, detector-swap, joint-map, kf-angle, upstream, polar-map, radiation-010, yb490, two-solutions, droste-loci, two-path, rotation, coupling, phase, vanish, green-example, kf-bounds, gate-proof, diagrams, comparison-data, azimuth-data |
 
 ### Node sources
@@ -40,12 +40,12 @@ Contract: multipolelm-formula / 1.3.0
 | --- | --- |
 | reader_question | 偏振的相位如何确定？角比表的差异能否归于取向和几何？ |
 | metric_ids |  |
-| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| evidence_ids | droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code, signs, sign-checks |
 | presentation | 核验原图条件、原表数值、正交分量、角序、方位平均、混合比双根及门轴正性 |
 | acceptance | gate-direction, polarization, kf-rows, positivity, tables, same-angle, matrix, calibration, source-check |
 | depends_on | write |
 | owner | 原文核对者 |
-| inputs | tex, outline, droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code |
+| inputs | tex, outline, droste, starosta, kramer, yamazaki, krane, dermateosian, steffen, ksw, klein, green, vt, smith, juelich, gorgen, evidence-tables, verify, calculation, magnetic, figure-code, lecture-literature, lecture-values, lecture-checks, calculation-code, illustration-code, signs, sign-checks |
 | outputs | science |
 
 ### Node compile
@@ -139,12 +139,12 @@ Contract: multipolelm-formula / 1.3.0
   "id": "polarization",
   "kind": "task-inference",
   "limitations": "固定电场轴、同一 M1 与 E2 的混合比和辐射系数。",
-  "needle": "纯偶极与纯四极的二阶项同号。",
+  "needle": "按第十二章的约定，(15.12) 括号内后两项应取 $-1/3$、$+1/2$。",
   "sources": [
     {
       "artifact": "steffen",
       "lineage": "第12章与第15章作内在一致性检验",
-      "locator": "第12章式(12.168)、(12.192)、(12.198)与第15章式(15.10)至(15.15)"
+      "locator": "第12章式(12.168)、(12.170)、(12.184)、(12.185)、(12.192)、(12.198)与第15章图15.1、式(15.9)至(15.16)"
     },
     {
       "artifact": "vt",
@@ -155,6 +155,11 @@ Contract: multipolelm-formula / 1.3.0
       "artifact": "green",
       "lineage": "Green 等的零二阶角分布系数算例",
       "locator": "第330页表1"
+    },
+    {
+      "artifact": "sign-checks",
+      "lineage": "有序乘积、两条电场发射路径及两套程序逐项核验",
+      "locator": "ordered、field_test、pure、response"
     },
     {
       "artifact": "calculation",
@@ -386,7 +391,9 @@ Contract: multipolelm-formula / 1.3.0
     "lecture-values",
     "lecture-checks",
     "calculation-code",
-    "illustration-code"
+    "illustration-code",
+    "signs",
+    "sign-checks"
   ],
   "type": "audit"
 }
