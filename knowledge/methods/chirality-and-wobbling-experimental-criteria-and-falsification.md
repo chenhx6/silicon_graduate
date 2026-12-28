@@ -4,7 +4,7 @@ method_type: experimental-analysis-contract
 title: "手征双重带与摆动运动的实验判据、争议证伪与裁判法典"
 aliases: [手征摆动判据与证伪, 摆动实验判据法典, 135Pr证伪反转分析, 实验谱学五道门]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 tags: [wobbling-criteria, chiral-doublet-bands, 135pr-controversy, linear-polarization, falsification-protocol]
@@ -19,7 +19,7 @@ tags: [wobbling-criteria, chiral-doublet-bands, 135pr-controversy, linear-polari
 在 2015–2021 年期间，国际核物理界在 $A\approx 130$ 质量区掀起了寻找“低自旋摆动运动（Low-spin wobbling）”的热潮，先后报道了 $^{135}\text{Pr}, {}^{133}\text{La}, {}^{187}\text{Au}, {}^{127}\text{Xe}, {}^{105}\text{Pd}, {}^{133}\text{Ba}$ 等十余个核素。
 
 然而，根据 Petrache 2024 专著（特别是由郭松、吕冰锋撰写的第 5 章，以及 Nomura 撰写的第 11 章），这一批低自旋摆动主张面临着严重的**实验与理论双重危机**：
-1. **实验危机（双根退化陷阱）**：许多早期工作仅凭未极化的角分布 $a_2$ 拟合，在遇到数学双根退化时，主观挑选了大 $|\delta|$ 的 $E2$ 占优解，而忽视了小 $|\delta|$ 的 $M1$ 占优旋称伙伴带解；
+1. **混合比的多解**。仅拟合一个角分布系数可能留下两支。检验哪一支与数据相容，要比较偏振、角分布和其他独立观测的实际预测。
 2. **理论危机（$\gamma$ 软核假象）**：微观自洽模型表明这些核素的有效三轴势能面极浅，具有强烈的 $\gamma$ 柔软度，原本宣称的“摆动带”在物理本质上是准粒子与大振幅 $\gamma$ 振动声子耦合（$\gamma \otimes qp$）的产物。
 
 为避免重蹈覆辙，本 Wiki 结合 Petrache 2024 专著总结确立严密的**“五道门”实验裁判法典**。
@@ -64,9 +64,9 @@ tags: [wobbling-criteria, chiral-doublet-bands, 135pr-controversy, linear-polari
    └── 两带宇称严格相同（pi(nw=1) == pi(nw=0)），严防将负宇称八极或单极态误认！
             │ (通过)
             ▼
-[第 3 道门：电磁多极性与双根判决（核心杀手门！）]
-   ├── 跨带 Delta I = 1 跃迁必须是强 E2 占优（E2/M1 混合比必须为纯 E2 或大 delta 解）
-   └── 必须拥有独立的线偏振（P）测量或内转换系数，以 >3sigma 显著性排除 M1 小根！
+[第 3 道门：电磁多极性与混合比分支]
+   ├── 由具体模型给出带间跃迁的多极混合和绝对强度预期
+   └── 按各支的偏振、角比或内转换响应比较，保留无法区分的分支
             │ (通过)
             ▼
 [第 4 道门：集体增强跃迁几率比值]
@@ -79,7 +79,7 @@ tags: [wobbling-criteria, chiral-doublet-bands, 135pr-controversy, linear-polari
        排除大振幅 gamma 振动软核耦合假象！
             │ (全部通过)
             ▼
-    【最终确认：真实摆动集体激发】
+    【综合比较摆动与竞争解释的证据】
 ```
 
 ---
@@ -88,24 +88,13 @@ tags: [wobbling-criteria, chiral-doublet-bands, 135pr-controversy, linear-polari
 
 在 2015 年，Matta 等在 PRL 中提出 $^{135}\text{Pr}$ 的横向摆动解释；后续实验与再分析对连接线的混合比分支给出不同结果。
 
-### 分支与证据边界复盘：
-1. **原有的致命缺陷**：
-   Matta 等人仅测得跨带连接跃迁（如 $17/2^+ \to 15/2^+$）的角度分布系数 $a_2 = -0.42(5)$。由于 $a_2$ 是 $\delta$ 的二次分式，数学上存在两个实数根：
-   - 根 1（摆动解）：$\delta_1 = -1.83$，对应 $77\%\ E2$ 占优；
-   - 根 2（伙伴带解）：$\delta_2 = -0.47$，对应 $81.9\%\ M1$ 占优。
-   该角分布本身不能唯一选择两根；早期工作采用了大根并提出摆动解释。
-2. **Lv 等的独立偏振与角关联分析（2022）**：
-   在芬兰 JYFL 利用 JUROGAM II 复合 HPGe 阵列，测得了高精度康普顿线偏振度：
-   $$P_{\text{exp}} = -0.21(4)$$
-   - 若为根 1（摆动解），理论预测线偏振度应为正值：$P_{\text{theo}}(\delta_1) = +0.16$；
-   - 若为根 2（伙伴带解），理论预测线偏振度为负值：$P_{\text{theo}}(\delta_2) = -0.22$！
-3. **条件性联合比较**：
-   联合似然检验显示：
-   $$\chi^2(\text{摆动解}) - \chi^2(\text{伙伴带解}) = \Delta\chi^2_{\text{joint}} = 122.3$$
-   该数值来自声明的 toy response、误差和输入合同，不能转换为实验
-   $11.1\sigma$ 或全局排除。它在该合同下偏向小根/M1-rich 解释，但不能单独
-   证明 signature-partner 机制，也不能替代共同 raw-count、feeding、响应和
-   协方差重分析。
+### 747 keV 连接线
+
+1. [[matta-2015-transverse-wobbling-135pr]] 图 2、3 和表 I 的 747.0 keV 线为 $17/2^-\to15/2^-$。Gammasphere 角分布给出 $\delta=-1.24(13)$，INGA 测到计数不对称度 $A=+0.047(12)$。
+2. [[lv-2022-evidence-against-wobbling-135pr]] 第 3 页图 2(a) 用 $-1.24,-0.64$ 比较旧角分布。新测 747.3 keV 的 $P=+0.04^{+0.08}_{-0.13}$ 与 $R_{ac}=0.37(4)$ 联合给出 $\delta=-0.47^{+0.09}_{-0.22}$。偏振中心值为正，联合结果的 M1 辐射份额约为 $82\%$。
+3. [[sensharma-2026-evolution-chirality-transverse-wobbling-135pr]] 图 12 在固定 $\sigma/I=0.2$ 条件下重分析旧数据，偏好大模解。比较三者须区分独立测量和同源重拟合。
+
+2026-12-28 撤回本页旧算例的假设角系数、按正负号选根和联合显著性。[[pr135-gammasphere-vs-jurogam-joint-likelihood-audit-20261101]] 记录了错误输入与核对过程。线偏振所能约束的分支取决于 [[gamma-ray-linear-polarization]] 的完整响应。
 
 
 ## Sources

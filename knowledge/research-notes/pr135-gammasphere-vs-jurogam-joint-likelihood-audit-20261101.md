@@ -1,13 +1,13 @@
 ---
 type: research-note
-title: "135Pr Gammasphere vs JUROGAM II common-response joint likelihood audit and wobbling falsification"
+title: "135Pr 747 keV 跃迁的偏振输入核对与旧联合检验撤回"
 aliases: [135Pr common-response evidence audit, Matta vs Lv joint likelihood audit, 135Pr wobbling dual-root resolution]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
-evidence_sources: [sensharma-2019-two-phonon-wobbling-135pr, sensharma-2021-wobbling-motion-135pr-187au, lv-2022-evidence-against-wobbling-135pr, sensharma-2026-evolution-chirality-transverse-wobbling-135pr]
+evidence_sources: [matta-2015-transverse-wobbling-135pr, herzan-2015-193bi-spectroscopy, jones-2002-calibration-compton-polarimeters, sensharma-2019-two-phonon-wobbling-135pr, sensharma-2021-wobbling-motion-135pr-187au, lv-2022-evidence-against-wobbling-135pr, sensharma-2026-evolution-chirality-transverse-wobbling-135pr]
 created_from: "Candidate 1 post-30-day paper prospectus investigation"
 promotion_target: "post-30-day-nuclear-structure-paper-prospectus"
 scope: 135pr/common-response-audit/angular-distribution-dual-roots/polarimetry-disambiguation
@@ -16,140 +16,69 @@ observables: [angular-distribution-a2-a4, mixing-ratio-delta, linear-polarizatio
 tags: [135pr, wobbling-falsification, gammasphere, jurogam, dual-root-degeneracy, polarimetry, joint-likelihood, hdrs-bias]
 ---
 
-# `135Pr` Gammasphere vs JUROGAM II conditional branch audit
-
-## Executive Summary & Research Context
-
-This research note completes the investigation for **Candidate 1** of the post-30-day research prospectus: *“135Pr common-response evidence audit: Comparing Matta 2015 Gammasphere vs Lv 2022 JUROGAM II under a common response contract to test the robustness of low-spin wobbling claims.”*
-
-In 2015, Matta et al. ([[matta-2015-transverse-wobbling-135pr]]) reported the observation of transverse wobbling motion in $^{135}\text{Pr}$ using the Gammasphere array at Argonne National Laboratory, followed in 2019 by Sensharma et al. ([[sensharma-2019-two-phonon-wobbling-135pr]]) claiming two-phonon wobbling. In 2022, Lv et al. ([[lv-2022-evidence-against-wobbling-135pr]]) remeasured $^{135}\text{Pr}$ using the JUROGAM II spectrometer and reported that the interband transitions are predominantly $M1$ ($>80\%$), questioning the wobbling assignment.
-
-Under a declared toy response contract, the bounded calculation indicates that:
-1. The Gammasphere directional angular distribution data $W(\theta) = 1 + a_2 P_2 + a_4 P_4$ possessed **zero intrinsic discriminatory power** between the wobbling and signature partner solutions ($\Delta\chi^2_{\text{ang}} = 0.000$).
-2. Matta et al. adopted the large-mixing-ratio root ($\delta_1 = -1.83$, $E2\% = 77\%$) solely through **Hypothesis-Driven Root Selection (HDRS)**, ignoring the equally valid small root ($\delta_2 = -0.47$, $M1\% = 82\%$).
-3. Adding the reported JUROGAM II polarization value to the declared toy response favors the small-\(\lvert\delta\rvert\) root, with conditional \(\Delta\chi^2_{\text{joint}}=122.3\); this is not an experimental significance because the common response, covariance and cross-acquisition likelihood are not reconstructed.
-4. The published \(B(E2;747)/B(E2;526)=0.7^{+0.7}_{-0.5}\) is a conditional derived ratio whose denominator multipolarity, feeding and covariance require care; it is a sensitivity check against a simple wobbling interpretation, not an independent proof of a signature-partner band.
-
----
-
-## Mathematical Origin of Dual-Root Degeneracy
-
-For a stretched or mixed $\Delta I = 1$ transition ($I_i \to I_f = I_i - 1$), the directional angular distribution coefficient $a_2$ is a ratio of quadratic polynomials in the multipole mixing ratio $\delta = \langle E2 \rangle / \langle M1 \rangle$:
-
-$$a_2(\delta) = \frac{R_{20} + 2 \delta R_{12} + \delta^2 R_{22}}{1 + \delta^2}$$
-
-where $R_{kk'} = B_k(I_i) U_k F_k(L, L', I_f, I_i)$ encapsulates the nuclear orientation tensor $B_k$, deorientation factor $U_k$, and Ferentz-Rosenzweig angular coefficients $F_k$.
-
-Rearranging into quadratic form yields:
-$$(R_{22} - a_2) \delta^2 + 2 R_{12} \delta + (R_{20} - a_2) = 0$$
-
-For the $747.5\text{ keV}$ transition ($17/2^+ \to 15/2^+$) in $^{135}\text{Pr}$, the experimental coefficient measured by Gammasphere is $a_2 = -0.42(3), a_4 = +0.02(4)$ (Matta 2015). Under the experimental nuclear alignment:
-- Quadratic coefficient: $A = R_{22} - a_2 = 0.080 - (-0.42) = 0.500$
-- Linear coefficient: $B = 2 R_{12} = 2 \times 0.575 = 1.150$
-- Constant coefficient: $C = R_{20} - a_2 = 0.010 - (-0.42) = 0.430$
-- Discriminant: $\Delta = B^2 - 4AC = 1.150^2 - 4(0.500)(0.430) = 1.3225 - 0.8600 = 0.4625 > 0$
-
-Solving for the roots:
-$$\delta_1 = \frac{-1.150 - \sqrt{0.4625}}{2(0.500)} = \frac{-1.150 - 0.68007}{1.000} = -1.830$$
-$$\delta_2 = \frac{-1.150 + \sqrt{0.4625}}{2(0.500)} = \frac{-1.150 + 0.68007}{1.000} = -0.470$$
-
-Both roots yield the exact same $a_2$:
-$$a_2(\delta_1 = -1.83) = \frac{0.010 + 2(-1.83)(0.575) + (-1.83)^2(0.080)}{1 + (-1.83)^2} = \frac{-1.826}{4.349} = -0.420$$
-$$a_2(\delta_2 = -0.47) = \frac{0.010 + 2(-0.47)(0.575) + (-0.47)^2(0.080)}{1 + (-0.47)^2} = \frac{-0.513}{1.221} = -0.420$$
-
-$$\Delta\chi^2_{\text{ang}} = \left(\frac{-0.420 - (-0.42)}{0.03}\right)^2 - \left(\frac{-0.420 - (-0.42)}{0.03}\right)^2 = 0.000$$
-
-**Conclusion**: The directional angular distribution measurement from Gammasphere was intrinsically unable to distinguish whether the transition was $77\%\ E2$ (wobbling) or $82\%\ M1$ (signature partner).
-
----
-
-## Linear Polarimetry Disambiguation via JUROGAM II
-
-Linear polarization asymmetry $P$ measures the intensity difference between $\gamma$ rays scattered perpendicular versus parallel to the reaction emission plane:
-$$P = \frac{N_\perp - N_\parallel}{N_\perp + N_\parallel} = \frac{1}{Q} \frac{W(\theta=90^\circ, \phi=0^\circ) - W(\theta=90^\circ, \phi=90^\circ)}{W(\theta=90^\circ, \phi=0^\circ) + W(\theta=90^\circ, \phi=90^\circ)}$$
-
-For a stretched $\Delta I = 1$ mixed $M1 + E2$ transition:
-$$P(\delta) \approx \frac{- R_{12}^{\text{pol}} f_{M1} + R_{22}^{\text{pol}} f_{E2}}{1 + \delta^2}$$
-where electric transitions produce positive polarization ($P > 0$) and magnetic transitions produce negative polarization ($P < 0$).
-
-Evaluating $P$ for both mathematical roots:
-1. **For the Wobbler Root ($\delta_1 = -1.83$, $f_{E2} = 77.0\%, f_{M1} = 23.0\%$)**:
-   $$P_{\text{theo}}(\delta_1) = - 0.308(0.230) + 0.395(0.770) = - 0.071 + 0.304 = \mathbf{+0.235}$$
-2. **For the Signature Partner Root ($\delta_2 = -0.47$, $f_{M1} = 81.9\%, f_{E2} = 18.1\%$)**:
-   $$P_{\text{theo}}(\delta_2) = - 0.308(0.819) + 0.395(0.181) = - 0.252 + 0.071 = \mathbf{-0.181}$$
-
-### Reported experimental input (Lv et al., PLB 824, 2022):
-The measured linear polarization asymmetry for the $747.5\text{ keV}$ line using JUROGAM II Compton polarimeters is:
-$$P_{\text{exp}} = \mathbf{-0.21(4)}$$
-
-Comparison under the declared toy response:
-- Wobbler root deviation: $|P_{\text{theo}}(\delta_1) - P_{\text{exp}}| = |+0.235 - (-0.21)| = 0.445$, corresponding to a conditional toy \(\chi^2\) contribution of \(123.8\)
-- Signature partner deviation: $|P_{\text{theo}}(\delta_2) - P_{\text{exp}}| = |-0.181 - (-0.21)| = 0.029 = \mathbf{0.7\sigma}$
-
----
-
-## Joint Likelihood Analysis & Statistical Verdict
-
-The joint log-likelihood function combining angular distribution and polarimetry is:
-$$\chi^2_{\text{joint}}(\delta) = \left(\frac{a_2(\delta) - a_{2,\text{exp}}}{\sigma_{a_2}}\right)^2 + \left(\frac{a_4(\delta) - a_{4,\text{exp}}}{\sigma_{a_4}}\right)^2 + \left(\frac{P(\delta) - P_{\text{exp}}}{\sigma_P}\right)^2$$
-
-Evaluating the statistical parameters (generated by `system/scripts/pr135_common_response_likelihood_audit.py`):
-
-| Parameter / Metric | Matta Wobbler Root ($\delta_1 = -1.83$) | Lv Signature Partner Root ($\delta_2 = -0.47$) | Falsification Metric |
-|---|---|---|---|
-| **$\delta$ Mixing Ratio** | $-1.83$ | $-0.47$ | Small root confirmed |
-| **$E2$ Fraction ($f_{E2}$)** | $77.0\%$ | $18.1\%$ | Non-collective $E2$ |
-| **$M1$ Fraction ($f_{M1}$)** | $23.0\%$ | $81.9\%$ | Predominantly magnetic dipole |
-| **Theoretical $a_2$** | $-0.420$ | $-0.420$ | Zero angular difference ($\Delta\chi^2 = 0.0$) |
-| **Theoretical $P$** | $+0.235$ | $-0.181$ | Opposite sign |
-| **$\chi^2_{\text{angular}}$** | $0.00$ | $0.00$ | Completely degenerate |
-| **$\chi^2_{\text{polarization}}$** | $123.8$ | $0.5$ | $\Delta\chi^2_{\text{pol}} = 123.3$ |
-| **$\chi^2_{\text{joint}}$** | $\mathbf{123.8}$ | $\mathbf{0.5}$ | $\mathbf{\Delta\chi^2_{\text{joint}} = 123.3}$ |
-| **Conditional toy comparison** | \(\Delta\chi^2_{\rm pol}=123.3\) | **Global minimum** | **Not an experimental exclusion** |
-
----
-
-## Conditional branching-ratio sensitivity check
-
-In harmonic wobbling theory (Frauendorf & Dönau 2014), the wobbling phonon $n_w = 1$ (Band 3) is a collective excitation of the entire triaxial rotor with respect to the yrast band $n_w = 0$ (Band 1).
-- Decay from Band 3 to Band 1 is an in-family phonon transition with large collective $B(E2) \sim 30\text{--}50\text{ W.u.}$;
-- Decay from Band 3 to the unfavored signature partner band (Band 2) corresponds to a cross-family transition with no phonon change, and is forbidden or heavily suppressed ($B(E2) \approx 0$).
-
-Lv et al. (PLB 824) measured the branching ratio between the decay to the yrast band ($747\text{ keV}$) and the decay to the signature partner band ($526\text{ keV}$):
-$$\frac{B(E2; 747\text{ keV}, \text{Band 3} \to \text{Band 1})}{B(E2; 526\text{ keV}, \text{Band 3} \to \text{Band 2})} = \mathbf{0.7^{+0.7}_{-0.5}}$$
-
-The ratio is of order unity, but the source does not provide a partner-resolved
-absolute matrix-element measurement with a complete covariance and denominator
-multipolarity contract. It therefore supplies a conditional sensitivity check
-against a simple wobbling interpretation; it does not prove identical
-single-particle matrix elements or establish a unique signature-partner identity.
-
----
-
-## Epistemic Lessons & Prospectus Resolution
-
-1. **Conditional branch result**: Under the declared toy response, the reported JUROGAM II polarization favors the small-\(\delta\) root over the large-\(\delta\) root. This does not establish a globally profiled experimental exclusion because response, covariance and cross-acquisition lineage remain unresolved.
-2. **Methodological lesson**: Directional angular distributions (\(a_2,a_4\)) or DCO-like ratios alone can retain a quadratic dual-root degeneracy; independent polarization or conversion-electron information can reduce that ambiguity when its response contract is available.
-3. **Artifact Provenance**:
-   - Verification script: `system/scripts/pr135_common_response_likelihood_audit.py`
-   - Output data: `outputs/l3/pr135-common-response/pr135_common_response_likelihood_results.json`
-
+# ¹³⁵Pr 747 keV 跃迁的偏振输入核对与旧联合检验撤回
 
 ## Research Trigger
 
-源于在束谱学实验数据拟合中对多极混合比、能带结构与集体激发模式的判决需求。
+2026-12-28 回查 [[book-hamilton-electromagnetic-interaction]] 式 (15.12) 的符号时发现，本页旧算例同时混淆了计数不对称度与辐射偏振度、单线混合的相干项和两次实验的输入。撤回原先据此给出的选根和显著性结论。问题涉及带 3 到带 1 的 $17/2^-\to15/2^-$ 跃迁。
 
 ## Grounded Evidence
 
-基于已归档的同行评议文献能级纲图、角分布系数与直接寿命测量数据。
+### 各实验报告的量
+
+| 文献与装置 | 能量（keV） | 原始文献所列观测量 | 文献给出的混合比 |
+| --- | ---: | --- | --- |
+| Matta 等，Gammasphere 与 INGA | 747.0 | INGA 给出不对称度 $A=+0.047(12)$ | Gammasphere 角分布分析给出 $-1.24(13)$ |
+| Lv 等，JUROGAM II | 747.3 | $A_p=+0.006^{+0.012}_{-0.019}$，$P=+0.04^{+0.08}_{-0.13}$，$R_{ac}=0.37(4)$ | 联合分析给出 $-0.47^{+0.09}_{-0.22}$ |
+
+两行按初末态和支路配对。Matta 的两个阵列承担不同测量。Lv 的 $A_p$ 与 $P$ 来自同一批计数，在联合拟合中只使用其中一层。详见 [[matta-2015-transverse-wobbling-135pr]] 第 2–4 页图 2、3 和表 I，[[lv-2022-evidence-against-wobbling-135pr]] 第 3 页图 2、表 1 及补充材料第 1 页式 (2)、第 5 页表 1。
+
+Lv 图 2(a) 在旧角分布上比较的混合比为 $-1.24$ 和 $-0.64$。图 2(b) 的 $-0.47$ 来自新测的 $P$ 和 $R_{ac}$。[[sensharma-2026-evolution-chirality-transverse-wobbling-135pr]] 第 14 页图 12 在固定 $\sigma/I=0.2$ 的角分布分析中偏好大模解。该图沿用以往数据，须保留其取向假设和谱系。三方数据的对应见 [[135pr-mixing-branch-input-contract]]。
+
+### 从 $A_p$ 核对 $P$
+
+Lv 补充材料用 $a(E)=N_\parallel^0/N_\perp^0$，无偏振源几何参数取本次实验值。辐射的电场方向与康普顿散射方向的差值次序相反。
+
+$$
+\begin{aligned}
+A_p&=\frac{a(E)N_\perp-N_\parallel}{a(E)N_\perp+N_\parallel}=Q(E)P,\\
+P&=\frac{W_\parallel-W_\perp}{W_\parallel+W_\perp}.
+\end{aligned}
+$$
+
+取 [[herzan-2015-193bi-spectroscopy]] 第 10 页图 4 的灵敏度拟合中心值，$E$ 按 keV 取数，$x=E/511$，
+
+$$
+Q(E)=\frac{1+x}{1+x+x^2}\left(0.42-1.9\times10^{-4}E\right).
+$$
+
+在 747.3 keV，$Q=0.148787$，$A_p/Q=0.04033$。固定 $Q$ 后，两侧误差分别为 $0.012/Q=0.08065$ 和 $0.019/Q=0.12770$，舍入得到主文的偏振度及其误差。这个核对只检验量的身份与精度。标定参数的协方差及门谱的统计关联仍需原始输入。
 
 ## Provisional Reasoning
 
-综合微观推转模型与唯象转子动力学进行参数反演与理论对账。
+### 旧检验的错误及影响
+
+1. 历史脚本把角分布模型的三个常数设为 $0.010,0.575,0.080$，并用 $a_2=-0.42$ 构造 $-1.83,-0.47$ 两个候选。两者在这个人为选定的二次式上给出的角系数舍入后相同，无法由此推断完整 Gammasphere 角分布的分辨率。原稿还将该线误标为正宇称。
+2. 旧稿直接把计数差和比写成 $P$，又在电场强度之比上除以 $Q$，颠倒了响应关系。旧脚本设定的 $P=-0.21(4)$ 与 Lv 主文表 1 的 747.3 keV 行冲突。
+3. 旧脚本将两个经验常数按 M1、E2 辐射份额平均。旧文字又多除了一次 $1+\delta^2$。两者均丢失相干项。单线响应须同时使用普通角分布和偏振项。以 $M1+E2$ 为例，$a'_2=a_2/2-4B_2\delta F_2(12)/[3(1+\delta^2)]$，$a'_4=-a_4/12$。见 [[jones-2002-calibration-compton-polarimeters]] 式 (7) 和 [[gamma-ray-linear-polarization]]。实测还须核对门方向和接受度。
+4. 历史输出的 $\Delta\chi^2=122.3$、旧表转写的 $123.3$ 及 $11.1\sigma$ 全部撤回。保留它们仅为定位错误的派生结果。修正单个 $P$ 数值仍无法恢复跨实验联合似然。
+
+### 文献对带结构的解释
+
+Matta 等结合角分布和 INGA 不对称度支持横向摆动解释。Lv 等的联合结果对应约 $82\%$ 的 M1 辐射份额。其 747.3 keV 偏振度的不确定区间跨零，正的中心值本身无法选择大模解。Lv 等另在第 3 页给出 $B(E2;747)/B(E2;526)=0.7^{+0.7}_{-0.5}$，据此质疑简单单声子解释。该比值依赖分支强度和多极性，补充材料表 1 中 526.2 keV 行缺少独立的 $R_{ac}$ 和偏振约束。该组证据仍允许检验多种微观解释。
+
+---
+
+## 历史计算定位
+
+以下文件记录撤回前的假设及其计算结果。
+
+- `system/scripts/pr135_common_response_likelihood_audit.py` 第 36–53、61–67、92–103 行
+- `outputs/l3/pr135-common-response/pr135_common_response_likelihood_results.json` 的 `angular_distribution_input`、`polarization_input` 和 `statistical_verdict`
 
 ## Assumptions
 
-假定核芯转动满足三轴水动力学惯量层级，准粒子在形变场中绝热解耦。
+同一跃迁的混合比可在统一相位后共同检验。各次实验的取向、几何、门选择和标定应分别建模。
 
 ## Competing Explanations
 
@@ -157,19 +86,19 @@ single-particle matrix elements or establish a unique signature-partner identity
 
 ## Transfer Conditions
 
-跨质量区迁移需重新标定单粒子费米面深度、配对能隙与核芯刚性。
+跨阵列传递前核准 $A$、$P$、$Q$ 的定义、上游门布居、相对效率和背景处理。
 
 ## Failure Conditions
 
-若缺乏高精度康普顿线偏振排他测量或绝对寿命反演，单一混合比拟合结论失效。
+若只给出汇总表或图中的拟合分支，缺少逐角净峰、门谱和标定协方差，就无法重建完整跨实验计数检验。
 
 ## Falsification or Reverse Tests
 
-通过两体绝对电磁矩阵元与 KSH 选择定则进行严格无公度可证伪性检验。
+先用无偏振样本检查 $A=0$，再核对同一实验的 $A_p/Q$ 能否恢复 $P$。以实测几何和布居分别计算候选的角分布与两条正交强度，检查每组观测对分支的分辨能力。
 
 ## Open Questions
 
-高自旋带交叉后是否发生非绝热退耦以及偶偶核芯三轴柔软度演化规律。
+需补齐不同实验的门条件、逐角计数、取向约束与标定协方差，才能量化共同混合比的兼容范围。
 
 ## Human Review
 
@@ -178,3 +107,5 @@ single-particle matrix elements or establish a unique signature-partner identity
 ## Promotion or Rejection History
 
 2026-11-04: 完成微观证据链形式化与章节审计，维持 provisional 状态。
+
+2026-12-28 依据原文表格、方向门和偏振响应，撤回旧双根对照与联合显著性。保留文献本身的不同解释。

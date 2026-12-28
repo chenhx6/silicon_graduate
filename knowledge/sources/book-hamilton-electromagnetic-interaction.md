@@ -32,11 +32,11 @@ tags: [bk-parameters, ak-coefficients, f-coefficients, u-coefficients, mixing-ra
 
 | ID | 陈述与物理内容 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
-| HAM-1 | 定向核态张量与光子角分布展开：定向核态发射光子的角分布表象为 $W(\theta) = 1 + A_2 P_2(\cos\theta) + A_4 P_4(\cos\theta)$，其中各向异性展开系数分解为初态统计取向张量 $B_k(I_i)$ 与跃迁多极几何因子 $R_k(L L' I_i I_f)$ 的乘积。 | model-result | direct | Ch. 12, pp. 505–550 | false |
+| HAM-1 | 轴对称、正负投影等布居的偶极与四极混合辐射，点探测角分布的展开系数为 $a_k=B_k(I_i)A_k(\gamma)$。普通方向系数 $F_k(LL';I_f,I_i)$ 最后一个自旋是发射初态。 | model-result | direct-original-page-check | 第 12 章印刷第 539、542 页，式 (12.168)、(12.170)、(12.184)–(12.185) | false |
 | HAM-2 | 未观测中间辐射以去取向系数 U_k 传递统计张量；混合辐射按各多极辐射强度加权，U_0=1，多步传播为各步 U_k 连乘。U_k 不是直接修改 Gaussian 宽度 sigma 的函数，也不能笼统断言所有张量/角分布都逐步变弱；理想伸展级联有各射线角分布相同的条件结果。 | model-result | direct-original-page-check | Ch.12 §5.2.2, printed552/PDF563 Eqs12.209–12.213; printed553/PDF564 Eq12.219 | false |
 | HAM-3 | 固定自旋序列、布居、方向和电场参考轴，将相同阶数的电、磁成分互换并保持同一有符号幅比时，两个正交分量互换，线偏振度反号。对称等布居可给出零偏振。 | model-result | direct-original-page-check | 第 12 章式 (12.192)、(12.198)，第 15 章式 (15.9) 和 (15.15) | false |
-| HAM-4 | 多极混合比 $\delta(E2/M1)$ 有理二次方程双实数根退化：单角分布测量中 $A_k(\delta)$ 是关于 $\delta$ 的二次有理函数，数学上必然产生两个实数根，唯有联合线偏振或内转换测量方可打破退化。 | model-result | direct | Ch. 14, pp. 600–615 | false |
-| HAM-5 | 在束反应取向度参数 $\sigma/I$ 校准与多极混合比 $\delta$ 联合自洽提取：阐明高斯子状态分布 $P(m) \propto \exp(-m^2/2\sigma^2)$ 衰减因子 $\alpha_k(I, \sigma) = \rho_{k0}(I, \sigma)/\rho_{k0}(I, \sigma=0)$；基于同级联已知纯 $E2$ 跃迁先期标定 $\sigma/I \approx 0.30 - 0.45$，再反演未知跃迁角分布系数 $a_k = \alpha_k Q_k A_k(\delta)$，彻底消除假设经验取向度导致的 $30\%$ 混合比系统偏差。 | method/formalism | direct | Ch. 12, pp. 520–545; Ch. 14, pp. 580–605 | false |
+| HAM-4 | 固定取向时，单个角分布系数反解实混合比可产生两支。能否由偏振区分，取决于两支的正交强度比。 | model-result | derived | 第 12 章式 (12.184)–(12.185)、(12.198)，反例见下 | false |
+| HAM-5 | 高斯磁子态布居是一种初态模型。以实际布居算 $B_k$，或将完全取向下的展开系数乘 $B_k/B_k^{\mathrm{ref}}$，二者等价的前提是同一非零参考张量。 | method/formalism | cross-source-derivation | 第 12 章印刷第 521 页式 (12.80)–(12.81)，Der Mateosian 与 Sunyar 第 392–394 页式 (3)–(6) | false |
 
 ## 专著概况与定位
 
@@ -45,10 +45,7 @@ tags: [bk-parameters, ak-coefficients, f-coefficients, u-coefficients, mixing-ra
 ## 核心章节精要与物理内容
 
 ### Chapter 12: Directional Distributions and Correlations of Radiation（角分布与角关联理论）
-- **定向态取向参数 $B_k(I)$ 与跃迁系数 $A_k$**：
-  发射光子的空间角分布表达为：
-  $$W(\theta) = 1 + A_2 P_2(\cos\theta) + A_4 P_4(\cos\theta)$$
-  其中系数 $A_k = B_k(I_i) \cdot R_k(L L' I_i I_f)$。在熔合蒸发反应中，$m$ 态布居近似为高斯分布 $P(m) \propto \exp(-m^2 / 2\sigma^2)$，取向参数 $B_k$ 由自旋取向展宽 $\sigma / I$ 唯一确定。
+- **定向态取向张量和跃迁系数**。用 $a_k$ 记归一化角分布的展开系数。轴对称、正负投影等布居时，单线偶极与四极混合给出 $W(\theta)=1+a_2P_2(\cos\theta)+a_4P_4(\cos\theta)$。点探测时 $a_k=B_k(I_i)A_k(\gamma)$。固定自旋并选用高斯初态模型后，可由 $w(M)\propto\exp[-M^2/(2\sigma^2)]$ 求 $B_k$。已知有上游馈入时还需传播布居。
 - **中间未观测跃迁的去取向 $U_k$ 系数**：
   若级联经过未观测跃迁 $I_1 \to I_2$，则取向衰减为 $B_k(I_2) = B_k(I_1) U_k(I_1 I_2 L)$。
 
@@ -61,10 +58,13 @@ P(\theta)=\frac{W_\parallel-W_\perp}{W_\parallel+W_\perp}
 =\frac{N_\perp-N_\parallel}{Q(N_\perp+N_\parallel)}.
 $$
 
-- **混合比 $\delta$ 的数学双根退化（Dual Root Degeneracy）**：
-  由于 $A_2$ 是关于 $\delta$ 的二次有理分式：
-  $$A_2(\delta) = \frac{F_2(L L I_f I_i) + 2\delta F_2(L L' I_f I_i) + \delta^2 F_2(L' L' I_f I_i)}{1 + \delta^2}$$
-  给定一个实验测量的 $A_2$ 值，必然存在**两个实数根** $\delta_1$ 与 $\delta_2$（通常一个大根对应 $E2$ 占优，一个小根对应 $M1$ 占优）。若仅有未极化的方向角分布，存在绝对不可克服的数学双根退化；唯有引入线偏振测量或高精度的自旋对齐门控，方可打破退化！
+- **混合比的候选解**。采用上述归一化，跃迁的二阶系数为
+
+  $$
+  A_2(\gamma)=\frac{F_2(11)+2\delta F_2(12)+\delta^2 F_2(22)}{1+\delta^2}.
+  $$
+
+  由 $a_2=B_2 A_2$ 反解时，有限实根的个数取决于首项系数和判别式。两个候选能否分开须比较各自的 $a_4$ 和偏振预测。[[pado-precision-20261203-source]] 第 2 页给出 $1\to1$ 在两者上都重合的情形。
 
 
 ## Bibliographic Record
@@ -175,3 +175,9 @@ a'_2=\frac{\eta B_2}{1+\delta^2}
 $$
 
 原书第 717 页指定 $M1+E2$ 取 $\eta=+1$、$E1+M2$ 取 $\eta=-1$。若系数已含 $\eta$，代入 (15.14) 时去掉式前的 $\pm$。对 $1\to0$、只布居 $M=0$，在 $90^\circ$ 处，纯 M1 与 E1 应分别给 −1 和 +1，重复乘号会给出两个 −1。直接从分量检验三项乘数与纯多极极限的算例见 [[multipolelm-illustrated-20261227]] 第 15–16 页。
+
+## 2026-12-28 交叉核验与摘要修正
+
+[[longfellow-2026-gretina-energy-ordering-polarization]] 第 2 页式 (10) 下方给出三项二阶代换 $1/2,-1/6,1/2$。配上式 (3) 的交叉项系数 2，得到上式。[[jones-2002-calibration-compton-polarimeters]] 第 454 页式 (7) 化简到相同的 $a'_2,a'_4$。直接计算式和实验计数约定见 [[gamma-ray-linear-polarization]]。
+
+旧摘要 HAM-4 将二次关系误写为必有两实根，HAM-5 将示意取向宽度和固定偏差幅度当作通例。依上面的反例和 [[der-mateosian-sunyar-1974-attenuation-coefficients]] 的原表定义，已撤回这两项推断。

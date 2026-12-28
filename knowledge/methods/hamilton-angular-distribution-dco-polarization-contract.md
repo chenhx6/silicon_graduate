@@ -23,9 +23,7 @@ sources: [book-hamilton-electromagnetic-interaction, book-wu-nuclear-experiment-
 ## Inputs and Assumptions
 
 1. **轴对称定向输入**：在非极化束流、出射粒子未观测或具有绕束流轴圆柱对称的探测几何下，初态定向可由统计张量 $B_k(I_i)$ 描述；反应机制或库仑激发计算提供其取值。
-2. **角分布模型**：
-   $$W(\theta)=1+A_2P_2(\cos\theta)+A_4P_4(\cos\theta),$$
-   其中 $A_k$ 由初态定向张量与跃迁多极几何系数 $R_k(LL'I_iI_f)$ 共同决定。
+2. **角分布模型**。对正负投影等布居的偶极与四极混合辐射，点探测角分布为 $W(\theta)=1+a_2P_2(\cos\theta)+a_4P_4(\cos\theta)$。取 $a_k=B_k(I_i)A_k(\gamma)$，$A_k$ 由普通方向系数 $F_k(LL';I_f,I_i)$ 与带号振幅比构成。
 3. **DCO 几何**：两条级联 $\gamma$ 射线的方向由实验室系中 $(\theta,\phi)$ 指定；DCO 系数依赖探测器固定角度、级联顺序、自旋和多极性，不能只写成一个与几何无关的常数。
 4. **Compton 极化响应**：线偏振由相差 $90^\circ$ 的散射计数估计，极化灵敏度 $Q(E_\gamma)$ 与散射体、吸收体、散射角和效率共同决定。
 
@@ -33,9 +31,11 @@ sources: [book-hamilton-electromagnetic-interaction, book-wu-nuclear-experiment-
 
 1. **DCO 角关联的几何化表达**：当某一探测器方向固定在 $90^\circ$、$180^\circ$ 或特定环角时，广义方向角关联可化为剩余角度的 Legendre 展开，为 ADO/DCO 比值建立可复核的几何输入。
 2. **线偏振与电磁多极性**。Twin 式 (15.9) 以电场平行减垂直定义偏振度。按第 12 章的发射约定，角分布取 $+2\delta F_2(12)$，则 (15.12) 括号内三项的乘数应为 $+1/2,-1/3,+1/2$。若已在两阶偏振系数内取电磁号，求偏振度时只用式 (15.14) 的分式。推导和原印式见 [[book-hamilton-electromagnetic-interaction]] 及 [[multipolelm-illustrated-20261227]] 第 15–16 页。
-3. **Compton 极化测量的响应公式**：
-   $$P_\mathrm{exp}(\theta)=\frac{N_\perp-a_\mathrm{geom}N_\parallel}{Q(E_\gamma)[N_\perp+a_\mathrm{geom}N_\parallel]},$$
-   其中 $a_\mathrm{geom}$ 由无偏振标准线校准，$Q$ 不能被默认设为理想值。
+3. **Compton 偏振测量**。Twin 式 (15.16) 对两方向效率已均衡的计数给出散射不对称度与 $Q$ 的关系。按 [[miller-2007-sega-polarization]] 第 714 页式 (1)–(6) 令 $a_{\mathrm{geom}}=N_\perp^0/N_\parallel^0$，上标 0 指无偏振源。用同一几何标定的灵敏度 $Q$，有
+
+   $$
+   P_{\mathrm{exp}}(\theta)=\frac{N_\perp-a_{\mathrm{geom}}N_\parallel}{Q(E_\gamma)[N_\perp+a_{\mathrm{geom}}N_\parallel]}.
+   $$
 4. **统计和系统误差预算**：角分布拟合中的净峰计数应包含峰、本底和随机扣除的方差；相对效率、束流能量、靶厚、各向异性和未知定向参数会引入系统误差。Hamilton 给出的示例表明即使每个角度约有千计数，$a_2/a_4$ 误差仍可能达到数个百分点。
 5. **固定混合比扫描而非盲目非线性拟合**：由于混合比出现在非线性项中，实践上可对 $\arctan\delta$ 网格扫描，在每个网格点线性拟合定向参数，再比较 $\chi^2$ 或等价统计量。
 

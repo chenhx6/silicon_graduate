@@ -3,7 +3,7 @@ type: research-note
 title: "奇奇核手征—摆动复合模式与签名倒转的微观鉴别判据"
 aliases: [chiral-wobbling-composite-modes-vs-signature-inversion, chiral wobbling vs signature inversion, Day27 composite modes]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
@@ -27,9 +27,7 @@ tags: [chirality, wobbling, signature-inversion, composite-modes, odd-odd-nuclei
    - **手征双重带（Chiral Doublets，$^{74}\text{Br}$ B1 与 B2）：** 两带展现出严格同相位的交错特征（$S_1(I) \approx S_2(I)$），两带间能量间距 $\Delta E_{\text{chiral}}(I) = E_2(I) - E_1(I)$ 随自旋平滑单调收缩（计算显示在 $^{74}\text{Br}$ 中从 $I=6$ 时的 $349.9\text{ keV}$ 持续下降至 $I=12$ 时的 $42.0\text{ keV}$），不发生符号震荡；
    - **摆动声子激发（Wobbling Phonon，$^{74}\text{Br}$ B3）：** B3 作为单声子激发，相对 B1 始终保持严格为正的声子能量（$\hbar\omega_w = 634.9 \to 902.6\text{ keV}$）。
 
-2. **带间多极性与偏振符号的排他性鉴别：**
-   - **签名倒转与手征伴带跃迁：** 带间 $\Delta I = 1$ 连接受磁偶极选择定则支配，以强 $M1$ 跃迁为主（混合比 $|\delta| \ll 1.0$，线偏振度 $P < 0$）；
-   - **摆动声子跃迁（$^{74}\text{Br}$ B3 $\to$ B1）：** 摆动微振动本质为核电荷四极振荡，带间 $\Delta I = 1$ 跃迁表现为电四极 $E2$ 优势辐射；Guo 2024 实验测定 $8^+ \to 7^+ (\delta=-1.1)$、$9^+ \to 8^+ (\delta=+3.1)$ 与 $10^+ \to 9^+ (\delta=+8.0)$，高自旋光子 $E2$ 份额高达 $90.6\% - 98.5\%$，且实测线偏振 $P > 0$，排他性排除了 B3 作为非手征签名伴带的可能。
+2. **带间多极性与偏振**。[[guo-2024-chiral-wobbler-74br]] 补充材料第 2 页表 I 的 B3 到 B1 四条连接线按 600.3、815.3、1155.6、1266.8 keV 排列，偏振依次为 $+0.06(9)$、$+0.19(19)$、$-0.11(36)$、$-0.07(20)$。最后两条的混合比中心值 $+3.1,+8$ 对应 E2 辐射份额约 $90.6\%,98.5\%$。两条偏振的误差范围均含零。作者的模式解释还使用角分布、寿命和粒子转子模型。
 
 3. **内禀四极矩比值 $Q_0$ 测试（Petrache 2006 反例）：**
    - 手征双重带的第一性几何要求是两带具有完全相同的内禀四极形变：$Q_{0,1} / Q_{0,2} = 1.0 \pm 0.15$；
@@ -61,18 +59,18 @@ tags: [chirality, wobbling, signature-inversion, composite-modes, odd-odd-nuclei
 ## Transfer Conditions
 
 1. 确认奇奇核具有手征性必须同时满足：(a) 双带能级平滑逼近简并（$\Delta E \to 0$）；(b) 两带交错函数同相（$S_1(I) \approx S_2(I)$，无倒转翻转）；(c) 内禀四极矩相等（$Q_{0,1}/Q_{0,2} = 1.0 \pm 0.15$）；(d) 相互连接由 $M1$ 占优；
-2. 确认复合摆动激发必须同时测得：(a) 带间跃迁由电四极 $E2$ 占优（$|\delta| > 1.0, P > 0$）；(b) 能量位移 $\hbar\omega_w > 0$；(c) 四极形变与母带自洽。
+2. 复合摆动解释需逐线比较角分布、偏振、能量和电磁强度。计算偏振时保留多极相干项及取向，见 [[gamma-ray-linear-polarization]]。
 
 ## Failure Conditions
 
 1. 在未进行 $Q_0$ 绝对寿命测量的前提下，单凭能级近简并宣称手征双重带的结论失效（Petrache 2006 反例）；
-2. 若带间连接表现为强烈 $M1$ 跃迁（$P < 0$），却将伴带指认为摆动声子激发的推论失效；
+2. 若由正负号直接推断 M1 或 E2 份额，或把混合比派生的份额当作独立的绝对强度，结论需重新检查。
 3. 若交错函数 $S(I)$ 随自旋发生正负变号，却忽视签名倒转机制的结论失效。
 
 ## Falsification or Reverse Tests
 
 1. **反证检验（134Pr 假手征证伪）：** Petrache 2006 实验测得 $Q_{0,1}/Q_{0,2} = 2.0(4)$，与手征双重带要求相悖，排他性证伪了 $^{134}\text{Pr}$ 的基态手征伙伴假说；
-2. **偏振极性逆向反证：** 在 $^{74}\text{Br}$ B3 $\to$ B1 跃迁中，若实测偏振度为负（$P < 0$），则其摆动声子解释被立即推翻。实际测得 $P > 0$ 且 $\delta = +3.1, +8.0$ 反向确认了其 $E2$ 摆动本性。
+2. **偏振反检**。旧稿把后两条线写作实测正偏振，原表给出负的中心值。检验两种混合比分支时应分别预测同一几何下的 $(P,R_{\mathrm{ADO}})$，再与实验误差范围比较。
 
 ## Open Questions
 
@@ -93,3 +91,4 @@ tags: [chirality, wobbling, signature-inversion, composite-modes, odd-odd-nuclei
 ## Promotion or Rejection History
 
 - 2026-10-29：基于 $^{74}\text{Br}$ 与 $^{134}\text{Pr}$ 一手实验原件，首次系统建立了奇奇核中手征双重带、摆动声子激发与签名倒转三者的全套微观可观测鉴别判据矩阵，闭合了方法学伪简并边界。
+- 2026-12-28 依据 Guo 等补充材料表 I 纠正两条偏振符号，撤回据此排除其他解释的结论。

@@ -3,7 +3,7 @@ type: source
 title: "Calibration of Compton Polarimeters"
 aliases: [Jones 2002 Compton polarimeter calibration, Compton polarimeter sensitivity calibration]
 created: 2026-07-13
-updated: 2026-11-27
+updated: 2026-12-28
 status: active
 review_status: human-reviewed
 source_type: method-formalism-article
@@ -49,14 +49,14 @@ The paper writes the angular dependence of physical gamma-ray linear polarizatio
 | ID | Claim | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
 | J02-1 | The paper motivates calibration for new multi-pixel strip and tracking detectors because earlier Compton-polarimeter reactions may not extend to low-energy gamma rays and large effective solid angles. | method-boundary | direct | Abstract; p.452, Sec.1 | false |
-| J02-2 | Physical linear polarization is defined as `P(theta) = [W(theta,phi=0)-W(theta,phi=90)]/[W(theta,phi=0)+W(theta,phi=90)]`, with `-1 <= P <= 1` and `P=0` for an unpolarized gamma ray. | method/formalism | direct | p.453, Eq. (1) | false |
+| J02-2 | For the electric-field angle xi, physical linear polarization is defined as `P(theta) = [W(theta,xi=0)-W(theta,xi=90)]/[W(theta,xi=0)+W(theta,xi=90)]`, with `-1 <= P <= 1` and `P=0` for an unpolarized gamma ray. | method/formalism | direct | p.453, Eq. (1) | false |
 | J02-3 | The experimentally inferred polarization is `P_E(theta) = A/Q(Egamma)`, where `A=[N(theta,phi=90)-N(theta,phi=0)]/[N(theta,phi=90)+N(theta,phi=0)]` is the experimental asymmetry and `Q` is the polarimeter sensitivity. | method/formalism | direct | p.453, Eqs. (2)-(3) | false |
 | J02-4 | `Q` can be estimated from the Klein-Nishina Compton cross section and depends on the Compton scattering angle; strip or tracking analysis can restrict the accepted scatter-angle range. | method/formalism | direct | p.453, Sec.2 and Fig.1 discussion | false |
 | J02-5 | For a pure E2 calibration transition, `P(90 degrees)=(3a2+1.25a4)/(2-a2+0.75a4)`, with `a2` and `a4` obtained from angular-distribution coefficients that depend on magnetic-substate populations and radiation geometry. | method/formalism | direct | p.454, Eqs. (4)-(6) | false |
 | J02-6 | The 197-keV E2 transition in 19F is used as a practical example: the paper quotes `P(90 degrees)=0.23(6)`, measured `A=0.077(8)` and inferred `Q=0.34(9)`. | calibration-observation | direct | p.454, Sec.3, case (a) | false |
 | J02-7 | The same example shows that limited counts can give about 30% statistical uncertainty in `A` and consequently in `Q`; a larger known polarization would produce a larger asymmetry for the same detector. | method-boundary | direct | p.454, Sec.3, cases (a)-(b) | false |
-| J02-8 | For mixed quadrupole/dipole transitions, the polarization expression contains the interference factor `delta/(1+delta^2)` and uses the Rose-Brink sign convention; the paper identifies the plus branch with E2/M1 and the minus branch with M2/E1 in its notation. | method/formalism | direct | pp.454-455, Eq. (7) | false |
-| J02-9 | A pure dipole transition has `\|P(theta)\|=1` for all angles except the beam-axis limit when `a2=-1`; the paper associates this with a maximum-alignment `w(0)=1` state before a `1 -> 0` dipole transition. | method-boundary | direct | p.455, Eq. (8) and following paragraph | false |
+| J02-8 | For mixed quadrupole/dipole transitions, the polarization expression contains the interference factor `delta/(1+delta^2)` and uses the Rose-Brink sign convention; the paper identifies the plus branch with E2/M1 and the minus branch with M2/E1 in its notation. | method/formalism | direct | p.454, Eq. (7) | false |
+| J02-9 | A pure dipole transition has `\|P(theta)\|=1` for all angles except the beam-axis limit when `a2=-1`; the paper associates this with a maximum-alignment `w(0)=1` state before a `1 -> 0` dipole transition. | method-boundary | direct | p.454, Eq. (8) and following paragraph | false |
 | J02-10 | A pure quadrupole transition has the analogous special full-polarization condition for `a2=5/7` and `a4=-12/7`, associated with maximum alignment before a `2 -> 0` transition. | method-boundary | direct | p.455, Eq. (9) and following paragraph | false |
 | J02-11 | The paper discusses high-polarization calibration choices including particle-induced reactions, alpha decay, Coulomb excitation and selected 227Th -> 223Ra gamma rays; it stresses that known a priori polarization is preferable to relying only on a low-polarization angular-distribution inference. | calibration-method | direct | pp.455-457, Secs.5-6 and Table 1 | false |
 | J02-12 | Relative efficiency can be checked with a geometry in which `P(0)=0` and `A=0`, or with two detector configurations related by a 90-degree rotation so that crystal/electronics differences cancel in a product of count ratios. | calibration-method | direct | p.458, Sec.7, Eqs. (10)-(12) | false |
@@ -161,3 +161,15 @@ Ref12书目已外核为G.D.Jones/P.A.Butler/T.H.Hoare/P.M.Jones，*EPJ A*2,129�
 ## 2026-11-27 — 馆藏原件与覆盖核对
 
 PDF 2–3 定义 P=A/Q(Eγ)，¹⁹F 197 keV 参考给 Q≈0.34。PDF 4–5 指定纯 E2 在零强度观测方向不形成点探测标定。PDF 6 Table 1 的 ²²³Ra 314.78 keV 两行须按母态 376.28/445.00 keV 区分；理论 P(90°) −0.94/+0.96 与 Ref. 12 的实验角系数分列。
+
+## 2026-12-28 电场角和混合项
+
+J02-2 旧转录将电场角写作 $\phi$。印刷第 453 页图 1 及式 (1)–(3) 以 $\xi$ 表示电场方位，以 $\phi$ 标散射计数方位。两者作差的次序相反。纯极限还要检查观察方向上的总强度，参见 J02-16。
+
+按第 454 页式 (7)，令 $C=\sum_{M_1\ge0}w(M_1)\rho_2(J_1M_1)R_2(12J_1J_2)\delta/(1+\delta^2)$，沿用原文合并正负投影的记号。分母为两倍归一化角分布。提取总电磁号后，分子的二阶部分为 $(3a_2-8C)\sin^2\theta$。换为 [[gamma-ray-linear-polarization]] 的发射约定，保留整个带号乘积，$C=B_2 F_2(12)\delta/(1+\delta^2)$。因此
+
+$$
+a'_2=\eta\left(\frac{a_2}{2}-\frac{4C}{3}\right).
+$$
+
+$a_2/2$ 已含 $+C$，展开后干涉项为 $-\eta C/3$。四阶部分用 $\sin^2(2\theta)=4\sin^2\theta\cos^2\theta$ 化为 $\tfrac54 a_4(1-7\cos^2\theta)\sin^2\theta$，即 $a'_4=-\eta a_4/12$。这是将原式换成讲义记号的代数核对。

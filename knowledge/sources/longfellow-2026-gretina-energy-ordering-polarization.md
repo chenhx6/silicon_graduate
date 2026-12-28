@@ -3,7 +3,7 @@ type: source
 title: "In-Beam Angular Distribution and Linear Polarization Measurements with GRETINA Using a Simple Energy-Ordering Approach"
 aliases: [Longfellow 2026 GRETINA polarization, GRETINA energy-ordering polarimetry]
 created: 2026-07-13
-updated: 2026-07-13
+updated: 2026-12-28
 status: active
 review_status: human-reviewed
 source_type: in-beam-method-article
@@ -50,6 +50,8 @@ Longfellow et al. combine laboratory-frame angular distributions with GRETINA Co
 - GRETINA was treated as independent crystals with no addback for this analysis. Interaction points were ordered by energy rather than selected with a full tracking figure of merit; the highest-energy point was taken as the first interaction point.
 
 ## Key Results
+
+阅读 L26-15 时请同时查 L26-19。第 7 页附录例句和第 8 页表 3 对 $\Delta J=0$ 的 E1+M2 小混合极限给出了相反符号，下面的旧例句只记录原文表述。
 
 | ID | Claim | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
@@ -201,3 +203,16 @@ Morse已实际取得/读完13页author preprint，见[[morse-2022-gretina-polari
 ## 2026-11-21 — Measured asymmetry and conditional branch choice
 
 The published 10-page article was checked. Its \(^{25}\mathrm{Na}\) 1041-keV angular distribution allows Rose–Brink \(\delta=0\) or \(-0.85\). Table 2 reports \(A_0=0.043(8)\), with calculated values \(+0.021\) and \(+0.002\) for the two candidates in the stated analysis. The authors favor the zero solution and discuss sensitivity to the alignment width. This is angle-distribution-plus-Compton-asymmetry evidence. Appendix Fig. 7 separately assumes \(\sigma/J_i=0.3\) to illustrate the effect of \(\Delta J\) and mixing on the signs of the observables.
+
+## 2026-12-28 单线偏振系数的逐项核对
+
+第 2 页式 (10) 下方直接列出
+
+$$
+\begin{aligned}
+R'_2(11)&=\tfrac12 R_2(11), & R'_2(12)&=-\tfrac16 R_2(12),\\
+R'_2(22)&=\tfrac12 R_2(22), & R'_4(22)&=-\tfrac1{12}R_4(22).
+\end{aligned}
+$$
+
+式 (3) 的交叉项是 $2\delta R_2(12)$，代换后即 $-\delta R_2(12)/3$。这给出 [[book-hamilton-electromagnetic-interaction]] 式 (15.12) 三项相对符号的另一处原文依据。原文使用 Rose–Brink 记号，换成 [[gamma-ray-linear-polarization]] 的发射约定时，连同普通方向系数一起换算带号振幅比，见 L26-21。式 (10) 的整体符号在讲义中已并入 $a'_k$。式 (11) 的商在 $A_2=0$ 时按 L26-26 直接展开。以上各式描述辐射，在第 3 页式 (17) 的调制幅度上还要使用该文的 $Q/2$。

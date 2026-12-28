@@ -3,7 +3,7 @@ type: project
 title: "30天后核结构论文 prospectus"
 aliases: [post-30-day paper prospectus, nuclear-structure paper queue]
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-28
 status: active
 review_status: unreviewed
 project_stage: post-30-day-prospectus
@@ -36,7 +36,7 @@ tags: [paper-prospectus, nuclear-structure, evidence-gate, l3, l4-readiness]
 
 | 优先级 | 候选题目 | 研究核心 | 当前状态 | 最小新增输入 |
 |---|---|---|---|---|
-| P1 | `135Pr` common-response evidence audit | 统一 Matta–Lv–Sensharma 的 `δ` 分支、`P/A`、`R_ac`、取向和谱系，检验 wobbling/chirality/TiP 排序 | L3+ 条件性联合似然审计完成；Gammasphere 纯角分布双根退化（Δχ²=0.000），声明 toy response 下 JUROGAM II 偏振偏好小根（Δχ²=122.3）；不称为实验 11.1σ 排除 | 逐角净峰、sideband、`a(E)`/`Q(E)`、polarization counts、gate acceptance、联合 `Σ` |
+| P1 | `135Pr` common-response evidence audit | 统一 Matta–Lv–Sensharma 的 `δ` 分支、`P/A`、`R_ac`、取向和谱系，检验 wobbling/chirality/TiP 排序 | 已核对 747 keV 的不对称度与偏振度，旧联合显著性已撤回。共同响应仍需各次测量的分支输入 | 逐角净峰、sideband、`a(E)`/`Q(E)`、polarization counts、gate acceptance、联合 `Σ` |
 | P2 | `131Xe` low-spin identity and branch boundary | 2020/2023 逐态对象交叉、795-keV宇称版本、RDCO双根和同母态强度可识别性 | L3 milestone；对象和缺口已固化，未裁决宇称/模式 | 1983 AD/ICE原件或逐线 raw/response、794.8-keV独立宇称判据、882偏振/AD和partner寿命 |
 | P3 | `135Nd/134Pr` partner-resolved absolute EM benchmark | 绝对 `B(E2)`/`B(M1)`、寿命、crossing、γ-softness 与手征/混合竞争解释 | L3/L4 candidate；多条寿命证据已有，矩阵和共同协方差未闭合 | 同一 state mapping 下的完整 EM 矩阵、寿命 producer、feeding/systematic covariance |
 | P4 | Cross-mass octupole evidence ladder | 直接 E3、E1 网络、交替宇称和 PES 形变之间的证据等级与静态/动态边界 | synthesis/data-map candidate；144/146Ba、220Rn/224Ra、208Pb与132Sn已有锚点 | 逐条 primary locator、统一跃迁方向/单位、分支归一、共同系统误差和更多多态 E3 |
@@ -53,7 +53,7 @@ tags: [paper-prospectus, nuclear-structure, evidence-gate, l3, l4-readiness]
 - Matta et al. 2015 ([[matta-2015-transverse-wobbling-135pr]]): Gammasphere/INGA 数据报告若干 E2-rich、大 \(|\delta|\) 连接支和正的偏振不对称，并据此提出 \(n_w=1\) 横向 wobbling 解释；
 - Lv et al. 2022 ([[lv-2022-evidence-against-wobbling-135pr]]): 独立多探测器阵列联合角分布、偏振和 \(R_{ac}\)，对 747、813、450 keV 线给出小 \(|\delta|\) 分支和 M1-dominated 解释；该结果是反方 source interpretation，不能写成无条件排除所有 wobbling；
 - Sensharma et al. 2026 ([[sensharma-2026-evolution-chirality-transverse-wobbling-135pr]]): 重新分析 Gammasphere 历史数据，在固定 $\sigma/I=0.2$ 条件下声称拟合优度偏好大 $\delta$ 解；
-- 135Pr 联合似然比审计研究笔记 ([[pr135-gammasphere-vs-jurogam-joint-likelihood-audit-20261101]]): 在声明的 toy response 下，Gammasphere 角分布对 $\delta_1=-1.83$ 与 $\delta_2=-0.47$ 完全退化（$\Delta\chi^2_{\text{ang}}=0.000$），加入 Lv 报告的 JUROGAM II 偏振值后偏好小根（条件性 $\Delta\chi^2_{\text{joint}}=122.3$）；该结果不是实验 11.1σ，也不独立证明 signature-partner 机制。相对 $B(E2)$ ratio 只作条件性敏感性检查；
+- 2026-12-28 的 [[pr135-gammasphere-vs-jurogam-joint-likelihood-audit-20261101]] 撤回了旧模拟对联合显著性的推断。Lv 的 747.3 keV 线给出 $P=+0.04^{+0.08}_{-0.13}$，$\delta=-0.47^{+0.09}_{-0.22}$ 来自 $P$ 与 $R_{ac}$ 联合分析。Matta 的 747.0 keV 线给出 INGA 不对称度 $A=+0.047(12)$，须另核 $Q$。
 - Chen et al. 2026 贝叶斯转动惯量模型 (accepted record): 仅基于能谱能量约束的 MCMC 条件后验。
 
 ### Competing Hypotheses
@@ -63,14 +63,14 @@ tags: [paper-prospectus, nuclear-structure, evidence-gate, l3, l4-readiness]
 
 ### Minimal New Inputs
 - 逐角净峰计数值、门污染分数（特别是 $747, 771, 800\text{ keV}$ 连接线周围的杂质扣除）；
-- 真实的角分布响应矩阵 $a(E)$ 与线偏振探测灵敏度标定 $Q(E)$；
+- 两组实验的角分布接受度、无偏振源几何校正 $a(E)$ 与偏振灵敏度 $Q(E)$。
 - 原始 Gammasphere 与 Lv22 探测器几何的统一联合误差协方差 $\Sigma$。
 
 ### Response Matrix & Joint Covariance Contract
-必须联合考虑探测器效率、立体角有限角修正因子 $Q_2, Q_4$、门选择的角关联扰动以及多极干涉项的协方差；严禁采用标量误差的高斯平方反比加权。
+各次实验分别处理效率、角接受度、门条件和取向。检验共享校准量及计数重叠对协方差的贡献，同一组 $A_p$ 和由它换算的 $P$ 只纳入一次。
 
 ### Falsifiers (证伪判据)
-若在无预设立场（即放开 $\sigma/I$ 并在 $[0.15, 0.35]$ 全局边际化）且考虑门谱杂质时，Matta 数据与 Lv 数据的联合似然度在 $99\%$ 置信区间内完全不相交，则“单一统一物理态解释”被实验证伪，表明存在未识别的系统性实验效应或杂质污染。
+在逐次实验响应和误差得到约束后，比较共同混合比与分别拟合的结果。对取向范围、门污染和标定做敏感性检验，依实际分支结构校准统计量。
 
 ### Stop Conditions (停止条件)
 在未获得 Gammasphere 原始符合矩阵或各角原始拟合峰面积前，停止生成代理 $L4$ 联合置信区间；不得将模型先验伪造成实验拟合结果。

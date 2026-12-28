@@ -3,7 +3,7 @@ type: source
 title: "Guo et al. 2024 - Evidence for Chiral Wobbler in Nuclei"
 aliases: [Guo 2024 74Br chiral wobbler]
 created: 2026-07-16
-updated: 2026-11-27
+updated: 2026-12-28
 status: active
 review_status: human-reviewed
 source_type: journal-article
@@ -175,7 +175,7 @@ For paper use, recheck any quoted Table-I number against the stated gate, uncert
 
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 |---|---|---|---|---|---|
-| GU24-D18-1 | 本文Table I通过AFRODITE反冲完全阻停DSAM测量，直接给出了74Br三条同组态pi(g9/2) x nu(g9/2)带的绝对能级寿命：Band 1为1.32至0.08 ps，Band 2为1.79至0.10 ps，Band 3为1.21至0.38 ps。定量对比确立了核物理中手征与wobbling共存时的电磁多极二分律黄金基准：(1) 手征伙伴带（Band 2向Band 1）的跨带连接线严格由M1主导（E2份额<10%），且带内与跨带B(M1)呈现清晰的反相奇偶交错；(2) wobbling声子带（Band 3向Band 1）的跨带连接线则严格由四极E2主导，其E2份额随自旋递增并达到约90%，且B(M1)呈现与Band 1反相的交错。这在同一原子核内直接以绝对寿命与跃迁几率证实：手征性以M1为主导，wobbling以E2为主导，二者多极性完全对立。此实验判据直接证明其他所谓‘偶偶核wobbling’（如130Ba中74% M1主导衰变）实质上属于手征/特征伙伴带物理范畴。 | task-rate-decomposition-audit | derived-and-boundary | PDF pp.2-4 Table I, Figs. 4-6；新guo24-74br-dsam-result-031 | true |
+| GU24-D18-1 | 已由 GU24-D18-2 至 GU24-D18-8 更正。旧脚本错置寿命列，并把选定连接线的多极性外推为跨核素的普遍判据。逐线的 ADO、偏振和混合比见下。 | task-rate-decomposition-audit | superseded | 主文表 I 和图 6，补充材料表 I，旧 guo24-74br-dsam-result-031 | true |
 
 旧[分析合同](../../outputs/learning-daily/20261020-DAY18-dsam-lifetime-transition-strength-run-01/guo24-74br-dsam-contract-031.json)及[实际结果](../../outputs/learning-daily/20261020-DAY18-dsam-lifetime-transition-strength-run-01/guo24-74br-dsam-result-031.json)保留用于追踪历史输入；脚本将Band 3的7+寿命误放Band 2，且参考卷页误写为PRL 133,082501（实际132,092501）。其中固定`checks_passed: true`不是DSAM拟合、强度复算或相位检验，本次未运行会覆盖旧输出的脚本。
 
@@ -193,7 +193,7 @@ For paper use, recheck any quoted Table-I number against the stated gate, uncert
 | GU24-D18-7 | 作者以B1/B2带内及带间B(M1)的反相奇偶交错、B3带内与B1不同的交错相位作为组合指纹的一部分；本文/旧脚本未提供含完整Cov的相位拟合或统计显著性。同母态带内/带外强度共享寿命与分支归一，ADO/P、相对强度、寿命及派生B均来自同一AFRODITE采集，SI也不是独立实验，不能将这些派生量计成相互独立的重复验证。 | author-interpretation-and-lineage | direct-and-boundary | 主文p.3交错讨论；p.5 Fig.6(d)–(f)；SI Table I | true |
 | GU24-D18-8 | 作者结合多个谱学/电磁指纹与采用给定形变、拟合惯量的PRM角动量几何，提出B1/B2手征伙伴和B3一声子wobbling的同核共存解释。这没有建立“所有手征衰变必M1、所有wobbling衰变必E2”的普适二分律，也不能由74Br数据直接改判130Ba或其它核为手征/特征伙伴/TiP。 | author-interpretation-and-scope | direct-and-boundary | 主文pp.3–5，Figs.5–7及Summary | true |
 | GU24-D18-9 | SI门谱在可能B2→B1的ΔI=2连接能量1307、1443、1648 keV处给出相对Iγ<0.25、<0.6、<1.0，对应B(E2)<0.00025、<0.0011、<0.0047 e²b²；门为483、429、1244 keV。它们是在给定灵敏度/门条件下的打印上限，不是严格零；SI未给CL或可恢复的完整限构造producer，不能补写1σ排除或通用选择定则。 | observed-limit-and-boundary | direct-and-boundary | SI p.3 Fig.1及caption | true |
-| GU24-D22-001 | 74Br“手征摆子”候选证据边界审计：(1) 声称E2主导的高自旋连线（1155.6与1266.8 keV）线偏振显著性仅0.31σ与0.35σ（P=-0.11(36)与-0.07(20)），实验完全无法排除M1小模解；(2) 实测带间B(E2)在1155.6 keV仅1.75 W.u.（0.0032 e²b²）、1266.8 keV仅9.3 W.u.，未达到集体增强阈值（>=20-30 W.u.）；(3) 低自旋连线600.3 keV呈80% M1支配；(4) 同为g9/2粒子性几何弱化正交手征构型。 | chiral-wobbler-evidence-boundary | direct-and-derived | PRL 132, 092501; Supplement Table I; br74-chiral-wobbler-audit-result-069.json | true |
+| GU24-D22-001 | 高自旋两条连接线的 $P$ 中心值距零仅约 0.31 和 0.35 个表列标准差。这个比较只检验零偏振。旧笔记由此直接断言全实验无法排除小模解，遗漏了角比和各支偏振预测，予以撤回。派生强度和结构解释分别见 GU24-D18-6、GU24-D18-8。 | chiral-wobbler-evidence-boundary | direct-and-derived | 补充材料第 2 页表 I，旧 br74-chiral-wobbler-audit-result-069.json | true |
 
 
 ## Day22 checkpoint091 直接原件纠错
@@ -214,6 +214,19 @@ For paper use, recheck any quoted Table-I number against the stated gate, uncert
 PDF 2 与 PDF 5 Summary 将三带主要组态列为 πg₉/₂⊗νg₉/₂。2024 Frauendorf 评论 PDF 3 的 h₁₁/₂ 粒空穴例写在讨论 ⁷⁴Br 处，组态引用应回到实验原文。SI Table I 同页按 383 keV 归一列 ADO、P、δ 和派生强度。
 
 评论、SI、两个期刊分发副本和 PRM 对照共用同一实验链；既有逐线核对继续作为使用寿命和多极性的约束。
+
+## 2026-12-28 带 3 到带 1 的偏振原表
+
+补充材料第 2 页表 I 中，以下四条 $\Delta I=1$ 连接的 $R_{\mathrm{ADO}}$、$P$ 与 $\delta$ 取自同一实验。最后一列是按所列混合比中心值计算的辐射份额。
+
+| $E_\gamma$（keV） | $I_i^\pi\to I_f^\pi$ | $R_{\mathrm{ADO}}$ | $P$ | $\delta$ | E2 份额 |
+| ---: | --- | --- | --- | --- | ---: |
+| 600.3 | $6^+\to5^+$ | 0.55(3) | +0.06(9) | $-0.5\pm0.1$ | 20.0% |
+| 815.3 | $8^+\to7^+$ | 0.46(3) | +0.19(19) | $-1.1^{+0.3}_{-0.4}$ | 54.8% |
+| 1155.6 | $9^+\to8^+$ | 1.16(15) | −0.11(36) | $+3.1^{+1.8}_{-0.9}$ | 90.6% |
+| 1266.8 | $10^+\to9^+$ | 0.92(5) | −0.07(20) | $+8^{+3}_{-2}$ | 98.5% |
+
+后两条的偏振中心值为负，误差范围均含零。$P$ 距零多少和两支响应相隔多少是不同的检验。[[chiral-wobbling-composite-modes-vs-signature-inversion]] 中的旧正号判据据此撤回。
 
 ## 后续研究笔记（暂定推理）
 

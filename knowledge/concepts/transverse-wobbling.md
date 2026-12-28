@@ -3,7 +3,7 @@ type: concept
 title: 横向摇摆
 aliases: [transverse wobbling, TW, transverse wobbling motion]
 created: 2026-07-01
-updated: 2026-07-03
+updated: 2026-12-28
 status: active
 review_status: unreviewed
 concept_type: wobbling-subtype
@@ -84,8 +84,7 @@ Lawrie 2020 把 QTR 的完整 3D solutions 解释为 [[tilted-precession-bands]]
 
 1. **粒子—转子模型能级拟合的非排他性：**
    单凭 PRM 拟合再现低自旋能级序列不能作为刚性三轴或横向摇摆的排他性证明；基于平坦 gamma-软核芯的实验室系 IBFM-2 模型在完全相同的能量尺度下同样能够自洽再现能带谱学。
-2. **带间多极性判定与摇摆证伪：**
-   确证横向摇摆必须通过线偏振测量排他性锁定大模解（|delta| >> 1，E2 占绝对优势且 B(E2_out) >= 20–30 W.u.）。若实验测得小模解（|delta| < 1，M1 占优如 135Pr 实测 M1 88%），则横向摇摆假说被直接证伪，体系排他性归属于准粒子与 gamma-软核芯的振动/倾斜进动耦合态。
+2. **带间多极性与竞争解释**。已知自旋和取向时，联合角分布与线偏振可约束 $\delta$。沿用同一约定时，E2 辐射份额为 $\delta^2/(1+\delta^2)$。绝对 $B(E2)$ 另需寿命和分支。[[lv-2022-evidence-against-wobbling-135pr]] 第 3 页表 1 的 747、813、450 keV 三线分别对应约 82%、88%、91% 的 M1 份额。作者据此和其他证据质疑低自旋摆动解释。[[sensharma-2026-evolution-chirality-transverse-wobbling-135pr]] 图 12 报告了固定取向条件下的竞争结果。2026-12-28 撤回旧条目用偏振符号或单一份额阈值唯一确定模式的推断，参见 [[gamma-ray-linear-polarization]]。
 
 
 ## Day22横向几何与声子有效域校准（checkpoint092）

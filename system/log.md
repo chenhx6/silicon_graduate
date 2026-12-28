@@ -8373,3 +8373,9 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[book-hamilton-electromagnetic-interaction]] 按原页核对电场与散射计数的次序。[[multipolelm-illustrated-20261227]] 第 1.3.1 版以计算式替换第 16 页式 (47) 的原印式，另排原式供校勘。复算四种纯多极及混合检验，核对两套程序各 819 点和 Green 表中 49 个偏振值。
 - 63 页、34 图、18 表及 14 篇文献。97 项验收和回执复验通过，渲染差异仅见第 1、15、16、62 页。上版快照和本版验证记录在公式目录的 verification/20261228/。
+
+## [2026-12-28 04:18 UTC] research | 知识库线偏振公式与选根
+
+- [[gamma-ray-linear-polarization]] 对照 Hamilton 编著第 12、15 章、Longfellow 第 2 页和 Jones 第 454 页，补入单线计算式、计数校正和 PDCO 方向门。28 份原件路径和哈希与来源页相符。Green 表 1 的 49 项偏振末位一致，保留两项中间系数差异。
+- 复算 LM、PDM 各 819 个单线点、40 个 PDCO 点以及 51 对自旋的 5860 组电场强度。方向门和探测器分组等 61 项回归通过。原讲义符号核验输出逐字节一致。
+- 核正 ¹³⁵Pr、⁷⁴Br 等实验算例，撤回按辐射份额平均偏振和按单个符号判定分支的旧推断。[[cross-array-polarization-likelihood-contract]] 记录共享灵敏度导致的正负协方差对照。

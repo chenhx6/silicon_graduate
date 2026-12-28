@@ -3,7 +3,7 @@ type: research-note
 title: "极端自旋下核手征性与摆动运动的相空间共存与演化解耦：136Nd转动相变与74Br剪刀淬灭机制"
 aliases: [chiral-wobbling-extreme-spin-phase-space, extreme spin chirality wobbling coexistence, Day27 chiral wobbling extreme]
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
@@ -83,7 +83,7 @@ tags: [nuclear-chirality, transverse-wobbling, chiral-wobbler, phase-space, band
 
 ## Falsification or Reverse Tests
 
-1. **反向检验 1（极端自旋偏振退化测试）：** 在 $^{74}\text{Br}$ 的 $I = 16^+ \to 15^+$ 跃迁中，实测线偏振若依然维持 $E2$ 优势（$P > 0$），则推翻本模型关于其在 $16\hbar$ 发生剪刀平面塌缩的结论；
+1. **高自旋偏振检验**。$^{74}\mathrm{Br}$ 的 $16^+\to15^+$ 在此为拟研究的连接。应由两种结构模型分别给出混合比和跃迁强度，按观测角、布居与门条件计算 $P$ 和角比，再与相同跃迁的实测量比较。原先以 $P>0$ 作为 E2 占优的判据已撤回，见 [[guo-2024-chiral-wobbler-74br]] 补充材料表 I 和 [[gamma-ray-linear-polarization]]。
 2. **反向检验 2（$^{136}\text{Nd}$ 交叉前手征搜索）：** 若在 $I \le 16^+$ 的 2-qp 能区测得明确的 partner 简并带且具有大 $M1$ 连接，则证伪 2-qp 纯摆动假设。
 
 ## Open Questions

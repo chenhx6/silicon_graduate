@@ -3,7 +3,7 @@ type: concept
 title: "方向角关联与方向角分布：Yamazaki F系数、DCO形式理论与双根退化代数解析"
 aliases: [方向角关联F系数, Yamazaki F-coefficients, DCO形式理论, 方向角分布W(theta), 双根退化代数解析]
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 tags: [angular-distribution, directional-correlation, f-coefficients, dco-ratio, mixing-ratio, dual-roots, yamazaki]
@@ -15,51 +15,75 @@ tags: [angular-distribution, directional-correlation, f-coefficients, dco-ratio,
 
 在低能核结构与在束 $\gamma$ 谱学中，**方向角分布（Directional Angular Distribution, AD）**与**取向态方向角关联（Directional Correlation from Oriented States, DCO）**是确定核激发态自旋、宇称以及多极混合比 $\delta(E2/M1)$ 的核心实验手段。
 
-其微观数学基础为 Yamazaki / Biedenharn-Rose $F$ 系数 $F_k(L L' I_f I_i)$。它描述了具有初始自旋 $I_i$ 的取向核发射多极级次为 $L$ 与 $L'$ 的混合电磁辐射跃迁至末态自旋 $I_f$ 时的角动量几何耦合：
-$$F_k(L L' I_f I_i) = (-1)^{I_f + I_i + L + L' - 1} \sqrt{(2L+1)(2L'+1)(2I_i+1)} C_{L 1 L' -1}^{k 0} \left\{ \begin{matrix} I_i & I_i & k \\ L' & L & I_f \end{matrix} \right\}$$
-其中 $I_i$ 为发射跃迁的取向初态自旋（在标准角动量约定中写在最后），$I_f$ 为末态自旋，$\{\dots\}$ 为 Wigner $6j$ 符号，$C_{\dots}^{\dots}$ 为 Clebsch-Gordan 系数。对于电磁跃迁的宇称守恒衰变，由于时间反演与宇称对称性，奇数极 $k$ 自动为零，仅出现偶数极阶数 $k = 2, 4$。
+采用发射约定，取向初态自旋 $I_i$ 写在末位，$I_f$ 是末态自旋。用 Clebsch–Gordan 系数和 Wigner $6j$ 符号表示普通方向系数，
+
+$$
+F_k(LL';I_f,I_i)=(-1)^{I_f+I_i+L+L'-1}
+\sqrt{(2L+1)(2L'+1)(2I_i+1)}
+\langle L\,1,L'\,{-1}\mid k\,0\rangle
+\begin{Bmatrix} I_i&I_i&k\\ L'&L&I_f\end{Bmatrix}.
+$$
+
+对轴对称且 $w(M)=w(-M)$ 的初态，奇秩取向张量消失。辐射可探测的秩还满足 $k\le 2I_i$ 和 $\lvert L-L'\rvert\le k\le L+L'$。偶极、四极混合时，除归一化项外至多保留 $k=2,4$。
 
 ## Necessary Assumptions
 
-1. **多极混合阶次截断**：对于绝大多数低能电磁跃迁，最低允许极次 $L$ 与紧邻高极次 $L' = L + 1$（如偶极 $L=1$ 与四极 $L'=2$ 混合）占绝对支配地位，更高阶极次（如八极 $L''=3$）在单粒子跃迁几率上被严重压低，可安全忽略。
-2. **核自旋取向模型（Spin Alignment）**：在束重离子熔合蒸发反应中，残核具有绕束流方向旋转对称的高自旋取向，磁子能级分布近似为中心位于 $m=0$ 的高斯分布 $P(m) \propto \exp[-m^2/(2\sigma_m^2)]$。取向偏离理想完全取向（$m=0$）的程度由衰减因子 $\alpha_k = B_k(I_i) / B_k^{\max}(I_i)$ 描述（$\alpha_k \le 1.0$）。
-3. **退取向与时间积分假定**：假定激发态在反冲飞出靶室或慢化过程中未受到强超精细磁场与电四极梯度的动态扰动，或其微观扰动效应已完全吸收到有效衰减因子 $\alpha_k$ 中。
+1. 只保留选定的两个允许多极成分，采用实发射振幅比 $\delta$。其他多极分量若有可观贡献，需增加相应项。
+2. 令 $\sum_M w(M)=1$。高斯模型取 $w(M)\propto\exp[-M^2/(2\sigma^2)]$。对给定的实际布居，
+
+   $$
+   B_k=\sqrt{2I_i+1}\sum_M(-1)^{I_i-M}w(M)
+        \langle I_i M,I_i\,{-M}\mid k0\rangle,\qquad B_0=1 .
+   $$
+
+3. 完全取向参考分布对整数自旋取 $M=0$，对半整数自旋取 $M=\pm1/2$ 各半。$B_k^{\mathrm{ref}}\ne0$ 时，定义 $\alpha_k=B_k/B_k^{\mathrm{ref}}$。未观测馈入需先传播布居，若有外场扰动，还须考虑相应时间演化。
 
 ## Discriminating Observables
 
-### 1. 方向角分布系数 $a_2, a_4$
-实验室极角 $\theta$ 处的角分布函数展开为：
-$$W(\theta) = 1 + a_2 P_2(\cos\theta) + a_4 P_4(\cos\theta)$$
-其中理论展开系数 $a_k = \alpha_k A_k(\gamma)$，跃迁内禀辐射参数为：
-$$A_k(\gamma) = \frac{F_k(L L I_f I_i) + 2\delta F_k(L L' I_f I_i) + \delta^2 F_k(L' L' I_f I_i)}{1 + \delta^2}$$
-- **纯四极伸展跃迁（Stretched $E2$, $\Delta I = 2$）**：$\delta = 0, L=2$，通常 $A_2 \approx +0.30 \sim +0.35$，$A_4 \approx -0.05 \sim -0.10$；
-- **纯偶极跃迁（Pure $M1$, $\Delta I = 1, \delta=0$）**：通常 $A_2 \approx -0.40 \sim -0.20$，$A_4 = 0$；
-- **偶极/四极混合跃迁（Mixed $M1+E2$, $\Delta I = 1$）**：$A_2$ 随混合比 $\delta$ 发生剧烈变化。
+### 1. 角分布和线偏振共用的取向
 
-### 2. DCO 比值（Directional Correlation from Oriented States Ratio, $R_{\text{DCO}}$）
-在多探头 HPGe 阵列（如 Gammasphere、EUROBALL、JUROGAM）中，若以一个已知纯伸展 $E2$ 门跃迁作为参考，在探测角 $\theta_1$（如前向/后向角，典型 $30^\circ$）与 $\theta_2$（如 $90^\circ$ 垂直角）测得的符合峰强度比值为：
-$$R_{\text{DCO}} = \frac{W(\theta_1, \theta_2)}{W(\theta_2, \theta_1)} \approx \frac{W_{\text{interest}}(\theta_1)}{W_{\text{interest}}(\theta_2)}$$
-- 典型伸展四极跃迁（$\Delta I = 2$）：$R_{\text{DCO}} \approx 1.0$；
-- 典型纯伸展偶极跃迁（$\Delta I = 1, \delta=0$）：$R_{\text{DCO}} \approx 0.6 \sim 0.7$；
-- 强四极混合跃迁（如横向摆动候选跃迁）：$R_{\text{DCO}}$ 发生显著偏离，可达到 $1.3 \sim 1.8$。
+以下记 $F_k(LL')=F_k(LL';I_f,I_i)$。对点探测，
 
-### 3. 多极混合比 $\delta(E2/M1)$ 双根退化代数解析
-对于给定的测量值 $a_2$，由理论方程反解 $\delta$：
-$$(a_2 - \alpha_2 F_2(2 2)) \delta^2 - 2\alpha_2 F_2(1 2) \delta + (a_2 - \alpha_2 F_2(1 1)) = 0$$
-定义二次方程系数：
-$$A = a_2 - \alpha_2 F_2(2 2), \quad B = -2\alpha_2 F_2(1 2), \quad C = a_2 - \alpha_2 F_2(1 1)$$
-判别式：
-$$\Delta = B^2 - 4AC$$
-- **物理允许条件**：$\Delta \ge 0$。若 $\Delta < 0$，说明实验测得的 $a_2$ 处于几何数学禁区，通常指示探测器效率刻度系统误差或取向衰减 $\alpha_2$ 假定错误；
-- **严格双实数解**：
-  $$\delta_{1, 2} = \frac{-B \pm \sqrt{\Delta}}{2A}$$
-  一个解绝对值较小（小根，通常 $|\delta_1| < 0.3$，对应近纯 $M1$ 的单粒子翻转，如常规旋称伙伴带）；
-  另一个解绝对值较大（大根，通常 $|\delta_2| \ge 2.0$，对应强 $E2$ 主导的集体运动，如摆动运动候选）。
+$$
+\begin{aligned}
+W(\theta)&=1+a_2 P_2(\cos\theta)+a_4P_4(\cos\theta),\\
+A_k(\gamma)&=\frac{F_k(LL)+2\delta F_k(LL')+\delta^2F_k(L'L')}{1+\delta^2},\\
+a_k&=B_k A_k(\gamma)=\alpha_k[B_k^{\mathrm{ref}}A_k(\gamma)] .
+\end{aligned}
+$$
+
+最后一个等号适用于定义了相对衰减的秩。使用普通 $F_k$ 时保留实际 $B_k$。使用表列的完全取向角分布系数时，方括号已包含在表中，只乘 $\alpha_k$。例如纯 $2\to0$ 的 E2 线，若只布居 $M=0$，$B_2=-\sqrt{10/7}$，$F_2(22)=-\sqrt{5/14}$，得到 $a_2=5/7$。$\alpha_2=1$ 时直接用 $F_2(22)$ 会连符号也算错。参见 [[der-mateosian-sunyar-1974-attenuation-coefficients]] 第 392–394 页、[[jones-2002-calibration-compton-polarimeters]] 第 455 页式 (9)。
+
+同一线的偏振响应保留相同的 $B_k$，再对辐射项作偏振代换。具体见 [[gamma-ray-linear-polarization]]。
+
+### 2. DCO 比值与偏振方向门
+
+令 $W(\theta_t,\theta_g)$ 表示按实际相对方位和接受度求和后的目标线与门线符合强度，角组次序按所分析的实验定义。以一种常见次序为例，
+
+$$
+R_{\mathrm{DCO}}=\frac{W(\theta_1,\theta_2)}{W(\theta_2,\theta_1)} .
+$$
+
+交换角组时须保留级联顺序。即使假定符合强度因子化为两个单线强度的乘积，上式仍含有门线角比的倒数。PDCO 的偏振还需分别算两个电场分量的符合强度，见 [[droste-1996-pdco-formalism]] 与 [[multipolelm-illustrated-20261227]] 第 25–31 页。
+
+### 3. 由二阶系数反解混合比
+
+固定 $B_2$，取 $L=1,L'=2$，消去正分母 $1+\delta^2$ 得
+
+$$
+\begin{aligned}
+A\delta^2+B\delta+C&=0,\\
+A&=a_2-B_2F_2(22),\\
+B&=-2B_2F_2(12),\\
+C&=a_2-B_2F_2(11).
+\end{aligned}
+$$
+
+当 $A\ne0$ 时，实根由 $\delta=(-B\pm\sqrt{B^2-4AC})/(2A)$ 给出。判别式为零时两根合并，小于零时该中心值在给定模型下无实根，还须检查测量误差。当 $A=0$ 时，$B\ne0$ 给出一个有限根 $-C/B$。若 $A=B=0$，则 $C=0$ 时所有有限混合比都满足，否则无有限根。允许纯四极的自旋序列还应单独检查 $\lvert\delta\rvert\to\infty$ 端点。
 
 ## Supporting Evidence
 
-1. **Hamilton (1975) Appendix 2 国际标准数值对账**：
-   通过纯 Python 零依赖模块 `system/scripts/analysis/directional_correlation_f_coefficients_calculator.py` 严格代数求解 Clebsch-Gordan 与 Wigner $6j$ 符号，其计算值与 Hamilton 专著 Appendix 2（PDF pp. 901–902）公布的高精度表格实现 100% 逐字吻合：
+1. **普通方向系数的数值核对**。用上式及 [[multipolelm-illustrated-20261227]] 所用的 $3j,6j$ 表示复算，以下按初、末态自旋 $I_1,I_0$ 列出四位小数。
    - $I_1 = 1, I_0 = 0, L=1, L'=1$: $F_2 = +0.7071$
    - $I_1 = 1, I_0 = 1, L=1, L'=1$: $F_2 = -0.3536$
    - $I_1 = 1, I_0 = 1, L=1, L'=2$: $F_2 = -1.0607$
@@ -73,17 +97,11 @@ $$\Delta = B^2 - 4AC$$
 
 ## Counter-evidence and Competing Interpretations
 
-- **单角分布选大根偏见（The Large-Root Bias）**：
-  由单一角分布系数 $a_2$ 或单个方向角关联比值 $R_{\text{DCO}}$ 解出的两个根在数学上具有完全相同的拟合优度 $\chi^2$！实验者绝不能仅仅因为“期望观察到摆动运动”而主观选取大根，对小根视而不见。
-  近年在 $^{135}\text{Pr}$ 与 $^{187}\text{Au}$ 等核素上的学术反转表明：必须引入与角度正交的物理观测量——**Clover 探测器的康普顿散射线偏振度（Linear Polarization, $P$）**或**高分辨内转换电子谱（ICE）**，才能真正破除双根简并。
-- **因子化近似的适用边界**：
-  在束级联中，简化公式 $R_{\text{DCO}} \approx W_1 / W_2$ 假定了开门跃迁与待测跃迁之间的关联可以完全因子化。对于短寿命中间态或复杂的侧馈送（side-feeding），门跃迁未完全对齐会导致微小系统漂移，高精度实验应进行全空间多维角关联拟合。
+在固定其余输入时，精确复现同一个 $a_2$ 的两支对这一项有相同的残差。比较两支需要检查 $a_4$、偏振、内转换等量各自的分辨能力。$1\to1$ 的两项对角系数相同，$k=4$ 禁止。用 $\delta$ 和 $1/\delta$ 代入，两支的单线 $P$ 与角分布也相同，见 [[pado-precision-20261203-source]]。
 
 ## Our Current Position
 
-本 Wiki 将 Yamazaki $F$ 系数的严格代数求解作为在束 $\gamma$ 谱学分析的基础工具链。在任何正式数据分析报告与纲图指认中：
-1. 严禁使用硬编码常数表；统一调用 `system/scripts/analysis/directional_correlation_f_coefficients_calculator.py` 或统一 CLI `nuclear_analyzer.py fcoeff` 进行端到端精确求解；
-2. 凡是仅依据角分布或 DCO 提取的混合跃迁，在未测定线偏振或内转换前，**必须同时保留并列出两个等价实数根**，不得提前裁定单一物理模式。
+2026-12-28 修正了旧稿中以 $\alpha_k$ 直接乘普通方向系数的写法，并撤回偏振必然选根的推断。旧的 `directional_correlation_f_coefficients_calculator.py` 在计算展开系数时把名为 `alpha2`、`alpha4` 的输入直接乘 $A_k$。按本页定义，这两个乘数在点探测时应取实际 $B_2,B_4$。该脚本的参数名易与衰减表混淆。
 
 ## Sources
 
@@ -94,7 +112,8 @@ $$\Delta = B^2 - 4AC$$
 
 ## Evolution Log
 
-- 2026-11-02：建立本概念专论。实现任意半整数与整数自旋下 Yamazaki $F$ 系数零依赖纯 Python 求解，严格对齐 Hamilton 专著表格，确立在束 DCO 与角分布双根解析反演规范。
+- 2026-11-02 建立方向系数和反解笔记。
+- 2026-12-28 将普通方向系数、取向张量及完全取向参考系数分开，并用纯 E2 和 $1\to1$ 的混合跃迁复核。
 
 ## 相关研究与核验线索
 

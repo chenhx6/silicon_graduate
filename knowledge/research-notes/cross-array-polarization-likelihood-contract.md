@@ -3,11 +3,11 @@ type: research-note
 title: "跨阵列伽马偏振测量的全似然合同与多跃迁校准协方差"
 aliases: [cross-array-polarization-likelihood-contract, polarimetry likelihood contract, Day27 cross-array systematics]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
-evidence_sources: [garg-2019-135pr-polarization-erratum, odegard-2001-evidence-wobbling-163lu, guo-2024-chiral-wobbler-74br]
+evidence_sources: [starosta-1999-pdco-experimental-test, miller-2007-sega-polarization, garg-2019-135pr-polarization-erratum, odegard-2001-evidence-wobbling-163lu, guo-2024-chiral-wobbler-74br]
 created_from: Day 27 cross-array likelihood and uncertainty covariance study; system/scripts/day27_cross_array_polarization_likelihood_contract.py
 tags: [polarimetry, likelihood-contract, covariance, compton-scattering, dco-ratio, bayes-factor, bimodal-profile, Day27]
 ---
@@ -16,104 +16,91 @@ tags: [polarimetry, likelihood-contract, covariance, compton-scattering, dco-rat
 
 ## Research Trigger
 
-在跨质量区集体运动模式判据研究中，历史文献与早期草稿常出现将不同探测阵列（如 Gammasphere、Euroball、AGATA、INGA）按“代际名称”赋予统一精度排名（例如断言“AGATA 精度必然高于 Gammasphere”或“旧阵列存在统一 2% 偏振校准失效门槛”），并在多跃迁联合鉴别时将各跃迁偏振度 $P_i$ 视作独立无相关量。本研究基于直接前向计数模型与参数化 profile 似然，解析并数值求解跨阵列伽马偏振与角分布测量的完整似然合同。这一合同在 [[garg-2019-135pr-polarization-erratum]] 的 135Pr 偏振校准争议、[[odegard-2001-evidence-wobbling-163lu]] 的 163Lu TSD2 摆动带大 $|\delta|$ 分支选择，以及 [[guo-2024-chiral-wobbler-74br]] 的 74Br 手征—摆动多能带网络中具有直接约束力。
+跨阵列比较偏振精度时，先核对计数与标定，再比较各候选在相应几何下的响应。多条跃迁若使用同一无偏振源或灵敏度拟合，估计的 $P_i$ 可能相关。该问题与同一条线单独提取的 $P$ 和角比之间是否独立分属两层。
 
 ## Grounded Evidence
 
-采用 `system/scripts/day27_cross_array_polarization_likelihood_contract.py` 执行全数值网格求解（结果存入 `outputs/learning-daily/20261029-DAY27-cross-mass-region-transferability-run-01/continuation-studies/cross-array-systematics/cross_array_polarization_likelihood_resolution.json`）：
+计数比和相对效率的定义见 [[starosta-1999-pdco-experimental-test]] 第 17–18 页式 (1)–(4) 和 [[miller-2007-sega-polarization]] 第 714 页式 (1)–(6)。两篇的几何因子互为倒数，见 [[gamma-ray-linear-polarization]]。
 
-1. **谱仪名称精度排名的彻底破除：**
-   - **Array A（跟踪型阵列低统计量场景，高灵敏度 $Q=0.28$，但总计数 $N=4,000$，$\sigma_a/a=1.5\%$）：** $\sigma_P = 0.0784$，Fisher 信息量 $I_F = 5.89$，混合比不确定度 $\sigma_\delta = 0.412$，对 $E2$ 相比 $M1$ 的贝叶斯因子 $\mathcal{B}_{E2/M1} = 685.4$。
-   - **Array B（经典 4π 阵列高统计量场景，较低灵敏度 $Q=0.20$，总计数 $N=100,000$，$\sigma_a/a=0.5\%$）：** $\sigma_P = 0.0223$，Fisher 信息量 $I_F = 56.21$（较 Array A 提高近 10 倍！），混合比不确定度 $\sigma_\delta = 0.133$，贝叶斯因子 $\mathcal{B}_{E2/M1} \gg 10^5$。
-   - **结论：** 实验测量精度由统计量、峰本比、校准不确定度与探测器灵敏度共同构成的全似然合同决定，而非阵列名称。“AGATA 必然优于 Gammasphere”的代际排名缺乏物理和数学依据。
+旧程序 `system/scripts/day27_cross_array_polarization_likelihood_contract.py` 的计数模拟可用来检验一阶传播。它还为角比与偏振设定了示意曲线。第 38–56 行以单线角比代替方向关联，且用 $0.0234$ 代替 $P_4(\cos30^\circ)=23/128$。取 $\delta=0$ 时，该脚本设 $a_2=0.35,a_4=0$ 并给出 $P=-0.4242$。相同 $a_2$ 下纯 M1 的点探测公式却给出 $P(90^\circ)=3a_2/(2-a_2)=+0.6364$。两者连绝对值也不一致。见 [[jones-2002-calibration-compton-polarimeters]] 第 454 页式 (8)。
 
-2. **多跃迁校准协方差量化：**
-   - 在共享刻度（$\sigma_a/a=0.5\%$，$\sigma_Q/Q=3\%$）下，同带内两跃迁（$A_1=0.04, A_2=0.08$）的偏振不确定度分别为 $\sigma_{P,1} = 0.0228, \sigma_{P,2} = 0.0250$；
-   - 协方差严格为 $\text{Cov}(P_1, P_2) = 2.27 \times 10^{-4}$，对应相关系数高达 $\rho_{12} = 0.397$（接近 40%！）；
-   - 若在能带网络拟合中忽略该正相关，将导致联合似然等高线短轴被低估约 $8.5\%$，并在自由度检验中产生严重偏倚。
-
-3. **双峰退化审计：**
-   - 当观测值处于微弱负偏振但与零相容的临界状态（$R_{\text{obs}} = 1.47, P_{\text{obs}} = -0.20$）时，全似然函数 $\mathcal{L}(\delta)$ 在 $\delta = -1.81$（$L=1.000$）与 $\delta = +0.08$（$L=0.206$）处自发出现两个显著极大值；
-   - 这证明了在弱极化鉴别下，非高斯 profile 似然分析是物理必需，单根高斯近似是产生历史模式争议（如 [[garg-2019-135pr-polarization-erratum]] 的 135Pr 747.5/813.3 keV 跃迁）的重要方法学起源。
+因此撤回旧稿据示意曲线给出的混合比精度、分支概率、双峰位置和对历史实验的归因。旧结果 `outputs/learning-daily/20261029-DAY27-cross-mass-region-transferability-run-01/continuation-studies/cross-array-systematics/cross_array_polarization_likelihood_resolution.json` 仅用于定位历史假设。以下给出与该示意响应无关的计数误差推导。
 
 ## Provisional Reasoning
 
 ### 1. 康普顿偏振前向计数模型与误差分解
 
-在垂直于散射平面与平行于散射平面的探测晶体/段中，净计数与本底满足泊松分布：
-\[
-N_\perp = S_\perp + B_\perp,\quad N_\parallel = S_\parallel + B_\parallel,
-\]
-其中实验不对称度定义为：
-\[
-A_{\text{exp}} = \frac{a (N_\perp - B_\perp) - (N_\parallel - B_\parallel)}{a (N_\perp - B_\perp) + (N_\parallel - B_\parallel)},
-\]
-这里 $a = \varepsilon_\parallel / \varepsilon_\perp$ 为未偏振源校准得到的几何效率比。
+令 $X=N_\perp-\widehat B_\perp$、$Y=N_\parallel-\widehat B_\parallel$ 为两方向的净计数，$a=N_\parallel^0/N_\perp^0$ 为无偏振源比值，$D=aX+Y$。当 $D\ne0$ 且标定灵敏度 $Q\ne0$ 时，
 
-对 $N_\perp, N_\parallel, a$ 进行严格全微分，不对称度方差严格分解为统计涨落与系统校准方差：
-\[
-\sigma_A^2 = \sigma_{A,\text{stat}}^2 + \sigma_{A,\text{sys}}^2,
-\]
-其中：
-\[
-\sigma_{A,\text{stat}}^2 = \frac{4 a^2 \left[ (N_\parallel - B_\parallel)^2 (N_\perp + B_\perp) + (N_\perp - B_\perp)^2 (N_\parallel + B_\parallel) \right]}{\left[ a(N_\perp - B_\perp) + (N_\parallel - B_\parallel) \right]^4},
-\]
-\[
-\sigma_{A,\text{sys}}^2 = \left( \frac{1 - A_{\text{exp}}^2}{2a} \right)^2 \sigma_a^2.
-\]
-对线偏振度 $P = A_{\text{exp}} / Q$（$Q$ 为偏振灵敏度），其总方差为：
-\[
-\sigma_P^2 = \frac{1}{Q^2} \sigma_A^2 + \frac{A_{\text{exp}}^2}{Q^4} \sigma_Q^2.
-\]
-当 $A_{\text{exp}} \approx 0, a \approx 1$ 时，系统校准误差下限为 $\sigma_A^{\text{sys}} \approx \frac{1}{2} \frac{\sigma_a}{a}$。
+$$
+A=\frac{aX-Y}{D},\qquad P=\frac{A}{Q}.
+$$
+
+按 $X,Y,a$ 的顺序求偏导，得到
+
+$$
+\nabla A=\left(\frac{2aY}{D^2},-\frac{2aX}{D^2},\frac{1-A^2}{2a}\right).
+$$
+
+若 $V$ 是这三项的协方差矩阵，则一阶传播给出
+
+$$
+\begin{aligned}
+\sigma_A^2&\simeq(\nabla A)V(\nabla A)^{\mathsf T},\\
+\sigma_P^2&\simeq\frac{\sigma_A^2}{Q^2}+\frac{A^2\sigma_Q^2}{Q^4}
+-\frac{2A}{Q^3}\operatorname{Cov}(A,Q).
+\end{aligned}
+$$
+
+若峰窗和侧带为独立泊松计数，$X=N-cN_{\mathrm{side}}$ 的方差估计为 $N+c^2N_{\mathrm{side}}$，其中 $c$ 是侧带缩放系数。若本底期望已知且固定，只计峰窗涨落。共用侧带或标定时保留交叉项。见 [[experimental-uncertainty-propagation-and-double-root-triage]]。
 
 ### 2. 共享校准引起的多跃迁协方差
 
-若同一能带网络内的两个跃迁 $\gamma_1, \gamma_2$ 在同一次实验中由同一套探测阵列测量，共享未偏振刻度参数 $a$ 与灵敏度标定 $Q(E)$，则其测量偏振度 $P_1, P_2$ 的协方差为：
-\[
-\text{Cov}(P_1, P_2) = \frac{(1 - A_1^2)(1 - A_2^2)}{4 a^2 Q^2} \sigma_a^2 + \frac{A_1 A_2}{Q^4} \sigma_Q^2.
-\]
-相关系数定义为：
-\[
-\rho_{12} = \frac{\text{Cov}(P_1, P_2)}{\sigma_{P,1} \sigma_{P,2}} > 0.
-\]
-此相关系数恒为正。忽略该正协方差将使多跃迁联合误差椭球体积人为缩小 $\sqrt{1 - \rho_{12}^2}$，造成虚假的统计判据显著性提升。
+两条线的计数独立，只共享同一对标量 $a,Q$，二者相互独立且与计数独立时，
 
-### 3. 全似然函数与双峰（Bimodal）退化
+$$
+\operatorname{Cov}(P_1,P_2)\simeq
+\frac{(1-A_1^2)(1-A_2^2)}{4a^2Q^2}\sigma_a^2+
+\frac{A_1A_2}{Q^4}\sigma_Q^2 .
+$$
 
-对于具有多极混合比 $\delta = \langle E2 \rangle / \langle M1 \rangle$ 的 $\Delta I = 1$ 跃迁，DCO 比值 $R_{\text{DCO}}(\delta)$ 与线偏振度 $P(\delta)$ 为 $\delta$ 的有理分式函数。联合对数似然函数为：
-\[
-\ln \mathcal{L}(\delta) = -\frac{1}{2} \left[ \frac{(R_{\text{DCO}}^{\text{obs}} - R_{\text{DCO}}(\delta))^2}{\sigma_{\text{DCO}}^2} + \frac{(P^{\text{obs}} - P(\delta))^2}{\sigma_P^2} \right].
-\]
-在偏振显著性处于边界（$P / \sigma_P \lesssim 2$）时，$R_{\text{DCO}}(\delta)$ 的二次退化性使得似然函数呈现明显的双峰结构（分别对应小 $|\delta|$ 的 $M1$ 主导解与大 $|\delta|$ 的 $E2$ 优势解）。强制以高斯对称误差 $\delta = \bar{\delta} \pm \sigma_\delta$ 报道将人为抹杀第二物理根，造成模式判据误判。
+第二项的符号取决于 $A_1A_2$。两条线的能量不同且使用同一条标定曲线时，按各自能量对共同参数求导。若边际方差固定，相关系数为 $\rho$ 的二维高斯等密度椭圆面积是零相关时的 $\sqrt{1-\rho^2}$ 倍，具体哪一方向的误差变大要看这两个量如何组合。
+
+### 3. 用于混合比分支的比较
+
+当角比 $R$ 和偏振 $P$ 的观测误差独立且为固定宽度的高斯分布时，给定取向和其余响应参数，可写
+
+$$
+-2\ln\mathcal L(\delta)=
+\frac{[R_{\mathrm{obs}}-R(\delta)]^2}{\sigma_R^2}+
+\frac{[P_{\mathrm{obs}}-P(\delta)]^2}{\sigma_P^2}+\mathrm{const}.
+$$
+
+若协方差 $V$ 随 $\delta$ 变化，归一化高斯的 $-2\ln\mathcal L$ 还含 $\ln\det V$。按实验定义选取单线或带方向门的偏振。偏振度距零的标准差数衡量非零偏振，分支检验则比较各候选的预测，二者可得出不同结果。
 
 ## Assumptions
 
-1. 光电峰净计数与本底估计满足独立泊松分布统计假设；
-2. 探测器几何不对称系数 $a(E)$ 与偏振灵敏度 $Q(E)$ 由独立未偏振标样与已知纯跃迁标定，其不确定度服从正态误差传播；
-3. 激发态取向分布采用标准高斯子态分布模型，由退取向参数 $\sigma/I$ 描述。
+1. 用原始峰窗、侧带和随机门建立计数模型，记录实际缩放。
+2. $a(E)$ 和 $Q(E)$ 按相应实验标定。计数很少或分母接近零时，需要核对一阶近似。
+3. 取向宽度 $\sigma$ 属于初态布居模型，须与计数和标定的不确定度分开。
 
 ## Competing Explanations
 
-1. **阵列代际精度假象：** 传统观念常将 AGATA/GRETINA 等新一代阵列赋予压倒性精度，忽视了统计曝光量（$N$）与系统误差控制（$\sigma_a$）的决定性权重；
-2. **多跃迁独立性误区：** 将能带网络中多条射线的偏振度视为独立变量，忽略共享仪器响应带来的显著正相关（$\rho \approx 0.4$）；
-3. **单峰高斯近似 vs 真实双峰退化：** 在偏振显著性较低时，强行采用高斯单值截断会人为排除合法的物理分支解。
+不同阵列的计数、背景、接受度和标定精度都可能改变分支分辨率。多峰或宽谷也可源自物理响应重合，例见 [[pado-precision-20261203-source]]。
 
 ## Transfer Conditions
 
-1. 适用于所有低能与高自旋核物理康普顿偏振仪及 DCO/角分布联合实验分析；
-2. 要求实验给出明确的光子计数、本底率、刻度系数 $a(E)$ 及其方差 $\sigma_a^2$，以及灵敏度 $Q(E)$ 及其方差 $\sigma_Q^2$。
+正交散射计数适用上述换算。非正交或按方位调制拟合时，按各文献的分析度定义处理。
 
 ## Failure Conditions
 
-1. 在跨谱仪比较中未提供原始光子计数、本底率、几何刻度比 $a(E)$ 及其误差 $\sigma_a$ 时，任何单纯以探测器名称断言精度的陈述均失效；
-2. 在同次实验多跃迁联合拟合中，若强行假设 $P_i$ 独立无关而略去 $\sigma_a^2$ 传递的正协方差，其多态联合置信度声明失效；
-3. 在 $P$ 偏离零不足 $3\sigma$ 时，以单峰高斯误差报告 $\delta$ 并声称排除了另一物理分支的结论失效。
+共享标定、计数重复使用、净峰估计相关或强度接近节点时，应重新检查简化方差和联合分布。
 
 ## Falsification or Reverse Tests
 
-1. **逆向反证：** 比较灵敏度更高但计数仅 4k 的 Array A 与灵敏度略低但计数达 100k 的 Array B，数值证明 Array B 的 Fisher 信息量高出近一个数量级（56.21 vs 5.89），彻底证伪“阵列名称决定精度”假设；
-2. **协方差逆向检验：** 将 $\sigma_a$ 置零，观察相关系数 $\rho_{12}$ 随之归零；恢复实际 $\sigma_a/a = 0.5\%$ 时，$\rho_{12}$ 激增至 0.397，证实该协方差纯粹源于共享几何校准传递。
+用旧程序第 82–121、138–158 行的计数部分复算场景 B。设 $N_{\mathrm{total}}=100000$、本底与信号比 0.15、本底期望固定，$a=1$、$\sigma_a=0.005$、$Q=0.20$、$\sigma_Q=0.006$，取 $A_1=0.04,A_2=0.08$。得到 $\sigma_{P,1}=0.02285$、$\sigma_{P,2}=0.02505$、协方差 $2.2700\times10^{-4}$、$\rho=0.3967$。
+
+令 $\sigma_a=0$，共享 $Q$ 仍贡献 $7.2\times10^{-5}$，$\rho=0.1730$。再将 $A_2$ 改为 $-0.08$，$\rho=-0.1730$。两种标定误差均置零且两组计数独立时，协方差才在这个对照中归零。这些数值是误差传播示例。
 
 ## Open Questions
 
@@ -133,4 +120,5 @@ A_{\text{exp}} = \frac{a (N_\perp - B_\perp) - (N_\parallel - B_\parallel)}{a (N
 
 ## Promotion or Rejection History
 
-- 2026-10-29：彻底废除早期草稿中关于谱仪代际统一精度排名与假想“2%失效硬阈值”的臆造论断；建立并数值验证了严格的跨阵列偏振全似然合同与多跃迁校准协方差模型。
+- 2026-10-29 建立跨阵列计数与响应模拟。
+- 2026-12-28 依正交计数导数、共享标定反例和纯 M1 极限，修正协方差符号与示意响应的证据范围。

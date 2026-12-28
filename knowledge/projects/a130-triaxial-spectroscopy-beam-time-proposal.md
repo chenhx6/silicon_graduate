@@ -3,7 +3,7 @@ type: project
 title: "A≈130 质量区三轴手征与摆动运动高自旋在束 γ 谱学实验机时申请书（Beam-Time Proposal）"
 aliases: [A130-beam-time-proposal, 131Ce-133Ce-proposal, 135Pr-wobbling-proposal, 在束谱学机时申请书]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-28
 status: active
 review_status: unreviewed
 project_stage: beam-time-proposal-ready
@@ -17,8 +17,8 @@ tags: [experiment-proposal, beam-time, in-beam-spectroscopy, heavy-ion-fusion, 1
 
 如何从实验上终局性澄清 $A \approx 130$ 质量区奇中子核 $^{131,133}\text{Ce}$ 与奇质子核 $^{135}\text{Pr}$ 的高自旋激发模式争议（三轴量子摆动运动 vs 旋称伙伴带 / $\gamma$ 软核声子耦合）？
 核心解决三大前沿科学问题：
-1. **$^{131,133}\text{Ce}$ 跨带连接线电磁多极性与绝对跃迁几率**：实测带间 $\Delta I=1$ 跃迁的线偏振度 $P$ 与多极混合比 $\delta(E2/M1)$，以 $>3\sigma$ 置信度打破数学双根退化，判决其究竟为四极集体增强（$E2$ 占优）还是偶极占优（$M1$ 占优）；
-2. **$^{135}\text{Pr}$ 横向摆动争议的独立重测与一致性仲裁**：在更优信噪比与高重数符合下，复核 $747.5\text{ keV}$ $17/2^+ \to 15/2^+$ 等关键退激跃迁的康普顿不对称度，裁决 Matta 2015 摆动解与 Lv 2022 伙伴带解；
+1. **$^{131,133}\mathrm{Ce}$ 带间连接线**。测量角比与偏振，对各候选混合比比较完整响应。把 $3\sigma$ 作为待验证的设计目标，分别估算每条线的分辨能力。
+2. **$^{135}\mathrm{Pr}$ 的重测**。复核 $17/2^-\to15/2^-$ 连接线。[[matta-2015-transverse-wobbling-135pr]] 表 I 的 747.0 keV 为 INGA 计数不对称度，[[lv-2022-evidence-against-wobbling-135pr]] 表 1 的 747.3 keV 为 JUROGAM II 偏振度。拟按各自标定和门条件比较。
 3. **高自旋微观寿命与内禀形变 $Q_t$ 测定**：利用多普勒频移衰减法（DSAM）与反冲距离活塞法（RDM），提取带内与带间各能态皮秒至纳秒寿命，直接反演绝对过渡几率比值 $B(E2)_{\text{out}} / B(E2)_{\text{in}}$。
 
 ---
@@ -27,11 +27,11 @@ tags: [experiment-proposal, beam-time, in-beam-spectroscopy, heavy-ion-fusion, 1
 
 ### 假设 1：真实三轴横向摆动运动（Transverse Wobbling, TW）
 - **能谱与电磁特征**：横向摆动声子激发使摆动带（$n_w=1$）与 Yrast 轴能带（$n_w=0$）同宇称且自旋相差 $\Delta I=1$；摆动能量随自旋增加单调下降（$d\hbar\omega_{\text{wob}}/dI < 0$）；
-- **决定性实验判据**：跨带连接线为强烈 $E2$ 占优（$|\delta| > 1.5, f_{E2} > 70\%$），线偏振度表现为特征正值（$P > 0$），跃迁强度比呈现集体增强（$B(E2)_{\text{out}}/B(E2)_{\text{in}} \approx 0.2 - 0.5$），而带间偶极跃迁被剧烈压低（$B(M1)_{\text{out}} \ll 0.1\ \mu_N^2$）。
+- **待检验的强度假设**。以 $f_{E2}>70\%$、$B(E2)_{\mathrm{out}}/B(E2)_{\mathrm{in}}\approx0.2$–$0.5$ 和较弱的带间 $B(M1)$ 作为一组设计输入。按各自带号 $\delta$、自旋、取向和方向门预测 $P$。
 
 ### 假设 2（竞争解释）：旋称伙伴带与 $\gamma$ 软核声子耦合（Signature Partner / $\gamma$-Vibrational Coupling）
 - **能谱与电磁特征**：核芯有效三轴势极浅，具有强烈的 $\gamma$ 自由度涨落；所谓的“摆动带”物理本质为单粒子轨道在主平面内的倾斜转动伴随微弱平面倾角摆动，或单准粒子与大振幅 $\gamma$ 振动声子耦合（$\gamma \otimes qp$）；
-- **决定性实验判据**：跨带跃迁实际为 $M1$ 占优的小混合比解（$|\delta| \sim 0.2 - 0.5, f_{M1} > 80\%$），线偏振度表现为负值（$P < 0$），带间四极跃迁微弱无集体增强（$B(E2)_{\text{out}}/B(E2)_{\text{in}} \le 0.05$），彻底否定摆动解释。
+- **待检验的强度假设**。以 $\lvert\delta\rvert=0.2$–$0.5$、$f_{M1}\ge80\%$ 和 $B(E2)_{\mathrm{out}}/B(E2)_{\mathrm{in}}\le0.05$ 作为另一组设计输入。两种假设的 $P$ 可以同号，分离程度需由 [[gamma-ray-linear-polarization]] 的响应和实测误差计算。
 
 ---
 
@@ -70,7 +70,7 @@ tags: [experiment-proposal, beam-time, in-beam-spectroscopy, heavy-ion-fusion, 1
 - 阵列总全能峰探测效率（$E_\gamma = 500\text{ keV}$）：$\epsilon_{\text{tot}} = 3.2\%$；
 - 二重 $\gamma-\gamma$ 符合触发事件率：
   $$R_{\gamma\gamma} = R_{\text{prod}} \cdot \langle M_\gamma \rangle \cdot (\langle M_\gamma \rangle - 1) \cdot \frac{\epsilon_{\text{tot}}^2}{2} \approx 2.45\text{ kHz}$$
-- **统计量目标**：为使强度仅为基带 $5\%$ 的弱带间跨带线（$\sim 500\text{ keV}$）获得 $N_{\text{peak}} \ge 1200$ 净计数，并在 Clover 垂直环上以 $>3\sigma$ 显著性判定线偏振度（$\sigma_P \le 0.04$），需要累积**总有效二重符合事件数 $\ge 1.2 \times 10^8$ 个**。
+- **统计量目标**。原方案设弱线强度为基带的 $5\%$，目标为 $N_{\mathrm{peak}}\ge1200$、$\sigma_P\le0.04$，以下用 $1.2\times10^8$ 个二重符合事件估算机时。全能峰净计数与可用的正交散射计数需要分别估算。已知 $Q$、两方向效率相同且忽略本底的小不对称度极限给出 $\sigma_P\simeq1/(Q\sqrt{N_\perp+N_\parallel})$。实际分支分辨率须结合两支预测之差、共享标定和背景检验。见 [[clover-compton-polarimetry-and-addback]]。
 - **净物理机时需求**：
   $$T_{\text{beam}} = \frac{1.2 \times 10^8}{2450\text{ s}^{-1} \times 3600\text{ s/h}} \approx 13.6\text{ 小时 (纯有效曝光)}$$
   考虑加速器调束、能量扫描（3 个能量点）、靶更换、死时间（$\sim 25\%$）以及探测器在线标定（$^{152}\text{Eu}$ 源）：
@@ -82,7 +82,7 @@ tags: [experiment-proposal, beam-time, in-beam-spectroscopy, heavy-ion-fusion, 1
 
 1. **强束流靶箔热烧损风险**：$3.0\text{ pnA}$ 的 $^{16}\text{O}$ 束流在金衬底靶上沉积功率约为 $0.25\text{ W}$，若束斑面积较小（$< 2\text{ mm}^2$），容易引起局部过热熔融；**对策**：采用束流静电摇摆器（Beam Wobbler）扩大照射面积至 $5\text{ mm} \times 5\text{ mm}$，并在靶框背部加装水冷散热回路；
 2. **多重近能重叠双峰污染（Multiplet Doublets）**：奇 $A$ 核能谱密度高，邻近存在相差 $< 1.5\text{ keV}$ 的同能跃迁；**对策**：在离线分析中采用多重门解卷积算法与三维对称立方体（$\gamma-\gamma-\gamma$）选门验证；
-3. **高能区 Clover 偏振灵敏度衰减**：当跃迁能量高于 $1.2\text{ MeV}$ 时，康普顿散射不对称度参数 $Q(E_\gamma)$ 降至 $0.12$ 以下；**对策**：重点监测低中自旋区（$400 \sim 900\text{ keV}$）关键带头跨带跃迁。
+3. **高能区 Clover 偏振灵敏度**。按本次能量、散射角选择和阈值标定 $Q(E_\gamma)$。重点核对 $400$–$900\ \mathrm{keV}$ 的带头连接线，并用实测灵敏度评估高能线的分辨率。
 
 ---
 

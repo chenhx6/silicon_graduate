@@ -3,7 +3,7 @@ type: research-note
 title: "跨谱仪系统误差：实际测量合同、偏振校准与寿命输入边界"
 aliases: [cross-instrument-systematics-and-methodological-degeneracy, Spectrometer systematics Day 27]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 reasoning_status: provisional
@@ -26,19 +26,19 @@ Day27 原稿为各阵列给统一 Q(662keV) 和寿命误差排名，并把 135Pr
 
 ## Assumptions
 
-在固定的散射方向和正 Q 约定下，
+取电场平行减垂直的物理偏振定义。在正交散射几何、已校准的 $Q>0$ 和非零计数和下，令 $a=N_\parallel^0/N_\perp^0$ 为无偏振源的计数比，
 
-\[
-A=\frac{aN_\perp-N_\parallel}{aN_\perp+N_\parallel},\qquad P=A/Q.
-\]
+$$
+A=\frac{aN_\perp-N_\parallel}{aN_\perp+N_\parallel},\qquad P=A/Q .
+$$
 
-a 是几何计数校准，Q 是选定散射事件、探测结构与分析门对应的灵敏度。数组名称不是 Q 的充分定义。A、P、δ、E2 光子份额 δ²/(1+δ²)、绝对 B(E2) 分属不同推断层。
+$Q$ 适用于选定的散射事件、探测结构与门条件。计数不对称度 $A$、偏振度 $P$、带号混合比 $\delta$、E2 光子份额 $\delta^2/(1+\delta^2)$ 和绝对 $B(E2)$ 需分别核实。见 [[gamma-ray-linear-polarization]]。
 
-对固定散射计数比 r=Nparallel/Nperp，有
+对固定散射计数比 $N_\parallel/N_\perp$，几何标定的影响为
 
-\[
+$$
 \frac{\partial A}{\partial\ln a}=\frac{1-A^2}{2}.
-\]
+$$
 
 因此近零 A 的 2% 校准扰动会给约 0.01 的绝对 A 变化；它是否改变结论取决于原计数、Q、不确定度、取向和混合分支，没有统一“2%即失效”门槛。这是公式的条件微分，不是重分析实验。
 
@@ -57,12 +57,11 @@ a 是几何计数校准，Q 是选定散射事件、探测结构与分析门对�
 
 [[roy-2011-cd110-systematics-antimagnetic]] 与 [[rather-2014-104pd-antimagnetic-arxiv-full]] 的寿命和 AMR 推断，应回各自 DSAM/模型条件；没有在本续研中证明它们受到 80fs 假侧馈送支配。旧脚本的 80fs 是合成情景。
 
-### 跨阵列似然合同与多跃迁协方差解（Day 27 Continuation）
+### 共享标定与分支比较
 
-详见专门研究笔记 [[cross-array-polarization-likelihood-contract]] 与求解脚本 `system/scripts/day27_cross_array_polarization_likelihood_contract.py`：
-1. **谱仪名称精度排名的彻底破除：** 求解表明，具有较低灵敏度（$Q=0.20$）但高曝光量（$N=100\text{k}$）与精密刻度（$\sigma_a/a=0.5\%$）的经典阵列（如 Gammasphere 150h），其 Fisher 信息量（$I_F=56.21$）与贝叶斯因子显著超越高灵敏度（$Q=0.28$）但统计量受限（$N=4\text{k}$）的跟踪阵列（$I_F=5.89$）。实验精度属于全似然合同 $\mathcal{L}(\delta \mid \mathbf{D}, \mathbf{C})$，而非谱仪名称。
-2. **多跃迁正协方差：** 共享几何刻度比 $a(E)$ 与灵敏度标定 $Q(E)$ 使同带内跃迁的偏振测量产生高达 $\rho_{12} \approx 0.40$ 的正相关；忽略该协方差会虚假缩小联合误差椭球短轴。
-3. **双峰似然与非高斯性：** 在偏振显著性受限时，$\mathcal{L}(\delta)$ 表现为小 $|\delta|$ 与大 $|\delta|$ 的双峰极大值（相对高度 $1.00$ 与 $0.21$）；强行以高斯单峰报道会造成对另一模式分支的假性排除。
+[[cross-array-polarization-likelihood-contract]] 的计数示例中，两条线共用几何校正和灵敏度时，条件相关系数为 0.3967。固定几何校正，仅保留共享灵敏度，示例给出 0.1730。改变一条线的不对称度符号，相关系数变为 −0.1730。须按实际标定误差传播。
+
+2026-12-28 复核发现原来引用的示意曲线未通过纯 M1 偏振极限检验。原页根据这组曲线给出的混合比信息量、分支比和双峰高度均撤回。
 
 ## Competing Explanations
 

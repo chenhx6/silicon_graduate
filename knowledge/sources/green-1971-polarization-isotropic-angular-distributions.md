@@ -5,7 +5,7 @@ tags: [gamma-ray-polarization, angular-distribution, mixing-ratio]
 title: "Linear polarization measurements on isotropic gamma-ray angular distributions"
 title_original: "Linear polarization measurements on isotropic gamma-ray angular distributions"
 created: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-12-28"
 status: "ai-draft"
 review_status: "unreviewed"
 source_type: "journal-article-theory"
@@ -46,11 +46,18 @@ North-Holland 刊版扫描，PDF 1–3（印 329–331），含 Eqs. (1)–(5)�
 | ID | 陈述 | claim_kind | evidence_level | locator | needs_review |
 | --- | --- | --- | --- | --- | --- |
 | GREEN1971-1 | 相邻多极的强度系数和线偏振系数由不同的跃迁角动量因子控制，a₂=0 的混合比一般不同时令 a′₂=0。 | model-method | direct-original | PDF 1–2, Eqs. (1)–(5) | true |
-| GREEN1971-2 | 同宇称 3/2→3/2、B₂=B₄=1 的算例中，δ=0.258 和高阶纯多极极限的 a₂、a₄ 均为 0，P(90°) 分别为 −0.750 和 0。 | model-result | direct-original | PDF 2 (printed 330), Table 1 and note | true |
+| GREEN1971-2 | 同宇称 $3/2\to3/2$ 在表列混合比 $+0.258$ 与纯 E2 极限均有 $a_2=a_4=0$，$P(90^\circ)$ 分别为 $-0.750$ 和 0。原表统一取 $B_2=B_4=1$ 做系数检验，此例的秩四由自旋限制消失。 | model-result | direct-original | PDF 2 (printed 330), Table 1 and note | true |
+| GREEN1971-3 | 表 1 右半表连续两列的表头都印为 $a'_2$。由左半表表头、表注、式 (4)–(5) 和逐行数值核对，右半表最后三个数值列依次按 $a'_2,a'_4,P(90^\circ)$ 读取。 | table-reading | original-and-algebraic-check | 第 329–330 页式 (4)–(5)、表 1 两半表头及脚注 | true |
 
 ## Scope and Reading Depth
 
-North-Holland 刊版扫描，PDF 1–3（印 329–331），含 Eqs. (1)–(5)、Table 1、Fig. 1 和参考文献。 本轮回查决定性原页，未重算。
+已核第 329 页式 (1)–(4)、第 330 页式 (5) 和表 1。2026-12-28 对表中 $\lvert I_i-I_f\rvert\le1$ 的偶极与四极算例重新计算。表中 $\lvert I_i-I_f\rvert=2$ 的 E2+M3 算例涉及更高多极。
+
+### 2026-12-28 表 1 的相位和末位检验
+
+第 329 页式 (4) 定义电场在反应面内的强度减去垂直分量，再除以二者之和。表 1 的 $\delta$ 沿用 Rose–Brink 约定，[[gamma-ray-linear-polarization]] 采用相反号的发射混合比。对 $3/2\to3/2$，原表的 $+0.258$ 在发射约定下对应 $-1/\sqrt{15}$，给出 $a'_2=-1/4$ 和 $P(90^\circ)=-3/4$。原表的正号与讲义的负号表示同一物理解。
+
+复算采用 $a_2=0$ 的精确根或纯端点，计算 $P(90^\circ)=(3a'_2-15a'_4/2)/(1+3a_4/8)$。表中 49 个偏振值全部在三位小数的半末位内，最大绝对差为 $0.000480$。另有两格中间系数超出半末位。$2\to3$ 小模解的 $a_4$ 算得 $0.000663$，原表为 $0.000$。$17/2\to19/2$ 小模解的 $a'_2$ 算得 $0.12649995$，原表为 $0.127$。这些差异的成因尚未确定。输入和对照见 [[multipolelm-illustrated-20261227]] 附录中的 Green 表 1 复算及其核验记录。
 
 ## Competing Interpretations and Limitations
 

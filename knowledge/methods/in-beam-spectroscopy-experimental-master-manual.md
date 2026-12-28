@@ -4,7 +4,7 @@ method_type: experimental-analysis-contract
 title: "在束 γ 谱学与重离子反应实验设计及数据分析全链条专家手册"
 aliases: [在束谱学专家手册, 实验设计全流程手册, 实验核物理实战宝典, Proposal与分析闭环指南]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 status: ai-draft
 review_status: unreviewed
 tags: [in-beam-spectroscopy, heavy-ion-fusion, experiment-proposal, hpge-arrays, dpp-algorithms, data-analysis-workflow]
@@ -53,7 +53,7 @@ tags: [in-beam-spectroscopy, heavy-ion-fusion, experiment-proposal, hpge-arrays,
   │ 【阶段 5: 角分布、偏振与自旋宇称判定】                     │
   │  - 探测器角度效率归一化、Legendre 展开 W(theta) 加权拟合   │
   │  - 多极混合比 delta(E2/M1) 解析求解与双根退化识别          │
-  │  - 康普顿散射不对称度线偏振 P 测量 -> 打破双根退化         │
+  │  - 康普顿散射不对称度 A 与灵敏度 Q -> 线偏振度 P 和分支比较 │
   └──────────────────────────────┬──────────────────────────────┘
                                  ▼
   ┌─────────────────────────────────────────────────────────────┐
@@ -90,10 +90,14 @@ tags: [in-beam-spectroscopy, heavy-ion-fusion, experiment-proposal, hpge-arrays,
 
 ### (3) 角分布、偏振与统计分析核心公式（Hamilton + 朱永生体系）
 - **方向角分布**：$W(\theta) = A_0 [1 + a_2 P_2(\cos\theta) + a_4 P_4(\cos\theta)]$
-- **多极混合比二次方程**：
-  $$(a_2 - \alpha_2 F_2(2 2 I_f I_i)) \delta^2 - 2\alpha_2 F_2(1 2 I_f I_i) \delta + (a_2 - \alpha_2 F_2(1 1 I_f I_i)) = 0$$
-- **线偏振灵敏度**：$P = \frac{N_\perp - N_\parallel}{Q (N_\perp + N_\parallel)}$
-- **联合似然检验量**：$\Delta\chi^2 = \chi^2(\delta_1) - \chi^2(\delta_2)$
+- **混合比反解**。对点探测单线，记 $F_2(LL')=F_2(LL';I_f,I_i)$。下式的 $B_2$ 为目标态实际取向张量，采用完全取向参考表时才可用 $\alpha_2 B_2^{\mathrm{ref}}$ 代入。
+
+  $$
+  [a_2-B_2 F_2(22)]\delta^2-2B_2 F_2(12)\delta+[a_2-B_2 F_2(11)]=0 .
+  $$
+
+- **线偏振度与灵敏度**。正交散射计数经相对效率校正后，$A=(N_\perp-N_\parallel)/(N_\perp+N_\parallel)$，$P_{\mathrm{exp}}=A/Q$，其中 $Q$ 为偏振计灵敏度。几何修正、单线响应及带方向门的偏振见 [[gamma-ray-linear-polarization]]。
+- **候选解比较**。分别计算各支的角分布与偏振，比较相同观测和误差模型下的拟合结果。多支预测可以重合，见 [[pado-precision-20261203-source]] 第 2 页。
 - **电磁跃迁几率解算（Weisskopf 归一化）**：
   $$B(E2) = \frac{0.08156}{\tau(\text{ps}) \cdot E_\gamma^5(\text{MeV}) \cdot (1 + \alpha_{\text{tot}})} \cdot \frac{\delta^2}{1 + \delta^2}\text{ (e}^2\text{b}^2\text{)}$$
   $$B(M1) = \frac{0.05679}{\tau(\text{ps}) \cdot E_\gamma^3(\text{MeV}) \cdot (1 + \alpha_{\text{tot}})} \cdot \frac{1}{1 + \delta^2}\text{ (}\mu_N^2\text{)}$$

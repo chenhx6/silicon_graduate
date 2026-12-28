@@ -3,7 +3,7 @@ type: project
 title: "Gamma-Ray Linear Polarization in Nuclear Spectroscopy"
 aliases: [gamma-ray linear polarization evidence map, nuclear Compton polarimetry project]
 created: 2026-07-13
-updated: 2026-07-13
+updated: 2026-12-28
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -21,6 +21,8 @@ The high-spin corpus extends this project with the historical formalism chain fr
 ## Active Summary for Agents
 
 This is an evidence map for nuclear gamma-ray linear polarization, Compton-polarimeter calibration, detector sensitivity, measured azimuthal asymmetry and in-beam relativistic corrections. It connects three source-level methods without treating a detector demonstration, a response simulation or an author interpretation as a universal experimental criterion. The project is not a formal synthesis or a paper draft.
+
+计算入口见 [[gamma-ray-linear-polarization]]。发射相位、$a'_2$ 的三项相对符号、$P(90^\circ)$ 和两种计数几何校正集中列在该页。用 [[multipolelm-illustrated-20261227]] 第 15–16 页核对 Hamilton 式 (15.12) 时，应使用讲义第 1.3.1 版式 (47) 的计算式。
 
 Current source set: Garcia-Raffi 1995 non-orthogonal response formalism; Simpson 1983 sectored-GeLi calibration; Jones 2002 calibration formalism; Go 2024 multi-layer CdTe detector demonstration; Longfellow 2026 GRETINA in-beam angular-distribution and polarization method; Zheng 2013 EXOGAM clover calibration. The added source pages are deep-read and remain page-level `unreviewed`; numerical response values remain detector-specific.
 
@@ -74,7 +76,7 @@ The current evidence is limited to the three deep-read source pages listed above
 
 - A polarization inference needs a defined count asymmetry and detector sensitivity, not a sign label alone (J02-2 to J02-4; G24-7/G24-12; L26-7).
 - Angular-distribution coefficients and magnetic-substate population enter the predicted polarization; the detector response and finite geometry are separate terms (J02-5/J02-8; L26-4/L26-7).
-- Mixing and Delta-J can produce multiple sign or magnitude possibilities. Longfellow's `25Na` example shows an angular-distribution two-solution case that polarization helps constrain, while its Appendix shows why an asymmetry sign alone remains insufficient (L26-13 to L26-15).
+- Longfellow's `25Na` case illustrates the effect of polarization data on a branch comparison (L26-13, L26-18). For the sign of a weakly mixed ΔJ = 0 E1+M2 line, read L26-15 with L26-19. The Appendix sentence and Table 3 give opposite signs.
 
 ### Detector Characterization and Simulation
 

@@ -3,14 +3,14 @@ type: method
 title: "Hamilton 第15章：Compton 偏振仪的 P-A-Q 响应合同"
 aliases: [Compton polarimeter response, P-A-Q contract, Hamilton linear polarization]
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-28
 status: active
 review_status: unreviewed
 method_type: "compton-polarimeter-response"
-scope: "Rendered verification of Hamilton Ch. 15, PDF pp. 716-721"
+scope: "Hamilton Ch. 15, printed pp. 716–719, PDF pp. 727–730, and calibrated orthogonal counting"
 confidence: "high for the listed equations and response boundaries"
 tags: [hamilton, compton-polarimetry, linear-polarization, detector-response, sensitivity, efficiency]
-sources: [book-hamilton-electromagnetic-interaction]
+sources: [book-hamilton-electromagnetic-interaction, miller-2007-sega-polarization, starosta-1999-pdco-experimental-test]
 ---
 
 # Hamilton 第15章：Compton 偏振仪的 P-A-Q 响应合同
@@ -26,15 +26,15 @@ sources: [book-hamilton-electromagnetic-interaction]
 几何/效率/本底 -> response and covariance
 ```
 
-Hamilton Ch. 15 的关键关系是
-\[
+Twin 第 15 章式 (15.9) 以电场平行减垂直定义 $P$。式 (15.16) 对效率均衡的两组康普顿散射计数取垂直减平行。若相对效率不同，采用 [[miller-2007-sega-polarization]] 第 714 页的无偏振源校正，令 $a_{\mathrm{geom}}=N_\perp^0/N_\parallel^0$。在相同事件选择下，计数和及灵敏度均非零时有
+
+$$
 P_{\mathrm{exp}}(\theta)
  =\frac{1}{Q(E_\gamma,\mathrm{geometry})}
- \frac{N_\perp-a_{\mathrm{geom}}N_\parallel}
-      {N_\perp+a_{\mathrm{geom}}N_\parallel},
-\]
-其中 \(Q\) 是探测器偏振灵敏度，\(a_{\mathrm{geom}}\) 是无偏振几何/相对效率校准
-因子。这个式子把计数层、响应层和核跃迁层明确分开。
+ \frac{N_\perp-a_{\mathrm{geom}}N_\parallel}{N_\perp+a_{\mathrm{geom}}N_\parallel}.
+$$
+
+$Q$ 是偏振计灵敏度。[[starosta-1999-pdco-experimental-test]] 第 17–18 页改用 $a=1/a_{\mathrm{geom}}$ 乘 $N_\perp$，两式等价。单线理论预测及第 15 章式 (15.12) 的符号校核见 [[gamma-ray-linear-polarization]]。
 
 ## Inputs and Assumptions
 
@@ -73,8 +73,7 @@ Hamilton 直接核对的实验合同包括：
 wobbling/chirality。响应参数若来自经验占位式，输出只能作为方法演示。不同阵列、
 能量、散射角门、阈值和 add-back 逻辑之间不能直接移植 \(Q\)。
 
-Hamilton PDF p. 718 明确强调灵敏度与效率存在折衷；PDF p. 719 说明不同敏感体积、
-相对效率和阈值会使 \(Q\) 的直接计算困难，因此必须把校准数据作为第一类输入。
+Hamilton 第 15 章印刷第 718–719 页（PDF 第 729–730 页）讨论灵敏度与效率的折衷。敏感体积、相对效率和阈值都会影响 $Q$，需按实际探头和门条件标定。
 
 ## Counter-evidence and Competing Interpretations
 
