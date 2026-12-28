@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-28
 ---
 
+## 2026-12-28 · Wobbling 同实验跃迁预览
+
+[[wobbling-delta-selection-20261228-source]] 的工作簿位于 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_delta_20261228.xlsx`。先读「文章核验」「P-DCO 数值」「其他解与核对」。后续反演需确认方向、门序和偏振提取方式，原表行和补录行均可回查。
+
 ## 2026-12-28 · Hamilton 式 (15.12) 符号
 
 main 的「校正讲义式 (47) 并核对 Hamilton 原书式 (15.12) 的偏振符号」见 [[multipolelm-illustrated-20261227]]。讲义 1.3.1 在 `raw/writing/pado/20261224_submitted_v2/material/formula/main.pdf`，第 15 页列出四个有序乘数，第 16 页框内式 (47) 供计算，原印式另列。第 1.3.0 版保存在 `verification/20261228/previous-1.3.0/`。同级的 `signs.py` 可复核纯多极、混合跃迁与两套程序的计算。

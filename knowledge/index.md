@@ -120,6 +120,7 @@ updated: 2026-12-28
 - [[pado-three-boundaries-20261227-source]] — 三种响应的角度、自旋分界与首次折叠高度，含旧图 Outside 反例。
 - [[pado-multipara-20261227-source]] — P–ADO、P–DCO 的取向宽度临界值、选角、异号和跨占优检验。
 - [[pado-experiment-20261224-source]] — 30 条实验跃迁和 3 条虚拟对照的全域与加门剖面反演。
+- [[wobbling-delta-selection-20261228-source]] — 按文章回查 17 篇 wobbling 讨论文献的混合比、同实验对照及 P-DCO 门条件。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。
 - [[pado-45-injection-20261226-source]] — 45/90 新增 40 例，三角组的双向取向门与 RMI、HDI、ETI 结果。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。
