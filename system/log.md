@@ -8379,3 +8379,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 - [[gamma-ray-linear-polarization]] 对照 Hamilton 编著第 12、15 章、Longfellow 第 2 页和 Jones 第 454 页，补入单线计算式、计数校正和 PDCO 方向门。28 份原件路径和哈希与来源页相符。Green 表 1 的 49 项偏振末位一致，保留两项中间系数差异。
 - 复算 LM、PDM 各 819 个单线点、40 个 PDCO 点以及 51 对自旋的 5860 组电场强度。方向门和探测器分组等 61 项回归通过。原讲义符号核验输出逐字节一致。
 - 核正 ¹³⁵Pr、⁷⁴Br 等实验算例，撤回按辐射份额平均偏振和按单个符号判定分支的旧推断。[[cross-array-polarization-likelihood-contract]] 记录共享灵敏度导致的正负协方差对照。
+
+## [2026-12-28 08:47 UTC] research | P-DCO 级联条件与 82Kr 的 P-ADO 补算安排
+
+- [[wobbling-delta-selection-20261228-source]] 按 183Au 与 185Au 共用 125/90 的研究约定，核验 67 组中的 62 组单门候选和 3 组附加假设，记录 151Eu 的中间 δ 缺口与 185Au 合门。9 → 7 → 5 → 4 合成级联通过响应和 Profile-RMI 检查，62 项相关回归通过。
+- 复读 Kr26 表 II 的 P、Rθ 和误差，18 条混合线中 3 条另查同批补表取得 δ 参照。已在交接中登记随 P-DCO 实验计算同步补入原 P-ADO 流程。

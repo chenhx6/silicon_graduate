@@ -3,13 +3,16 @@ graph-excluded: true
 updated: 2026-12-28
 ---
 
+## 2026-12-28 · P-DCO 计算启动时同步补算 82Kr 的 P-ADO
+
+main 的「核对 P-DCO 隔级输入并登记 82Kr 同批 P-ADO 补算」见 [[wobbling-delta-selection-20261228-source]] 的「P-DCO 计算用的跃迁与门条件」。本轮完成候选输入和合成级联检查，下一次启动实验反演时执行以下两项。路径均相对 `raw/writing/pado/`。
+
+1. P-DCO 从 `20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_LikelihoodLM_20261228.xlsx` 的「LikelihoodLM」读取全部 88 个角组行。保留同源 67 组及门依据。183Au、185Au 暂用 125/90、P 在 90°，R034 第 45–52 行的空缺按此工作假设处理。按原行号先取除 34、38、42、43、48 外的 83 行（62 组），中间跃迁按发射顺序输入。34、42、43 另试假设，38 查中间混合比，48 处理三线合门。139Pm 的 POL 定义仍待核。
+2. P-ADO 从「P-ADO 与 Rac」取 Kr26 的 48 条 82Kr 配对，保留原文 Rθ、P 和误差、出处。18 条混合线用于反演，30 条纯多极线供核对。补入 `20261029_review_v1/Likelihood_estimation/analysis/experiment/P_ADO_preview_corrected.xlsx` 并同步数据提取入口。用 `Upload/p_ado/` 计算 157/90 和 90° 偏振，数据存入 `Upload/outputs/20261224-experiment/82Kr/`。沿用 [[pado-experiment-20261224-source]] 的全域和 G(0.3,0.1) 两套 Profile-RMI，在 `experiment/figures/82Kr/` 仿照 `figures/187Au/` 补各跃迁图并更新 `figures/` 总 compare、结果表和 ΔI=0 分组。618.7、1434.3、1399.8 keV 的文献 δ 从同批补表取得，逐条标出处。
+
 ## 2026-12-28 · 知识库中的线偏振度
 
 main 的「核正知识库中 γ 线偏振的混合项、计数约定与分支算例」以 [[gamma-ray-linear-polarization]] 为公式入口。沿用讲义 1.3.1 发射约定，二阶三项乘数取 +1/2、−1/3、+1/2，电磁号只计一次。见 [[green-1971-polarization-isotropic-angular-distributions]] 的表头与末位复核。¹³⁵Pr 747.3 keV 的 P、A 和旧显著性撤回记录见 [[pr135-gammasphere-vs-jurogam-joint-likelihood-audit-20261101]]。¹⁸⁷Au 与跨阵列旧演示脚本使用的经验偏振响应仅供追溯，后续计算应按实际布居和门条件使用完整强度。
-
-## 2026-12-28 · Wobbling 实验点与 LikelihoodLM 反演准备
-
-main 的「扩充 wobbling 实验点并记录 LikelihoodLM 门与读图证据」对应 [[wobbling-delta-selection-20261228-source]]。入口为 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_LikelihoodLM_20261228.xlsx`，配套 CSV、读图程序和清单位于同目录的 `LikelihoodLM/`。先读「使用说明」「直连候选」「数据与门的核对」。按同源跃迁组合并为专题 48 组、同批对照 19 组。角对、门和中间级有推定条件，185Au 的角对及 139Pm 的 POL 定义待核。下一步按用户约定做 P-DCO 反演。
 
 ## 2026-12-28 · Hamilton 式 (15.12) 符号
 
