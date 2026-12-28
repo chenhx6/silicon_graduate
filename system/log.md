@@ -8389,3 +8389,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[wobbling-delta-selection-20261228-source]] 扩展为 67 组 P-DCO、88 行观测、90 条路径和 18 条 82Kr P-ADO 混合线。185Au 合门等权，八组必经 ΔI=1 的中间线按纯偶极，151Eu 429.1 keV 门作为试算条件。
 - 两个工作簿各经 openpyxl 和 Calamine 回读，90 个原件链接与 29 个图像核验通过。旧材料移至研究目录下的 archive，复跑 70 个文献图点并按论文、页、图、能量和坐标对齐核对中心与误差。
+
+## [2026-12-28 10:53 UTC] research | Wobbling 实验反演
+
+- [[wobbling-delta-selection-20261228-source]] 的 88 个角组行在全域与 G(0.3,0.1) 下分别产生 115、103 个分支。3 个合门强度文件重算 185Au 518.1 的角比，逐点相同。原始快照和 P-ADO 文件分目录存放。
+- [[pado-experiment-20261224-source]] 的 18 条 82Kr 逐格核验完成。315,843,308 点的 P 和 R_ADO 最大绝对差各 2.11e−15、7.99e−15。两类剖面的阈值归属完全相同。原图重绘范围为 82Kr 逐例及实验总对照。

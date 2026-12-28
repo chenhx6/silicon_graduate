@@ -3,12 +3,12 @@ graph-excluded: true
 updated: 2026-12-28
 ---
 
-## 2026-12-28 · P-DCO 试算表与 82Kr 的 P-ADO 补算
+## 2026-12-28 · P-DCO 实测反演和 82Kr P-ADO 双程序校验
 
-main 的「订正 wobbling 实验级联表和合门约定并整理两项计算入口」见 [[wobbling-delta-selection-20261228-source]]。已交付 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/` 的 `wobbling_20261228.xlsx` 和 `wobbling_20261228_preview.xlsx`。旧表、读图程序和重建入口在同级研究目录下的 `archive/wobbling-20261228/`。当前已核验输入，待用户启动以下两项实验反演。
+main 的「完成 67 组 P-DCO 实验反演与 82Kr 双程序逐格校验」对应 [[wobbling-delta-selection-20261228-source]] 和 [[pado-experiment-20261224-source]]。实验索引根目录为 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/`。实验工作簿和精简版在 wobbling-20261228 下。
 
-1. P-DCO 用 `raw/code/likelihood/src/multipolelm/`。读完整版「LikelihoodLM」的 88 行、67 组和「级联路径」90 行。保持分子角序，183Au、185Au 暂用 125/90、P 在 90°。优先拉伸 E2，必须经 ΔI=1 的中间线时 δ=0。151Eu 415.0 暂用 429.1 上游 E2，524.6 门谱路径的 ΔI=0 中间线仍待核。185Au 518.1 的 323、409、548 三门暂按 1:1:1 分别合成两路符合强度再取比，仅生成一组似然。拟用 `raw/writing/pado/Upload/outputs/20261228-P-DCO/<核素>/` 保存输入、物理及似然网格，`Likelihood_estimation/analysis/experiment_dco/` 存分析程序，`results/` 和 `figures/` 存统计与图。
-2. 82Kr P-ADO 读「82Kr P-ADO」的 18 条混合线，「P-ADO 与 Rac」另有 30 条纯多极线供核验。补入 `Likelihood_estimation/analysis/experiment/P_ADO_preview_corrected.xlsx` 和提取程序。更新 `compute.py` 中的核素角度和 33 条旧计数，保证 82Kr 路由到 `raw/writing/pado/Upload/p_ado/`。157/90，P 在 90°。网格放 `raw/writing/pado/Upload/outputs/20261224-experiment/82Kr/`。沿用 [[pado-experiment-20261224-source]] 的全域及 G(0.3,0.1) Profile-RMI，更新 `experiment/results/`、`experiment/figures/82Kr/` 和 `experiment/figures/` 总 compare 及 ΔI=0 分组。
+1. P-DCO 的原始数据在 `raw/code/likelihood/outputs/P-DCO/`。打开 `wobbling-20261228/experiment_p_dco/results.md`，88 个角组、67 个同源组，含 185Au 518.1 keV 的三份强度和 1:1:1 合成结果。原始角序见 results/angle_audit.csv，注意 154Tb 纯偶极标定与 151Eu 分母下标。实测无逐门计数，假设门见输入表。比例图按等距混合角节点统计。全部分支、两种取向条件和 528 点独立复核均已完成。
+2. 82Kr 的 18 个 P-ADO 实测网格分别在 `raw/writing/pado/Upload/outputs/20261224-experiment/82Kr/` 和 `raw/code/likelihood/outputs/P-ADO/82Kr/`。打开 `experiment/results.md`、`experiment/results/lm_validation/summary.json`。315,843,308 个内点和两套 RMI 阈值均已核对。极小似然值的 188 个零值差异来自浮点下溢。已有 33 条结果作为历史对照复用，合并结果包含 48 条实测和 3 条虚拟。涉及新增核素、观测误差分布或未定门时重新核对相应输入。
 
 ## 2026-12-28 · 知识库中的线偏振度
 
