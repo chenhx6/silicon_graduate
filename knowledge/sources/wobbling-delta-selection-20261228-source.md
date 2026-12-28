@@ -11,10 +11,12 @@ reading_depth: read
 canonical_source: "Polarization and mixing ratio workbook, article selection 20261228"
 year: 2026
 citation_key: WobblingDeltaSelection20261228
-raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/LikelihoodLM/manifest.json"
-raw_sha256: "de22e5f7b9ceb9dd3f83fa5b5e13d4d88519418fbed0b8f71a5011f513027b8c"
-initial_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/manifest.json"
+raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/manifest.json"
+raw_sha256: "a1fe6b65c1c4b895f2333f7d87cb19d8be4f2589469e9c40ac03a399bd849de2"
+initial_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/manifest_as_collected.json"
 initial_sha256: "6b65720f7e453fa4066a078553c5798453b8e2bc612c4af4b2dc470711dc4d8a"
+digitization_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/LikelihoodLM/manifest.json"
+digitization_sha256: "1f91e2196afb5fbe51ee53c239606a94d74046fcf1ae650d83cebaa451f47aa7"
 additional_file: "raw/papers/gpt/query/20261228-wobbling-dco/manifest.json"
 additional_sha256: "d2b14822b58888a14852e6b54a643bb384287ad0bb798c190d356fca0ce518e3"
 archive_required: true
@@ -27,7 +29,7 @@ tags: [wobbling, mixing-ratio, dco, ado, polarization]
 
 ## Bibliographic Record
 
-[LikelihoodLM 扩展工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_LikelihoodLM_20261228.xlsx) · [P-DCO 输入 CSV](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/LikelihoodLM/likelihoodlm_p_dco_input.csv) · [读图复算](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/LikelihoodLM/digitize.py) · [首轮核验工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_delta_20261228.xlsx) · [原汇总表](../../raw/writing/pado/20261029_review_v1/polarization_delta_collection_20261119_final.xlsx)
+[实验数据完整版](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_20261228.xlsx) · [按同源跃迁预览](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_20261228_preview.xlsx) · [工作簿重建](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/build_workbooks.py) · [读图复算](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/LikelihoodLM/digitize.py) · [前两轮快照与清单](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/) · [原汇总表](../../raw/writing/pado/20261029_review_v1/polarization_delta_collection_20261119_final.xlsx)
 
 ## Scope and Reading Depth
 
@@ -39,7 +41,7 @@ tags: [wobbling, mixing-ratio, dco, ado, polarization]
 
 首轮 17 篇论文涉及 16 个核素，104 行摘录及 23 行补录对应 102 个单线组和两个合并组。扩展后的「δ 全表」保存 22 个核素的 304 条结果，含分支、门检验、上限、合并量和同源重分析。文献 δ 供反演后对照。
 
-「LikelihoodLM」有 88 行，按文献和跃迁归组有 69 条，再按采集及同一跃迁合并为 67 组。专题 48 组，其中 46 组初末自旋差为 1，另有 105Pd 603.3 keV 的同自旋线和 151Eu 554.5 keV 的 13/2 到 15/2 线。同采集的 82Kr 对照另有 19 组。原「直连候选」要求数字角对、单一相邻 E2 候选门和门能量，共 40 组，其中专题 24 组。2026-12-28 核查程序及实验条件后，按下文的工作假设可构造 62 组单门输入，另有 3 组可加假设试算、2 组需另处理。计数反映数据和模型输入的可用性，实验反演待开展。
+「LikelihoodLM」有 88 个角组行，按文献和跃迁归组有 69 条，再按采集及同一跃迁合并为 67 组。专题 48 组，同一采集的 82Kr 对照 19 组。全体 ΔI=1、0、−1 分别有 62、4、1 组。2026-12-28 经研究约定订正，全部 67 组进入试算清单，其中 66 组单门，1 组三线合门。「级联路径」把 88 个观测行展开为 90 个门分量。精简版的「P-DCO」以一行一组保留每个角组的 R_DCO 和主表行号，「82Kr P-ADO」另列 18 条混合线。
 
 ## Key Results
 
@@ -61,33 +63,35 @@ tags: [wobbling, mixing-ratio, dco, ado, polarization]
 
 两文实验段均给出 146 MeV 的 20Ne 束、169Tm 靶、VECC K-130、INGA 的 8 台 Clover 和 2 台 LEPS、250 MHz Pixie-16 及 15 亿个二重及以上符合事件。183Au 为 6n 道，185Au 为 4n 道。185Au 列出 40°、90°、125°，分析细节回指 Refs. [3,41]。其中 [3] 的图 1(a,b) 显示 125° 与 90° 两组门谱。见 [[pal-2026-au185-transverse-wobbling]] 第 2 页和第 5 页 Ref. [3]，[[nandi-2020-multiple-transverse-wobbling-183au]] 第 2 页。
 
-按 2026-12-28 研究约定，两个反应道采用同一 DCO 处理。读取 R034 第 45–52 行时，工作角组取 A=125°、B=90°、P 在 90°。分子取目标线在 125°、门线在 90°，分母交换方向。角序和偏振角标作推定。原表保留文献证据和空缺，计算输入另记这一约定。185Au 图 4 和表 1 注 c 指定的 264 keV E1 门适用于 554.9 keV，区别于 555.6 keV 的 585 keV E2 门。
+按 2026-12-28 研究约定，两个反应道采用同一 DCO 处理。主表 R034 第 45–52 行和 N20 工作角组取 A=125°、B=90°、P 在 90°。分子取目标线在 125°、门线在 90°，分母交换方向。R034 的角对、角序和偏振角标作同实验推定。185Au 图 4 和表 1 注 c 指定的 264 keV E1 门适用于 554.9 keV，555.6 keV 使用 585 keV E2 门。
 
-### 从主表生成单门输入
+### 从主表生成单门及合门输入
 
-按「LikelihoodLM」原始行序，以「同源跃迁组」合并计数，按文献、记录编号和角组定位观测。P 和 R_DCO 的正负误差分别输入，目标线 δ 留作对照。仅在偏振保留伴随方向条件时使用 PDCO。多角组共用的 P 只计一次，逐角分析时分别报告。K25 的 40°+140° 用合环强度，不能平均两个比值。下表为 2026-12-28 对 multipoleLM 0.1.0 的输入核验。
+按「LikelihoodLM」的文献、记录编号和角组定位观测，按「同源跃迁组」合并计数。P 和 R_DCO 的正负误差分别输入，目标线 δ 留作对照。多角组共用的 P 只计一次，逐角分析时分别报告。K25 的 40°+140° 先合环强度，再取比值。
 
-| 单门候选 | 原表行数 | 同源跃迁组数 | 依据 |
+| 试算条件 | 角组行数 | 同源组数 | 依据 |
 |---|---:|---:|---|
-| 相邻 E2 | 59 | 42 | 原 40 组加 R034 的 395.2、555.6 keV。合环另列角组 |
-| 相邻 E1 | 1 | 1 | R034 第 49 行，554.9 keV |
-| 中间线按 E2 传播 | 15 | 13 | 第 26、29、31、32、35–37、41、44、45、47、51、52、86、87 行。133La 982 keV 依次经 789、681 keV 到 445 keV 门，见 Biswas2019 图 1、4 |
-| 中间混合线已有 δ | 8 | 6 | 第 27、28、39、40、84、85、88、89 行。按下文列出的中间线 δ 传播 |
-| 合计 | 83 | 62 | 专题 43 组，同批对照 19 组。ΔI=1、0、−1 各 57、4、1 组 |
+| 相邻 E2 门 | 59 | 42 | 含同实验角度推定的 185Au 395.2、555.6 keV |
+| 相邻 E1 门 | 1 | 1 | R034 第 49 行，554.9 keV |
+| 假设或替代 E2 门 | 2 | 2 | 105Pd 442、151Eu 415.0 keV，见下文 |
+| 中间线按拉伸 E2 传播 | 15 | 13 | 第 26、29、31、32、35–37、41、44、45、47、51、52、86、87 行。133La 982 keV 依次经 789、681 keV 到 445 keV 门，见 Biswas2019 图 1、4 |
+| ΔI=1 中间线，工作 δ=0 | 10 | 8 | 第 27、28、39、40、42、43、84、85、88、89 行。同宇称 6 组按 M1，跨宇称 2 组按 E1 |
+| 三线合门 | 1 | 1 | 185Au 518.1 keV 分三条路径，权重暂取 1:1:1 |
+| 合计 | 88 | 67 | 82Kr 27、105Pd 8、127Xe 1、133La 3、151Eu 3、154Tb 7、183Au 10、185Au 8 |
 
-按核素计为 82Kr 27、105Pd 7、127Xe 1、133La 3、151Eu 2、154Tb 7、183Au 8、185Au 7 组。其中 15 组采用原文门、4 组从原文门集选线、29 组按门谱推定、14 组采用上游 E2 假设。仍需按「核对项」保留角序、峰重叠及图表差异。
+原分级为 62 组常规、3 组附加假设、2 组待处理。根据用户指定的路径和合门规则，优先沿选定端点之间可达的拉伸 E2 路径传播，必须经 ΔI=1 中间线时令其工作 δ=0。该约定替代了此前拟固定中间混合比为文献中心值的做法。「直连候选」保留数字角对、门能和相邻 E2 的筛选，原 40 组加 185Au 两组、151Eu 一组，现为 57 行、43 组。
 
-中间混合线按「目标线 → 中间线（固定 δ 中心值）」列出，能量单位为 keV。82Kr 的 1522.2 → 1399.8（−1.52）、1579.8 → 1434.3（−1.44）见 KRSI 第 19 页补表 II，403 → 847（+0.05）、657.4 → 445（−0.12）见 Kr26 表 II。154Tb 的 154.5 → 140.8（+2.35）、204.7 → 244.6（+1.59）见 R033 第 8 页表 1。固定中心值给出条件结果，保留相应文献误差和多解。
+下列文献 δ 作为溯源对照，计算假设另列。按目标线 → 中间线（文献 δ）标注，能量单位为 keV。82Kr 的 1522.2 → 1399.8（−1.52）、1579.8 → 1434.3（−1.44）见 KRSI 第 19 页补表 II，403 → 847（+0.05）、657.4 → 445（−0.12）见 Kr26 表 II。154Tb 的 154.5 → 140.8（+2.35）、204.7 → 244.6（+1.59）见 R033 第 8 页表 1。
 
-| 主表行 | 核素与目标线 | 进一步计算的条件 |
+| 主表行 | 核素与目标线 | 计算假设和证据 |
 |---|---|---|
-| 34 | 105Pd 442 keV | T19 图 2、PdX3 第 2 页。可按上游 11/2+ → 7/2+ 拉伸 E2 假设试算。程序按自旋传播，实际门能未知 |
-| 42 | 183Au 262 keV | 165 门经 428 到目标。N20 图 1(f) 给出 δ(M2/E1)=−0.08(2)。纯 E1 近似单列 |
-| 43 | 183Au 368 keV | 283 门经 266 到目标。AuX 第 1 页给出 17/2+ → 15/2−，暂取 E1 需标明假设 |
-| 38 | 151Eu 415.0 keV | M23 图 1、3 及表 I。524.6 门经 489.6、447.4、445.7，末条 ΔI=0 混合比缺失。429.1 上游门可作另案 |
-| 48 | 185Au 518.1 keV | R034 第 3 页图 4 与正文用 323+409+548 三线合门。需各级联的相对贡献，分别累加分子和分母强度再取比 |
+| 34 | 105Pd 442 keV | T19 图 2、PdX3 第 2 页。按上游 11/2+ → 7/2+ 拉伸 E2 假设试算。程序按自旋传播，实际门能未知 |
+| 42 | 183Au 262 keV | 165 门经 428 到目标。N20 图 1(f) 给出 δ(M2/E1)=−0.08(2)。中间线按 E1 近似 |
+| 43 | 183Au 368 keV | 283 门经 266 到目标。AuX 第 1 页给出 17/2+ → 15/2−，按 E1 近似 |
+| 38 | 151Eu 415.0 keV | M23 图 1、3 及表 I。524.6 门谱路径经 489.6、447.4、445.7，末条 ΔI=0 混合比缺失，保留为原候选。试算采用 1040 → 611 keV 的上游 429.1 keV 拉伸 E2 门，自旋 17/2 → 13/2，实际 DCO 门待核 |
+| 48 | 185Au 518.1 keV | R034 第 3 页图 4 与正文用 323+409+548 三线合门。工作权重 1:1:1。548 门直连，409 门经 548、484，323 门再经 409。按权重分别加和分子、分母符合强度后取比，共用一次 P 和一次 R_DCO |
 
-程序核验见 [输入解析](../../raw/code/likelihood/src/multipolelm/io/input.py)、[级联约束](../../raw/code/likelihood/src/multipolelm/contracts.py)、[符合及单线响应](../../raw/code/likelihood/src/multipolelm/physics/joint.py) 和 [[multipolelm-illustrated-20261227]] 第 19–34 页。用 `job_from_dict` 检查 83 行及前 3 条附加假设的输入。9 → 7 → 5 → 4 的合成例以 9 → 7 作 E2 门，`target_first=false`，`intermediates` 按发射次序填 7 → 5 的 E2，目标为 5 → 4 的 M1+E2。取向参考自旋为 9。125/90、P 在 90°、方位角平均、δ=0.5、σ/I=0.3 的合成观测经 51 × 9 网格跑通响应、似然和 Profile-RMI。该测试只检查程序通路。
+程序核验见 [输入解析](../../raw/code/likelihood/src/multipolelm/io/input.py)、[级联约束](../../raw/code/likelihood/src/multipolelm/contracts.py)、[符合及单线响应](../../raw/code/likelihood/src/multipolelm/physics/joint.py) 和 [[multipolelm-illustrated-20261227]] 第 19–34 页。用 `job_from_dict` 逐条核验 90 条路径的自旋衔接和参考自旋。multipoleLM 0.1.0 每次接受一条门线，518.1 的三路符合强度需在分析入口合成。输入检验与实测反演分开记录。9 → 7 → 5 → 4 的合成例以 9 → 7 作 E2 门，`target_first=false`，`intermediates` 按发射次序填 7 → 5 的 E2，目标为 5 → 4 的 M1+E2。取向参考自旋为 9。125/90、P 在 90°、方位角平均、δ=0.5、σ/I=0.3 的合成观测经 51 × 9 网格跑通响应、似然和 Profile-RMI。
 
 ### P-DCO 启动时同步补算 82Kr 的 P-ADO
 

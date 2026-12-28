@@ -3,12 +3,12 @@ graph-excluded: true
 updated: 2026-12-28
 ---
 
-## 2026-12-28 · P-DCO 计算启动时同步补算 82Kr 的 P-ADO
+## 2026-12-28 · P-DCO 试算表与 82Kr 的 P-ADO 补算
 
-main 的「核对 P-DCO 隔级输入并登记 82Kr 同批 P-ADO 补算」见 [[wobbling-delta-selection-20261228-source]] 的「P-DCO 计算用的跃迁与门条件」。本轮完成候选输入和合成级联检查，下一次启动实验反演时执行以下两项。路径均相对 `raw/writing/pado/`。
+main 的「订正 wobbling 实验级联表和合门约定并整理两项计算入口」见 [[wobbling-delta-selection-20261228-source]]。已交付 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/` 的 `wobbling_20261228.xlsx` 和 `wobbling_20261228_preview.xlsx`。旧表、读图程序和重建入口在同级研究目录下的 `archive/wobbling-20261228/`。当前已核验输入，待用户启动以下两项实验反演。
 
-1. P-DCO 从 `20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_LikelihoodLM_20261228.xlsx` 的「LikelihoodLM」读取全部 88 个角组行。保留同源 67 组及门依据。183Au、185Au 暂用 125/90、P 在 90°，R034 第 45–52 行的空缺按此工作假设处理。按原行号先取除 34、38、42、43、48 外的 83 行（62 组），中间跃迁按发射顺序输入。34、42、43 另试假设，38 查中间混合比，48 处理三线合门。139Pm 的 POL 定义仍待核。
-2. P-ADO 从「P-ADO 与 Rac」取 Kr26 的 48 条 82Kr 配对，保留原文 Rθ、P 和误差、出处。18 条混合线用于反演，30 条纯多极线供核对。补入 `20261029_review_v1/Likelihood_estimation/analysis/experiment/P_ADO_preview_corrected.xlsx` 并同步数据提取入口。用 `Upload/p_ado/` 计算 157/90 和 90° 偏振，数据存入 `Upload/outputs/20261224-experiment/82Kr/`。沿用 [[pado-experiment-20261224-source]] 的全域和 G(0.3,0.1) 两套 Profile-RMI，在 `experiment/figures/82Kr/` 仿照 `figures/187Au/` 补各跃迁图并更新 `figures/` 总 compare、结果表和 ΔI=0 分组。618.7、1434.3、1399.8 keV 的文献 δ 从同批补表取得，逐条标出处。
+1. P-DCO 用 `raw/code/likelihood/src/multipolelm/`。读完整版「LikelihoodLM」的 88 行、67 组和「级联路径」90 行。保持分子角序，183Au、185Au 暂用 125/90、P 在 90°。优先拉伸 E2，必须经 ΔI=1 的中间线时 δ=0。151Eu 415.0 暂用 429.1 上游 E2，524.6 门谱路径的 ΔI=0 中间线仍待核。185Au 518.1 的 323、409、548 三门暂按 1:1:1 分别合成两路符合强度再取比，仅生成一组似然。拟用 `raw/writing/pado/Upload/outputs/20261228-P-DCO/<核素>/` 保存输入、物理及似然网格，`Likelihood_estimation/analysis/experiment_dco/` 存分析程序，`results/` 和 `figures/` 存统计与图。
+2. 82Kr P-ADO 读「82Kr P-ADO」的 18 条混合线，「P-ADO 与 Rac」另有 30 条纯多极线供核验。补入 `Likelihood_estimation/analysis/experiment/P_ADO_preview_corrected.xlsx` 和提取程序。更新 `compute.py` 中的核素角度和 33 条旧计数，保证 82Kr 路由到 `raw/writing/pado/Upload/p_ado/`。157/90，P 在 90°。网格放 `raw/writing/pado/Upload/outputs/20261224-experiment/82Kr/`。沿用 [[pado-experiment-20261224-source]] 的全域及 G(0.3,0.1) Profile-RMI，更新 `experiment/results/`、`experiment/figures/82Kr/` 和 `experiment/figures/` 总 compare 及 ΔI=0 分组。
 
 ## 2026-12-28 · 知识库中的线偏振度
 

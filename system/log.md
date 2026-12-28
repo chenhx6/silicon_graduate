@@ -8384,3 +8384,8 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[wobbling-delta-selection-20261228-source]] 按 183Au 与 185Au 共用 125/90 的研究约定，核验 67 组中的 62 组单门候选和 3 组附加假设，记录 151Eu 的中间 δ 缺口与 185Au 合门。9 → 7 → 5 → 4 合成级联通过响应和 Profile-RMI 检查，62 项相关回归通过。
 - 复读 Kr26 表 II 的 P、Rθ 和误差，18 条混合线中 3 条另查同批补表取得 δ 参照。已在交接中登记随 P-DCO 实验计算同步补入原 P-ADO 流程。
+
+## [2026-12-28 09:21 UTC] research | Wobbling 两份实验输入表
+
+- [[wobbling-delta-selection-20261228-source]] 扩展为 67 组 P-DCO、88 行观测、90 条路径和 18 条 82Kr P-ADO 混合线。185Au 合门等权，八组必经 ΔI=1 的中间线按纯偶极，151Eu 429.1 keV 门作为试算条件。
+- 两个工作簿各经 openpyxl 和 Calamine 回读，90 个原件链接与 29 个图像核验通过。旧材料移至研究目录下的 archive，复跑 70 个文献图点并按论文、页、图、能量和坐标对齐核对中心与误差。
