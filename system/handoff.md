@@ -7,9 +7,9 @@ updated: 2026-12-28
 
 main 的「核正知识库中 γ 线偏振的混合项、计数约定与分支算例」以 [[gamma-ray-linear-polarization]] 为公式入口。沿用讲义 1.3.1 发射约定，二阶三项乘数取 +1/2、−1/3、+1/2，电磁号只计一次。见 [[green-1971-polarization-isotropic-angular-distributions]] 的表头与末位复核。¹³⁵Pr 747.3 keV 的 P、A 和旧显著性撤回记录见 [[pr135-gammasphere-vs-jurogam-joint-likelihood-audit-20261101]]。¹⁸⁷Au 与跨阵列旧演示脚本使用的经验偏振响应仅供追溯，后续计算应按实际布居和门条件使用完整强度。
 
-## 2026-12-28 · Wobbling 同实验跃迁预览
+## 2026-12-28 · Wobbling 实验点与 LikelihoodLM 反演准备
 
-[[wobbling-delta-selection-20261228-source]] 的工作簿位于 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_delta_20261228.xlsx`。先读「文章核验」「P-DCO 数值」「其他解与核对」。后续反演需确认方向、门序和偏振提取方式，原表行和补录行均可回查。
+main 的「扩充 wobbling 实验点并记录 LikelihoodLM 门与读图证据」对应 [[wobbling-delta-selection-20261228-source]]。入口为 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_LikelihoodLM_20261228.xlsx`，配套 CSV、读图程序和清单位于同目录的 `LikelihoodLM/`。先读「使用说明」「直连候选」「数据与门的核对」。按同源跃迁组合并为专题 48 组、同批对照 19 组。角对、门和中间级有推定条件，185Au 的角对及 139Pm 的 POL 定义待核。下一步按用户约定做 P-DCO 反演。
 
 ## 2026-12-28 · Hamilton 式 (15.12) 符号
 
