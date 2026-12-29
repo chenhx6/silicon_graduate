@@ -1,0 +1,1121 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "single-likelihood-20261229",
+  "version": "1.3.0",
+  "title": "有限探测角下 P-ADO 与 P-DCO 的混合比估计、误差与多解",
+  "artifacts": [
+    {
+      "id": "protocol",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/protocol.json",
+      "kind": "record"
+    },
+    {
+      "id": "observations",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/observations.csv",
+      "kind": "data"
+    },
+    {
+      "id": "roots",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/roots.csv",
+      "kind": "data"
+    },
+    {
+      "id": "root-audit",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/root_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "support",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/control.json",
+      "kind": "data"
+    },
+    {
+      "id": "intervals",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/branches_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "coverage",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/belt_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "noise",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/confirmation.csv",
+      "kind": "data"
+    },
+    {
+      "id": "readback",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/proof_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "opponents",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/opposition.csv",
+      "kind": "data"
+    },
+    {
+      "id": "ceiling",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/geometry_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "weak",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/weak_coverage_bounds.csv",
+      "kind": "data"
+    },
+    {
+      "id": "legacy",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/baseline.csv",
+      "kind": "data"
+    },
+    {
+      "id": "curve",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/limits.csv",
+      "kind": "data"
+    },
+    {
+      "id": "geometry",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/geometry.py",
+      "kind": "code"
+    },
+    {
+      "id": "inversion",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/roots.py",
+      "kind": "code"
+    },
+    {
+      "id": "region",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/belt.py",
+      "kind": "code"
+    },
+    {
+      "id": "calibrate",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/calibrate.cpp",
+      "kind": "code"
+    },
+    {
+      "id": "selection",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/stress_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "validation",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/verify_table.py",
+      "kind": "code"
+    },
+    {
+      "id": "program",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/estimate.py",
+      "kind": "code"
+    },
+    {
+      "id": "arms",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/arms.csv",
+      "kind": "data"
+    },
+    {
+      "id": "workbook",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/results.xlsx",
+      "kind": "data"
+    },
+    {
+      "id": "plot",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/figures.py",
+      "kind": "code"
+    },
+    {
+      "id": "refs",
+      "path": "raw/papers/gpt/query/20261229-pado-dco-statistics/manifest.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "tex",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "fig-preimages",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/preimages.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-likelihood",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/likelihood.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-sets",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/sets.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-repeat",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/repeat.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-weakness",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/weakness.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-arms",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/arms.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-examples",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/examples.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "log",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "outline",
+      "path": "outputs/plans/20261229-single-likelihood/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261229-single-likelihood/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261229-single-likelihood/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "render",
+      "path": "outputs/plans/20261229-single-likelihood/render.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261229-single-likelihood/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261229-single-likelihood/sop.md",
+      "kind": "generated"
+    },
+    {
+      "id": "latest",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/reported.json",
+      "kind": "data"
+    },
+    {
+      "id": "catalog",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/reported.csv",
+      "kind": "data"
+    },
+    {
+      "id": "counts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/count_edges.json",
+      "kind": "data"
+    },
+    {
+      "id": "direction",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/selection_limits.json",
+      "kind": "data"
+    },
+    {
+      "id": "structure_test",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/shape_limits.json",
+      "kind": "data"
+    },
+    {
+      "id": "ordered",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/priority_revision.json",
+      "kind": "data"
+    },
+    {
+      "id": "rank",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/rank_limits.json",
+      "kind": "data"
+    },
+    {
+      "id": "tails",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/pure_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "refball",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/ref_windows.json",
+      "kind": "data"
+    },
+    {
+      "id": "controls",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/kr_ref_check.csv",
+      "kind": "data"
+    },
+    {
+      "id": "measures",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/measure_scope.json",
+      "kind": "data"
+    },
+    {
+      "id": "resolution",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/amplitude_resolution.csv",
+      "kind": "data"
+    },
+    {
+      "id": "fits",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/center_refit/center_trial_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "real",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/experimental_lines.csv",
+      "kind": "data"
+    },
+    {
+      "id": "guard",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/correlation_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "weights",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/weight_compare.csv",
+      "kind": "data"
+    },
+    {
+      "id": "stress",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/experiment_stress.csv",
+      "kind": "data"
+    },
+    {
+      "id": "effect",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/shape_comparison.json",
+      "kind": "data"
+    },
+    {
+      "id": "sheet_check",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/workbook_check.json",
+      "kind": "data"
+    },
+    {
+      "id": "code-reader_data",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/reader_data.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-workbook_results",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/workbook_results.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-population",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/population.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-eliminate",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/eliminate.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-resolution_check",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/resolution_check.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-priority",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/priority.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-refline",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/refline.py",
+      "kind": "code"
+    },
+    {
+      "id": "external",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/external_inputs.json",
+      "kind": "record"
+    },
+    {
+      "id": "benchmark",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/fixed_inputs.json",
+      "kind": "record"
+    },
+    {
+      "id": "precedent",
+      "path": "raw/papers/gpt/query/20261229-same-state/manifest.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "reference-set",
+      "path": "raw/papers/gpt/query/20261229-identified-set/manifest.json",
+      "kind": "evidence"
+    },
+    {
+      "id": "fig-measures",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/measures.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-acceptance",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/acceptance.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-angle_error",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/angle_error.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-reference",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/reference.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig-lattice",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/lattice.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "lattice",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/lattice_check.json",
+      "kind": "data"
+    },
+    {
+      "id": "lattice-counts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/lattice_audit.json",
+      "kind": "data"
+    },
+    {
+      "id": "lattice-source",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/lattice.py",
+      "kind": "code"
+    },
+    {
+      "id": "physical-check",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/measurement_checks.json",
+      "kind": "data"
+    },
+    {
+      "id": "edge-code",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/closed_edges.py",
+      "kind": "code"
+    },
+    {
+      "id": "edge-cases",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/closed_check.json",
+      "kind": "data"
+    },
+    {
+      "id": "numeric-replay",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/reproduce.py",
+      "kind": "code"
+    },
+    {
+      "id": "reader-notes",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/README.md",
+      "kind": "document"
+    },
+    {
+      "id": "replay-notes",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/README.md",
+      "kind": "document"
+    }
+  ],
+  "view_artifact": "sop",
+  "metrics": [
+    {
+      "id": "cross",
+      "definition": "同时含 E2 和 M1 严格占优等优根的确定中心数",
+      "numerator": "两侧均有正算等优根的案例数",
+      "denominator": "240 个确定中心",
+      "grain": "每条模拟观测",
+      "time_window": "本批固定设计",
+      "missing_rule": "保留未定，等强点单列",
+      "unit": "例",
+      "decimals": 0,
+      "source": {
+        "artifact": "root-audit",
+        "pointer": "/summary/all/both_sides"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "science",
+      "reader_question": "一个观测点能否识别 δ，误差带能否支持 E2 占优？",
+      "owner": "本轮研究总控",
+      "presentation": "逐支结果、取向极限和噪声复核",
+      "metric_ids": [
+        "cross"
+      ],
+      "evidence_ids": [
+        "protocol",
+        "observations",
+        "roots",
+        "root-audit",
+        "support",
+        "intervals",
+        "coverage",
+        "noise",
+        "readback",
+        "opponents",
+        "ceiling",
+        "weak",
+        "legacy",
+        "curve",
+        "geometry",
+        "inversion",
+        "region",
+        "calibrate",
+        "selection",
+        "validation",
+        "program",
+        "arms",
+        "workbook",
+        "plot",
+        "refs",
+        "tex",
+        "fig-preimages",
+        "fig-likelihood",
+        "fig-sets",
+        "fig-repeat",
+        "fig-weakness",
+        "fig-arms",
+        "fig-examples",
+        "latest",
+        "catalog",
+        "counts",
+        "direction",
+        "structure_test",
+        "ordered",
+        "rank",
+        "tails",
+        "refball",
+        "controls",
+        "measures",
+        "resolution",
+        "fits",
+        "real",
+        "guard",
+        "weights",
+        "stress",
+        "effect",
+        "sheet_check",
+        "code-reader_data",
+        "code-workbook_results",
+        "code-population",
+        "code-eliminate",
+        "code-resolution_check",
+        "code-priority",
+        "code-refline",
+        "external",
+        "benchmark",
+        "precedent",
+        "reference-set",
+        "fig-measures",
+        "fig-acceptance",
+        "fig-angle_error",
+        "fig-reference",
+        "fig-lattice",
+        "lattice",
+        "lattice-counts",
+        "lattice-source",
+        "physical-check",
+        "edge-code",
+        "edge-cases",
+        "numeric-replay",
+        "reader-notes",
+        "replay-notes"
+      ],
+      "inputs": [
+        "protocol",
+        "observations",
+        "roots",
+        "root-audit",
+        "support",
+        "intervals",
+        "coverage",
+        "noise",
+        "readback",
+        "opponents",
+        "ceiling",
+        "weak",
+        "legacy",
+        "curve",
+        "geometry",
+        "inversion",
+        "region",
+        "calibrate",
+        "selection",
+        "validation",
+        "program",
+        "arms",
+        "workbook",
+        "plot",
+        "refs",
+        "tex",
+        "fig-preimages",
+        "fig-likelihood",
+        "fig-sets",
+        "fig-repeat",
+        "fig-weakness",
+        "fig-arms",
+        "fig-examples",
+        "latest",
+        "catalog",
+        "counts",
+        "direction",
+        "structure_test",
+        "ordered",
+        "rank",
+        "tails",
+        "refball",
+        "controls",
+        "measures",
+        "resolution",
+        "fits",
+        "real",
+        "guard",
+        "weights",
+        "stress",
+        "effect",
+        "sheet_check",
+        "code-reader_data",
+        "code-workbook_results",
+        "code-population",
+        "code-eliminate",
+        "code-resolution_check",
+        "code-priority",
+        "code-refline",
+        "external",
+        "benchmark",
+        "precedent",
+        "reference-set",
+        "fig-measures",
+        "fig-acceptance",
+        "fig-angle_error",
+        "fig-reference",
+        "fig-lattice",
+        "lattice",
+        "lattice-counts",
+        "lattice-source",
+        "physical-check",
+        "edge-code",
+        "edge-cases",
+        "numeric-replay",
+        "reader-notes",
+        "replay-notes"
+      ],
+      "outputs": [
+        "outline",
+        "science"
+      ],
+      "depends_on": [],
+      "acceptance": [
+        "structure",
+        "figures",
+        "cross-count",
+        "ambiguity",
+        "calibration",
+        "power",
+        "source-check",
+        "measure-meaning",
+        "extra-line",
+        "response-rank",
+        "lines",
+        "center-risk",
+        "grid-origin"
+      ]
+    },
+    {
+      "id": "compile",
+      "reader_question": "图件、公式和表格是否为本批产物？",
+      "owner": "编译者",
+      "presentation": "双遍 XeLaTeX 和哈希核验",
+      "metric_ids": [],
+      "evidence_ids": [
+        "tex"
+      ],
+      "inputs": [
+        "tex",
+        "fig-preimages",
+        "fig-likelihood",
+        "fig-sets",
+        "fig-repeat",
+        "fig-weakness",
+        "fig-arms",
+        "fig-examples",
+        "fig-measures",
+        "fig-acceptance",
+        "fig-angle_error",
+        "fig-reference",
+        "fig-lattice"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build"
+      ],
+      "depends_on": [
+        "science"
+      ],
+      "acceptance": [
+        "build-check",
+        "pdf-check"
+      ]
+    },
+    {
+      "id": "pages",
+      "reader_question": "逐页显示、文字和图表是否完整？",
+      "owner": "视觉复核者",
+      "presentation": "渲染最终 PDF 并按页回读",
+      "metric_ids": [],
+      "evidence_ids": [
+        "pdf"
+      ],
+      "inputs": [
+        "pdf",
+        "tex"
+      ],
+      "outputs": [
+        "render",
+        "visual"
+      ],
+      "depends_on": [
+        "compile"
+      ],
+      "acceptance": [
+        "page-check"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "structure",
+      "type": "headings",
+      "artifact": "outline",
+      "headings": [
+        "单点反演与中心",
+        "似然区间与覆盖",
+        "物理分辨力与附加角比",
+        "使用与复核"
+      ]
+    },
+    {
+      "id": "figures",
+      "type": "references",
+      "artifact": "tex",
+      "figures": [
+        {
+          "artifact": "fig-preimages",
+          "label": "figures/preimages.pdf"
+        },
+        {
+          "artifact": "fig-likelihood",
+          "label": "figures/likelihood.pdf"
+        },
+        {
+          "artifact": "fig-sets",
+          "label": "figures/sets.pdf"
+        },
+        {
+          "artifact": "fig-repeat",
+          "label": "figures/repeat.pdf"
+        },
+        {
+          "artifact": "fig-weakness",
+          "label": "figures/weakness.pdf"
+        },
+        {
+          "artifact": "fig-arms",
+          "label": "figures/arms.pdf"
+        },
+        {
+          "artifact": "fig-examples",
+          "label": "figures/examples.pdf"
+        },
+        {
+          "artifact": "fig-measures",
+          "label": "figures/measures.pdf"
+        },
+        {
+          "artifact": "fig-acceptance",
+          "label": "figures/acceptance.pdf"
+        },
+        {
+          "artifact": "fig-angle_error",
+          "label": "figures/angle_error.pdf"
+        },
+        {
+          "artifact": "fig-reference",
+          "label": "figures/reference.pdf"
+        },
+        {
+          "artifact": "fig-lattice",
+          "label": "figures/lattice.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cross-count",
+      "type": "metric",
+      "artifact": "outline",
+      "metric_id": "cross",
+      "selector": {
+        "prefix": "跨占优中心共 ",
+        "suffix": " 例。"
+      }
+    },
+    {
+      "id": "ambiguity",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "四个等优中心",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "roots",
+          "locator": "L031 行的四个幅比、取向及回代残差",
+          "lineage": "multipoleLM 0.1.0 条件响应"
+        }
+      ],
+      "limitations": "固定相位、单线偏振及上游纯 E2 门，数值结论限于已存通道",
+      "alternative": "扰动破坏四根，剖面段数与根数不同"
+    },
+    {
+      "id": "calibration",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "整组覆盖",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "readback",
+          "locator": "12 个设计的 joint 行及独立高斯格概率下界",
+          "lineage": "multipoleLM 0.1.0 条件响应"
+        }
+      ],
+      "limitations": "名义响应和固定独立高斯误差，涵盖所有可能根",
+      "alternative": "相关误差、择短或筛选后的覆盖可能失效"
+    },
+    {
+      "id": "power",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "功效上界",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "ceiling",
+          "locator": "summary.DCO_0 与对应各行的同协方差竞争点",
+          "lineage": "multipoleLM 0.1.0 条件响应"
+        }
+      ],
+      "limitations": "注入的已知误差下对全域满足覆盖的程序",
+      "alternative": "实验计数律变化或额外观测会改变界"
+    },
+    {
+      "id": "source-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "claim_ids": [
+        "ambiguity",
+        "calibration",
+        "power",
+        "measure-meaning",
+        "extra-line",
+        "response-rank",
+        "lines",
+        "center-risk",
+        "grid-origin"
+      ],
+      "targets": [
+        "protocol",
+        "observations",
+        "roots",
+        "root-audit",
+        "support",
+        "intervals",
+        "coverage",
+        "noise",
+        "readback",
+        "opponents",
+        "ceiling",
+        "weak",
+        "legacy",
+        "curve",
+        "geometry",
+        "inversion",
+        "region",
+        "calibrate",
+        "selection",
+        "validation",
+        "program",
+        "arms",
+        "workbook",
+        "plot",
+        "refs",
+        "tex",
+        "fig-preimages",
+        "fig-likelihood",
+        "fig-sets",
+        "fig-repeat",
+        "fig-weakness",
+        "fig-arms",
+        "fig-examples",
+        "outline",
+        "latest",
+        "catalog",
+        "counts",
+        "direction",
+        "structure_test",
+        "ordered",
+        "rank",
+        "tails",
+        "refball",
+        "controls",
+        "measures",
+        "resolution",
+        "fits",
+        "real",
+        "guard",
+        "weights",
+        "stress",
+        "effect",
+        "sheet_check",
+        "code-reader_data",
+        "code-workbook_results",
+        "code-population",
+        "code-eliminate",
+        "code-resolution_check",
+        "code-priority",
+        "code-refline",
+        "external",
+        "benchmark",
+        "precedent",
+        "reference-set",
+        "fig-measures",
+        "fig-acceptance",
+        "fig-angle_error",
+        "fig-reference",
+        "fig-lattice",
+        "lattice",
+        "lattice-counts",
+        "lattice-source",
+        "physical-check",
+        "edge-code",
+        "edge-cases",
+        "numeric-replay",
+        "reader-notes",
+        "replay-notes"
+      ]
+    },
+    {
+      "id": "build-check",
+      "type": "build-log",
+      "artifact": "log",
+      "binding_artifact": "build",
+      "required_text": "Output written on",
+      "targets": [
+        "tex",
+        "fig-preimages",
+        "fig-likelihood",
+        "fig-sets",
+        "fig-repeat",
+        "fig-weakness",
+        "fig-arms",
+        "fig-examples",
+        "log",
+        "pdf",
+        "fig-measures",
+        "fig-acceptance",
+        "fig-angle_error",
+        "fig-reference",
+        "fig-lattice"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 19
+    },
+    {
+      "id": "page-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "tex",
+        "pdf",
+        "render"
+      ],
+      "pages": 19
+    },
+    {
+      "id": "measure-meaning",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "测度",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "measures",
+          "locator": "上限、四种权重和修正记录",
+          "lineage": "本研究数值审计、核反应与测量假设"
+        }
+      ],
+      "limitations": "归一化与先验有关",
+      "alternative": "同点面积重复计算"
+    },
+    {
+      "id": "extra-line",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "参考角比",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "refball",
+          "locator": "参考线临界误差、三维球与条件窗口",
+          "lineage": "本研究数值审计、核反应与测量假设"
+        }
+      ],
+      "limitations": "同一制备、已知纯 E2 和协方差",
+      "alternative": "混合布居可恢复 M1 支"
+    },
+    {
+      "id": "response-rank",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "四次",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "rank",
+          "locator": "候选根与实际相容性",
+          "lineage": "本研究数值审计、核反应与测量假设"
+        }
+      ],
+      "limitations": "两个角组，P-ADO 共同初态",
+      "alternative": "DCO 角关联含高阶项"
+    },
+    {
+      "id": "lines",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "1399.8",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "real",
+          "locator": "Kr 与 Xe 的逐线条件结果",
+          "lineage": "本研究数值审计、核反应与测量假设"
+        }
+      ],
+      "limitations": "测得误差、角组和门序假设",
+      "alternative": "标定微扰会改变边缘判断"
+    },
+    {
+      "id": "center-risk",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "单中心",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "tails",
+          "locator": "有号角、射影角及多点精度界",
+          "lineage": "本研究数值审计、核反应与测量假设"
+        }
+      ],
+      "limitations": "固定协方差和互斥成功窗",
+      "alternative": "误差可在多根间发生分配"
+    },
+    {
+      "id": "grid-origin",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "半步",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "lattice-counts",
+          "locator": "summary 中 half_s 组及各几何的平移检验",
+          "lineage": "原输入和历史剖面、相同的测量误差"
+        }
+      ],
+      "limitations": "只比较离散峰标签，保留物理支持域及误差",
+      "alternative": "数值对齐造成表观命中，平移稳定亦不能证明唯一性"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "单点反演与中心",
+      "heading": "单点反演与中心",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "似然区间与覆盖",
+      "heading": "似然区间与覆盖",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "物理分辨力与附加角比",
+      "heading": "物理分辨力与附加角比",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "使用与复核",
+      "heading": "使用与复核",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    }
+  ]
+}

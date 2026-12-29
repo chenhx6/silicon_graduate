@@ -790,6 +790,12 @@
       "contract": "outputs/plans/20261227-multipara/contract.json",
       "receipt": "outputs/plans/20261227-multipara/qa.local.json",
       "active": true
+    },
+    {
+      "id": "single-likelihood-20261229",
+      "contract": "outputs/plans/20261229-single-likelihood/contract.json",
+      "receipt": "outputs/plans/20261229-single-likelihood/qa.local.json",
+      "active": true
     }
   ]
 }

@@ -3,9 +3,13 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
-## Active handoff — 2026-12-29 单点混合比研究计划待审
+## Active handoff — 2026-12-29 单点混合比统计研究
 
-main「将单点混合比反演的研究思路改为开放问题」。[研究计划](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) 待用户审核，审核通过后由用户调用 `$research-go` 启动。首要目标是基于似然，用同一跃迁的 P、一个常规角比及实测误差可靠估计 δ 的中心和上下误差，其次研究二对一。高斯假设、全顺排极限曲线、轨迹聚集与附加约束都是可选切入点，方法和顺序可按证据调整。直接复用既有 Profile-RMI，有疑点才抽查。详见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
+main「核验单点似然的整组覆盖、网格择支与带间 E2 判断」。用户于 2026-12-29 07:58 UTC 调用 `$research-go` 启动 L4，任务时限到 2026-12-30 07:57:47 UTC。研究范围为在束阵列两至三个极角组，单线 P 与一个常规角比，未知取向，优先 P-ADO 或上游纯拉伸 E2 的 P-DCO。18 条路线的研究目标与交付核验已完成，状态 `finish`。当前会话执行，未绑定外部定时器或原生 Goal。
+
+唯一研究记录为 [[pado-dco-likelihood-20261229]] 的第 1 个 `research-cycle` 块，历史比较项目为 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。核查入口为 `python3 system/scripts/wiki_research_go.py plan knowledge/research-notes/pado-dco-likelihood-20261229.md --history knowledge/projects/sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction.md`。输入、证据表与反例见 [[single-likelihood-20261229-source]]。[19 页报告](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf) · [工作簿](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/results.xlsx) · [复算](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/README.md) · [验收回执](../outputs/plans/20261229-single-likelihood/qa.local.json)
+
+240 个确定观测有 118 个多根、55 个跨占优。独立高斯误差的整组构造已重建 12 张主表。原网格全域峰虽普遍命中，平移 s 半步会使 93/118 多根例换支，等强以外 48/93 跨占优。实测参考仍缺同源角比、门和协方差。若有新数据，核 ¹²⁷Xe 674.4 与 ⁸²Kr 1114.0 keV 普通 ADO、同一制备与原始计数，独立开新卡比较两个布居反例。现有单点结果支持三条候选线为负，主区间均含等强点。
 
 ## 2026-12-29 · 上游 P-DCO 注入
 

@@ -99,12 +99,15 @@ updated: 2026-12-29
 
 ## 实验核物理中的概率与统计
 
+- [[pado-dco-likelihood-20261229]] — 单点有符号 δ、整组覆盖与 E2 判断。含离散最高峰换根、取向形状和同初态参考角比。
+- [[romano-shaikh-2010-identified-set]]、[[punzi-2005-nuisance-ordering]]、[[batlle-2024-inversion-v3]] 与 [[stanley-2026-sampling-calibration-v2]] — 识别集覆盖、含干扰参数的排序与逆问题校准。
 - [[gamma-spectroscopy-counting-and-inference]] — 从符合门和侧窗计数到峰强、寿命与混合比分支，含弱峰、覆盖率和二维误差椭圆算例。
 - [[pdg-2025-probability]] — PDG 第 39 章，计数模型、条件分布、变量变换和协方差传播。
 - [[pdg-2025-statistics]] — PDG 第 40 章，估计、控制样本、显著性、置信区间与实验灵敏度。
 
 ## PDM 三模式软件与验证
 
+- [[single-likelihood-20261229-source]] — 单线 P 与 ADO 或上游 DCO 的 240 例反演和 ⁸²Kr、¹²⁷Xe、¹³⁵Pr 条件复算。[[kerr-1973-fe55-same-state]] 记录同初态参考线的早期做法。
 - [[p-dco-lm-injection-20261229-source]] — 上游 P-DCO 三角组 120 个确定中心、80 行旧表复现及新增 45°/90° 的重耦合核验。
 - [[multipolelm-illustrated-20261227]] — 34 幅随文图，第 15–16 页核对 Hamilton 式 (15.12) 的相对符号与总符号，另含换门、角比双根及文献原表核对。
 - [[multipolelm-physical-response-20261227]] — 单线、条件偏振及方向比终式，十行刊表的共同布居约束与纯门检验。

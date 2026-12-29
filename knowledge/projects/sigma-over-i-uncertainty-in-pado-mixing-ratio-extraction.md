@@ -22,9 +22,11 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 [本轮研究计划](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) 的首要目标是发展基于 likelihood 的单点统计方法，同等重视有符号 δ 的中心和上下误差。其次研究二对一条件下的反演及其对 wobbling 带间 E2 占优判断的影响。在束 γ 阵列有 2 至 3 组可用极角，输入限于同一条跃迁的 P、一个常规角比及实测误差。优先 P-ADO，P-DCO 只用异角交换比。σ/I 未知，角分布系数与取向张量按缺测处理。
 
-研究方法和探索顺序可依证据调整。可考察 P 和角比的高斯误差假设及参数似然的构造，也可沿 [[pado-multipara-20261227-source]] 的全顺排极限曲线追问可达区域的边界。放宽 σ/I 上限时，新增轨迹如何聚集或相交？大 σ/I 下小观测误差区对应的 δ 范围能有多宽？单支展宽和精确二对一可能分别限制精度与选支。若单点信息不足，可寻找 σ/I 以外能测准的约束。第三角组的第二个 R_ADO 是一种候选，实际增益取决于可用计数、共用分母的相关性和区分竞争解的能力。
+正式研究结果见 [[pado-dco-likelihood-20261229]] 和 [[single-likelihood-20261229-source]]。在 240 个原域确定中心中有 118 个多解、55 个跨占优。旧全域离散最高峰最大偏差约 0.001046，取向内部格平移半步后，多根子集 93/118 换根。相同分布的根无法由似然比单独区分。全顺排轨迹也不能普遍封住有限宽度的可达区，L102 为反例。弱取向极限使不同混合角向同一观测收缩。[报告第 2–5 页](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf)
 
-直接复用既有全域及高斯加权 Profile-RMI，有具体疑点才抽查。[[dco-rmi-injection-20261225-source]] 中 C039 的中心接近注入值，区间仍贯穿扫描域。P-DCO 的 45°/90° 已有注入中心，历史反演只覆盖另两个角组。先固定各分支中心和两侧范围，再对照真值、区间宽度和触边情况。按 [[pado-dominance-20261203-source]] 检查全部相容区间是否均在 E2 占优一侧，为 wobbling 带指认提供依据。
+复用既有全域及高斯加权 Profile-RMI，补齐 45°/90° 的 40 个上游 P-DCO。当前以完整中心集配合观测格校准的 68.27% 整组区间报告。主区间比全域 RMI 平均宽 7.53°，较同格圆盘平均短 10.13°。[[dco-rmi-injection-20261225-source]] 的 C039 即 L006，根为 0.14728、5，扩域后覆盖全部幅比。按 [[pado-dominance-20261203-source]] 的物理问题检查所有相容段，96 个 E2 注入中只有 9 个确定读数判 E2，8 个同时定号，均属 P-ADO。[逐例工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/results.xlsx)
+
+同初态拉伸 E2 的普通角比可利用现有两角组，见 [[kerr-1973-fe55-same-state]] 的角分布系数比先例及本轮的四次消元。对上游 P-DCO 可核门线自身的普通角比。优先核对 ¹²⁷Xe 674.4 和 ⁸²Kr 1114.0 keV 参考 ADO、同一制备和协方差。原刊已有的 1114.0 keV 比值 1.05(9) 属于 DCO。单高斯下的参考窗口对混合布居有明确反例，不能直接作为装置保证。
 
 ### 2026-12-27 · 从允许取向域反推选角
 
