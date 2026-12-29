@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from system.scripts import wiki_research_go as cli
-from system.scripts.research_discovery import frontier
+from system.scripts.research_discovery import expertise, frontier
 from system.scripts.wiki_research_cycle import (
     exploration_review,
     load_records,
@@ -70,6 +70,32 @@ def replies(actor="B"):
 
 
 class FrontierTests(unittest.TestCase):
+    def test_expertise_recognizes_isotope_and_physics_not_substrings(self):
+        for text in ("¹³⁵Pr", "Pr-135", "135 Pr"):
+            hints = expertise(ROOT, text)
+            self.assertIn("chirality-and-wobbling-atomic-nuclei", hints[0]["skills"])
+            self.assertIn("knowledge/projects/135pr-wobbling-controversy.md", hints[0]["pages"])
+        self.assertEqual(expertise(ROOT, "1135Pr length"), [])
+        hints = expertise(ROOT, "研究gamma-soft与P–ADO的共同前提")
+        self.assertEqual(len(hints), 2)
+        self.assertIn("padoalign", hints[1]["analyzer"])
+
+    def test_specialist_guide_points_to_real_wiki_material(self):
+        guide = ROOT / ".agents/skills/research-go/resources.md"
+        rows = [line for line in guide.read_text(encoding="utf-8").splitlines() if line.startswith("| ")]
+        self.assertGreater(len(rows), 2)
+        for row in rows[2:]:
+            topic, cues = (cell.strip() for cell in row.split("|")[1:3])
+            hints = expertise(ROOT, cues.split("、")[0])
+            matches = [hint for hint in hints if hint["topic"] == topic]
+            self.assertEqual(len(matches), 1, topic)
+            hint = matches[0]
+            self.assertTrue(hint["pages"] and hint["skills"] and hint["analyzer"] and hint["check"])
+            for name in hint["skills"]:
+                self.assertTrue((ROOT / ".agents/skills" / name / "SKILL.md").is_file(), name)
+            for page in hint["pages"]:
+                self.assertTrue((ROOT / page).is_file(), page)
+
     def test_open_only_preserves_lines_and_ignores_historical_review(self):
         text = """---
 type: system-questions
@@ -211,6 +237,32 @@ class LoopTests(unittest.TestCase):
         self.assertEqual(final["remaining"], 1)
         self.assertIsNone(final["pending"])
         self.assertEqual(len(final["review"]["rounds"]), 1)
+
+    def test_expertise_follows_current_route_without_overriding_the_queue(self):
+        path = Path(".agents/skills/research-go/resources.md")
+        (self.root / path).parent.mkdir(parents=True)
+        (self.root / path).write_bytes((ROOT / path).read_bytes())
+        (self.root / "knowledge/questions.md").write_text("- [ ] ⁸²Kr TW2？", encoding="utf-8")
+        default = self.run_cli("frontier")
+        self.assertIn(
+            "knowledge/research-notes/kr82-wobbling-energy-audit.md", default["expertise"][0]["pages"]
+        )
+        direct = self.run_cli("frontier", "--topic", "RIBLL")
+        self.assertEqual(direct["candidates"], [])
+        self.assertIn("heavy-ion-nuclear-reactions", direct["expertise"][0]["skills"])
+        report = self.begin(card(task="statistics"), card("B", "other", "control"))
+        skills = report["dispatch"]["skills"]
+        self.assertIn("statistical-analysis", skills)
+        self.assertIn("hamilton-nuclear-spectroscopy", skills)
+        self.assertEqual(skills.count("zhu-experimental-statistics"), 1)
+        self.assertNotIn("heavy-ion-nuclear-reactions", skills)
+        self.assertEqual(self.run_cli("plan", self.path)["dispatch"], report["dispatch"])
+        (self.root / path).rename(self.root / "tmp/guide.md")
+        bare = self.run_cli("plan", self.path)
+        self.assertEqual(bare["expertise"], [])
+        self.assertNotIn("hamilton-nuclear-spectroscopy", bare["dispatch"]["skills"])
+        for key in ("base", "decision", "selected", "queue", "review_tasks"):
+            self.assertEqual(bare[key], report[key])
 
     def test_real_cli_default_entry_and_pause_across_processes(self):
         (self.root / "knowledge/questions.md").write_text("- [ ] synthetic?", encoding="utf-8")

@@ -268,7 +268,7 @@ Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就�
 
 ## 可选研究循环记录检查
 
-V3.1 的 `python3 system/scripts/wiki_research_go.py` 默认只读扫描问题和直接关联项目。`frontier --topic 关键词` 收窄线索，`screen 表.csv` 逐行核对声明区间，`plan RECORD` 回放判据、在途动作与证据身份。`advance RECORD EVENT` 核对版本后更新一份记录，可加 `--preview` 预演。字段、路径、协作与恢复见[轮次手册](../../.agents/skills/research-go/rounds.md)。调用脚本不能授予 L4 权限。
+V3.1 的 `python3 system/scripts/wiki_research_go.py` 默认只读扫描问题和直接关联项目。`frontier --topic 关键词` 收窄线索。选题和轮次结果中的 `expertise` 取自[专业能力索引](../../.agents/skills/research-go/resources.md)，列出可回查的知识页、技能、计算命令与适用条件。实际研究仍需统一查询与原件核验。`screen 表.csv` 逐行核对声明区间，`plan RECORD` 回放判据、在途动作与证据身份。`advance RECORD EVENT` 核对版本后更新一份记录，可加 `--preview` 预演。字段、路径、协作与恢复见[轮次手册](../../.agents/skills/research-go/rounds.md)。调用脚本不能授予 L4 权限。
 
 `python3 system/scripts/wiki_research_cycle.py --root . knowledge/methods/evidence-driven-research-cycle.md` 检查 Markdown 中的 `research-cycle` JSON 或直接 JSON。输入限定本仓库 knowledge/outputs/system/tmp 内；拒绝符号链接越界。检查计划/执行、假设树、失败条件、声明的证据谱系、灵敏度以及开发/确认和评测器的一致性。不执行 action、不读 raw、不验证声明哈希对应的实际字节，也不替代科学审计。
 

@@ -9,9 +9,11 @@ from collections import defaultdict
 
 if __package__:
     from .literature_learning import terms
+    from .wiki_lint import is_markdown_separator, markdown_table_cells
     from .wiki_lookup import evidence_text
 else:
     from literature_learning import terms
+    from wiki_lint import is_markdown_separator, markdown_table_cells
     from wiki_lookup import evidence_text
 
 
@@ -78,6 +80,56 @@ TRANSFERS = {
 def concepts(text):
     normalized = unicodedata.normalize("NFKC", text)
     return {key for key, pattern in PATTERNS.items() if pattern.search(normalized)}
+
+
+def _topic_text(text):
+    text = unicodedata.normalize("NFKC", text).casefold()
+    text = re.sub(r"[‐‑–—−_]", "-", text)
+    text = re.sub(r"(?<![a-z])gamma(?=[ -](soft|rigid))", "γ", text)
+    text = re.sub(r"γ[ -]?(?=[软刚])", "γ", text)
+    return " ".join(text.split())
+
+
+def _mentions(subject, cue):
+    word = _topic_text(cue)
+    if isotope := re.fullmatch(r"(\d{2,3})([a-z]{1,2})", word):
+        mass, element = isotope.groups()
+        pattern = rf"(?:{mass} ?{element}|{element}[- ]?{mass})"
+    else:
+        pattern = re.escape(word)
+    # Use ASCII boundaries: Chinese adjacent to GT is fine, "length" is not.
+    if re.match("[a-z0-9]", word):
+        pattern = r"(?<![a-z0-9])" + pattern
+    if re.search("[a-z0-9]$", word):
+        pattern += r"(?![a-z0-9])"
+    return bool(word and re.search(pattern, subject))
+
+
+def expertise(root, text):
+    """Read the same navigation table as the agent. Hints never rank scientific evidence."""
+    guide = root.resolve() / ".agents/skills/research-go/resources.md"
+    if not guide.is_file() or guide.resolve() != guide:
+        return []
+    subject = _topic_text(text)
+    hints = []
+    for line in guide.read_text(encoding="utf-8").splitlines():
+        cells = markdown_table_cells(line)
+        if not cells or len(cells) != 6 or cells[0] == "方向" or is_markdown_separator(cells):
+            continue
+        topic, cues, skills, reading, check, commands = cells
+        matched = [cue for cue in cues.split("、") if _mentions(subject, cue)]
+        if matched:
+            hints.append(
+                {
+                    "topic": topic,
+                    "matched": matched,
+                    "skills": re.findall(r"`([\w-]+)`", skills),
+                    "pages": re.findall(r"\]\(\.\./\.\./\.\./(knowledge/[\w/-]+\.md)\)", reading),
+                    "check": check,
+                    "analyzer": re.findall(r"`(\w+)`", commands),
+                }
+            )
+    return hints
 
 
 def transfers(tags):

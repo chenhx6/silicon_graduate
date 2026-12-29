@@ -12,13 +12,13 @@ from pathlib import Path
 
 if __package__:
     from .literature_learning import file_hash
-    from .research_discovery import frontier, project_links
+    from .research_discovery import expertise, frontier, project_links, short_question
     from .research_loop import advance, decide, positive, start, validate
     from .research_review import screen_table
     from .wiki_research_cycle import BLOCK, load_records
 else:
     from literature_learning import file_hash
-    from research_discovery import frontier, project_links
+    from research_discovery import expertise, frontier, project_links, short_question
     from research_loop import advance, decide, positive, start, validate
     from research_review import screen_table
     from wiki_research_cycle import BLOCK, load_records
@@ -129,6 +129,27 @@ def _plan(root, path, record, snapshot, history, block):
     report = decide(
         record, inputs=inputs, artifacts=changed, history=history, now=dt.datetime.now().astimezone()
     )
+    subject = record["question"]
+    if "selected" in report:
+        card = next(h for h in record["hypotheses"] if h["id"] == report["selected"]["id"])
+        route = card["route"]
+        subject = " ".join(
+            [
+                subject,
+                card["claim"],
+                card["prediction"],
+                card["minimum_check"],
+                route["context"],
+                route["mechanism"],
+                route["observable"],
+                route["method"],
+            ]
+        )
+    report["expertise"] = expertise(root, subject)
+    if "dispatch" in report:
+        specialists = [skill for hint in report["expertise"] for skill in hint["skills"]]
+        dispatch = report["dispatch"]
+        dispatch["skills"] = list(dict.fromkeys([*dispatch["skills"], *specialists]))
     report["unverified_inputs"] = sorted(registered.keys() - inputs.keys())
     # Bind edits to both the file contents and the requested Markdown block.
     version = hashlib.sha256(snapshot)
@@ -229,7 +250,12 @@ def _discover(root, args):
             path = local_path(root, value, {"knowledge"})
             if path.is_file():
                 pages[value] = path.read_text(encoding="utf-8-sig")
-    return frontier(pages, args.topic, args.limit, args.offset)
+    report = frontier(pages, args.topic, args.limit, args.offset)
+    subject = args.topic
+    if not subject and report["candidates"]:
+        subject = short_question(report["candidates"][0]["text"])
+    report["expertise"] = expertise(root, subject)
+    return report
 
 
 def main(argv=None):

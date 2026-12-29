@@ -3,6 +3,10 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
+## 2026-12-29 · 研究入口的核结构专长
+
+main「让 research-go 按核结构问题调用专著、既有研究与计算工具」。[专业能力索引](../.agents/skills/research-go/resources.md)也供轮次工具读取。先执行统一查询，用 `expertise` 回查相符的知识、原件与反例，再判断哪些专业技能和程序适用。新增三项回归覆盖核素写法、真实资源路径及专题提示与调度的衔接。模型的科研判断质量留待实际课题检验。
+
 ## 2026-12-29 · 硅基研究生 V3.1
 
 main「发布硅基研究生 V3.1，完善开放科研探索与可恢复的研究循环」。用户入口为 `$research-go`，总控按[轮次手册](../.agents/skills/research-go/rounds.md)操作，依据 [[evidence-driven-research-cycle]] 回读原件和竞争解释。用 `wiki_research_go.py plan` 恢复原记录，先查在途任务、时限与证据身份。旧卡可回放，新增检验增加带 route 的子卡。

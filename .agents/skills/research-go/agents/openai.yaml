@@ -1,6 +1,6 @@
 interface:
   display_name: "硅基研究生 V3.1 · 开放科研探索"
-  short_description: "从问题库选题，比较竞争路线，核查异常和失败条件，保留可恢复的研究记录"
+  short_description: "调用核结构专著、文献原件、既有发现与谱学程序，自主选题并检验竞争解释"
   default_prompt: "$research-go"
 policy:
   allow_implicit_invocation: false
