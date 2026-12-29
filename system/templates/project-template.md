@@ -22,6 +22,8 @@ tags: []
 
 ## Analysis Status
 
+<!-- 持续探索时可在此保存 research-cycle 块，沿用 system/templates/research-card.md。已有权威记录时仅链接其路径与块号。 -->
+
 ## Decisions
 
 ## Risks and Blockers

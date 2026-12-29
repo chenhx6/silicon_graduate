@@ -3,7 +3,7 @@ type: source
 title: "Chauhan et al. 2025 — 100Ru反磁转动可能性（元数据边界）"
 aliases: [chauhan-2025-100ru-amr-metadata]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-29
 status: ai-draft
 review_status: unreviewed
 source_type: bibliographic-metadata
@@ -16,7 +16,10 @@ doi: "10.1016/j.nuclphysa.2025.123016"
 citation_key: chauhan_2025_100ru_amr_metadata
 citation_key_origin: crossref
 citation_key_verified: 2026-10-29
-canonical_source: "doi:10.1016/j.nuclphysa.2025.123016"
+canonical_source: "Crossref:works/10.1016/j.nuclphysa.2025.123016 (2026-10-29 metadata)"
+doi_scope: related-research-article
+archive_required: true
+raw_storage_status: archived-local
 raw_file: "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/j.nuclphysa.2025.123016.crossref.json"
 raw_sha256: "3e2ff69f4500945852e2cbd0b055bffe660587a248230bebbb15919f138248c8"
 nuclei: [100Ru]
@@ -37,7 +40,7 @@ Crossref核验到题名、作者、期刊、年份和DOI。本文正文、图表
 
 ## Bibliographic Record
 
-Crossref原始JSON保存在frontmatter raw_file，身份字段已核验。
+2026-12-29 核实本页原件为 Crossref JSON，DOI 指向所描述的期刊论文。2026-10-29 的记录仅核题录。后续取得的论文见 [[chauhan-2025-100ru-amr-fulltext]]，两条记录指向同一工作。
 
 ## Scope and Reading Depth
 
@@ -45,7 +48,7 @@ Crossref原始JSON保存在frontmatter raw_file，身份字段已核验。
 
 ## Summary
 
-该页只提供后续获取正文的入口，不升级实验AMR结论。
+本页保留首次发现时可核实的书目信息。关于寿命及模型结论回到后取得的全文及其实际引用的实验。
 
 ## Key Results
 

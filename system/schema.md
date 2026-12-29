@@ -2,7 +2,7 @@
 type: system-schema
 graph-excluded: true
 version: 0.2.0
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 # 页面类型与字段规范
@@ -83,6 +83,10 @@ Research note 还必须包含：
 - `promotion_target`：尚未晋升时可留空，晋升后指向正式 project/synthesis/method/concept 等 owning page。
 
 `promoted` 表示 Codex 核实依据与适用条件后，正式页面已吸收推理并回链 note 和原始 source。研究笔记仍需以原件支撑具体主张。`rejected`、`superseded`、`withdrawn` 均保留简短处置原因和触发证据。
+
+## 可选的开放科研记录
+
+项目或研究笔记可在正文中保存 `research-cycle` JSON 块。V3.2 沿用 `wiki-research-cycle-v1`，轮次版本与 Wiki 发布版本分别维护。基本字段见[研究方法](../knowledge/methods/evidence-driven-research-cycle.md#optional-machine-checked-record)，路线、输入、评议、异常及事件格式见[轮次手册](../.agents/skills/research-go/rounds.md)。每个问题保留一份权威记录，交接指向其路径与块号。基础结构检查与原件、执行结果核验分别完成。
 
 ## 科学主张字段
 

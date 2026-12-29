@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: lint
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 # LINT：健康检查流程
@@ -19,7 +19,9 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 
 单独排查用 `python3 system/scripts/wiki_lint.py -- PATH ...`。`--staged` 只选暂存文件，默认 `--changed` 选择 Git 可见的知识和系统改动。空范围保持为空。日常解析当前页面的链接时只列出目标文件名并读取必要索引。规则见 `system/lint-config.json`。测试按受影响模块运行。
 
-仅明确全库审计运行 `python3 system/scripts/wiki_automation_preflight.py --full --lint`，核对所有来源、历史学习清单、注册报告、跨页重复、孤页和 QMD 范围。若需单独的完整结构报告，可用 `wiki_lint.py --full --format json --output tmp/lint-report.json`。归档规则见 [研究材料留档](research-archive.md)。
+仅明确全库审计运行 `python3 system/scripts/wiki_automation_preflight.py --full --lint`，核对所有来源、历史学习与按需获取清单、注册报告、跨页重复、孤页和 QMD 范围。开放探索架构发布时，另按[发布核对项](../../check.md)运行 `python3 -m unittest system.tests.test_research_release`，对照版本、架构索引和用户入口。若需单独的完整结构报告，可用 `wiki_lint.py --full --format json --output tmp/lint-report.json`。归档规则见 [研究材料留档](research-archive.md)。
+
+修改发布元数据、架构记录、主说明、指南或研究启动入口时，lint 会对照 `CITATION.cff` 的版本和日期，检查入口版本、架构索引首行、记录状态与注释标签名。`--staged` 从 Git 暂存区读取这些直接依赖，可检出只写入工作区的漏交文件。远端标签目标另由发布步骤核实。
 
 ## 检查层级
 

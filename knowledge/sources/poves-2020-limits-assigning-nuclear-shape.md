@@ -4,7 +4,7 @@ title: "Poves2020：有效核形状、量子涨落与高阶不变量的限制"
 title_original: "Limits on assigning a shape to a nucleus"
 aliases: [Poves Nowacki Alhassid shape limits]
 created: 2026-10-23
-updated: 2026-11-22
+updated: 2026-12-29
 status: ai-draft
 review_status: unreviewed
 source_type: theory-and-method
@@ -89,6 +89,19 @@ CI波函数 → Q20作用与投影 → doorway范数/overlap → 高阶不变量
 | PO20-D20-6 | 作者在SecVI以计算γ散布批评76Ge/76Se的刚性解释：76Ge TableI γ28°范围18–36°，并称76Se在所比较两interaction/space下的γ散布36/35°。标题Falsified是作者模型论断；本任务未核完对立原文/原producer，不能以此宣布实验争议已裁决或推出所有核都不γ-rigid。 | author-model-counterinterpretation | direct-author-discussion-with-boundary | PDF4 SecVI; PDF3 TableI | true |
 | PO20-D20-7 | 脚注14说明低阶唯一性严格依赖各Q2μ互相对易；截断壳模型空间不满足，作者称影响small但本脚注未给普适数值界。不可据此认证任意投影网络或Ce/Nd实际误差可忽略。 | operator-truncation-boundary | direct-original-and-visual | PDF2 SecII footnote14 pointer; PDF6 Ref14 note | true |
 | PO20-D20-8 | 对34Si/68Ni、48Ca/56Ni，作者以宽涨落称指定球形不具明确量子意义；PDF3同时保留34Si“indeed spherical”文字。保留这两层用语与定义，不把其结论写成实验观测到这些核静态非球形。 | author-shape-semantics-and-limitation | direct-author-text | PDF1 abstract; PDF3 SecIII; PDF4 SecV/VII | true |
+
+### 同一原件的补读定位
+
+2026-12-29 对账。12 月 20 日的补读页和本页均指向同一份 arXiv 1906.07542v2，题名、DOI、原件路径和 SHA-256 一致。合并补读的主张编号和定位，跨来源比较保留在 [[poves-2020-shape-fluctuation-limits]]。旧键 `Poves2020_LimitsNuclearShape` 仅供追溯，实际引用沿用本页书目键。研究支持按一项工作计。
+
+| ID | 陈述 | claim_kind | evidence_level | locator | confidence |
+|---|---|---|---|---|---|
+| PO20-METHOD-01 | Doorway/Lanczos 方法可以在指定 CI 空间中计算二到六阶四极不变量，而不把少量低能本征态假定为完备求和。 | method-definition | direct-original | PDF pp.2–3, Eqs.(3)–(12), Fig.1 | high |
+| PO20-FLUC-01 | 有效 β 和 γ 必须与 σ(Q²)、σ(Q³) 及高阶协方差一起解释。 | author-interpretation | direct-original | PDF pp.1–4, Eqs.(1),(2),(16),(17) | high |
+| PO20-GE-01 | 作者在选定 CI 空间中得到 76Ge 约 18°–36° 的 γ 范围，并将其作为较大涨落的模型证据。 | model-result | direct-model-table | PDF p.3 Table I, p.4 Sec.VI | medium-high |
+| PO20-SE-01 | 作者在 76Se 的两种相互作用/价空间中得到约 35°–36° 的 γ 涨落，并用它质疑将 A=76 核素描述为刚性三轴。 | author-model-counterinterpretation | direct-original | PDF p.4 Sec.VI | medium |
+| PO20-MIX-01 | 形状共存和组态混合可使多个有效形状参数同时存在，单一平均 γ 不能识别完整形状分布。 | author-interpretation | direct-original | PDF p.4–5 Sec.V | high |
+| PO20-OP-01 | 作者指出截断壳模型中的四极算符分量不严格对易，形状不变量和高阶涨落仍有模型空间边界。 | limitation | direct-original | PDF p.6 footnote 14 and conclusion | high |
 
 ## Competing Interpretations and Limitations
 

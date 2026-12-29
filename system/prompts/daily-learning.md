@@ -2,10 +2,13 @@
 type: system-prompt
 graph-excluded: true
 created: 2026-09-22
-updated: 2026-10-06
+status: archived
+updated: 2026-12-29
 ---
 
 # Daily nuclear-structure apprenticeship run
+
+> Historical course template. Use only for the [archived learning cycle](../archives/30-day-learning-20261115.md). Current open research uses [research-go](../../.agents/skills/research-go/SKILL.md) and the user's actual time window.
 
 You are running one unattended substantive day of the Wiki's 30-day nuclear-structure
 apprenticeship under the `{{SCHEDULE_ID}}` schedule. Every schedule invocation is a

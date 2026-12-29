@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: research-archive
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 # 研究材料留档
@@ -31,6 +31,8 @@ updated: 2026-11-15
 `raw/` 快照。归档检查先确认现行文件，再按旧清单逐字节核对快照。路径越界、原件缺失、
 现行版本未登记或快照校验失败都会阻止通过。P–ADO 的两版题设见
 [[pado-domain-20261214-source]] 的历史输入定位。
+对已核实的旧清单成员，版本表还支持两种有据可查的定位方式。原路径已经迁移时，`relocated_to` 必须指向仓库内 `raw/` 下的同字节文件，`current_sha256` 与旧清单哈希一致。旧路径仍有文件时直接核对该路径。对于仅追加内容的 Markdown，`prefix_bytes` 以原哈希为键记录原长度，必须同时核实现行文件完整哈希、前缀长度、前缀哈希与旧清单大小。示例见 [[pado-rmi-20261219-source]] 和 [[pado-45-injection-20261226-source]]。原清单和各版原件始终保留，任何未经核验的缺件或内容变化继续报错。
+
 其它 `*_file`/`*_sha256` 配套材料也验证；`library_file` 是原 Zotero 库的外部
 书目指针，`actual_body_file`、`public_staging_file` 和 `staging_file` 是已有页面的
 历史暂存记录，均不作为已归档凭证
@@ -42,7 +44,7 @@ updated: 2026-11-15
 
 回答、投稿核查、论文写作或证据复核遇到本库尚未收录、但对当前判断有实质帮助的
 外部文献时，Codex 可以按合法可访问路径主动获取原文。用户约定的
-普通问答、投稿核查和论文写作来源的 canonical 落点为
+开放探索、普通问答、投稿核查和论文写作所获论文的落点为
 `raw/papers/gpt/query/YYYYMMDD-<topic>/`。已完成学习计划的
 `raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/` 和
 `YYYYMMDD-PREPLAN-topic/` 仅保留为既有原件路径，不作为新查询的默认落点。不允许把浏览器缓存、外部 Downloads 或 URL-only 记录
@@ -77,9 +79,8 @@ updated: 2026-11-15
 
 单独排查材料时运行 `python3 system/scripts/wiki_archive_gate.py check -- knowledge/sources/example.md raw/papers/example/manifest.json`。`--staged` 只选暂存区，`--changed` 包括 Git 可见的暂存、未暂存及未跟踪来源和清单。两种模式均须注意忽略文件的归属。生命周期检查支持显式传入任务路径。
 
-`archive_required: true` 登记长期留档责任。本轮涉及该来源时验证直接依赖。明确全库审计才运行 `wiki_archive_gate.py check --full`，核对所有来源及六类学习目录清单。历史缺口单列恢复队列，原始哈希保留。
+`archive_required: true` 登记长期留档责任。本轮涉及该来源时验证直接依赖。明确全库审计才运行 `wiki_archive_gate.py check --full`，核对全部来源页及其附件、六类 `gpt/learning-daily/` 目录和这些类别及专著的 `gpt/query/` 清单。后者包括尚未建立来源页的候选材料。历史缺口单列恢复队列，原始哈希保留。
 
 旧下载器的 `results`/`sources` 回执与逐文件归档清单是不同格式。自动发现会把可识别
 的旧回执列入 `legacy_receipts_not_archive_validated`，不把其视为已通过归档核验；
-若来源页直接指向这些回执，仍须按归档清单要求验证。新清单登记
-`archive_type: research-archive-v1`，已有的 `files` 格式清单同样接受；不修改历史原件。
+若来源页直接指向这些回执，仍须按归档清单要求验证。新清单使用 `archive_type: research-archive-v1` 和 `files` 数组。早期 v1 的 `entries` 数组按同样的路径、来源、时间、大小和哈希规则核对。旧 `records` 或 `items` 格式的获取记录，须经同目录下的 `archive-v1/manifest.json` 以原路径和哈希收录，才在自动发现时单列为回执。正式清单及其每个成员仍须通过核验，显式指定或由来源页绑定的清单始终逐项检查。

@@ -2,10 +2,14 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Wiki Index
+
+## 开放科研探索 · 硅基研究生 V3.2
+
+用 `$research-go` 启动，研究者给出的题目优先。自由选题从 [[questions]] 和活跃项目中挑选可被检验的分歧。跨轮复用见 [[evidence-driven-research-cycle]]，近期对照与反例见 [[overview]]。入口说明见[架构记录](../system/architecture-updates/2026-12-29-open-ended-research.md)和[专业能力索引](../.agents/skills/research-go/resources.md)。
 
 ## 从符合门和寿命复查能带指认
 
@@ -48,7 +52,7 @@ updated: 2026-12-28
 - [[lawrie-orce-2025-simple-e2-ratios]] — 偶偶转动核用两个 E2 比值提取三轴形状的适用条件和形状共存限制。
 - [[frauendorf-2026-tpsm-e2-matrix-elements]] — TPSM 组态混合、E2 不变量与 γ-rigid/γ-soft 诊断差异及来源依赖。
 - [[e2-shape-diagnostics-experimental-model-layering]] — 直接 Coulomb-excitation 矩阵元、E2 不变量和模型形状标签的证据分层。
-- [[poves-2020-shape-fluctuation-limits]] — 76Ge/76Se 壳模型形状涨落、有效形状和刚性三轴竞争解释。
+- [[poves-2020-shape-fluctuation-limits]] — 对照壳模型涨落与实验矩阵元的迁移笔记，原论文和主张定位见 [[poves-2020-limits-assigning-nuclear-shape]]。
 - [[gosia-yield-covariance-error-contract]] — GOSIA 产额积分、误差、最大相关路径和矩阵元协方差审计合同。
 - [[corminboeuf-2000-110cd-structures-lifetimes]] — 110Cd INS/DSAM 寿命、三声子、intruder 与 octupole 结构的完整公开原件。
 - [[cd110-lifetime-source-lineage-and-spin-domain]] — 110Cd 低自旋 INS/DSAM、NORDBALL 与高自旋 INGA 寿命来源谱系。
@@ -121,6 +125,7 @@ updated: 2026-12-28
 - [[pado-multipara-20261227-source]] — P–ADO、P–DCO 的取向宽度临界值、选角、异号和跨占优检验。
 - [[pado-experiment-20261224-source]] — 30 条实验跃迁和 3 条虚拟对照的全域与加门剖面反演。
 - [[wobbling-delta-selection-20261228-source]] — 按文章回查 17 篇 wobbling 讨论文献的混合比、同实验对照及 P-DCO 门条件。
+- [[pado-article-20261220-source]] — 四组确定中心注入的方法稿，比较竞争解、相对峰高分支与密度区间。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。
 - [[pado-45-injection-20261226-source]] — 45/90 新增 40 例，三角组的双向取向门与 RMI、HDI、ETI 结果。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。

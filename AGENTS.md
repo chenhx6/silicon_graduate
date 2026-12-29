@@ -6,6 +6,8 @@
 
 ## 会话启动
 
+本库当前为[硅基研究生 V3.2 · 开放式科研探索](system/architecture-updates/2026-12-29-open-ended-research.md)。架构记录用于版本追溯。日常按任务路由读取对应入口。
+
 开始任务前依次读取：
 
 1. `README.md`；
@@ -76,6 +78,7 @@ A≈130 是重要研究锚点，不是收录边界。是否建立核素、实验
 - 查询与回答：`system/workflows/query.md`
 - 跨来源综合：`system/workflows/reflect.md`
 - 用户显式启动 `$research-go` 或恢复其已授权任务时，读取 `.agents/skills/research-go/SKILL.md` 和自治工作流的开放探索入口。单独调用即开始自主选题。按 `.agents/skills/research-go/rounds.md` 用 `wiki_research_go.py` 发现候选、安排检验、收取证据及恢复。讨论、引用与维护命令按原任务处理。
+- 核结构问题按 [专家工作准则](system/nuclear-structure-expert-protocol.md)核对观测、模型与竞争解释，专业方法按题目选择。
 - 科研选题、竞争假设与可恢复研究：`.agents/skills/wiki-research/SKILL.md`，接入既有自治研究流程；方法页 `knowledge/methods/evidence-driven-research-cycle.md`
 - L0–L4 与数据授权：`system/workflows/autonomous-research.md`
 - 已完成学习计划追溯（按需）：`system/archives/30-day-learning-20261115.md`

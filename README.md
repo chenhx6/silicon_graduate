@@ -8,21 +8,23 @@ Wiki 可在不同操作系统和 AI 工具环境中使用。Docker、Obsidian、
 
 ## 当前定位
 
-当前系统是 **硅基研究生 V3.1 · 开放式科研探索（Open-ended Research）**：面向低能核结构研究、由 Codex self-audit 驱动的可追溯 research Wiki。它支持 traceable evidence、L1/L2 学习、课题调查型 L3 和可复现的数据研究型 L4。自主研学与 L4 的长期授权由自治研究工作流维护；正式论文措辞仍回到证据门，ordinary Q&A 保持轻量。
+当前系统是 **硅基研究生 V3.2 · 开放式科研探索（Open-ended Research）**：面向低能核结构研究、由 Codex self-audit 驱动的可追溯 research Wiki。它支持 traceable evidence、L1/L2 学习、课题调查型 L3 和可复现的数据研究型 L4。自主研学与 L4 的长期授权由自治研究工作流维护；正式论文措辞仍回到证据门，ordinary Q&A 保持轻量。
 
-A≈130 是当前研究锚点，不是 Wiki 的收录边界。v2 的设计决策与 `131Ce` pilot 见 [Continuous Research-Learning v2 architecture record](system/architecture-updates/2026-07-l3-autonomy-l4-foundation.md)；完整 L0–L4 状态机只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。Wiki 仍不是最终权威，也不保证文献完整覆盖；论文级结论由 Agent 自主核验，须回到 `knowledge/sources/`、`raw/` 原文、精确 locator 和 Codex 的直接证据核验，并遵循 [system/paper-evidence-gate.md](system/paper-evidence-gate.md)。
+A≈130 是重要研究锚点，研究范围覆盖多个质量区。开放探索的设计、版本演进、兼容性与验收见 [V3.2 架构记录](system/architecture-updates/2026-12-29-open-ended-research.md)，注释标签为 `continuous-research-learning-v3.2`。历次架构和 ¹³¹Ce 试点见[架构索引](system/architecture-updates/README.md)。L0–L4 与数据授权由[自治研究工作流](system/workflows/autonomous-research.md)维护。论文级主张须从来源页回到原件、定位与反证，按[论文证据门](system/paper-evidence-gate.md)核验。
 
 单独发送 `$research-go` 即可[一键启动开放科研探索](USER_GUIDE.md#一键启动开放科研探索)，也可附题目、数据路径或时限。系统从开放问题和关联项目选题，按竞争预测安排检验。新一轮会回查已执行的检验、异常、共同前提与待补输入。续研会先核对在途作业和产物。
 
-显式课题探索可使用 `$brainstorm $wiki-research <问题>`：把想法展开为竞争假设、查新边界、最小区分检验和失败约束，接入现有自主研究流程。方法见 [证据驱动研究循环](knowledge/methods/evidence-driven-research-cycle.md)，验收见 [采用回执](outputs/plans/20261127-research-capability-adoption/acceptance.md)。
+普通证据问答使用 `$wiki-evidence-query`。只需讨论假设或设计最小检验时，可用 `$wiki-research`。进入开放探索后，总控调用[专业能力索引](.agents/skills/research-go/resources.md)和[轮次手册](.agents/skills/research-go/rounds.md)，沿[证据驱动研究循环](knowledge/methods/evidence-driven-research-cycle.md)记录判断与修正。
 
 ## 研究范围与“一核两翼”专家架构
+
+按[核结构专家工作准则](system/nuclear-structure-expert-protocol.md)核对模型条件、实验响应、独立性和未观察到的伴随信号。
 
 知识库聚焦于低能原子核结构与在束 $\gamma$ 谱学，确立**“一核两翼、有所专长”**的专家体系：
 
 1. **核心专长（Primary Core）：三轴非轴对称形变与集体激发动力学**
    - 三轴转子模型（Davydov-Filippov 刚性转子、Wilets-Jean $\gamma$-软核、PRM、TAC/3D-TAC、TPSM）；
-   - 摆动运动（Wobbling mode）：横向与纵向摆动微观声子动力学、Elena Lawrie 7 维 TiP 区分判据；
+   - 摆动运动（Wobbling mode）：横向与纵向摆动微观声子动力学、倾斜进动（TiP）与摆动的竞争判据；
    - 核手征性（Chiral doublet bands）：奇奇核与奇 A 核中的手征对称性自发破缺、非平面转动三脚架几何；
    - 四极形状不变量与电荷闭合（$q_2, q_3, \cos(3\gamma)$）；
    - 高自旋超形变（TSD）、带交叉与旋称反转。

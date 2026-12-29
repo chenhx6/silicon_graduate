@@ -714,6 +714,79 @@ def validate_git(root: Path, pages: list[Page], issues: list[Issue], selected=No
             add(issues, "error", "KNOWLEDGE_IGNORED", path, "formal knowledge page is gitignored")
 
 
+RELEASE_INDEX = "system/architecture-updates/README.md"
+RELEASE_ENTRIES = (
+    "README.md", "AGENTS.md", "USER_GUIDE.md", "USER_GUIDE_DETAIL.md",
+    ".agents/skills/research-go/SKILL.md", ".agents/skills/research-go/agents/openai.yaml",
+)
+
+
+def release_metadata(text: str) -> tuple[str, str]:
+    """Read only the two top-level release scalars, independent of optional YAML tools."""
+    fields = {}
+    for line in text.splitlines():
+        key, separator, value = line.partition(":")
+        if not separator or key not in {"version", "date-released"}:
+            continue
+        if key in fields:
+            raise ValueError(f"duplicate {key} in CITATION.cff")
+        fields[key] = str(clean_scalar(value))
+    version = fields.get("version", "")
+    if not re.fullmatch(r"\d+(?:\.\d+)*", version):
+        raise ValueError("expected numeric release version in CITATION.cff")
+    try:
+        released = date.fromisoformat(fields.get("date-released", ""))
+    except ValueError:
+        raise ValueError("expected date-released in CITATION.cff") from None
+    return version, released.isoformat()
+
+
+def validate_release(root: Path, issues: list[Issue], selected=None, *, staged=False) -> None:
+    """Connect the public launchers to the current architecture record on release edits."""
+    if selected is not None and not any(
+        name in RELEASE_ENTRIES or name == "CITATION.cff" or name.startswith("system/architecture-updates/")
+        for name in selected
+    ):
+        return
+    def read(name: str) -> str:
+        # A companion file may exist only in the worktree, outside this commit.
+        if staged:
+            result = run_git(root, ["show", ":" + name])
+            return result.stdout if result and result.returncode == 0 else ""
+        path = root / name
+        if path.is_file() and path.resolve() == path:
+            return path.read_text(encoding="utf-8-sig")
+        return ""
+
+    try:
+        version, released = release_metadata(read("CITATION.cff"))
+    except (OSError, ValueError) as exc:
+        add(issues, "error", "RELEASE_METADATA", "CITATION.cff", str(exc))
+        return
+    label = f"硅基研究生 V{version}"
+    tag = f"continuous-research-learning-v{version}"
+    for name in RELEASE_ENTRIES:
+        current = re.search(r"硅基研究生 V\d+(?:\.\d+)*", read(name))
+        if not current or current[0] != label:
+            add(issues, "error", "RELEASE_ENTRY", name, f"expected {label}")
+    rows = (markdown_table_cells(line) for line in read(RELEASE_INDEX).splitlines())
+    row = next((cells for cells in rows if cells and DATE_RE.fullmatch(cells[0])), [])
+    if (len(row) != 5 or row[0] != released or row[1].split(" · ")[0] != label
+            or row[4].strip("`") != tag):
+        add(issues, "error", "RELEASE_INDEX", RELEASE_INDEX, f"expected first release {released} {label} {tag}")
+        return
+    link = re.search(r"\]\(([\w.-]+\.md)(?:#[^)]*)?\)", row[3])
+    if not link:
+        add(issues, "error", "RELEASE_INDEX", RELEASE_INDEX, f"missing local architecture link for {label}")
+        return
+    record = (Path(RELEASE_INDEX).parent / link[1]).as_posix()
+    expected = {"type": "system-architecture-update", "version": version, "date": released,
+                "status": "released", "tag": tag}
+    meta, _, errors = parse_frontmatter_text(read(record))
+    if errors or any(meta.get(field) != value for field, value in expected.items()):
+        add(issues, "error", "RELEASE_RECORD", record, f"missing or inconsistent architecture record for {label}")
+
+
 def validate_system(root: Path, config: dict[str, Any], issues: list[Issue], selected=None) -> None:
     for relative in config["required_paths"]:
         if selected is not None and relative not in selected:
@@ -742,7 +815,7 @@ def load_config(path: Path) -> dict[str, Any]:
 
 
 def run_lint(root: Path, config_path: Path, check_git: bool = True, *, paths=None, full=False,
-             digest=None) -> Report:
+             digest=None, staged=False) -> Report:
     root = root.resolve()
     config = load_config(config_path)
     issues: list[Issue] = []
@@ -754,9 +827,11 @@ def run_lint(root: Path, config_path: Path, check_git: bool = True, *, paths=Non
     selected = None
     if not full:
         if paths is None:
-            paths = git_changes(root, ["knowledge", "system"], deleted=True)
+            paths = git_changes(root, ["knowledge", "system", "CITATION.cff", *RELEASE_ENTRIES], deleted=True)
         selected = set(task_paths(root, paths))
     validate_system(root, config, issues, selected)
+    if "CITATION.cff" in config["required_paths"]:
+        validate_release(root, issues, selected, staged=staged)
     for directory, expected_type in config["knowledge_types"].items():
         folder = root / "knowledge" / directory
         if selected is not None:
@@ -877,7 +952,7 @@ def main(argv: Iterable[str] | None = None) -> int:
     config = (args.config or root / "system" / "lint-config.json").resolve()
     try:
         paths = git_changes(root, staged=True, deleted=True) if args.staged else args.paths or None
-        report = run_lint(root, config, check_git=not args.no_git, paths=paths, full=args.full)
+        report = run_lint(root, config, check_git=not args.no_git, paths=paths, full=args.full, staged=args.staged)
     except (ValueError, OSError, subprocess.TimeoutExpired) as exc:
         parser.error(str(exc))
     rendered = report_as_json(report) if args.format == "json" else report_as_text(report)

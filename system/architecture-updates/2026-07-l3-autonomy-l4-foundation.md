@@ -11,6 +11,8 @@ branch: codex/continuous-research-learning-v2-release
 
 Release name: **Continuous Research-Learning v2（硅基研究生 V2）**. Canonical annotated tag: `continuous-research-learning-v2`.
 
+本页保留 2026 年 7 月发布时的流程、环境和试点记录。现行入口与授权见 [V3.2 架构](2026-12-29-open-ended-research.md)和[自治工作流](../workflows/autonomous-research.md)。
+
 ## Decision
 
 Continuous Research-Learning v2 将普通摄入的自校验、课题级调查和数据研究连接成一条可审计路径，同时把人工注意力集中到 P0/P1、研究里程碑、正式结论和发布。完整等级、状态机、每周自测和人工关口只由 [[../workflows/autonomous-research|autonomous-research workflow]] 维护；本页只记录设计决策与 pilot 结果。

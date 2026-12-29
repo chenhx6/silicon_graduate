@@ -9,8 +9,10 @@ import json
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
+from threading import Lock
 from typing import Iterable
 
 try:
@@ -52,21 +54,24 @@ def sha256(path: Path) -> str:
 def batch_digest():
     """Share verified file versions within one invocation only."""
     cache = {}
+    locks = {}
 
     def signature(path):
         info = path.stat()
         return (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
 
     def read(path):
-        version = signature(path)
-        previous = cache.get(path)
-        if previous and previous[0] == version:
-            return previous[1]
-        value = sha256(path)
-        if signature(path) != version:
-            raise ValueError(f"archive file changed while hashing: {path}")
-        cache[path] = (version, value)
-        return value
+        # Two source records can reach the same artifact concurrently.
+        with locks.setdefault(path, Lock()):
+            version = signature(path)
+            previous = cache.get(path)
+            if previous and previous[0] == version:
+                return previous[1]
+            value = sha256(path)
+            if signature(path) != version:
+                raise ValueError(f"archive file changed while hashing: {path}")
+            cache[path] = (version, value)
+            return value
 
     return read
 
@@ -97,6 +102,10 @@ def manifest_entries(root: Path, manifest: Path) -> list[dict[str, object]]:
     except (OSError, json.JSONDecodeError) as exc:
         raise ValueError(f"invalid manifest {manifest}: {exc}") from exc
     entries = payload.get("files") if isinstance(payload, dict) else None
+    # A previous v1 writer named the same per-file array "entries".
+    if (isinstance(payload, dict) and "files" not in payload
+            and payload.get("archive_type") == "research-archive-v1"):
+        entries = payload.get("entries")
     if not isinstance(entries, list) or not entries:
         raise ValueError(f"manifest has no nonempty files list: {manifest}")
     retrieved_at = payload.get("retrieved_at")
@@ -110,6 +119,7 @@ def manifest_entries(root: Path, manifest: Path) -> list[dict[str, object]]:
         raise ValueError(f"manifest retrieved_at lacks timezone: {manifest}")
     normalized: list[dict[str, object]] = []
     seen: set[Path] = set()
+    manifest_path = manifest.resolve()
     for index, entry in enumerate(entries):
         if not isinstance(entry, dict):
             raise ValueError(f"manifest entry {index} is not an object: {manifest}")
@@ -120,7 +130,7 @@ def manifest_entries(root: Path, manifest: Path) -> list[dict[str, object]]:
         if not SHA256_RE.fullmatch(expected):
             raise ValueError(f"manifest entry {index} has invalid sha256: {manifest}")
         relative = safe_relative(root, path_value)
-        if relative in seen or (root / relative).resolve() == manifest.resolve():
+        if relative in seen or root / relative == manifest_path:
             raise ValueError(f"duplicate or self-referencing manifest entry: {path_value}")
         seen.add(relative)
         origin = entry.get("url") or entry.get("source")
@@ -135,23 +145,65 @@ def manifest_entries(root: Path, manifest: Path) -> list[dict[str, object]]:
     return normalized
 
 
-def historical_input(root: Path, relative: Path, expected: str, current: str) -> Path | None:
-    """Resolve a recorded revision only when both the path and successor digest match."""
+def _registered_input(root: Path, relative: Path) -> dict:
     registry = root / "system/archives/input-versions.json"
     if not registry.is_file():
-        return None
+        return {}
     versions = json.loads(registry.read_text(encoding="utf-8"))
     record = versions.get(relative.as_posix()) if isinstance(versions, dict) else None
-    if not isinstance(record, dict) or record.get("current_sha256") != current:
-        return None
-    snapshots = record.get("snapshots")
-    name = snapshots.get(expected) if isinstance(snapshots, dict) else None
+    return record if isinstance(record, dict) else {}
+
+
+def _registered_path(root: Path, name: object) -> Path | None:
     if not isinstance(name, str) or not name.startswith("raw/"):
         return None
     snapshot = safe_relative(root, name)
     if snapshot.as_posix() != name or not (root / snapshot).is_file():
         return None
     return snapshot
+
+
+def historical_input(root: Path, relative: Path, expected: str, current: str) -> Path | None:
+    """Resolve a recorded revision only when both the path and successor digest match."""
+    record = _registered_input(root, relative)
+    if record.get("current_sha256") != current:
+        return None
+    snapshots = record.get("snapshots")
+    return _registered_path(root, snapshots.get(expected)) if isinstance(snapshots, dict) else None
+
+
+def _manifest_version(root, relative, expected, size, digest):
+    """Return the path, computed digest and byte count of the declared version."""
+    path = root / relative
+    if not path.is_file():
+        record = _registered_input(root, relative)
+        if path.exists() or record.get("current_sha256") != expected:
+            return None
+        relocated = _registered_path(root, record.get("relocated_to"))
+        if relocated is None:
+            return None
+        path = root / relocated
+        return relocated, digest(path), path.stat().st_size
+
+    actual = digest(path)
+    if actual != expected:
+        snapshot = historical_input(root, relative, expected, actual)
+        if snapshot is not None:
+            path = root / snapshot
+            return snapshot, digest(path), path.stat().st_size
+        # An append-only Markdown revision can retain the entire original byte
+        # sequence. Verify both versions, never infer a prefix from size alone.
+        record = _registered_input(root, relative)
+        prefixes = record.get("prefix_bytes")
+        prefix = prefixes.get(expected) if isinstance(prefixes, dict) else None
+        if (relative.suffix == ".md" and record.get("current_sha256") == actual
+                and type(prefix) is int and prefix == size and 0 < prefix < path.stat().st_size):
+            content = path.read_bytes()
+            if hashlib.sha256(content).hexdigest() != actual:
+                raise ValueError("input changed during prefix verification")
+            original = content[:prefix]
+            return relative, hashlib.sha256(original).hexdigest(), len(original)
+    return relative, actual, path.stat().st_size
 
 
 def check_manifest(root: Path, manifest: Path, *, digest=sha256) -> list[dict[str, object]]:
@@ -176,8 +228,14 @@ def check_manifest(root: Path, manifest: Path, *, digest=sha256) -> list[dict[st
                 }
             )
             continue
-        path = root / relative
-        if not path.is_file():
+        expected_size = entry.get("size")
+        try:
+            version = _manifest_version(root, relative, entry["sha256"], expected_size, digest)
+        except (OSError, ValueError) as exc:
+            failures.append({"kind": "snapshot", "manifest": str(manifest),
+                             "path": str(relative), "error": str(exc)})
+            continue
+        if version is None:
             failures.append(
                 {
                     "kind": "missing",
@@ -187,21 +245,9 @@ def check_manifest(root: Path, manifest: Path, *, digest=sha256) -> list[dict[st
                 }
             )
             continue
-        actual = digest(path)
-        if actual != entry["sha256"]:
-            try:
-                snapshot = historical_input(root, relative, str(entry["sha256"]), actual)
-            except (OSError, ValueError) as exc:
-                failures.append({"kind": "snapshot", "manifest": str(manifest),
-                                 "path": str(relative), "error": str(exc)})
-                continue
-            if snapshot is not None:
-                relative = snapshot
-                path = root / snapshot
-                actual = digest(path)
-        expected_size = entry.get("size")
+        relative, actual, actual_size = version
         if expected_size is not None and (
-            type(expected_size) is not int or expected_size != path.stat().st_size
+            type(expected_size) is not int or expected_size != actual_size
         ):
             failures.append({
                 "kind": "size",
@@ -234,12 +280,16 @@ def source_pages(root: Path, paths: Iterable[str] | None = None) -> list[Path]:
     return sorted(set(result))
 
 
-def check_source_page(root: Path, page: Path, checked_manifests: set[Path] | None = None, *, digest=sha256) -> list[dict[str, object]]:
+def check_source_page(root: Path, page: Path, checked_manifests: set[Path] | None = None, *,
+                      digest=sha256, collect_manifests=None) -> list[dict[str, object]]:
     try:
         metadata = frontmatter(page)
     except (OSError, ValueError) as exc:
         return [{"kind": "source-metadata", "source": str(page), "error": str(exc)}]
     def verify_manifest(path: Path):
+        if collect_manifests is not None:
+            collect_manifests.add(path)
+            return []
         if checked_manifests is not None:
             if path in checked_manifests:
                 return []
@@ -328,20 +378,44 @@ def check_source_page(root: Path, page: Path, checked_manifests: set[Path] | Non
 
 
 def all_manifests(root: Path) -> list[Path]:
-    return sorted(
+    daily = (
         path
         for kind in ARCHIVE_TYPES
         for path in root.glob(f"raw/{kind}/gpt/learning-daily/**/manifest.json")
     )
+    # Open research also archives works before a knowledge page refers to them.
+    queries = (
+        path
+        for kind in (*ARCHIVE_TYPES, "books")
+        for path in root.glob(f"raw/{kind}/gpt/query/**/manifest.json")
+    )
+    return sorted([*daily, *queries])
 
 
-def manifest_kind(path: Path) -> str:
+def _archived_receipt(root: Path, path: Path) -> bool:
+    """Only a separately discovered archive can bind an old acquisition log."""
+    successor = path.parent / "archive-v1/manifest.json"
+    if not successor.is_file() or successor.resolve() != successor.absolute():
+        return False
+    try:
+        entries = manifest_entries(root, successor)
+    except ValueError:
+        return False
+    name = path.relative_to(root).as_posix()
+    return any(entry["path"] == name and entry["sha256"] == sha256(path) for entry in entries)
+
+
+def manifest_kind(path: Path, *, root: Path | None = None) -> str:
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return "invalid"
     if not isinstance(payload, dict):
         return "invalid"
+    if (root is not None and "files" not in payload and "entries" not in payload
+            and any(isinstance(payload.get(key), list) for key in ("records", "items"))
+            and _archived_receipt(root, path)):
+        return "legacy-receipt"
     if "files" in payload or payload.get("archive_type") == "research-archive-v1":
         return "archive"
     if ("version" in payload and isinstance(payload.get("results"), list)) or "sources" in payload:
@@ -351,8 +425,14 @@ def manifest_kind(path: Path) -> str:
     return "invalid"
 
 
-def manifests(root: Path) -> list[Path]:
-    return [path for path in all_manifests(root) if manifest_kind(path) != "legacy-receipt"]
+def manifests(root: Path, *, receipts: list[str] | None = None) -> list[Path]:
+    archives = []
+    for path in all_manifests(root):
+        if manifest_kind(path, root=root) != "legacy-receipt":
+            archives.append(path)
+        elif receipts is not None:
+            receipts.append(str(path))
+    return archives
 
 
 def changed_paths(root: Path) -> list[str]:
@@ -368,6 +448,36 @@ def archive_paths(paths: Iterable[str]) -> list[str]:
 
 def changed_archive_scope(root: Path) -> list[str]:
     return archive_paths(changed_paths(root))
+
+
+def _inspect_manifest(root, path, digest):
+    try:
+        if safe_relative(root, str(path)).parts[:1] != ("raw",):
+            raise ValueError("archive manifest must be under raw/")
+        return check_manifest(root, path, digest=digest)
+    except ValueError as exc:
+        return [{"kind": "manifest-path", "path": str(path), "error": str(exc)}]
+
+
+def _full_archive(root, pages, digest):
+    """Verify source bindings first, then expand each distinct manifest exactly once."""
+    def inspect_page(page):
+        found = set()
+        issues = check_source_page(root, page, digest=digest, collect_manifests=found)
+        return issues, found
+
+    failures = []
+    pending = set()
+    receipts = []
+    # Only the coordinator merges results, in stable path order.
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for issues, found in pool.map(inspect_page, pages):
+            failures.extend(issues)
+            pending.update(found)
+        pending.update(path.resolve() for path in manifests(root, receipts=receipts))
+        for issues in pool.map(lambda path: _inspect_manifest(root, path, digest), sorted(pending)):
+            failures.extend(issues)
+    return failures, pending, receipts
 
 
 def run_check(root: Path, paths: list[str] | None, full: bool, *, digest=None) -> dict[str, object]:
@@ -387,36 +497,30 @@ def run_check(root: Path, paths: list[str] | None, full: bool, *, digest=None) -
         return {"ok": False, "scope": "paths", "checked_sources": [], "checked_manifests": [],
                 "failure_count": len(failures), "failures": failures}
     pages = source_pages(root, None if full else paths)
-    checked_sources = []
     digest = digest or batch_digest()
-    verified: set[Path] = set()
-    for page in pages:
-        checked_sources.append(str(page))
-        failures.extend(check_source_page(root, page, verified, digest=digest))
+    if full:
+        failures, verified, receipts = _full_archive(root, pages, digest)
+    else:
+        verified = set()
+        for page in pages:
+            failures.extend(check_source_page(root, page, verified, digest=digest))
 
-    checked_manifests = manifests(root) if full else [
-        root / Path(value) for value in (paths or []) if Path(value).name == "manifest.json"
-    ]
-    unique_manifests = sorted({path.resolve() for path in checked_manifests if path.is_file()})
-    for manifest in unique_manifests:
-        if manifest in verified:
-            continue
-        try:
-            relative = safe_relative(root, str(manifest))
-            if relative.parts[0] != "raw":
-                raise ValueError("archive manifest must be under raw/")
-            failures.extend(check_manifest(root, manifest, digest=digest))
-        except ValueError as exc:
-            failures.append({"kind": "manifest-path", "path": str(manifest), "error": str(exc)})
+        requested = {(root / value).resolve() for value in paths if Path(value).name == "manifest.json"}
+        for manifest in sorted(requested - verified):
+            failures.extend(_inspect_manifest(root, manifest, digest))
+        verified.update(requested)
 
-    return {
+    result = {
         "ok": not failures,
         "scope": "full" if full else "paths",
-        "checked_sources": checked_sources,
-        "checked_manifests": [str(path) for path in sorted(verified.union(unique_manifests))],
+        "checked_sources": [str(page) for page in pages],
+        "checked_manifests": [str(path) for path in sorted(verified)],
         "failure_count": len(failures),
         "failures": failures,
     }
+    if full:
+        result["legacy_receipts_not_archive_validated"] = receipts
+    return result
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -427,7 +531,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("command", choices=["check"])
     parser.add_argument("--root", default=None)
     scope = parser.add_mutually_exclusive_group()
-    scope.add_argument("--full", action="store_true", help="check every source page and archived learning manifest")
+    scope.add_argument("--full", action="store_true", help="check all sources and learning and query archives")
     scope.add_argument("--staged", action="store_true", help="check staged sources and manifests only")
     scope.add_argument("--changed", action="store_true", help="check changed sources and raw manifests only")
     parser.add_argument("paths", nargs="*")
@@ -448,10 +552,6 @@ def main(argv: list[str] | None = None) -> int:
             result["scope"] = "changed"
         if args.staged:
             result["scope"] = "staged"
-        if args.full:
-            result["legacy_receipts_not_archive_validated"] = [
-                str(path) for path in all_manifests(root) if manifest_kind(path) == "legacy-receipt"
-            ]
     except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
         result = {"ok": False, "failure_count": 1, "failures": [{"kind": "archive-check", "error": str(exc)}]}
     print(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2))

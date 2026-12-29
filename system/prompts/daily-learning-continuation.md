@@ -2,10 +2,13 @@
 type: system-prompt
 graph-excluded: true
 created: 2026-09-24
-updated: 2026-10-06
+status: archived
+updated: 2026-12-29
 ---
 
 # Daily learning continuation turn
+
+> Historical course template. Current open research resumes through the [scheduled continuation workflow](../workflows/scheduled-continuation.md#恢复科研循环) with its recorded scope and deadline.
 
 ## Continuous Doctoral Research & L4 Autonomous Investigation Mandate
 

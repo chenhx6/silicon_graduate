@@ -4,7 +4,7 @@ title: "45/90 角组的 P-ADO 注入反演与双向取向门对照"
 title_original: "P-ADO injection study at 45/90 with matched and mismatched orientation gates"
 aliases: [PADO 45 20261226]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 status: active
 source_type: reproducible-local-research
 reading_depth: read
@@ -23,7 +23,9 @@ tags: [pado, likelihood, mixing-ratio, uncertainty]
 
 ## Bibliographic Record
 
-[三角组图册](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226/index.html) · [工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261226/PADO_45_90.xlsx) · [Notebook](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261226/study.ipynb) · [45/90 原始网格](../../raw/writing/pado/Upload/outputs/inject_virtual/grid_20261226/)
+[三角组图册](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226_sigma_i_2/index.html) · [工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261226/PADO_45_90.xlsx) · [Notebook](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261226/study.ipynb) · [45/90 原始网格](../../raw/writing/pado/Upload/outputs/inject_virtual/grid_20261226/)
+
+2026-12-29 对照原清单核验图册入口。旧 `slide_figure/20261226/index.html` 对应现有 `slide_figure/20261226_sigma_i_2/index.html`，文件大小与 SHA-256 一致。参见[输入版本登记](../../system/archives/input-versions.json)。
 
 ## Scope and Reading Depth
 

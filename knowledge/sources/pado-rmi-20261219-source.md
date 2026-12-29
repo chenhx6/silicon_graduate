@@ -4,7 +4,7 @@ title: "P–ADO 四组中心注入的反演与区间检验"
 title_original: "极化与角分布比联合反演中的坐标、取向和多解"
 aliases: [PADO RMI 20261219]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-29
 status: active
 source_type: reproducible-local-research
 reading_depth: read
@@ -23,7 +23,9 @@ tags: [pado, mixing-ratio, likelihood, uncertainty]
 
 ## Bibliographic Record
 
-[报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report-v1.1.pdf) · [分组计数](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/counts.csv) · [独立正算核对](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/solutions.csv) · [分析入口](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/study.ipynb)
+[报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report.pdf) · [分组计数](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/counts.csv) · [独立正算核对](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261219/solutions.csv) · [分析入口](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/study_20261219/study.ipynb)
+
+2026-12-29 原件对账。清单中的 `report-v1.1.pdf` 与当前 `report.pdf` 字节一致。旧版实验工作簿在 `analysis/experiment/before_20261224/`。执行计划后来追加文章段落，原版恰为 `20261219-plan.md` 起始 3974 字节。三件均核对原清单大小和 SHA-256，后两件还核对现行文件完整哈希。定位见[输入版本登记](../../system/archives/input-versions.json)。
 
 ## Scope and Reading Depth
 

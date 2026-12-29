@@ -10,6 +10,8 @@ graph-excluded: true
 
 本记录是方法与治理学习，不是 `115I`、`116Cs` 或其它核结构知识页。
 
+本页保留当时的执行约定。伴随观测与灵敏度检验在开放科研中继续使用，当前启动方式见[开放探索入口](../workflows/autonomous-research.md#开放探索入口)。
+
 ## 案例复盘
 
 初始 116Cs critique 已检查效率、背景、cut-flow、opening-angle 对 direct/sequential 的区分、`f0`/源尺寸/门选择退化、`7.66 MeV` 与 `8.0 MeV` 重叠、`3−` 模型依赖、`12C` 粒子身份、`116In` 污染及多峰拟合复现性。这些属于必要的缺口审计，但仍偏向通用的“需要更多分析”。

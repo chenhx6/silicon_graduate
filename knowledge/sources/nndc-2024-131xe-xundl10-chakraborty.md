@@ -3,9 +3,9 @@ type: source
 title: "NNDC XUNDL-10 2023Ch27：¹³¹Xe 794.8 keV 编译数据集"
 aliases: [131Xe XUNDL-10, NNDC 2023Ch27, 131Xe 794.8 XUNDL]
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: 2026-12-29
 status: active
-source_type: evaluated-data-compilation
+source_type: unevaluated-data-compilation
 reading_depth: read
 title_original: "130Te(4He,3nγ):XUNDL-10"
 authors: ["S. Chakraborty", "S. Bhattacharyya", "R. Banik", "S. Bhattacharya", "G. Mukherjee", "C. Bhattacharya", "S. Biswas", "S. Rajbanshi", "S. Dar", "S. Nandi", "S. Ali", "S. Chatterjee", "S. Das", "S. Das Gupta", "S. S. Ghugre", "A. Goswami", "A. Lemasson", "D. Mondal", "S. Mukhopadhyay", "A. Navin", "H. Pai", "S. Pal", "D. Pandit", "R. Raut", "P. Ray", "M. Rejmund", "S. Samanta"]
@@ -14,13 +14,16 @@ year: 2023
 volume: "107"
 pages: "064318"
 doi: "10.1103/PhysRevC.107.064318"
-canonical_source: "https://doi.org/10.1103/PhysRevC.107.064318"
+canonical_source: "NNDC:131Xe:XUNDL-10:2023Ch27:2024-02"
+doi_scope: parent-research-article
+compiler: "J. Wu"
+compiled: "2023-07-02"
 citation_key: nndc_2024_131xe_xundl10_chakraborty
 language: en
 public: true
 identity_verified: true
 bibliography_verified: true
-bibliography_basis: "NNDC XUNDL-10 header, DOI and source publication cross-checked."
+bibliography_basis: "XUNDL PDF p.1 dataset header and keynumber. Journal metadata and DOI identify the parent paper."
 raw_file: "raw/papers/gpt/query/20261220-131xe-xundl10-2023ch27/xundl10-2023ch27-131xe.pdf"
 raw_sha256: "0a8e94b2cc6da641a745435cbe291db453307917b81800ead0521e3ccb95fb0e"
 manifest_file: "raw/papers/gpt/query/20261220-131xe-xundl10-2023ch27/manifest.json"
@@ -45,6 +48,8 @@ NNDC XUNDL-10 是 2023Ch27 的未评价编译数据集。它把 1600.9 keV 态�
 
 NNDC XUNDL-10 `130Te(4He,3nγ):XUNDL-10`，dataset `131054019,131XE`，last revised 2024-02。实际 PDF、ENSDF 文本和清单保存在[本地归档目录](../../raw/papers/gpt/query/20261220-131xe-xundl10-2023ch27/)。
 
+2026-12-29 身份订正。原页曾将论文 DOI 用作编译记录标识。现以 NNDC 的核素、数据集、文献编号和修订期标识编译件，作者、期刊和 DOI 为被引论文信息。按编译件 PDF 第 1 页保留 2023Ch27 关联。编译数据与所引论文共享一次采集。
+
 ## Scope and Reading Depth
 
 本轮逐页回读 2 页 XUNDL PDF 和 ENSDF 文本，核对反应、阵列、能级表、794.8 keV 行、766.5 keV 行、881.8 keV 行及其 DCO/偏振/混合比字段。
@@ -53,8 +58,8 @@ NNDC XUNDL-10 `130Te(4He,3nγ):XUNDL-10`，dataset `131054019,131XE`，last revi
 
 | ID | claim_kind | evidence_level | locator |
 |---|---|---|---|
-| XU31-1 | evaluated-data-record | direct | XUNDL-10 PDF p.1 header and level table |
-| XU31-2 | evaluated-data | direct | XUNDL-10 PDF p.1 gamma table |
+| XU31-1 | unevaluated-compilation | direct | XUNDL-10 PDF p.1 header and level table |
+| XU31-2 | compilation-transcription | direct | XUNDL-10 PDF p.1 gamma table |
 | XU31-3 | source-coverage-boundary | direct | XUNDL-10 dataset header |
 
 - XUNDL 记录 1600.9 keV 为 (17/2^-)，794.8 keV 为 (1600.9	o806.0)，多极性 M1，强度 12.6，(R_{DCO}=0.55(1))，(Delta_{mathrm{asym}}=+0.03(1))。

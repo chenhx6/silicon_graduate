@@ -6,7 +6,7 @@
   "artifacts": [
     {
       "id": "plan",
-      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261219-plan.md",
+      "path": "outputs/plans/20261219-pado-rmi/plan-20261219.local.md",
       "kind": "data"
     },
     {
@@ -1666,7 +1666,7 @@
     },
     {
       "id": "pdf",
-      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report-v1.1.pdf",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report.pdf",
       "kind": "pdf"
     },
     {

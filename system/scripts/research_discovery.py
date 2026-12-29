@@ -256,6 +256,13 @@ def short_question(text):
     return text[: match.end()] if match else text
 
 
+def question_topic(text):
+    """Use the question's topic tags for reading hints without exposing prior answers."""
+    question = short_question(text)
+    scope = re.search(r"[;；(（]\s*scope\s*[:：]\s*([\w./+≈-]+)", text[len(question):], re.I)
+    return f"{question} {scope[1]}" if scope else question
+
+
 LINKS = re.compile(r"\[\[([^]|#]+)")
 
 

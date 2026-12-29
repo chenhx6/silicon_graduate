@@ -94,6 +94,8 @@ schedule 的 canonical session index。用户需要查看某日对话时，在�
 
 ## 恢复科研循环
 
+开放科研的启动和恢复仅沿用原用户目标。跨日、换模型或切换工作区时，交接时区、截止、预算、记录路径、块号、输入版本和最近完成动作。对于部署中缺少 Goal 或调度工具的情况，明确实际执行方式。
+
 续接已启动的 `research-go` 时先按[开放探索入口](autonomous-research.md#开放探索入口)核实原任务、暂停状态、截止时间、剩余资源与实际产物，用 `python3 system/scripts/wiki_research_go.py plan RECORD` 回读原记录。存在 `pending` 时先查作业标识和核验点，确认实际状态再收取、监控或释放。调度唤醒本身不授予新范围。
 
 续接已授权研究时，按 [L3/L4 每轮决策](autonomous-research.md#l3l4-每轮研究决策与恢复) 回读问题、竞争解释、最后完成动作及未完成动作。先核对输入/代码/评测器身份、已有产物和证据定位，再决定补验、重新建立基线或继续；排队、计划和完成标记不代表实验已执行。失败分支只在记录的复活条件出现时重开；信息增益耗尽则记录停止。可选记录用 `wiki_research_cycle.py` 检查自洽。此入口使用既有调度，不安装新 daemon 或无限循环。
@@ -181,12 +183,9 @@ started and changed files enters WIP.
 
 For a nuclear-structure question, compare at least one applicable isotope and
 one isotone when reliable evidence exists; explain when a comparison is not
-physical or not available. L3 may search, obtain lawful full text, audit
-locators and ingest evidence through the Nature-first search/downloader
-routes. Candidate PDFs enter their dated canonical archive under
-`raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/`, are verified in place,
-and Agent-managed BibTeX goes only to
-`raw/zotero/gpt.bib`; `raw/zotero/wiki-inbox.bib` is read-only and never staged.
+physical or not available. Check the local archive before acquiring originals.
+Follow [research archiving](research-archive.md) and [bibliography maintenance](../zotero-integration.md).
+Keep the Zotero inbox read-only.
 Download supplementary information only when a key datum or method is there.
 If full text needs login, CAPTCHA or user access, record the DOI, route and
 handoff instead of looping or treating HTML as PDF.
@@ -248,7 +247,9 @@ Safe suspend 是一次受控停点，不是让当前任务自动睡眠并原地�
 
 一次性任务完成或失败后应删除，避免残留触发。
 
-## 当前用户明确延期的同run兼容路径
+## 旧课程的同一运行延期（历史兼容）
+
+以下时窗只用于追溯归档课程。开放科研的期限以本次授权和记录为准。
 
 默认15:00研究截止与16:00正常启动不变。活动run获明确延期时，保留原receipt timing及原快照，以run-local SHA绑定override登记effective截止；`wiki_learning_deadline.py`验证用户授权文字、run/date/day/session、原snapshot和绝对时间。runner/clock统一使用effective时间门，不用旧CLI `--until`默改历史。下一正常schedule未因此自动改时，有活动run则新run分配前锁内defer，记录真实触发结果而非创建重复session。
 

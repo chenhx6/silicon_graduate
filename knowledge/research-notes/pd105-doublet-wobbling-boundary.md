@@ -1,12 +1,12 @@
 ---
 type: research-note
 title: "¹⁰⁵Pd 双重摆动候选的多声子证据边界"
-aliases: [105Pd wobbling evidence boundary, 105Pd doublet wobbling]
+aliases: [105Pd wobbling evidence boundary, 105Pd doublet transfer to 82Kr]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-29
 status: active
 reasoning_status: provisional
-evidence_sources: [karmakar2025doublet105pd]
+evidence_sources: [karmakar-2025-doublet-wobbling-105pd]
 created_from: "cross-nucleus wobbling transfer audit"
 promotion_target: collective-spectroscopy-reading-priorities-20261219
 nuclei: [105Pd]

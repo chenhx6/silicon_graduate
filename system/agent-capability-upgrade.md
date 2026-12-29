@@ -1,7 +1,7 @@
 ---
 type: system-workflow
 graph-excluded: true
-updated: 2026-09-10
+updated: 2026-12-29
 ---
 
 # Agent 能力升级与外部学习
@@ -48,6 +48,12 @@ git diff --check -- system/agent-capability-adoption.md system/agent-capability-
 ```
 
 Farmer 的运行状态只存在 `tmp/farmer/`；hook 不自动启用；外部 skill 安装到用户目录后，下一次 Codex 会话才重新发现。Wiki 已授予持续自主 commit/push；因此通过 preflight、lint、H3、remote ancestry 和精确 refspec 门后可自动发布。当前指令的“不要 push”“只 commit”“只修改”、未完成 WIP、hard P0 和不可逆 Git 操作仍可阻止发布。
+
+## 架构发布
+
+改变 Wiki 研究方式并发布正式版本时，在[架构索引](architecture-updates/README.md)登记演进过程、实际入口、兼容性、恢复和验收记录。同步 `CITATION.cff`、用户与 Agent 指南、项目技能和工作流。更新现行入口时保留早期记录对应的时间和版本。
+
+按[检查清单](../check.md)运行版本与科研回归。发布预检从暂存区核对入口版本和架构记录，缺失或版本错位时修复相应文件再检查。按授权发布主分支和新的注释标签，回读远端引用后在交付回执登记实际提交。
 
 ## 停止条件
 

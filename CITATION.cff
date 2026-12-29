@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this knowledge base, please cite this repository."
 title: "Low-Energy Nuclear Structure Wiki"
+version: "3.2"
+date-released: 2026-12-29
 type: dataset
 authors:
   - family-names: "Chen"

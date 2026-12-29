@@ -3,6 +3,14 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
+## Active handoff — 2026-12-29 硅基研究生 V3.2 开放式科研探索
+
+main「发布硅基研究生 V3.2，统一开放科研探索架构、运行入口与证据校验」。[架构记录](architecture-updates/2026-12-29-open-ended-research.md)补齐 V3.0、V3.1 与 V3.2 的演进，发布标签为 `continuous-research-learning-v3.2`。阶段计划标题改为指向[架构索引](architecture-updates/README.md)。本次为能力建设和轻量验收。真实课题从研究者下次显式调用 `$research-go` 开始。
+
+无参数启动时，依据 PLAN、当前项目和开放问题选题。结合[专业能力索引](../.agents/skills/research-go/resources.md)回读原件与反例，再按[轮次手册](../.agents/skills/research-go/rounds.md)验证。续研先核对授权、原记录的路径与块号、在途任务和输入版本。旧记录的 `legacy-review` 保留上次结果，待补检验条件。科学判断与停止依据见[自治工作流](workflows/autonomous-research.md#开放探索入口)。
+
+[发布验收](../outputs/system-audit-2026-12-29-open-ended-research-v3.2.md)记录合成回放、真实问题只读路由、索引、归档与历史报告复核。对外部服务先核实本机可用性。验收环境缺少配置所指的 Paper Search 外部启动器，可从本地馆藏和项目内 get-paper 继续查证。发布预检会从暂存区核对入口、版本和架构记录。
+
 ## 2026-12-29 · 研究入口的核结构专长
 
 main「让 research-go 按核结构问题调用专著、既有研究与计算工具」。[专业能力索引](../.agents/skills/research-go/resources.md)也供轮次工具读取。先执行统一查询，用 `expertise` 回查相符的知识、原件与反例，再判断哪些专业技能和程序适用。新增三项回归覆盖核素写法、真实资源路径及专题提示与调度的衔接。模型的科研判断质量留待实际课题检验。

@@ -317,6 +317,8 @@ expand externally as the question requires.
 
 ## Explicit research requests
 
+Explicit `$research-go` invocations and verified continuations use the [open research entry](../research-go/SKILL.md). Supply original locators, competing interpretations and source dependencies to the coordinator. Mentioning the command in an example does not start research.
+
 When the user asks to explore research directions, compare hypotheses, design a discriminating check, or continue an authorized investigation, use `.agents/skills/wiki-research/SKILL.md` with the existing autonomous-research workflow. It connects research cards, source lineage, novelty boundaries, failure constraints and recovery. Ordinary questions retain the read-only boundary below.
 
 ## Read-only boundary

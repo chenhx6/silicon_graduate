@@ -18,6 +18,8 @@ push_state: ready-for-push
 
 This page is the release record for the upgrade from an evidence database with local research workspaces to an auditable continuous research-learning system. It records motivation, approved architecture decisions, phase gates, compatibility, validation, and rollback. It is not the canonical owner of active schema, workflow, evidence, review, query, or Skill rules.
 
+For the current release and operating rules see the [architecture index](README.md). The phase and gate descriptions below refer to the original v1 release.
+
 ## Current phase and scope
 
 - Current phase: Gate 2B approved — local release state at `ready-for-push`; fast-forward merge, annotated tag, and push are authorized, with actual remote publication pending Git execution.

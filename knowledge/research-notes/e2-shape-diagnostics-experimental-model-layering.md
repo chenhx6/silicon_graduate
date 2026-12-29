@@ -3,7 +3,7 @@ type: research-note
 title: "E2形状判据的实验矩阵元层与模型诊断层"
 aliases: [E2 shape diagnostics experimental model layering]
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-29
 status: ai-draft
 reasoning_status: provisional
 created_from: "自主续研：对照 Ayangeakaa 2023 直接 Coulomb-excitation 矩阵元与四篇形状判据来源"
@@ -36,6 +36,8 @@ Ayangeakaa 2019 短文报告 103 个 E2/M1 矩阵元的口径，Ayangeakaa 2023 
 - Lawrie–Orce 2025 用两个 E2 比值提取偶偶转动核三轴性，要求相关 (2^+) 态具有转动性质并满足 (R_{4/2}>2.4)。该方法不能直接迁移到 odd-A 粒子—芯混合体系。
 
 ## Provisional Reasoning
+
+同一作者稿的来源和逐项定位见 [[poves-2020-limits-assigning-nuclear-shape]]，对比路径见 [[poves-2020-shape-fluctuation-limits]]，按同一理论工作计。
 
 76Ge 案例说明，直接实验矩阵元网络可以支持低自旋三轴性与形状涨落的定量比较，但“rigid triaxial”仍是作者基于有限不变量、耦合方案和模型比较作出的解释。Poves 2020 的竞争模型表明，同一类实验矩阵元可在不同壳模型空间和形状自由度下得到不同软度解释。 Poves 2020 进一步指出，高阶不变量需要 CI 价空间和 doorway 求和，β/γ 的有效值必须与涨落一起报告。
 

@@ -1,7 +1,7 @@
 ---
 type: system-wip-queue
 graph-excluded: true
-updated: 2026-09-13
+updated: 2026-12-29
 ---
 
 # Pending WIP queue
@@ -9,6 +9,12 @@ updated: 2026-09-13
 This page tracks pending local WIP/review tasks that still need follow-up work. Keep entries short. Do not store long reports here. `system/review-history.md` records completed human-review rounds; the same task may appear in both places.
 
 ## Active entries
+
+开放研究中断时登记实际分支、问题、[研究记录](../.agents/skills/research-go/rounds.md)的路径与块号、未完成动作和恢复条件。当前状态从[交接](handoff.md)、实际作业和 Git 引用核实，暂停或耗尽的路线保留其原因。
+
+## Historical follow-up entries through 2026-09-13
+
+以下保留当时的记录。课程已[归档](archives/30-day-learning-20261115.md)，早期摄入与周测提交已见主线历史（`076fb0c7`、`f9a7fed2`、`4c62670c`）。当时的 ACTIVE、HEAD 与推送状态只描述相应时间点。仍有科学疑问的条目先回查相应项目，核实条件变化后再继续。
 
 ### Unread degree-dissertation corpus: adaptive ingest and full-Wiki closure (2026-09-10)
 - status: final research package on `main`; Codex self-audit and local publication gates complete; explicit partial/stopped L3 boundaries remain for future research

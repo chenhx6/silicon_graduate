@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: ingest
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 # INGEST：来源摄入流程
@@ -10,6 +10,8 @@ updated: 2026-12-16
 > `review_status`、`needs_review`、`high_confirmed_by`、`high_confirmed_date` 和人工审核记录均为可选历史信息。它们的有无、取值或变化均不影响检索与排序、置信度、核验优先级、措辞、知识晋升、写作、引用或发布，也不触发用户确认。Codex 自主阅读原件，依据直接证据、来源独立性、误差、适用条件、竞争解释和反证独立判断，发现矛盾时回查并记录修正。
 
 原则：一次精确处理一个来源；原始文件只读；先建证据链，再做物理解读。
+
+在已通过 `$research-go` 启动的[开放探索](autonomous-research.md#开放探索入口)中摄入时，核实新材料与既有实验的谱系，向总控返回原件定位、哈希和可改变判断的证据。总控据此核对待补输入与失败复活条件。单次摄入沿原流程处理。
 
 ## 策略选择
 

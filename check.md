@@ -1,7 +1,7 @@
 ---
 type: system-checklist
 graph-excluded: true
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 # Wiki 系统核查清单
@@ -16,8 +16,8 @@ updated: 2026-12-18
 
 显式检查与钩子按内容哈希、路径、检查范围、规则和工具身份共享通过记录。检查复用行为时，核对 `execution.reuse` 与文件清单，确认修改后的文件会重查，静态和增量结果仅覆盖实际已检范围。
 
-以下清单按任务取用。日常只检查本次文件及直接依赖，包括来源所指的原件、清单、附件、关联报告和指定稿件。全库维护按目标显式启用 `--full`。空集合直接结束，旧警告在其所属任务处理。
-旧清单引用已修订的研究输入时，按[版本登记](system/archives/input-versions.json)核对现行文件哈希及历史快照的原哈希和大小。
+以下清单按任务取用。日常只检查本次文件及直接依赖，包括来源所指的原件、清单、附件、关联报告和指定稿件。全库维护按目标显式启用 `--full`，核对来源绑定的材料、历史学习清单和开放探索的 `query/` 清单。空集合直接结束，旧警告在其所属任务处理。
+旧清单引用已修订或迁移的研究输入时，按[版本登记](system/archives/input-versions.json)和[归档约定](system/workflows/research-archive.md)核实现行文件、原始字节、旧哈希与大小。
 
 Git 基线整理另核对：长期知识、可复用脚本和已整理交付物显式暂存；
 `outputs/**/*.local.*`、编译中间物、原文摘录 worker 包、未公开演示稿及图像衍生物
@@ -76,7 +76,7 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 - [ ] `weekly-learning` 每次最多主动研究两个满足硬重要性门槛的问题，并在具体取证前完成 Wiki 内全局候选筛选：保留温故槽和新知槽；只要有合格候选，新知槽来自非重叠覆盖区域；无合格候选时不为填槽升级低价值问题。
 - [ ] 选题从最近八次仓库内 `weekly-learning` 报告重建覆盖债务；同一核素/project 不连续占据新知槽，同一核心来源冷却两个学习周期；hard P0、新独立原始证据、实质冲突或用户明确要求的例外已记录，并只在同等级候选间使用可复现随机 tie-break。
 - [ ] 每份实质周测报告有 `Selection audit`，记录运行类型、是否计入轮次、候选覆盖类别、两个槽位、核心来源指纹/重叠、冷却或 deferred 原因、新增知识和 belief revision；其它重要问题写入 `Deferred important issues`。
-- [ ] 核素问题在适用时比较同位素和同中子素；L3 只使用合法、可核验的 Nature-first 获取路径和 Agent 管理的 `raw/papers/gpt/**`、`raw/zotero/gpt.bib`；关键 SI 才下载，`wiki-inbox.bib` 永不修改/暂存。
+- [ ] 核素问题在适用时比较同位素和同中子素。先查本地原件，再按缺口定向补查，核对正文与必要附件。公开书目按 `system/zotero-integration.md` 增量维护，`wiki-inbox.bib` 始终只读。
 - [ ] 回答、投稿核查或论文写作需要本库未收录的外部文献时，已将实际取得物放入 `raw/papers/gpt/query/YYYYMMDD-<topic>/`，登记 URL、获取时间、SHA-256、`archive_required: true`；未来专题来源另标 `learning_candidate`、`learning_topic` 和 `collection_reason`，没有把 URL-only 或未读摘要当作已归档全文。
 - [ ] L4 已核对现有任务授权与数据身份；用户已授权的后续自主研学可在输入齐全时执行 L4，输入不足时记录 readiness（`ready`/`partial`/`not-ready`）和证据边界，不生成代理实验结果。
 - [ ] 授权研究任务已按用户长期授权自动获取应学正文、SI、必要附件/数据/代码等资源；未重复询问下载/SI偏好，未因外部skill的通用SI确认提示中断学习；真实不可得输入已记录并转可解析路线。
@@ -284,7 +284,7 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 - [ ] 普通 ingest 完成自审且通过技术检查后，使用 `git commit --amend` 将归属明确的本任务本地 rolling WIP 转为 final commit，避免累积额外提交。
 - [ ] 用户指定本轮提交 message 时已原样使用；未指定时由 Codex 根据实际修改推荐直接相关的 message，并在最终报告中说明。
 - [ ] 实际发布遵守用户当前指令和技术发布门，审核历史不触发或阻止 final/push。
-- [ ] WIP/final commit 均未包含 `.obsidian/graph.json`、`raw/zotero/wiki-inbox.bib`、未经本轮授权的 raw PDF、论文、数据、图片、`PLAN.md` 或无关文件；获准进入 `raw/papers/gpt/**` / `raw/zotero/gpt.bib` 的文件已逐项核验并显式暂存。
+- [ ] WIP/final commit 均未包含 `.obsidian/graph.json`、`raw/zotero/wiki-inbox.bib`、未经本轮授权的 raw PDF、论文、数据、图片、`PLAN.md` 或无关文件；本轮原件按清单逐项核验，允许跟踪的材料按 `system/path-contract.md` 显式暂存。
 - [ ] Safe suspend 遇到大量 Markdown diff 时，已优先判断并尝试本地 WIP checkpoint。
 - [ ] 文献摄入、project、synthesis 或 framework 任务正常结束时，已自动刷新 Active handoff 并向 `system/log.md` 追加简短记录；用户不需要每次手动要求 handoff/log 收尾。
 - [ ] Safe suspend 会暂停本轮自动 commit/push，保留可恢复 checkpoint；恢复后重新通过发布门才继续。
@@ -347,7 +347,9 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 
 ## 科研循环与 linked worktree 验收
 
-- [ ] `$research-go` 仅由用户启动或续接同一授权任务。核对无参数选题、L4 输入边界、科研收敛与工程隔离、路线去重、暂停和恢复。轻量回归运行 `python3 -m unittest system.tests.test_research_cycle system.tests.test_research_go system.tests.test_open_research system.tests.test_agent_ops`。核查[专业能力索引](.agents/skills/research-go/resources.md)指向的本地技能、知识页和计算入口，确认专题提示不改变研究排序。覆盖开放问题与项目线索、检验共用、异常和迁移边界、跨轮评议、预算与截止、失败复活、实物哈希、重复提交和在途恢复。
+- [ ] 重大版本在 [架构索引](system/architecture-updates/README.md) 登记设计变化、证据边界、升级兼容、验证和恢复路径。核对 `CITATION.cff`、用户指南、长期记忆、研究入口、知识索引、专业协议与活动工作流，保留既有版本快照。按[检查流程](system/workflows/lint.md)核实暂存区内的版本、日期、索引首行和架构记录。按本次授权发布新注释标签，回读远端主分支、标签对象与解引用提交。
+
+- [ ] `$research-go` 仅由用户启动或续接同一授权任务。核对无参数选题、L4 输入边界、科研收敛与工程隔离、路线去重、暂停和恢复。轻量回归运行 `python3 -m unittest system.tests.test_research_release system.tests.test_research_cycle system.tests.test_research_go system.tests.test_open_research system.tests.test_agent_ops`。核查[专业能力索引](.agents/skills/research-go/resources.md)指向的本地技能、知识页和计算入口，确认专题提示不改变研究排序。覆盖开放问题与项目线索、检验共用、异常和迁移边界、跨轮评议、预算与截止、失败复活、实物哈希、重复提交和在途恢复。
 
 显式探索按 `.agents/skills/wiki-research/SKILL.md` 接入现有 L3/L4；治理变化同步用户指南。检查竞争解释、来源谱系、最接近工作与查新边界、反驳条件/灵敏度、空结果价值、失败分支复活条件及恢复点。固定评测和基线；参与选择的材料不再称未见确认，同源恢复不称独立验证。审核历史不参与准入。
 

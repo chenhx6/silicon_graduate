@@ -4,7 +4,7 @@
 
 这套 Wiki 面向熔合蒸发反应和低能原子核结构研究。Obsidian 是人的浏览、审阅和写作界面；Agent 负责摄入、交叉引用、综合、检查与维护；Markdown 文件是双方共享的长期记忆。
 
-当前系统是 硅基研究生 V3.1 · 开放式科研探索（Open-ended Research）：由 Codex 自主核验的低能核结构研究 Wiki。普通授权摄入/综合任务运行 L2 闭环，高价值问题可进入 L3；自主研学与 L4 长期授权见自治研究工作流，研究结论仍按数据身份、可复现分析和失败检查校准。ordinary Q&A 保持轻量。A≈130 是当前研究锚点，不是收录边界。详细架构见 [architecture updates](system/architecture-updates/README.md)。Wiki 的收录范围有限。具体科学判断由 Codex 回读原件并核对反证。
+当前系统是[硅基研究生 V3.2 · 开放式科研探索](system/architecture-updates/2026-12-29-open-ended-research.md)。要查一个事实，直接提问即可。要让 Agent 围绕问题自主选题、找反例、分析数据并持续修正判断，使用 [`$research-go`](#一键启动开放科研探索)。A≈130 是重要研究锚点，其他质量区的高价值线索同样可以进入研究。
 
 本文件是快速使用指南。需要了解目录层级、证据术语、自主核验、project、写作准备和可复制提示词时，请查看 [USER_GUIDE_DETAIL.md](USER_GUIDE_DETAIL.md)。
 
@@ -39,7 +39,7 @@ PDF 渲染图、OCR 文本及 worker 中间件统一落到本机的 `tmp/<task>/
 
 论文、学位论文、外部笔记、网页、图片和数据须保留可再次查看的 `raw/` 原件；
 图片及其配套快照归入 `raw/figures/gpt/learning-daily/`。来源页登记文件路径和
-SHA-256，多文件用 `manifest.json`。日常预检核对本轮来源和清单引用的原件及附件，缺档或哈希不符会失败。历史归档由全库维护盘点。详见
+SHA-256，多文件用 `manifest.json`。日常预检核对本轮来源和清单引用的原件及附件，缺档或哈希不符会失败。全库维护也核对历史学习清单和 `gpt/query/` 中尚未建立来源页的文献清单。详见
 [研究材料留档](system/workflows/research-archive.md)。个人资料和未发表数据仍只保留本地。
 
 Agent 在找文献或获取原件前，按 [本地文献馆藏](system/workflows/local-literature-archive.md)
@@ -82,13 +82,13 @@ $research-go 数据=<Wiki 内路径>，只分析这批数据，持续探索两�
 
 需要了解可用的核结构专长时，可查[专业能力索引](.agents/skills/research-go/resources.md)。例如，询问 ¹³⁵Pr 摆动指认时，系统会提示相应专著、争议项目和谱学判据。涉及角分布或混合比时，再连到原始实验、几何与统计条件以及可复用的计算工具。只需给出问题，无需指定技能名。
 
-V3.1 由当前会话调用[轮次手册](.agents/skills/research-go/rounds.md)中的本地工具。自由选题从问题页及其直接关联的项目寻找分歧、异常和未决项。不同机制可以共用一次检验，同时保留各自的预测。得到负结果后优先考虑尚未检验的机制或方法。研究人员可以从交接给出的项目页回看原判断、触发证据、失败路线和重新开展研究所需的条件。
+V3.2 由当前会话调用[轮次手册](.agents/skills/research-go/rounds.md)中的本地工具。自由选题从问题页及其直接关联的项目寻找分歧、异常和未决项。不同机制可以共用一次检验，同时保留各自的预测。得到负结果后优先考虑尚未检验的机制或方法。研究人员可以从交接给出的项目页回看原判断、触发证据、失败路线和重新开展研究所需的条件。
 
 程序测试通过后继续评价科学问题。出现反例、负结果或共同盲区时可转向；缺数据时保留缺口并推进其他可验证工作。结束时说明判断如何变化、余下的竞争解释及复活条件。详见[启动技能](.agents/skills/research-go/SKILL.md)和[自治工作流](system/workflows/autonomous-research.md#开放探索入口)。
 
 ### 从问题到可检验研究
 
-使用 `$brainstorm $wiki-research 比较这个核结构解释与最强替代机制，选一项能改变判断的最小检验`。已有材料足以开始时直接调查；缺信息只追问会改变当前选择的问题。研究会保留来源依赖、查新范围、失败路线、空结果价值与恢复点；普通问答仍保持轻量。
+只讨论方案可使用 `$wiki-research 比较这个核结构解释与最强替代机制，选一项能改变判断的最小检验`。已有材料足以开始时直接调查；缺信息只追问会改变当前选择的问题。研究会保留来源依赖、查新范围、失败路线、空结果价值与恢复点；普通问答仍保持轻量。
 
 计算研究可要求“固定输入、几何/相位和评测规则，区分开发与确认材料，说明同源恢复能证明什么”。完成记录检查不等于物理结论已成立；直接原件、误差与竞争解释决定结论强度。入口见 [wiki-research](.agents/skills/wiki-research/SKILL.md) 和 [研究循环方法](knowledge/methods/evidence-driven-research-cycle.md)。
 
@@ -99,6 +99,7 @@ V3.1 由当前会话调用[轮次手册](.agents/skills/research-go/rounds.md)�
 30 天学习计划已完成，原课程、固定作息和逐日计数要求已归入 [历史约定](system/archives/30-day-learning-20261115.md)，不作为日常启动要求。旧日报、回执、原件和知识页保持可追溯；追溯旧课程时再按需读取。
 
 授权研究任务中，Codex自主获取应读正文、SI及必要附件/数据/代码等资源并核验；用户既有授权覆盖的普通资源选择不重复确认。可复用知识写入 `knowledge/`，报告和执行交代写入 `outputs/`。
+
 - `system/log.md`：只追加的操作历史；
 - `check.md`：系统与科学质量检查。
 
@@ -175,11 +176,11 @@ SORT file.name ASC
 
 一次处理一篇。不要把整个 Zotero 库批量倒进来。
 
-需要 Agent 查找新文献时采用 Nature-first 路由：先以结构化学术检索核对 DOI、作者、年份和期刊，再补查 Google Scholar（不通时用学术镜像），最后由下载技能直接写入 `raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/`；普通问答、投稿核查或论文写作临时补齐的来源使用 `raw/papers/gpt/query/YYYYMMDD-<topic>/`，例如 `raw/papers/gpt/query/20261103-pado-dco-review/`。notes/theses/data/reports 使用对应的 `raw/<type>/gpt/learning-daily/`。候选 PDF 通过首页、DOI、页数、文件签名、SHA-256 与重复检查后直接归档，不再经过 `_incoming`。书目只追加到 `raw/zotero/gpt.bib`。允许下载文件，但 Agent 必须显式指定 Wiki 目标路径；无法控制目标路径、会默认落入外部 Downloads 的浏览器下载交给用户处理。未来可能用于专题学习的来源在 manifest 中标记 `learning_candidate`、`learning_topic` 和 `collection_reason`；这不表示已经读完或写入知识层。APS/PRC 或 Scholar 出现验证码或真人验证时，由你在原标签页完成后再让 Codex 继续。
+查找文献先按[本地馆藏](system/workflows/local-literature-archive.md)核对已有文件、同版副本、勘误和附件。按缺口通过[文献访问](system/workflows/literature-access.md)定向获取，论文进入 `raw/papers/gpt/query/YYYYMMDD-<topic>/`。原件、来源与引用键分别按[归档](system/workflows/research-archive.md)和[书目](system/zotero-integration.md)流程核验。
 
 Web of Science 已接入检索启动配置：从 `raw/personal/.env` 读取 `WEB_OF_SCIENCE_API_KEY_Institutional_Member_Plan`（优先，5/s 5000/day）和 `WEB_OF_SCIENCE_API_KEY_Free_Trial_Plan`（fallback，1/s 50/day），在新会话中加载。用途是文献检索、书目信息及权限范围内的引用信息；全文继续走出版商或公开版本。仅 Starter API 可用，Expanded 未订阅。配置与调用说明见 [文献检索与访问配置](system/workflows/literature-access.md)。
 
-2026-10-26 已补配 Elsevier：密钥从 `raw/personal/.env` 接入检索插件，并同步到本机下载器及 pybliometrics 私有配置；已实测文章元数据、目标论文 PDF 接口及 Scopus 检索均返回 200，权限范围以目标及接口为限。Paper Search 下载目录现使用 `raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/`，新会话加载。具体参数与更新凭据的方法见上述文献访问说明。
+历史课程论文保留在 `raw/papers/gpt/learning-daily/`。当前可用的接口和全文访问范围根据实际环境判断。
 
 日常摄入按以下闭环执行：
 
@@ -237,7 +238,7 @@ Better BibTeX 可将 `Wiki Inbox` 自动导出为 BibTeX/Better BibTeX JSON。�
 
 没有导出元数据时也可摄入，Agent 会从 PDF 和文件名提取信息并标记待核对项。
 
-当前自动导出文件为 `raw/zotero/wiki-inbox.bib`，由 Zotero/Better BibTeX 更新，Agent 只读且不会暂存。把新论文加入 `Wiki Inbox` 后，应确认该文件出现对应 citation key，再请求摄入。Agent 自主获取并验证的书目单独写入 `raw/zotero/gpt.bib`，不得覆盖或合并回 `wiki-inbox.bib`。
+Zotero 的本地导出文件为 `raw/zotero/wiki-inbox.bib`，Agent 只读。已核验且符合导出条件的公开来源使用 `raw/zotero/wiki-auto-generated.bib`，写稿时按[书目约定](system/zotero-integration.md)核对真实引用键。
 
 截至 2026-07-02，`wiki-inbox.bib` 的 9 条记录通过 DOI、题名和文件名覆盖 `raw/papers/` 中的 9 个 PDF；现有 7 个 source 页均可唯一匹配 citation key。citation key 缺失主要影响未来 BibTeX 写作链稳定性，不表示科学内容错误。
 
@@ -251,27 +252,16 @@ Better BibTeX 可将 `Wiki Inbox` 自动导出为 BibTeX/Better BibTeX JSON。�
 
 ### QMD 本地检索
 
-QMD `2.5.3` 已配置为 `knowledge/` 的本地搜索层。你正常提问即可，不需要每次提醒“使用 qmd”；Agent 会根据问题自动选择：
+统一检索优先查当前知识页和原件。QMD 在本机可用时，可通过 `wiki_lookup.py find` 的 `--qmd` 或 `--semantic` 补充关键词或语义候选。索引位置以 `qmd status` 为准，`nuclear-knowledge` 只覆盖 `knowledge/**/*.md`。研究模式可用暂定笔记定位原件，普通问答默认排除这些笔记。
 
-- 精确核素、作者、DOI、citation key 或术语：`rg` / `qmd search`；
-- 近义表达、机制和竞争解释：按需 `qmd vsearch`；
-- 高价值跨页综合：执行余量充足时才使用完整 `qmd query`。
-
-索引位于被 Git 忽略的 `.qmd/`，只包含 `knowledge/**/*.md`，不会索引 PDF、`raw/`、系统规则或 Obsidian 工作区。Research notes 暂时仍在同一 collection，但 ordinary Q&A 会按路径/type 排除。你可在仓库根目录检查：
+知识页变动按[增量维护流程](system/workflows/query.md)登记。需要集中更新 QMD 时，在仓库根目录先核对 collection 路径和范围，再处理队列。
 
 ```bash
-qmd.cmd status
-qmd.cmd search "wobbling signature splitting" -c nuclear-knowledge
+qmd collection show nuclear-knowledge
+python3 system/scripts/wiki_refresh.py reconcile --qmd
 ```
 
-知识页发生变化后，Agent 应自动运行：
-
-```bash
-qmd.cmd update
-qmd.cmd embed -c nuclear-knowledge
-```
-
-`qmd pull` 是首次下载或修复本地模型的命令，不是 Git pull；当前三类模型已经下载。不要使用 `qmd update --pull`，仓库同步继续由独立 Git 流程处理。QMD 只负责发现候选页面，回答仍必须打开完整页面并回到 source/raw 核验。
+队列和检索结果都需要实际核验。索引缺失时直接查实时文件，Git 同步由发布流程负责。
 
 示例：
 
@@ -307,13 +297,13 @@ Agent 应先检索 `knowledge/`，再回到 `knowledge/sources/` 和 `raw/` 核�
 
 ```text
 source 页 → nucleus/band/concept/model/observable 页
-→ synthesis 证据矩阵 → outputs 中的文章或报告草稿
+→ synthesis 证据矩阵 → 稿件、束流申请或研究报告
 ```
 
 - `source` 保存一篇文献实际说了什么；
 - `concept/model/observable` 积累跨文献认识；
 - `synthesis` 专门处理证据、反证和竞争解释；
-- `outputs` 承载论文段落、综述、报告和幻灯片。
+- 研究手稿保存在 `raw/writing/gpt/`，束流申请在 `raw/proposal/`，研究报告和演示交付在 `outputs/reports/`。
 
 要求 Agent 起草时可使用：
 
@@ -323,11 +313,11 @@ source 页 → nucleus/band/concept/model/observable 页
 不要编造参考文献。
 ```
 
-论文级文字必须先通过 [system/paper-evidence-gate.md](system/paper-evidence-gate.md)。当前阶段不创建写作 Skill；只预留接口，等 source/synthesis 层、citation key、证据门和至少一个真实 project 闭环稳定后再处理。
+正式稿件的关键主张按[论文证据门](system/paper-evidence-gate.md)逐项核对，完整报告按[报告生产流程](system/workflows/report-production.md)验收。
 
 Project 可以随具体研究问题、阶段性数据处理结果、证据比较任务或写作目标进入工作流，不必等待固定时间点或全部数据处理完成。
 
-现阶段 Skill 只承担证据型知识问答入口。ingest、reflect、lint 等流程继续使用现有 workflow，等真实使用稳定后再决定是否封装；未来写作 Skill 不在当前阶段创建。
+研究过程中可按需调用[专业技能](.agents/skills/research-go/resources.md)、文献留档、数据分析和写作工具。`documents-qa` 检查文档格式，物理判断由原件、误差、竞争解释与反证支持。
 
 ## 7. 会话记忆和版本保护
 
@@ -341,16 +331,7 @@ Project 可以随具体研究问题、阶段性数据处理结果、证据比较
 
 每次还必须判断本指南是否需要更新。
 
-Git 只管理 Markdown、规则和小型文本资产。PDF、数据和个人材料默认不进入普通 Git 历史；它们由 Zotero、原始存储和备份负责。
-
-公开主远端仓库为 [Gitee `chx6/silicon_graduate`](https://gitee.com/chx6/silicon_graduate)。GitHub 若存在仅作为 Gitee 镜像，不作为本库维护或 CI 入口。本地 `origin` 应指向：
-
-```bash
-git remote set-url origin https://gitee.com/chx6/silicon_graduate
-git push -u origin main
-```
-
-若 `git remote -v` 已显示 `origin`，不要重复执行 `remote add`。未发表内容、合作材料、审稿材料、个人数据和敏感原始材料应继续留在被忽略的私有目录，不进入公开远端。
+材料可见性和 Git 跟踪范围见[路径契约](system/path-contract.md)。Gitee 是维护远端 `origin`。只有通过检查的任务文件才能发布。按照下方步骤发布普通提交，架构版本另核对注释标签指向。
 
 ### Push 前检查
 
@@ -404,7 +385,7 @@ python3 system/scripts/wiki_lint.py --staged --fail-on warning
 python3 system/scripts/wiki_lint.py --full --format json --output outputs/lint-report.json
 ```
 
-自动 lint 不判断“某带是否真的属于 wobbling/chiral”这类科学结论，也不会自动合并或改写页面。维护远端为 Gitee，GitHub 镜像不运行本库维护工作流；由于 PDF 不进入公开远端，云端缺少 PDF 时只报告 warning；完整哈希核验应在本机运行。
+能带的物理指认要回到原件、观测条件和竞争解释。完整归档核验需要可访问的原件和报告回执，缺档或哈希不符会阻止通过。维护与发布使用 Gitee，GitHub 仅作镜像。
 
 `GOVERNANCE` 行列出结构缺口。缺 locator 或 `claim_kind` 为 error，缺 citation key 为 warning。旧页面和主张的审核计数仅供追溯，不能据此生成核验队列。Codex 按原始证据评定 `confidence`，包括 `high` 在内的所有等级均可省略确认人和日期。
 

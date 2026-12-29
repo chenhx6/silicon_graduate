@@ -12,16 +12,18 @@ from pathlib import Path
 
 if __package__:
     from .literature_learning import file_hash
-    from .research_discovery import expertise, frontier, project_links, short_question
+    from .research_discovery import expertise, frontier, project_links, question_topic
     from .research_loop import advance, decide, positive, start, validate
     from .research_review import screen_table
-    from .wiki_research_cycle import BLOCK, load_records
+    from .wiki_lint import release_metadata
+    from .wiki_research_cycle import BLOCK, SCHEMA, load_records
 else:
     from literature_learning import file_hash
-    from research_discovery import expertise, frontier, project_links, short_question
+    from research_discovery import expertise, frontier, project_links, question_topic
     from research_loop import advance, decide, positive, start, validate
     from research_review import screen_table
-    from wiki_research_cycle import BLOCK, load_records
+    from wiki_lint import release_metadata
+    from wiki_research_cycle import BLOCK, SCHEMA, load_records
 
 
 READABLE = {"knowledge", "outputs", "tmp", "system"}
@@ -253,13 +255,14 @@ def _discover(root, args):
     report = frontier(pages, args.topic, args.limit, args.offset)
     subject = args.topic
     if not subject and report["candidates"]:
-        subject = short_question(report["candidates"][0]["text"])
+        subject = question_topic(report["candidates"][0]["text"])
     report["expertise"] = expertise(root, subject)
     return report
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", action="store_true", help="show the installed Wiki release and record schema")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     commands = parser.add_subparsers(dest="command")
     discover = commands.add_parser("frontier", help="scan open questions and selected knowledge pages")
@@ -282,6 +285,14 @@ def main(argv=None):
             command.add_argument("event", help="tmp JSON path or - for stdin")
             command.add_argument("--preview", action="store_true", help="validate without writing")
     args = parser.parse_args(argv)
+    if args.version:
+        citation = Path(__file__).resolve().parents[2] / "CITATION.cff"
+        try:
+            version, _ = release_metadata(citation.read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError) as exc:
+            parser.error(f"cannot read Wiki release: {exc}")
+        print(f"Research Go V{version} ({SCHEMA})")
+        return 0
     root = args.root.resolve()
     try:
         if not args.command or args.command == "frontier":

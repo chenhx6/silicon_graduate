@@ -23,9 +23,8 @@ with its DOI, arXiv ID or title. For an authorized ingest, pass the changed sour
 
 1. Choose a stable `raw/` destination before downloading or generating a
    source-dependent artifact.
-   - Papers: `raw/papers/gpt/learning-daily/<date>-<topic>/`
-   - On-demand answer or paper-review acquisition: `raw/papers/gpt/query/<date>-<topic>/`.
-     This is separate from the `learning-daily/` directory reserved for the 30-day study plan.
+   - Open research, questions and writing use `raw/papers/gpt/query/YYYYMMDD-<topic>/`.
+     Historical course papers stay under `learning-daily/`.
    - Theses: `raw/theses/gpt/learning-daily/<date>-<topic>/`
    - Imported notes and reports: `raw/notes/gpt/learning-daily/` and `raw/reports/gpt/learning-daily/`.
    - Figures and their companion web snapshots: `raw/figures/gpt/learning-daily/<date>-<topic>/`.

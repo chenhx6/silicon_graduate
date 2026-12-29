@@ -1,5 +1,5 @@
 interface:
-  display_name: "硅基研究生 V3.1 · 开放科研探索"
+  display_name: "硅基研究生 V3.2 · 开放科研探索"
   short_description: "调用核结构专著、文献原件、既有发现与谱学程序，自主选题并检验竞争解释"
   default_prompt: "$research-go"
 policy:

@@ -36,7 +36,7 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 python3 system/scripts/wiki_automation_preflight.py --lint -- PATH ...
 ```
 
-第二种适合补入被 Git 忽略的清单，列齐任务路径。`--changed` 选择 Git 可见的全部变动。`--capabilities-only` 供启动时检查环境、受保护 BibTeX 和 Git 写入能力。`--full --lint` 用于明确的全库审计。`clean_knowledge_eol_dirty.py --dry-run` 只在专门处理行尾时使用。
+第二种适合补入被 Git 忽略的清单，列齐任务路径。`--changed` 选择 Git 可见的全部变动。`--capabilities-only` 供启动时检查环境、受保护 BibTeX 和 Git 写入能力。`--full --lint` 用于明确的全库审计。改动发布入口时，`--staged --lint` 直接核对暂存区的 `CITATION.cff`、版本显示、架构索引和正式记录。见[检查流程](../workflows/lint.md)。`clean_knowledge_eol_dirty.py --dry-run` 只在专门处理行尾时使用。
 
 授权摄入用 `python3 system/scripts/wiki_refresh.py reconcile --maintain-bib -- PATH ...` 合并维护目标知识页、原件、清单和书目。`notify` 仅登记待办。命令行 `reconcile` 省略路径时展示待办数量，显式 `--pending` 处理积压，`--qmd` 请求集合和向量更新，`--full` 才发现全库变化、重建馆藏。
 
@@ -57,7 +57,7 @@ Git 忽略的清单可显式传入。合并预检已经覆盖相同版本的归�
 
 Codex 的[文档钩子](../../.codex/hooks.json)记录回合开始时的文档版本，结束时只检查内容发生变化的 Markdown 和 TeX。重点为表格竖线、错列、公式渲染和乱码。`tmp/documents-qa/hooks/` 保存本地对照缓存及诊断。含公式的 Markdown 可显式运行 `python3 system/scripts/documents_qa.py --render PATH`。详见[增量规则](../../.agents/skills/documents-qa/references/qa-rules.md)。
 
-研究材料归档门由 `wiki_archive_gate.py` 提供。创建或修改
+研究材料归档门由 `wiki_archive_gate.py` 提供。全库模式并行核对来源与独立清单，按路径顺序汇总，单次运行只复用同一版本的哈希。历史定位按[归档约定](../workflows/research-archive.md)核验。创建或修改
 `knowledge/sources/` 页面、下载论文/学位论文、保存网页图片或登记私有数据时，
 必须让 source 页的 `raw_file` 指向仓库内材料；单文件同时填写 `raw_sha256`，集合
 使用 `raw/figures/gpt/learning-daily/<date>-<topic>/manifest.json` 登记每个文件的
@@ -68,7 +68,7 @@ python3 system/scripts/wiki_archive_gate.py check --root . -- path/to/source.md 
 python3 system/scripts/wiki_archive_gate.py check --root . --full
 ```
 
-日常核对任务涉及的来源、清单及其直接依赖。`archive_required: true` 登记持续留档责任。全库审计才使用 `--full` 核对全部历史来源和学习清单。缺档须记录真实获取边界。
+日常核对任务涉及的来源、清单及其直接依赖。`archive_required: true` 登记持续留档责任。全库审计才使用 `--full` 核对所有来源、历史学习清单和 `gpt/query/` 清单，覆盖已留档但尚未形成来源页的材料。缺档须记录真实获取边界。
 旧下载器回执单列为 `legacy_receipts_not_archive_validated`，不算通过新清单检查；
 新清单使用 `archive_type: research-archive-v1`。详见 `system/workflows/research-archive.md`。
 
@@ -85,7 +85,9 @@ python3 system/scripts/wiki_farmer.py status --root .
 python3 system/scripts/wiki_farmer.py stop --root .
 ```
 
-## Docker 内每日学习调度器
+## Docker 内每日学习调度器（历史兼容）
+
+以下每日学习与延期命令仅用于[旧课程追溯](../archives/30-day-learning-20261115.md)。V3 的任务恢复走[开放科研循环](#可选研究循环记录检查)，发布按[检查清单](../../check.md)独立执行。
 
 每日学习不依赖宿主机任务计划。容器启动入口会拉起以下常驻进程；需要检查
 下一次触发时间时，在容器内运行：
@@ -254,7 +256,7 @@ Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就�
 （例如completed为空、partial为[19,20]）。这不推进学分或next_day_index；
 跳卡、第三张partial或Day+2仍被拒绝。正式19完成后改为completed[19]/partial[20]。
 
-## 活动学习run的显式延期与一次收束
+## 旧课程的显式延期与一次收束（历史兼容）
 
 默认次日15:00及正常16:00 schedule不变。当前用户明确延期时，使用同run/session、SHA绑定的user override sidecar和原run完整快照；保留原`overnight_until`/`closeout_window_ends_at`，另设effective字段。`wiki_learning_deadline.py`共用解析身份/原快照/授权/绝对时区时间，runner resume/finalize及clock使用同一结果。活动receipt上的`--until`不得静默替换历史；本次用户延期不成为全局默认。
 
@@ -268,11 +270,11 @@ Day19 的旧 `day19_execute_closeout.py` 已退役，不能据其旧“100%就�
 
 ## 可选研究循环记录检查
 
-V3.1 的 `python3 system/scripts/wiki_research_go.py` 默认只读扫描问题和直接关联项目。`frontier --topic 关键词` 收窄线索。选题和轮次结果中的 `expertise` 取自[专业能力索引](../../.agents/skills/research-go/resources.md)，列出可回查的知识页、技能、计算命令与适用条件。实际研究仍需统一查询与原件核验。`screen 表.csv` 逐行核对声明区间，`plan RECORD` 回放判据、在途动作与证据身份。`advance RECORD EVENT` 核对版本后更新一份记录，可加 `--preview` 预演。字段、路径、协作与恢复见[轮次手册](../../.agents/skills/research-go/rounds.md)。调用脚本不能授予 L4 权限。
+[V3.2 架构](../architecture-updates/2026-12-29-open-ended-research.md)的版本查询为 `python3 system/scripts/wiki_research_go.py --version`，同时显示 Wiki 版本和研究记录格式。省略参数时只读扫描问题和直接关联项目。`frontier --topic 关键词` 收窄线索。选题和轮次结果中的 `expertise` 取自[专业能力索引](../../.agents/skills/research-go/resources.md)，列出可回查的知识页、技能、计算命令与适用条件。实际研究仍需统一查询与原件核验。`screen 表.csv` 逐行核对声明区间，`plan RECORD` 回放判据、在途动作与证据身份。`advance RECORD EVENT` 核对版本后更新一份记录，可加 `--preview` 预演。字段、路径、协作与恢复见[轮次手册](../../.agents/skills/research-go/rounds.md)。调用脚本不能授予 L4 权限。
 
 `python3 system/scripts/wiki_research_cycle.py --root . knowledge/methods/evidence-driven-research-cycle.md` 检查 Markdown 中的 `research-cycle` JSON 或直接 JSON。输入限定本仓库 knowledge/outputs/system/tmp 内；拒绝符号链接越界。检查计划/执行、假设树、失败条件、声明的证据谱系、灵敏度以及开发/确认和评测器的一致性。不执行 action、不读 raw、不验证声明哈希对应的实际字节，也不替代科学审计。
 
-回归：`python3 -m unittest system.tests.test_research_cycle`。其中包含普通仓库与 linked worktree 的 Git 元数据预检；`wiki_automation_preflight.py` 用 Git 原生命令解析 admin/common 目录后完成写入探针。
+科研回归运行 `python3 -m unittest system.tests.test_research_release system.tests.test_open_research system.tests.test_research_go system.tests.test_research_cycle system.tests.test_agent_ops`。其中包含普通仓库与 linked worktree 的 Git 元数据预检；`wiki_automation_preflight.py` 用 Git 原生命令解析 admin/common 目录后完成写入探针。
 
 
 ## 报告契约与交付核验

@@ -2,7 +2,7 @@
 type: system-workflow
 graph-excluded: true
 operation: query
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 # QUERY：知识库查询流程
@@ -15,6 +15,8 @@ updated: 2026-12-16
 - 区分用户是在问实验事实、文献观点、领域共识，还是要求我们的综合判断。
 
 ### 1.1 任务路由
+
+用户显式执行 `$research-go` 或恢复已授权探索时，接入[开放探索入口](autonomous-research.md#开放探索入口)。统一查询负责核实原件和反例，[轮次手册](../../.agents/skills/research-go/rounds.md)负责选择行动与恢复。仅问一个事实、讨论或维护命令时遵循当前请求。
 
 科研问题先复用 Wiki。这个顺序也适用于实现代码、调试、做图、写稿、审稿、交接后续研时遇到的首次物理判断。简单问题可直接读已知位置，其他问题从下面的入口开始。
 

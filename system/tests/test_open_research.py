@@ -238,6 +238,21 @@ class LoopTests(unittest.TestCase):
         self.assertIsNone(final["pending"])
         self.assertEqual(len(final["review"]["rounds"]), 1)
 
+    def test_default_entry_uses_scope_for_reading_without_leaking_the_historical_answer(self):
+        guide = Path(".agents/skills/research-go/resources.md")
+        (self.root / guide).parent.mkdir(parents=True)
+        (self.root / guide).write_bytes((ROOT / guide).read_bytes())
+        question = "两种状态标签能否解释原文差异？"
+        context = "旧答案涉及 RIBLL。（opened 2026-10-10；scope: a130/chirality/selection-rule；sources: [[82Kr]]）"
+        (self.root / "knowledge/questions.md").write_text("- [ ] " + question + context, encoding="utf-8")
+        report = self.run_cli()
+        topics = {h["topic"] for h in report["expertise"]}
+        self.assertEqual(topics, {"基础与电磁算符", "手征与多重双带", "相邻核素与跨区迁移"})
+        self.assertEqual({task["question"] for task in report["generation_tasks"]}, {question})
+        self.assertEqual(report["candidates"][0]["text"], question + context)
+        explicit = self.run_cli("frontier", "--topic", "状态标签")
+        self.assertEqual(explicit["expertise"], [])
+
     def test_expertise_follows_current_route_without_overriding_the_queue(self):
         path = Path(".agents/skills/research-go/resources.md")
         (self.root / path).parent.mkdir(parents=True)

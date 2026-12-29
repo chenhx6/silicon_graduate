@@ -1,7 +1,7 @@
 ---
 type: system-workflow
 graph-excluded: true
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 # 文献检索与访问配置
@@ -33,7 +33,7 @@ args = ["<wiki>/system/scripts/run_paper_search_mcp.py", "<paper-search-install>
   本地预查；外部发现具体 DOI/题名后、下载前再核对，复用已验证原件。索引不完整
   或外部 403 不证明本地无全文；本地不足再沿用下列外部路由，get-paper 接口保持不变。
 
-- 核结构文献仍先用 `nature-academic-search` 查询 Crossref/arXiv；需要 WoS 收录信息、引用计数或补充检索时，使用 `paper-search-nodejs.search_webofscience`，默认 `apiProduct: "starter"`。
+- 核结构文献可用 `nature-academic-search` 查询 Crossref 和 arXiv，也可通过项目内的 [get-paper](../../.agents/skills/get-paper/SKILL.md) 检索、拉取与核对版本。需要 WoS 收录信息、引用计数或补充检索时，先核实运行环境已加载 `paper-search-nodejs.search_webofscience`，默认 `apiProduct: "starter"`。缺少外部启动器时直接使用可用的文献入口，另记 WoS 覆盖缺口。
 - 示例参数：`{"query":"DO=10.1103/PhysRevC.100.024314","maxResults":1,"apiProduct":"starter","discoverAccess":false}`。不要把密钥放入工具参数。
 - 引用计数记录数据库、查询时间和论文 DOI/UID；不同库计数不直接合并。Starter 的检索及计数不代表拥有完整引文关系权限。
 - Expanded API 未订阅，不可用；不要调用 Expanded endpoint 或 `get_webofscience_related_records`。
@@ -85,16 +85,14 @@ python3 system/scripts/personal_api_preflight.py
 的识别性 `User-Agent`；这避免默认 Python 客户端指纹被站点边缘防护拦截。该预检只
 证明当前凭据和接口在本次运行中可用，不代表全文权限、长期配额或任意查询都已授权。
 
-## Paper Search 下载目录（2026-10-26 修正）
+## Paper Search 下载目录
 
-该插件的路径校验使用相对当前工作目录的 `./downloads`，仅设置 `DEFAULT_DOWNLOAD_PATH` 不生效。原启动器切换到安装目录，导致 Wiki 内的 `savePath` 被判越界。
+插件对下载目录的限制随安装版本和启动器而定。启用前核实启动器实际存在、能识别工作目录设置，并以执行结果检查 `savePath`。
 
-本机 `launch_mcp.py` 现从包装器的 `WIKI_PAPER_SEARCH_WORKDIR` 读取工作目录（本项目为 `raw/papers/gpt/learning-daily`），按具体 `YYYYMMDD-DAYn-topic` 或 `YYYYMMDD-PREPLAN-topic` 创建归档目录；不再使用 `_incoming` 或 `_incoming/downloads`。
-
-调用时直接使用 `savePath: "/workspace/wiki/raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/"` 或对应的 notes/theses/data/reports 归档目录。`tmp/day23-originals/...`、`_incoming` 和仓库外路径仍不属于允许目录；路径及符号链接越界检查保留。每次使用独立日期/日卡目录，核验后即归档，避免重复目录和散放文件。
+包装器将 `WIKI_PAPER_SEARCH_WORKDIR` 指向仓库内的 `raw/papers/gpt/query`。按主题将 `savePath` 定位到该目录下的 `YYYYMMDD-<topic>/`，先复用已有同版文件，再核对实际下载路径、首页、题名、标识与哈希。旧课程 `learning-daily/` 保留历史原件。
 
 ## 全文访问与归档
 
-`daily-learning` 的用户长期授权已包含应读正文、SI和必要附件/数据/代码等资源；默认自主获取并核验，不再询问是否下载或是否需要SI。下载器要求SI flag时直接用 `--si`；这是已重申的每日学习规则，见 [continuous learning](continuous-learning.md#每日学习的资源获取默认) 与 `system/memory.md`，覆盖外部skill的通用SI询问步骤。
+开放探索根据[本次任务范围和数据授权](autonomous-research.md#开放探索入口)自主查找正文、补充材料及必要的数据和代码。关键输入或方法仅见于补件时，使用可用下载器的附件选项并核对实际取得物。只取得题录、摘要或失败响应时注明访问边界。旧课程的资源约定见[历史归档](../archives/30-day-learning-20261115.md)。
 
-WoS 用于发现文献、书目核对和授权范围内的引文信息，不提供出版商全文访问授权。取得 DOI/出版商链接后按既有 Nature-first 流程补查 Scholar，使用 `nature-downloader` 获取公开或已有授权的全文。候选 PDF 直接在 `raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/` 核对身份和哈希；notes/theses/data/reports 使用对应的 `raw/<type>/gpt/learning-daily/` 归档。去凭据获取记录保存到 `outputs/literature-acquisition/`。科学结论仍回到原文和 `knowledge/sources/`。
+WoS 用于发现文献、书目核对和授权范围内的引文信息，不提供出版商全文访问授权。取得 DOI/出版商链接后按既有 Nature-first 流程补查 Scholar，使用 `nature-downloader` 获取公开或已有授权的全文。按[研究材料留档](research-archive.md)核验候选 PDF 和关联原件。去凭据获取记录保存到 `outputs/literature-acquisition/`。科学结论仍回到原文和 `knowledge/sources/`。

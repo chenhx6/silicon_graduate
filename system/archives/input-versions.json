@@ -20,5 +20,25 @@
       "d525fe969570190cd588f8d55326214112012fcc2b7af83501195d1aa4338239": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261227/previous-1.2.0/main.pdf",
       "2080e662bbc4166559d777af515c3a08189e40fc247fa605f0afb94b136aa990": "raw/writing/pado/20261224_submitted_v2/material/formula/verification/20261228/previous-1.3.0/main.pdf"
     }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/20261219-plan.md": {
+    "current_sha256": "a36c131afc8edec4353ea43f490ac3f76caffdc6b212658ce460c0504f9e0848",
+    "prefix_bytes": {
+      "9197309d560e6e08ce74ddf8d28bfb1dd6b4783dd57b00f1465d5cf4cf577482": 3974
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report-v1.1.pdf": {
+    "current_sha256": "a3e70cc5854e26b21b617d00dcceac0e9bb49145ef157c5502b2bd9426da9ed5",
+    "relocated_to": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/reports/study_20261219/report.pdf"
+  },
+  "raw/writing/pado/20261029_review_v1/polarization_delta_collection_20261119_final.xlsx": {
+    "current_sha256": "2e814e085a35d1fd91dcc606efd4e097a28210b439a9a1ab79794350377eb48b",
+    "snapshots": {
+      "4f6b2877ca0eeb39506e9d32457ca9c8b829afd657d3ef9de0151b41e593d125": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/experiment/before_20261224/polarization_delta_collection_20261119_final.xlsx"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226/index.html": {
+    "current_sha256": "b96dcecdc5ce5bdcf949b3fe144d5e3ff863ee3ccb166f1e3edeeedf98d4306f",
+    "relocated_to": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226_sigma_i_2/index.html"
   }
 }

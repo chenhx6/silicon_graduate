@@ -3,7 +3,7 @@ type: source
 title: "Joshi et al. 2026 — 97,99Mo反磁转动可能性（元数据边界）"
 aliases: [joshi-2026-97-99mo-amr-metadata]
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-29
 status: ai-draft
 review_status: unreviewed
 source_type: bibliographic-metadata
@@ -16,7 +16,10 @@ doi: "10.1142/S0218301326500552"
 citation_key: joshi_2026_97_99mo_amr_metadata
 citation_key_origin: crossref
 citation_key_verified: 2026-10-29
-canonical_source: "doi:10.1142/S0218301326500552"
+canonical_source: "Crossref:works/10.1142/S0218301326500552 (2026-10-29 metadata)"
+doi_scope: related-research-article
+archive_required: true
+raw_storage_status: archived-local
 raw_file: "raw/papers/gpt/learning-daily/20261028-DAY26-octupole-correlation-e1-e3-magnetic-rotation/s0218301326500552.crossref.json"
 raw_sha256: "2de7bdd4542b1c35a3f8d3263a3ea1c1b730d347b8451ecb3f80a743f83603c5"
 nuclei: [97Mo, 99Mo]
@@ -37,7 +40,7 @@ Crossref记录确认2026年出版物题名涉及97Mo和99Mo的“possible antima
 
 ## Bibliographic Record
 
-Crossref原始JSON保存在frontmatter raw_file，身份字段已核验。
+2026-12-29 核实本页原件为 Crossref JSON，DOI 指向所描述的论文。后续 [[joshi-2026-97-99mo-amr-fulltext-boundary]] 的 INSPIRE 题录和摘要与本页属于同一工作，全文可用性仍按该页记录。
 
 ## Scope and Reading Depth
 

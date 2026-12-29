@@ -15,7 +15,7 @@
 
 ## 2. What this Wiki is / 这个 Wiki 是什么
 
-当前 Wiki 是证据型知识问答库、研究辅助库和证据导航系统。它用于：
+硅基研究生 V3.2 提供证据问答、研究学习和开放式科研探索。[架构记录](system/architecture-updates/2026-12-29-open-ended-research.md)说明调用关系、版本兼容与验证方式。常用工作包括以下几类。
 
 - 从已有知识页定位概念、判据、核素、能带和文献；
 - 追踪一条主张来自哪篇论文、哪个位置；
@@ -41,7 +41,7 @@
 
 | 层级或页面 | 作用 |
 | --- | --- |
-| `raw/` | 原始论文、笔记、数据和图片；默认由用户管理，只有 `raw/papers/gpt/**` 与 `raw/zotero/gpt.bib` 是已授权的 Agent 文献入口 |
+| `raw/` | 原始论文、数据、代码、手稿和束流申请。来源获取、书目和可公开材料按[路径契约](system/path-contract.md)处理 |
 | `knowledge/` | 从来源中整理出的可检索、可交叉引用知识层 |
 | `outputs/` | 日报、周报、审计、paper card、L3/L4 报告、运行回执、调度状态和 `outputs/plans/` 任务计划书；不是长期知识层 |
 | `system/` | 规则、workflow、schema、prompt、template、脚本、测试、handoff、log 和 queue |
@@ -145,7 +145,7 @@ Wiki 直接支持的事实或判断，会把已实际读取并核实的链接紧
 
 不要把聊天内容或整批未读文献机械倒入 knowledge。新文献应先检查重复、书目信息、citation key 和原始文件定位。
 
-Agent 主动查找文献时采用 Nature-first 路由：先调用 `nature-academic-search`，低能核结构默认并行查询 CrossRef 与 arXiv并按 DOI、题名和第一作者去重；随后必须补查 Google Scholar，无法访问时再用学术镜像。Scholar 或镜像提供的 PDF 直接进入 `raw/papers/gpt/learning-daily/YYYYMMDD-DAYn-topic/` 或 `YYYYMMDD-PREPLAN-topic/`；普通问答、投稿核查或论文写作临时补齐的来源进入 `raw/papers/gpt/query/YYYYMMDD-<topic>/`。notes/theses/data/reports 使用对应的 `raw/<type>/gpt/learning-daily/`。只有文件签名、页数、首页题名、作者、年份、DOI、SHA-256 和全库重复检查均通过，才完成归档，并把完整核对后的 BibTeX 追加到 `raw/zotero/gpt.bib`。`raw/zotero/wiki-inbox.bib` 始终由用户/Zotero 管理，Agent 不得修改或暂存。未来专题候选来源在 manifest 中追加 `learning_candidate`、`learning_topic` 和 `collection_reason`，后续按主题规模组织集中学习；候选标记不等于全文已读、人工审核或知识晋升。每次获取的去凭据记录保存在 `outputs/literature-acquisition/<run-id>.json`，下载、校验、BibTeX 与 ingest 使用独立状态。
+先查[本地馆藏](system/workflows/local-literature-archive.md)和实时来源，再按[文献访问流程](system/workflows/literature-access.md)查新。开放探索的论文保存在 `raw/papers/gpt/query/YYYYMMDD-<topic>/`，按[归档规范](system/workflows/research-archive.md)核对全篇、勘误和附件。公开书目由 `raw/zotero/wiki-auto-generated.bib` 增量维护。
 
 APS/PRC 或 Google Scholar 出现 Turnstile、图片验证码、QR、OTP、登录或反复安全验证时，Codex 保留原标签页并交给用户处理，不循环重试。这里的“禁用浏览器原生 Download”只禁止无法指定路径、会默认写入 Wiki 外 Downloads 的下载方式，不是禁止下载：`nature-downloader`、命令行下载器、browser-context downloader 或可靠的“另存为 Wiki 路径”均可使用。用户若手工下载到外部目录，Agent 只能读取并复制到 Wiki，不得移动、删除或清理外部原文件。
 
@@ -241,7 +241,7 @@ Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、�
 
 ## 10. How to prepare for writing / 如何为写作准备
 
-未来写作 Skill 可基于 source、synthesis、project、citation key、数据处理结果和可追溯的科学结论辅助：
+按写作任务调取 source、synthesis、project、citation key 和数据处理结果，形成以下材料。
 
 - literature review 或 background 草稿；
 - related-work 比较；
@@ -249,11 +249,11 @@ Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、�
 - 创新点候选梳理；
 - 引用候选和缺失证据清单。
 
-当前只预留接口，不创建写作 Skill。普通讨论和早期草稿可以先基于现有证据工作，并明确区分直接事实、作者解释、模型结果、跨来源综合和暂时推断；论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时，再执行 `system/paper-evidence-gate.md`，逐项检查 source、locator、claim kind、citation key、证据独立性、误差、适用条件、反证、竞争解释及 synthesis 是否被误当成原始来源。普通争议讨论本身不自动进入 strict mode。
+依据[报告生产](system/workflows/report-production.md)与[文档核验](.agents/skills/documents-qa/SKILL.md)完成交付。普通讨论和早期草稿可以先基于现有证据工作，并明确区分直接事实、作者解释、模型结果、跨来源综合和暂时推断；论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认时，再执行 `system/paper-evidence-gate.md`，逐项检查 source、locator、claim kind、citation key、证据独立性、误差、适用条件、反证、竞争解释及 synthesis 是否被误当成原始来源。普通争议讨论本身不自动进入 strict mode。
 
 ## 11. How to use Skills / 如何使用 Skill
 
-硅基研究生 V3.1 的开放科研入口为 `$research-go`，可附研究范围和截止时间。调用示例见[一键启动](USER_GUIDE.md#一键启动开放科研探索)。总控按[轮次手册](.agents/skills/research-go/rounds.md)从候选到验证逐步推进。交接会标明原记录和在途任务。检查已有记录可运行 `python3 system/scripts/wiki_research_go.py plan 项目页路径`。历史卡的检验条件不全时只回放，按需要增加可检验的子路线。
+硅基研究生 V3.2 的开放科研入口为 `$research-go`，可附研究范围和截止时间。调用示例见[一键启动](USER_GUIDE.md#一键启动开放科研探索)。总控按[轮次手册](.agents/skills/research-go/rounds.md)从候选到验证逐步推进。交接会标明原记录和在途任务。检查已有记录可运行 `python3 system/scripts/wiki_research_go.py plan 项目页路径`。历史卡的检验条件不全时只回放，按需要增加可检验的子路线。
 
 当前 repo 级 `$wiki-evidence-query` 用于证据型知识问答：
 
@@ -262,11 +262,11 @@ Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、�
 - 给出来源、locator 和证据缺口；
 - 默认只读，不自动修改 Wiki。
 
-论文摄入、综合、lint 和写作目前继续使用已有 workflow 与规则文件。等真实流程稳定后，再评估 ingest、reflect、lint 或 writing Skill，避免过早固化尚未验证的流程。
+`$wiki-research` 提供假设和最小检验的研究方法。`$research-go` 调用这些方法组织持续探索。按[专业能力索引](.agents/skills/research-go/resources.md)回读专著、项目和失败案例。已有记录先核查输入版本、在途作业和停止条件。一次普通问答、文献摄入或写作任务仍沿原工作流处理。
 
 ### QMD 与 Skill 的关系
 
-QMD 是 `$wiki-evidence-query` 和普通查询流程可自动调用的底层检索工具，不是另一个知识库，也不需要用户在每条问题中点名。当前 `nuclear-knowledge` collection 只索引 `knowledge/**/*.md`；research notes 仍在同一 collection，但 ordinary Q&A 会按路径/type 排除。研究型任务使用 note 时必须同时回读其 grounded sources。索引数据库保存在被忽略的 `.qmd/`，模型保存在用户缓存，两者都不进入 Git。
+QMD 是 `$wiki-evidence-query` 和普通查询流程可自动调用的底层检索工具，不是另一个知识库，也不需要用户在每条问题中点名。当前 `nuclear-knowledge` collection 只索引 `knowledge/**/*.md`；research notes 仍在同一 collection，但 ordinary Q&A 会按路径/type 排除。研究型任务使用 note 时必须同时回读其 grounded sources。本地索引与模型缓存位置按运行环境核实。
 
 推荐分层：
 
@@ -276,15 +276,7 @@ QMD 是 `$wiki-evidence-query` 和普通查询流程可自动调用的底层检�
 4. 只有复杂、高价值综合才使用完整 `qmd query`；
 5. 所有候选都必须回读完整页面、source 和必要的 raw locator。
 
-维护命令（普通单篇摄入不强制每次运行 `embed`；deferred 时复盘说明原因和建议补跑时机）：
-
-```bash
-qmd.cmd status
-qmd.cmd update
-qmd.cmd embed -c nuclear-knowledge
-```
-
-模型缺失或损坏时才运行 `qmd pull`。不要运行 `qmd update --pull`，避免检索工具在用户存在未提交修改时隐式操作 Git。
+知识页按[查询和回写流程](system/workflows/query.md)维护，集中刷新时先查 `qmd collection show nuclear-knowledge`，再运行 `python3 system/scripts/wiki_refresh.py reconcile --qmd`，核对实际索引和向量状态。检索不可用时继续回读原件与实时知识页。
 
 ## 12. How to reduce ingest overhead without losing evidence quality / 如何减少 Codex 摄入固定开销而不牺牲证据质量
 

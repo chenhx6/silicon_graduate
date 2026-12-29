@@ -1,7 +1,7 @@
 ---
 type: system-memory
 graph-excluded: true
-updated: 2026-11-26
+updated: 2026-12-29
 ---
 
 # 长期记忆
@@ -50,28 +50,28 @@ updated: 2026-11-26
 - 不把 AI 对话本身当作长期记忆。
 - Obsidian 以仓库根目录 `/workspace/wiki` 为 vault，附件目录为 `raw/figures/`，已启用 Dataview。
 - Zotero 使用 `Wiki Inbox` + Better BibTeX 自动导出 `raw/zotero/wiki-inbox.bib`；Agent 对该文件只读。
-- QMD `2.5.3` 已配置为 `knowledge/**/*.md` 的本地候选检索层，collection 为 `nuclear-knowledge`；project-local `.qmd/` 为被 Git 忽略的可重建索引。Agent 自动按问题选择 direct read、`rg`/BM25、语义检索或完整 hybrid，并必须回读全文；QMD 不接管 Git。
+- 首次科学判断使用 `wiki_lookup.py find`，开放科研用 `--mode research`。QMD 是 `knowledge/**/*.md` 的可选候选检索层，collection 为 `nuclear-knowledge`。路径和就绪状态按实际环境核查。
 - Markdown 知识库使用 Gitee 仓库 `https://gitee.com/chx6/silicon_graduate` 作为唯一维护远端 `origin`。GitHub 若存在仅是 Gitee 镜像，不承担本库维护或 CI。未发表内容、合作材料、审稿材料、个人数据、敏感原始材料和 PDF 不得进入公开远端或普通 Git 历史。
 - 用户在仓库根目录维护 `PLAN.md`，用于宏观阶段计划、个人好奇心备忘和研究方向草稿；它由用户拥有，不是 cite-key 文献清单、执行日志或 Agent 可自由改写的任务列表。
 - `PLAN.md` 按任务条件读取并管理方向与优先级；`system/handoff.md` 管理最近执行事实与交接细节。无法分类的冲突必须询问用户。
 - 执行余量不足且任务无法稳定完成时进入 safe suspend：停止扩大范围、完成 Git 检查、写完整 handoff，并等待用户在额度刷新后发送“继续”；safe suspend 会暂停本轮 commit/push，若大量 diff 或恢复风险符合门槛，可创建本地 WIP checkpoint，但它不等于 review finalization 或科学发布门通过。
-- 当前系统为 Continuous Research-Learning v2（硅基研究生 V2），是面向低能核结构研究的 Human-in-the-loop research Wiki；普通摄入默认运行 L0–L2，高价值问题可进入 L3。用户对后续自主研学与 L4 研究的长期授权继续有效；L4 仍须按数据身份、可复现分析和失败检查校准结论。完整等级、状态、每周自测和人工关口只由 `system/workflows/autonomous-research.md` 维护；ordinary Q&A 保持轻量，Wiki 不是最终权威，也不保证文献完整性。
-- Review status 是核查元数据，不是检索、可见性、科学价值或知识资格门槛。高相关、高信息增益的未审核内容应主动呈现，并说明其可能贡献、review/source/locator 状态和核查路径；不机械罗列低相关内容。
+- 当前系统为[硅基研究生 V3.2 · 开放式科研探索](architecture-updates/2026-12-29-open-ended-research.md)。显式调用 `$research-go` 进入本次自主探索，无题时依据 PLAN 和活跃项目选题。研究者限定的题目、数据与时限优先。普通问答、明确的摄入或单次分析按各自流程处理。完整等级、授权与停止条件由[自治工作流](workflows/autonomous-research.md)维护。
+- 依据原件定位、来源独立性、误差、适用条件、竞争解释和反证决定主张与下一步。研究卡和假设树沿原项目或研究笔记保存，复用结果前核对输入身份与实际产物。
 - `human-reviewed` 不表示永久正确、完整或已穷尽文献知识；已审核内容仍可被质疑、重新核验、纠正和继续挖掘。页面整体 `unreviewed` 不妨碍针对具体 claim 完成直接来源核验。
 - Paper admission 由 Agent 按具体 claim、拟用措辞、直接证据和使用语境自主核验，不需要用户审核确认。普通研究和摄入由 Codex self-audit 完成；局部 claim 核验可更新对应证据状态，但不得写成 `human-reviewed`。针对论文与关键问答的核验由 Agent 自主执行，不触发人工审核门。
 - 多篇摄入批次可以在 Codex source self-audit 完成后 operationally close，不要求逐篇用户审核理论/综述；未完成的 source、理论或 analytical reconstruction 仍可保留 `unreviewed` / `needs_review: true`，但这些状态不作为用户待办或普通发布阻塞。需要论文措辞时，再按具体 claim 回到原文和适用条件。
 - Strict paper evidence mode 只用于论文或投稿核查、正式引用、直接来源或原文引文、精确 locator、关键科学 claim 确认；普通问答、研究讨论、探索性综合、早期草稿和一般争议讨论仍使用 ordinary mode。
 - Wiki 证据入口采用读取后核实的绝对文件行号链接，并在当前 Codex 客户端打开实时渲染可编辑视图；普通 Markdown 与 inline `code-comment` 均不能稳定强制只读审核界面。不得为改变界面而修改证据页、制造 fake/空白 diff 或创建临时 commit。
-- 仓库用 `.gitattributes` 固定 Markdown 和常用文本格式为 LF；editable evidence view 仍可能产生 LF/CRLF-only dirty state。统一清理入口是 `system/scripts/clean_knowledge_eol_dirty.py`，写任务第一次写入前、commit 前和 push 前运行；纯 read-only 问答不运行。脚本只清理可证明为 LF/CRLF 行尾格式差异的 worktree 修改，不忽略普通行尾空格、Markdown 双空格或 Tab，也不审批科学修改。不得使用 `git add .`。
+- `.gitattributes` 约定 Markdown 等文本使用 LF。日常先识别并保留已有改动，按任务路径显式暂存。全库行尾清理需要相应维护任务。
 - 文献摄入和科学内容修改默认由 Codex self-audit 后在当前 WIP 上 amend 为 final；科学 partial/stopped 只要证据边界和技术安全完整即可 final/push。等待用户问答裁决或论文写作核验时，再对具体 claim 处理。允许多个 pending WIP，但共享文件必须在写入前选择合并原 WIP、记录依赖或暂缓，不得静默重叠。每个 WIP/final commit 即使不 push 也必须完成 H3 post-commit reconciliation；仓库内以 branch + subject 指向当前 commit，禁止在 commit 自身包含的文件中记录自己的精确 hash，最终 hash 只进入任务回执。方案和验收已确认、无科学内容且检查通过的治理/框架/脚本任务可直接 final commit。
 - 2026-08-19 用户明确：本 Wiki 以单人、可追溯记录为主，Codex 默认不再自行创建任务分支；普通修改、WIP 记录和工具维护直接在 `main` 上小步提交。2026-09-10 用户进一步授予持续自主 commit/push 授权：普通 final、治理/工具修改和通过发布门的内容由 Codex 自行 commit/push；当前任务可用“不要 push”“只 commit”“只修改”覆盖。并行任务、危险迁移、远端禁止直推、需要隔离审查或其它无法安全直推的技术约束仍可例外；force push、历史重写、raw 覆盖、未隔离 hard P0 和独立的危险操作确认不在授权范围内。
 - 日常建设坚持一次摄入一篇论文，并在每次摄入后列出新增 claim、待审 claim、竞争解释和证据缺口。
-- Wiki 仓库内自有 Skill 包括 `.agents/skills/wiki-evidence-query` 证据型问答入口，以及用户于 2026-11-01 明确要求创建的 `.agents/skills/research-archive` 研究材料留档入口；ingest/reflect/lint 等其它流程继续使用 `system/workflows/`，不另建重复技能。
+- 证据定位用 `wiki-evidence-query`，科研方法用 `wiki-research`，文献获取与留档用 `local-literature-archive`、`get-paper` 和 `research-archive`。开放探索按[轮次手册](../.agents/skills/research-go/rounds.md)协调，专业提示见[本地索引](../.agents/skills/research-go/resources.md)。
 - Nature Skills 使用 `system/scripts/update_nature_skills.py` 跨平台维护：固定上游、目录白名单、SHA-256 staging、回退备份和 `--check-only`/`--rollback`/`--no-pull` 均由 Python 实现；Windows `.cmd` 仅作为启动器。这些外部 skills 是科研写作辅助层，不能覆盖 Wiki evidence policy、paper evidence gate、source/raw locator 复核和用户科学判断。
 - Nature Skills 的非 API 本机依赖已配置：下载/PDF、专利文档和 CNIPA Playwright Python 依赖已安装，Playwright Chromium 已就绪，Academic Search MCP 通过 `uv` 隔离环境全局注册并使用本机联系邮箱访问无需 key 的 PubMed/CrossRef/OpenAlex 路由。出版商、NCBI 和 Semantic Scholar API key 暂不申请、不配置；Scopus/ScienceDirect 等 key-dependent provider 保持按需禁用。机构入口与联系邮箱只保存在用户本机配置，不写入公开 Wiki 或 Git 历史。
-- Wiki 工作项目由 Docker 内的终端 Codex 接手，Docker 负责 sandbox 和完整仓库访问；`.codex/config.toml` 不声明项目 sandbox。raw 保护、科学证据规则、人工审核和不可逆操作确认仍有效，工作流不依赖桌面端 GUI。
-- 共有能力的 skill 优先进入 Docker 共享 skill 库 `/root/.agents/skills`，并保留固定来源、许可证和结构验证；项目专用 skill 留在项目的 `.agents/skills/`，不能把 Wiki 路径、运行状态、凭据或项目专用脚本未经通用化放进共享层。
-- Nature-first 文献入口固定为：先用 `nature-academic-search` 核对结构化元数据，再补查 Google Scholar 或学术镜像，候选下载交给 `nature-downloader`；Scholar/镜像发现的 PDF 先在 `raw/papers/gpt/query/YYYYMMDD-<topic>/` 校验并归档。已验证 PDF 不再保留在 `_incoming`，Agent BibTeX 只写 `raw/zotero/gpt.bib`，去凭据 manifest 写入 `outputs/literature-acquisition/`；`raw/zotero/wiki-inbox.bib` 始终保持用户/Zotero 管理和 Agent 只读。APS/PRC 或 Scholar 的真人验证由用户在原标签页完成。
+- 运行环境由使用者提供。研究授权与终端权限分别核实。原始材料保护、数据使用范围和不可逆操作的确认要求遵守 `AGENTS.md`。
+- 通用技能由共享库维护，Wiki 专用能力位于 `.agents/skills/`。共享层只接收可迁移的流程。项目数据、凭据和运行状态留在各自授权范围内。
+- 获取文献前按[本地馆藏](workflows/local-literature-archive.md)核对作品、版本和附件，再按[文献访问](workflows/literature-access.md)定向补查。公开条件和自动书目以[Zotero 约定](zotero-integration.md)为准。
 - 经典高自旋综述不能仅因年代较早而被笼统降级：通用术语、γ 探测基础和物理成因框架可继续作为有效背景；应分别核对后来发展的物理模式、具体装置性能和单核素证据。
 - 本仓库采用 bounded initiative：允许与当前任务直接相关的必要最小同步，禁止非必要顺手优化；脚本统一使用 Python 3，Git 由当前终端环境提供。
 - 中文科学页面中专业术语首次出现时保留英文名称或标准缩写；可能指向不同物理对象的简称必须写明具体对象，例如 two-band mixing 必须说明是哪两条带，避免后续查询只按中文词面误配。

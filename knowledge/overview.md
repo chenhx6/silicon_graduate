@@ -2,10 +2,19 @@
 type: system-overview
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-19
+updated: 2026-12-29
 ---
 
 # Knowledge Base Health Dashboard
+
+## 2026-12-29 · 硅基研究生 V3.2
+
+开放选题从 [[questions]] 和 [[evidence-driven-research-cycle]] 出发。先读同一次采集、同一核态或同一响应模型的既有检验，找仍能改变判断的观测。下列入口供比较和复核；后续各日期快照记录当时的工作状态。当前规则见[架构索引](../system/architecture-updates/README.md)。
+
+- **偏振与角比反演**。从 [[pado-article-20261220-source]] 的确定中心试验、[[pado-45-injection-20261226-source]] 的取向条件对照，接到 [[pado-experiment-20261224-source]] 和 [[wobbling-delta-selection-20261228-source]] 的逐线核验。偏振响应的历史方法边界见 [[rikovska-1985-polarization-response-boundary]]。
+- **谱带与门条件**。从 [[kr82-wobbling-energy-audit]] 比较参照定义，用 [[kr82-tw2-dco-constraints]] 和 [[kr82-digital-inga-response-transfer]] 核对角比与响应。平行上馈、历史衰变材料和邻近线污染分别见 [[kr82-qb2-parallel-feeds]]、[[kr82-historical-decay-primary-queue]] 和 [[au187-462-gate-test]]。
+- **寿命与实验谱系**。对照 [[corminboeuf-2000-110cd-structures-lifetimes]] 与 [[cd110-lifetime-source-lineage-and-spin-domain]]，辨认不同自旋区与采集的适用范围。评价记录查 [[ensdf-2007-104pd-adopted-topline]]，模型和摘要边界分查 [[chauhan-2025-100ru-amr-fulltext]] 与 [[joshi-2026-97-99mo-amr-fulltext-boundary]]。
+- **形状和可观测量**。从 [[gosia-yield-covariance-error-contract]] 的实验反演条件，对照 [[frauendorf-2026-tpsm-e2-matrix-elements]] 和 [[poves-2020-shape-fluctuation-limits]] 的模型、截断与迁移条件。
 
 ## 2026-12-19 集体运动的竞争解释
 

@@ -69,6 +69,58 @@ class ArchiveGateTests(unittest.TestCase):
         registry.write_text(json.dumps({artifact.relative_to(root).as_posix(): record}))
         self.assertFalse(check()["ok"])
 
+    def test_relocation_must_keep_the_old_bytes_and_stay_under_raw(self):
+        root = self.make_repo()
+        artifact, manifest = self.make_manifest(root)
+        moved = artifact.with_name("renamed.png")
+        artifact.rename(moved)
+        registry = root / "system/archives/input-versions.json"
+        registry.parent.mkdir(parents=True)
+        old = artifact.relative_to(root).as_posix()
+        current = moved.relative_to(root).as_posix()
+
+        def check(name, expected):
+            registry.write_text(json.dumps({old: {"relocated_to": name, "current_sha256": expected}}))
+            return run_check(root, [str(manifest)], full=False)["ok"]
+
+        original = sha256(moved)
+        self.assertTrue(check(current, original))
+        self.assertFalse(check(current, "a" * 64))
+        (root / "outside.png").write_bytes(moved.read_bytes())
+        self.assertFalse(check("raw/../outside.png", original))
+        artifact.write_bytes(b"unregistered")
+        self.assertFalse(check(current, original))
+        artifact.unlink()
+        moved.write_bytes(b"broken")
+        self.assertFalse(check(current, original))
+        self.assertFalse(check(current, sha256(moved)))
+
+    def test_append_only_markdown_requires_both_hashes_and_exact_size(self):
+        root = self.make_repo()
+        artifact, manifest = self.make_manifest(root)
+        plan = artifact.with_name("plan.md")
+        original = "研究计划\n".encode()
+        plan.write_bytes(original)
+        expected = sha256(plan)
+        data = json.loads(manifest.read_text())
+        key = plan.relative_to(root).as_posix()
+        data["files"][0].update(path=key, sha256=expected, size=len(original))
+        manifest.write_text(json.dumps(data))
+        plan.write_bytes(original + b"revision\n")
+        registry = root / "system/archives/input-versions.json"
+        registry.parent.mkdir(parents=True)
+
+        def check(current, length):
+            registry.write_text(json.dumps({key: {"current_sha256": current,
+                                                 "prefix_bytes": {expected: length}}}))
+            return run_check(root, [str(manifest)], full=False)["ok"]
+
+        self.assertFalse(check(sha256(plan), len(original) - 1))
+        self.assertFalse(check("0" * 64, len(original)))
+        self.assertTrue(check(sha256(plan), len(original)))
+        plan.write_bytes(b"!" + plan.read_bytes()[1:])
+        self.assertFalse(check(sha256(plan), len(original)))
+
     def test_source_hash_and_manifest_pass(self):
         root = self.make_repo()
         _, manifest = self.make_manifest(root)
@@ -306,6 +358,60 @@ class ArchiveGateTests(unittest.TestCase):
         self.assertEqual(full["legacy_receipts_not_archive_validated"], [str(receipt)])
         self.assertFalse(run_check(root, [str(receipt)], full=False)["ok"])
 
+    def test_full_audit_checks_unlinked_query_archives_and_old_v1_entries(self):
+        root = self.make_repo()
+        artifact, original = self.make_manifest(root)
+        query = root / "raw/papers/gpt/query/unlinked/manifest.json"
+        query.parent.mkdir(parents=True)
+        payload = json.loads(original.read_bytes())
+        payload["archive_type"] = "research-archive-v1"
+        payload["entries"] = payload.pop("files")
+        query.write_text(json.dumps(payload))
+        full = run_check(root, None, full=True)
+        self.assertTrue(full["ok"], full["failures"])
+        self.assertIn(str(query), full["checked_manifests"])
+        for key, value in (("sha256", "0" * 64), ("size", 99), ("url", "")):
+            with self.subTest(field=key):
+                item = dict(payload["entries"][0], **{key: value})
+                query.write_text(json.dumps(dict(payload, entries=[item])))
+                self.assertFalse(run_check(root, None, full=True)["ok"])
+        query.write_text(json.dumps(dict(payload, files=[])))
+        self.assertFalse(run_check(root, None, full=True)["ok"])
+        query.write_text(json.dumps(payload))
+        artifact.unlink()
+        self.assertIn(str(query), {f["manifest"] for f in run_check(root, None, full=True)["failures"]})
+
+    def test_query_acquisition_log_requires_a_matching_archive_and_valid_members(self):
+        root = self.make_repo()
+        artifact, original = self.make_manifest(root)
+        log = root / "raw/books/gpt/query/collection/manifest.json"
+        archive = log.parent / "archive-v1/manifest.json"
+        archive.parent.mkdir(parents=True)
+        log.write_text(json.dumps({"archive_type": "research-archive-v1", "items": [{"id": 1}]}))
+        self.assertFalse(run_check(root, None, full=True)["ok"])
+        archive.write_bytes(original.read_bytes())
+        self.assertFalse(run_check(root, None, full=True)["ok"])
+        data = json.loads(archive.read_bytes())
+        data["files"].append({"path": log.relative_to(root).as_posix(), "sha256": sha256(log),
+                              "size": log.stat().st_size, "source": "acquisition log"})
+        archive.write_text(json.dumps(data))
+        full = run_check(root, None, full=True)
+        self.assertTrue(full["ok"], full["failures"])
+        self.assertIn(str(archive), full["checked_manifests"])
+        self.assertEqual(full["legacy_receipts_not_archive_validated"], [str(log)])
+        self.assertFalse(run_check(root, [str(log)], full=False)["ok"])
+        page = root / "knowledge/sources/direct.md"
+        page.write_text(f"---\nraw_file: {log.relative_to(root)}\nraw_sha256: {sha256(log)}\n---\n")
+        self.assertFalse(run_check(root, None, full=True)["ok"])
+        page.unlink()
+        artifact.write_bytes(b"changed")
+        broken = run_check(root, None, full=True)
+        self.assertIn(str(archive), {f["manifest"] for f in broken["failures"]})
+        log.write_text(json.dumps({"records": []}))
+        changed = run_check(root, None, full=True)
+        self.assertNotIn(str(log), changed["legacy_receipts_not_archive_validated"])
+        self.assertFalse(changed["ok"])
+
     def test_explicit_manifest_is_not_expanded_twice(self):
         root = self.make_repo()
         artifact, manifest = self.make_manifest(root)
@@ -329,6 +435,41 @@ class ArchiveGateTests(unittest.TestCase):
             self.assertEqual(read.call_count, 2)
             batch_digest()(artifact)
             self.assertEqual(read.call_count, 3)
+
+    def test_full_audit_deduplicates_linked_and_discovered_manifests(self):
+        root = self.make_repo()
+        artifact, manifest = self.make_manifest(root)
+        other = root / "raw/notes/manifest.json"
+        other.parent.mkdir()
+        other.write_bytes(manifest.read_bytes())
+        source_dir = root / "knowledge/sources"
+        for name in ("a.md", "b.md"):
+            (source_dir / name).write_text(
+                f"---\nraw_file: {manifest.relative_to(root)}\nraw_sha256: {sha256(manifest)}\n"
+                f"extra_file: {other.relative_to(root)}\nextra_sha256: {sha256(other)}\n---\n"
+            )
+        with patch("system.scripts.wiki_archive_gate.sha256", wraps=sha256) as digest:
+            result = run_check(root, None, full=True)
+        self.assertTrue(result["ok"], result["failures"])
+        self.assertEqual(result["checked_manifests"], sorted([str(manifest), str(other)]))
+        self.assertCountEqual([c.args[0] for c in digest.call_args_list], [manifest, other, artifact])
+        artifact.write_bytes(b"broken")
+        repeated = run_check(root, None, full=True)
+        self.assertFalse(repeated["ok"])
+        self.assertEqual([f["manifest"] for f in repeated["failures"]], result["checked_manifests"])
+        self.assertTrue(all(f["kind"] == "hash" for f in repeated["failures"]))
+
+    def test_full_audit_retains_unreferenced_manifests_and_rejects_self_links(self):
+        root = self.make_repo()
+        _, manifest = self.make_manifest(root)
+        payload = json.loads(manifest.read_text())
+        payload["files"][0]["path"] = str(manifest.relative_to(root))
+        manifest.write_text(json.dumps(payload))
+        full = run_check(root, None, full=True)
+        scoped = run_check(root, [str(manifest)], full=False)
+        self.assertFalse(full["ok"])
+        self.assertIn("self-referencing", full["failures"][0]["error"])
+        self.assertEqual(full["failures"], scoped["failures"])
 
     def test_after_edit_cannot_pass_with_failed_archive_gate(self):
         root = self.make_repo()

@@ -20,7 +20,7 @@ from pathlib import Path
 import report_qa
 from wiki_scope import git_changes, task_paths
 from wiki_boundary_check import scan_boundary
-from wiki_archive_gate import all_manifests, archive_paths, batch_digest, manifest_kind, run_check as check_archives
+from wiki_archive_gate import archive_paths, batch_digest, run_check as check_archives
 from wiki_lint import run_lint
 
 
@@ -194,15 +194,12 @@ def main() -> int:
             selected = [name for name in selected if (root / name).exists()]
         digest = batch_digest()
         archive = check_archives(root, selected, full=args.full, digest=digest)
-        if args.full:
-            archive["legacy_receipts_not_archive_validated"] = [
-                str(path) for path in all_manifests(root) if manifest_kind(path) == "legacy-receipt"
-            ]
         result["archive_gate"] = archive
         if not archive["ok"]:
             raise ValueError(f"research archive gate failed: {archive['failure_count']} issue(s)")
         if args.lint:
-            lint = run_lint(root, root / "system/lint-config.json", paths=paths, full=args.full, digest=digest)
+            lint = run_lint(root, root / "system/lint-config.json", paths=paths, full=args.full,
+                            digest=digest, staged=args.staged)
             errors = [vars(issue) for issue in lint.issues if issue.severity == "error"]
             result["lint"] = {"pages": lint.pages, "counts": lint.counts, "errors": errors[:10]}
             if errors:

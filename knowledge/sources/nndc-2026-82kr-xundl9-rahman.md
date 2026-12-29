@@ -3,9 +3,9 @@ type: source
 title: "NNDC XUNDL-9 2026：⁸²Kr 76Ge(9Be,3nγ) 编译数据集"
 aliases: [82Kr XUNDL-9 2026RA03, NNDC 2026 82Kr Rahaman dataset]
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: 2026-12-29
 status: active
-source_type: evaluated-data-compilation
+source_type: unevaluated-data-compilation
 reading_depth: read
 title_original: "76Ge(9Be,3nγ):XUNDL-9"
 authors: ["H. Rahaman", "S. Rajbanshi", "A. Bisoi", "G. Manna", "R. Biswas", "S. Sen", "R. Palit", "S. Ali", "F. S. Babra", "R. Banik", "S. Bhattacharya", "S. Bhattacharyya", "P. Dey", "Md. S. R. Laskar", "G. Mukherjee", "S. Nandi", "H. Pai", "R. Santra", "T. Trivedi"]
@@ -14,13 +14,16 @@ year: 2026
 volume: "113"
 pages: "014309"
 doi: "10.1103/wwpf-ytv4"
-canonical_source: "https://doi.org/10.1103/wwpf-ytv4"
+canonical_source: "NNDC:82Kr:XUNDL-9:2026Ra03:2026-12"
+doi_scope: parent-research-article
+compiler: "E. A. McCutchan"
+compiled: "2026-10-27"
 citation_key: nndc_2026_82kr_xundl9_rahman
 language: en
 public: true
 identity_verified: true
 bibliography_verified: true
-bibliography_basis: "NNDC XUNDL-9 selected dataset header, DOI, author list and source publication cross-checked."
+bibliography_basis: "XUNDL PDF p.1 dataset header and keynumber. Journal metadata and DOI identify the parent paper."
 raw_file: "raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/xundl9-2026ra03-82kr.pdf"
 raw_sha256: "5f4a72eeeaaec58641e260da52c0b92be162babdeb86cf4e8d1559183b4d37fa"
 manifest_file: "raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/manifest.json"
@@ -45,6 +48,8 @@ NNDC XUNDL-9 是 Rahaman 2026 ⁸²Kr 论文的未评价编译数据集，记录
 
 NNDC XUNDL-9 `76Ge(9Be,3nγ):XUNDL-9`，keynumber `2026Ra03`，compiled 2026-10-27。实际 PDF 和 ENSDF 文本已保存于[本地归档目录](../../raw/papers/gpt/query/20261220-kr82-xundl9-2026ra03/)。
 
+2026-12-29 身份订正。原页曾将论文 DOI 用作编译记录标识。现以 NNDC 的核素、数据集、文献编号和修订期标识编译件，作者、期刊和 DOI 为被引论文信息。编译件 PDF 第 1 页及 ENSDF 文本第 33 行写作 014039，[[rahaman-2026-82kr-negative-parity-octupole]] 论文首页为 014309。引用论文使用原刊文章号。保留编译件原文差异，按反应和 keynumber 关联两份材料。
+
 ## Scope and Reading Depth
 
 本轮逐页回读 8 页 PDF 和 ENSDF 文本，核对 dataset header、level table、gamma table、698.4/1474.8 控制线、DSAM 寿命列及 XUNDL 的未评价性质。XUNDL 不是新实验和正式 adopted evaluation，不能作为独立实验计数。
@@ -53,7 +58,7 @@ NNDC XUNDL-9 `76Ge(9Be,3nγ):XUNDL-9`，keynumber `2026Ra03`，compiled 2026-10-
 
 | ID | claim_kind | evidence_level | locator |
 |---|---|---|---|
-| X26-1 | evaluated-data-record | direct | XUNDL-9 PDF p.1 header and dataset notes |
+| X26-1 | unevaluated-compilation | direct | XUNDL-9 PDF p.1 header and dataset notes |
 | X26-2 | experimental-fact-transcription | direct | XUNDL-9 PDF pp.1–4, gamma table |
 | X26-3 | source-coverage-boundary | direct | XUNDL-9 PDF pp.1–8 |
 | X26-4 | derived-control | indirect | 698.4/1474.8 intensities in XUNDL table |
