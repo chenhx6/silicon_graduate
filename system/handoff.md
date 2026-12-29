@@ -3,6 +3,12 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
+## 2026-12-29 · 硅基研究生 V3.1
+
+main「发布硅基研究生 V3.1，完善开放科研探索与可恢复的研究循环」。用户入口为 `$research-go`，总控按[轮次手册](../.agents/skills/research-go/rounds.md)操作，依据 [[evidence-driven-research-cycle]] 回读原件和竞争解释。用 `wiki_research_go.py plan` 恢复原记录，先查在途任务、时限与证据身份。旧卡可回放，新增检验增加带 route 的子卡。
+
+验收使用合成记录和只读回放。56 项测试含新增 27 项，覆盖两进程竞争收取、失败转向、预算、共用检验、输入变化及暂停恢复。本机 Codex 读到 V3.1 入口及 14 项相关技能。实际 Goal 绑定、并行模型与长期科研增益留到获授权的真实研究中观察。运行期 QMD 与向量更新按已有队列处理。
+
 ## 2026-12-29 · 硅基研究生 V3
 
 main 的「启用硅基研究生 V3 一键开放科研探索」接入 `$research-go`、科研收敛、路线比较与恢复。入口见 USER_GUIDE.md，授权见 autonomous-research.md。共享 auto、all 与 brainstorm 由共享库维护。验收范围为技能契约、微型研究记录和既有测试，科研增益留待真实课题观察。此次为能力建设，未启动实际研究任务。

@@ -253,6 +253,8 @@ Codex 可以在 self-audit 后保留 provisional、修改、晋升、拒绝、�
 
 ## 11. How to use Skills / 如何使用 Skill
 
+硅基研究生 V3.1 的开放科研入口为 `$research-go`，可附研究范围和截止时间。调用示例见[一键启动](USER_GUIDE.md#一键启动开放科研探索)。总控按[轮次手册](.agents/skills/research-go/rounds.md)从候选到验证逐步推进。交接会标明原记录和在途任务。检查已有记录可运行 `python3 system/scripts/wiki_research_go.py plan 项目页路径`。历史卡的检验条件不全时只回放，按需要增加可检验的子路线。
+
 当前 repo 级 `$wiki-evidence-query` 用于证据型知识问答：
 
 - 从现有 Wiki 检索并回答；

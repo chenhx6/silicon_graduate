@@ -94,7 +94,7 @@ schedule 的 canonical session index。用户需要查看某日对话时，在�
 
 ## 恢复科研循环
 
-续接已启动的 `research-go` 时先按[开放探索入口](autonomous-research.md#开放探索入口)核实原任务、暂停状态、截止时间、剩余资源与实际产物，恢复同一循环。调度唤醒本身不授予新范围。
+续接已启动的 `research-go` 时先按[开放探索入口](autonomous-research.md#开放探索入口)核实原任务、暂停状态、截止时间、剩余资源与实际产物，用 `python3 system/scripts/wiki_research_go.py plan RECORD` 回读原记录。存在 `pending` 时先查作业标识和核验点，确认实际状态再收取、监控或释放。调度唤醒本身不授予新范围。
 
 续接已授权研究时，按 [L3/L4 每轮决策](autonomous-research.md#l3l4-每轮研究决策与恢复) 回读问题、竞争解释、最后完成动作及未完成动作。先核对输入/代码/评测器身份、已有产物和证据定位，再决定补验、重新建立基线或继续；排队、计划和完成标记不代表实验已执行。失败分支只在记录的复活条件出现时重开；信息增益耗尽则记录停止。可选记录用 `wiki_research_cycle.py` 检查自洽。此入口使用既有调度，不安装新 daemon 或无限循环。
 

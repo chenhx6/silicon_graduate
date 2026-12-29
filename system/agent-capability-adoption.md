@@ -8,9 +8,11 @@ updated: 2026-12-29
 
 本页记录从两个用户指定仓库吸收的 Agent 能力、固定来源、适用边界和本地验证入口。它是 Wiki 的运行说明，不把外部项目的目录、领域状态源或发布策略引入知识库。
 
-## V3 开放式科研探索
+## V3.1 开放式科研探索
 
 [research-go](../.agents/skills/research-go/SKILL.md) 统一启动共享 auto、all、brainstorm 科研分支与 Wiki 自治循环。共享技能通过 skills-sync 单独维护。项目内的[路线选择](../knowledge/methods/evidence-driven-research-cycle.md#开放探索的路线选择)负责查重、异常、方法迁移和失败复用。轻量回归见 check.md 的科研探索条目。
+
+V3.1 使用[轮次工具](scripts/wiki_research_go.py)连接实时问题扫描、机制与检验矩阵、带条件的共用动作、审查回包、失败复用和异常回查。分区按已检验次数与停滞情况安排顺序。相似性来自领域词、卡片字段和有依据的共同检验标识。实际并行、原生 Goal 和定时唤醒由当前运行环境提供。测试以合成记录回放轮次，无法据此估计科研创新水平。
 
 2026-12-29 采用的机制与限制如下。固定版本、各文件 URL、许可证、Git 对象与 SHA-256 见[样本清单](agent-capability-sources/open-research-v3.json)。三个仓库均为 Apache-2.0。静态阅读了实现与相关测试，按 Wiki 需要独立编写，未执行第三方代码。
 

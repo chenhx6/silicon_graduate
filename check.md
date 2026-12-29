@@ -347,7 +347,7 @@ python3 system/scripts/wiki_automation_preflight.py --staged --lint
 
 ## 科研循环与 linked worktree 验收
 
-- [ ] `$research-go` 仅由用户启动或续接同一授权任务。核对无参数选题、L4 输入边界、科研收敛与工程隔离、路线去重、暂停和恢复。轻量回归运行 `python3 -m unittest system.tests.test_research_cycle system.tests.test_research_go`。
+- [ ] `$research-go` 仅由用户启动或续接同一授权任务。核对无参数选题、L4 输入边界、科研收敛与工程隔离、路线去重、暂停和恢复。轻量回归运行 `python3 -m unittest system.tests.test_research_cycle system.tests.test_research_go system.tests.test_open_research system.tests.test_agent_ops`。覆盖开放问题与项目线索、检验共用、异常和迁移边界、跨轮评议、预算与截止、失败复活、实物哈希、重复提交和在途恢复。
 
 显式探索按 `.agents/skills/wiki-research/SKILL.md` 接入现有 L3/L4；治理变化同步用户指南。检查竞争解释、来源谱系、最接近工作与查新边界、反驳条件/灵敏度、空结果价值、失败分支复活条件及恢复点。固定评测和基线；参与选择的材料不再称未见确认，同源恢复不称独立验证。审核历史不参与准入。
 

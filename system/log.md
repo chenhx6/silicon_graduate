@@ -8398,3 +8398,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 ## 2026-12-29 · 开放科研探索 V3
 
 main「启用硅基研究生 V3 一键开放科研探索」。接入 `$research-go`、共享科研分支、L4 自动路由与研究记录的 `--explore` 检查。科研循环、入口契约及 Agent 运维共 29 项轻量测试通过，旧记录可读。验收未运行真实科研实验。
+
+## 2026-12-29 · 硅基研究生 V3.1
+
+main「发布硅基研究生 V3.1，完善开放科研探索与可恢复的研究循环」。研究循环接入开放问题发现、路线比较与共用检验、协作回包、迁移边界、失败复活、异常筛查和在途恢复。轻量验收共 56 项通过，既有项目只读回放。详见 [轮次手册](../.agents/skills/research-go/rounds.md)。
