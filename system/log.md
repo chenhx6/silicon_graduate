@@ -8414,3 +8414,7 @@ main「发布硅基研究生 V3.2，统一开放科研探索架构、运行入�
 ## [2026-12-29 05:01 UTC] 上游 P-DCO 注入
 
 main「重算上游 P-DCO 三角组 120 个注入点并核对旧表」。用 multipoleLM 0.1.0 生成确定中心，配对旧表 80 行，以重耦合实现复核全部 120 行。输入、工作簿、误差约定和设计边界见 [[p-dco-lm-injection-20261229-source]]。
+
+## [2026-12-29 07:05 UTC] 研究计划审阅稿
+
+main「明确有限角组下 P-ADO 与 P-DCO 单点混合比研究范围」。按用户给出的 2 至 3 组极角和单点测量条件更新 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。原有 Profile-RMI 改为直接复用，有疑点才抽查。研究计划待用户审核。

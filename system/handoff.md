@@ -3,11 +3,15 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
-## Active handoff — 2026-12-29 上游 P-DCO 注入
+## Active handoff — 2026-12-29 单点混合比研究计划待审
+
+main「明确有限角组下 P-ADO 与 P-DCO 单点混合比研究范围」。[研究计划](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) 待用户审核，审核通过后由用户调用 `$research-go` 启动。首要目标是基于似然，用同一跃迁的 P、一个常规角比及实测误差可靠估计 δ 的中心和上下误差。直接复用既有 Profile-RMI，有疑点才抽查。再检验大 σ/I 下的宽区间与二对一，单点精度不足时才考虑额外可测约束。详见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
+
+## 2026-12-29 · 上游 P-DCO 注入
 
 main「重算上游 P-DCO 三角组 120 个注入点并核对旧表」。工作目录为 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/`，复现入口见该目录 README。数据在 `raw/code/likelihood/outputs/P-DCO/inject/`，工作簿沿用 `20261225_P-DCO_inject.xlsx`，对应 [[p-dco-lm-injection-20261229-source]]。
 
-本轮完成上游纯拉伸 E2 门下 P-DCO 的确定中心、旧表比对与重耦合复核。后续反演读取 jobs.json 或 observations.csv，固定结果后用 case_id 接入 injection_truth.csv。L006 对应旧 C039。下一步为全域及高斯加权剖面基准与观测平面分支检验，见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
+本轮完成上游纯拉伸 E2 门下 P-DCO 的确定中心、旧表比对与重耦合复核。后续反演读取 jobs.json 或 observations.csv，固定结果后用 case_id 接入 injection_truth.csv。L006 对应旧 C039。
 
 ## 2026-12-29 · 硅基研究生 V3.2 开放式科研探索
 
