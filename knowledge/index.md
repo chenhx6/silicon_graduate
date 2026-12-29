@@ -105,6 +105,7 @@ updated: 2026-12-29
 
 ## PDM 三模式软件与验证
 
+- [[p-dco-lm-injection-20261229-source]] — 上游 P-DCO 三角组 120 个确定中心、80 行旧表复现及新增 45°/90° 的重耦合核验。
 - [[multipolelm-illustrated-20261227]] — 34 幅随文图，第 15–16 页核对 Hamilton 式 (15.12) 的相对符号与总符号，另含换门、角比双根及文献原表核对。
 - [[multipolelm-physical-response-20261227]] — 单线、条件偏振及方向比终式，十行刊表的共同布居约束与纯门检验。
 - [[kramer-flecken-1989-juelich-dco]] — 于利希年报中的同源十行 DCO 计算表及图线条件。

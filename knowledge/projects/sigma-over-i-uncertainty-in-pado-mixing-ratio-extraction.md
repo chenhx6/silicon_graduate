@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-27
+updated: 2026-12-29
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -15,6 +15,12 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 # Sigma-over-I Uncertainty in P-ADO Mixing-Ratio Extraction
 
 ## Active Summary for Agents
+
+### 2026-12-29 · 从单点似然估计有符号的混合比
+
+[[p-dco-lm-injection-20261229-source]] 提供 120 个上游 P-DCO 确定中心，角组、自旋、相对取向宽度和 δ 档位与 [[pado-45-injection-20261226-source]] 对齐。P-ADO 的取向在目标初态定义，P-DCO 的取向在上游门初态定义。两者的角比标准误差分别为 0.05 和 0.10。比较结果时要保留这两处差别。每个角组单独反演，共用同一个单线 P 的三组观测不能按三份独立偏振证据相乘。
+
+下一步用相同输入复现全域与高斯加权 Profile-RMI。以 [[dco-rmi-injection-20261225-source]] 的 C039 为例，中心接近注入值仍可伴随全域宽区间。回到观测平面检验不同取向轨迹是精确重合、在测量误差内接近，还是同一支对 δ 不敏感。评价候选方法时先固定各分支中心和两侧范围，再对照真值、跨越等强点的情况及取向假设。带间 E2 占优是摆动指认的一项证据，精确同点时应交代选支所需的独立物理依据。
 
 ### 2026-12-27 · 从允许取向域反推选角
 

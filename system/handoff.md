@@ -3,7 +3,13 @@ graph-excluded: true
 updated: 2026-12-29
 ---
 
-## Active handoff — 2026-12-29 硅基研究生 V3.2 开放式科研探索
+## Active handoff — 2026-12-29 上游 P-DCO 注入
+
+main「重算上游 P-DCO 三角组 120 个注入点并核对旧表」。工作目录为 `raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/`，复现入口见该目录 README。数据在 `raw/code/likelihood/outputs/P-DCO/inject/`，工作簿沿用 `20261225_P-DCO_inject.xlsx`，对应 [[p-dco-lm-injection-20261229-source]]。
+
+本轮完成上游纯拉伸 E2 门下 P-DCO 的确定中心、旧表比对与重耦合复核。后续反演读取 jobs.json 或 observations.csv，固定结果后用 case_id 接入 injection_truth.csv。L006 对应旧 C039。下一步为全域及高斯加权剖面基准与观测平面分支检验，见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
+
+## 2026-12-29 · 硅基研究生 V3.2 开放式科研探索
 
 main「发布硅基研究生 V3.2，统一开放科研探索架构、运行入口与证据校验」。[架构记录](architecture-updates/2026-12-29-open-ended-research.md)补齐 V3.0、V3.1 与 V3.2 的演进，发布标签为 `continuous-research-learning-v3.2`。阶段计划标题改为指向[架构索引](architecture-updates/README.md)。本次为能力建设和轻量验收。真实课题从研究者下次显式调用 `$research-go` 开始。
 
