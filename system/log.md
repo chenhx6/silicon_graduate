@@ -8418,3 +8418,7 @@ main「重算上游 P-DCO 三角组 120 个注入点并核对旧表」。用 mul
 ## [2026-12-29 07:05 UTC] 研究计划审阅稿
 
 main「明确有限角组下 P-ADO 与 P-DCO 单点混合比研究范围」。按用户给出的 2 至 3 组极角和单点测量条件更新 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。原有 Profile-RMI 改为直接复用，有疑点才抽查。研究计划待用户审核。
+
+## [2026-12-29 07:50 UTC] 研究计划修订
+
+main「将单点混合比反演的研究思路改为开放问题」。按用户意见将似然构造、轨迹聚集、宽区间及附加可测约束写成可调整的探索建议，更新 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。计划待审。

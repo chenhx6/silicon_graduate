@@ -5,7 +5,7 @@ updated: 2026-12-29
 
 ## Active handoff — 2026-12-29 单点混合比研究计划待审
 
-main「明确有限角组下 P-ADO 与 P-DCO 单点混合比研究范围」。[研究计划](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) 待用户审核，审核通过后由用户调用 `$research-go` 启动。首要目标是基于似然，用同一跃迁的 P、一个常规角比及实测误差可靠估计 δ 的中心和上下误差。直接复用既有 Profile-RMI，有疑点才抽查。再检验大 σ/I 下的宽区间与二对一，单点精度不足时才考虑额外可测约束。详见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
+main「将单点混合比反演的研究思路改为开放问题」。[研究计划](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) 待用户审核，审核通过后由用户调用 `$research-go` 启动。首要目标是基于似然，用同一跃迁的 P、一个常规角比及实测误差可靠估计 δ 的中心和上下误差，其次研究二对一。高斯假设、全顺排极限曲线、轨迹聚集与附加约束都是可选切入点，方法和顺序可按证据调整。直接复用既有 Profile-RMI，有疑点才抽查。详见 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。
 
 ## 2026-12-29 · 上游 P-DCO 注入
 
