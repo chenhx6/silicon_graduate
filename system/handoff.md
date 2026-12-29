@@ -1,7 +1,11 @@
 ---
 graph-excluded: true
-updated: 2026-12-28
+updated: 2026-12-29
 ---
+
+## 2026-12-29 · 硅基研究生 V3
+
+main 的「启用硅基研究生 V3 一键开放科研探索」接入 `$research-go`、科研收敛、路线比较与恢复。入口见 USER_GUIDE.md，授权见 autonomous-research.md。共享 auto、all 与 brainstorm 由共享库维护。验收范围为技能契约、微型研究记录和既有测试，科研增益留待真实课题观察。此次为能力建设，未启动实际研究任务。
 
 ## 2026-12-28 · P-DCO 实测反演和 82Kr P-ADO 双程序校验
 

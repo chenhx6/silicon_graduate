@@ -1,0 +1,135 @@
+{
+  "schema": "wiki-agent-method-provenance-v1",
+  "date": "2026-12-29",
+  "mode": "静态阅读，方法独立编写",
+  "sample_count": 12,
+  "sample_verification": "size + SHA-256 + Git blob SHA-1",
+  "repositories": [
+    {
+      "repository": "panjose/Co-Scientist",
+      "url": "https://github.com/panjose/Co-Scientist",
+      "commit": "31240805f7bcb3652765a008dd2eae36a638e398",
+      "retrieved_at": "2026-12-29T00:19:44.307752+00:00",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11357,
+          "url": "https://github.com/panjose/Co-Scientist/blob/31240805f7bcb3652765a008dd2eae36a638e398/LICENSE",
+          "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "skills/hypothesis-proximity-update/SKILL.md",
+          "size": 6150,
+          "url": "https://github.com/panjose/Co-Scientist/blob/31240805f7bcb3652765a008dd2eae36a638e398/skills/hypothesis-proximity-update/SKILL.md",
+          "git_blob_sha": "feb709bb816354128e6bb579009bd87da925f838",
+          "sha256": "b8f0ff6f26c32d4df0a3857915681d36715f7ef0ce7f4725825dfb7fb09d22da",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "packages/agent_mechanics/proximity_update.py",
+          "size": 1954,
+          "url": "https://github.com/panjose/Co-Scientist/blob/31240805f7bcb3652765a008dd2eae36a638e398/packages/agent_mechanics/proximity_update.py",
+          "git_blob_sha": "6606a32edeb2c0de7a3e17d42ba09ed1de0281ec",
+          "sha256": "6c5930544d23453d3fd6d799f0508129ba28fadbf0f14b3e5add765f9540f668",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "tests/test_proximity_update.py",
+          "size": 1487,
+          "url": "https://github.com/panjose/Co-Scientist/blob/31240805f7bcb3652765a008dd2eae36a638e398/tests/test_proximity_update.py",
+          "git_blob_sha": "4273489ae11169e1e53cce5927127139b0152a57",
+          "sha256": "b9bb12dc33f6d09fe7ab41b35bcc57ff2f3a32166f59c9b198f2c6f899677ac1",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "packages/agent_contracts/meta_review.py",
+          "size": 2689,
+          "url": "https://github.com/panjose/Co-Scientist/blob/31240805f7bcb3652765a008dd2eae36a638e398/packages/agent_contracts/meta_review.py",
+          "git_blob_sha": "6acff4273be259b7670f32063ad9f2e742b36ef0",
+          "sha256": "0371381adf091a26e3251a1e5f53fa05516cab8e222a913bcea14f568cb7d64e",
+          "disposition": "reference-only"
+        }
+      ],
+      "license_review": "Apache-2.0",
+      "decision": "merge"
+    },
+    {
+      "repository": "algorithmicsuperintelligence/openevolve",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+      "commit": "e01390d5de247f74ad12d83c147a063e5819f632",
+      "retrieved_at": "2026-12-29T00:19:43.302483+00:00",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11357,
+          "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/e01390d5de247f74ad12d83c147a063e5819f632/LICENSE",
+          "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "openevolve/database.py",
+          "size": 132828,
+          "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/e01390d5de247f74ad12d83c147a063e5819f632/openevolve/database.py",
+          "git_blob_sha": "c44a539a646659874003072f155b84de361d731a",
+          "sha256": "ce773d52b217c55a7798855f897ff2c8654e59d0554c31577d17c79a9b0712bf",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "tests/test_island_map_elites.py",
+          "size": 9420,
+          "url": "https://github.com/algorithmicsuperintelligence/openevolve/blob/e01390d5de247f74ad12d83c147a063e5819f632/tests/test_island_map_elites.py",
+          "git_blob_sha": "750cfdeb1ad90a58724be6bc7b06837c68d178c8",
+          "sha256": "e4e57cb49358bc317af296085c49e684a6890af8aa0c24a06ef14293e6f8777c",
+          "disposition": "reference-only"
+        }
+      ],
+      "license_review": "Apache-2.0",
+      "decision": "reference-only"
+    },
+    {
+      "repository": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "commit": "cfbdbdcc4a6308425c91e70d30fca332f1bdd530",
+      "retrieved_at": "2026-12-29T00:19:44.906646+00:00",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 10926,
+          "url": "https://github.com/openai/codex/blob/cfbdbdcc4a6308425c91e70d30fca332f1bdd530/LICENSE",
+          "git_blob_sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+          "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "codex-rs/ext/goal/src/steering.rs",
+          "size": 5447,
+          "url": "https://github.com/openai/codex/blob/cfbdbdcc4a6308425c91e70d30fca332f1bdd530/codex-rs/ext/goal/src/steering.rs",
+          "git_blob_sha": "616c2ed26412ace94e0660b9a4edf18de782bc89",
+          "sha256": "57bf49eb4c57d66a5e9e9789fbe5000bab649f505b433f0c77a8f7948aa61f4a",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "codex-rs/ext/goal/tests/steering.rs",
+          "size": 2691,
+          "url": "https://github.com/openai/codex/blob/cfbdbdcc4a6308425c91e70d30fca332f1bdd530/codex-rs/ext/goal/tests/steering.rs",
+          "git_blob_sha": "2338ba4d2cd84bc6030561ee1cb937daeefa9c3e",
+          "sha256": "3513eaad14fda625d83a3eab0c2c9f173ca51388a27428e50a5d88919efa4c88",
+          "disposition": "reference-only"
+        },
+        {
+          "path": "codex-rs/ext/goal/src/extension.rs",
+          "size": 25335,
+          "url": "https://github.com/openai/codex/blob/cfbdbdcc4a6308425c91e70d30fca332f1bdd530/codex-rs/ext/goal/src/extension.rs",
+          "git_blob_sha": "42cf1c44bd9ace803502887b679d7431bfcd969e",
+          "sha256": "6f61ddf8c59a4a47d4cd066a81a5b983aa72a42784f9c0d326ff3c11d5107388",
+          "disposition": "reference-only"
+        }
+      ],
+      "license_review": "Apache-2.0",
+      "decision": "extend"
+    }
+  ]
+}

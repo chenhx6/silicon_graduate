@@ -9,6 +9,8 @@ description: 核结构科研探索与研究循环。用于选题、竞争假设�
 先读项目工作约定和相关知识，再读 `system/workflows/autonomous-research.md` 的当前等级、授权与停止条件。
 L0–L4 和问题状态只由该工作流维护；本技能不建立第二套状态、后台任务或发布策略。
 
+由 [research-go](../research-go/SKILL.md) 调用时继承本次范围、限制和科研停止判断。将下列方法用于当前轮，交回证据、认识变化、失败条件和下一项行动，由同一总控续研。
+
 ## 研究起点
 
 用 `python3 system/scripts/wiki_lookup.py find --mode research --query '本轮问题'`

@@ -181,6 +181,42 @@ def validate_record(record: Any) -> list[str]:
     return errors
 
 
+def exploration_review(record: dict) -> dict:
+    """Summarize a valid record in recorded order. Matches are prompts for review."""
+    latest = {cycle["hypothesis_id"]: cycle for cycle in record["cycles"]}
+    checks: dict[str, dict[str, list[str]]] = {}
+    routes = []
+    for hypothesis in record["hypotheses"]:
+        hid = hypothesis["id"]
+        check = " ".join(hypothesis["minimum_check"].split())
+        prediction = " ".join(hypothesis["prediction"].split())
+        checks.setdefault(check, {}).setdefault(prediction, []).append(hid)
+
+        cycle = latest.get(hid)
+        route = {"id": hid, "last_recorded": None}
+        if cycle:
+            route["last_recorded"] = {
+                "id": cycle["id"],
+                "state": cycle["action"]["state"],
+                "outcome": cycle["outcome"],
+                "next_action": cycle["next_action"],
+            }
+        if hypothesis.get("disposition") == "rejected":
+            route["reopen_only_if"] = hypothesis["revival_condition"]
+            route["reason"] = hypothesis["rejection_reason"]
+        routes.append(route)
+
+    return {
+        "same_prediction_and_check": [
+            ids for group in checks.values() for ids in group.values() if len(ids) > 1
+        ],
+        "shared_check_distinct_predictions": [
+            list(group.values()) for group in checks.values() if len(group) > 1
+        ],
+        "routes": routes,
+    }
+
+
 def load_records(path: Path) -> list[Any]:
     content = path.read_text(encoding="utf-8-sig")
     if path.suffix.lower() == ".json":
@@ -193,6 +229,8 @@ def load_records(path: Path) -> list[Any]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--explore", action="store_true",
+                        help="show possible overlaps and recovery points for valid records")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("paths", type=Path, nargs="+")
     args = parser.parse_args(argv)
@@ -201,6 +239,7 @@ def main(argv: list[str] | None = None) -> int:
     for value in args.paths:
         path = (root / value).resolve() if not value.is_absolute() else value.resolve()
         issues: list[str] = []
+        reviews = []
         count = 0
         try:
             relative = path.relative_to(root)
@@ -209,10 +248,15 @@ def main(argv: list[str] | None = None) -> int:
             if path.suffix.lower() not in {".md", ".json"}:
                 raise ValueError("only Markdown or JSON is supported")
             for count, record in enumerate(load_records(path), 1):
-                issues.extend(f"record[{count}]: {issue}" for issue in validate_record(record))
+                errors = validate_record(record)
+                issues.extend(f"record[{count}]: {issue}" for issue in errors)
+                if args.explore and not errors:
+                    reviews.append({"record": count, **exploration_review(record)})
         except (OSError, UnicodeError, ValueError) as exc:
             issues.append(str(exc))
         reports.append({"path": str(path), "records": count, "issues": issues})
+        if args.explore:
+            reports[-1]["exploration"] = reviews
     ok = not any(report["issues"] for report in reports)
     print(json.dumps({"ok": ok, "reports": reports, "boundary": "record consistency only; no source truth, priority, physical validity or capability certification"}, ensure_ascii=False, indent=2))
     return 0 if ok else 1

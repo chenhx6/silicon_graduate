@@ -4,7 +4,7 @@
 
 这套 Wiki 面向熔合蒸发反应和低能原子核结构研究。Obsidian 是人的浏览、审阅和写作界面；Agent 负责摄入、交叉引用、综合、检查与维护；Markdown 文件是双方共享的长期记忆。
 
-当前系统是 Continuous Research-Learning v2（硅基研究生 V2）：由 Codex 自主核验的低能核结构研究 Wiki。普通授权摄入/综合任务运行 L2 闭环，高价值问题可进入 L3；自主研学与 L4 长期授权见自治研究工作流，研究结论仍按数据身份、可复现分析和失败检查校准。ordinary Q&A 保持轻量。A≈130 是当前研究锚点，不是收录边界。详细架构见 [architecture updates](system/architecture-updates/README.md)。Wiki 的收录范围有限。具体科学判断由 Codex 回读原件并核对反证。
+当前系统是 硅基研究生 V3 · 开放式科研探索（Open-ended Research）：由 Codex 自主核验的低能核结构研究 Wiki。普通授权摄入/综合任务运行 L2 闭环，高价值问题可进入 L3；自主研学与 L4 长期授权见自治研究工作流，研究结论仍按数据身份、可复现分析和失败检查校准。ordinary Q&A 保持轻量。A≈130 是当前研究锚点，不是收录边界。详细架构见 [architecture updates](system/architecture-updates/README.md)。Wiki 的收录范围有限。具体科学判断由 Codex 回读原件并核对反证。
 
 本文件是快速使用指南。需要了解目录层级、证据术语、自主核验、project、写作准备和可复制提示词时，请查看 [USER_GUIDE_DETAIL.md](USER_GUIDE_DETAIL.md)。
 
@@ -67,6 +67,20 @@ worker 输出、编译缓存、机器运行日志及未公开演示稿保留在�
 - `system/handoff.md`：最近任务做到哪里、改了什么、下一步是什么；
 
 Wiki 可在不同操作系统和 AI 工具环境中使用；`.codex/`、`.obsidian/` 和个人运行参数属于本地配置，不随公共仓库分发。任务仍需遵守证据规则、raw 保护和不可逆操作确认，且不依赖桌面端 GUI 或 Computer Use。
+
+### 一键启动开放科研探索
+
+单独发送 `$research-go` 即手动启动本次 L4。系统从 PLAN、项目、近期进展和失败经验中自主选题，开启科研脑暴、任务编排、持续研究和数据分析。可直接附加题目、数据路径、时间或限制，无需组合其他命令。
+
+```text
+$research-go
+$research-go 从当前项目的异常出发，寻找可以推翻已有解释的反例
+$research-go 数据=<Wiki 内路径>，只分析这批数据，持续探索两小时
+```
+
+每行可单独发送。启动简报说明范围、首个动作及实际 Goal 和调度状态。可随时说“暂停并保存进度”“继续昨天的 research-go”“改为只研究统计问题”或“结束并总结”。续研核对原授权、时限、实际产物与未完成动作。原生工具缺席时在当前会话执行，跨会话续接依赖可用调度或用户再次发起。
+
+程序测试通过后继续评价科学问题。出现反例、负结果或共同盲区时可转向；缺数据时保留缺口并推进其他可验证工作。结束时说明判断如何变化、余下的竞争解释及复活条件。详见[启动技能](.agents/skills/research-go/SKILL.md)和[自治工作流](system/workflows/autonomous-research.md#开放探索入口)。
 
 ### 从问题到可检验研究
 

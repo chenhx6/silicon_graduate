@@ -1,12 +1,22 @@
 ---
 type: system-guide
 graph-excluded: true
-updated: 2026-11-27
+updated: 2026-12-29
 ---
 
 # Agent capability adoption
 
 本页记录从两个用户指定仓库吸收的 Agent 能力、固定来源、适用边界和本地验证入口。它是 Wiki 的运行说明，不把外部项目的目录、领域状态源或发布策略引入知识库。
+
+## V3 开放式科研探索
+
+[research-go](../.agents/skills/research-go/SKILL.md) 统一启动共享 auto、all、brainstorm 科研分支与 Wiki 自治循环。共享技能通过 skills-sync 单独维护。项目内的[路线选择](../knowledge/methods/evidence-driven-research-cycle.md#开放探索的路线选择)负责查重、异常、方法迁移和失败复用。轻量回归见 check.md 的科研探索条目。
+
+2026-12-29 采用的机制与限制如下。固定版本、各文件 URL、许可证、Git 对象与 SHA-256 见[样本清单](agent-capability-sources/open-research-v3.json)。三个仓库均为 Apache-2.0。静态阅读了实现与相关测试，按 Wiki 需要独立编写，未执行第三方代码。
+
+- Codex Goal（extend）。复用已有目标和预算反馈，实际运行由当前工具决定。
+- Co-Scientist（merge）。合并相似性提示与元审查方法。只读比较已有研究卡，省去外部嵌入服务与额外状态文件。
+- OpenEvolve（reference-only）。借鉴分区探索思想，按机制与可区分预测保护不同路线。程序适应度和候选淘汰机制不适用于科学证据裁决。
 
 ## 固定来源与许可
 

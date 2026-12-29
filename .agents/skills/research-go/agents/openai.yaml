@@ -1,0 +1,6 @@
+interface:
+  display_name: "硅基研究生 V3 · 开放科研探索"
+  short_description: "自主选题、提出竞争假设、分析数据并持续检验和修正研究判断"
+  default_prompt: "$research-go"
+policy:
+  allow_implicit_invocation: false

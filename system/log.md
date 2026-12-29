@@ -8394,3 +8394,7 @@ Manager corrected its own page-label and preparation errors; scientific acceptan
 
 - [[wobbling-delta-selection-20261228-source]] 的 88 个角组行在全域与 G(0.3,0.1) 下分别产生 115、103 个分支。3 个合门强度文件重算 185Au 518.1 的角比，逐点相同。原始快照和 P-ADO 文件分目录存放。
 - [[pado-experiment-20261224-source]] 的 18 条 82Kr 逐格核验完成。315,843,308 点的 P 和 R_ADO 最大绝对差各 2.11e−15、7.99e−15。两类剖面的阈值归属完全相同。原图重绘范围为 82Kr 逐例及实验总对照。
+
+## 2026-12-29 · 开放科研探索 V3
+
+main「启用硅基研究生 V3 一键开放科研探索」。接入 `$research-go`、共享科研分支、L4 自动路由与研究记录的 `--explore` 检查。科研循环、入口契约及 Agent 运维共 29 项轻量测试通过，旧记录可读。验收未运行真实科研实验。

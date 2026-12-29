@@ -8,9 +8,11 @@ Wiki 可在不同操作系统和 AI 工具环境中使用。Docker、Obsidian、
 
 ## 当前定位
 
-当前系统是 **Continuous Research-Learning v2（硅基研究生 V2）**：面向低能核结构研究、由 Codex self-audit 驱动的可追溯 research Wiki。它支持 traceable evidence、L1/L2 学习、课题调查型 L3 和可复现的数据研究型 L4。自主研学与 L4 的长期授权由自治研究工作流维护；正式论文措辞仍回到证据门，ordinary Q&A 保持轻量。
+当前系统是 **硅基研究生 V3 · 开放式科研探索（Open-ended Research）**：面向低能核结构研究、由 Codex self-audit 驱动的可追溯 research Wiki。它支持 traceable evidence、L1/L2 学习、课题调查型 L3 和可复现的数据研究型 L4。自主研学与 L4 的长期授权由自治研究工作流维护；正式论文措辞仍回到证据门，ordinary Q&A 保持轻量。
 
 A≈130 是当前研究锚点，不是 Wiki 的收录边界。v2 的设计决策与 `131Ce` pilot 见 [Continuous Research-Learning v2 architecture record](system/architecture-updates/2026-07-l3-autonomy-l4-foundation.md)；完整 L0–L4 状态机只在 [autonomous-research workflow](system/workflows/autonomous-research.md) 维护。Wiki 仍不是最终权威，也不保证文献完整覆盖；论文级结论由 Agent 自主核验，须回到 `knowledge/sources/`、`raw/` 原文、精确 locator 和 Codex 的直接证据核验，并遵循 [system/paper-evidence-gate.md](system/paper-evidence-gate.md)。
+
+单独发送 `$research-go` 即可[一键启动开放科研探索](USER_GUIDE.md#一键启动开放科研探索)，也可附题目、数据路径或时限。系统自主选题、查新、分析数据、检验反例并按认识变化调整路线。
 
 显式课题探索可使用 `$brainstorm $wiki-research <问题>`：把想法展开为竞争假设、查新边界、最小区分检验和失败约束，接入现有自主研究流程。方法见 [证据驱动研究循环](knowledge/methods/evidence-driven-research-cycle.md)，验收见 [采用回执](outputs/plans/20261127-research-capability-adoption/acceptance.md)。
 
