@@ -3,7 +3,13 @@ graph-excluded: true
 updated: 2026-12-30
 ---
 
-## Active handoff — 2026-12-30 P-ADO 固定取向分界
+## Active handoff — 2026-12-30 P-ADO 三角组 144 例
+
+main「补入 P-ADO 混合比正负 0.3 的 24 例并核验 144 例图表」。从 [图册](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261230_sigma_i_2/index.html) 或 [统计工作簿](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261230/PADO_144.xlsx) 查看。新增两点在图中用橙红色的注入标题或刻度标识。查看新增结果用 new_overview、new_inputs、new_summary 和 new_branches。复算入口和数据来源见 [[pado-injection-20261230-source]]。
+
+原 120 例复用 20261226 的逐例统计和曲线，新 24 例从 grid_20261230 的正式压缩表投影。复绘时工作目录默认用仓库 tmp/pado30，历史显示缓存可通过 PADO_PREVIOUS_CACHE 指定。用户的工作区在 E 盘，Docker 写入层位于空间紧张的 C 盘，大型暂存与新缓存使用工作区。
+
+## 2026-12-30 P-ADO 固定取向分界
 
 main「复现 P-ADO 内外分界并核对首次折叠角」。在 [insideOutside](../raw/writing/pado/20261029_review_v1/revise_slide_figure/insideOutside/) 运行 `python generate.py` 和 `python plot.py` 可复算 submit v1 图。两条命令都加 `--compare` 可生成两种判据与 20→19 实例的对照图。首个程序的对照模式读取 v2 的 `boundary_heights.csv`。单弧扫描、细角度检验与双解记录见 [[pado-three-boundaries-20261227-source]]。
 

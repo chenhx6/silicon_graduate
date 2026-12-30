@@ -2,7 +2,7 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Wiki Index
@@ -132,6 +132,7 @@ updated: 2026-12-29
 - [[pado-article-20261220-source]] — 四组确定中心注入的方法稿，比较竞争解、相对峰高分支与密度区间。
 - [[pado-rmi-20261219-source]] — 四组 80 个确定中心的剖面相对峰高区间、PDM 多分支与错配取向门。
 - [[pado-45-injection-20261226-source]] — 45/90 新增 40 例，三角组的双向取向门与 RMI、HDI、ETI 结果。
+- [[pado-injection-20261230-source]] — 三角组补入 δ = ±0.3 后共 144 例，含 125/90 在 σ/I = 0.6 时的四组竞争解与取向门对照。
 - [[pado-inject-virtual-20261216-source]] — 20 个单点注入的剖面、积分与 PDM 区间对比。
 - [[pado-bowflat-20261216-source]] — 同自旋平滑补偿的第二次冻结检验。
 - [[pado-bow-20261216-source]] — 高自旋弯曲带的迁移失败与低自旋独立核验。
