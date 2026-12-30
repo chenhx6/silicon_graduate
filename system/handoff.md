@@ -3,7 +3,11 @@ graph-excluded: true
 updated: 2026-12-30
 ---
 
-## Active handoff — 2026-12-30 上游 P-DCO 虚拟注入的二维似然
+## Active handoff — 2026-12-30 P-ADO 固定取向分界
+
+main「复现 P-ADO 内外分界并核对首次折叠角」。在 [insideOutside](../raw/writing/pado/20261029_review_v1/revise_slide_figure/insideOutside/) 运行 `python generate.py` 和 `python plot.py` 可复算 submit v1 图。两条命令都加 `--compare` 可生成两种判据与 20→19 实例的对照图。首个程序的对照模式读取 v2 的 `boundary_heights.csv`。单弧扫描、细角度检验与双解记录见 [[pado-three-boundaries-20261227-source]]。
+
+## 2026-12-30 上游 P-DCO 虚拟注入的二维似然
 
 main「归档上游 P-DCO 的 120 份二维似然与虚拟注入程序」。用户要求后续统计研究可以直接读回虚拟注入矩阵。数据在 `raw/code/likelihood/outputs/P-DCO/inject/grids/L001/` 至 `L120/`。按 [索引](../raw/code/likelihood/outputs/P-DCO/inject/grids/index.csv) 取 `likelihood.npz` 的 `log_likelihood`。在[研究目录](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/)执行 `python3 -B read_injection_grids.py L006`，加 `--gate 0.3 0.1` 可从同一矩阵取 G03 剖面。
 
