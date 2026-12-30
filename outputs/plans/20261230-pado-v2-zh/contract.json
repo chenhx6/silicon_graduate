@@ -1,0 +1,464 @@
+{
+  "schema": "wiki-report-contract-v1",
+  "id": "pado-v2-zh-20261230",
+  "version": "1.0.0",
+  "title": "P-ADO 第二版投稿稿件中文译稿核验",
+  "view_artifact": "sop",
+  "artifacts": [
+    {
+      "id": "english",
+      "path": "raw/writing/pado/20261224_submitted_v2/main.tex",
+      "kind": "source"
+    },
+    {
+      "id": "bibliography",
+      "path": "raw/writing/pado/20261224_submitted_v2/template.bib",
+      "kind": "data"
+    },
+    {
+      "id": "style",
+      "path": "raw/writing/pado/20261224_submitted_v2/nst_refstyle.bst",
+      "kind": "code"
+    },
+    {
+      "id": "class",
+      "path": "raw/writing/pado/20261224_submitted_v2/nst.cls",
+      "kind": "code"
+    },
+    {
+      "id": "fig1",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/basement_change_DS_187Au5.5.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig2",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/basement_change_PADO_187Au5.5.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig3",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/parameter_pdf.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig4",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/au187_likelihood.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig5",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/au187_profile.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig6",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/au187_alignment.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig7",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/benchmark_comparison.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig8",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/synthetic_19_2_likelihood.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "fig9",
+      "path": "raw/writing/pado/20261224_submitted_v2/figures/synthetic_19_2_profile.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "zh",
+      "path": "raw/writing/pado/20261224_submitted_v2/main_zh.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "pdf",
+      "path": "raw/writing/pado/20261224_submitted_v2/main_zh.pdf",
+      "kind": "pdf"
+    },
+    {
+      "id": "outline",
+      "path": "outputs/plans/20261230-pado-v2-zh/readback.local.md",
+      "kind": "document"
+    },
+    {
+      "id": "log",
+      "path": "tmp/pado-submitv2-zh-20261230/main_zh.log",
+      "kind": "build-log"
+    },
+    {
+      "id": "build",
+      "path": "outputs/plans/20261230-pado-v2-zh/build.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "science",
+      "path": "outputs/plans/20261230-pado-v2-zh/science.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "visual",
+      "path": "outputs/plans/20261230-pado-v2-zh/visual.local.json",
+      "kind": "audit"
+    },
+    {
+      "id": "render",
+      "path": "outputs/plans/20261230-pado-v2-zh/render.local.json",
+      "kind": "record"
+    },
+    {
+      "id": "sop",
+      "path": "outputs/plans/20261230-pado-v2-zh/sop.md",
+      "kind": "generated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "parent": null,
+      "title": "引言",
+      "heading": "引言",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": null,
+      "title": "观测量与理论描述",
+      "heading": "观测量与理论描述",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    },
+    {
+      "id": "s3",
+      "parent": null,
+      "title": "似然映射法",
+      "heading": "似然映射法",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    },
+    {
+      "id": "s4",
+      "parent": null,
+      "title": "结果与讨论",
+      "heading": "结果与讨论",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    },
+    {
+      "id": "s5",
+      "parent": null,
+      "title": "总结",
+      "heading": "总结",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    },
+    {
+      "id": "s6",
+      "parent": null,
+      "title": "一维概率密度模型",
+      "heading": "一维概率密度模型",
+      "artifact": "outline",
+      "node_ids": [
+        "translate",
+        "compile",
+        "proof"
+      ]
+    }
+  ],
+  "metrics": [],
+  "nodes": [
+    {
+      "id": "translate",
+      "reader_question": "中文版是否逐段对应当前英文稿？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "english",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9"
+      ],
+      "presentation": "翻译题名、正文、图注、表格和附录，保留原公式、引文和待补项。",
+      "acceptance": [
+        "outline-check",
+        "translation-check",
+        "constraint",
+        "figure-refs"
+      ],
+      "depends_on": [],
+      "owner": "Codex",
+      "inputs": [
+        "english",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9"
+      ],
+      "outputs": [
+        "zh",
+        "outline",
+        "science"
+      ]
+    },
+    {
+      "id": "compile",
+      "reader_question": "中文稿能否按 NST 版式阅读？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "zh",
+        "english",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9"
+      ],
+      "presentation": "XeLaTeX 和 BibTeX 排版，核对图号、表号、公式编号与引文。",
+      "acceptance": [
+        "compilation",
+        "pdf-check"
+      ],
+      "depends_on": [
+        "translate"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "zh",
+        "english",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9"
+      ],
+      "outputs": [
+        "pdf",
+        "log",
+        "build"
+      ]
+    },
+    {
+      "id": "proof",
+      "reader_question": "每页的图表、文字和公式是否可读？",
+      "metric_ids": [],
+      "evidence_ids": [
+        "pdf",
+        "zh"
+      ],
+      "presentation": "逐页渲染，核对字体、分栏、图文位置及占位提示。",
+      "acceptance": [
+        "visual-check"
+      ],
+      "depends_on": [
+        "compile"
+      ],
+      "owner": "Codex",
+      "inputs": [
+        "pdf",
+        "zh"
+      ],
+      "outputs": [
+        "render",
+        "visual"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "outline-check",
+      "type": "headings",
+      "artifact": "outline",
+      "headings": [
+        "引言",
+        "观测量与理论描述",
+        "似然映射法",
+        "结果与讨论",
+        "总结",
+        "一维概率密度模型"
+      ]
+    },
+    {
+      "id": "figure-refs",
+      "type": "references",
+      "artifact": "zh",
+      "figures": [
+        {
+          "artifact": "fig1",
+          "label": "fig:response_surface"
+        },
+        {
+          "artifact": "fig2",
+          "label": "fig:response_surface"
+        },
+        {
+          "artifact": "fig3",
+          "label": "fig:critical_angle"
+        },
+        {
+          "artifact": "fig4",
+          "label": "fig:au187_likelihood"
+        },
+        {
+          "artifact": "fig5",
+          "label": "fig:au187_profile"
+        },
+        {
+          "artifact": "fig6",
+          "label": "fig:au187_alignment"
+        },
+        {
+          "artifact": "fig7",
+          "label": "fig:benchmark_comparison"
+        },
+        {
+          "artifact": "fig8",
+          "label": "fig:synthetic_likelihood"
+        },
+        {
+          "artifact": "fig9",
+          "label": "fig:synthetic_profile"
+        }
+      ]
+    },
+    {
+      "id": "constraint",
+      "type": "claim",
+      "artifact": "zh",
+      "kind": "direct-report",
+      "needle": "\\label{eq:one_sigma_likelihood}",
+      "limitations": "原文对单参数似然比近似适用条件的限定随译文保留。",
+      "alternative": "单独核对原稿的占位文字和已经列出的数值。",
+      "sources": [
+        {
+          "artifact": "english",
+          "locator": "main.tex 第 565 至 630 行，式（14）至（16）及其后说明。",
+          "lineage": "作者提供的英文原稿"
+        }
+      ],
+      "audit_id": "translation-check"
+    },
+    {
+      "id": "translation-check",
+      "type": "audit",
+      "artifact": "science",
+      "scope": "scientific",
+      "targets": [
+        "english",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9",
+        "zh",
+        "outline"
+      ],
+      "claim_ids": [
+        "constraint"
+      ]
+    },
+    {
+      "id": "compilation",
+      "type": "build-log",
+      "artifact": "log",
+      "required_text": "Output written on",
+      "binding_artifact": "build",
+      "targets": [
+        "log",
+        "pdf",
+        "zh",
+        "bibliography",
+        "style",
+        "class",
+        "fig1",
+        "fig2",
+        "fig3",
+        "fig4",
+        "fig5",
+        "fig6",
+        "fig7",
+        "fig8",
+        "fig9"
+      ]
+    },
+    {
+      "id": "pdf-check",
+      "type": "pdf",
+      "artifact": "pdf",
+      "pages": 13
+    },
+    {
+      "id": "visual-check",
+      "type": "audit",
+      "artifact": "visual",
+      "scope": "visual",
+      "targets": [
+        "zh",
+        "pdf",
+        "render"
+      ],
+      "pages": 13
+    }
+  ]
+}

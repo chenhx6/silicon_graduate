@@ -796,6 +796,12 @@
       "contract": "outputs/plans/20261229-single-likelihood/contract.json",
       "receipt": "outputs/plans/20261229-single-likelihood/qa.local.json",
       "active": true
+    },
+    {
+      "id": "pado-v2-zh-20261230",
+      "contract": "outputs/plans/20261230-pado-v2-zh/contract.json",
+      "receipt": "outputs/plans/20261230-pado-v2-zh/qa.local.json",
+      "active": true
     }
   ]
 }

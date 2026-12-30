@@ -1,9 +1,13 @@
 ---
 graph-excluded: true
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
-## Active handoff — 2026-12-30 P-ADO 三角组 144 例
+## Active handoff — 2026-12-31 P-ADO 第二版中文审阅稿
+
+main「核验 P-ADO 第二版中文审阅稿的图表与交叉引用」。[中文稿](../raw/writing/pado/20261224_submitted_v2/main_zh.pdf) 和 [TeX](../raw/writing/pado/20261224_submitted_v2/main_zh.tex) 均在英文原稿目录，采用 XeLaTeX 和 BibTeX。第 4 页图 1 展示响应映射，第 5 至 6 页讨论重叠及探测器选角。第 6 页图 2 图注写下游门，紧随其后的英文原文写上游门，译文照录。原稿待填内容以深红色括号标出。[核验记录](../outputs/plans/20261230-pado-v2-zh/sop.md)
+
+## 2026-12-30 P-ADO 三角组 144 例
 
 main「补入 P-ADO 混合比正负 0.3 的 24 例并核验 144 例图表」。从 [图册](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261230_sigma_i_2/index.html) 或 [统计工作簿](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261230/PADO_144.xlsx) 查看。新增两点在图中用橙红色的注入标题或刻度标识。查看新增结果用 new_overview、new_inputs、new_summary 和 new_branches。复算入口和数据来源见 [[pado-injection-20261230-source]]。
 
