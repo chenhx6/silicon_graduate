@@ -2,9 +2,9 @@
 type: source
 title: "multipoleLM 上游 P-DCO 三角组注入与旧表复核"
 title_original: "Deterministic P-DCO injections with an upstream E2 gate at three angle pairs"
-aliases: [P-DCO injection 20261229, P-DCO 45/90 注入]
+aliases: [P-DCO injection 20261229, P-DCO 45/90 注入, P-DCO 虚拟注入二维 likelihood, multipoleLM L001–L120]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: active
 source_type: reproducible-local-research
 reading_depth: read
@@ -13,6 +13,8 @@ year: 2026
 citation_key: DCOUpstreamLM20261229
 raw_file: "raw/code/likelihood/outputs/P-DCO/inject/manifest.json"
 raw_sha256: "5c5b24272ef2d385bc66296a9acb9ea14a598ebfe43c8ac92cf5bb103a9764b0"
+grid_file: "raw/code/likelihood/outputs/P-DCO/inject/grids/manifest.json"
+grid_sha256: "4a78c8590c84e68d7a7ff6b3e30e5eeecc5fb38e0773b708f820b355dcda63c4"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pdm-upstream-injection-20261225-source, multipolelm-formula-20261226-source, dco-rmi-injection-20261225-source]
@@ -29,7 +31,15 @@ tags: [dco, polarization, likelihood, mixing-ratio, alignment]
 
 核过 120 个确定中心、旧表上游 P_DCO 的 80 行和对应四份输入的哈希。只取 7 → 5 → 4 与 15/2 → 11/2 → 9/2，首条为纯拉伸 E2 门，第二条为 M1 + E2。高斯磁子态布居从级联首态传播，σ/I_ref 为 0.3、0.6，I_ref 为 7、7.5。δ 取 ±0.1、±0.5、±1、±5、±10。直接在 arctan δ 和绝对宽度 σ 处求值。
 
-单线 P 取 90°，对上游门方向完整求和。R_DCO 的分子取目标在 A、门在 90°，分母交换方向，各自先作方位平均。A 为 26°、45°、125°。P 和 R_DCO 的独立对称标准误差各 0.10。注入中心未叠加随机涨落。本次范围到正算、输入重载及对应中心的似然值核验。
+单线 P 取 90°，对上游门方向完整求和。R_DCO 的分子取目标在 A、门在 90°，分母交换方向，各自先作方位平均。A 为 26°、45°、125°。P 和 R_DCO 的独立对称标准误差各 0.10。注入中心未叠加随机涨落。2026-12-29 保存了正算、输入及中心处的似然值核验记录。2026-12-30 从同一批 `jobs.json` 补算并保存了 L001–L120 的完整二维网格。
+
+## 二维似然的读取和复用
+
+按 [index.csv](../../raw/code/likelihood/outputs/P-DCO/inject/grids/index.csv) 的编号打开 `grids/Lxxx/likelihood.npz`。双精度 `log_likelihood` 是含两项归一化因子的自然对数，未乘取向门。行是 σ，对应 `sigma_over_i`，列是 `xi_rad`，对应 `delta`。混合角从 −89° 到 89°，步长 0.01°。σ/I_ref 从 0.022 或 0.028 到 2，步长 0.002。两个级联各 60 例，按上文顺序矩阵大小为 990 × 17801、987 × 17801。[读取说明](../../raw/code/likelihood/outputs/P-DCO/inject/grids/README.md) · [注入和网格程序包](../../raw/code/likelihood/outputs/P-DCO/inject/grids/pdco-injection-programs.zip)
+
+改变取向权重、剖面或统计区间时直接读取原始对数似然。级联、模型、几何和网格相同而观测或误差改变时，可从已存的 `P`、`R_DCO` 和 `valid` 重建似然。以 L006 的原生响应和 L005 的观测调用 `likelihood_grid`，所得 17,622,990 个对数似然值与 L005 存档逐格相等。[矩阵生成与回读核验](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/save_injection_grids.py) · [读取与投影](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/read_injection_grids.py)
+
+全部 120 例经原生读取器核过哈希、轴、矩阵和剖面。对 2,111,554,620 个节点以两项标准化残差的平方和及归一化常数复核，对数似然最大绝对差 7.11 × 10⁻¹⁴。全域摘要与历史表的 193 段吻合。每个自旋与角组抽取 (σ/I_ref, δ) = (0.3, −5)、(0.6, +5) 读回二维矩阵，重作 G03 加权，12 例共 16 段的段数和触边标记均吻合。混合角端点、峰位和相对峰高的绝对容差为 5 × 10⁻¹²，角度按弧度比较。历史剖面与本批共用物理模型及注入条件。[本批清单的 validation](../../raw/code/likelihood/outputs/P-DCO/inject/grids/manifest.json) · [原剖面表](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/baseline.csv)
 
 ## Summary
 

@@ -3,7 +3,13 @@ graph-excluded: true
 updated: 2026-12-30
 ---
 
-## Active handoff — 2026-12-30 单点混合比统计报告图解版
+## Active handoff — 2026-12-30 上游 P-DCO 虚拟注入的二维似然
+
+main「归档上游 P-DCO 的 120 份二维似然与虚拟注入程序」。用户要求后续统计研究可以直接读回虚拟注入矩阵。数据在 `raw/code/likelihood/outputs/P-DCO/inject/grids/L001/` 至 `L120/`。按 [索引](../raw/code/likelihood/outputs/P-DCO/inject/grids/index.csv) 取 `likelihood.npz` 的 `log_likelihood`。在[研究目录](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/)执行 `python3 -B read_injection_grids.py L006`，加 `--gate 0.3 0.1` 可从同一矩阵取 G03 剖面。
+
+120 例均已完整读回。注入正算、逐例保存、读取、复算包及抽查见 [[p-dco-lm-injection-20261229-source]]。工作盘上的[程序包](../raw/code/likelihood/outputs/P-DCO/inject/grids/pdco-injection-programs.zip)已独立解压验证，四份原始注入文件及 L006 原生快照逐字节复现。
+
+## 2026-12-30 单点混合比统计报告图解版
 
 main「补齐单点似然报告的十二套方法图解与双坐标注入图册」。用户要求用方法流程和完整注入图呈现单点反演。报告沿用原研究目录，初版 PDF、TeX、日志与清单见 `editions/20261229/`。图解版第 20 页比较同一注入的不同角组，第 21 页比较 12 套统计规则，第 22–37 页绘制方法及辅助检验，第 38 页索引第 39–118 页的 40 对图。见 [[single-likelihood-20261229-source]]。
 

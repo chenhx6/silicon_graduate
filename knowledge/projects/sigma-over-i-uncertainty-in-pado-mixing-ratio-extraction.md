@@ -16,6 +16,10 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 
 ## Active Summary for Agents
 
+### 2026-12-30 · 复用上游 P-DCO 的二维似然
+
+[[p-dco-lm-injection-20261229-source]] 已保存 L001–L120 的原始二维对数似然、理论 P 和 R_DCO、有效性掩码及坐标。用 [读取程序](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/read_injection_grids.py) 从同一矩阵试算新的统计规则。变更观测或误差时可复用同物理条件的响应网格。先按 [索引](../../raw/code/likelihood/outputs/P-DCO/inject/grids/index.csv) 读取观测和矩阵，结果固定后再接入真值表。
+
 ### 2026-12-30 · 从图形复核注入反演
 
 [图解版报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf) 第 20–21 页比较相同注入在不同角组和各统计规则下的表现，第 38 页可点击进入 40 对幅比图与混合角图。纵向线段表示相容区间，中心数与段数分别保留。取向门可产生很窄但遗漏真值的区间。固定 G03 时，两种模式合计有 57 个非 E2 占优注入被判为 E2，全部来自 $s=0.6$。核对范围与原表见 [[single-likelihood-20261229-source]]。
