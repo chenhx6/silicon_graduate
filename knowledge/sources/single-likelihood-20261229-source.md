@@ -4,7 +4,7 @@ title: "P-ADO 与上游 P-DCO 单点反演的连续根、整组置信集与实�
 title_original: "有限探测角下的混合比估计、误差与多解"
 aliases: [single-likelihood-20261229, 整组似然反演, 上游 P-DCO 四根, 单点网格择支]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: active
 source_type: reproducible-local-research
 reading_depth: read
@@ -12,7 +12,7 @@ year: 2026
 canonical_source: "P-ADO and P-DCO single-observation study 2026-12-29"
 citation_key: PadoDcoSingleLikelihood20261229
 raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/manifest.json"
-raw_sha256: "c7297648533736a35a885faaead30dadcc977a74ab5d0adc2f782c91d1d18f71"
+raw_sha256: "0ca1ab1be22c420c89cd3607d6f38a96a85727aab6f672c37cabc2ac224cd8a9"
 raw_storage_status: archived-local
 archive_required: true
 evidence_sources: [pado-45-injection-20261226-source, p-dco-lm-injection-20261229-source, dco-rmi-injection-20261225-source, multipolelm-physical-response-20261227, rahaman-2026-82kr-negative-parity-octupole, rajbanshi-2025-82kr-two-neutron-wobbling, chakraborty-2020-multiphonon-longitudinal-wobbling-127xe, lv-2022-evidence-against-wobbling-135pr, kerr-1973-fe55-same-state, romano-shaikh-2010-identified-set]
@@ -26,6 +26,8 @@ tags: [mixing-ratio, pado, dco, wobbling, likelihood, confidence-set, magnetic-s
 2026-12-29，Wiki 本地数值研究。用户指定原计划与上游 P-DCO 注入，正式研究按 `$research-go` 启动。[中文报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf) · [22 表工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/results.xlsx) · [计算说明](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/README.md) · [哈希清单](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/manifest.json)
 
 ## Scope and Reading Depth
+
+2026-12-30 图解版把原 19 节的计算与案例扩展成 118 页报告。第 20、21 页对照十二套规则和固定注入表现，第 22–33 页逐套展示从观测、参数面到一维曲线与完整区间的过程，第 34–37 页比较四类辅助问题。第 38 页按条件索引第 39–118 页的 40 对图。[逐页数据清单](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/inventory.json) · [原版 PDF](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/report.pdf) · [原版清单](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/manifest.json)
 
 回查研究计划、两套观测输入、旧剖面行和 multipoleLM 0.1.0 发行包。复算全部主表和连续根。旧 P-ADO 120 例及 P-DCO 80 例的区间复用，新增 45°/90° 的 40 例补齐。正确的数据谱系见 [[pado-45-injection-20261226-source]]、[[p-dco-lm-injection-20261229-source]]、[[dco-rmi-injection-20261225-source]]。同一响应在不同坐标表达、同一核反应的不同论文、同一线的多角比均保留依赖关系。
 
@@ -59,6 +61,12 @@ tags: [mixing-ratio, pado, dco, wobbling, likelihood, confidence-set, magnetic-s
 | R16 resolution | 同号 5 与 10 允许重拟取向，在 37/48 与 48/48 个起点存在一对真态使较弱一端的成功上界低于 68.27%。 | statistical-bound | integer polynomial and witness | 第 9 页，resolution_proof.json，pure_audit.json |
 | R17 lattice | 原域 240 个全域离散最高峰偏差均小于 0.00105。平移取向半步，118 个多根例中 93 个换根。25 个等强注入以外，48/93 跨占优。 | model-result | targeted grid maxima and direct checks | 第 4 页，lattice_comparison.csv，lattice_check.json |
 | R18 limits | 72 个端点、12 个各向同性、24 个极大有限幅比控制核验，等强端点份额按 0.5 返回。 | numerical-validation | closed-edge replay | 第 17–18 页，closed_check.json，limit_checks.csv |
+
+### 图解版的跨方法复核
+
+- **确定中心与区间**。以方案、注入编号为键，P-ADO 12 套、上游 P-DCO 11 套，每套每种模式 120 个观测，合计 2760 组。历史 G06 仅有 P-ADO。合并同段多根的重复端点后，保留 4069 段、4070 个段峰或中心标记。721 段无精确中心，713 段含多个中心。九套新规则共用原域的 366 个连续根。相同主法在不同对照页、多重放大及坐标变换中只计一次。见报告第 20–21、38 页及 [分支核对程序](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_data.py)。
+- **取向错配反例**。固定 G03 权重后，P-ADO 70 个判 E2 中有 10 个真 M1、12 个等强，上游 P-DCO 78 个中有 23 个真 M1、12 个等强。这 57 个错误的 E2 判断均来自 $s=0.6$ 的确定中心。没有叠加测量涨落，计数仅描述本批注入。A107 的 G06 以两支支持 E2，真值 $+5$ 落在两段之间。见第 21、24 页，`baseline.csv` 的 gate、lo、hi 与 `truth.csv` 按 id 联接，判别遍历该例的全部闭区间。
+- **图形与统计**。三条历史剖面回查 A107 的 `mix.csv.gz`。其余图解从已校准的接受域反查每个角箱关联的相容均值格数。正数表示保留，格数本身依赖网格，不能作为选支概率。2160 组新区间逐段比对最终位图。幅比和反正切分别变换每段的两端及每个中心，触边和无根段单列。见 [流程图实现](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_flows.py) 与 [复绘入口](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/draw_atlas.py)。
 
 ## Competing Interpretations and Limitations
 

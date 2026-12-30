@@ -1,7 +1,7 @@
 <!-- auto-generated from report contract; do not edit -->
 # 有限探测角下 P-ADO 与 P-DCO 的混合比估计、误差与多解
 
-Contract: single-likelihood-20261229 / 1.3.0
+Contract: single-likelihood-20261229 / 2.0.0
 
 ## Report structure
 
@@ -11,6 +11,9 @@ Contract: single-likelihood-20261229 / 1.3.0
 | s2 | - | 似然区间与覆盖 | science, compile, pages |
 | s3 | - | 物理分辨力与附加角比 | science, compile, pages |
 | s4 | - | 使用与复核 | science, compile, pages |
+| s5 | - | 从观测点到完整区间 | science, compile, pages |
+| s6 | - | 辅助统计与附加测量 | science, compile, pages |
+| s7 | - | 注入反演双坐标图册 | science, compile, pages |
 
 ## Execution contracts
 
@@ -19,13 +22,13 @@ Contract: single-likelihood-20261229 / 1.3.0
 | Field | Value |
 | --- | --- |
 | reader_question | 一个观测点能否识别 δ，误差带能否支持 E2 占优？ |
-| metric_ids | cross |
-| evidence_ids | protocol, observations, roots, root-audit, support, intervals, coverage, noise, readback, opponents, ceiling, weak, legacy, curve, geometry, inversion, region, calibrate, selection, validation, program, arms, workbook, plot, refs, tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, latest, catalog, counts, direction, structure_test, ordered, rank, tails, refball, controls, measures, resolution, fits, real, guard, weights, stress, effect, sheet_check, code-reader_data, code-workbook_results, code-population, code-eliminate, code-resolution_check, code-priority, code-refline, external, benchmark, precedent, reference-set, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice, lattice, lattice-counts, lattice-source, physical-check, edge-code, edge-cases, numeric-replay, reader-notes, replay-notes |
-| presentation | 逐支结果、取向极限和噪声复核 |
-| acceptance | structure, figures, cross-count, ambiguity, calibration, power, source-check, measure-meaning, extra-line, response-rank, lines, center-risk, grid-origin |
+| metric_ids | cross, paired-results |
+| evidence_ids | protocol, observations, roots, root-audit, support, intervals, coverage, noise, readback, opponents, ceiling, weak, legacy, curve, geometry, inversion, region, calibrate, selection, validation, program, arms, workbook, plot, refs, tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, latest, catalog, counts, direction, structure_test, ordered, rank, tails, refball, controls, measures, resolution, fits, real, guard, weights, stress, effect, sheet_check, code-reader_data, code-workbook_results, code-population, code-eliminate, code-resolution_check, code-priority, code-refline, external, benchmark, precedent, reference-set, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice, lattice, lattice-counts, lattice-source, physical-check, edge-code, edge-cases, numeric-replay, reader-notes, replay-notes, code-atlas_data, code-atlas_scatter, code-atlas_flows, code-atlas_summary, code-atlas_diagnostics, code-draw_atlas, atlas-truth, atlas-branches_compact, atlas-branches_correlated, atlas-priority_parts_belts, atlas-summary_belts, atlas-summary_compact, atlas-summary_correlated, atlas-priority_belts, atlas-count_contrasts, atlas-e2_values, atlas-e2_calibration, atlas-reference_ranges, atlas-elimination_roots, atlas-confirmation_3, atlas-measure, atlas-shape_comparison, rmi-curves, layout-delta, layout-angle, plate-intro, plate-correlation, plate-power, plate-population, plate-decisions, plate-comparison, plate-performance, plate-reading, plate-workflows, plate-diagnostics, plate-injections, plate-index, plate-inventory |
+| presentation | 理论与回代、逐例方法图解及按自旋、取向和三角组配对的双坐标全图册 |
+| acceptance | structure, figures, cross-count, ambiguity, calibration, power, source-check, measure-meaning, extra-line, response-rank, lines, center-risk, grid-origin, atlas-sets, atlas-mapping, pair-count |
 | depends_on |  |
 | owner | 本轮研究总控 |
-| inputs | protocol, observations, roots, root-audit, support, intervals, coverage, noise, readback, opponents, ceiling, weak, legacy, curve, geometry, inversion, region, calibrate, selection, validation, program, arms, workbook, plot, refs, tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, latest, catalog, counts, direction, structure_test, ordered, rank, tails, refball, controls, measures, resolution, fits, real, guard, weights, stress, effect, sheet_check, code-reader_data, code-workbook_results, code-population, code-eliminate, code-resolution_check, code-priority, code-refline, external, benchmark, precedent, reference-set, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice, lattice, lattice-counts, lattice-source, physical-check, edge-code, edge-cases, numeric-replay, reader-notes, replay-notes |
+| inputs | protocol, observations, roots, root-audit, support, intervals, coverage, noise, readback, opponents, ceiling, weak, legacy, curve, geometry, inversion, region, calibrate, selection, validation, program, arms, workbook, plot, refs, tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, latest, catalog, counts, direction, structure_test, ordered, rank, tails, refball, controls, measures, resolution, fits, real, guard, weights, stress, effect, sheet_check, code-reader_data, code-workbook_results, code-population, code-eliminate, code-resolution_check, code-priority, code-refline, external, benchmark, precedent, reference-set, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice, lattice, lattice-counts, lattice-source, physical-check, edge-code, edge-cases, numeric-replay, reader-notes, replay-notes, code-atlas_data, code-atlas_scatter, code-atlas_flows, code-atlas_summary, code-atlas_diagnostics, code-draw_atlas, atlas-truth, atlas-branches_compact, atlas-branches_correlated, atlas-priority_parts_belts, atlas-summary_belts, atlas-summary_compact, atlas-summary_correlated, atlas-priority_belts, atlas-count_contrasts, atlas-e2_values, atlas-e2_calibration, atlas-reference_ranges, atlas-elimination_roots, atlas-confirmation_3, atlas-measure, atlas-shape_comparison, rmi-curves, layout-delta, layout-angle, plate-intro, plate-correlation, plate-power, plate-population, plate-decisions, plate-comparison, plate-performance, plate-reading, plate-workflows, plate-diagnostics, plate-injections, plate-index, plate-inventory |
 | outputs | outline, science |
 
 ### Node compile
@@ -39,7 +42,7 @@ Contract: single-likelihood-20261229 / 1.3.0
 | acceptance | build-check, pdf-check |
 | depends_on | science |
 | owner | 编译者 |
-| inputs | tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice |
+| inputs | tex, fig-preimages, fig-likelihood, fig-sets, fig-repeat, fig-weakness, fig-arms, fig-examples, fig-measures, fig-acceptance, fig-angle_error, fig-reference, fig-lattice, plate-intro, plate-correlation, plate-power, plate-population, plate-decisions, plate-comparison, plate-performance, plate-reading, plate-workflows, plate-diagnostics, plate-injections, plate-index |
 | outputs | pdf, log, build |
 
 ### Node pages
@@ -49,7 +52,7 @@ Contract: single-likelihood-20261229 / 1.3.0
 | reader_question | 逐页显示、文字和图表是否完整？ |
 | metric_ids |  |
 | evidence_ids | pdf |
-| presentation | 渲染最终 PDF 并按页回读 |
+| presentation | 原报告、12 套方法、辅助图解和 80 页图册逐页回读，核对目录和双向链接 |
 | acceptance | page-check |
 | depends_on | compile |
 | owner | 视觉复核者 |
@@ -77,6 +80,25 @@ Contract: single-likelihood-20261229 / 1.3.0
 }
 ```
 
+### Metric paired-results
+
+| Field | Value |
+| --- | --- |
+| definition | 指定方案对注入观测给出的完整分支集合 |
+| numerator | 按方案与注入编号去重 |
+| denominator | P-ADO 12 套与 P-DCO 11 套，每套每种模式 120 例 |
+| grain | 一套方案对一个观测 |
+| time_window | 原域及名义格，2026-12-29 的确定中心 |
+| missing_rule | P-DCO 无 G06。相邻坐标图与重复主法不重计，同段保留全部根 |
+| unit | 组 |
+
+```json
+{
+  "artifact": "plate-inventory",
+  "pointer": "/unique_results"
+}
+```
+
 ## Acceptance checks
 
 ### Check structure
@@ -88,7 +110,10 @@ Contract: single-likelihood-20261229 / 1.3.0
     "单点反演与中心",
     "似然区间与覆盖",
     "物理分辨力与附加角比",
-    "使用与复核"
+    "使用与复核",
+    "从观测点到完整区间",
+    "辅助统计与附加测量",
+    "注入反演双坐标图册"
   ],
   "id": "structure",
   "type": "headings"
@@ -148,6 +173,50 @@ Contract: single-likelihood-20261229 / 1.3.0
     {
       "artifact": "fig-lattice",
       "label": "figures/lattice.pdf"
+    },
+    {
+      "artifact": "plate-intro",
+      "label": "figures/atlas/intro.pdf"
+    },
+    {
+      "artifact": "plate-correlation",
+      "label": "figures/atlas/correlation.pdf"
+    },
+    {
+      "artifact": "plate-power",
+      "label": "figures/atlas/power.pdf"
+    },
+    {
+      "artifact": "plate-population",
+      "label": "figures/atlas/population.pdf"
+    },
+    {
+      "artifact": "plate-decisions",
+      "label": "figures/atlas/decisions.pdf"
+    },
+    {
+      "artifact": "plate-comparison",
+      "label": "figures/atlas/comparison.pdf"
+    },
+    {
+      "artifact": "plate-performance",
+      "label": "figures/atlas/performance.pdf"
+    },
+    {
+      "artifact": "plate-reading",
+      "label": "figures/atlas/reading.pdf"
+    },
+    {
+      "artifact": "plate-workflows",
+      "label": "figures/atlas/workflows.pdf"
+    },
+    {
+      "artifact": "plate-diagnostics",
+      "label": "figures/atlas/diagnostics.pdf"
+    },
+    {
+      "artifact": "plate-injections",
+      "label": "figures/atlas/injections.pdf"
     }
   ],
   "id": "figures",
@@ -250,7 +319,9 @@ Contract: single-likelihood-20261229 / 1.3.0
     "response-rank",
     "lines",
     "center-risk",
-    "grid-origin"
+    "grid-origin",
+    "atlas-sets",
+    "atlas-mapping"
   ],
   "id": "source-check",
   "scope": "scientific",
@@ -332,7 +403,45 @@ Contract: single-likelihood-20261229 / 1.3.0
     "edge-cases",
     "numeric-replay",
     "reader-notes",
-    "replay-notes"
+    "replay-notes",
+    "code-atlas_data",
+    "code-atlas_scatter",
+    "code-atlas_flows",
+    "code-atlas_summary",
+    "code-atlas_diagnostics",
+    "code-draw_atlas",
+    "atlas-truth",
+    "atlas-branches_compact",
+    "atlas-branches_correlated",
+    "atlas-priority_parts_belts",
+    "atlas-summary_belts",
+    "atlas-summary_compact",
+    "atlas-summary_correlated",
+    "atlas-priority_belts",
+    "atlas-count_contrasts",
+    "atlas-e2_values",
+    "atlas-e2_calibration",
+    "atlas-reference_ranges",
+    "atlas-elimination_roots",
+    "atlas-confirmation_3",
+    "atlas-measure",
+    "atlas-shape_comparison",
+    "rmi-curves",
+    "layout-delta",
+    "layout-angle",
+    "plate-intro",
+    "plate-correlation",
+    "plate-power",
+    "plate-population",
+    "plate-decisions",
+    "plate-comparison",
+    "plate-performance",
+    "plate-reading",
+    "plate-workflows",
+    "plate-diagnostics",
+    "plate-injections",
+    "plate-index",
+    "plate-inventory"
   ],
   "type": "audit"
 }
@@ -361,7 +470,19 @@ Contract: single-likelihood-20261229 / 1.3.0
     "fig-acceptance",
     "fig-angle_error",
     "fig-reference",
-    "fig-lattice"
+    "fig-lattice",
+    "plate-intro",
+    "plate-correlation",
+    "plate-power",
+    "plate-population",
+    "plate-decisions",
+    "plate-comparison",
+    "plate-performance",
+    "plate-reading",
+    "plate-workflows",
+    "plate-diagnostics",
+    "plate-injections",
+    "plate-index"
   ],
   "type": "build-log"
 }
@@ -373,7 +494,7 @@ Contract: single-likelihood-20261229 / 1.3.0
 {
   "artifact": "pdf",
   "id": "pdf-check",
-  "pages": 19,
+  "pages": 118,
   "type": "pdf"
 }
 ```
@@ -384,7 +505,7 @@ Contract: single-likelihood-20261229 / 1.3.0
 {
   "artifact": "visual",
   "id": "page-check",
-  "pages": 19,
+  "pages": 118,
   "scope": "visual",
   "targets": [
     "tex",
@@ -521,6 +642,100 @@ Contract: single-likelihood-20261229 / 1.3.0
       "artifact": "lattice-counts",
       "lineage": "原输入和历史剖面、相同的测量误差",
       "locator": "summary 中 half_s 组及各几何的平移检验"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check pair-count
+
+```json
+{
+  "artifact": "outline",
+  "id": "pair-count",
+  "metric_id": "paired-results",
+  "selector": {
+    "prefix": "独立列出的方案与注入组合共 ",
+    "suffix": " 组。"
+  },
+  "type": "metric"
+}
+```
+
+### Check atlas-sets
+
+```json
+{
+  "alternative": "角度和幅比显示距离不同，分离段与无根段均可能改变物理解释",
+  "artifact": "tex",
+  "audit_id": "source-check",
+  "id": "atlas-sets",
+  "kind": "model-result",
+  "limitations": "原支持域，触边保留，无根段参与判别。相同主法在不同对照页仅计一次",
+  "needle": "两个坐标下的全部分支",
+  "sources": [
+    {
+      "artifact": "plate-inventory",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "unique_results 和各页 method、case、区间及中心数"
+    },
+    {
+      "artifact": "legacy",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "三种剖面的 gate、peak 与 lo/hi"
+    },
+    {
+      "artifact": "intervals",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "disk、joint、light 逐根区间"
+    },
+    {
+      "artifact": "atlas-branches_compact",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "两种缩带逐段结果"
+    },
+    {
+      "artifact": "atlas-branches_correlated",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "相关保护与边缘矩形"
+    },
+    {
+      "artifact": "atlas-priority_parts_belts",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "两种占优排序最终区间"
+    }
+  ],
+  "type": "claim"
+}
+```
+
+### Check atlas-mapping
+
+```json
+{
+  "alternative": "剖面高度、分支积分质量和接受格数含义不同",
+  "artifact": "tex",
+  "audit_id": "source-check",
+  "id": "atlas-mapping",
+  "kind": "model-result",
+  "limitations": "反演格数只显示接受关系，完整集合读自名义分支表",
+  "needle": "均值格数",
+  "sources": [
+    {
+      "artifact": "code-atlas_flows",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "从接受阈值与角箱登记重建 n，核对最终位图"
+    },
+    {
+      "artifact": "rmi-curves",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "A107 的三种剖面与最佳取向"
+    },
+    {
+      "artifact": "plate-inventory",
+      "lineage": "确定中心注入、原域结果及同一观测的全部分支",
+      "locator": "workflows 逐例图解检查"
     }
   ],
   "type": "claim"

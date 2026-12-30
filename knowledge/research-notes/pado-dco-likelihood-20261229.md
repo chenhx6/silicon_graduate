@@ -3,12 +3,12 @@ type: research-note
 title: "两个极角下 P-ADO 与 P-DCO 的所有相容分支、误差和 E2 判断"
 aliases: [单点似然反演 20261229, 单点反演与离散峰, 同初态参考角比]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 status: active
 reasoning_status: provisional
 created_from: project
 evidence_sources: [single-likelihood-20261229-source, p-dco-lm-injection-20261229-source, pado-45-injection-20261226-source, dco-rmi-injection-20261225-source, multipolelm-physical-response-20261227, pdg-2025-statistics, romano-shaikh-2010-identified-set, batlle-2024-inversion-v3, stanley-2026-sampling-calibration-v2, punzi-2005-nuisance-ordering, kerr-1973-fe55-same-state]
-raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/manifest.json"
+raw_file: "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/manifest.json"
 raw_sha256: "c7297648533736a35a885faaead30dadcc977a74ab5d0adc2f782c91d1d18f71"
 raw_storage_status: archived-local
 archive_required: true
@@ -22,6 +22,8 @@ tags: [pado, dco, mixing-ratio, likelihood, magnetic-substates, coverage, wobbli
 在束 γ 阵列只剩两三个可用极角组，实验给同一条跃迁的单线 P 和一个常规角比。先解决有符号混合比 δ 中心与上下误差的可靠报道，再研究为什么同一个观测对应两个或更多参数组，以及能否据此判断带间 E2 占优。用户于 2026-12-29 启动正式研究。项目入口为 [[sigma-over-i-uncertainty-in-pado-mixing-ratio-extraction]]。[研究计划](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/research-plan.md) · [研究报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf) · [工作簿](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/results.xlsx)
 
 ## Grounded Evidence
+
+2026-12-30 补充的图解、基准错配计数与双坐标图册见 [[single-likelihood-20261229-source]] 的「图解版的跨方法复核」。本页的原研究周期与 549 项历史清单对应 2026-12-29 版，新增的图形复核沿用同一批观测。
 
 全部实验条件、初始输入和逐轮证据见 [[single-likelihood-20261229-source]]。A 编号对应 [[pado-45-injection-20261226-source]] 的三组角度，L 编号对应 [[p-dco-lm-injection-20261229-source]]。后者为单线偏振，上游纯拉伸 E2 门，交换角符合强度先作方位平均。角比误差、参考自旋和偏振前的去取向须同时保留。采用 [[multipolelm-physical-response-20261227]] 的发射相位。
 

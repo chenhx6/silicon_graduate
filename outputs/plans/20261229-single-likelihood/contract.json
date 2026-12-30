@@ -1,7 +1,7 @@
 {
   "schema": "wiki-report-contract-v1",
   "id": "single-likelihood-20261229",
-  "version": "1.3.0",
+  "version": "2.0.0",
   "title": "有限探测角下 P-ADO 与 P-DCO 的混合比估计、误差与多解",
   "artifacts": [
     {
@@ -428,6 +428,196 @@
       "id": "replay-notes",
       "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/README.md",
       "kind": "document"
+    },
+    {
+      "id": "code-atlas_data",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_data.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-atlas_scatter",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_scatter.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-atlas_flows",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_flows.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-atlas_summary",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_summary.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-atlas_diagnostics",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/atlas_diagnostics.py",
+      "kind": "code"
+    },
+    {
+      "id": "code-draw_atlas",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/draw_atlas.py",
+      "kind": "code"
+    },
+    {
+      "id": "atlas-truth",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/truth.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-branches_compact",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/branches_compact.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-branches_correlated",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/branches_correlated.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-priority_parts_belts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/priority_parts_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-summary_belts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/summary_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-summary_compact",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/summary_compact.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-summary_correlated",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/summary_correlated.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-priority_belts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/priority_belts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-count_contrasts",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/count_contrasts.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-e2_values",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/e2_values.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-e2_calibration",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/e2_calibration.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-reference_ranges",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/reference_ranges.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-elimination_roots",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/elimination_roots.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-confirmation_3",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/confirmation_3.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-measure",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/measure.csv",
+      "kind": "data"
+    },
+    {
+      "id": "atlas-shape_comparison",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/likelihood/results/shape_comparison.csv",
+      "kind": "data"
+    },
+    {
+      "id": "rmi-curves",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/results/study_20261226/delta+5_thetaS125_Ii5_If4_s0.3/mix.csv.gz",
+      "kind": "data"
+    },
+    {
+      "id": "layout-delta",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226_sigma_i_2/Ii5.5_If4.5_s0.3/compare_RMI_scatter_delta.svg",
+      "kind": "evidence"
+    },
+    {
+      "id": "layout-angle",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226_sigma_i_2/Ii5.5_If4.5_s0.3/compare_RMI_scatter_angle.svg",
+      "kind": "evidence"
+    },
+    {
+      "id": "plate-intro",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/intro.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-correlation",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/correlation.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-power",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/power.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-population",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/population.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-decisions",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/decisions.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-comparison",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/comparison.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-performance",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/performance.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-reading",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/reading.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-workflows",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/workflows.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-diagnostics",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/diagnostics.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-injections",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/injections.pdf",
+      "kind": "figure"
+    },
+    {
+      "id": "plate-index",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/plates.tex",
+      "kind": "source-text"
+    },
+    {
+      "id": "plate-inventory",
+      "path": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/figures/atlas/inventory.json",
+      "kind": "data"
     }
   ],
   "view_artifact": "sop",
@@ -446,6 +636,21 @@
         "artifact": "root-audit",
         "pointer": "/summary/all/both_sides"
       }
+    },
+    {
+      "id": "paired-results",
+      "definition": "指定方案对注入观测给出的完整分支集合",
+      "numerator": "按方案与注入编号去重",
+      "denominator": "P-ADO 12 套与 P-DCO 11 套，每套每种模式 120 例",
+      "grain": "一套方案对一个观测",
+      "time_window": "原域及名义格，2026-12-29 的确定中心",
+      "missing_rule": "P-DCO 无 G06。相邻坐标图与重复主法不重计，同段保留全部根",
+      "unit": "组",
+      "decimals": 0,
+      "source": {
+        "artifact": "plate-inventory",
+        "pointer": "/unique_results"
+      }
     }
   ],
   "nodes": [
@@ -453,9 +658,10 @@
       "id": "science",
       "reader_question": "一个观测点能否识别 δ，误差带能否支持 E2 占优？",
       "owner": "本轮研究总控",
-      "presentation": "逐支结果、取向极限和噪声复核",
+      "presentation": "理论与回代、逐例方法图解及按自旋、取向和三角组配对的双坐标全图册",
       "metric_ids": [
-        "cross"
+        "cross",
+        "paired-results"
       ],
       "evidence_ids": [
         "protocol",
@@ -534,7 +740,45 @@
         "edge-cases",
         "numeric-replay",
         "reader-notes",
-        "replay-notes"
+        "replay-notes",
+        "code-atlas_data",
+        "code-atlas_scatter",
+        "code-atlas_flows",
+        "code-atlas_summary",
+        "code-atlas_diagnostics",
+        "code-draw_atlas",
+        "atlas-truth",
+        "atlas-branches_compact",
+        "atlas-branches_correlated",
+        "atlas-priority_parts_belts",
+        "atlas-summary_belts",
+        "atlas-summary_compact",
+        "atlas-summary_correlated",
+        "atlas-priority_belts",
+        "atlas-count_contrasts",
+        "atlas-e2_values",
+        "atlas-e2_calibration",
+        "atlas-reference_ranges",
+        "atlas-elimination_roots",
+        "atlas-confirmation_3",
+        "atlas-measure",
+        "atlas-shape_comparison",
+        "rmi-curves",
+        "layout-delta",
+        "layout-angle",
+        "plate-intro",
+        "plate-correlation",
+        "plate-power",
+        "plate-population",
+        "plate-decisions",
+        "plate-comparison",
+        "plate-performance",
+        "plate-reading",
+        "plate-workflows",
+        "plate-diagnostics",
+        "plate-injections",
+        "plate-index",
+        "plate-inventory"
       ],
       "inputs": [
         "protocol",
@@ -613,7 +857,45 @@
         "edge-cases",
         "numeric-replay",
         "reader-notes",
-        "replay-notes"
+        "replay-notes",
+        "code-atlas_data",
+        "code-atlas_scatter",
+        "code-atlas_flows",
+        "code-atlas_summary",
+        "code-atlas_diagnostics",
+        "code-draw_atlas",
+        "atlas-truth",
+        "atlas-branches_compact",
+        "atlas-branches_correlated",
+        "atlas-priority_parts_belts",
+        "atlas-summary_belts",
+        "atlas-summary_compact",
+        "atlas-summary_correlated",
+        "atlas-priority_belts",
+        "atlas-count_contrasts",
+        "atlas-e2_values",
+        "atlas-e2_calibration",
+        "atlas-reference_ranges",
+        "atlas-elimination_roots",
+        "atlas-confirmation_3",
+        "atlas-measure",
+        "atlas-shape_comparison",
+        "rmi-curves",
+        "layout-delta",
+        "layout-angle",
+        "plate-intro",
+        "plate-correlation",
+        "plate-power",
+        "plate-population",
+        "plate-decisions",
+        "plate-comparison",
+        "plate-performance",
+        "plate-reading",
+        "plate-workflows",
+        "plate-diagnostics",
+        "plate-injections",
+        "plate-index",
+        "plate-inventory"
       ],
       "outputs": [
         "outline",
@@ -633,7 +915,10 @@
         "response-rank",
         "lines",
         "center-risk",
-        "grid-origin"
+        "grid-origin",
+        "atlas-sets",
+        "atlas-mapping",
+        "pair-count"
       ]
     },
     {
@@ -658,7 +943,19 @@
         "fig-acceptance",
         "fig-angle_error",
         "fig-reference",
-        "fig-lattice"
+        "fig-lattice",
+        "plate-intro",
+        "plate-correlation",
+        "plate-power",
+        "plate-population",
+        "plate-decisions",
+        "plate-comparison",
+        "plate-performance",
+        "plate-reading",
+        "plate-workflows",
+        "plate-diagnostics",
+        "plate-injections",
+        "plate-index"
       ],
       "outputs": [
         "pdf",
@@ -677,7 +974,7 @@
       "id": "pages",
       "reader_question": "逐页显示、文字和图表是否完整？",
       "owner": "视觉复核者",
-      "presentation": "渲染最终 PDF 并按页回读",
+      "presentation": "原报告、12 套方法、辅助图解和 80 页图册逐页回读，核对目录和双向链接",
       "metric_ids": [],
       "evidence_ids": [
         "pdf"
@@ -707,7 +1004,10 @@
         "单点反演与中心",
         "似然区间与覆盖",
         "物理分辨力与附加角比",
-        "使用与复核"
+        "使用与复核",
+        "从观测点到完整区间",
+        "辅助统计与附加测量",
+        "注入反演双坐标图册"
       ]
     },
     {
@@ -762,6 +1062,50 @@
         {
           "artifact": "fig-lattice",
           "label": "figures/lattice.pdf"
+        },
+        {
+          "artifact": "plate-intro",
+          "label": "figures/atlas/intro.pdf"
+        },
+        {
+          "artifact": "plate-correlation",
+          "label": "figures/atlas/correlation.pdf"
+        },
+        {
+          "artifact": "plate-power",
+          "label": "figures/atlas/power.pdf"
+        },
+        {
+          "artifact": "plate-population",
+          "label": "figures/atlas/population.pdf"
+        },
+        {
+          "artifact": "plate-decisions",
+          "label": "figures/atlas/decisions.pdf"
+        },
+        {
+          "artifact": "plate-comparison",
+          "label": "figures/atlas/comparison.pdf"
+        },
+        {
+          "artifact": "plate-performance",
+          "label": "figures/atlas/performance.pdf"
+        },
+        {
+          "artifact": "plate-reading",
+          "label": "figures/atlas/reading.pdf"
+        },
+        {
+          "artifact": "plate-workflows",
+          "label": "figures/atlas/workflows.pdf"
+        },
+        {
+          "artifact": "plate-diagnostics",
+          "label": "figures/atlas/diagnostics.pdf"
+        },
+        {
+          "artifact": "plate-injections",
+          "label": "figures/atlas/injections.pdf"
         }
       ]
     },
@@ -840,7 +1184,9 @@
         "response-rank",
         "lines",
         "center-risk",
-        "grid-origin"
+        "grid-origin",
+        "atlas-sets",
+        "atlas-mapping"
       ],
       "targets": [
         "protocol",
@@ -920,7 +1266,45 @@
         "edge-cases",
         "numeric-replay",
         "reader-notes",
-        "replay-notes"
+        "replay-notes",
+        "code-atlas_data",
+        "code-atlas_scatter",
+        "code-atlas_flows",
+        "code-atlas_summary",
+        "code-atlas_diagnostics",
+        "code-draw_atlas",
+        "atlas-truth",
+        "atlas-branches_compact",
+        "atlas-branches_correlated",
+        "atlas-priority_parts_belts",
+        "atlas-summary_belts",
+        "atlas-summary_compact",
+        "atlas-summary_correlated",
+        "atlas-priority_belts",
+        "atlas-count_contrasts",
+        "atlas-e2_values",
+        "atlas-e2_calibration",
+        "atlas-reference_ranges",
+        "atlas-elimination_roots",
+        "atlas-confirmation_3",
+        "atlas-measure",
+        "atlas-shape_comparison",
+        "rmi-curves",
+        "layout-delta",
+        "layout-angle",
+        "plate-intro",
+        "plate-correlation",
+        "plate-power",
+        "plate-population",
+        "plate-decisions",
+        "plate-comparison",
+        "plate-performance",
+        "plate-reading",
+        "plate-workflows",
+        "plate-diagnostics",
+        "plate-injections",
+        "plate-index",
+        "plate-inventory"
       ]
     },
     {
@@ -944,14 +1328,26 @@
         "fig-acceptance",
         "fig-angle_error",
         "fig-reference",
-        "fig-lattice"
+        "fig-lattice",
+        "plate-intro",
+        "plate-correlation",
+        "plate-power",
+        "plate-population",
+        "plate-decisions",
+        "plate-comparison",
+        "plate-performance",
+        "plate-reading",
+        "plate-workflows",
+        "plate-diagnostics",
+        "plate-injections",
+        "plate-index"
       ]
     },
     {
       "id": "pdf-check",
       "type": "pdf",
       "artifact": "pdf",
-      "pages": 19
+      "pages": 118
     },
     {
       "id": "page-check",
@@ -963,7 +1359,7 @@
         "pdf",
         "render"
       ],
-      "pages": 19
+      "pages": 118
     },
     {
       "id": "measure-meaning",
@@ -1066,6 +1462,85 @@
       ],
       "limitations": "只比较离散峰标签，保留物理支持域及误差",
       "alternative": "数值对齐造成表观命中，平移稳定亦不能证明唯一性"
+    },
+    {
+      "id": "pair-count",
+      "type": "metric",
+      "artifact": "outline",
+      "metric_id": "paired-results",
+      "selector": {
+        "prefix": "独立列出的方案与注入组合共 ",
+        "suffix": " 组。"
+      }
+    },
+    {
+      "id": "atlas-sets",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "两个坐标下的全部分支",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "plate-inventory",
+          "locator": "unique_results 和各页 method、case、区间及中心数",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "legacy",
+          "locator": "三种剖面的 gate、peak 与 lo/hi",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "intervals",
+          "locator": "disk、joint、light 逐根区间",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "atlas-branches_compact",
+          "locator": "两种缩带逐段结果",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "atlas-branches_correlated",
+          "locator": "相关保护与边缘矩形",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "atlas-priority_parts_belts",
+          "locator": "两种占优排序最终区间",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        }
+      ],
+      "limitations": "原支持域，触边保留，无根段参与判别。相同主法在不同对照页仅计一次",
+      "alternative": "角度和幅比显示距离不同，分离段与无根段均可能改变物理解释"
+    },
+    {
+      "id": "atlas-mapping",
+      "type": "claim",
+      "artifact": "tex",
+      "needle": "均值格数",
+      "kind": "model-result",
+      "audit_id": "source-check",
+      "sources": [
+        {
+          "artifact": "code-atlas_flows",
+          "locator": "从接受阈值与角箱登记重建 n，核对最终位图",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "rmi-curves",
+          "locator": "A107 的三种剖面与最佳取向",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        },
+        {
+          "artifact": "plate-inventory",
+          "locator": "workflows 逐例图解检查",
+          "lineage": "确定中心注入、原域结果及同一观测的全部分支"
+        }
+      ],
+      "limitations": "反演格数只显示接受关系，完整集合读自名义分支表",
+      "alternative": "剖面高度、分支积分质量和接受格数含义不同"
     }
   ],
   "sections": [
@@ -1109,6 +1584,42 @@
       "id": "s4",
       "title": "使用与复核",
       "heading": "使用与复核",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "从观测点到完整区间",
+      "heading": "从观测点到完整区间",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "辅助统计与附加测量",
+      "heading": "辅助统计与附加测量",
+      "parent": null,
+      "artifact": "outline",
+      "node_ids": [
+        "science",
+        "compile",
+        "pages"
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "注入反演双坐标图册",
+      "heading": "注入反演双坐标图册",
       "parent": null,
       "artifact": "outline",
       "node_ids": [

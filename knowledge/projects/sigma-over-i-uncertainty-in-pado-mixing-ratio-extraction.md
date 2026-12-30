@@ -3,7 +3,7 @@ type: project
 title: "Sigma-over-I uncertainty in P-ADO mixing-ratio extraction"
 aliases: [sigma over I uncertainty, sigma/I uncertainty, P-ADO sigma over I, alignment uncertainty in P-ADO, NST sigma-over-I evidence map]
 created: 2026-07-08
-updated: 2026-12-29
+updated: 2026-12-30
 status: active
 review_status: human-reviewed
 project_stage: evidence-map
@@ -15,6 +15,10 @@ tags: [pado, mixing-ratio, angular-distribution, polarization, alignment, sigma-
 # Sigma-over-I Uncertainty in P-ADO Mixing-Ratio Extraction
 
 ## Active Summary for Agents
+
+### 2026-12-30 · 从图形复核注入反演
+
+[图解版报告](../../raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf) 第 20–21 页比较相同注入在不同角组和各统计规则下的表现，第 38 页可点击进入 40 对幅比图与混合角图。纵向线段表示相容区间，中心数与段数分别保留。取向门可产生很窄但遗漏真值的区间。固定 G03 时，两种模式合计有 57 个非 E2 占优注入被判为 E2，全部来自 $s=0.6$。核对范围与原表见 [[single-likelihood-20261229-source]]。
 
 ### 2026-12-29 · 从单点似然估计有符号的混合比
 

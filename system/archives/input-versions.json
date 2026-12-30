@@ -40,5 +40,29 @@
   "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226/index.html": {
     "current_sha256": "b96dcecdc5ce5bdcf949b3fe144d5e3ff863ee3ccb166f1e3edeeedf98d4306f",
     "relocated_to": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/slide_figure/20261226_sigma_i_2/index.html"
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.pdf": {
+    "current_sha256": "5a0aa3a3c0992a2b81ecaf58423bc167d415438efd5808e827dd61efa43cacd6",
+    "snapshots": {
+      "c14adf705d0ee9b06ce1a5477d60098b03572c82b4c52c799efd786f855b8065": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/report.pdf"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.tex": {
+    "current_sha256": "3452e0afffeba841e062e7332a029ab1006fc1abb03359d906ca3ac57d6da85b",
+    "snapshots": {
+      "9d61b1e419f0a1faa08b900d5ba5bb63b770083c09fe1da28eddbb5e77bf1381": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/report.tex"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/report.log": {
+    "current_sha256": "3f6de94dfa5ba6dd2408f0aec1f76911f982534b2de91d9324d9ecf86c226f7d",
+    "snapshots": {
+      "e72116a663ccf8daee305f18b1eab9297eeab75b0e423bdafd70e95f817b5f31": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/report.log"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/manifest.json": {
+    "current_sha256": "0ca1ab1be22c420c89cd3607d6f38a96a85727aab6f672c37cabc2ac224cd8a9",
+    "snapshots": {
+      "c7297648533736a35a885faaead30dadcc977a74ab5d0adc2f782c91d1d18f71": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/manifest.json"
+    }
   }
 }
