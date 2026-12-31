@@ -3,7 +3,11 @@ graph-excluded: true
 updated: 2026-12-31
 ---
 
-## Active handoff — 2026-12-31 P-ADO 第二版中文审阅稿
+## Active handoff — 2026-12-31 P-DCO 文献取向门
+
+main「核对四核素的原文取向并复核 58 条 P-DCO 开窗反演」。打开 [开窗工作簿](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/results/literature_gate/P_DCO_literature_gate.xlsx) 的图册页查看 12 张对照图，按能量进入每条跃迁的开窗图。代码从原工作簿和 likelihood.npz 读取。文献定位、程序顺序及同源处理见 [[p-dco-literature-gate-20261231-source]]。Kr26 沿用同实验取向，T19 缺少数值。
+
+## 2026-12-31 P-ADO 第二版中文审阅稿
 
 main「核验 P-ADO 第二版中文审阅稿的图表与交叉引用」。[中文稿](../raw/writing/pado/20261224_submitted_v2/main_zh.pdf) 和 [TeX](../raw/writing/pado/20261224_submitted_v2/main_zh.tex) 均在英文原稿目录，采用 XeLaTeX 和 BibTeX。第 4 页图 1 展示响应映射，第 5 至 6 页讨论重叠及探测器选角。第 6 页图 2 图注写下游门，紧随其后的英文原文写上游门，译文照录。原稿待填内容以深红色括号标出。[核验记录](../outputs/plans/20261230-pado-v2-zh/sop.md)
 
