@@ -3,7 +3,11 @@ graph-excluded: true
 updated: 2026-12-31
 ---
 
-## Active handoff — 2026-12-31 P-DCO 文献取向门
+## Active handoff — 2026-12-31 wobbling 论文对照
+
+main「按 wobbling 论文筛选 P-DCO 跃迁并复绘 41 组对照」。两份工作簿的 Wobbling 页主表列出 45 条观测与 41 组跃迁。另列同文的 21 个未入图 δ 编号。复绘运行 [compare_wobbling.py](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/compare_wobbling.py)。[图片目录](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/figures/wobbling/) 中全域与 G(0.3, 0.1) 使用全样本，原文取向门仅用 22 条。稿件中的 G(0.6, 0.1) 暂缺实验分支，详见 [[wobbling-pdco-paper-selection-20261231-source]]。
+
+## 2026-12-31 P-DCO 文献取向门
 
 main「核对四核素的原文取向并复核 58 条 P-DCO 开窗反演」。打开 [开窗工作簿](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/results/literature_gate/P_DCO_literature_gate.xlsx) 的图册页查看 12 张对照图，按能量进入每条跃迁的开窗图。代码从原工作簿和 likelihood.npz 读取。文献定位、程序顺序及同源处理见 [[p-dco-literature-gate-20261231-source]]。Kr26 沿用同实验取向，T19 缺少数值。
 

@@ -64,5 +64,29 @@
     "snapshots": {
       "c7297648533736a35a885faaead30dadcc977a74ab5d0adc2f782c91d1d18f71": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/random_research/20261229_statistic_research/editions/20261229/manifest.json"
     }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_20261228.xlsx": {
+    "current_sha256": "115a22fcaf577dcf4e63e16e8a475863ef907c0688522d5ea9490b70c9ab99d8",
+    "snapshots": {
+      "dac14446e4dbc1f8a874c0cc88a117f2e209bb77063267685f9164fb160e456d": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/wobbling_20261228.xlsx"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/wobbling_20261228_preview.xlsx": {
+    "current_sha256": "26e84bd17f26c85756df8e34eacd7d6cf927a50f2bb5e6372451f18e975e8bbd",
+    "snapshots": {
+      "1c627bb89dd7f59f23107f2304e3e7a472055bde3c5c2f71c5da21eda5702e9a": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/wobbling_20261228_preview.xlsx"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/compute.py": {
+    "current_sha256": "16655782b2658a36277118462090cb213137177689b1a50bc7f98a7e5ffa9a60",
+    "snapshots": {
+      "aa3f83739c8a72d2beb5cee08eab83a816bc5c3c7c1510a74fb97b321a3aa54d": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/compute.py"
+    }
+  },
+  "raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/experiment/verify_lm.py": {
+    "current_sha256": "0c9fa3fa2f4d5ba4ac3641bb802b08d3b4b4d5e40eeff0f69fea1f0a9c1570c2",
+    "snapshots": {
+      "30789d4b8cc4aa2993523b0b1ee8d376b993d12922121d5fb15b8248ff40f224": "raw/writing/pado/20261029_review_v1/Likelihood_estimation/archive/wobbling-20261228/verify_lm.py"
+    }
   }
 }
