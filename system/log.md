@@ -8446,3 +8446,7 @@ main「核对四核素的原文取向并复核 58 条 P-DCO 开窗反演」。�
 ## [2026-12-31 07:07 UTC] wobbling 论文的 P-DCO 对照
 
 main「按 wobbling 论文筛选 P-DCO 跃迁并复绘 41 组对照」。核对 11 篇 P-DCO 来源，在两份工作簿新增 Wobbling 页。按来源筛选原统计，核对 36 幅 450 dpi PNG 和分支数。登记原工作簿及读取程序的历史版本，回读 88 行 P-DCO 和 18 行 82Kr P-ADO 输入。见 [[wobbling-pdco-paper-selection-20261231-source]]。
+
+## [2027-01-02 06:37 UTC] P-DCO 上下游注入与取向门
+
+main「补齐上下游 P-DCO 三角组 288 例注入及 Profile-RMI 矢量图册」。复用 120 份并新增 168 份原生网格。288 个案例完成三种投影，核对 12 次原生回读、工作簿、176 幅 SVG 和离线导航。45/90 的双解、错配取向与 L264 近等高峰的核验见 [[p-dco-injection-20270102-source]]。

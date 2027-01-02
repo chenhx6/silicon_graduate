@@ -2,7 +2,7 @@
 type: system-index
 graph-excluded: true
 created: 2026-07-01
-updated: 2026-12-31
+updated: 2027-01-02
 ---
 
 # Wiki Index
@@ -109,6 +109,7 @@ updated: 2026-12-31
 
 - [[single-likelihood-20261229-source]] — 单线 P 与 ADO 或上游 DCO 的 240 例反演和 ⁸²Kr、¹²⁷Xe、¹³⁵Pr 条件复算。[[kerr-1973-fe55-same-state]] 记录同初态参考线的早期做法。
 - [[p-dco-lm-injection-20261229-source]] — 上游 P-DCO 三角组 120 个确定中心、80 行旧表复现及新增 45°/90° 的重耦合核验。
+- [[p-dco-injection-20270102-source]] — 上下游 E2 门、三个探测角组的 288 例 P-DCO 注入，含 δ = ±0.3、45/90 竞争解和三种取向条件的对照。
 - [[multipolelm-illustrated-20261227]] — 34 幅随文图，第 15–16 页核对 Hamilton 式 (15.12) 的相对符号与总符号，另含换门、角比双根及文献原表核对。
 - [[multipolelm-physical-response-20261227]] — 单线、条件偏振及方向比终式，十行刊表的共同布居约束与纯门检验。
 - [[kramer-flecken-1989-juelich-dco]] — 于利希年报中的同源十行 DCO 计算表及图线条件。

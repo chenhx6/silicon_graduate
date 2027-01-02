@@ -1,9 +1,13 @@
 ---
 graph-excluded: true
-updated: 2026-12-31
+updated: 2027-01-02
 ---
 
-## Active handoff — 2026-12-31 wobbling 论文对照
+## Active handoff — 2027-01-02 P-DCO 上下游注入
+
+main「补齐上下游 P-DCO 三角组 288 例注入及 Profile-RMI 矢量图册」。工作入口在 [inject](../raw/code/likelihood/outputs/P-DCO/inject/README.md)，使用 [图册](../raw/code/likelihood/outputs/P-DCO/inject/index.html)、[工作簿](../raw/code/likelihood/outputs/P-DCO/inject/results/P_DCO_RMI.xlsx) 和 [网格总索引](../raw/code/likelihood/outputs/P-DCO/inject/grids/index_288.csv)。L001–L120 复用，上游补入 L121–L144，下游为 L145–L288。三种取向投影和双坐标分支见 [[p-dco-injection-20270102-source]]。后续 P 与 DCO 联合分析按用户要求采用 P-DCO 与 likelihoodLM。
+
+## 2026-12-31 wobbling 论文对照
 
 main「按 wobbling 论文筛选 P-DCO 跃迁并复绘 41 组对照」。两份工作簿的 Wobbling 页主表列出 45 条观测与 41 组跃迁。另列同文的 21 个未入图 δ 编号。复绘运行 [compare_wobbling.py](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/compare_wobbling.py)。[图片目录](../raw/writing/pado/20261029_review_v1/Likelihood_estimation/analysis/wobbling-20261228/experiment_p_dco/figures/wobbling/) 中全域与 G(0.3, 0.1) 使用全样本，原文取向门仅用 22 条。稿件中的 G(0.6, 0.1) 暂缺实验分支，详见 [[wobbling-pdco-paper-selection-20261231-source]]。
 
